@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T15:19:04.020Z
+// Last updated: 2026-11-28T15:45:11.633Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "譚玉瑛63歲生日保持107磅零走樣　友人贈迷你Cake：你需要係酒精",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203430371161542656754103.png/Kboy1gCDTmLCgKVFR9PyKUEjuKk0nVU6PtjyQz7Y8kM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416016/%E8%AD%9A%E7%8E%89%E7%91%9B63%E6%AD%B2%E7%94%9F%E6%97%A5%E4%BF%9D%E6%8C%81107%E7%A3%85%E9%9B%B6%E8%B5%B0%E6%A8%A3-%E5%8F%8B%E4%BA%BA%E8%B4%88%E8%BF%B7%E4%BD%A0cake-%E4%BD%A0%E9%9C%80%E8%A6%81%E4%BF%82%E9%85%92%E7%B2%BE",
+    "timestamp": "2026-11-28T15:45:11.633Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "索馬里海盜也門海域出沒　劫持阿聯酋貨輪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203393525589217280283905.png/tcZbVetHILb05y-VVwTm6zrEOnMrFi46PSsrST0rK0k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60415924/%E7%BE%8E%E4%BA%BA%E9%AD%9A%E9%99%B3%E6%83%A0%E7%8F%A0%E7%97%85%E9%80%9D%E4%BA%AB%E5%A3%BD92%E6%AD%B2-%E6%98%94%E7%95%B6%E7%B4%85%E5%A5%B3%E6%98%9F%E7%82%BA%E5%A4%AB%E6%81%AF%E5%BD%B1-%E6%9C%AA%E8%83%BD%E8%BF%94%E5%8F%B0%E6%88%90%E9%81%BA%E6%86%BE",
     "timestamp": "2026-11-28T09:20:53.812Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "資料外泄｜建造業議會APP遭未經授權存取　涉50萬工人姓名等資料",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203387660974952448219478.png/j8vZsZFy7IjDP2kRywmEiN30gB1kHfvuQb3f-UG93_k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415948/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E5%BB%BA%E9%80%A0%E6%A5%AD%E8%AD%B0%E6%9C%83app%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E6%B6%8950%E8%90%AC%E5%B7%A5%E4%BA%BA%E5%A7%93%E5%90%8D%E7%AD%89%E8%B3%87%E6%96%99",
-    "timestamp": "2026-11-28T08:59:13.969Z",
     "strategy": ".content-card__main"
   }
 ];
