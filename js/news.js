@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T11:45:03.156Z
+// Last updated: 2026-11-28T11:59:01.365Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台灣選舉‧最新│台北市長選舉　民進黨沈伯洋致電蔣萬安承認敗選",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203412141202214912915704.jpeg/a1QR5Em4pati-ikkly7JI7whoExb01nPHq9VvR6vVb0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60415864/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E6%9C%80%E6%96%B0-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89-%E5%8F%B0%E5%AA%92-%E8%94%A3%E8%90%AC%E5%AE%89%E9%A0%98%E5%85%88%E6%B2%88%E4%BC%AF%E6%B4%8B",
+    "timestamp": "2026-11-28T11:59:01.365Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門棚架火｜屋宇署：棚網檢測阻燃達標　上月視察工程無明顯違規",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260424/1124336675816738816742193.jpeg/3gxI6OD6pe5GxI9iv3iHL9NOXOk7rZGpb0JLym9CS8o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60342620/%E7%B3%96%E5%B0%BF%E7%97%85%E9%A3%B2%E9%A3%9F-%E5%85%A8%E5%AE%B6%E5%90%83%E7%82%92%E9%BA%B5%E7%A2%BA%E8%A8%BA%E7%B3%96%E5%B0%BF%E7%97%85-%E9%86%AB%E6%8F%AD1%E9%97%9C%E9%8D%B5100-%E4%B8%AD%E6%8B%9B5%E9%A3%9F%E7%89%A9%E9%A0%90%E9%98%B2",
     "timestamp": "2026-11-28T05:20:19.751Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "挪威大西洋航空受伊朗戰爭推高油價影響　宣告破產停飛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203322849952010240596302.jpeg/SSYRvDFd5Wf2cS6vZG28XsB8ycp6brA3G_vwLRv78C0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415892/%E6%8C%AA%E5%A8%81%E5%A4%A7%E8%A5%BF%E6%B4%8B%E8%88%AA%E7%A9%BA%E5%8F%97%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD%E6%8E%A8%E9%AB%98%E6%B2%B9%E5%83%B9%E5%BD%B1%E9%9F%BF-%E5%AE%A3%E5%91%8A%E7%A0%B4%E7%94%A2%E5%81%9C%E9%A3%9B",
-    "timestamp": "2026-11-28T04:45:27.048Z",
     "strategy": ".content-card__main"
   }
 ];
