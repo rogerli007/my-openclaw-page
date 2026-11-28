@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T11:29:34.532Z
+// Last updated: 2026-11-28T11:45:03.156Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門棚架火｜屋宇署：棚網檢測阻燃達標　上月視察工程無明顯違規",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203432410511839232048179.jpeg/7lG_GCFLsvQjAnkJHHYHSvEXMIWKLY3kCd0G3QndBt0",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416019/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E5%B1%8B%E5%AE%87%E7%BD%B2-%E6%A3%9A%E7%B6%B2%E6%AA%A2%E6%B8%AC%E9%98%BB%E7%87%83%E9%81%94%E6%A8%99-%E4%B8%8A%E6%9C%88%E8%A6%96%E5%AF%9F%E5%B7%A5%E7%A8%8B%E7%84%A1%E6%98%8E%E9%A1%AF%E9%81%95%E8%A6%8F",
+    "timestamp": "2026-11-28T11:45:03.156Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AI女版馬份戀哈利爆紅　作者借鑑梁朝偉眼神戲創作更為粉絲改結局",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203322849952010240596302.jpeg/SSYRvDFd5Wf2cS6vZG28XsB8ycp6brA3G_vwLRv78C0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415892/%E6%8C%AA%E5%A8%81%E5%A4%A7%E8%A5%BF%E6%B4%8B%E8%88%AA%E7%A9%BA%E5%8F%97%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD%E6%8E%A8%E9%AB%98%E6%B2%B9%E5%83%B9%E5%BD%B1%E9%9F%BF-%E5%AE%A3%E5%91%8A%E7%A0%B4%E7%94%A2%E5%81%9C%E9%A3%9B",
     "timestamp": "2026-11-28T04:45:27.048Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "居港8年被同化？港漂男稱已習慣港人4大文化：生活久了回不去內地",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202986605434900480869713.jpeg/S6VjTdQavpdUCVzAcFymosqDX_vPegsgp2tN0KdrTdA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415406/%E5%B1%85%E6%B8%AF8%E5%B9%B4%E8%A2%AB%E5%90%8C%E5%8C%96-%E6%B8%AF%E6%BC%82%E7%94%B7%E7%A8%B1%E5%B7%B2%E7%BF%92%E6%85%A3%E6%B8%AF%E4%BA%BA4%E5%A4%A7%E6%96%87%E5%8C%96-%E7%94%9F%E6%B4%BB%E4%B9%85%E4%BA%86%E5%9B%9E%E4%B8%8D%E5%8E%BB%E5%85%A7%E5%9C%B0",
-    "timestamp": "2026-11-28T04:32:31.720Z",
     "strategy": ".content-card__main"
   }
 ];
