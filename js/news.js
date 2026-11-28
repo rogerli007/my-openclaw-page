@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T19:59:13.665Z
+// Last updated: 2026-11-28T20:19:23.329Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎被姐姐連累遭母親暴打：不願認錯最後被屈打成招",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203390527953702912428793.jpeg/iFRsxWnvnzCjf31jMSV0uQ2V5oeZ8zwa4zOLzOMzi8w",
+    "url": "https://www.hk01.com/01TV/60415959/%E5%82%85%E7%A9%8E%E8%A2%AB%E5%A7%90%E5%A7%90%E9%80%A3%E7%B4%AF%E9%81%AD%E6%AF%8D%E8%A6%AA%E6%9A%B4%E6%89%93-%E4%B8%8D%E9%A1%98%E8%AA%8D%E9%8C%AF%E6%9C%80%E5%BE%8C%E8%A2%AB%E5%B1%88%E6%89%93%E6%88%90%E6%8B%9B",
+    "timestamp": "2026-11-28T20:19:23.329Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內塔尼亞胡：同意按提議輪替機制　讓艾森科特先擔任聯合政府總理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203475852130521088597421.jpeg/iVUZSW_mv4MCh2zhGj5OwYazbZAsyoWLtkiKGLZIihg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416049/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E8%B2%A8van%E5%8F%B8%E6%A9%9F%E9%82%8A%E5%90%B8%E7%85%99%E9%82%8A%E9%A7%95%E8%BB%8A-%E8%AD%A6%E5%97%85%E5%88%B0%E5%A4%A7%E9%BA%BB%E5%91%B3-%E6%90%9C%E8%BB%8A%E6%AA%A2%E5%A4%A7%E9%BA%BB%E6%8B%89%E4%BA%BA",
     "timestamp": "2026-11-28T14:45:03.529Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俞可程被傳做東張主持愛著短裙   梁敏巧：團隊出發前會收到指示",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203470539079815168926715.jpeg/CVims4YMjOjhb1Ja0_COVB-ojqNe-RT-356XId-elyE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416047/%E4%BF%9E%E5%8F%AF%E7%A8%8B%E8%A2%AB%E5%82%B3%E5%81%9A%E6%9D%B1%E5%BC%B5%E4%B8%BB%E6%8C%81%E6%84%9B%E8%91%97%E7%9F%AD%E8%A3%99-%E6%A2%81%E6%95%8F%E5%B7%A7-%E5%9C%98%E9%9A%8A%E5%87%BA%E7%99%BC%E5%89%8D%E6%9C%83%E6%94%B6%E5%88%B0%E6%8C%87%E7%A4%BA",
-    "timestamp": "2026-11-28T14:19:03.673Z",
     "strategy": ".content-card__main"
   }
 ];
