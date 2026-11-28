@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T14:45:03.529Z
+// Last updated: 2026-11-28T14:59:01.745Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "微博之夜｜張栢芝頒人氣歌手只望到李昊　說不出另一位得獎者名字",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203464881546727424759413.png/G-IbqOjzwKhikXDqIXRJo67eS0noblkBp2mOcKdpjnA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416045/%E5%BE%AE%E5%8D%9A%E4%B9%8B%E5%A4%9C-%E5%BC%B5%E6%A0%A2%E8%8A%9D%E9%A0%92%E4%BA%BA%E6%B0%A3%E6%AD%8C%E6%89%8B%E5%8F%AA%E6%9C%9B%E5%88%B0%E6%9D%8E%E6%98%8A-%E8%AA%AA%E4%B8%8D%E5%87%BA%E5%8F%A6%E4%B8%80%E4%BD%8D%E5%BE%97%E7%8D%8E%E8%80%85%E5%90%8D%E5%AD%97",
+    "timestamp": "2026-11-28T14:59:01.745Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油麻地貨Van司機邊吸煙邊駕車　警嗅到大麻味　搜車檢大麻拉人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203373822779068416710825.png/Sf-anQdPmowpBwGwFDTJL01wMkSwsMDloDOM16AzjNc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60415928/%E9%9F%93%E9%9F%B3%E6%A8%82%E5%8A%87%E6%95%99%E7%88%B6%E5%8D%97%E4%BA%AC%E6%9F%B1%E6%B6%89%E6%80%A7%E4%BE%B5%E5%A5%B3%E5%AD%B8%E7%94%9F-%E8%AA%8D%E8%A9%A6%E5%9C%96%E6%80%A7%E4%BA%A4%E5%90%A6%E8%AA%8D%E6%96%BD%E5%A3%93-30%E6%97%A5%E5%AE%A3%E5%88%A4",
     "timestamp": "2026-11-28T08:32:56.498Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "秘魯機場截677活體動物　兩名中國青年涉走私多種野生動物被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203371246075514880807354.jpeg/04I3X1Q1vVnBeb1bYI-hP-n7NmRvoWN_Ke9gdSnvYHU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415934/%E7%A7%98%E9%AD%AF%E6%A9%9F%E5%A0%B4%E6%88%AA677%E6%B4%BB%E9%AB%94%E5%8B%95%E7%89%A9-%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E9%9D%92%E5%B9%B4%E6%B6%89%E8%B5%B0%E7%A7%81%E5%A4%9A%E7%A8%AE%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-11-28T07:59:04.700Z",
     "strategy": ".content-card__main"
   }
 ];
