@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T18:32:40.254Z
+// Last updated: 2026-11-28T18:45:20.505Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門超市老鼠出沒　爬上切肉砧板　目擊者慨嘆：鼠不勝數｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203536140460625920360245.jpeg/fUBQ3IWsmwODXxWd3TaUZ8paIaqPBm54wz-NMMM_jTA",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416073/%E5%B1%AF%E9%96%80%E8%B6%85%E5%B8%82%E8%80%81%E9%BC%A0%E5%87%BA%E6%B2%92-%E7%88%AC%E4%B8%8A%E5%88%87%E8%82%89%E7%A0%A7%E6%9D%BF-%E7%9B%AE%E6%93%8A%E8%80%85%E6%85%A8%E5%98%86-%E9%BC%A0%E4%B8%8D%E5%8B%9D%E6%95%B8-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-11-28T18:45:20.505Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國退休金管理部門遭網絡攻擊致服務中斷　相關發放不受影響",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199787485861777408720186.jpeg/NwT0_5hTY5wT8kLaZ9jXO-yO7qSbEXmyg1XxVoNV8VY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60412366/%E7%B7%AC%E7%94%B8%E7%B8%BD%E7%B5%B1%E7%A8%B1%E4%B8%8D%E6%BB%BF%E5%8F%97%E5%A3%93%E5%8F%8A%E4%BE%AE%E8%BE%B1-%E6%AD%A3%E9%87%8D%E6%96%B0%E8%80%83%E6%85%AE%E8%88%87%E6%9D%B1%E7%9B%9F%E9%97%9C%E4%BF%82",
     "timestamp": "2026-11-28T12:23:40.528Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣選舉‧最新│台北市長選舉　民進黨沈伯洋致電蔣萬安承認敗選",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203412141202214912915704.jpeg/a1QR5Em4pati-ikkly7JI7whoExb01nPHq9VvR6vVb0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60415864/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E6%9C%80%E6%96%B0-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89-%E5%8F%B0%E5%AA%92-%E8%94%A3%E8%90%AC%E5%AE%89%E9%A0%98%E5%85%88%E6%B2%88%E4%BC%AF%E6%B4%8B",
-    "timestamp": "2026-11-28T11:59:01.365Z",
     "strategy": ".content-card__main"
   }
 ];
