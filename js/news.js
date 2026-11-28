@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T22:18:57.057Z
+// Last updated: 2026-11-28T22:29:34.384Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴基斯坦總理與巴籍航天員天地通話　感謝中國給予巴方的莫大榮幸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260613/1142284540266418176094723.jpeg/irHNL2g-phsKs84mMwbopPLPYShKNiVS5Eb8KuRG_Co?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416082/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%B8%BD%E7%90%86%E8%88%87%E5%B7%B4%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%93%A1%E5%A4%A9%E5%9C%B0%E9%80%9A%E8%A9%B1-%E6%84%9F%E8%AC%9D%E4%B8%AD%E5%9C%8B%E7%B5%A6%E4%BA%88%E5%B7%B4%E6%96%B9%E7%9A%84%E8%8E%AB%E5%A4%A7%E6%A6%AE%E5%B9%B8",
+    "timestamp": "2026-11-28T22:29:34.384Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜今日天晴乾燥　日間最高氣溫24度　本周中後期日間相當溫暖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203388813741658112812340.jpeg/0OWA_DsmRB7RJW_pWfeE49Nf5Qy7A0Q5cl56IHJeeiA",
     "url": "https://www.hk01.com/01TV/60415952/%E5%82%85%E7%A9%8E%E6%8F%AD%E5%82%B3%E7%B5%B1%E9%87%8D%E7%94%B7%E8%BC%95%E5%A5%B3%E7%AB%A5%E5%B9%B4-%E4%BA%94%E6%AD%B2%E7%A5%88%E6%B1%82%E4%B8%8A%E5%A4%A9%E8%AE%93%E5%AA%BD%E5%AA%BD%E6%84%9B%E6%88%91%E5%A4%9A%E4%B8%80%E9%BB%9E",
     "timestamp": "2026-11-28T17:29:42.331Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎揭傳統重男輕女童年：五歲祈求上天讓媽媽愛我多一點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203388813741658112812340.jpeg/0OWA_DsmRB7RJW_pWfeE49Nf5Qy7A0Q5cl56IHJeeiA",
-    "url": "https://www.hk01.com/01TV/60415952/%E5%82%85%E7%A9%8E%E6%8F%AD%E5%82%B3%E7%B5%B1%E9%87%8D%E7%94%B7%E8%BC%95%E5%A5%B3%E7%AB%A5%E5%B9%B4-%E4%BA%94%E6%AD%B2%E7%A5%88%E6%B1%82%E4%B8%8A%E5%A4%A9%E8%AE%93%E5%AA%BD%E5%AA%BD%E6%84%9B%E6%88%91%E5%A4%9A%E4%B8%80%E9%BB%9E",
-    "timestamp": "2026-11-28T17:18:17.200Z",
     "strategy": ".content-card__main"
   }
 ];
