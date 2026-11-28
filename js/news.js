@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T16:19:56.996Z
+// Last updated: 2026-11-28T16:45:18.840Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "法國左翼領袖梅朗雄：不想與中國開戰　亦不會助美國對華發動戰爭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260510/1130166810314805248529678.jpeg/hL_D41ECqZUL2NpilT2LFlIxvTO90Aj3NDoStzQ6Erc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416062/%E6%B3%95%E5%9C%8B%E5%B7%A6%E7%BF%BC%E9%A0%98%E8%A2%96%E6%A2%85%E6%9C%97%E9%9B%84-%E4%B8%8D%E6%83%B3%E8%88%87%E4%B8%AD%E5%9C%8B%E9%96%8B%E6%88%B0-%E4%BA%A6%E4%B8%8D%E6%9C%83%E5%8A%A9%E7%BE%8E%E5%9C%8B%E5%B0%8D%E8%8F%AF%E7%99%BC%E5%8B%95%E6%88%B0%E7%88%AD",
+    "timestamp": "2026-11-28T16:45:18.840Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車Cam｜大埔公路小巴和九巴　疑行錯路逆線停車　網民：玩緊GTA 6",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203411994053447680243659.png/J6BIUoPo6mR15V5BBcuCXprKgiVC7MnasBaX_7AWl_8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415991/%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E8%B3%87%E6%96%99%E9%A4%A8%E6%8A%8A%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%AE%BA%E8%A1%A8%E8%BF%B0%E6%94%B9%E7%A8%B1-%E4%BA%8B%E4%BB%B6-%E6%96%B0%E8%8F%AF%E7%A4%BE-%E5%A4%9A%E6%96%B9%E5%8F%8D%E5%B0%8D",
     "timestamp": "2026-11-28T10:19:22.147Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門棚架火︱工人親述逃生經過：未聞警鐘響　廠長察起火帶隊疏散",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203396415737303040705694.jpeg/dph37Ng1SUmdSH6nziEVn6FrEQCD4WWzk5q_Q5Oav0M?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60415963/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E5%B7%A5%E4%BA%BA%E8%A6%AA%E8%BF%B0%E9%80%83%E7%94%9F%E7%B6%93%E9%81%8E-%E6%9C%AA%E8%81%9E%E8%AD%A6%E9%90%98%E9%9F%BF-%E5%BB%A0%E9%95%B7%E5%AF%9F%E8%B5%B7%E7%81%AB%E5%B8%B6%E9%9A%8A%E7%96%8F%E6%95%A3",
-    "timestamp": "2026-11-28T09:59:04.982Z",
     "strategy": ".content-card__main"
   }
 ];
