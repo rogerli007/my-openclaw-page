@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T14:19:03.673Z
+// Last updated: 2026-11-28T14:45:03.529Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油麻地貨Van司機邊吸煙邊駕車　警嗅到大麻味　搜車檢大麻拉人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203475852130521088597421.jpeg/iVUZSW_mv4MCh2zhGj5OwYazbZAsyoWLtkiKGLZIihg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416049/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E8%B2%A8van%E5%8F%B8%E6%A9%9F%E9%82%8A%E5%90%B8%E7%85%99%E9%82%8A%E9%A7%95%E8%BB%8A-%E8%AD%A6%E5%97%85%E5%88%B0%E5%A4%A7%E9%BA%BB%E5%91%B3-%E6%90%9C%E8%BB%8A%E6%AA%A2%E5%A4%A7%E9%BA%BB%E6%8B%89%E4%BA%BA",
+    "timestamp": "2026-11-28T14:45:03.529Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俞可程被傳做東張主持愛著短裙   梁敏巧：團隊出發前會收到指示",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203371246075514880807354.jpeg/04I3X1Q1vVnBeb1bYI-hP-n7NmRvoWN_Ke9gdSnvYHU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415934/%E7%A7%98%E9%AD%AF%E6%A9%9F%E5%A0%B4%E6%88%AA677%E6%B4%BB%E9%AB%94%E5%8B%95%E7%89%A9-%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E9%9D%92%E5%B9%B4%E6%B6%89%E8%B5%B0%E7%A7%81%E5%A4%9A%E7%A8%AE%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-28T07:59:04.700Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "秘魯機場截677活體動物　兩名中國青年涉走私多種野生動物被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203371246075514880807354.jpeg/04I3X1Q1vVnBeb1bYI-hP-n7NmRvoWN_Ke9gdSnvYHU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415934/%E7%A7%98%E9%AD%AF%E6%A9%9F%E5%A0%B4%E6%88%AA677%E6%B4%BB%E9%AB%94%E5%8B%95%E7%89%A9-%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E9%9D%92%E5%B9%B4%E6%B6%89%E8%B5%B0%E7%A7%81%E5%A4%9A%E7%A8%AE%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-11-28T07:45:24.793Z",
     "strategy": ".content-card__main"
   }
 ];
