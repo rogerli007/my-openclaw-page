@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T19:45:28.440Z
+// Last updated: 2026-11-28T19:59:13.665Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內塔尼亞胡：同意按提議輪替機制　讓艾森科特先擔任聯合政府總理",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
+    "timestamp": "2026-11-28T19:59:13.665Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內塔尼亞胡：同意按提議輪替機制　讓艾森科特先擔任聯合政府總理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203470539079815168926715.jpeg/CVims4YMjOjhb1Ja0_COVB-ojqNe-RT-356XId-elyE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416047/%E4%BF%9E%E5%8F%AF%E7%A8%8B%E8%A2%AB%E5%82%B3%E5%81%9A%E6%9D%B1%E5%BC%B5%E4%B8%BB%E6%8C%81%E6%84%9B%E8%91%97%E7%9F%AD%E8%A3%99-%E6%A2%81%E6%95%8F%E5%B7%A7-%E5%9C%98%E9%9A%8A%E5%87%BA%E7%99%BC%E5%89%8D%E6%9C%83%E6%94%B6%E5%88%B0%E6%8C%87%E7%A4%BA",
     "timestamp": "2026-11-28T14:19:03.673Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣選舉 ｜「洋流」為何在台北敗北？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203466342502502400963074.png/HUF3-ZhjhL6zNJx8J98yTUZYPhyI4381JJjVLCSY1Sw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60416046/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E6%B4%8B%E6%B5%81-%E7%82%BA%E4%BD%95%E5%9C%A8%E5%8F%B0%E5%8C%97%E6%95%97%E5%8C%97",
-    "timestamp": "2026-11-28T13:58:59.878Z",
     "strategy": ".content-card__main"
   }
 ];
