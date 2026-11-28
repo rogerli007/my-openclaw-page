@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T15:59:06.914Z
+// Last updated: 2026-11-28T16:19:56.996Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜大埔公路小巴和九巴　疑行錯路逆線停車　網民：玩緊GTA 6",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203496147801346048016295.jpeg/ZjMFA1IXbX_yTqrrOrfK9hXw2sb6wK-_yTGlCckxpQk",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416059/%E8%BB%8Acam-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E5%B0%8F%E5%B7%B4%E5%92%8C%E4%B9%9D%E5%B7%B4-%E7%96%91%E8%A1%8C%E9%8C%AF%E8%B7%AF%E9%80%86%E7%B7%9A%E5%81%9C%E8%BB%8A-%E7%B6%B2%E6%B0%91-%E7%8E%A9%E7%B7%8Agta-6",
+    "timestamp": "2026-11-28T16:19:56.996Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "譚玉瑛63歲生日保持107磅零走樣　友人贈迷你Cake：你需要係酒精",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203396415737303040705694.jpeg/dph37Ng1SUmdSH6nziEVn6FrEQCD4WWzk5q_Q5Oav0M?v=w1920",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60415963/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E5%B7%A5%E4%BA%BA%E8%A6%AA%E8%BF%B0%E9%80%83%E7%94%9F%E7%B6%93%E9%81%8E-%E6%9C%AA%E8%81%9E%E8%AD%A6%E9%90%98%E9%9F%BF-%E5%BB%A0%E9%95%B7%E5%AF%9F%E8%B5%B7%E7%81%AB%E5%B8%B6%E9%9A%8A%E7%96%8F%E6%95%A3",
     "timestamp": "2026-11-28T09:59:04.982Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西沙GO PARK明年1月首辦公益金慈善馬拉松　採全新半馬10公里賽道",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401353087422464460178.jpeg/BQ_UdwtdfA9xdL2g55AjExTb9OV3zzi66FBRY-hQUWM?v=w1920r16_9",
-    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60415971/%E8%A5%BF%E6%B2%99go-park%E6%98%8E%E5%B9%B41%E6%9C%88%E9%A6%96%E8%BE%A6%E5%85%AC%E7%9B%8A%E9%87%91%E6%85%88%E5%96%84%E9%A6%AC%E6%8B%89%E6%9D%BE-%E6%8E%A1%E5%85%A8%E6%96%B0%E5%8D%8A%E9%A6%AC10%E5%85%AC%E9%87%8C%E8%B3%BD%E9%81%93",
-    "timestamp": "2026-11-28T09:45:31.443Z",
     "strategy": ".content-card__main"
   }
 ];
