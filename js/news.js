@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T15:45:11.633Z
+// Last updated: 2026-11-28T15:59:06.914Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "譚玉瑛63歲生日保持107磅零走樣　友人贈迷你Cake：你需要係酒精",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203430371161542656754103.png/Kboy1gCDTmLCgKVFR9PyKUEjuKk0nVU6PtjyQz7Y8kM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416016/%E8%AD%9A%E7%8E%89%E7%91%9B63%E6%AD%B2%E7%94%9F%E6%97%A5%E4%BF%9D%E6%8C%81107%E7%A3%85%E9%9B%B6%E8%B5%B0%E6%A8%A3-%E5%8F%8B%E4%BA%BA%E8%B4%88%E8%BF%B7%E4%BD%A0cake-%E4%BD%A0%E9%9C%80%E8%A6%81%E4%BF%82%E9%85%92%E7%B2%BE",
+    "timestamp": "2026-11-28T15:59:06.914Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "譚玉瑛63歲生日保持107磅零走樣　友人贈迷你Cake：你需要係酒精",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401353087422464460178.jpeg/BQ_UdwtdfA9xdL2g55AjExTb9OV3zzi66FBRY-hQUWM?v=w1920r16_9",
     "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60415971/%E8%A5%BF%E6%B2%99go-park%E6%98%8E%E5%B9%B41%E6%9C%88%E9%A6%96%E8%BE%A6%E5%85%AC%E7%9B%8A%E9%87%91%E6%85%88%E5%96%84%E9%A6%AC%E6%8B%89%E6%9D%BE-%E6%8E%A1%E5%85%A8%E6%96%B0%E5%8D%8A%E9%A6%AC10%E5%85%AC%E9%87%8C%E8%B3%BD%E9%81%93",
     "timestamp": "2026-11-28T09:45:31.443Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美人魚陳惠珠病逝享壽92歲！昔當紅女星為夫息影　未能返台成遺憾",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203393525589217280283905.png/tcZbVetHILb05y-VVwTm6zrEOnMrFi46PSsrST0rK0k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60415924/%E7%BE%8E%E4%BA%BA%E9%AD%9A%E9%99%B3%E6%83%A0%E7%8F%A0%E7%97%85%E9%80%9D%E4%BA%AB%E5%A3%BD92%E6%AD%B2-%E6%98%94%E7%95%B6%E7%B4%85%E5%A5%B3%E6%98%9F%E7%82%BA%E5%A4%AB%E6%81%AF%E5%BD%B1-%E6%9C%AA%E8%83%BD%E8%BF%94%E5%8F%B0%E6%88%90%E9%81%BA%E6%86%BE",
-    "timestamp": "2026-11-28T09:20:53.812Z",
     "strategy": ".content-card__main"
   }
 ];
