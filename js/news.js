@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T17:29:42.331Z
+// Last updated: 2026-11-28T17:45:12.796Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "赤鱲角順朗路私家車陷火海　司機自行離開車廂　消防撲熄｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203519069769175040428791.jpeg/CUvuh_K5D6fAQZlhgS_99kzLxjVsVTy_X8PZ0l_D2dI",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416067/%E8%B5%A4%E9%B1%B2%E8%A7%92%E9%A0%86%E6%9C%97%E8%B7%AF%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%99%B7%E7%81%AB%E6%B5%B7-%E5%8F%B8%E6%A9%9F%E8%87%AA%E8%A1%8C%E9%9B%A2%E9%96%8B%E8%BB%8A%E5%BB%82-%E6%B6%88%E9%98%B2%E6%92%B2%E7%86%84-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-11-28T17:45:12.796Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎揭傳統重男輕女童年：五歲祈求上天讓媽媽愛我多一點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203420165912924160690384.png/xRvtWAT91lxYb46LLU2uHkatVmhPnOwa32Mkdd9jJHU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416014/ai%E5%A5%B3%E7%89%88%E9%A6%AC%E4%BB%BD%E6%88%80%E5%93%88%E5%88%A9%E7%88%86%E7%B4%85-%E4%BD%9C%E8%80%85%E5%80%9F%E9%91%91%E6%A2%81%E6%9C%9D%E5%81%89%E7%9C%BC%E7%A5%9E%E6%88%B2%E5%89%B5%E4%BD%9C%E6%9B%B4%E7%82%BA%E7%B2%89%E7%B5%B2%E6%94%B9%E7%B5%90%E5%B1%80",
     "timestamp": "2026-11-28T11:18:49.731Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普釋放兩黨合作訊號即轉軚　揚言否決到底直至滿意法案",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203348564202229760405923.jpeg/uj3pWYT27_DjOlRY9F72D0Pyusr_XLY45suN-ObLjfg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416010/%E7%89%B9%E6%9C%97%E6%99%AE%E9%87%8B%E6%94%BE%E5%85%A9%E9%BB%A8%E5%90%88%E4%BD%9C%E8%A8%8A%E8%99%9F%E5%8D%B3%E8%BD%89%E8%BB%9A-%E6%8F%9A%E8%A8%80%E5%90%A6%E6%B1%BA%E5%88%B0%E5%BA%95%E7%9B%B4%E8%87%B3%E6%BB%BF%E6%84%8F%E6%B3%95%E6%A1%88",
-    "timestamp": "2026-11-28T10:58:59.146Z",
     "strategy": ".content-card__main"
   }
 ];
