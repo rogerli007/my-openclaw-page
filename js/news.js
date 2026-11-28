@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T22:45:00.661Z
+// Last updated: 2026-11-28T22:59:03.531Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴基斯坦總理與巴籍航天員天地通話　感謝中國給予巴方的莫大榮幸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260613/1142284540266418176094723.jpeg/irHNL2g-phsKs84mMwbopPLPYShKNiVS5Eb8KuRG_Co?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416082/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%B8%BD%E7%90%86%E8%88%87%E5%B7%B4%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%93%A1%E5%A4%A9%E5%9C%B0%E9%80%9A%E8%A9%B1-%E6%84%9F%E8%AC%9D%E4%B8%AD%E5%9C%8B%E7%B5%A6%E4%BA%88%E5%B7%B4%E6%96%B9%E7%9A%84%E8%8E%AB%E5%A4%A7%E6%A6%AE%E5%B9%B8",
+    "timestamp": "2026-11-28T22:59:03.531Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴基斯坦總理與巴籍航天員天地通話　感謝中國給予巴方的莫大榮幸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203524199319080960549083.jpeg/fjAmhW1P_2AWcGSN5Ah9eKqHqfvyeDz8B5DdBweQ3Qc",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416069/%E5%B1%AF%E9%96%80%E8%A1%97%E9%82%8A%E7%92%B0%E4%BF%9D%E6%96%97%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E7%81%8C%E6%95%91-%E9%80%94%E4%BA%BA%E7%AB%99%E9%81%A0%E8%99%95%E5%9C%8D%E8%A7%80-%E6%9C%89%E7%89%87",
     "timestamp": "2026-11-28T17:58:59.049Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "赤鱲角順朗路私家車陷火海　司機自行離開車廂　消防撲熄｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203519069769175040428791.jpeg/CUvuh_K5D6fAQZlhgS_99kzLxjVsVTy_X8PZ0l_D2dI",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416067/%E8%B5%A4%E9%B1%B2%E8%A7%92%E9%A0%86%E6%9C%97%E8%B7%AF%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%99%B7%E7%81%AB%E6%B5%B7-%E5%8F%B8%E6%A9%9F%E8%87%AA%E8%A1%8C%E9%9B%A2%E9%96%8B%E8%BB%8A%E5%BB%82-%E6%B6%88%E9%98%B2%E6%92%B2%E7%86%84-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-11-28T17:45:12.796Z",
     "strategy": ".content-card__main"
   }
 ];
