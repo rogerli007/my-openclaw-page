@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T22:59:03.531Z
+// Last updated: 2026-11-28T23:18:54.114Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "買護眼電視別被防藍光騙　評測專家揭5大關鍵　DC調光才最重要",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202790726245552128976145.jpeg/7EdVuuJQN33rRvBrZr3Ks-uzohFFTNRmpfDmoKXw5qA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60414943/%E8%B2%B7%E8%AD%B7%E7%9C%BC%E9%9B%BB%E8%A6%96%E5%88%A5%E8%A2%AB%E9%98%B2%E8%97%8D%E5%85%89%E9%A8%99-%E8%A9%95%E6%B8%AC%E5%B0%88%E5%AE%B6%E6%8F%AD5%E5%A4%A7%E9%97%9C%E9%8D%B5-dc%E8%AA%BF%E5%85%89%E6%89%8D%E6%9C%80%E9%87%8D%E8%A6%81",
+    "timestamp": "2026-11-28T23:18:54.114Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴基斯坦總理與巴籍航天員天地通話　感謝中國給予巴方的莫大榮幸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203388965332193280613875.jpeg/JUXU3CbtNMqT18QDuGxIFAx9tS-3-AL4QjX1XkI19V4",
     "url": "https://www.hk01.com/01TV/60415953/%E5%82%85%E7%A9%8E%E5%B0%8F%E5%AD%B8%E8%AA%B2%E9%96%93%E8%A2%AB%E5%8F%8D%E9%8E%96%E5%BB%81%E6%89%80%E6%B7%8B%E6%BF%95%E8%A1%A3%E6%9C%8D-%E4%B8%8D%E6%95%A2%E8%81%B2%E5%BC%B5%E5%BC%B7%E6%92%90%E5%9B%9E%E6%95%99%E5%AE%A4",
     "timestamp": "2026-11-28T18:21:46.779Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門街邊環保斗起火　消防到場灌救　途人站遠處圍觀｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203524199319080960549083.jpeg/fjAmhW1P_2AWcGSN5Ah9eKqHqfvyeDz8B5DdBweQ3Qc",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416069/%E5%B1%AF%E9%96%80%E8%A1%97%E9%82%8A%E7%92%B0%E4%BF%9D%E6%96%97%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E7%81%8C%E6%95%91-%E9%80%94%E4%BA%BA%E7%AB%99%E9%81%A0%E8%99%95%E5%9C%8D%E8%A7%80-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-11-28T17:58:59.049Z",
     "strategy": ".content-card__main"
   }
 ];
