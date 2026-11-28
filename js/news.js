@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T12:23:40.528Z
+// Last updated: 2026-11-28T12:46:53.503Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阿富汗學校附近爆炸10學生死110傷　疑礦業公司炸藥庫出事",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203447847421218816139284.jpeg/yKuzotoWnGoV_uWkTn9KXI5fb1ryBC3sPVkdzD1ZHcw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416023/%E9%98%BF%E5%AF%8C%E6%B1%97%E5%AD%B8%E6%A0%A1%E9%99%84%E8%BF%91%E7%88%86%E7%82%B810%E5%AD%B8%E7%94%9F%E6%AD%BB110%E5%82%B7-%E7%96%91%E7%A4%A6%E6%A5%AD%E5%85%AC%E5%8F%B8%E7%82%B8%E8%97%A5%E5%BA%AB%E5%87%BA%E4%BA%8B",
+    "timestamp": "2026-11-28T12:46:53.503Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "緬甸總統稱不滿受壓及侮辱　正重新考慮與東盟關係",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203340556848074752293675.jpeg/XsZo8r8ihaach7PyfPYPA651Vf1U6Su1SFHnoEhR56A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415898/%E6%97%A5%E6%9C%AC%E5%A5%B3%E6%A0%BC%E9%AC%A5%E5%AE%B6%E5%B2%A1%E6%9C%AC%E7%92%83%E5%A5%88%E6%9A%B4%E6%89%93%E7%94%B7%E5%8F%8B%E8%A2%AB%E6%8D%95-%E9%A8%8E%E8%BA%AB%E4%B8%8A%E6%8B%B3%E6%89%93%E8%85%B3%E8%B8%A2%E9%81%AD%E7%84%A1%E9%99%90%E6%9C%9F%E7%A6%81%E8%B3%BD",
     "timestamp": "2026-11-28T05:59:16.569Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本宮城縣山中發現2具遺體　其中1人疑為失蹤女高中生　1男被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203340884171558912051726.png/9TqKdk45Bp2WimPp0QJFCftLIMTDJOVez-Fgks_hYJI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415895/%E6%97%A5%E6%9C%AC%E5%AE%AE%E5%9F%8E%E7%B8%A3%E5%B1%B1%E4%B8%AD%E7%99%BC%E7%8F%BE2%E5%85%B7%E9%81%BA%E9%AB%94-%E5%85%B6%E4%B8%AD1%E4%BA%BA%E7%96%91%E7%82%BA%E5%A4%B1%E8%B9%A4%E5%A5%B3%E9%AB%98%E4%B8%AD%E7%94%9F-1%E7%94%B7%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-11-28T05:45:36.481Z",
     "strategy": ".content-card__main"
   }
 ];
