@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T18:21:46.779Z
+// Last updated: 2026-11-28T18:32:40.254Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國退休金管理部門遭網絡攻擊致服務中斷　相關發放不受影響",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230331/718526442404581376104829.jpeg/Ha1KF3RZw8Ga6sq8V_lA2vvh5op4pLX1eAvjz3gL488?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416071/%E8%8B%B1%E5%9C%8B%E9%80%80%E4%BC%91%E9%87%91%E7%AE%A1%E7%90%86%E9%83%A8%E9%96%80%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E8%87%B4%E6%9C%8D%E5%8B%99%E4%B8%AD%E6%96%B7-%E7%9B%B8%E9%97%9C%E7%99%BC%E6%94%BE%E4%B8%8D%E5%8F%97%E5%BD%B1%E9%9F%BF",
+    "timestamp": "2026-11-28T18:32:40.254Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎小學課間被反鎖廁所淋濕衣服：不敢聲張強撐回教室",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203412141202214912915704.jpeg/a1QR5Em4pati-ikkly7JI7whoExb01nPHq9VvR6vVb0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60415864/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E6%9C%80%E6%96%B0-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89-%E5%8F%B0%E5%AA%92-%E8%94%A3%E8%90%AC%E5%AE%89%E9%A0%98%E5%85%88%E6%B2%88%E4%BC%AF%E6%B4%8B",
     "timestamp": "2026-11-28T11:59:01.365Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門棚架火｜屋宇署：棚網檢測阻燃達標　上月視察工程無明顯違規",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203432410511839232048179.jpeg/7lG_GCFLsvQjAnkJHHYHSvEXMIWKLY3kCd0G3QndBt0",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416019/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E5%B1%8B%E5%AE%87%E7%BD%B2-%E6%A3%9A%E7%B6%B2%E6%AA%A2%E6%B8%AC%E9%98%BB%E7%87%83%E9%81%94%E6%A8%99-%E4%B8%8A%E6%9C%88%E8%A6%96%E5%AF%9F%E5%B7%A5%E7%A8%8B%E7%84%A1%E6%98%8E%E9%A1%AF%E9%81%95%E8%A6%8F",
-    "timestamp": "2026-11-28T11:45:03.156Z",
     "strategy": ".content-card__main"
   }
 ];
