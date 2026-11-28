@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T17:18:17.200Z
+// Last updated: 2026-11-28T17:29:42.331Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎揭傳統重男輕女童年：五歲祈求上天讓媽媽愛我多一點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203388813741658112812340.jpeg/0OWA_DsmRB7RJW_pWfeE49Nf5Qy7A0Q5cl56IHJeeiA",
+    "url": "https://www.hk01.com/01TV/60415952/%E5%82%85%E7%A9%8E%E6%8F%AD%E5%82%B3%E7%B5%B1%E9%87%8D%E7%94%B7%E8%BC%95%E5%A5%B3%E7%AB%A5%E5%B9%B4-%E4%BA%94%E6%AD%B2%E7%A5%88%E6%B1%82%E4%B8%8A%E5%A4%A9%E8%AE%93%E5%AA%BD%E5%AA%BD%E6%84%9B%E6%88%91%E5%A4%9A%E4%B8%80%E9%BB%9E",
+    "timestamp": "2026-11-28T17:29:42.331Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎揭傳統重男輕女童年：五歲祈求上天讓媽媽愛我多一點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203348564202229760405923.jpeg/uj3pWYT27_DjOlRY9F72D0Pyusr_XLY45suN-ObLjfg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416010/%E7%89%B9%E6%9C%97%E6%99%AE%E9%87%8B%E6%94%BE%E5%85%A9%E9%BB%A8%E5%90%88%E4%BD%9C%E8%A8%8A%E8%99%9F%E5%8D%B3%E8%BD%89%E8%BB%9A-%E6%8F%9A%E8%A8%80%E5%90%A6%E6%B1%BA%E5%88%B0%E5%BA%95%E7%9B%B4%E8%87%B3%E6%BB%BF%E6%84%8F%E6%B3%95%E6%A1%88",
     "timestamp": "2026-11-28T10:58:59.146Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜董明珠直播爆粗鬧員工　不滿咖啡提前備好、助理取手袋慢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203399175580946432895316.jpeg/31swQDmIVD01DUdK3EGGuJiFJqu8fQj5Otsv8DrbL_A?v=w1920",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60415978/%E6%9C%89%E7%89%87-%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E7%88%86%E7%B2%97%E9%AC%A7%E5%93%A1%E5%B7%A5-%E4%B8%8D%E6%BB%BF%E5%92%96%E5%95%A1%E6%8F%90%E5%89%8D%E5%82%99%E5%A5%BD-%E5%8A%A9%E7%90%86%E5%8F%96%E6%89%8B%E8%A2%8B%E6%85%A2",
-    "timestamp": "2026-11-28T10:45:16.652Z",
     "strategy": ".content-card__main"
   }
 ];
