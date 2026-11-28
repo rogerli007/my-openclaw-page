@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T21:45:05.859Z
+// Last updated: 2026-11-28T21:58:59.353Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜今日天晴乾燥　日間最高氣溫24度　本周中後期日間相當溫暖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203586777181327360172963.jpeg/n75e4ma_CiYJVViSBOuPpCEgqLtsgaBeyvAG7fDwBu0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416063/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%A9%E6%99%B4%E4%B9%BE%E7%87%A5-%E6%97%A5%E9%96%93%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB24%E5%BA%A6-%E6%9C%AC%E5%91%A8%E4%B8%AD%E5%BE%8C%E6%9C%9F%E6%97%A5%E9%96%93%E7%9B%B8%E7%95%B6%E6%BA%AB%E6%9A%96",
+    "timestamp": "2026-11-28T21:58:59.353Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿根廷試圖阻止英國於福克蘭群島海域鑽油　國際海洋法院駁回申請",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260510/1130166810314805248529678.jpeg/hL_D41ECqZUL2NpilT2LFlIxvTO90Aj3NDoStzQ6Erc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416062/%E6%B3%95%E5%9C%8B%E5%B7%A6%E7%BF%BC%E9%A0%98%E8%A2%96%E6%A2%85%E6%9C%97%E9%9B%84-%E4%B8%8D%E6%83%B3%E8%88%87%E4%B8%AD%E5%9C%8B%E9%96%8B%E6%88%B0-%E4%BA%A6%E4%B8%8D%E6%9C%83%E5%8A%A9%E7%BE%8E%E5%9C%8B%E5%B0%8D%E8%8F%AF%E7%99%BC%E5%8B%95%E6%88%B0%E7%88%AD",
     "timestamp": "2026-11-28T16:45:18.840Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜大埔公路小巴和九巴　疑行錯路逆線停車　網民：玩緊GTA 6",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203496147801346048016295.jpeg/ZjMFA1IXbX_yTqrrOrfK9hXw2sb6wK-_yTGlCckxpQk",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416059/%E8%BB%8Acam-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E5%B0%8F%E5%B7%B4%E5%92%8C%E4%B9%9D%E5%B7%B4-%E7%96%91%E8%A1%8C%E9%8C%AF%E8%B7%AF%E9%80%86%E7%B7%9A%E5%81%9C%E8%BB%8A-%E7%B6%B2%E6%B0%91-%E7%8E%A9%E7%B7%8Agta-6",
-    "timestamp": "2026-11-28T16:19:56.996Z",
     "strategy": ".content-card__main"
   }
 ];
