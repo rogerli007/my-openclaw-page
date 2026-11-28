@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T21:14:05.636Z
+// Last updated: 2026-11-28T21:29:59.621Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阿根廷試圖阻止英國於福克蘭群島海域鑽油　國際海洋法院駁回申請",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
+    "timestamp": "2026-11-28T21:29:59.621Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿根廷試圖阻止英國於福克蘭群島海域鑽油　國際海洋法院駁回申請",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203430371161542656754103.png/Kboy1gCDTmLCgKVFR9PyKUEjuKk0nVU6PtjyQz7Y8kM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416016/%E8%AD%9A%E7%8E%89%E7%91%9B63%E6%AD%B2%E7%94%9F%E6%97%A5%E4%BF%9D%E6%8C%81107%E7%A3%85%E9%9B%B6%E8%B5%B0%E6%A8%A3-%E5%8F%8B%E4%BA%BA%E8%B4%88%E8%BF%B7%E4%BD%A0cake-%E4%BD%A0%E9%9C%80%E8%A6%81%E4%BF%82%E9%85%92%E7%B2%BE",
     "timestamp": "2026-11-28T15:59:06.914Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "譚玉瑛63歲生日保持107磅零走樣　友人贈迷你Cake：你需要係酒精",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203430371161542656754103.png/Kboy1gCDTmLCgKVFR9PyKUEjuKk0nVU6PtjyQz7Y8kM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416016/%E8%AD%9A%E7%8E%89%E7%91%9B63%E6%AD%B2%E7%94%9F%E6%97%A5%E4%BF%9D%E6%8C%81107%E7%A3%85%E9%9B%B6%E8%B5%B0%E6%A8%A3-%E5%8F%8B%E4%BA%BA%E8%B4%88%E8%BF%B7%E4%BD%A0cake-%E4%BD%A0%E9%9C%80%E8%A6%81%E4%BF%82%E9%85%92%E7%B2%BE",
-    "timestamp": "2026-11-28T15:45:11.633Z",
     "strategy": ".content-card__main"
   }
 ];
