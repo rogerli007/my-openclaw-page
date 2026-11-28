@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T11:59:01.365Z
+// Last updated: 2026-11-28T12:23:40.528Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "緬甸總統稱不滿受壓及侮辱　正重新考慮與東盟關係",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199787485861777408720186.jpeg/NwT0_5hTY5wT8kLaZ9jXO-yO7qSbEXmyg1XxVoNV8VY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60412366/%E7%B7%AC%E7%94%B8%E7%B8%BD%E7%B5%B1%E7%A8%B1%E4%B8%8D%E6%BB%BF%E5%8F%97%E5%A3%93%E5%8F%8A%E4%BE%AE%E8%BE%B1-%E6%AD%A3%E9%87%8D%E6%96%B0%E8%80%83%E6%85%AE%E8%88%87%E6%9D%B1%E7%9B%9F%E9%97%9C%E4%BF%82",
+    "timestamp": "2026-11-28T12:23:40.528Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台灣選舉‧最新│台北市長選舉　民進黨沈伯洋致電蔣萬安承認敗選",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203340884171558912051726.png/9TqKdk45Bp2WimPp0QJFCftLIMTDJOVez-Fgks_hYJI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415895/%E6%97%A5%E6%9C%AC%E5%AE%AE%E5%9F%8E%E7%B8%A3%E5%B1%B1%E4%B8%AD%E7%99%BC%E7%8F%BE2%E5%85%B7%E9%81%BA%E9%AB%94-%E5%85%B6%E4%B8%AD1%E4%BA%BA%E7%96%91%E7%82%BA%E5%A4%B1%E8%B9%A4%E5%A5%B3%E9%AB%98%E4%B8%AD%E7%94%9F-1%E7%94%B7%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-28T05:45:36.481Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "糖尿病飲食｜全家吃炒麵確診糖尿病！醫揭1關鍵100%中招5食物預防",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260424/1124336675816738816742193.jpeg/3gxI6OD6pe5GxI9iv3iHL9NOXOk7rZGpb0JLym9CS8o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60342620/%E7%B3%96%E5%B0%BF%E7%97%85%E9%A3%B2%E9%A3%9F-%E5%85%A8%E5%AE%B6%E5%90%83%E7%82%92%E9%BA%B5%E7%A2%BA%E8%A8%BA%E7%B3%96%E5%B0%BF%E7%97%85-%E9%86%AB%E6%8F%AD1%E9%97%9C%E9%8D%B5100-%E4%B8%AD%E6%8B%9B5%E9%A3%9F%E7%89%A9%E9%A0%90%E9%98%B2",
-    "timestamp": "2026-11-28T05:20:19.751Z",
     "strategy": ".content-card__main"
   }
 ];
