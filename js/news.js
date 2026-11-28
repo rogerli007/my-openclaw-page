@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T20:45:15.466Z
+// Last updated: 2026-11-28T20:59:10.246Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "理大3處有鼠蹤包括餐廳內　老鼠橫行陪食　目擊者呻：反胃｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203565151328931840325796.jpeg/X9CxDKgEygeA9id1XjKAE7NwsjFyLTbvk9HHC5PRxws",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416078/%E7%90%86%E5%A4%A73%E8%99%95%E6%9C%89%E9%BC%A0%E8%B9%A4%E5%8C%85%E6%8B%AC%E9%A4%90%E5%BB%B3%E5%85%A7-%E8%80%81%E9%BC%A0%E6%A9%AB%E8%A1%8C%E9%99%AA%E9%A3%9F-%E7%9B%AE%E6%93%8A%E8%80%85%E5%91%BB-%E5%8F%8D%E8%83%83-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-11-28T20:59:10.246Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "理大3處有鼠蹤包括餐廳內　老鼠橫行陪食　目擊者呻：反胃｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240525/871049636834447360284190.jpeg/jWsPlkdvmL_bysiG8TPVCJyn4zpE0z4xOFOlazhTpWs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416055/%E7%B4%A2%E9%A6%AC%E9%87%8C%E6%B5%B7%E7%9B%9C%E4%B9%9F%E9%96%80%E6%B5%B7%E5%9F%9F%E5%87%BA%E6%B2%92-%E5%8A%AB%E6%8C%81%E9%98%BF%E8%81%AF%E9%85%8B%E8%B2%A8%E8%BC%AA",
     "timestamp": "2026-11-28T15:19:04.020Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "微博之夜｜張栢芝頒人氣歌手只望到李昊　說不出另一位得獎者名字",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203464881546727424759413.png/G-IbqOjzwKhikXDqIXRJo67eS0noblkBp2mOcKdpjnA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416045/%E5%BE%AE%E5%8D%9A%E4%B9%8B%E5%A4%9C-%E5%BC%B5%E6%A0%A2%E8%8A%9D%E9%A0%92%E4%BA%BA%E6%B0%A3%E6%AD%8C%E6%89%8B%E5%8F%AA%E6%9C%9B%E5%88%B0%E6%9D%8E%E6%98%8A-%E8%AA%AA%E4%B8%8D%E5%87%BA%E5%8F%A6%E4%B8%80%E4%BD%8D%E5%BE%97%E7%8D%8E%E8%80%85%E5%90%8D%E5%AD%97",
-    "timestamp": "2026-11-28T14:59:01.745Z",
     "strategy": ".content-card__main"
   }
 ];
