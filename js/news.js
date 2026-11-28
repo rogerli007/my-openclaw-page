@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T17:58:59.049Z
+// Last updated: 2026-11-28T18:21:46.779Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎小學課間被反鎖廁所淋濕衣服：不敢聲張強撐回教室",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203388965332193280613875.jpeg/JUXU3CbtNMqT18QDuGxIFAx9tS-3-AL4QjX1XkI19V4",
+    "url": "https://www.hk01.com/01TV/60415953/%E5%82%85%E7%A9%8E%E5%B0%8F%E5%AD%B8%E8%AA%B2%E9%96%93%E8%A2%AB%E5%8F%8D%E9%8E%96%E5%BB%81%E6%89%80%E6%B7%8B%E6%BF%95%E8%A1%A3%E6%9C%8D-%E4%B8%8D%E6%95%A2%E8%81%B2%E5%BC%B5%E5%BC%B7%E6%92%90%E5%9B%9E%E6%95%99%E5%AE%A4",
+    "timestamp": "2026-11-28T18:21:46.779Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門街邊環保斗起火　消防到場灌救　途人站遠處圍觀｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203432410511839232048179.jpeg/7lG_GCFLsvQjAnkJHHYHSvEXMIWKLY3kCd0G3QndBt0",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416019/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E5%B1%8B%E5%AE%87%E7%BD%B2-%E6%A3%9A%E7%B6%B2%E6%AA%A2%E6%B8%AC%E9%98%BB%E7%87%83%E9%81%94%E6%A8%99-%E4%B8%8A%E6%9C%88%E8%A6%96%E5%AF%9F%E5%B7%A5%E7%A8%8B%E7%84%A1%E6%98%8E%E9%A1%AF%E9%81%95%E8%A6%8F",
     "timestamp": "2026-11-28T11:45:03.156Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "AI女版馬份戀哈利爆紅　作者借鑑梁朝偉眼神戲創作更為粉絲改結局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203420165912924160690384.png/xRvtWAT91lxYb46LLU2uHkatVmhPnOwa32Mkdd9jJHU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416014/ai%E5%A5%B3%E7%89%88%E9%A6%AC%E4%BB%BD%E6%88%80%E5%93%88%E5%88%A9%E7%88%86%E7%B4%85-%E4%BD%9C%E8%80%85%E5%80%9F%E9%91%91%E6%A2%81%E6%9C%9D%E5%81%89%E7%9C%BC%E7%A5%9E%E6%88%B2%E5%89%B5%E4%BD%9C%E6%9B%B4%E7%82%BA%E7%B2%89%E7%B5%B2%E6%94%B9%E7%B5%90%E5%B1%80",
-    "timestamp": "2026-11-28T11:29:34.532Z",
     "strategy": ".content-card__main"
   }
 ];
