@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T12:46:53.503Z
+// Last updated: 2026-11-28T12:59:20.008Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台灣選舉｜沈伯洋宣布敗選：責任由我一人承擔　民意永遠是對的",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203440436396429312362875.png/bzzIWE5_BFoU0TGtm83Ncvbjft2Gwi_lx9IK4MfSCuA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416034/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%AE%A3%E5%B8%83%E6%95%97%E9%81%B8-%E8%B2%AC%E4%BB%BB%E7%94%B1%E6%88%91%E4%B8%80%E4%BA%BA%E6%89%BF%E6%93%94-%E6%B0%91%E6%84%8F%E6%B0%B8%E9%81%A0%E6%98%AF%E5%B0%8D%E7%9A%84",
+    "timestamp": "2026-11-28T12:59:20.008Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿富汗學校附近爆炸10學生死110傷　疑礦業公司炸藥庫出事",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203345560052961280896142.jpeg/ocFsRW76GQlDtJIaM-yuVTmcrvgtOMziHD3pKxw96Ss?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415908/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E6%95%B8%E5%AD%97%E8%BE%A6-%E4%BF%83%E5%90%84%E9%83%A8%E9%96%80%E6%AA%A2%E6%9F%A5%E6%95%8F%E6%84%9F%E8%B3%87%E6%96%99%E7%B3%BB%E7%B5%B1-%E5%BC%B7%E5%8C%96%E4%BA%8B%E6%95%85%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6",
     "timestamp": "2026-11-28T06:25:59.636Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本女格鬥家岡本璃奈暴打男友被捕　騎身上拳打腳踢遭無限期禁賽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203340556848074752293675.jpeg/XsZo8r8ihaach7PyfPYPA651Vf1U6Su1SFHnoEhR56A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415898/%E6%97%A5%E6%9C%AC%E5%A5%B3%E6%A0%BC%E9%AC%A5%E5%AE%B6%E5%B2%A1%E6%9C%AC%E7%92%83%E5%A5%88%E6%9A%B4%E6%89%93%E7%94%B7%E5%8F%8B%E8%A2%AB%E6%8D%95-%E9%A8%8E%E8%BA%AB%E4%B8%8A%E6%8B%B3%E6%89%93%E8%85%B3%E8%B8%A2%E9%81%AD%E7%84%A1%E9%99%90%E6%9C%9F%E7%A6%81%E8%B3%BD",
-    "timestamp": "2026-11-28T05:59:16.569Z",
     "strategy": ".content-card__main"
   }
 ];
