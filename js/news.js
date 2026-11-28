@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T18:59:12.206Z
+// Last updated: 2026-11-28T19:18:06.273Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎中學時父母離異：母親打兩份工養家 姊弟分擔家務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203390480046362624347196.jpeg/016yBlORvuHyvoQPj8nwSa2UocU6GtqiRRH9RkUR_UY",
+    "url": "https://www.hk01.com/01TV/60415958/%E5%82%85%E7%A9%8E%E4%B8%AD%E5%AD%B8%E6%99%82%E7%88%B6%E6%AF%8D%E9%9B%A2%E7%95%B0-%E6%AF%8D%E8%A6%AA%E6%89%93%E5%85%A9%E4%BB%BD%E5%B7%A5%E9%A4%8A%E5%AE%B6-%E5%A7%8A%E5%BC%9F%E5%88%86%E6%93%94%E5%AE%B6%E5%8B%99",
+    "timestamp": "2026-11-28T19:18:06.273Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門超市老鼠出沒　爬上切肉砧板　目擊者慨嘆：鼠不勝數｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203440436396429312362875.png/bzzIWE5_BFoU0TGtm83Ncvbjft2Gwi_lx9IK4MfSCuA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416034/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%AE%A3%E5%B8%83%E6%95%97%E9%81%B8-%E8%B2%AC%E4%BB%BB%E7%94%B1%E6%88%91%E4%B8%80%E4%BA%BA%E6%89%BF%E6%93%94-%E6%B0%91%E6%84%8F%E6%B0%B8%E9%81%A0%E6%98%AF%E5%B0%8D%E7%9A%84",
     "timestamp": "2026-11-28T12:59:20.008Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿富汗學校附近爆炸10學生死110傷　疑礦業公司炸藥庫出事",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203447847421218816139284.jpeg/yKuzotoWnGoV_uWkTn9KXI5fb1ryBC3sPVkdzD1ZHcw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416023/%E9%98%BF%E5%AF%8C%E6%B1%97%E5%AD%B8%E6%A0%A1%E9%99%84%E8%BF%91%E7%88%86%E7%82%B810%E5%AD%B8%E7%94%9F%E6%AD%BB110%E5%82%B7-%E7%96%91%E7%A4%A6%E6%A5%AD%E5%85%AC%E5%8F%B8%E7%82%B8%E8%97%A5%E5%BA%AB%E5%87%BA%E4%BA%8B",
-    "timestamp": "2026-11-28T12:46:53.503Z",
     "strategy": ".content-card__main"
   }
 ];
