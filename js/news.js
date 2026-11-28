@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T13:58:59.878Z
+// Last updated: 2026-11-28T14:19:03.673Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俞可程被傳做東張主持愛著短裙   梁敏巧：團隊出發前會收到指示",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203470539079815168926715.jpeg/CVims4YMjOjhb1Ja0_COVB-ojqNe-RT-356XId-elyE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416047/%E4%BF%9E%E5%8F%AF%E7%A8%8B%E8%A2%AB%E5%82%B3%E5%81%9A%E6%9D%B1%E5%BC%B5%E4%B8%BB%E6%8C%81%E6%84%9B%E8%91%97%E7%9F%AD%E8%A3%99-%E6%A2%81%E6%95%8F%E5%B7%A7-%E5%9C%98%E9%9A%8A%E5%87%BA%E7%99%BC%E5%89%8D%E6%9C%83%E6%94%B6%E5%88%B0%E6%8C%87%E7%A4%BA",
+    "timestamp": "2026-11-28T14:19:03.673Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台灣選舉 ｜「洋流」為何在台北敗北？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203371246075514880807354.jpeg/04I3X1Q1vVnBeb1bYI-hP-n7NmRvoWN_Ke9gdSnvYHU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415934/%E7%A7%98%E9%AD%AF%E6%A9%9F%E5%A0%B4%E6%88%AA677%E6%B4%BB%E9%AB%94%E5%8B%95%E7%89%A9-%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E9%9D%92%E5%B9%B4%E6%B6%89%E8%B5%B0%E7%A7%81%E5%A4%9A%E7%A8%AE%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-28T07:45:24.793Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金正恩或訪華　 韓國情報當局緊盯中朝互動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203349033012170752861593.jpeg/KJsaEzf90Aokr3y7GxdPGS2jSUw4tF_x4tqMuOLajLg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60415911/%E9%87%91%E6%AD%A3%E6%81%A9%E6%88%96%E8%A8%AA%E8%8F%AF-%E9%9F%93%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%B6%E5%B1%80%E7%B7%8A%E7%9B%AF%E4%B8%AD%E6%9C%9D%E4%BA%92%E5%8B%95",
-    "timestamp": "2026-11-28T07:20:12.801Z",
     "strategy": ".content-card__main"
   }
 ];
