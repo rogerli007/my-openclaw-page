@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T14:59:01.745Z
+// Last updated: 2026-11-28T15:19:04.020Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "索馬里海盜也門海域出沒　劫持阿聯酋貨輪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240525/871049636834447360284190.jpeg/jWsPlkdvmL_bysiG8TPVCJyn4zpE0z4xOFOlazhTpWs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416055/%E7%B4%A2%E9%A6%AC%E9%87%8C%E6%B5%B7%E7%9B%9C%E4%B9%9F%E9%96%80%E6%B5%B7%E5%9F%9F%E5%87%BA%E6%B2%92-%E5%8A%AB%E6%8C%81%E9%98%BF%E8%81%AF%E9%85%8B%E8%B2%A8%E8%BC%AA",
+    "timestamp": "2026-11-28T15:19:04.020Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "微博之夜｜張栢芝頒人氣歌手只望到李昊　說不出另一位得獎者名字",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203387660974952448219478.png/j8vZsZFy7IjDP2kRywmEiN30gB1kHfvuQb3f-UG93_k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415948/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E5%BB%BA%E9%80%A0%E6%A5%AD%E8%AD%B0%E6%9C%83app%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E6%B6%8950%E8%90%AC%E5%B7%A5%E4%BA%BA%E5%A7%93%E5%90%8D%E7%AD%89%E8%B3%87%E6%96%99",
     "timestamp": "2026-11-28T08:59:13.969Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓音樂劇教父南京柱涉性侵女學生　認試圖性交否認施壓　30日宣判",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203373822779068416710825.png/Sf-anQdPmowpBwGwFDTJL01wMkSwsMDloDOM16AzjNc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60415928/%E9%9F%93%E9%9F%B3%E6%A8%82%E5%8A%87%E6%95%99%E7%88%B6%E5%8D%97%E4%BA%AC%E6%9F%B1%E6%B6%89%E6%80%A7%E4%BE%B5%E5%A5%B3%E5%AD%B8%E7%94%9F-%E8%AA%8D%E8%A9%A6%E5%9C%96%E6%80%A7%E4%BA%A4%E5%90%A6%E8%AA%8D%E6%96%BD%E5%A3%93-30%E6%97%A5%E5%AE%A3%E5%88%A4",
-    "timestamp": "2026-11-28T08:32:56.498Z",
     "strategy": ".content-card__main"
   }
 ];
