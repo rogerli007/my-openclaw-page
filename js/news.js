@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T17:45:12.796Z
+// Last updated: 2026-11-28T17:58:59.049Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門街邊環保斗起火　消防到場灌救　途人站遠處圍觀｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203524199319080960549083.jpeg/fjAmhW1P_2AWcGSN5Ah9eKqHqfvyeDz8B5DdBweQ3Qc",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416069/%E5%B1%AF%E9%96%80%E8%A1%97%E9%82%8A%E7%92%B0%E4%BF%9D%E6%96%97%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E7%81%8C%E6%95%91-%E9%80%94%E4%BA%BA%E7%AB%99%E9%81%A0%E8%99%95%E5%9C%8D%E8%A7%80-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-11-28T17:58:59.049Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "赤鱲角順朗路私家車陷火海　司機自行離開車廂　消防撲熄｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203420165912924160690384.png/xRvtWAT91lxYb46LLU2uHkatVmhPnOwa32Mkdd9jJHU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416014/ai%E5%A5%B3%E7%89%88%E9%A6%AC%E4%BB%BD%E6%88%80%E5%93%88%E5%88%A9%E7%88%86%E7%B4%85-%E4%BD%9C%E8%80%85%E5%80%9F%E9%91%91%E6%A2%81%E6%9C%9D%E5%81%89%E7%9C%BC%E7%A5%9E%E6%88%B2%E5%89%B5%E4%BD%9C%E6%9B%B4%E7%82%BA%E7%B2%89%E7%B5%B2%E6%94%B9%E7%B5%90%E5%B1%80",
     "timestamp": "2026-11-28T11:29:34.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "AI女版馬份戀哈利爆紅　作者借鑑梁朝偉眼神戲創作更為粉絲改結局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203420165912924160690384.png/xRvtWAT91lxYb46LLU2uHkatVmhPnOwa32Mkdd9jJHU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416014/ai%E5%A5%B3%E7%89%88%E9%A6%AC%E4%BB%BD%E6%88%80%E5%93%88%E5%88%A9%E7%88%86%E7%B4%85-%E4%BD%9C%E8%80%85%E5%80%9F%E9%91%91%E6%A2%81%E6%9C%9D%E5%81%89%E7%9C%BC%E7%A5%9E%E6%88%B2%E5%89%B5%E4%BD%9C%E6%9B%B4%E7%82%BA%E7%B2%89%E7%B5%B2%E6%94%B9%E7%B5%90%E5%B1%80",
-    "timestamp": "2026-11-28T11:18:49.731Z",
     "strategy": ".content-card__main"
   }
 ];
