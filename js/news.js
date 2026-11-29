@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T00:39:37.465Z
+// Last updated: 2026-11-29T01:02:22.611Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港太空夢．四｜發展航天經濟——除了國家厚愛，還有什麼優勢？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261105/1194986176952406016254713.jpeg/i2_tHF0-DE0NVtqQ8IJADGobqcRotZYdwzjkaMM45Gg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%B7%B1%E5%BA%A6%E5%A0%B1%E9%81%93/60407078/%E9%A6%99%E6%B8%AF%E5%A4%AA%E7%A9%BA%E5%A4%A2-%E5%9B%9B-%E7%99%BC%E5%B1%95%E8%88%AA%E5%A4%A9%E7%B6%93%E6%BF%9F-%E9%99%A4%E4%BA%86%E5%9C%8B%E5%AE%B6%E5%8E%9A%E6%84%9B-%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E5%84%AA%E5%8B%A2",
+    "timestamp": "2026-11-29T01:02:22.611Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大嶼山白芒男子深夜遇襲　疑遭斬傷手臂　半昏迷送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
     "timestamp": "2026-11-28T19:29:44.288Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎中學時父母離異：母親打兩份工養家 姊弟分擔家務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203390480046362624347196.jpeg/016yBlORvuHyvoQPj8nwSa2UocU6GtqiRRH9RkUR_UY",
-    "url": "https://www.hk01.com/01TV/60415958/%E5%82%85%E7%A9%8E%E4%B8%AD%E5%AD%B8%E6%99%82%E7%88%B6%E6%AF%8D%E9%9B%A2%E7%95%B0-%E6%AF%8D%E8%A6%AA%E6%89%93%E5%85%A9%E4%BB%BD%E5%B7%A5%E9%A4%8A%E5%AE%B6-%E5%A7%8A%E5%BC%9F%E5%88%86%E6%93%94%E5%AE%B6%E5%8B%99",
-    "timestamp": "2026-11-28T19:18:06.273Z",
     "strategy": ".content-card__main"
   }
 ];
