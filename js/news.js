@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T22:59:10.910Z
+// Last updated: 2026-11-29T23:19:19.380Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國際刑警｜特工全球陀槍拉人？真面目曝光　全球警界「最強大腦」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203724161826951168147625.png/xz0ojUeW3betAR9ExCJCxXq-AdIpX9dP2LAJidiwCYk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416147/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6-%E7%89%B9%E5%B7%A5%E5%85%A8%E7%90%83%E9%99%80%E6%A7%8D%E6%8B%89%E4%BA%BA-%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%9B%9D%E5%85%89-%E5%85%A8%E7%90%83%E8%AD%A6%E7%95%8C-%E6%9C%80%E5%BC%B7%E5%A4%A7%E8%85%A6",
+    "timestamp": "2026-11-29T23:19:19.380Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西班牙大選｜首相桑切斯承認敗選　特朗普稱好消息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203866839986212864480973.jpeg/qUjTJ9lyVh0HgbPppoDJ3ce1SqgxbEKfuT0t37k9Ld8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416282/%E8%8B%B1%E8%B6%85-%E6%B0%B4%E6%99%B6%E5%AE%AE%E8%B2%A0%E4%BE%AF%E5%9F%8E-%E6%9B%BC%E8%81%AF%E4%BB%8A%E5%91%A8%E4%B8%8D%E7%94%A8%E5%8C%85%E5%B0%BE-%E7%99%BD%E7%A6%AE%E9%A0%93%E5%90%83%E4%BB%8A%E5%AD%A3%E4%B8%BB%E5%A0%B4%E9%A6%96%E6%95%97",
     "timestamp": "2026-11-29T17:45:24.880Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超︱水晶宮負侯城　曼聯今周不用包尾　白禮頓吃今季主場首敗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203866839986212864480973.jpeg/qUjTJ9lyVh0HgbPppoDJ3ce1SqgxbEKfuT0t37k9Ld8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416282/%E8%8B%B1%E8%B6%85-%E6%B0%B4%E6%99%B6%E5%AE%AE%E8%B2%A0%E4%BE%AF%E5%9F%8E-%E6%9B%BC%E8%81%AF%E4%BB%8A%E5%91%A8%E4%B8%8D%E7%94%A8%E5%8C%85%E5%B0%BE-%E7%99%BD%E7%A6%AE%E9%A0%93%E5%90%83%E4%BB%8A%E5%AD%A3%E4%B8%BB%E5%A0%B4%E9%A6%96%E6%95%97",
-    "timestamp": "2026-11-29T17:29:50.996Z",
     "strategy": ".content-card__main"
   }
 ];
