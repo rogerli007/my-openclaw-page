@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T21:45:17.910Z
+// Last updated: 2026-11-29T21:59:02.309Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內塔尼亞胡與艾森科特會談　傳因重大分歧而結束",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260816/1165639003353911296627301.jpeg/0A_yNaQPVof4qHT60fv-kLfZLnmm0-v7N4UEPTeFBD0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416300/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%9C%83%E8%AB%87-%E5%82%B3%E5%9B%A0%E9%87%8D%E5%A4%A7%E5%88%86%E6%AD%A7%E8%80%8C%E7%B5%90%E6%9D%9F",
+    "timestamp": "2026-11-29T21:59:02.309Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內塔尼亞胡與艾森科特會談　傳因重大分歧而結束",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202297016407822336197305.jpeg/3tYZ0Lt7vIgH9Qj4hbvyfQSWtcnWkGd0wMULqMDFC6g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60414868/gta-6%E4%B8%BB%E7%B7%9A%E7%88%86%E6%A9%9F%E6%B5%81%E7%A8%8B%E6%94%BB%E7%95%A5-%E5%85%A85%E5%A4%A7%E7%AB%A0%E7%AF%80%E6%95%85%E4%BA%8B%E5%A4%A7%E7%B6%B1%E5%8F%8A108%E5%80%8B%E4%BB%BB%E5%8B%99%E5%88%97%E8%A1%A8%E4%B8%80%E8%A6%BD",
     "timestamp": "2026-11-29T16:45:24.878Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "神舟廿三號載人飛船順利撤離空間站組合體　黎家盈等即將返回地球",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200886074855919616297430.jpeg/7AFGCQb_VcVrkDL36LmdrqeDxTE-AP4gwO_4D8Dv-A8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416280/%E7%A5%9E%E8%88%9F%E5%BB%BF%E4%B8%89%E8%99%9F%E8%BC%89%E4%BA%BA%E9%A3%9B%E8%88%B9%E9%A0%86%E5%88%A9%E6%92%A4%E9%9B%A2%E7%A9%BA%E9%96%93%E7%AB%99%E7%B5%84%E5%90%88%E9%AB%94-%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%AD%89%E5%8D%B3%E5%B0%87%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83",
-    "timestamp": "2026-11-29T16:20:19.983Z",
     "strategy": ".content-card__main"
   }
 ];
