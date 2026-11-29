@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T13:59:04.949Z
+// Last updated: 2026-11-29T14:19:43.267Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "衛報：過去十年21名駐英美軍涉兒童性犯罪獲罪　僅3人在英受審",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196858370695368704601527.jpeg/whp7N0qPUhAn-lM3Yu5-krmRboYNn9ghAhMl6gITJeo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416262/%E8%A1%9B%E5%A0%B1-%E9%81%8E%E5%8E%BB%E5%8D%81%E5%B9%B421%E5%90%8D%E9%A7%90%E8%8B%B1%E7%BE%8E%E8%BB%8D%E6%B6%89%E5%85%92%E7%AB%A5%E6%80%A7%E7%8A%AF%E7%BD%AA%E7%8D%B2%E7%BD%AA-%E5%83%853%E4%BA%BA%E5%9C%A8%E8%8B%B1%E5%8F%97%E5%AF%A9",
+    "timestamp": "2026-11-29T14:19:43.267Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鄭丹瑞71歲生日抱孫女享天倫　未受《健康旦》250萬治癌風波影響",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203725302446952448164587.jpeg/VkxezPyr2He8TUyLrXHWFJCKtqMq8owD4yjx4uMo8eI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416177/%E5%B1%AF%E9%96%8011%E6%AD%B2adhd%E7%94%B7%E7%AB%A5%E5%85%AC%E5%9C%92%E7%8D%A8%E6%B3%A3-%E6%8F%AD%E9%81%AD%E7%BD%B0%E4%BC%81%E8%B6%95%E5%87%BA%E9%96%80%E9%80%BE3%E5%B0%8F%E6%99%82-51%E6%AD%B2%E7%88%B6%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-29T07:45:38.350Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "56歲婦爛牙根磨舌　潰瘍逾2月未愈竟患舌原位癌　醫拆3大高危警號",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203295694631211008298345.png/ETvO-m1CUzCwiwSjFAAzyEE81N-F-293amkj6mppI-o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415497/56%E6%AD%B2%E5%A9%A6%E7%88%9B%E7%89%99%E6%A0%B9%E7%A3%A8%E8%88%8C-%E6%BD%B0%E7%98%8D%E9%80%BE2%E6%9C%88%E6%9C%AA%E6%84%88%E7%AB%9F%E6%82%A3%E8%88%8C%E5%8E%9F%E4%BD%8D%E7%99%8C-%E9%86%AB%E6%8B%863%E5%A4%A7%E9%AB%98%E5%8D%B1%E8%AD%A6%E8%99%9F",
-    "timestamp": "2026-11-29T07:20:51.967Z",
     "strategy": ".content-card__main"
   }
 ];
