@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T02:25:23.056Z
+// Last updated: 2026-11-29T02:38:32.407Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台灣選舉．有片｜16字女候選人｢王妃｣高票當選　開票成Rap現場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203657367510585344265473.png/TiTTHxQBz5HXgvApE2eQJZxhoeXqdFJU1aF9eNWhfXg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416104/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E6%9C%89%E7%89%87-16%E5%AD%97%E5%A5%B3%E5%80%99%E9%81%B8%E4%BA%BA-%E7%8E%8B%E5%A6%83-%E9%AB%98%E7%A5%A8%E7%95%B6%E9%81%B8-%E9%96%8B%E7%A5%A8%E6%88%90rap%E7%8F%BE%E5%A0%B4",
+    "timestamp": "2026-11-29T02:38:32.407Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "租置計劃｜黃偉綸：調研明年中完成　不論結果　現屆政府不會重推",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203565151328931840325796.jpeg/X9CxDKgEygeA9id1XjKAE7NwsjFyLTbvk9HHC5PRxws",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416078/%E7%90%86%E5%A4%A73%E8%99%95%E6%9C%89%E9%BC%A0%E8%B9%A4%E5%8C%85%E6%8B%AC%E9%A4%90%E5%BB%B3%E5%85%A7-%E8%80%81%E9%BC%A0%E6%A9%AB%E8%A1%8C%E9%99%AA%E9%A3%9F-%E7%9B%AE%E6%93%8A%E8%80%85%E5%91%BB-%E5%8F%8D%E8%83%83-%E6%9C%89%E7%89%87",
     "timestamp": "2026-11-28T20:45:15.466Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎被姐姐連累遭母親暴打：不願認錯最後被屈打成招",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203390527953702912428793.jpeg/iFRsxWnvnzCjf31jMSV0uQ2V5oeZ8zwa4zOLzOMzi8w",
-    "url": "https://www.hk01.com/01TV/60415959/%E5%82%85%E7%A9%8E%E8%A2%AB%E5%A7%90%E5%A7%90%E9%80%A3%E7%B4%AF%E9%81%AD%E6%AF%8D%E8%A6%AA%E6%9A%B4%E6%89%93-%E4%B8%8D%E9%A1%98%E8%AA%8D%E9%8C%AF%E6%9C%80%E5%BE%8C%E8%A2%AB%E5%B1%88%E6%89%93%E6%88%90%E6%8B%9B",
-    "timestamp": "2026-11-28T20:19:23.329Z",
     "strategy": ".content-card__main"
   }
 ];
