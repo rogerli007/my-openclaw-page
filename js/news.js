@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T14:45:00.531Z
+// Last updated: 2026-11-29T14:59:05.046Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁詠琪演唱會｜老公Sergio變打卡位化身粉絲握手　Gigi笑：咩事呀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203842951092899840081354.jpeg/olmbLKUOTXKM80fAtnXMPl5zdiOsE5UDT1nOQ09ZzkM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416275/%E6%A2%81%E8%A9%A0%E7%90%AA%E6%BC%94%E5%94%B1%E6%9C%83-%E8%80%81%E5%85%ACsergio%E8%AE%8A%E6%89%93%E5%8D%A1%E4%BD%8D%E5%8C%96%E8%BA%AB%E7%B2%89%E7%B5%B2%E6%8F%A1%E6%89%8B-gigi%E7%AC%91-%E5%92%A9%E4%BA%8B%E5%91%80",
+    "timestamp": "2026-11-29T14:59:05.046Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英徵召10萬後備軍人半數失聯　國防部發公開信催促更正",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203735885804343296031764.jpeg/edb-lP5NvgFMgAr6_xL1NKtTmMn9Wi8PEh-XsRIfl7E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416181/%E7%B4%90%E7%B4%84macy-s%E5%B7%A1%E9%81%8A%E8%A3%9C%E8%BE%A6-%E7%82%BA%E6%82%BC%E5%BF%B5%E4%BA%BA%E6%B0%A3%E6%98%8E%E6%98%9Ffiona-%E8%97%8D%E6%B2%B3%E9%A6%AC-%E9%87%8D%E7%94%9F-%E6%83%B9%E6%B7%9A",
     "timestamp": "2026-11-29T08:23:21.128Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門11歲ADHD男童公園獨泣　揭遭罰企趕出門逾3小時　51歲父被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203725302446952448164587.jpeg/VkxezPyr2He8TUyLrXHWFJCKtqMq8owD4yjx4uMo8eI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416177/%E5%B1%AF%E9%96%8011%E6%AD%B2adhd%E7%94%B7%E7%AB%A5%E5%85%AC%E5%9C%92%E7%8D%A8%E6%B3%A3-%E6%8F%AD%E9%81%AD%E7%BD%B0%E4%BC%81%E8%B6%95%E5%87%BA%E9%96%80%E9%80%BE3%E5%B0%8F%E6%99%82-51%E6%AD%B2%E7%88%B6%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-11-29T07:59:08.340Z",
     "strategy": ".content-card__main"
   }
 ];
