@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T14:59:05.046Z
+// Last updated: 2026-11-29T15:18:48.485Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "網約車遭孩子尿濕後座　家長沉默零道歉　司機入稟：只要一個態度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203656660451594240810495.png/nuAjtJ8egQBy--fQXeqkiFx95RFEgVcHKRLYCikS2Ao?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416022/%E7%B6%B2%E7%B4%84%E8%BB%8A%E9%81%AD%E5%AD%A9%E5%AD%90%E5%B0%BF%E6%BF%95%E5%BE%8C%E5%BA%A7-%E5%AE%B6%E9%95%B7%E6%B2%89%E9%BB%98%E9%9B%B6%E9%81%93%E6%AD%89-%E5%8F%B8%E6%A9%9F%E5%85%A5%E7%A8%9F-%E5%8F%AA%E8%A6%81%E4%B8%80%E5%80%8B%E6%85%8B%E5%BA%A6",
+    "timestamp": "2026-11-29T15:18:48.485Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁詠琪演唱會｜老公Sergio變打卡位化身粉絲握手　Gigi笑：咩事呀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203749170008035328657812.jpeg/9-BVDTpjBRvs0Wgo7R00Wei1sP0GKzerKQb8GykG_Bs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416187/%E6%B7%B1%E5%9C%B3-%E5%A4%A9%E9%B5%9D%E5%88%B0%E5%AE%B6-%E4%BF%9D%E5%A7%86%E6%89%8B%E6%8C%87%E6%BB%B2%E8%A1%80%E7%85%A7%E6%B9%8Ab-%E5%AE%B6%E9%95%B7%E8%A3%9C%E6%AA%A2%E9%A9%9A%E6%8F%AD%E6%A2%85%E6%AF%92%E7%94%B2%E8%82%9D%E9%9B%99%E9%99%BD%E6%80%A7",
     "timestamp": "2026-11-29T08:45:20.500Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紐約Macy's巡遊補辦：為悼念人氣明星Fiona　藍河馬「重生」惹淚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203735885804343296031764.jpeg/edb-lP5NvgFMgAr6_xL1NKtTmMn9Wi8PEh-XsRIfl7E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416181/%E7%B4%90%E7%B4%84macy-s%E5%B7%A1%E9%81%8A%E8%A3%9C%E8%BE%A6-%E7%82%BA%E6%82%BC%E5%BF%B5%E4%BA%BA%E6%B0%A3%E6%98%8E%E6%98%9Ffiona-%E8%97%8D%E6%B2%B3%E9%A6%AC-%E9%87%8D%E7%94%9F-%E6%83%B9%E6%B7%9A",
-    "timestamp": "2026-11-29T08:23:21.128Z",
     "strategy": ".content-card__main"
   }
 ];
