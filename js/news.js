@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T16:58:58.252Z
+// Last updated: 2026-11-29T17:12:57.822Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎入選Cookies出道 揭面試受訓過程",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203392471363489792047956.jpeg/jhKicZks0q8aF-vvIyGJldm53rIAJDDw8fydjPH8nYw",
+    "url": "https://www.hk01.com/01TV/60415964/%E5%82%85%E7%A9%8E%E5%85%A5%E9%81%B8cookies%E5%87%BA%E9%81%93-%E6%8F%AD%E9%9D%A2%E8%A9%A6%E5%8F%97%E8%A8%93%E9%81%8E%E7%A8%8B",
+    "timestamp": "2026-11-29T17:12:57.822Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "GTA 6主線爆機流程攻略｜全5大章節故事大綱及108個任務列表一覽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251228/1082042341109403648563874.jpeg/mr9KxJ0ukdgn20cYORXroLetm1JpClT95KqwQsGqsEI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416238/%E8%B5%A4%E6%9F%B1%E6%B3%95%E7%B1%8D%E6%BC%A2%E6%89%93%E7%B6%B2%E7%90%83%E6%9C%9F%E9%96%93%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
     "timestamp": "2026-11-29T11:18:48.908Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜天水圍兩婦闖輕鐵路軌打卡　無視警告牌「展翅」如玩平衡木",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203768225293144064648019.jpeg/xfWqca4pPsXRMVYywXSuNgbAlKt93-ZBUzJyy1Mycss",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416210/%E6%9C%89%E7%89%87-%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%85%A9%E5%A9%A6%E9%97%96%E8%BC%95%E9%90%B5%E8%B7%AF%E8%BB%8C%E6%89%93%E5%8D%A1-%E7%84%A1%E8%A6%96%E8%AD%A6%E5%91%8A%E7%89%8C-%E5%B1%95%E7%BF%85-%E5%A6%82%E7%8E%A9%E5%B9%B3%E8%A1%A1%E6%9C%A8",
-    "timestamp": "2026-11-29T10:45:21.774Z",
     "strategy": ".content-card__main"
   }
 ];
