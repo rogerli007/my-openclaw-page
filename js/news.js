@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T20:19:57.990Z
+// Last updated: 2026-11-29T20:45:21.593Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黎家盈回報身體狀況良好  神舟二十三號載人飛船返航途中｜直播",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203870750646210560043928.png/0DZ64AshrRX2AoOpTfw5sReUvaPtUnkfb5anf2-Wp38",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416284/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%9B%9E%E5%A0%B1%E8%BA%AB%E9%AB%94%E7%8B%80%E6%B3%81%E8%89%AF%E5%A5%BD-%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F%E8%BC%89%E4%BA%BA%E9%A3%9B%E8%88%B9%E8%BF%94%E8%88%AA%E9%80%94%E4%B8%AD-%E7%9B%B4%E6%92%AD",
+    "timestamp": "2026-11-29T20:45:21.593Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎拍戲在大巴上被指著罵：忍氣吞聲沒有反抗當晚全身出風疹",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203656660451594240810495.png/nuAjtJ8egQBy--fQXeqkiFx95RFEgVcHKRLYCikS2Ao?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416022/%E7%B6%B2%E7%B4%84%E8%BB%8A%E9%81%AD%E5%AD%A9%E5%AD%90%E5%B0%BF%E6%BF%95%E5%BE%8C%E5%BA%A7-%E5%AE%B6%E9%95%B7%E6%B2%89%E9%BB%98%E9%9B%B6%E9%81%93%E6%AD%89-%E5%8F%B8%E6%A9%9F%E5%85%A5%E7%A8%9F-%E5%8F%AA%E8%A6%81%E4%B8%80%E5%80%8B%E6%85%8B%E5%BA%A6",
     "timestamp": "2026-11-29T15:18:48.485Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁詠琪演唱會｜老公Sergio變打卡位化身粉絲握手　Gigi笑：咩事呀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203842951092899840081354.jpeg/olmbLKUOTXKM80fAtnXMPl5zdiOsE5UDT1nOQ09ZzkM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416275/%E6%A2%81%E8%A9%A0%E7%90%AA%E6%BC%94%E5%94%B1%E6%9C%83-%E8%80%81%E5%85%ACsergio%E8%AE%8A%E6%89%93%E5%8D%A1%E4%BD%8D%E5%8C%96%E8%BA%AB%E7%B2%89%E7%B5%B2%E6%8F%A1%E6%89%8B-gigi%E7%AC%91-%E5%92%A9%E4%BA%8B%E5%91%80",
-    "timestamp": "2026-11-29T14:59:05.046Z",
     "strategy": ".content-card__main"
   }
 ];
