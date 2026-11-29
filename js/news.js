@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T15:45:04.458Z
+// Last updated: 2026-11-29T16:20:19.983Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "神舟廿三號載人飛船順利撤離空間站組合體　黎家盈等即將返回地球",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200886074855919616297430.jpeg/7AFGCQb_VcVrkDL36LmdrqeDxTE-AP4gwO_4D8Dv-A8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416280/%E7%A5%9E%E8%88%9F%E5%BB%BF%E4%B8%89%E8%99%9F%E8%BC%89%E4%BA%BA%E9%A3%9B%E8%88%B9%E9%A0%86%E5%88%A9%E6%92%A4%E9%9B%A2%E7%A9%BA%E9%96%93%E7%AB%99%E7%B5%84%E5%90%88%E9%AB%94-%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%AD%89%E5%8D%B3%E5%B0%87%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83",
+    "timestamp": "2026-11-29T16:20:19.983Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鋼鐵少女團3｜妍雨節食激減10公斤起風癩　獲薛仁雅相助重拾健康",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260907/1173636068772155392928153.jpeg/19PRZ5aG6j5PoiD-Hu69Xh1sBZLgW8CnbnOY-ktzmPo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416175/%E7%9B%A7%E5%AF%B5%E8%8C%82%E6%96%99%E7%A4%BE%E5%8D%80%E8%97%A5%E7%89%A9%E5%90%8D%E5%86%8A3%E5%B9%B4%E5%BE%8C%E9%80%BE200%E8%97%A5%E7%89%A9-%E7%A0%94%E6%85%A2%E7%97%85%E5%85%B1%E6%B2%BB%E7%B4%8D%E5%89%8D%E5%88%97%E8%85%BA%E7%99%8C%E7%AF%A9%E6%9F%A5",
     "timestamp": "2026-11-29T09:59:09.011Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣選舉｜高雄美女選務員爆紅　面容極精緻神似韓團女神ANNA",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203749386396372992860124.jpeg/tLQWuxFtqPYcGu90z241X-9yXrgJl0dBWaTK5lmkyuY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416192/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E9%AB%98%E9%9B%84%E7%BE%8E%E5%A5%B3%E9%81%B8%E5%8B%99%E5%93%A1%E7%88%86%E7%B4%85-%E9%9D%A2%E5%AE%B9%E6%A5%B5%E7%B2%BE%E7%B7%BB%E7%A5%9E%E4%BC%BC%E9%9F%93%E5%9C%98%E5%A5%B3%E7%A5%9Eanna",
-    "timestamp": "2026-11-29T09:45:39.925Z",
     "strategy": ".content-card__main"
   }
 ];
