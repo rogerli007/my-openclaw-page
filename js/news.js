@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T20:59:13.516Z
+// Last updated: 2026-11-29T21:19:11.559Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西班牙大選｜右翼人民黨得票暫領先　極右翼或歷史性入閣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416294/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E5%8F%B3%E7%BF%BC%E4%BA%BA%E6%B0%91%E9%BB%A8%E5%BE%97%E7%A5%A8%E6%9A%AB%E9%A0%98%E5%85%88-%E6%A5%B5%E5%8F%B3%E7%BF%BC%E6%88%96%E6%AD%B7%E5%8F%B2%E6%80%A7%E5%85%A5%E9%96%A3",
+    "timestamp": "2026-11-29T21:19:11.559Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西班牙大選｜投票率有望創新高　極右翼或歷史性入閣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203730255072727040364952.png/dopF65U1tPFdZgeKnwnzdAVnG06owpg-CbDVOAmw1Tg",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416133/%E9%8B%BC%E9%90%B5%E5%B0%91%E5%A5%B3%E5%9C%983-%E5%A6%8D%E9%9B%A8%E7%AF%80%E9%A3%9F%E6%BF%80%E6%B8%9B10%E5%85%AC%E6%96%A4%E8%B5%B7%E9%A2%A8%E7%99%A9-%E7%8D%B2%E8%96%9B%E4%BB%81%E9%9B%85%E7%9B%B8%E5%8A%A9%E9%87%8D%E6%8B%BE%E5%81%A5%E5%BA%B7",
     "timestamp": "2026-11-29T15:45:04.458Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "銅鑼灣時代廣場11歲男童打爛連卡佛水晶　母親拒賠要求兒當街行乞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203847791072251904184726.jpeg/eWsFEBIpsLrLoV7EN0RZVWKUeTzZdk25I4jQlSOI0JU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416276/%E9%8A%85%E9%91%BC%E7%81%A3%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B411%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%89%93%E7%88%9B%E9%80%A3%E5%8D%A1%E4%BD%9B%E6%B0%B4%E6%99%B6-%E6%AF%8D%E8%A6%AA%E6%8B%92%E8%B3%A0%E8%A6%81%E6%B1%82%E5%85%92%E7%95%B6%E8%A1%97%E8%A1%8C%E4%B9%9E",
-    "timestamp": "2026-11-29T15:29:37.928Z",
     "strategy": ".content-card__main"
   }
 ];
