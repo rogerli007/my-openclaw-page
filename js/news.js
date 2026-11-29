@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T09:59:09.011Z
+// Last updated: 2026-11-29T10:19:36.553Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "吳諾弘由童星變港隊劍手獲嘉許　吳媽媽以子為榮：金色記憶球",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203770396290060288149076.png/rLLXjySKU_-J3jNQOVBM7XGp0dwm-FRkgJYS4ICWEuA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416206/%E5%90%B3%E8%AB%BE%E5%BC%98%E7%94%B1%E7%AB%A5%E6%98%9F%E8%AE%8A%E6%B8%AF%E9%9A%8A%E5%8A%8D%E6%89%8B%E7%8D%B2%E5%98%89%E8%A8%B1-%E5%90%B3%E5%AA%BD%E5%AA%BD%E4%BB%A5%E5%AD%90%E7%82%BA%E6%A6%AE-%E9%87%91%E8%89%B2%E8%A8%98%E6%86%B6%E7%90%83",
+    "timestamp": "2026-11-29T10:19:36.553Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盧寵茂料社區藥物名冊3年後逾200藥物　研慢病共治納前列腺癌篩查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203659454378151936712845.png/AMNCpUps_3eNf-INWH-NAnKrYvIiXjJnu8NM5LvDTOQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416101/%E6%9C%88%E8%96%AA2%E8%90%AC%E8%AA%98%E7%95%B6%E5%BB%BA%E7%AF%89%E5%B7%A5%E5%8D%BB%E5%85%A5%E4%BF%84%E8%BB%8D-30%E8%8F%B2%E5%BE%8B%E8%B3%93%E4%BA%BA%E7%96%91%E8%A2%AB%E9%A8%99%E8%B5%B4%E4%BF%84%E5%8F%83%E6%88%B0%E6%8B%8D%E7%89%87%E6%B1%82%E5%8A%A9",
     "timestamp": "2026-11-29T02:59:13.123Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣選舉．有片｜16字女候選人｢王妃｣高票當選　開票成Rap現場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203657367510585344265473.png/TiTTHxQBz5HXgvApE2eQJZxhoeXqdFJU1aF9eNWhfXg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416104/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E6%9C%89%E7%89%87-16%E5%AD%97%E5%A5%B3%E5%80%99%E9%81%B8%E4%BA%BA-%E7%8E%8B%E5%A6%83-%E9%AB%98%E7%A5%A8%E7%95%B6%E9%81%B8-%E9%96%8B%E7%A5%A8%E6%88%90rap%E7%8F%BE%E5%A0%B4",
-    "timestamp": "2026-11-29T02:38:32.407Z",
     "strategy": ".content-card__main"
   }
 ];
