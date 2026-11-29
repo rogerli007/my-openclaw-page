@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T21:19:11.559Z
+// Last updated: 2026-11-29T21:45:17.910Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內塔尼亞胡與艾森科特會談　傳因重大分歧而結束",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260816/1165639003353911296627301.jpeg/0A_yNaQPVof4qHT60fv-kLfZLnmm0-v7N4UEPTeFBD0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416300/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%9C%83%E8%AB%87-%E5%82%B3%E5%9B%A0%E9%87%8D%E5%A4%A7%E5%88%86%E6%AD%A7%E8%80%8C%E7%B5%90%E6%9D%9F",
+    "timestamp": "2026-11-29T21:45:17.910Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西班牙大選｜右翼人民黨得票暫領先　極右翼或歷史性入閣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200886074855919616297430.jpeg/7AFGCQb_VcVrkDL36LmdrqeDxTE-AP4gwO_4D8Dv-A8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416280/%E7%A5%9E%E8%88%9F%E5%BB%BF%E4%B8%89%E8%99%9F%E8%BC%89%E4%BA%BA%E9%A3%9B%E8%88%B9%E9%A0%86%E5%88%A9%E6%92%A4%E9%9B%A2%E7%A9%BA%E9%96%93%E7%AB%99%E7%B5%84%E5%90%88%E9%AB%94-%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%AD%89%E5%8D%B3%E5%B0%87%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83",
     "timestamp": "2026-11-29T16:20:19.983Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鋼鐵少女團3｜妍雨節食激減10公斤起風癩　獲薛仁雅相助重拾健康",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203730255072727040364952.png/dopF65U1tPFdZgeKnwnzdAVnG06owpg-CbDVOAmw1Tg",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416133/%E9%8B%BC%E9%90%B5%E5%B0%91%E5%A5%B3%E5%9C%983-%E5%A6%8D%E9%9B%A8%E7%AF%80%E9%A3%9F%E6%BF%80%E6%B8%9B10%E5%85%AC%E6%96%A4%E8%B5%B7%E9%A2%A8%E7%99%A9-%E7%8D%B2%E8%96%9B%E4%BB%81%E9%9B%85%E7%9B%B8%E5%8A%A9%E9%87%8D%E6%8B%BE%E5%81%A5%E5%BA%B7",
-    "timestamp": "2026-11-29T15:45:04.458Z",
     "strategy": ".content-card__main"
   }
 ];
