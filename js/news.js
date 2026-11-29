@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T11:18:48.908Z
+// Last updated: 2026-11-29T11:29:50.653Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張曦雯用餐廳碟餵狗　店方指屬未料行為：已棄置整套碟及安排消毒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203790256525021184061934.jpeg/YvrJaQ6yhliu-_X4r_UskvAevPkM50bnWQ9TeVkPU3k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416236/%E5%BC%B5%E6%9B%A6%E9%9B%AF%E7%94%A8%E9%A4%90%E5%BB%B3%E7%A2%9F%E9%A4%B5%E7%8B%97-%E5%BA%97%E6%96%B9%E6%8C%87%E5%B1%AC%E6%9C%AA%E6%96%99%E8%A1%8C%E7%82%BA-%E5%B7%B2%E6%A3%84%E7%BD%AE%E6%95%B4%E5%A5%97%E7%A2%9F%E5%8F%8A%E5%AE%89%E6%8E%92%E6%B6%88%E6%AF%92",
+    "timestamp": "2026-11-29T11:29:50.653Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "赤柱法籍漢打網球期間暈倒　昏迷送院搶救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203663172976775168920374.jpeg/Tb9gXaqAhQoNh78bU-X_oawpOZiUiwrKdlyklnZcpJY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416107/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E6%9C%80%E7%BE%8E%E9%87%8C%E9%95%B7-%E9%99%B3%E7%B4%AB%E6%B8%9D%E9%80%A3%E4%BB%BB-%E7%B2%89%E7%B5%B2%E7%8B%82%E5%96%8A-%E9%82%84%E7%BC%BA%E5%B1%85%E6%B0%91%E5%97%8E",
     "timestamp": "2026-11-29T03:59:13.145Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔣萬安兌現承諾染金髮亮相謝票　帥如韓星引驚呼｜台北市長選舉",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203673300039897088143829.png/gIRs_nhP0I2o2sN19Bql0CQis7xm6zaWEq7J2xKuyds?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416122/%E8%94%A3%E8%90%AC%E5%AE%89%E5%85%8C%E7%8F%BE%E6%89%BF%E8%AB%BE%E6%9F%93%E9%87%91%E9%AB%AE%E4%BA%AE%E7%9B%B8%E8%AC%9D%E7%A5%A8-%E5%B8%A5%E5%A6%82%E9%9F%93%E6%98%9F%E5%BC%95%E9%A9%9A%E5%91%BC-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89",
-    "timestamp": "2026-11-29T03:36:15.207Z",
     "strategy": ".content-card__main"
   }
 ];
