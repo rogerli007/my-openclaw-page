@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T12:59:18.495Z
+// Last updated: 2026-11-29T13:19:00.898Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜食環主管被爆每月蛇兩日　開會期間去飲茶投注驚動廉署",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203807816167460864604259.jpeg/PGPoLZd2JZGCaG3UaT4rMDjceqiMS6t-yFBHqshQR6o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416251/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E4%B8%BB%E7%AE%A1%E8%A2%AB%E7%88%86%E6%AF%8F%E6%9C%88%E8%9B%87%E5%85%A9%E6%97%A5-%E9%96%8B%E6%9C%83%E6%9C%9F%E9%96%93%E5%8E%BB%E9%A3%B2%E8%8C%B6%E6%8A%95%E6%B3%A8%E9%A9%9A%E5%8B%95%E5%BB%89%E7%BD%B2",
+    "timestamp": "2026-11-29T13:19:00.898Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "​羅湖懲教所39歲在囚女突施襲　懲教員多處受傷　雙雙送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203694153607680000985072.jpeg/I_4Q-aoKsXA87FENqjFNL5Q0u7uB01MX15fcYteX3GI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416138/%E5%A4%A7%E5%9C%8D%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%96%AE%E8%BB%8A%E6%89%8B%E7%AB%99%E5%85%A9%E8%BB%8A%E4%B8%AD%E9%96%93-%E7%B6%B2%E6%B0%91-%E8%B8%A9%E5%96%AE%E8%BB%8A%E5%97%B0%E5%80%8B%E5%81%9A%E8%A3%81%E5%88%A4",
     "timestamp": "2026-11-29T05:45:52.605Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "楊紫壓軸領獎講廣東話險爆粗　孟子義與泰星玩急口令聽到一頭霧水",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203543739780304896485309.jpeg/zP2XTMNIbe6jlpo1-FrG_6oRNsrThdAAr1aJ4a9WieE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416074/%E6%A5%8A%E7%B4%AB%E5%A3%93%E8%BB%B8%E9%A0%98%E7%8D%8E%E8%AC%9B%E5%BB%A3%E6%9D%B1%E8%A9%B1%E9%9A%AA%E7%88%86%E7%B2%97-%E5%AD%9F%E5%AD%90%E7%BE%A9%E8%88%87%E6%B3%B0%E6%98%9F%E7%8E%A9%E6%80%A5%E5%8F%A3%E4%BB%A4%E8%81%BD%E5%88%B0%E4%B8%80%E9%A0%AD%E9%9C%A7%E6%B0%B4",
-    "timestamp": "2026-11-29T05:20:22.987Z",
     "strategy": ".content-card__main"
   }
 ];
