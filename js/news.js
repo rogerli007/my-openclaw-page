@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T12:47:29.590Z
+// Last updated: 2026-11-29T12:59:18.495Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "​羅湖懲教所39歲在囚女突施襲　懲教員多處受傷　雙雙送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250429/993771644009189376170254.jpeg/gvjBOZADbHM3FbvK1Lw6rY3zhy579GDNC20PYhFtD2I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416253/%E7%BE%85%E6%B9%96%E6%87%B2%E6%95%99%E6%89%8039%E6%AD%B2%E5%9C%A8%E5%9B%9A%E5%A5%B3%E7%AA%81%E6%96%BD%E8%A5%B2-%E6%87%B2%E6%95%99%E5%93%A1%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E9%9B%99%E9%9B%99%E9%80%81%E9%99%A2",
+    "timestamp": "2026-11-29T12:59:18.495Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "富衛香港部分網上平台功能出現未經授權活動　涉及若干個人資料",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203543739780304896485309.jpeg/zP2XTMNIbe6jlpo1-FrG_6oRNsrThdAAr1aJ4a9WieE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416074/%E6%A5%8A%E7%B4%AB%E5%A3%93%E8%BB%B8%E9%A0%98%E7%8D%8E%E8%AC%9B%E5%BB%A3%E6%9D%B1%E8%A9%B1%E9%9A%AA%E7%88%86%E7%B2%97-%E5%AD%9F%E5%AD%90%E7%BE%A9%E8%88%87%E6%B3%B0%E6%98%9F%E7%8E%A9%E6%80%A5%E5%8F%A3%E4%BB%A4%E8%81%BD%E5%88%B0%E4%B8%80%E9%A0%AD%E9%9C%A7%E6%B0%B4",
     "timestamp": "2026-11-29T05:20:22.987Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "12月全國異常回暖　湘鄂贛局部料破30℃或創極值　新疆迎大暴雪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203691724761731072915874.png/gHZFj7N51KJ1rIcKHB736JvfMrL4ACO37ZOhmu2ToZo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416132/12%E6%9C%88%E5%85%A8%E5%9C%8B%E7%95%B0%E5%B8%B8%E5%9B%9E%E6%9A%96-%E6%B9%98%E9%84%82%E8%B4%9B%E5%B1%80%E9%83%A8%E6%96%99%E7%A0%B430-%E6%88%96%E5%89%B5%E6%A5%B5%E5%80%BC-%E6%96%B0%E7%96%86%E8%BF%8E%E5%A4%A7%E6%9A%B4%E9%9B%AA",
-    "timestamp": "2026-11-29T04:59:18.361Z",
     "strategy": ".content-card__main"
   }
 ];
