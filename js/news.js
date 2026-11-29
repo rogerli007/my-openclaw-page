@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T13:45:27.985Z
+// Last updated: 2026-11-29T13:59:04.949Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鄭丹瑞71歲生日抱孫女享天倫　未受《健康旦》250萬治癌風波影響",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203797745354149888982130.jpeg/8-sthByEWo-AjIsVM3DNkvM-Tkd_nnPlFnzG5RZ8xuU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416244/%E9%84%AD%E4%B8%B9%E7%91%9E71%E6%AD%B2%E7%94%9F%E6%97%A5%E6%8A%B1%E5%AD%AB%E5%A5%B3%E4%BA%AB%E5%A4%A9%E5%80%AB-%E6%9C%AA%E5%8F%97-%E5%81%A5%E5%BA%B7%E6%97%A6-250%E8%90%AC%E6%B2%BB%E7%99%8C%E9%A2%A8%E6%B3%A2%E5%BD%B1%E9%9F%BF",
+    "timestamp": "2026-11-29T13:59:04.949Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女神配對計劃2｜俞可程道歉稱單身 侯建文Zico離場：留喺度冇意思",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203295694631211008298345.png/ETvO-m1CUzCwiwSjFAAzyEE81N-F-293amkj6mppI-o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415497/56%E6%AD%B2%E5%A9%A6%E7%88%9B%E7%89%99%E6%A0%B9%E7%A3%A8%E8%88%8C-%E6%BD%B0%E7%98%8D%E9%80%BE2%E6%9C%88%E6%9C%AA%E6%84%88%E7%AB%9F%E6%82%A3%E8%88%8C%E5%8E%9F%E4%BD%8D%E7%99%8C-%E9%86%AB%E6%8B%863%E5%A4%A7%E9%AB%98%E5%8D%B1%E8%AD%A6%E8%99%9F",
     "timestamp": "2026-11-29T07:20:51.967Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「丐幫」襲大埔墟相隔200米兩乞丐　無視警員驅趕轉場再「搵食」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203719473492660224751068.jpeg/tegCndIdAdnKxgBJTYGtc0Q2b6qzPObCG0qnQj5Kp0I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416136/%E4%B8%90%E5%B9%AB-%E8%A5%B2%E5%A4%A7%E5%9F%94%E5%A2%9F%E7%9B%B8%E9%9A%94200%E7%B1%B3%E5%85%A9%E4%B9%9E%E4%B8%90-%E7%84%A1%E8%A6%96%E8%AD%A6%E5%93%A1%E9%A9%85%E8%B6%95%E8%BD%89%E5%A0%B4%E5%86%8D-%E6%90%B5%E9%A3%9F",
-    "timestamp": "2026-11-29T06:51:17.031Z",
     "strategy": ".content-card__main"
   }
 ];
