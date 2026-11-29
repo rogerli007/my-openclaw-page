@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T11:45:12.878Z
+// Last updated: 2026-11-29T11:58:59.989Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "筲箕灣滙豐提款機可疑裝置｜消息：發現額外讀卡晶片及微型攝影機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203747439312375808370492.jpeg/C0gnRP-6P71MAnhwjT1lGAuegJ7NVKTPi2z42K5s-Ng?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416241/%E7%AD%B2%E7%AE%95%E7%81%A3%E6%BB%99%E8%B1%90%E6%8F%90%E6%AC%BE%E6%A9%9F%E5%8F%AF%E7%96%91%E8%A3%9D%E7%BD%AE-%E6%B6%88%E6%81%AF-%E7%99%BC%E7%8F%BE%E9%A1%8D%E5%A4%96%E8%AE%80%E5%8D%A1%E6%99%B6%E7%89%87%E5%8F%8A%E5%BE%AE%E5%9E%8B%E6%94%9D%E5%BD%B1%E6%A9%9F",
+    "timestamp": "2026-11-29T11:58:59.989Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Harry Styles墨爾本演唱會　女歌迷二樓騎看台欄杆打卡墮地重傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250525/1003277623364685824605824.jpeg/xvrZi7NCCHQ7R5Psc9hFnJKRpvEnMmu9D2tdHg9rXR4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416134/%E6%9B%BE%E4%BF%8A%E8%8F%AF-%E5%8C%97%E9%83%BD%E5%A4%A7%E5%AD%B8%E5%9F%8E%E8%8A%B1%E5%92%81%E5%A4%9A%E5%85%AC%E5%B8%91%E4%B8%8D%E6%87%89%E5%8F%AA%E5%BB%BA%E7%BE%8E%E8%BC%AA%E7%BE%8E%E5%A5%90%E8%A8%AD%E6%96%BD-%E5%80%A1%E7%8F%BE%E4%BB%A3%E6%95%99%E5%AD%B8",
     "timestamp": "2026-11-29T04:34:06.521Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "曾俊華：北都大學城花咁多公帑不應只建美輪美奐設施　倡現代教學",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250525/1003277623364685824605824.jpeg/xvrZi7NCCHQ7R5Psc9hFnJKRpvEnMmu9D2tdHg9rXR4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416134/%E6%9B%BE%E4%BF%8A%E8%8F%AF-%E5%8C%97%E9%83%BD%E5%A4%A7%E5%AD%B8%E5%9F%8E%E8%8A%B1%E5%92%81%E5%A4%9A%E5%85%AC%E5%B8%91%E4%B8%8D%E6%87%89%E5%8F%AA%E5%BB%BA%E7%BE%8E%E8%BC%AA%E7%BE%8E%E5%A5%90%E8%A8%AD%E6%96%BD-%E5%80%A1%E7%8F%BE%E4%BB%A3%E6%95%99%E5%AD%B8",
-    "timestamp": "2026-11-29T04:22:14.913Z",
     "strategy": ".content-card__main"
   }
 ];
