@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T04:34:06.521Z
+// Last updated: 2026-11-29T04:45:17.924Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜飛鵝山自殺崖再有女子攀爬　緊貼石壁移動　崖邊轉身拍照",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203685598934601728307182.png/4dNBU4alzzFUyE6R34ZAcJHHm7298nHUZKLJU2SiyVM",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416131/%E6%9C%89%E7%89%87-%E9%A3%9B%E9%B5%9D%E5%B1%B1%E8%87%AA%E6%AE%BA%E5%B4%96%E5%86%8D%E6%9C%89%E5%A5%B3%E5%AD%90%E6%94%80%E7%88%AC-%E7%B7%8A%E8%B2%BC%E7%9F%B3%E5%A3%81%E7%A7%BB%E5%8B%95-%E5%B4%96%E9%82%8A%E8%BD%89%E8%BA%AB%E6%8B%8D%E7%85%A7",
+    "timestamp": "2026-11-29T04:45:17.924Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曾俊華：北都大學城花咁多公帑不應只建美輪美奐設施　倡現代教學",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260613/1142284540266418176094723.jpeg/irHNL2g-phsKs84mMwbopPLPYShKNiVS5Eb8KuRG_Co?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416082/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%B8%BD%E7%90%86%E8%88%87%E5%B7%B4%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%93%A1%E5%A4%A9%E5%9C%B0%E9%80%9A%E8%A9%B1-%E6%84%9F%E8%AC%9D%E4%B8%AD%E5%9C%8B%E7%B5%A6%E4%BA%88%E5%B7%B4%E6%96%B9%E7%9A%84%E8%8E%AB%E5%A4%A7%E6%A6%AE%E5%B9%B8",
     "timestamp": "2026-11-28T22:29:34.384Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜今日天晴乾燥　日間最高氣溫24度　本周中後期日間相當溫暖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203586777181327360172963.jpeg/n75e4ma_CiYJVViSBOuPpCEgqLtsgaBeyvAG7fDwBu0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416063/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%A9%E6%99%B4%E4%B9%BE%E7%87%A5-%E6%97%A5%E9%96%93%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB24%E5%BA%A6-%E6%9C%AC%E5%91%A8%E4%B8%AD%E5%BE%8C%E6%9C%9F%E6%97%A5%E9%96%93%E7%9B%B8%E7%95%B6%E6%BA%AB%E6%9A%96",
-    "timestamp": "2026-11-28T22:18:57.057Z",
     "strategy": ".content-card__main"
   }
 ];
