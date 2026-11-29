@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-28T23:59:07.583Z
+// Last updated: 2026-11-29T00:39:37.465Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大嶼山白芒男子深夜遇襲　疑遭斬傷手臂　半昏迷送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260105/1084967752290013184107623.jpeg/Bj2NvWO2BYJO3XkiNRdf_iRhzbBvktEo7Nbqi8nW6os?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416083/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E7%99%BD%E8%8A%92%E7%94%B7%E5%AD%90%E6%B7%B1%E5%A4%9C%E9%81%87%E8%A5%B2-%E7%96%91%E9%81%AD%E6%96%AC%E5%82%B7%E6%89%8B%E8%87%82-%E5%8D%8A%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2",
+    "timestamp": "2026-11-29T00:39:37.465Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬季養生盲目進補恐傷心血管！中醫教早睡晚起避寒：3大防病原則",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203390480046362624347196.jpeg/016yBlORvuHyvoQPj8nwSa2UocU6GtqiRRH9RkUR_UY",
     "url": "https://www.hk01.com/01TV/60415958/%E5%82%85%E7%A9%8E%E4%B8%AD%E5%AD%B8%E6%99%82%E7%88%B6%E6%AF%8D%E9%9B%A2%E7%95%B0-%E6%AF%8D%E8%A6%AA%E6%89%93%E5%85%A9%E4%BB%BD%E5%B7%A5%E9%A4%8A%E5%AE%B6-%E5%A7%8A%E5%BC%9F%E5%88%86%E6%93%94%E5%AE%B6%E5%8B%99",
     "timestamp": "2026-11-28T19:18:06.273Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門超市老鼠出沒　爬上切肉砧板　目擊者慨嘆：鼠不勝數｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203536140460625920360245.jpeg/fUBQ3IWsmwODXxWd3TaUZ8paIaqPBm54wz-NMMM_jTA",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416073/%E5%B1%AF%E9%96%80%E8%B6%85%E5%B8%82%E8%80%81%E9%BC%A0%E5%87%BA%E6%B2%92-%E7%88%AC%E4%B8%8A%E5%88%87%E8%82%89%E7%A0%A7%E6%9D%BF-%E7%9B%AE%E6%93%8A%E8%80%85%E6%85%A8%E5%98%86-%E9%BC%A0%E4%B8%8D%E5%8B%9D%E6%95%B8-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-11-28T18:59:12.206Z",
     "strategy": ".content-card__main"
   }
 ];
