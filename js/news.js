@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T02:38:32.407Z
+// Last updated: 2026-11-29T02:59:13.123Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "月薪2萬誘當建築工卻入俄軍　30菲律賓人疑被騙赴俄參戰拍片求助",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203659454378151936712845.png/AMNCpUps_3eNf-INWH-NAnKrYvIiXjJnu8NM5LvDTOQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416101/%E6%9C%88%E8%96%AA2%E8%90%AC%E8%AA%98%E7%95%B6%E5%BB%BA%E7%AF%89%E5%B7%A5%E5%8D%BB%E5%85%A5%E4%BF%84%E8%BB%8D-30%E8%8F%B2%E5%BE%8B%E8%B3%93%E4%BA%BA%E7%96%91%E8%A2%AB%E9%A8%99%E8%B5%B4%E4%BF%84%E5%8F%83%E6%88%B0%E6%8B%8D%E7%89%87%E6%B1%82%E5%8A%A9",
+    "timestamp": "2026-11-29T02:59:13.123Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台灣選舉．有片｜16字女候選人｢王妃｣高票當選　開票成Rap現場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203565151328931840325796.jpeg/X9CxDKgEygeA9id1XjKAE7NwsjFyLTbvk9HHC5PRxws",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416078/%E7%90%86%E5%A4%A73%E8%99%95%E6%9C%89%E9%BC%A0%E8%B9%A4%E5%8C%85%E6%8B%AC%E9%A4%90%E5%BB%B3%E5%85%A7-%E8%80%81%E9%BC%A0%E6%A9%AB%E8%A1%8C%E9%99%AA%E9%A3%9F-%E7%9B%AE%E6%93%8A%E8%80%85%E5%91%BB-%E5%8F%8D%E8%83%83-%E6%9C%89%E7%89%87",
     "timestamp": "2026-11-28T20:59:10.246Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "理大3處有鼠蹤包括餐廳內　老鼠橫行陪食　目擊者呻：反胃｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203565151328931840325796.jpeg/X9CxDKgEygeA9id1XjKAE7NwsjFyLTbvk9HHC5PRxws",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416078/%E7%90%86%E5%A4%A73%E8%99%95%E6%9C%89%E9%BC%A0%E8%B9%A4%E5%8C%85%E6%8B%AC%E9%A4%90%E5%BB%B3%E5%85%A7-%E8%80%81%E9%BC%A0%E6%A9%AB%E8%A1%8C%E9%99%AA%E9%A3%9F-%E7%9B%AE%E6%93%8A%E8%80%85%E5%91%BB-%E5%8F%8D%E8%83%83-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-11-28T20:45:15.466Z",
     "strategy": ".content-card__main"
   }
 ];
