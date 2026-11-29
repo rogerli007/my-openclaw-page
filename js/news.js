@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T08:45:20.500Z
+// Last updated: 2026-11-29T09:30:30.795Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本JLPT網站疑遭非法存取暫時關閉　12月6日考試料不受影響",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250328/982325459687575552817653.jpeg/Lf1ZpY3xDyWbn3FFgO4gX5F16CeDXkSLFFixsBRYsbA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416202/%E6%97%A5%E6%9C%ACjlpt%E7%B6%B2%E7%AB%99%E7%96%91%E9%81%AD%E9%9D%9E%E6%B3%95%E5%AD%98%E5%8F%96%E6%9A%AB%E6%99%82%E9%97%9C%E9%96%89-12%E6%9C%886%E6%97%A5%E8%80%83%E8%A9%A6%E6%96%99%E4%B8%8D%E5%8F%97%E5%BD%B1%E9%9F%BF",
+    "timestamp": "2026-11-29T09:30:30.795Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳｢天鵝到家｣保姆手指滲血照湊B　家長補檢驚揭梅毒甲肝雙陽性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203449360692547584379102.jpeg/OTcV5nNPlj9HEOCpRBvRv0G2df7FeGXjqvcxtqr3MbY",
     "url": "https://www.hk01.com/01TV/60416029/%E6%A5%B5%E9%A9%9A%E9%9A%AA-%E6%B2%B3%E5%8D%97%E4%B8%80%E5%AE%B6%E7%94%9F%E7%81%AB%E7%82%BA%E7%BE%8A%E4%BB%94%E5%8F%96%E6%9A%96-%E6%B0%B4%E6%B3%A5%E5%9C%B0%E7%AA%81%E7%88%86%E7%82%B8%E6%88%90%E5%80%8B%E4%BA%BA%E5%BD%88%E9%96%8B",
     "timestamp": "2026-11-29T01:48:30.860Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "騙了數百萬人眼淚！老人半夜闖收容所攬愛犬共眠？真相惹網民怒轟",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1202017270465826816791504.png/E9cstljxuiOgniDzdVdUcq8W9OaQo5_qr1dsq69XbKs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60411861/%E9%A8%99%E4%BA%86500%E8%90%AC%E4%BA%BA%E7%9C%BC%E6%B7%9A-%E8%80%81%E4%BA%BA%E5%8D%8A%E5%A4%9C%E9%97%96%E6%94%B6%E5%AE%B9%E6%89%80%E6%94%AC%E6%84%9B%E7%8A%AC%E5%85%B1%E7%9C%A0-%E7%9C%9F%E7%9B%B8%E7%AB%9F%E6%98%AFai%E5%89%B5%E4%BD%9C",
-    "timestamp": "2026-11-29T01:20:48.239Z",
     "strategy": ".content-card__main"
   }
 ];
