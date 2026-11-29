@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T15:29:37.928Z
+// Last updated: 2026-11-29T15:45:04.458Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鋼鐵少女團3｜妍雨節食激減10公斤起風癩　獲薛仁雅相助重拾健康",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203730255072727040364952.png/dopF65U1tPFdZgeKnwnzdAVnG06owpg-CbDVOAmw1Tg",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416133/%E9%8B%BC%E9%90%B5%E5%B0%91%E5%A5%B3%E5%9C%983-%E5%A6%8D%E9%9B%A8%E7%AF%80%E9%A3%9F%E6%BF%80%E6%B8%9B10%E5%85%AC%E6%96%A4%E8%B5%B7%E9%A2%A8%E7%99%A9-%E7%8D%B2%E8%96%9B%E4%BB%81%E9%9B%85%E7%9B%B8%E5%8A%A9%E9%87%8D%E6%8B%BE%E5%81%A5%E5%BA%B7",
+    "timestamp": "2026-11-29T15:45:04.458Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "銅鑼灣時代廣場11歲男童打爛連卡佛水晶　母親拒賠要求兒當街行乞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203749386396372992860124.jpeg/tLQWuxFtqPYcGu90z241X-9yXrgJl0dBWaTK5lmkyuY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416192/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E9%AB%98%E9%9B%84%E7%BE%8E%E5%A5%B3%E9%81%B8%E5%8B%99%E5%93%A1%E7%88%86%E7%B4%85-%E9%9D%A2%E5%AE%B9%E6%A5%B5%E7%B2%BE%E7%B7%BB%E7%A5%9E%E4%BC%BC%E9%9F%93%E5%9C%98%E5%A5%B3%E7%A5%9Eanna",
     "timestamp": "2026-11-29T09:45:39.925Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本JLPT網站疑遭非法存取暫時關閉　12月6日考試料不受影響",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250328/982325459687575552817653.jpeg/Lf1ZpY3xDyWbn3FFgO4gX5F16CeDXkSLFFixsBRYsbA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416202/%E6%97%A5%E6%9C%ACjlpt%E7%B6%B2%E7%AB%99%E7%96%91%E9%81%AD%E9%9D%9E%E6%B3%95%E5%AD%98%E5%8F%96%E6%9A%AB%E6%99%82%E9%97%9C%E9%96%89-12%E6%9C%886%E6%97%A5%E8%80%83%E8%A9%A6%E6%96%99%E4%B8%8D%E5%8F%97%E5%BD%B1%E9%9F%BF",
-    "timestamp": "2026-11-29T09:30:30.795Z",
     "strategy": ".content-card__main"
   }
 ];
