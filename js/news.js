@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T05:20:22.987Z
+// Last updated: 2026-11-29T05:45:52.605Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大圍兩私家車相撞　單車手站兩車中間　網民：踩單車嗰個做裁判？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203694153607680000985072.jpeg/I_4Q-aoKsXA87FENqjFNL5Q0u7uB01MX15fcYteX3GI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416138/%E5%A4%A7%E5%9C%8D%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%96%AE%E8%BB%8A%E6%89%8B%E7%AB%99%E5%85%A9%E8%BB%8A%E4%B8%AD%E9%96%93-%E7%B6%B2%E6%B0%91-%E8%B8%A9%E5%96%AE%E8%BB%8A%E5%97%B0%E5%80%8B%E5%81%9A%E8%A3%81%E5%88%A4",
+    "timestamp": "2026-11-29T05:45:52.605Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "楊紫壓軸領獎講廣東話險爆粗　孟子義與泰星玩急口令聽到一頭霧水",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202790726245552128976145.jpeg/7EdVuuJQN33rRvBrZr3Ks-uzohFFTNRmpfDmoKXw5qA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60414943/%E8%B2%B7%E8%AD%B7%E7%9C%BC%E9%9B%BB%E8%A6%96%E5%88%A5%E8%A2%AB%E9%98%B2%E8%97%8D%E5%85%89%E9%A8%99-%E8%A9%95%E6%B8%AC%E5%B0%88%E5%AE%B6%E6%8F%AD5%E5%A4%A7%E9%97%9C%E9%8D%B5-dc%E8%AA%BF%E5%85%89%E6%89%8D%E6%9C%80%E9%87%8D%E8%A6%81",
     "timestamp": "2026-11-28T23:18:54.114Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴基斯坦總理與巴籍航天員天地通話　感謝中國給予巴方的莫大榮幸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260613/1142284540266418176094723.jpeg/irHNL2g-phsKs84mMwbopPLPYShKNiVS5Eb8KuRG_Co?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416082/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%B8%BD%E7%90%86%E8%88%87%E5%B7%B4%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%93%A1%E5%A4%A9%E5%9C%B0%E9%80%9A%E8%A9%B1-%E6%84%9F%E8%AC%9D%E4%B8%AD%E5%9C%8B%E7%B5%A6%E4%BA%88%E5%B7%B4%E6%96%B9%E7%9A%84%E8%8E%AB%E5%A4%A7%E6%A6%AE%E5%B9%B8",
-    "timestamp": "2026-11-28T22:59:03.531Z",
     "strategy": ".content-card__main"
   }
 ];
