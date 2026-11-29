@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T07:20:51.967Z
+// Last updated: 2026-11-29T07:45:38.350Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門11歲ADHD男童公園獨泣　揭遭罰企趕出門逾3小時　51歲父被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203725302446952448164587.jpeg/VkxezPyr2He8TUyLrXHWFJCKtqMq8owD4yjx4uMo8eI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416177/%E5%B1%AF%E9%96%8011%E6%AD%B2adhd%E7%94%B7%E7%AB%A5%E5%85%AC%E5%9C%92%E7%8D%A8%E6%B3%A3-%E6%8F%AD%E9%81%AD%E7%BD%B0%E4%BC%81%E8%B6%95%E5%87%BA%E9%96%80%E9%80%BE3%E5%B0%8F%E6%99%82-51%E6%AD%B2%E7%88%B6%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-11-29T07:45:38.350Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "56歲婦爛牙根磨舌　潰瘍逾2月未愈竟患舌原位癌　醫拆3大高危警號",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201926241536446464201458.jpeg/qPctMW72JWz6m3FcpG1zkxdmW8FPxTEItiETJrYhEyY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60413356/%E5%86%AC%E5%AD%A3%E9%A4%8A%E7%94%9F%E7%9B%B2%E7%9B%AE%E9%80%B2%E8%A3%9C%E6%81%90%E5%82%B7%E5%BF%83%E8%A1%80%E7%AE%A1-%E4%B8%AD%E9%86%AB%E6%95%99%E6%97%A9%E7%9D%A1%E6%99%9A%E8%B5%B7%E9%81%BF%E5%AF%92-3%E5%A4%A7%E9%98%B2%E7%97%85%E5%8E%9F%E5%89%87",
     "timestamp": "2026-11-28T23:59:07.583Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "買護眼電視別被防藍光騙　評測專家揭5大關鍵　DC調光才最重要",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202790726245552128976145.jpeg/7EdVuuJQN33rRvBrZr3Ks-uzohFFTNRmpfDmoKXw5qA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60414943/%E8%B2%B7%E8%AD%B7%E7%9C%BC%E9%9B%BB%E8%A6%96%E5%88%A5%E8%A2%AB%E9%98%B2%E8%97%8D%E5%85%89%E9%A8%99-%E8%A9%95%E6%B8%AC%E5%B0%88%E5%AE%B6%E6%8F%AD5%E5%A4%A7%E9%97%9C%E9%8D%B5-dc%E8%AA%BF%E5%85%89%E6%89%8D%E6%9C%80%E9%87%8D%E8%A6%81",
-    "timestamp": "2026-11-28T23:45:13.913Z",
     "strategy": ".content-card__main"
   }
 ];
