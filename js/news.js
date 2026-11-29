@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T03:23:04.605Z
+// Last updated: 2026-11-29T03:36:15.207Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔣萬安兌現承諾染金髮亮相謝票　帥如韓星引驚呼｜台北市長選舉",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203673300039897088143829.png/gIRs_nhP0I2o2sN19Bql0CQis7xm6zaWEq7J2xKuyds?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416122/%E8%94%A3%E8%90%AC%E5%AE%89%E5%85%8C%E7%8F%BE%E6%89%BF%E8%AB%BE%E6%9F%93%E9%87%91%E9%AB%AE%E4%BA%AE%E7%9B%B8%E8%AC%9D%E7%A5%A8-%E5%B8%A5%E5%A6%82%E9%9F%93%E6%98%9F%E5%BC%95%E9%A9%9A%E5%91%BC-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89",
+    "timestamp": "2026-11-29T03:36:15.207Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國強盜邏輯激怒了荷蘭　政壇集體對美說「不」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
     "timestamp": "2026-11-28T21:29:59.621Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿根廷試圖阻止英國於福克蘭群島海域鑽油　國際海洋法院駁回申請",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
-    "timestamp": "2026-11-28T21:14:05.636Z",
     "strategy": ".content-card__main"
   }
 ];
