@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T07:59:08.340Z
+// Last updated: 2026-11-29T08:23:21.128Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約Macy's巡遊補辦：為悼念人氣明星Fiona　藍河馬「重生」惹淚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203735885804343296031764.jpeg/edb-lP5NvgFMgAr6_xL1NKtTmMn9Wi8PEh-XsRIfl7E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416181/%E7%B4%90%E7%B4%84macy-s%E5%B7%A1%E9%81%8A%E8%A3%9C%E8%BE%A6-%E7%82%BA%E6%82%BC%E5%BF%B5%E4%BA%BA%E6%B0%A3%E6%98%8E%E6%98%9Ffiona-%E8%97%8D%E6%B2%B3%E9%A6%AC-%E9%87%8D%E7%94%9F-%E6%83%B9%E6%B7%9A",
+    "timestamp": "2026-11-29T08:23:21.128Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門11歲ADHD男童公園獨泣　揭遭罰企趕出門逾3小時　51歲父被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261105/1194986176952406016254713.jpeg/i2_tHF0-DE0NVtqQ8IJADGobqcRotZYdwzjkaMM45Gg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%B7%B1%E5%BA%A6%E5%A0%B1%E9%81%93/60407078/%E9%A6%99%E6%B8%AF%E5%A4%AA%E7%A9%BA%E5%A4%A2-%E5%9B%9B-%E7%99%BC%E5%B1%95%E8%88%AA%E5%A4%A9%E7%B6%93%E6%BF%9F-%E9%99%A4%E4%BA%86%E5%9C%8B%E5%AE%B6%E5%8E%9A%E6%84%9B-%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E5%84%AA%E5%8B%A2",
     "timestamp": "2026-11-29T01:02:22.611Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大嶼山白芒男子深夜遇襲　疑遭斬傷手臂　半昏迷送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260105/1084967752290013184107623.jpeg/Bj2NvWO2BYJO3XkiNRdf_iRhzbBvktEo7Nbqi8nW6os?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416083/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E7%99%BD%E8%8A%92%E7%94%B7%E5%AD%90%E6%B7%B1%E5%A4%9C%E9%81%87%E8%A5%B2-%E7%96%91%E9%81%AD%E6%96%AC%E5%82%B7%E6%89%8B%E8%87%82-%E5%8D%8A%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2",
-    "timestamp": "2026-11-29T00:39:37.465Z",
     "strategy": ".content-card__main"
   }
 ];
