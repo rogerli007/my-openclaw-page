@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T15:18:48.485Z
+// Last updated: 2026-11-29T15:29:37.928Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "銅鑼灣時代廣場11歲男童打爛連卡佛水晶　母親拒賠要求兒當街行乞",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203847791072251904184726.jpeg/eWsFEBIpsLrLoV7EN0RZVWKUeTzZdk25I4jQlSOI0JU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416276/%E9%8A%85%E9%91%BC%E7%81%A3%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B411%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%89%93%E7%88%9B%E9%80%A3%E5%8D%A1%E4%BD%9B%E6%B0%B4%E6%99%B6-%E6%AF%8D%E8%A6%AA%E6%8B%92%E8%B3%A0%E8%A6%81%E6%B1%82%E5%85%92%E7%95%B6%E8%A1%97%E8%A1%8C%E4%B9%9E",
+    "timestamp": "2026-11-29T15:29:37.928Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "網約車遭孩子尿濕後座　家長沉默零道歉　司機入稟：只要一個態度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250328/982325459687575552817653.jpeg/Lf1ZpY3xDyWbn3FFgO4gX5F16CeDXkSLFFixsBRYsbA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416202/%E6%97%A5%E6%9C%ACjlpt%E7%B6%B2%E7%AB%99%E7%96%91%E9%81%AD%E9%9D%9E%E6%B3%95%E5%AD%98%E5%8F%96%E6%9A%AB%E6%99%82%E9%97%9C%E9%96%89-12%E6%9C%886%E6%97%A5%E8%80%83%E8%A9%A6%E6%96%99%E4%B8%8D%E5%8F%97%E5%BD%B1%E9%9F%BF",
     "timestamp": "2026-11-29T09:30:30.795Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳｢天鵝到家｣保姆手指滲血照湊B　家長補檢驚揭梅毒甲肝雙陽性",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203749170008035328657812.jpeg/9-BVDTpjBRvs0Wgo7R00Wei1sP0GKzerKQb8GykG_Bs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416187/%E6%B7%B1%E5%9C%B3-%E5%A4%A9%E9%B5%9D%E5%88%B0%E5%AE%B6-%E4%BF%9D%E5%A7%86%E6%89%8B%E6%8C%87%E6%BB%B2%E8%A1%80%E7%85%A7%E6%B9%8Ab-%E5%AE%B6%E9%95%B7%E8%A3%9C%E6%AA%A2%E9%A9%9A%E6%8F%AD%E6%A2%85%E6%AF%92%E7%94%B2%E8%82%9D%E9%9B%99%E9%99%BD%E6%80%A7",
-    "timestamp": "2026-11-29T08:45:20.500Z",
     "strategy": ".content-card__main"
   }
 ];
