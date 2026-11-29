@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T07:45:38.350Z
+// Last updated: 2026-11-29T07:59:08.340Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門11歲ADHD男童公園獨泣　揭遭罰企趕出門逾3小時　51歲父被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203725302446952448164587.jpeg/VkxezPyr2He8TUyLrXHWFJCKtqMq8owD4yjx4uMo8eI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416177/%E5%B1%AF%E9%96%8011%E6%AD%B2adhd%E7%94%B7%E7%AB%A5%E5%85%AC%E5%9C%92%E7%8D%A8%E6%B3%A3-%E6%8F%AD%E9%81%AD%E7%BD%B0%E4%BC%81%E8%B6%95%E5%87%BA%E9%96%80%E9%80%BE3%E5%B0%8F%E6%99%82-51%E6%AD%B2%E7%88%B6%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-11-29T07:59:08.340Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門11歲ADHD男童公園獨泣　揭遭罰企趕出門逾3小時　51歲父被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260105/1084967752290013184107623.jpeg/Bj2NvWO2BYJO3XkiNRdf_iRhzbBvktEo7Nbqi8nW6os?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416083/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E7%99%BD%E8%8A%92%E7%94%B7%E5%AD%90%E6%B7%B1%E5%A4%9C%E9%81%87%E8%A5%B2-%E7%96%91%E9%81%AD%E6%96%AC%E5%82%B7%E6%89%8B%E8%87%82-%E5%8D%8A%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2",
     "timestamp": "2026-11-29T00:39:37.465Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬季養生盲目進補恐傷心血管！中醫教早睡晚起避寒：3大防病原則",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201926241536446464201458.jpeg/qPctMW72JWz6m3FcpG1zkxdmW8FPxTEItiETJrYhEyY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60413356/%E5%86%AC%E5%AD%A3%E9%A4%8A%E7%94%9F%E7%9B%B2%E7%9B%AE%E9%80%B2%E8%A3%9C%E6%81%90%E5%82%B7%E5%BF%83%E8%A1%80%E7%AE%A1-%E4%B8%AD%E9%86%AB%E6%95%99%E6%97%A9%E7%9D%A1%E6%99%9A%E8%B5%B7%E9%81%BF%E5%AF%92-3%E5%A4%A7%E9%98%B2%E7%97%85%E5%8E%9F%E5%89%87",
-    "timestamp": "2026-11-28T23:59:07.583Z",
     "strategy": ".content-card__main"
   }
 ];
