@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T05:45:52.605Z
+// Last updated: 2026-11-29T06:51:17.031Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「丐幫」襲大埔墟相隔200米兩乞丐　無視警員驅趕轉場再「搵食」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203719473492660224751068.jpeg/tegCndIdAdnKxgBJTYGtc0Q2b6qzPObCG0qnQj5Kp0I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416136/%E4%B8%90%E5%B9%AB-%E8%A5%B2%E5%A4%A7%E5%9F%94%E5%A2%9F%E7%9B%B8%E9%9A%94200%E7%B1%B3%E5%85%A9%E4%B9%9E%E4%B8%90-%E7%84%A1%E8%A6%96%E8%AD%A6%E5%93%A1%E9%A9%85%E8%B6%95%E8%BD%89%E5%A0%B4%E5%86%8D-%E6%90%B5%E9%A3%9F",
+    "timestamp": "2026-11-29T06:51:17.031Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大圍兩私家車相撞　單車手站兩車中間　網民：踩單車嗰個做裁判？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202790726245552128976145.jpeg/7EdVuuJQN33rRvBrZr3Ks-uzohFFTNRmpfDmoKXw5qA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60414943/%E8%B2%B7%E8%AD%B7%E7%9C%BC%E9%9B%BB%E8%A6%96%E5%88%A5%E8%A2%AB%E9%98%B2%E8%97%8D%E5%85%89%E9%A8%99-%E8%A9%95%E6%B8%AC%E5%B0%88%E5%AE%B6%E6%8F%AD5%E5%A4%A7%E9%97%9C%E9%8D%B5-dc%E8%AA%BF%E5%85%89%E6%89%8D%E6%9C%80%E9%87%8D%E8%A6%81",
     "timestamp": "2026-11-28T23:29:36.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "買護眼電視別被防藍光騙　評測專家揭5大關鍵　DC調光才最重要",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202790726245552128976145.jpeg/7EdVuuJQN33rRvBrZr3Ks-uzohFFTNRmpfDmoKXw5qA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60414943/%E8%B2%B7%E8%AD%B7%E7%9C%BC%E9%9B%BB%E8%A6%96%E5%88%A5%E8%A2%AB%E9%98%B2%E8%97%8D%E5%85%89%E9%A8%99-%E8%A9%95%E6%B8%AC%E5%B0%88%E5%AE%B6%E6%8F%AD5%E5%A4%A7%E9%97%9C%E9%8D%B5-dc%E8%AA%BF%E5%85%89%E6%89%8D%E6%9C%80%E9%87%8D%E8%A6%81",
-    "timestamp": "2026-11-28T23:18:54.114Z",
     "strategy": ".content-card__main"
   }
 ];
