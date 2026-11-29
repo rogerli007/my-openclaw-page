@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T21:59:02.309Z
+// Last updated: 2026-11-29T22:19:28.041Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日大致天晴　早上市區約20度　日間最高24度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203953153909723136675439.jpeg/SDw9kPY-5OB3SJsFUN9kNHN8sao9vDbHZXbammV22po?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416288/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E5%B8%82%E5%8D%80%E7%B4%8420%E5%BA%A6-%E6%97%A5%E9%96%93%E6%9C%80%E9%AB%9824%E5%BA%A6",
+    "timestamp": "2026-11-29T22:19:28.041Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內塔尼亞胡與艾森科特會談　傳因重大分歧而結束",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202297016407822336197305.jpeg/3tYZ0Lt7vIgH9Qj4hbvyfQSWtcnWkGd0wMULqMDFC6g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60414868/gta-6%E4%B8%BB%E7%B7%9A%E7%88%86%E6%A9%9F%E6%B5%81%E7%A8%8B%E6%94%BB%E7%95%A5-%E5%85%A85%E5%A4%A7%E7%AB%A0%E7%AF%80%E6%95%85%E4%BA%8B%E5%A4%A7%E7%B6%B1%E5%8F%8A108%E5%80%8B%E4%BB%BB%E5%8B%99%E5%88%97%E8%A1%A8%E4%B8%80%E8%A6%BD",
     "timestamp": "2026-11-29T16:58:58.252Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "GTA 6主線爆機流程攻略｜全5大章節故事大綱及108個任務列表一覽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202297016407822336197305.jpeg/3tYZ0Lt7vIgH9Qj4hbvyfQSWtcnWkGd0wMULqMDFC6g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60414868/gta-6%E4%B8%BB%E7%B7%9A%E7%88%86%E6%A9%9F%E6%B5%81%E7%A8%8B%E6%94%BB%E7%95%A5-%E5%85%A85%E5%A4%A7%E7%AB%A0%E7%AF%80%E6%95%85%E4%BA%8B%E5%A4%A7%E7%B6%B1%E5%8F%8A108%E5%80%8B%E4%BB%BB%E5%8B%99%E5%88%97%E8%A1%A8%E4%B8%80%E8%A6%BD",
-    "timestamp": "2026-11-29T16:45:24.878Z",
     "strategy": ".content-card__main"
   }
 ];
