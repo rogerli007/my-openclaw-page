@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T10:19:36.553Z
+// Last updated: 2026-11-29T10:45:21.774Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜天水圍兩婦闖輕鐵路軌打卡　無視警告牌「展翅」如玩平衡木",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203768225293144064648019.jpeg/xfWqca4pPsXRMVYywXSuNgbAlKt93-ZBUzJyy1Mycss",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416210/%E6%9C%89%E7%89%87-%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%85%A9%E5%A9%A6%E9%97%96%E8%BC%95%E9%90%B5%E8%B7%AF%E8%BB%8C%E6%89%93%E5%8D%A1-%E7%84%A1%E8%A6%96%E8%AD%A6%E5%91%8A%E7%89%8C-%E5%B1%95%E7%BF%85-%E5%A6%82%E7%8E%A9%E5%B9%B3%E8%A1%A1%E6%9C%A8",
+    "timestamp": "2026-11-29T10:45:21.774Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吳諾弘由童星變港隊劍手獲嘉許　吳媽媽以子為榮：金色記憶球",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240831/906618763527327744236597.jpeg/pMsiUIlZQ06NEDYTW9kSUZEkuU7b1KgWaEaK_WhGiv0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416114/%E7%BE%8E%E5%9C%8B%E5%BC%B7%E7%9B%9C%E9%82%8F%E8%BC%AF%E6%BF%80%E6%80%92%E4%BA%86%E8%8D%B7%E8%98%AD-%E6%94%BF%E5%A3%87%E9%9B%86%E9%AB%94%E5%B0%8D%E7%BE%8E%E8%AA%AA-%E4%B8%8D",
     "timestamp": "2026-11-29T03:23:04.605Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "月薪2萬誘當建築工卻入俄軍　30菲律賓人疑被騙赴俄參戰拍片求助",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203659454378151936712845.png/AMNCpUps_3eNf-INWH-NAnKrYvIiXjJnu8NM5LvDTOQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416101/%E6%9C%88%E8%96%AA2%E8%90%AC%E8%AA%98%E7%95%B6%E5%BB%BA%E7%AF%89%E5%B7%A5%E5%8D%BB%E5%85%A5%E4%BF%84%E8%BB%8D-30%E8%8F%B2%E5%BE%8B%E8%B3%93%E4%BA%BA%E7%96%91%E8%A2%AB%E9%A8%99%E8%B5%B4%E4%BF%84%E5%8F%83%E6%88%B0%E6%8B%8D%E7%89%87%E6%B1%82%E5%8A%A9",
-    "timestamp": "2026-11-29T02:59:13.123Z",
     "strategy": ".content-card__main"
   }
 ];
