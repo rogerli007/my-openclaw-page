@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T01:02:22.611Z
+// Last updated: 2026-11-29T01:20:48.239Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "騙了數百萬人眼淚！老人半夜闖收容所攬愛犬共眠？真相惹網民怒轟",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1202017270465826816791504.png/E9cstljxuiOgniDzdVdUcq8W9OaQo5_qr1dsq69XbKs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60411861/%E9%A8%99%E4%BA%86500%E8%90%AC%E4%BA%BA%E7%9C%BC%E6%B7%9A-%E8%80%81%E4%BA%BA%E5%8D%8A%E5%A4%9C%E9%97%96%E6%94%B6%E5%AE%B9%E6%89%80%E6%94%AC%E6%84%9B%E7%8A%AC%E5%85%B1%E7%9C%A0-%E7%9C%9F%E7%9B%B8%E7%AB%9F%E6%98%AFai%E5%89%B5%E4%BD%9C",
+    "timestamp": "2026-11-29T01:20:48.239Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港太空夢．四｜發展航天經濟——除了國家厚愛，還有什麼優勢？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
     "timestamp": "2026-11-28T19:45:28.440Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內塔尼亞胡：同意按提議輪替機制　讓艾森科特先擔任聯合政府總理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
-    "timestamp": "2026-11-28T19:29:44.288Z",
     "strategy": ".content-card__main"
   }
 ];
