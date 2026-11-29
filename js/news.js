@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T08:23:21.128Z
+// Last updated: 2026-11-29T08:45:20.500Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳｢天鵝到家｣保姆手指滲血照湊B　家長補檢驚揭梅毒甲肝雙陽性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203749170008035328657812.jpeg/9-BVDTpjBRvs0Wgo7R00Wei1sP0GKzerKQb8GykG_Bs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416187/%E6%B7%B1%E5%9C%B3-%E5%A4%A9%E9%B5%9D%E5%88%B0%E5%AE%B6-%E4%BF%9D%E5%A7%86%E6%89%8B%E6%8C%87%E6%BB%B2%E8%A1%80%E7%85%A7%E6%B9%8Ab-%E5%AE%B6%E9%95%B7%E8%A3%9C%E6%AA%A2%E9%A9%9A%E6%8F%AD%E6%A2%85%E6%AF%92%E7%94%B2%E8%82%9D%E9%9B%99%E9%99%BD%E6%80%A7",
+    "timestamp": "2026-11-29T08:45:20.500Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐約Macy's巡遊補辦：為悼念人氣明星Fiona　藍河馬「重生」惹淚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1202017270465826816791504.png/E9cstljxuiOgniDzdVdUcq8W9OaQo5_qr1dsq69XbKs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60411861/%E9%A8%99%E4%BA%86500%E8%90%AC%E4%BA%BA%E7%9C%BC%E6%B7%9A-%E8%80%81%E4%BA%BA%E5%8D%8A%E5%A4%9C%E9%97%96%E6%94%B6%E5%AE%B9%E6%89%80%E6%94%AC%E6%84%9B%E7%8A%AC%E5%85%B1%E7%9C%A0-%E7%9C%9F%E7%9B%B8%E7%AB%9F%E6%98%AFai%E5%89%B5%E4%BD%9C",
     "timestamp": "2026-11-29T01:20:48.239Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港太空夢．四｜發展航天經濟——除了國家厚愛，還有什麼優勢？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261105/1194986176952406016254713.jpeg/i2_tHF0-DE0NVtqQ8IJADGobqcRotZYdwzjkaMM45Gg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%B7%B1%E5%BA%A6%E5%A0%B1%E9%81%93/60407078/%E9%A6%99%E6%B8%AF%E5%A4%AA%E7%A9%BA%E5%A4%A2-%E5%9B%9B-%E7%99%BC%E5%B1%95%E8%88%AA%E5%A4%A9%E7%B6%93%E6%BF%9F-%E9%99%A4%E4%BA%86%E5%9C%8B%E5%AE%B6%E5%8E%9A%E6%84%9B-%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E5%84%AA%E5%8B%A2",
-    "timestamp": "2026-11-29T01:02:22.611Z",
     "strategy": ".content-card__main"
   }
 ];
