@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T18:45:15.366Z
+// Last updated: 2026-11-29T18:59:07.160Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜阿仙奴2：2逼和曼城　祖利安添巴末段救駕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203898791447498752014963.jpeg/KJUeuqs897gor1ymTptHaIRJbgAgR5WvEO2BlhDtgZY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416290/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B42-2%E9%80%BC%E5%92%8C%E6%9B%BC%E5%9F%8E-%E7%A5%96%E5%88%A9%E5%AE%89%E6%B7%BB%E5%B7%B4%E6%9C%AB%E6%AE%B5%E6%95%91%E9%A7%95",
+    "timestamp": "2026-11-29T18:59:07.160Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "銅鑼灣31歲內地男疑拒食藥　生果刀襲母　涉傷人被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203807816167460864604259.jpeg/PGPoLZd2JZGCaG3UaT4rMDjceqiMS6t-yFBHqshQR6o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416251/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E4%B8%BB%E7%AE%A1%E8%A2%AB%E7%88%86%E6%AF%8F%E6%9C%88%E8%9B%87%E5%85%A9%E6%97%A5-%E9%96%8B%E6%9C%83%E6%9C%9F%E9%96%93%E5%8E%BB%E9%A3%B2%E8%8C%B6%E6%8A%95%E6%B3%A8%E9%A9%9A%E5%8B%95%E5%BB%89%E7%BD%B2",
     "timestamp": "2026-11-29T13:19:00.898Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "​羅湖懲教所39歲在囚女突施襲　懲教員多處受傷　雙雙送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250429/993771644009189376170254.jpeg/gvjBOZADbHM3FbvK1Lw6rY3zhy579GDNC20PYhFtD2I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416253/%E7%BE%85%E6%B9%96%E6%87%B2%E6%95%99%E6%89%8039%E6%AD%B2%E5%9C%A8%E5%9B%9A%E5%A5%B3%E7%AA%81%E6%96%BD%E8%A5%B2-%E6%87%B2%E6%95%99%E5%93%A1%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E9%9B%99%E9%9B%99%E9%80%81%E9%99%A2",
-    "timestamp": "2026-11-29T12:59:18.495Z",
     "strategy": ".content-card__main"
   }
 ];
