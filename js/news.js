@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T23:45:24.873Z
+// Last updated: 2026-11-29T23:59:09.494Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "柬埔寨詐騙｜旅遊業最傷！　擬變陣追質不追量　非中國客生意跑出",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203834757981409280143859.jpeg/f68J9XQowKtEkCdbvQcqqEdX54hkkN726byJi-m8iYs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60416269/%E6%9F%AC%E5%9F%94%E5%AF%A8%E8%A9%90%E9%A8%99-%E6%97%85%E9%81%8A%E6%A5%AD%E6%9C%80%E5%82%B7-%E6%93%AC%E8%AE%8A%E9%99%A3%E8%BF%BD%E8%B3%AA%E4%B8%8D%E8%BF%BD%E9%87%8F-%E9%9D%9E%E4%B8%AD%E5%9C%8B%E5%AE%A2%E7%94%9F%E6%84%8F%E8%B7%91%E5%87%BA",
+    "timestamp": "2026-11-29T23:59:09.494Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "柬埔寨詐騙｜旅遊業最傷！　擬變陣追質不追量　非中國客生意跑出",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203392610996064256501428.jpeg/QMbhjYqQtL7j9hNaP4XgFLWGi372O7J5tKQx77SkMe8",
     "url": "https://www.hk01.com/01TV/60415965/%E5%82%85%E7%A9%8E%E7%A4%BE%E6%81%90%E4%BA%BA%E4%B8%80%E5%A4%9A%E5%B0%B1%E8%AE%8A%E5%AE%89%E9%9D%9C-%E5%BF%99%E5%88%B0%E8%83%83%E7%97%85%E7%99%BC%E4%BD%9C%E5%85%A5%E9%99%A2%E5%90%8A%E9%B9%BD%E6%B0%B4",
     "timestamp": "2026-11-29T18:21:45.109Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超︱水晶宮負侯城　曼聯今周不用包尾　白禮頓吃今季主場首敗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203866839986212864480973.jpeg/qUjTJ9lyVh0HgbPppoDJ3ce1SqgxbEKfuT0t37k9Ld8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416282/%E8%8B%B1%E8%B6%85-%E6%B0%B4%E6%99%B6%E5%AE%AE%E8%B2%A0%E4%BE%AF%E5%9F%8E-%E6%9B%BC%E8%81%AF%E4%BB%8A%E5%91%A8%E4%B8%8D%E7%94%A8%E5%8C%85%E5%B0%BE-%E7%99%BD%E7%A6%AE%E9%A0%93%E5%90%83%E4%BB%8A%E5%AD%A3%E4%B8%BB%E5%A0%B4%E9%A6%96%E6%95%97",
-    "timestamp": "2026-11-29T17:59:00.871Z",
     "strategy": ".content-card__main"
   }
 ];
