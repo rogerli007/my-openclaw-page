@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T01:20:48.239Z
+// Last updated: 2026-11-29T01:48:30.860Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "極驚險！河南一家生火為羊仔取暖　水泥地突爆炸成個人彈開",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203449360692547584379102.jpeg/OTcV5nNPlj9HEOCpRBvRv0G2df7FeGXjqvcxtqr3MbY",
+    "url": "https://www.hk01.com/01TV/60416029/%E6%A5%B5%E9%A9%9A%E9%9A%AA-%E6%B2%B3%E5%8D%97%E4%B8%80%E5%AE%B6%E7%94%9F%E7%81%AB%E7%82%BA%E7%BE%8A%E4%BB%94%E5%8F%96%E6%9A%96-%E6%B0%B4%E6%B3%A5%E5%9C%B0%E7%AA%81%E7%88%86%E7%82%B8%E6%88%90%E5%80%8B%E4%BA%BA%E5%BD%88%E9%96%8B",
+    "timestamp": "2026-11-29T01:48:30.860Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "騙了數百萬人眼淚！老人半夜闖收容所攬愛犬共眠？真相惹網民怒轟",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
     "timestamp": "2026-11-28T19:59:13.665Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內塔尼亞胡：同意按提議輪替機制　讓艾森科特先擔任聯合政府總理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
-    "timestamp": "2026-11-28T19:45:28.440Z",
     "strategy": ".content-card__main"
   }
 ];
