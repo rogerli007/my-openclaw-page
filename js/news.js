@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T02:59:13.123Z
+// Last updated: 2026-11-29T03:23:04.605Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國強盜邏輯激怒了荷蘭　政壇集體對美說「不」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240831/906618763527327744236597.jpeg/pMsiUIlZQ06NEDYTW9kSUZEkuU7b1KgWaEaK_WhGiv0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416114/%E7%BE%8E%E5%9C%8B%E5%BC%B7%E7%9B%9C%E9%82%8F%E8%BC%AF%E6%BF%80%E6%80%92%E4%BA%86%E8%8D%B7%E8%98%AD-%E6%94%BF%E5%A3%87%E9%9B%86%E9%AB%94%E5%B0%8D%E7%BE%8E%E8%AA%AA-%E4%B8%8D",
+    "timestamp": "2026-11-29T03:23:04.605Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "月薪2萬誘當建築工卻入俄軍　30菲律賓人疑被騙赴俄參戰拍片求助",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
     "timestamp": "2026-11-28T21:14:05.636Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "理大3處有鼠蹤包括餐廳內　老鼠橫行陪食　目擊者呻：反胃｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203565151328931840325796.jpeg/X9CxDKgEygeA9id1XjKAE7NwsjFyLTbvk9HHC5PRxws",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416078/%E7%90%86%E5%A4%A73%E8%99%95%E6%9C%89%E9%BC%A0%E8%B9%A4%E5%8C%85%E6%8B%AC%E9%A4%90%E5%BB%B3%E5%85%A7-%E8%80%81%E9%BC%A0%E6%A9%AB%E8%A1%8C%E9%99%AA%E9%A3%9F-%E7%9B%AE%E6%93%8A%E8%80%85%E5%91%BB-%E5%8F%8D%E8%83%83-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-11-28T20:59:10.246Z",
     "strategy": ".content-card__main"
   }
 ];
