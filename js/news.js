@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T19:29:24.375Z
+// Last updated: 2026-11-29T19:45:16.093Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "SpaceX：伊朗藉星鏈攻擊美軍報道不實　馬斯克：華郵應獲小說獎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416295/spacex-%E4%BC%8A%E6%9C%97%E8%97%89%E6%98%9F%E9%8F%88%E6%94%BB%E6%93%8A%E7%BE%8E%E8%BB%8D%E5%A0%B1%E9%81%93%E4%B8%8D%E5%AF%A6-%E9%A6%AC%E6%96%AF%E5%85%8B-%E8%8F%AF%E9%83%B5%E6%87%89%E7%8D%B2%E5%B0%8F%E8%AA%AA%E7%8D%8E",
+    "timestamp": "2026-11-29T19:45:16.093Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎爆遭Cookies隊友排擠內幕：毫無預警被孤立 工作依然強撐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196858370695368704601527.jpeg/whp7N0qPUhAn-lM3Yu5-krmRboYNn9ghAhMl6gITJeo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416262/%E8%A1%9B%E5%A0%B1-%E9%81%8E%E5%8E%BB%E5%8D%81%E5%B9%B421%E5%90%8D%E9%A7%90%E8%8B%B1%E7%BE%8E%E8%BB%8D%E6%B6%89%E5%85%92%E7%AB%A5%E6%80%A7%E7%8A%AF%E7%BD%AA%E7%8D%B2%E7%BD%AA-%E5%83%853%E4%BA%BA%E5%9C%A8%E8%8B%B1%E5%8F%97%E5%AF%A9",
     "timestamp": "2026-11-29T14:19:43.267Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鄭丹瑞71歲生日抱孫女享天倫　未受《健康旦》250萬治癌風波影響",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203797745354149888982130.jpeg/8-sthByEWo-AjIsVM3DNkvM-Tkd_nnPlFnzG5RZ8xuU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416244/%E9%84%AD%E4%B8%B9%E7%91%9E71%E6%AD%B2%E7%94%9F%E6%97%A5%E6%8A%B1%E5%AD%AB%E5%A5%B3%E4%BA%AB%E5%A4%A9%E5%80%AB-%E6%9C%AA%E5%8F%97-%E5%81%A5%E5%BA%B7%E6%97%A6-250%E8%90%AC%E6%B2%BB%E7%99%8C%E9%A2%A8%E6%B3%A2%E5%BD%B1%E9%9F%BF",
-    "timestamp": "2026-11-29T13:59:04.949Z",
     "strategy": ".content-card__main"
   }
 ];
