@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T09:30:30.795Z
+// Last updated: 2026-11-29T09:45:39.925Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台灣選舉｜高雄美女選務員爆紅　面容極精緻神似韓團女神ANNA",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203749386396372992860124.jpeg/tLQWuxFtqPYcGu90z241X-9yXrgJl0dBWaTK5lmkyuY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416192/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E9%AB%98%E9%9B%84%E7%BE%8E%E5%A5%B3%E9%81%B8%E5%8B%99%E5%93%A1%E7%88%86%E7%B4%85-%E9%9D%A2%E5%AE%B9%E6%A5%B5%E7%B2%BE%E7%B7%BB%E7%A5%9E%E4%BC%BC%E9%9F%93%E5%9C%98%E5%A5%B3%E7%A5%9Eanna",
+    "timestamp": "2026-11-29T09:45:39.925Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本JLPT網站疑遭非法存取暫時關閉　12月6日考試料不受影響",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/4203180/org/0b0961a5544d729170c14344fd4b1621.jpg/KlBNxvpU-PKbjYrvqdhnxrigNE5ytxhgNOv-mzTr_ps?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416099/%E7%A7%9F%E7%BD%AE%E8%A8%88%E5%8A%83-%E9%BB%83%E5%81%89%E7%B6%B8-%E8%AA%BF%E7%A0%94%E6%98%8E%E5%B9%B4%E4%B8%AD%E5%AE%8C%E6%88%90-%E4%B8%8D%E8%AB%96%E7%B5%90%E6%9E%9C-%E7%8F%BE%E5%B1%86%E6%94%BF%E5%BA%9C%E4%B8%8D%E6%9C%83%E9%87%8D%E6%8E%A8",
     "timestamp": "2026-11-29T02:25:23.056Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "極驚險！河南一家生火為羊仔取暖　水泥地突爆炸成個人彈開",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203449360692547584379102.jpeg/OTcV5nNPlj9HEOCpRBvRv0G2df7FeGXjqvcxtqr3MbY",
-    "url": "https://www.hk01.com/01TV/60416029/%E6%A5%B5%E9%A9%9A%E9%9A%AA-%E6%B2%B3%E5%8D%97%E4%B8%80%E5%AE%B6%E7%94%9F%E7%81%AB%E7%82%BA%E7%BE%8A%E4%BB%94%E5%8F%96%E6%9A%96-%E6%B0%B4%E6%B3%A5%E5%9C%B0%E7%AA%81%E7%88%86%E7%82%B8%E6%88%90%E5%80%8B%E4%BA%BA%E5%BD%88%E9%96%8B",
-    "timestamp": "2026-11-29T01:48:30.860Z",
     "strategy": ".content-card__main"
   }
 ];
