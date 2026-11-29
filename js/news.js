@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T18:32:55.737Z
+// Last updated: 2026-11-29T18:45:15.366Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "銅鑼灣31歲內地男疑拒食藥　生果刀襲母　涉傷人被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260718/1155090392497000448950321.jpeg/n-kMiu54j2l774ldw_YK9sz7w4XQEiwaWZVRrVmVUa0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416292/%E9%8A%85%E9%91%BC%E7%81%A331%E6%AD%B2%E5%85%A7%E5%9C%B0%E7%94%B7%E7%96%91%E6%8B%92%E9%A3%9F%E8%97%A5-%E7%94%9F%E6%9E%9C%E5%88%80%E8%A5%B2%E6%AF%8D-%E6%B6%89%E5%82%B7%E4%BA%BA%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-11-29T18:45:15.366Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "銅鑼灣31歲內地男疑拒食藥　生果刀襲母　涉傷人被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250429/993771644009189376170254.jpeg/gvjBOZADbHM3FbvK1Lw6rY3zhy579GDNC20PYhFtD2I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416253/%E7%BE%85%E6%B9%96%E6%87%B2%E6%95%99%E6%89%8039%E6%AD%B2%E5%9C%A8%E5%9B%9A%E5%A5%B3%E7%AA%81%E6%96%BD%E8%A5%B2-%E6%87%B2%E6%95%99%E5%93%A1%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E9%9B%99%E9%9B%99%E9%80%81%E9%99%A2",
     "timestamp": "2026-11-29T12:59:18.495Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "富衛香港部分網上平台功能出現未經授權活動　涉及若干個人資料",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260430/1126456017417146368058976.jpeg/olT7t-ynqnzQqS-kshLOsWneqAKC8zFebeSWr23klq8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416249/%E5%AF%8C%E8%A1%9B%E9%A6%99%E6%B8%AF%E9%83%A8%E5%88%86%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%8A%9F%E8%83%BD%E5%87%BA%E7%8F%BE%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%B4%BB%E5%8B%95-%E6%B6%89%E5%8F%8A%E8%8B%A5%E5%B9%B2%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99",
-    "timestamp": "2026-11-29T12:47:29.590Z",
     "strategy": ".content-card__main"
   }
 ];
