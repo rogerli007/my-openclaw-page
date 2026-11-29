@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T01:48:30.860Z
+// Last updated: 2026-11-29T02:25:23.056Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "租置計劃｜黃偉綸：調研明年中完成　不論結果　現屆政府不會重推",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/4203180/org/0b0961a5544d729170c14344fd4b1621.jpg/KlBNxvpU-PKbjYrvqdhnxrigNE5ytxhgNOv-mzTr_ps?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416099/%E7%A7%9F%E7%BD%AE%E8%A8%88%E5%8A%83-%E9%BB%83%E5%81%89%E7%B6%B8-%E8%AA%BF%E7%A0%94%E6%98%8E%E5%B9%B4%E4%B8%AD%E5%AE%8C%E6%88%90-%E4%B8%8D%E8%AB%96%E7%B5%90%E6%9E%9C-%E7%8F%BE%E5%B1%86%E6%94%BF%E5%BA%9C%E4%B8%8D%E6%9C%83%E9%87%8D%E6%8E%A8",
+    "timestamp": "2026-11-29T02:25:23.056Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "極驚險！河南一家生火為羊仔取暖　水泥地突爆炸成個人彈開",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203390527953702912428793.jpeg/iFRsxWnvnzCjf31jMSV0uQ2V5oeZ8zwa4zOLzOMzi8w",
     "url": "https://www.hk01.com/01TV/60415959/%E5%82%85%E7%A9%8E%E8%A2%AB%E5%A7%90%E5%A7%90%E9%80%A3%E7%B4%AF%E9%81%AD%E6%AF%8D%E8%A6%AA%E6%9A%B4%E6%89%93-%E4%B8%8D%E9%A1%98%E8%AA%8D%E9%8C%AF%E6%9C%80%E5%BE%8C%E8%A2%AB%E5%B1%88%E6%89%93%E6%88%90%E6%8B%9B",
     "timestamp": "2026-11-28T20:19:23.329Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內塔尼亞胡：同意按提議輪替機制　讓艾森科特先擔任聯合政府總理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261030/1192683986518806528075649.jpeg/qEKkrSQwiofr0_wIrXwDPujy5WU--w_iTa7JjE2uyYw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416075/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1-%E5%90%8C%E6%84%8F%E6%8C%89%E6%8F%90%E8%AD%B0%E8%BC%AA%E6%9B%BF%E6%A9%9F%E5%88%B6-%E8%AE%93%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E6%93%94%E4%BB%BB%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C%E7%B8%BD%E7%90%86",
-    "timestamp": "2026-11-28T19:59:13.665Z",
     "strategy": ".content-card__main"
   }
 ];
