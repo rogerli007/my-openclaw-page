@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T11:29:50.653Z
+// Last updated: 2026-11-29T11:45:12.878Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Harry Styles墨爾本演唱會　女歌迷二樓騎看台欄杆打卡墮地重傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220407/588720155169918976502987.jpeg/2yoC-iY-uaQVnomOb7iz-tGlygMg-uBgpT3VQaU91UE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416239/harry-styles%E5%A2%A8%E7%88%BE%E6%9C%AC%E6%BC%94%E5%94%B1%E6%9C%83-%E5%A5%B3%E6%AD%8C%E8%BF%B7%E4%BA%8C%E6%A8%93%E9%A8%8E%E7%9C%8B%E5%8F%B0%E6%AC%84%E6%9D%86%E6%89%93%E5%8D%A1%E5%A2%AE%E5%9C%B0%E9%87%8D%E5%82%B7",
+    "timestamp": "2026-11-29T11:45:12.878Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "張曦雯用餐廳碟餵狗　店方指屬未料行為：已棄置整套碟及安排消毒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250525/1003277623364685824605824.jpeg/xvrZi7NCCHQ7R5Psc9hFnJKRpvEnMmu9D2tdHg9rXR4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416134/%E6%9B%BE%E4%BF%8A%E8%8F%AF-%E5%8C%97%E9%83%BD%E5%A4%A7%E5%AD%B8%E5%9F%8E%E8%8A%B1%E5%92%81%E5%A4%9A%E5%85%AC%E5%B8%91%E4%B8%8D%E6%87%89%E5%8F%AA%E5%BB%BA%E7%BE%8E%E8%BC%AA%E7%BE%8E%E5%A5%90%E8%A8%AD%E6%96%BD-%E5%80%A1%E7%8F%BE%E4%BB%A3%E6%95%99%E5%AD%B8",
     "timestamp": "2026-11-29T04:22:14.913Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣九合一選舉｜「最美里長」陳紫渝連任　粉絲狂喊：還缺居民嗎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203663172976775168920374.jpeg/Tb9gXaqAhQoNh78bU-X_oawpOZiUiwrKdlyklnZcpJY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416107/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E6%9C%80%E7%BE%8E%E9%87%8C%E9%95%B7-%E9%99%B3%E7%B4%AB%E6%B8%9D%E9%80%A3%E4%BB%BB-%E7%B2%89%E7%B5%B2%E7%8B%82%E5%96%8A-%E9%82%84%E7%BC%BA%E5%B1%85%E6%B0%91%E5%97%8E",
-    "timestamp": "2026-11-29T03:59:13.145Z",
     "strategy": ".content-card__main"
   }
 ];
