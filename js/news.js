@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T22:19:28.041Z
+// Last updated: 2026-11-29T22:45:20.351Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西班牙大選｜首相桑切斯承認敗選　特朗普稱好消息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416302/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AA%8D%E6%95%97%E9%81%B8-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%A5%BD%E6%B6%88%E6%81%AF",
+    "timestamp": "2026-11-29T22:45:20.351Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日大致天晴　早上市區約20度　日間最高24度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203392471363489792047956.jpeg/jhKicZks0q8aF-vvIyGJldm53rIAJDDw8fydjPH8nYw",
     "url": "https://www.hk01.com/01TV/60415964/%E5%82%85%E7%A9%8E%E5%85%A5%E9%81%B8cookies%E5%87%BA%E9%81%93-%E6%8F%AD%E9%9D%A2%E8%A9%A6%E5%8F%97%E8%A8%93%E9%81%8E%E7%A8%8B",
     "timestamp": "2026-11-29T17:12:57.822Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "GTA 6主線爆機流程攻略｜全5大章節故事大綱及108個任務列表一覽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202297016407822336197305.jpeg/3tYZ0Lt7vIgH9Qj4hbvyfQSWtcnWkGd0wMULqMDFC6g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60414868/gta-6%E4%B8%BB%E7%B7%9A%E7%88%86%E6%A9%9F%E6%B5%81%E7%A8%8B%E6%94%BB%E7%95%A5-%E5%85%A85%E5%A4%A7%E7%AB%A0%E7%AF%80%E6%95%85%E4%BA%8B%E5%A4%A7%E7%B6%B1%E5%8F%8A108%E5%80%8B%E4%BB%BB%E5%8B%99%E5%88%97%E8%A1%A8%E4%B8%80%E8%A6%BD",
-    "timestamp": "2026-11-29T16:58:58.252Z",
     "strategy": ".content-card__main"
   }
 ];
