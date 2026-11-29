@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T10:45:21.774Z
+// Last updated: 2026-11-29T11:18:48.908Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "赤柱法籍漢打網球期間暈倒　昏迷送院搶救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251228/1082042341109403648563874.jpeg/mr9KxJ0ukdgn20cYORXroLetm1JpClT95KqwQsGqsEI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416238/%E8%B5%A4%E6%9F%B1%E6%B3%95%E7%B1%8D%E6%BC%A2%E6%89%93%E7%B6%B2%E7%90%83%E6%9C%9F%E9%96%93%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
+    "timestamp": "2026-11-29T11:18:48.908Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜天水圍兩婦闖輕鐵路軌打卡　無視警告牌「展翅」如玩平衡木",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203673300039897088143829.png/gIRs_nhP0I2o2sN19Bql0CQis7xm6zaWEq7J2xKuyds?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416122/%E8%94%A3%E8%90%AC%E5%AE%89%E5%85%8C%E7%8F%BE%E6%89%BF%E8%AB%BE%E6%9F%93%E9%87%91%E9%AB%AE%E4%BA%AE%E7%9B%B8%E8%AC%9D%E7%A5%A8-%E5%B8%A5%E5%A6%82%E9%9F%93%E6%98%9F%E5%BC%95%E9%A9%9A%E5%91%BC-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89",
     "timestamp": "2026-11-29T03:36:15.207Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國強盜邏輯激怒了荷蘭　政壇集體對美說「不」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240831/906618763527327744236597.jpeg/pMsiUIlZQ06NEDYTW9kSUZEkuU7b1KgWaEaK_WhGiv0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416114/%E7%BE%8E%E5%9C%8B%E5%BC%B7%E7%9B%9C%E9%82%8F%E8%BC%AF%E6%BF%80%E6%80%92%E4%BA%86%E8%8D%B7%E8%98%AD-%E6%94%BF%E5%A3%87%E9%9B%86%E9%AB%94%E5%B0%8D%E7%BE%8E%E8%AA%AA-%E4%B8%8D",
-    "timestamp": "2026-11-29T03:23:04.605Z",
     "strategy": ".content-card__main"
   }
 ];
