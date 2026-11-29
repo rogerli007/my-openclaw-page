@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T17:29:50.996Z
+// Last updated: 2026-11-29T17:45:24.880Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超︱水晶宮負侯城　曼聯今周不用包尾　白禮頓吃今季主場首敗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203866839986212864480973.jpeg/qUjTJ9lyVh0HgbPppoDJ3ce1SqgxbEKfuT0t37k9Ld8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416282/%E8%8B%B1%E8%B6%85-%E6%B0%B4%E6%99%B6%E5%AE%AE%E8%B2%A0%E4%BE%AF%E5%9F%8E-%E6%9B%BC%E8%81%AF%E4%BB%8A%E5%91%A8%E4%B8%8D%E7%94%A8%E5%8C%85%E5%B0%BE-%E7%99%BD%E7%A6%AE%E9%A0%93%E5%90%83%E4%BB%8A%E5%AD%A3%E4%B8%BB%E5%A0%B4%E9%A6%96%E6%95%97",
+    "timestamp": "2026-11-29T17:45:24.880Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超︱水晶宮負侯城　曼聯今周不用包尾　白禮頓吃今季主場首敗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220407/588720155169918976502987.jpeg/2yoC-iY-uaQVnomOb7iz-tGlygMg-uBgpT3VQaU91UE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416239/harry-styles%E5%A2%A8%E7%88%BE%E6%9C%AC%E6%BC%94%E5%94%B1%E6%9C%83-%E5%A5%B3%E6%AD%8C%E8%BF%B7%E4%BA%8C%E6%A8%93%E9%A8%8E%E7%9C%8B%E5%8F%B0%E6%AC%84%E6%9D%86%E6%89%93%E5%8D%A1%E5%A2%AE%E5%9C%B0%E9%87%8D%E5%82%B7",
     "timestamp": "2026-11-29T11:45:12.878Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張曦雯用餐廳碟餵狗　店方指屬未料行為：已棄置整套碟及安排消毒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203790256525021184061934.jpeg/YvrJaQ6yhliu-_X4r_UskvAevPkM50bnWQ9TeVkPU3k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416236/%E5%BC%B5%E6%9B%A6%E9%9B%AF%E7%94%A8%E9%A4%90%E5%BB%B3%E7%A2%9F%E9%A4%B5%E7%8B%97-%E5%BA%97%E6%96%B9%E6%8C%87%E5%B1%AC%E6%9C%AA%E6%96%99%E8%A1%8C%E7%82%BA-%E5%B7%B2%E6%A3%84%E7%BD%AE%E6%95%B4%E5%A5%97%E7%A2%9F%E5%8F%8A%E5%AE%89%E6%8E%92%E6%B6%88%E6%AF%92",
-    "timestamp": "2026-11-29T11:29:50.653Z",
     "strategy": ".content-card__main"
   }
 ];
