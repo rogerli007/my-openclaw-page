@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T03:36:15.207Z
+// Last updated: 2026-11-29T03:59:13.145Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台灣九合一選舉｜「最美里長」陳紫渝連任　粉絲狂喊：還缺居民嗎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203663172976775168920374.jpeg/Tb9gXaqAhQoNh78bU-X_oawpOZiUiwrKdlyklnZcpJY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416107/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E6%9C%80%E7%BE%8E%E9%87%8C%E9%95%B7-%E9%99%B3%E7%B4%AB%E6%B8%9D%E9%80%A3%E4%BB%BB-%E7%B2%89%E7%B5%B2%E7%8B%82%E5%96%8A-%E9%82%84%E7%BC%BA%E5%B1%85%E6%B0%91%E5%97%8E",
+    "timestamp": "2026-11-29T03:59:13.145Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔣萬安兌現承諾染金髮亮相謝票　帥如韓星引驚呼｜台北市長選舉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
     "timestamp": "2026-11-28T21:45:05.859Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿根廷試圖阻止英國於福克蘭群島海域鑽油　國際海洋法院駁回申請",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
-    "timestamp": "2026-11-28T21:29:59.621Z",
     "strategy": ".content-card__main"
   }
 ];
