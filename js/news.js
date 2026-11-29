@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T19:17:57.452Z
+// Last updated: 2026-11-29T19:29:24.375Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎爆遭Cookies隊友排擠內幕：毫無預警被孤立 工作依然強撐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394731346759680174203.jpeg/eDa6rBFMkvQXwrRzMODxqYU667CmCbyrzO-ZJMzvmSQ",
+    "url": "https://www.hk01.com/01TV/60415969/%E5%82%85%E7%A9%8E%E7%88%86%E9%81%ADcookies%E9%9A%8A%E5%8F%8B%E6%8E%92%E6%93%A0%E5%85%A7%E5%B9%95-%E6%AF%AB%E7%84%A1%E9%A0%90%E8%AD%A6%E8%A2%AB%E5%AD%A4%E7%AB%8B-%E5%B7%A5%E4%BD%9C%E4%BE%9D%E7%84%B6%E5%BC%B7%E6%92%90",
+    "timestamp": "2026-11-29T19:29:24.375Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎爆遭Cookies隊友排擠內幕：毫無預警被孤立 工作依然強撐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203797745354149888982130.jpeg/8-sthByEWo-AjIsVM3DNkvM-Tkd_nnPlFnzG5RZ8xuU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416244/%E9%84%AD%E4%B8%B9%E7%91%9E71%E6%AD%B2%E7%94%9F%E6%97%A5%E6%8A%B1%E5%AD%AB%E5%A5%B3%E4%BA%AB%E5%A4%A9%E5%80%AB-%E6%9C%AA%E5%8F%97-%E5%81%A5%E5%BA%B7%E6%97%A6-250%E8%90%AC%E6%B2%BB%E7%99%8C%E9%A2%A8%E6%B3%A2%E5%BD%B1%E9%9F%BF",
     "timestamp": "2026-11-29T13:59:04.949Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神配對計劃2｜俞可程道歉稱單身 侯建文Zico離場：留喺度冇意思",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203822808342204416560492.jpeg/nbMajRjZG55edSEFwuuD6b-7acy-AA9NHEIf7xxCH-8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416264/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E4%BF%9E%E5%8F%AF%E7%A8%8B%E9%81%93%E6%AD%89%E7%A8%B1%E5%96%AE%E8%BA%AB-%E4%BE%AF%E5%BB%BA%E6%96%87zico%E9%9B%A2%E5%A0%B4-%E7%95%99%E5%96%BA%E5%BA%A6%E5%86%87%E6%84%8F%E6%80%9D",
-    "timestamp": "2026-11-29T13:45:27.985Z",
     "strategy": ".content-card__main"
   }
 ];
