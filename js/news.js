@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T03:59:13.145Z
+// Last updated: 2026-11-29T04:22:14.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曾俊華：北都大學城花咁多公帑不應只建美輪美奐設施　倡現代教學",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250525/1003277623364685824605824.jpeg/xvrZi7NCCHQ7R5Psc9hFnJKRpvEnMmu9D2tdHg9rXR4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416134/%E6%9B%BE%E4%BF%8A%E8%8F%AF-%E5%8C%97%E9%83%BD%E5%A4%A7%E5%AD%B8%E5%9F%8E%E8%8A%B1%E5%92%81%E5%A4%9A%E5%85%AC%E5%B8%91%E4%B8%8D%E6%87%89%E5%8F%AA%E5%BB%BA%E7%BE%8E%E8%BC%AA%E7%BE%8E%E5%A5%90%E8%A8%AD%E6%96%BD-%E5%80%A1%E7%8F%BE%E4%BB%A3%E6%95%99%E5%AD%B8",
+    "timestamp": "2026-11-29T04:22:14.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台灣九合一選舉｜「最美里長」陳紫渝連任　粉絲狂喊：還缺居民嗎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203586777181327360172963.jpeg/n75e4ma_CiYJVViSBOuPpCEgqLtsgaBeyvAG7fDwBu0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416063/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%A9%E6%99%B4%E4%B9%BE%E7%87%A5-%E6%97%A5%E9%96%93%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB24%E5%BA%A6-%E6%9C%AC%E5%91%A8%E4%B8%AD%E5%BE%8C%E6%9C%9F%E6%97%A5%E9%96%93%E7%9B%B8%E7%95%B6%E6%BA%AB%E6%9A%96",
     "timestamp": "2026-11-28T21:58:59.353Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿根廷試圖阻止英國於福克蘭群島海域鑽油　國際海洋法院駁回申請",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240104/819636129413206016862091.jpeg/5EyjZkc8RV2kjrrTTl52YCBTjND1OHdYUvfUPVL31D0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416079/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%A9%A6%E5%9C%96%E9%98%BB%E6%AD%A2%E8%8B%B1%E5%9C%8B%E6%96%BC%E7%A6%8F%E5%85%8B%E8%98%AD%E7%BE%A4%E5%B3%B6%E6%B5%B7%E5%9F%9F%E9%91%BD%E6%B2%B9-%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E%E7%94%B3%E8%AB%8B",
-    "timestamp": "2026-11-28T21:45:05.859Z",
     "strategy": ".content-card__main"
   }
 ];
