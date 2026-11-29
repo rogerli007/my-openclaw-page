@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T17:59:00.871Z
+// Last updated: 2026-11-29T18:21:45.109Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎社恐人一多就變安靜：忙到胃病發作入院吊鹽水",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203392610996064256501428.jpeg/QMbhjYqQtL7j9hNaP4XgFLWGi372O7J5tKQx77SkMe8",
+    "url": "https://www.hk01.com/01TV/60415965/%E5%82%85%E7%A9%8E%E7%A4%BE%E6%81%90%E4%BA%BA%E4%B8%80%E5%A4%9A%E5%B0%B1%E8%AE%8A%E5%AE%89%E9%9D%9C-%E5%BF%99%E5%88%B0%E8%83%83%E7%97%85%E7%99%BC%E4%BD%9C%E5%85%A5%E9%99%A2%E5%90%8A%E9%B9%BD%E6%B0%B4",
+    "timestamp": "2026-11-29T18:21:45.109Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超︱水晶宮負侯城　曼聯今周不用包尾　白禮頓吃今季主場首敗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203805054188916736095317.png/niC4vWBNOsgtOUBhHqroaAy6nu1egYjZIzy4ZCM8uGQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416246/%E6%AE%B2-35a%E5%83%85%E9%9A%94%E5%85%A9%E5%B9%B4%E5%AF%A6%E7%8F%BE-%E7%9C%9F%E6%A9%9F%E5%85%A5%E9%A4%A8-%E5%B1%95%E7%A4%BA-%E5%B0%88%E5%AE%B6-%E9%87%8B%E6%94%BE%E5%A4%A7%E6%89%B9%E9%87%8F%E7%94%9F%E7%94%A2%E4%BF%A1%E8%99%9F",
     "timestamp": "2026-11-29T12:23:50.648Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "筲箕灣滙豐提款機可疑裝置｜消息：發現額外讀卡晶片及微型攝影機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203747439312375808370492.jpeg/C0gnRP-6P71MAnhwjT1lGAuegJ7NVKTPi2z42K5s-Ng?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416241/%E7%AD%B2%E7%AE%95%E7%81%A3%E6%BB%99%E8%B1%90%E6%8F%90%E6%AC%BE%E6%A9%9F%E5%8F%AF%E7%96%91%E8%A3%9D%E7%BD%AE-%E6%B6%88%E6%81%AF-%E7%99%BC%E7%8F%BE%E9%A1%8D%E5%A4%96%E8%AE%80%E5%8D%A1%E6%99%B6%E7%89%87%E5%8F%8A%E5%BE%AE%E5%9E%8B%E6%94%9D%E5%BD%B1%E6%A9%9F",
-    "timestamp": "2026-11-29T11:58:59.989Z",
     "strategy": ".content-card__main"
   }
 ];
