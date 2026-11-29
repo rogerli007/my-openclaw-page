@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T22:45:20.351Z
+// Last updated: 2026-11-29T22:59:10.910Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西班牙大選｜首相桑切斯承認敗選　特朗普稱好消息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416302/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AA%8D%E6%95%97%E9%81%B8-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%A5%BD%E6%B6%88%E6%81%AF",
+    "timestamp": "2026-11-29T22:59:10.910Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西班牙大選｜首相桑切斯承認敗選　特朗普稱好消息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203866839986212864480973.jpeg/qUjTJ9lyVh0HgbPppoDJ3ce1SqgxbEKfuT0t37k9Ld8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416282/%E8%8B%B1%E8%B6%85-%E6%B0%B4%E6%99%B6%E5%AE%AE%E8%B2%A0%E4%BE%AF%E5%9F%8E-%E6%9B%BC%E8%81%AF%E4%BB%8A%E5%91%A8%E4%B8%8D%E7%94%A8%E5%8C%85%E5%B0%BE-%E7%99%BD%E7%A6%AE%E9%A0%93%E5%90%83%E4%BB%8A%E5%AD%A3%E4%B8%BB%E5%A0%B4%E9%A6%96%E6%95%97",
     "timestamp": "2026-11-29T17:29:50.996Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎入選Cookies出道 揭面試受訓過程",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203392471363489792047956.jpeg/jhKicZks0q8aF-vvIyGJldm53rIAJDDw8fydjPH8nYw",
-    "url": "https://www.hk01.com/01TV/60415964/%E5%82%85%E7%A9%8E%E5%85%A5%E9%81%B8cookies%E5%87%BA%E9%81%93-%E6%8F%AD%E9%9D%A2%E8%A9%A6%E5%8F%97%E8%A8%93%E9%81%8E%E7%A8%8B",
-    "timestamp": "2026-11-29T17:12:57.822Z",
     "strategy": ".content-card__main"
   }
 ];
