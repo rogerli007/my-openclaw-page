@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T15:59:20.162Z
+// Last updated: 2026-11-30T16:21:46.857Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "GTA 6攻略｜11個結局條件及路線圖　家庭儲蓄200萬對結局好重要",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204192644582871040718932.png/0NvaRrtQQ2YIvJ_iaWmX3JMtBiWhpEB-x98OKsffDio?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60416657/gta-6%E6%94%BB%E7%95%A5-11%E5%80%8B%E7%B5%90%E5%B1%80%E6%A2%9D%E4%BB%B6%E5%8F%8A%E8%B7%AF%E7%B7%9A%E5%9C%96-%E5%AE%B6%E5%BA%AD%E5%84%B2%E8%93%84200%E8%90%AC%E5%B0%8D%E7%B5%90%E5%B1%80%E5%A5%BD%E9%87%8D%E8%A6%81",
+    "timestamp": "2026-11-30T16:21:46.857Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美股｜科技股造好　道指早段升逾百點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204132202946760704056789.jpeg/pA9Ts-CqkjUik3Sd07FwbRqS8d3bTYCyAEVB8gBFQfI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416549/%E5%9B%9B%E6%B4%B2%E8%B6%A3%E5%AF%B6%E5%A4%BE%E5%BF%83%E9%A4%85-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E6%8C%87%E6%A8%A3%E6%9C%AC%E4%B8%8D%E7%AC%A6%E7%87%9F%E9%A4%8A%E6%A8%99%E7%B1%A4%E8%A6%8F%E5%AE%9A%E4%B8%A6%E5%91%BC%E7%B1%B2%E5%81%9C%E5%94%AE%E6%89%B9%E6%AC%A1",
     "timestamp": "2026-11-30T09:59:06.250Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "意大利75歲艷星參選羅馬市長　誓打造性感城市護野豬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204108675497594880825709.jpeg/-tBkYRRPAH2dmfyInxNWwxegSCjnBz9lxd1ZM8XdWTM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416520/%E6%84%8F%E5%A4%A7%E5%88%A975%E6%AD%B2%E8%89%B7%E6%98%9F%E5%8F%83%E9%81%B8%E7%BE%85%E9%A6%AC%E5%B8%82%E9%95%B7-%E8%AA%93%E6%89%93%E9%80%A0%E6%80%A7%E6%84%9F%E5%9F%8E%E5%B8%82%E8%AD%B7%E9%87%8E%E8%B1%AC",
-    "timestamp": "2026-11-30T09:47:53.756Z",
     "strategy": ".content-card__main"
   }
 ];
