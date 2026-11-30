@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T11:20:29.067Z
+// Last updated: 2026-11-30T11:45:35.169Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中大研究：港生肥胖問題六年無改善　專家指AI發展致運動量下降",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204147169171345408134076.jpeg/yKK3vjVwYn_x2q6e7NAkkGoiuG9KFVMr2KnjCdip4wk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416602/%E4%B8%AD%E5%A4%A7%E7%A0%94%E7%A9%B6-%E6%B8%AF%E7%94%9F%E8%82%A5%E8%83%96%E5%95%8F%E9%A1%8C%E5%85%AD%E5%B9%B4%E7%84%A1%E6%94%B9%E5%96%84-%E5%B0%88%E5%AE%B6%E6%8C%87ai%E7%99%BC%E5%B1%95%E8%87%B4%E9%81%8B%E5%8B%95%E9%87%8F%E4%B8%8B%E9%99%8D",
+    "timestamp": "2026-11-30T11:45:35.169Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "私隱公署今年接339宗通報較去年同期增5成　政府擬修例設強制通報",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204063931413303296148537.jpeg/snx8AUbZuIKPd2nx9c7TmMDKM9NaMFTzy7RxGMu0cRg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60416382/%E5%A4%A7%E9%98%AA%E9%81%93%E9%A0%93%E5%A0%80%E5%9B%BA%E5%8A%9B%E6%9E%9C%E8%B7%91%E8%B7%91%E4%BA%BA%E7%AC%AC6%E4%BB%A3%E4%BB%8A%E6%99%9A%E7%86%84%E7%87%88-%E5%9B%9E%E9%A1%A7%E6%AD%B7%E4%BB%A391%E5%B9%B4%E6%8B%9B%E7%89%8C%E6%BC%94%E8%AE%8A",
     "timestamp": "2026-11-30T05:35:37.190Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "加拿大教師穿戴超大假胸上課　轉校遭校方發信洩身分　獲賠11萬元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204056135523373056721834.png/VeL_oP25ipoZWkjIcisBfMSl-_xrENIQKwBaOCsAWjg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60416385/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%95%99%E5%B8%AB%E7%A9%BF%E6%88%B4%E8%B6%85%E5%A4%A7%E5%81%87%E8%83%B8%E4%B8%8A%E8%AA%B2-%E8%BD%89%E6%A0%A1%E9%81%AD%E6%A0%A1%E6%96%B9%E7%99%BC%E4%BF%A1%E6%B4%A9%E8%BA%AB%E5%88%86-%E7%8D%B2%E8%B3%A011%E8%90%AC%E5%85%83",
-    "timestamp": "2026-11-30T05:22:46.459Z",
     "strategy": ".content-card__main"
   }
 ];
