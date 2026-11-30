@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T19:45:04.473Z
+// Last updated: 2026-11-30T19:59:04.620Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
+    "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
+    "timestamp": "2026-11-30T19:59:04.620Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204194980961193984284061.jpeg/KuamBqu0va_oH2PC-YrMhaefdmn_ggde-K-UdPivlHQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416667/%E8%8D%83%E7%81%A3%E7%A6%8F%E4%BE%86%E9%82%A8%E5%BB%9A%E6%88%BF%E7%89%86%E7%96%91%E9%81%95%E8%A6%8F%E8%A2%AB%E6%8B%86-%E6%88%BF%E7%BD%B2%E6%98%8E%E6%B4%BE%E5%93%A1%E5%88%B0%E5%96%AE%E4%BD%8D%E8%A6%96%E5%AF%9F-%E5%B1%AC%E5%AF%A6%E9%A0%88%E4%BF%AE%E5%BE%A9",
     "timestamp": "2026-11-30T14:22:06.707Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跟著Theo去Sit堂｜乘風破浪的勇氣：在真實場景中鍛造「即戰力」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204054364835024896061584.png/fKBibeMBNgfY1x-MSl5BFGMppoViQyuNxyNrS8cja0s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%B0%88%E4%B8%8A%E6%95%99%E8%82%B2/60416406/%E8%B7%9F%E8%91%97theo%E5%8E%BBsit%E5%A0%82-%E4%B9%98%E9%A2%A8%E7%A0%B4%E6%B5%AA%E7%9A%84%E5%8B%87%E6%B0%A3-%E5%9C%A8%E7%9C%9F%E5%AF%A6%E5%A0%B4%E6%99%AF%E4%B8%AD%E9%8D%9B%E9%80%A0-%E5%8D%B3%E6%88%B0%E5%8A%9B",
-    "timestamp": "2026-11-30T13:59:03.138Z",
     "strategy": ".content-card__main"
   }
 ];
