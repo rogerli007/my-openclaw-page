@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T07:25:06.630Z
+// Last updated: 2026-11-30T07:39:13.576Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港仔太白海鮮舫證已抵中山復修　船主料明年9月前回港復業復業",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230108/688782968562651136512439.jpeg/jc2NuNAAA1GG1j-RP4pjq-KKh43R9sn3LvUK2C71Ctg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415594/%E9%A6%99%E6%B8%AF%E4%BB%94%E5%A4%AA%E7%99%BD%E6%B5%B7%E9%AE%AE%E8%88%AB%E8%AD%89%E5%B7%B2%E6%8A%B5%E4%B8%AD%E5%B1%B1%E5%BE%A9%E4%BF%AE-%E8%88%B9%E4%B8%BB%E6%96%99%E6%98%8E%E5%B9%B49%E6%9C%88%E5%89%8D%E5%9B%9E%E6%B8%AF%E5%BE%A9%E6%A5%AD%E5%BE%A9%E6%A5%AD",
+    "timestamp": "2026-11-30T07:39:13.576Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角Chiikawa診所第2輪事前預約教學｜12月1 Klook搶飛別按錯這鍵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202652907917283328796435.png/cwJo0oBS9d2iaSycotDpxhtzO5uP_71WNGkdQjRpHUI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415202/%E5%86%AC%E5%AD%A3%E5%AE%B6%E5%B1%85%E6%B8%85%E6%BD%94%E5%A6%99%E6%8B%9B-%E7%A8%80%E9%87%8B%E8%82%A5%E7%9A%82%E6%B0%B4%E6%8A%B9%E6%9E%B1%E9%98%B2%E5%90%B8%E5%A1%B5-%E6%8B%86%E8%A7%A3%E6%8A%97%E9%9D%9C%E9%9B%BB%E4%BF%9D%E8%AD%B7%E8%86%9C%E5%8E%9F%E7%90%86",
     "timestamp": "2026-11-30T00:40:01.385Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "柬埔寨詐騙｜旅遊業最傷！　擬變陣追質不追量　非中國客生意跑出",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203834757981409280143859.jpeg/f68J9XQowKtEkCdbvQcqqEdX54hkkN726byJi-m8iYs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60416269/%E6%9F%AC%E5%9F%94%E5%AF%A8%E8%A9%90%E9%A8%99-%E6%97%85%E9%81%8A%E6%A5%AD%E6%9C%80%E5%82%B7-%E6%93%AC%E8%AE%8A%E9%99%A3%E8%BF%BD%E8%B3%AA%E4%B8%8D%E8%BF%BD%E9%87%8F-%E9%9D%9E%E4%B8%AD%E5%9C%8B%E5%AE%A2%E7%94%9F%E6%84%8F%E8%B7%91%E5%87%BA",
-    "timestamp": "2026-11-29T23:59:09.494Z",
     "strategy": ".content-card__main"
   }
 ];
