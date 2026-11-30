@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T03:59:11.861Z
+// Last updated: 2026-11-30T04:23:50.364Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黎家盈返回地球｜學者指無光著陸難度高　多項實驗助拓展太空領域",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204016995293990912678012.png/y6AypbP4-g2UyGZyxbsOHKVb-8BHlSz0iXF3A4lxdwM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416379/%E9%BB%8E%E5%AE%B6%E7%9B%88%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83-%E5%AD%B8%E8%80%85%E6%8C%87%E7%84%A1%E5%85%89%E8%91%97%E9%99%B8%E9%9B%A3%E5%BA%A6%E9%AB%98-%E5%A4%9A%E9%A0%85%E5%AF%A6%E9%A9%97%E5%8A%A9%E6%8B%93%E5%B1%95%E5%A4%AA%E7%A9%BA%E9%A0%98%E5%9F%9F",
+    "timestamp": "2026-11-30T04:23:50.364Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "BESTie見面會2026澳門｜門票12.1開賣$780起＋購票連結＋座位表",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416294/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E6%8A%95%E7%A5%A8%E7%8E%87%E6%9C%89%E6%9C%9B%E5%89%B5%E6%96%B0%E9%AB%98-%E6%A5%B5%E5%8F%B3%E7%BF%BC%E6%88%96%E6%AD%B7%E5%8F%B2%E6%80%A7%E5%85%A5%E9%96%A3",
     "timestamp": "2026-11-29T20:59:13.516Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黎家盈回報身體狀況良好  神舟二十三號載人飛船返航途中｜直播",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203870750646210560043928.png/0DZ64AshrRX2AoOpTfw5sReUvaPtUnkfb5anf2-Wp38",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416284/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%9B%9E%E5%A0%B1%E8%BA%AB%E9%AB%94%E7%8B%80%E6%B3%81%E8%89%AF%E5%A5%BD-%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F%E8%BC%89%E4%BA%BA%E9%A3%9B%E8%88%B9%E8%BF%94%E8%88%AA%E9%80%94%E4%B8%AD-%E7%9B%B4%E6%92%AD",
-    "timestamp": "2026-11-29T20:45:21.593Z",
     "strategy": ".content-card__main"
   }
 ];
