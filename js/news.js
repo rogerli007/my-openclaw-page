@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T09:25:45.790Z
+// Last updated: 2026-11-30T09:47:53.756Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "意大利75歲艷星參選羅馬市長　誓打造性感城市護野豬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204108675497594880825709.jpeg/-tBkYRRPAH2dmfyInxNWwxegSCjnBz9lxd1ZM8XdWTM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416520/%E6%84%8F%E5%A4%A7%E5%88%A975%E6%AD%B2%E8%89%B7%E6%98%9F%E5%8F%83%E9%81%B8%E7%BE%85%E9%A6%AC%E5%B8%82%E9%95%B7-%E8%AA%93%E6%89%93%E9%80%A0%E6%80%A7%E6%84%9F%E5%9F%8E%E5%B8%82%E8%AD%B7%E9%87%8E%E8%B1%AC",
+    "timestamp": "2026-11-30T09:47:53.756Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地旅遊平台墨魚旅行爆煲　90後女創始人疑高息集資5000萬後失聯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204015839775297536802571.jpeg/JZDBETCSpdN8XZn3cHrkLGDNsan5OO3rppOLJKaTiyQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416321/%E5%8F%B0%E5%A5%B3%E6%98%9F%E8%98%BF%E8%8E%89%E5%A1%94%E8%B3%AA%E7%96%91%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%80%A7%E5%8F%96%E5%90%91-2%E5%93%81%E7%89%8C%E6%B7%B1%E5%A4%9C%E6%80%A5%E5%88%87%E5%89%B2-%E6%9C%AA%E4%BE%86%E4%B8%8D%E5%86%8D%E5%90%88%E4%BD%9C",
     "timestamp": "2026-11-30T02:59:09.352Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周末新盤飆升3.8倍　擎海II沽128伙吸金近7億　滶蘊2房1943萬沽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202663694115278848857130.jpeg/ztmk1-I19Ngho9p_dyxI1NedGx7Q5tRzj2rvII9q7yA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60416344/%E5%91%A8%E6%9C%AB%E6%96%B0%E7%9B%A4%E9%A3%86%E5%8D%873-8%E5%80%8D-%E6%93%8E%E6%B5%B7ii%E6%B2%BD128%E4%BC%99%E5%90%B8%E9%87%91%E8%BF%917%E5%84%84-%E6%BB%B6%E8%98%8A2%E6%88%BF1943%E8%90%AC%E6%B2%BD",
-    "timestamp": "2026-11-30T02:48:09.877Z",
     "strategy": ".content-card__main"
   }
 ];
