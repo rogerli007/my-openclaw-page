@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T02:59:09.352Z
+// Last updated: 2026-11-30T03:25:28.516Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廣州青少年宮突執笠　逾150家長追討數十萬　負責人稱需半年退款",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204025955253751808542890.jpeg/w_2pNC2ldMEbmvYMEAOl6jzAXOpcS8sjHzhutR84brU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416337/%E5%BB%A3%E5%B7%9E%E9%9D%92%E5%B0%91%E5%B9%B4%E5%AE%AE%E7%AA%81%E5%9F%B7%E7%AC%A0-%E9%80%BE150%E5%AE%B6%E9%95%B7%E8%BF%BD%E8%A8%8E%E6%95%B8%E5%8D%81%E8%90%AC-%E8%B2%A0%E8%B2%AC%E4%BA%BA%E7%A8%B1%E9%9C%80%E5%8D%8A%E5%B9%B4%E9%80%80%E6%AC%BE",
+    "timestamp": "2026-11-30T03:25:28.516Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台女星蘿莉塔質疑沈伯洋性取向　2品牌深夜急切割：未來不再合作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394887370674176017842.jpeg/Zbopjg-sXBpoOpPpKI6cewUKUqRKqxEoWpmOX1qZjl8",
     "url": "https://www.hk01.com/01TV/60415970/%E5%82%85%E7%A9%8E%E6%8B%8D%E6%88%B2%E5%9C%A8%E5%A4%A7%E5%B7%B4%E4%B8%8A%E8%A2%AB%E6%8C%87%E8%91%97%E7%BD%B5-%E5%BF%8D%E6%B0%A3%E5%90%9E%E8%81%B2%E6%B2%92%E6%9C%89%E5%8F%8D%E6%8A%97%E7%95%B6%E6%99%9A%E5%85%A8%E8%BA%AB%E5%87%BA%E9%A2%A8%E7%96%B9",
     "timestamp": "2026-11-29T20:19:57.990Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "SpaceX：伊朗藉星鏈攻擊美軍報道不實　馬斯克：華郵應獲小說獎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416295/spacex-%E4%BC%8A%E6%9C%97%E8%97%89%E6%98%9F%E9%8F%88%E6%94%BB%E6%93%8A%E7%BE%8E%E8%BB%8D%E5%A0%B1%E9%81%93%E4%B8%8D%E5%AF%A6-%E9%A6%AC%E6%96%AF%E5%85%8B-%E8%8F%AF%E9%83%B5%E6%87%89%E7%8D%B2%E5%B0%8F%E8%AA%AA%E7%8D%8E",
-    "timestamp": "2026-11-29T19:59:10.300Z",
     "strategy": ".content-card__main"
   }
 ];
