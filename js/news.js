@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T06:35:44.639Z
+// Last updated: 2026-11-30T07:03:50.247Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜鄺港傑不會因蔡死而獲益　律師著陪審團基於證據裁決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196448728576167936839026.jpeg/D0rf7YdtvkS1wswOOoNvNNqiTNDlQ9i9vmmOSr5pjko?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416452/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E5%82%91%E4%B8%8D%E6%9C%83%E5%9B%A0%E8%94%A1%E6%AD%BB%E8%80%8C%E7%8D%B2%E7%9B%8A-%E5%BE%8B%E5%B8%AB%E8%91%97%E9%99%AA%E5%AF%A9%E5%9C%98%E5%9F%BA%E6%96%BC%E8%AD%89%E6%93%9A%E8%A3%81%E6%B1%BA",
+    "timestamp": "2026-11-30T07:03:50.247Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黎家盈凱旋創中國女性單次在軌紀錄　一文回顧港產太空人的189天",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203834757981409280143859.jpeg/f68J9XQowKtEkCdbvQcqqEdX54hkkN726byJi-m8iYs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60416269/%E6%9F%AC%E5%9F%94%E5%AF%A8%E8%A9%90%E9%A8%99-%E6%97%85%E9%81%8A%E6%A5%AD%E6%9C%80%E5%82%B7-%E6%93%AC%E8%AE%8A%E9%99%A3%E8%BF%BD%E8%B3%AA%E4%B8%8D%E8%BF%BD%E9%87%8F-%E9%9D%9E%E4%B8%AD%E5%9C%8B%E5%AE%A2%E7%94%9F%E6%84%8F%E8%B7%91%E5%87%BA",
     "timestamp": "2026-11-29T23:45:24.873Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國際刑警｜特工全球陀槍拉人？真面目曝光　全球警界「最強大腦」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203724161826951168147625.png/xz0ojUeW3betAR9ExCJCxXq-AdIpX9dP2LAJidiwCYk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416147/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6-%E7%89%B9%E5%B7%A5%E5%85%A8%E7%90%83%E9%99%80%E6%A7%8D%E6%8B%89%E4%BA%BA-%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%9B%9D%E5%85%89-%E5%85%A8%E7%90%83%E8%AD%A6%E7%95%8C-%E6%9C%80%E5%BC%B7%E5%A4%A7%E8%85%A6",
-    "timestamp": "2026-11-29T23:19:19.380Z",
     "strategy": ".content-card__main"
   }
 ];
