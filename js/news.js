@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T23:45:59.385Z
+// Last updated: 2026-11-30T23:59:16.755Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Anthropic CEO 籲5點加強前沿AI監管　防止超出人類安全管控能力",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200907564418600960851634.jpeg/07TrpV9crg8YYRMt5Y4z93wLpesVjpQtjaRfJY2kXyU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416705/anthropic-ceo-%E7%B1%B25%E9%BB%9E%E5%8A%A0%E5%BC%B7%E5%89%8D%E6%B2%BFai%E7%9B%A3%E7%AE%A1-%E9%98%B2%E6%AD%A2%E8%B6%85%E5%87%BA%E4%BA%BA%E9%A1%9E%E5%AE%89%E5%85%A8%E7%AE%A1%E6%8E%A7%E8%83%BD%E5%8A%9B",
+    "timestamp": "2026-11-30T23:59:16.755Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Anthropic CEO 籲5點加強前沿AI監管　防止超出人類安全管控能力",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203945467038142464538024.jpeg/MXhBHrx5wU5wvNg-gMFQkivbNYjbFtF_f_qIyX_6iMk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416688/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%88%87%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%85%B1%E7%B5%84%E6%94%BF%E5%BA%9C%E8%AB%87%E5%88%A4%E7%A0%B4%E5%B1%80-%E5%88%A9%E5%BA%AB%E5%BE%B7%E9%9B%86%E5%9C%98%E7%84%A1%E6%84%8F%E5%9C%98%E7%B5%90",
     "timestamp": "2026-11-30T18:24:11.389Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大角咀電單車疑遭貨車搬走兼被撕車牌　司機辯稱一場誤會被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204243947321298944258614.jpeg/fORpRSKIzPWt_OrYinh_iYidHqEu0NA8-cFN9fnBTfU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416686/%E5%A4%A7%E8%A7%92%E5%92%80%E9%9B%BB%E5%96%AE%E8%BB%8A%E7%96%91%E9%81%AD%E8%B2%A8%E8%BB%8A%E6%90%AC%E8%B5%B0%E5%85%BC%E8%A2%AB%E6%92%95%E8%BB%8A%E7%89%8C-%E5%8F%B8%E6%A9%9F%E8%BE%AF%E7%A8%B1%E4%B8%80%E5%A0%B4%E8%AA%A4%E6%9C%83%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-11-30T17:59:11.201Z",
     "strategy": ".content-card__main"
   }
 ];
