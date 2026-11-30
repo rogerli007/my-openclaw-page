@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T07:03:50.247Z
+// Last updated: 2026-11-30T07:25:06.630Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角Chiikawa診所第2輪事前預約教學｜12月1 Klook搶飛別按錯這鍵",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202654392340189184569348.jpeg/HeeKPB3pMa0rGNXMmhcaGasy5EzZRWU3lVT6SJVU-kg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60415190/%E7%9B%B4%E6%93%8A%E6%97%BA%E8%A7%92chiikawa%E5%BA%97%E8%A8%BA%E6%89%80%E6%96%B0%E4%B8%BB%E9%A1%8C%E5%BE%A1%E4%B8%89%E5%AE%B6%E5%8C%96%E8%BA%AB%E9%86%AB%E5%A3%AB-klook%E9%A0%90%E7%B4%84%E9%81%BF%E9%9B%B7%E6%95%99%E5%AD%B8",
+    "timestamp": "2026-11-30T07:25:06.630Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜鄺港傑不會因蔡死而獲益　律師著陪審團基於證據裁決",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203834757981409280143859.jpeg/f68J9XQowKtEkCdbvQcqqEdX54hkkN726byJi-m8iYs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60416269/%E6%9F%AC%E5%9F%94%E5%AF%A8%E8%A9%90%E9%A8%99-%E6%97%85%E9%81%8A%E6%A5%AD%E6%9C%80%E5%82%B7-%E6%93%AC%E8%AE%8A%E9%99%A3%E8%BF%BD%E8%B3%AA%E4%B8%8D%E8%BF%BD%E9%87%8F-%E9%9D%9E%E4%B8%AD%E5%9C%8B%E5%AE%A2%E7%94%9F%E6%84%8F%E8%B7%91%E5%87%BA",
     "timestamp": "2026-11-29T23:59:09.494Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "柬埔寨詐騙｜旅遊業最傷！　擬變陣追質不追量　非中國客生意跑出",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203834757981409280143859.jpeg/f68J9XQowKtEkCdbvQcqqEdX54hkkN726byJi-m8iYs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60416269/%E6%9F%AC%E5%9F%94%E5%AF%A8%E8%A9%90%E9%A8%99-%E6%97%85%E9%81%8A%E6%A5%AD%E6%9C%80%E5%82%B7-%E6%93%AC%E8%AE%8A%E9%99%A3%E8%BF%BD%E8%B3%AA%E4%B8%8D%E8%BF%BD%E9%87%8F-%E9%9D%9E%E4%B8%AD%E5%9C%8B%E5%AE%A2%E7%94%9F%E6%84%8F%E8%B7%91%E5%87%BA",
-    "timestamp": "2026-11-29T23:45:24.873Z",
     "strategy": ".content-card__main"
   }
 ];
