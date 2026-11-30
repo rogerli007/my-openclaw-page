@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T00:40:01.385Z
+// Last updated: 2026-11-30T01:03:43.301Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洗衣機最後一分鐘總特別漫長　網民抱怨引發共鳴　專家揭延時原因",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202969656441180160593748.jpeg/0SRWX0Qg5F76nOEj9wCKWVgH9l27WOLM7XpVjrd6VY4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60415246/%E6%B4%97%E8%A1%A3%E6%A9%9F%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%86%E9%90%98%E7%B8%BD%E7%89%B9%E5%88%A5%E6%BC%AB%E9%95%B7-%E7%B6%B2%E6%B0%91%E6%8A%B1%E6%80%A8%E5%BC%95%E7%99%BC%E5%85%B1%E9%B3%B4-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%BB%B6%E6%99%82%E5%8E%9F%E5%9B%A0",
+    "timestamp": "2026-11-30T01:03:43.301Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬季家居清潔妙招｜稀釋肥皂水抹枱防吸塵　拆解抗靜電保護膜原理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260718/1155090392497000448950321.jpeg/n-kMiu54j2l774ldw_YK9sz7w4XQEiwaWZVRrVmVUa0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416292/%E9%8A%85%E9%91%BC%E7%81%A331%E6%AD%B2%E5%85%A7%E5%9C%B0%E7%94%B7%E7%96%91%E6%8B%92%E9%A3%9F%E8%97%A5-%E7%94%9F%E6%9E%9C%E5%88%80%E8%A5%B2%E6%AF%8D-%E6%B6%89%E5%82%B7%E4%BA%BA%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-29T18:45:15.366Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "銅鑼灣31歲內地男疑拒食藥　生果刀襲母　涉傷人被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260718/1155090392497000448950321.jpeg/n-kMiu54j2l774ldw_YK9sz7w4XQEiwaWZVRrVmVUa0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416292/%E9%8A%85%E9%91%BC%E7%81%A331%E6%AD%B2%E5%85%A7%E5%9C%B0%E7%94%B7%E7%96%91%E6%8B%92%E9%A3%9F%E8%97%A5-%E7%94%9F%E6%9E%9C%E5%88%80%E8%A5%B2%E6%AF%8D-%E6%B6%89%E5%82%B7%E4%BA%BA%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-11-29T18:32:55.737Z",
     "strategy": ".content-card__main"
   }
 ];
