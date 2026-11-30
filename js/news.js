@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T01:48:52.203Z
+// Last updated: 2026-11-30T02:48:09.877Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周末新盤飆升3.8倍　擎海II沽128伙吸金近7億　滶蘊2房1943萬沽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202663694115278848857130.jpeg/ztmk1-I19Ngho9p_dyxI1NedGx7Q5tRzj2rvII9q7yA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60416344/%E5%91%A8%E6%9C%AB%E6%96%B0%E7%9B%A4%E9%A3%86%E5%8D%873-8%E5%80%8D-%E6%93%8E%E6%B5%B7ii%E6%B2%BD128%E4%BC%99%E5%90%B8%E9%87%91%E8%BF%917%E5%84%84-%E6%BB%B6%E8%98%8A2%E6%88%BF1943%E8%90%AC%E6%B2%BD",
+    "timestamp": "2026-11-30T02:48:09.877Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國最神秘3大帝王陵「挖不開不敢挖不能挖」　黃巢大軍也破不了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416295/spacex-%E4%BC%8A%E6%9C%97%E8%97%89%E6%98%9F%E9%8F%88%E6%94%BB%E6%93%8A%E7%BE%8E%E8%BB%8D%E5%A0%B1%E9%81%93%E4%B8%8D%E5%AF%A6-%E9%A6%AC%E6%96%AF%E5%85%8B-%E8%8F%AF%E9%83%B5%E6%87%89%E7%8D%B2%E5%B0%8F%E8%AA%AA%E7%8D%8E",
     "timestamp": "2026-11-29T19:45:16.093Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎爆遭Cookies隊友排擠內幕：毫無預警被孤立 工作依然強撐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394731346759680174203.jpeg/eDa6rBFMkvQXwrRzMODxqYU667CmCbyrzO-ZJMzvmSQ",
-    "url": "https://www.hk01.com/01TV/60415969/%E5%82%85%E7%A9%8E%E7%88%86%E9%81%ADcookies%E9%9A%8A%E5%8F%8B%E6%8E%92%E6%93%A0%E5%85%A7%E5%B9%95-%E6%AF%AB%E7%84%A1%E9%A0%90%E8%AD%A6%E8%A2%AB%E5%AD%A4%E7%AB%8B-%E5%B7%A5%E4%BD%9C%E4%BE%9D%E7%84%B6%E5%BC%B7%E6%92%90",
-    "timestamp": "2026-11-29T19:29:24.375Z",
     "strategy": ".content-card__main"
   }
 ];
