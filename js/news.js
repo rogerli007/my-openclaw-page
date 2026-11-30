@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T02:48:09.877Z
+// Last updated: 2026-11-30T02:59:09.352Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台女星蘿莉塔質疑沈伯洋性取向　2品牌深夜急切割：未來不再合作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204015839775297536802571.jpeg/JZDBETCSpdN8XZn3cHrkLGDNsan5OO3rppOLJKaTiyQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416321/%E5%8F%B0%E5%A5%B3%E6%98%9F%E8%98%BF%E8%8E%89%E5%A1%94%E8%B3%AA%E7%96%91%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%80%A7%E5%8F%96%E5%90%91-2%E5%93%81%E7%89%8C%E6%B7%B1%E5%A4%9C%E6%80%A5%E5%88%87%E5%89%B2-%E6%9C%AA%E4%BE%86%E4%B8%8D%E5%86%8D%E5%90%88%E4%BD%9C",
+    "timestamp": "2026-11-30T02:59:09.352Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周末新盤飆升3.8倍　擎海II沽128伙吸金近7億　滶蘊2房1943萬沽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416295/spacex-%E4%BC%8A%E6%9C%97%E8%97%89%E6%98%9F%E9%8F%88%E6%94%BB%E6%93%8A%E7%BE%8E%E8%BB%8D%E5%A0%B1%E9%81%93%E4%B8%8D%E5%AF%A6-%E9%A6%AC%E6%96%AF%E5%85%8B-%E8%8F%AF%E9%83%B5%E6%87%89%E7%8D%B2%E5%B0%8F%E8%AA%AA%E7%8D%8E",
     "timestamp": "2026-11-29T19:59:10.300Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "SpaceX：伊朗藉星鏈攻擊美軍報道不實　馬斯克：華郵應獲小說獎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416295/spacex-%E4%BC%8A%E6%9C%97%E8%97%89%E6%98%9F%E9%8F%88%E6%94%BB%E6%93%8A%E7%BE%8E%E8%BB%8D%E5%A0%B1%E9%81%93%E4%B8%8D%E5%AF%A6-%E9%A6%AC%E6%96%AF%E5%85%8B-%E8%8F%AF%E9%83%B5%E6%87%89%E7%8D%B2%E5%B0%8F%E8%AA%AA%E7%8D%8E",
-    "timestamp": "2026-11-29T19:45:16.093Z",
     "strategy": ".content-card__main"
   }
 ];
