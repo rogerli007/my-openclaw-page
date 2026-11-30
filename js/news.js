@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T04:49:53.531Z
+// Last updated: 2026-11-30T05:22:46.459Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "加拿大教師穿戴超大假胸上課　轉校遭校方發信洩身分　獲賠11萬元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204056135523373056721834.png/VeL_oP25ipoZWkjIcisBfMSl-_xrENIQKwBaOCsAWjg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60416385/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%95%99%E5%B8%AB%E7%A9%BF%E6%88%B4%E8%B6%85%E5%A4%A7%E5%81%87%E8%83%B8%E4%B8%8A%E8%AA%B2-%E8%BD%89%E6%A0%A1%E9%81%AD%E6%A0%A1%E6%96%B9%E7%99%BC%E4%BF%A1%E6%B4%A9%E8%BA%AB%E5%88%86-%E7%8D%B2%E8%B3%A011%E8%90%AC%E5%85%83",
+    "timestamp": "2026-11-30T05:22:46.459Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命｜秀茂坪邨女子墮樓　當場身亡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260816/1165639003353911296627301.jpeg/0A_yNaQPVof4qHT60fv-kLfZLnmm0-v7N4UEPTeFBD0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416300/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%9C%83%E8%AB%87-%E5%82%B3%E5%9B%A0%E9%87%8D%E5%A4%A7%E5%88%86%E6%AD%A7%E8%80%8C%E7%B5%90%E6%9D%9F",
     "timestamp": "2026-11-29T21:59:02.309Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內塔尼亞胡與艾森科特會談　傳因重大分歧而結束",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260816/1165639003353911296627301.jpeg/0A_yNaQPVof4qHT60fv-kLfZLnmm0-v7N4UEPTeFBD0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416300/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%9C%83%E8%AB%87-%E5%82%B3%E5%9B%A0%E9%87%8D%E5%A4%A7%E5%88%86%E6%AD%A7%E8%80%8C%E7%B5%90%E6%9D%9F",
-    "timestamp": "2026-11-29T21:45:17.910Z",
     "strategy": ".content-card__main"
   }
 ];
