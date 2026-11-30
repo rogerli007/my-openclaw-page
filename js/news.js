@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-29T23:59:09.494Z
+// Last updated: 2026-11-30T00:40:01.385Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬季家居清潔妙招｜稀釋肥皂水抹枱防吸塵　拆解抗靜電保護膜原理",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202652907917283328796435.png/cwJo0oBS9d2iaSycotDpxhtzO5uP_71WNGkdQjRpHUI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415202/%E5%86%AC%E5%AD%A3%E5%AE%B6%E5%B1%85%E6%B8%85%E6%BD%94%E5%A6%99%E6%8B%9B-%E7%A8%80%E9%87%8B%E8%82%A5%E7%9A%82%E6%B0%B4%E6%8A%B9%E6%9E%B1%E9%98%B2%E5%90%B8%E5%A1%B5-%E6%8B%86%E8%A7%A3%E6%8A%97%E9%9D%9C%E9%9B%BB%E4%BF%9D%E8%AD%B7%E8%86%9C%E5%8E%9F%E7%90%86",
+    "timestamp": "2026-11-30T00:40:01.385Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "柬埔寨詐騙｜旅遊業最傷！　擬變陣追質不追量　非中國客生意跑出",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260718/1155090392497000448950321.jpeg/n-kMiu54j2l774ldw_YK9sz7w4XQEiwaWZVRrVmVUa0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416292/%E9%8A%85%E9%91%BC%E7%81%A331%E6%AD%B2%E5%85%A7%E5%9C%B0%E7%94%B7%E7%96%91%E6%8B%92%E9%A3%9F%E8%97%A5-%E7%94%9F%E6%9E%9C%E5%88%80%E8%A5%B2%E6%AF%8D-%E6%B6%89%E5%82%B7%E4%BA%BA%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-29T18:32:55.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎社恐人一多就變安靜：忙到胃病發作入院吊鹽水",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203392610996064256501428.jpeg/QMbhjYqQtL7j9hNaP4XgFLWGi372O7J5tKQx77SkMe8",
-    "url": "https://www.hk01.com/01TV/60415965/%E5%82%85%E7%A9%8E%E7%A4%BE%E6%81%90%E4%BA%BA%E4%B8%80%E5%A4%9A%E5%B0%B1%E8%AE%8A%E5%AE%89%E9%9D%9C-%E5%BF%99%E5%88%B0%E8%83%83%E7%97%85%E7%99%BC%E4%BD%9C%E5%85%A5%E9%99%A2%E5%90%8A%E9%B9%BD%E6%B0%B4",
-    "timestamp": "2026-11-29T18:21:45.109Z",
     "strategy": ".content-card__main"
   }
 ];
