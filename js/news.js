@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T12:25:46.565Z
+// Last updated: 2026-11-30T12:49:23.153Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "范鴻齡卸任｜薪酬改革等心願未達成　冀下任接棒、維持團隊士氣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204159822841253888079854.jpeg/uPT9Tl2_hUBu7rofIXGsClVIEqz4rrfo9L1BFPS9QRQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416631/%E8%8C%83%E9%B4%BB%E9%BD%A1%E5%8D%B8%E4%BB%BB-%E8%96%AA%E9%85%AC%E6%94%B9%E9%9D%A9%E7%AD%89%E5%BF%83%E9%A1%98%E6%9C%AA%E9%81%94%E6%88%90-%E5%86%80%E4%B8%8B%E4%BB%BB%E6%8E%A5%E6%A3%92-%E7%B6%AD%E6%8C%81%E5%9C%98%E9%9A%8A%E5%A3%AB%E6%B0%A3",
+    "timestamp": "2026-11-30T12:49:23.153Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普：以色列組建新政府前不應攻擊伊朗　美國未開綠燈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260523/1134817381722361856496728.png/7BGh1CGXAqI_pLAL8t6x4CpRm0snYWKkskM20bJDNtE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416389/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%B1%E6%97%8B%E5%89%B5%E4%B8%AD%E5%9C%8B%E5%A5%B3%E6%80%A7%E5%96%AE%E6%AC%A1%E5%9C%A8%E8%BB%8C%E7%B4%80%E9%8C%84-%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%A7%E6%B8%AF%E7%94%A2%E5%A4%AA%E7%A9%BA%E4%BA%BA%E7%9A%84189%E5%A4%A9",
     "timestamp": "2026-11-30T06:35:44.639Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "央視曝耗資千萬農村供水工程荒廢　村民須自行鋪管或打井水",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204066166910226432462158.png/mtloBHswJxtO_aW7FQaz_Gcvw_mpQy0ir1sRmq9bEZo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416404/%E5%A4%AE%E8%A6%96%E6%9B%9D%E8%80%97%E8%B3%87%E5%8D%83%E8%90%AC%E8%BE%B2%E6%9D%91%E4%BE%9B%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%8D%92%E5%BB%A2-%E6%9D%91%E6%B0%91%E9%A0%88%E8%87%AA%E8%A1%8C%E9%8B%AA%E7%AE%A1%E6%88%96%E6%89%93%E4%BA%95%E6%B0%B4",
-    "timestamp": "2026-11-30T05:59:23.760Z",
     "strategy": ".content-card__main"
   }
 ];
