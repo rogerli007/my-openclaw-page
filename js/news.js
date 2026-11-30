@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T07:39:13.576Z
+// Last updated: 2026-11-30T07:50:11.077Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金正恩訪華或為特金會鋪路　專家：他見特朗普前總是先見習近平",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200120053257736192720864.jpeg/QVY_FT6GjPuG7P8VZQ5-iYEoYqyD5JCKwDjLOsA4yzo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416446/%E9%87%91%E6%AD%A3%E6%81%A9%E8%A8%AA%E8%8F%AF%E6%88%96%E7%82%BA%E7%89%B9%E9%87%91%E6%9C%83%E9%8B%AA%E8%B7%AF-%E5%B0%88%E5%AE%B6-%E4%BB%96%E8%A6%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E7%B8%BD%E6%98%AF%E5%85%88%E8%A6%8B%E7%BF%92%E8%BF%91%E5%B9%B3",
+    "timestamp": "2026-11-30T07:50:11.077Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港仔太白海鮮舫證已抵中山復修　船主料明年9月前回港復業復業",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202969656441180160593748.jpeg/0SRWX0Qg5F76nOEj9wCKWVgH9l27WOLM7XpVjrd6VY4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60415246/%E6%B4%97%E8%A1%A3%E6%A9%9F%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%86%E9%90%98%E7%B8%BD%E7%89%B9%E5%88%A5%E6%BC%AB%E9%95%B7-%E7%B6%B2%E6%B0%91%E6%8A%B1%E6%80%A8%E5%BC%95%E7%99%BC%E5%85%B1%E9%B3%B4-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%BB%B6%E6%99%82%E5%8E%9F%E5%9B%A0",
     "timestamp": "2026-11-30T01:03:43.301Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬季家居清潔妙招｜稀釋肥皂水抹枱防吸塵　拆解抗靜電保護膜原理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202652907917283328796435.png/cwJo0oBS9d2iaSycotDpxhtzO5uP_71WNGkdQjRpHUI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415202/%E5%86%AC%E5%AD%A3%E5%AE%B6%E5%B1%85%E6%B8%85%E6%BD%94%E5%A6%99%E6%8B%9B-%E7%A8%80%E9%87%8B%E8%82%A5%E7%9A%82%E6%B0%B4%E6%8A%B9%E6%9E%B1%E9%98%B2%E5%90%B8%E5%A1%B5-%E6%8B%86%E8%A7%A3%E6%8A%97%E9%9D%9C%E9%9B%BB%E4%BF%9D%E8%AD%B7%E8%86%9C%E5%8E%9F%E7%90%86",
-    "timestamp": "2026-11-30T00:40:01.385Z",
     "strategy": ".content-card__main"
   }
 ];
