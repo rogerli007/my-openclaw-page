@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T21:19:54.569Z
+// Last updated: 2026-11-30T21:45:51.958Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朝中社：金正恩已乘坐專列啟程訪華　日媒：專列12.1凌晨駛入中國",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%9C%9D%E4%B8%AD%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E5%B7%B2%E4%B9%98%E5%9D%90%E5%B0%88%E5%88%97%E5%95%9F%E7%A8%8B%E8%A8%AA%E8%8F%AF-%E6%97%A5%E5%AA%92-%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B",
+    "timestamp": "2026-11-30T21:45:51.958Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日媒：載有金正恩專列12.1凌晨駛入中國境內",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260325/1113610276663463936480972.jpeg/DdTsp43e3G4b1oxuI1PHcJOdWljiOKf0YwUPwmMFD8I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416676/%E7%BE%8E%E8%82%A1-%E7%A7%91%E6%8A%80%E8%82%A1%E9%80%A0%E5%A5%BD-%E9%81%93%E6%8C%87%E6%97%A9%E6%AE%B5%E5%8D%87%E9%80%BE%E7%99%BE%E9%BB%9E",
     "timestamp": "2026-11-30T15:59:20.162Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周志康老婆秘密學打鼓驚喜伴奏　兩人台上咀嘴放閃惹周志文嫉妒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204183884921573376805942.jpeg/-PHH560jLxOczNosKgrAAWscERDxfTXAutjP2rrYz9o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60416653/%E5%91%A8%E5%BF%97%E5%BA%B7%E8%80%81%E5%A9%86%E7%A7%98%E5%AF%86%E5%AD%B8%E6%89%93%E9%BC%93%E9%A9%9A%E5%96%9C%E4%BC%B4%E5%A5%8F-%E5%85%A9%E4%BA%BA%E5%8F%B0%E4%B8%8A%E5%92%80%E5%98%B4%E6%94%BE%E9%96%83%E6%83%B9%E5%91%A8%E5%BF%97%E6%96%87%E5%AB%89%E5%A6%92",
-    "timestamp": "2026-11-30T15:46:11.801Z",
     "strategy": ".content-card__main"
   }
 ];
