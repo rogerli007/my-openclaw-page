@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T19:59:04.620Z
+// Last updated: 2026-11-30T20:20:55.342Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "伊拉克否認擬暫停OPEC成員資格　也否認與沙特存在爭端",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230703/752593803864444928317980.jpeg/squ8H4qwdIYju7pLGtGBw8nveaxHKFWWEdF_khHRf5I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416691/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%90%A6%E8%AA%8D%E6%93%AC%E6%9A%AB%E5%81%9Copec%E6%88%90%E5%93%A1%E8%B3%87%E6%A0%BC-%E4%B9%9F%E5%90%A6%E8%AA%8D%E8%88%87%E6%B2%99%E7%89%B9%E5%AD%98%E5%9C%A8%E7%88%AD%E7%AB%AF",
+    "timestamp": "2026-11-30T20:20:55.342Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3997418/org/5ca039a1b8e2ff39b7812712dfa79814.jpg/C6yR48jnBgjlSTtjxtJSbqutzwoHJWmyeQKzl1MCs5c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416668/%E5%8D%93%E5%81%A5%E9%86%AB%E7%99%82%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%AD%E5%85%A5%E4%BE%B5-%E7%8F%BE%E6%9A%AB%E5%81%9C%E9%80%A3%E6%8E%A5%E9%86%AB%E5%81%A5%E9%80%9A-%E8%A1%9E%E7%94%9F%E7%BD%B2%E9%99%90%E5%9B%9B%E5%91%A8%E5%85%A7%E4%BA%A4%E5%A0%B1%E5%91%8A",
     "timestamp": "2026-11-30T14:45:36.823Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荃灣福來邨廚房牆疑違規被拆　房署明派員到單位視察　屬實須修復",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204194980961193984284061.jpeg/KuamBqu0va_oH2PC-YrMhaefdmn_ggde-K-UdPivlHQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416667/%E8%8D%83%E7%81%A3%E7%A6%8F%E4%BE%86%E9%82%A8%E5%BB%9A%E6%88%BF%E7%89%86%E7%96%91%E9%81%95%E8%A6%8F%E8%A2%AB%E6%8B%86-%E6%88%BF%E7%BD%B2%E6%98%8E%E6%B4%BE%E5%93%A1%E5%88%B0%E5%96%AE%E4%BD%8D%E8%A6%96%E5%AF%9F-%E5%B1%AC%E5%AF%A6%E9%A0%88%E4%BF%AE%E5%BE%A9",
-    "timestamp": "2026-11-30T14:22:06.707Z",
     "strategy": ".content-card__main"
   }
 ];
