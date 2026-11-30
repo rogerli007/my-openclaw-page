@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T07:50:11.077Z
+// Last updated: 2026-11-30T08:26:34.962Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王力宏離婚官司未平　現身法院開戰李靚蕾　疑耍特權行密道惹爭議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204101724642480128365127.png/xQY8JPJoqFiEWyQQ0TdrTfkTxhQ0s3srkwz-IZMM_iE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416475/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E9%9B%A2%E5%A9%9A%E5%AE%98%E5%8F%B8%E6%9C%AA%E5%B9%B3-%E7%8F%BE%E8%BA%AB%E6%B3%95%E9%99%A2%E9%96%8B%E6%88%B0%E6%9D%8E%E9%9D%9A%E8%95%BE-%E7%96%91%E8%80%8D%E7%89%B9%E6%AC%8A%E8%A1%8C%E5%AF%86%E9%81%93%E6%83%B9%E7%88%AD%E8%AD%B0",
+    "timestamp": "2026-11-30T08:26:34.962Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金正恩訪華或為特金會鋪路　專家：他見特朗普前總是先見習近平",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203990920681230336854036.jpeg/EahSs9irZRvZ13eAlgjYT-hcpDV-vrq8YVNQkmFTUJI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416306/%E9%BE%8D%E7%BF%94%E9%81%93%E4%B8%83%E6%97%AC%E7%9A%84%E5%93%A5%E8%90%BD%E8%BB%8A%E5%AF%9F%E7%9C%8B%E5%82%B7%E8%80%85-%E9%81%AD%E5%B0%BE%E9%9A%A8%E7%9A%84%E5%A3%AB%E6%92%9E%E6%96%83-28%E6%AD%B2%E7%94%B7%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-11-30T01:22:15.671Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "洗衣機最後一分鐘總特別漫長　網民抱怨引發共鳴　專家揭延時原因",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202969656441180160593748.jpeg/0SRWX0Qg5F76nOEj9wCKWVgH9l27WOLM7XpVjrd6VY4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60415246/%E6%B4%97%E8%A1%A3%E6%A9%9F%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%86%E9%90%98%E7%B8%BD%E7%89%B9%E5%88%A5%E6%BC%AB%E9%95%B7-%E7%B6%B2%E6%B0%91%E6%8A%B1%E6%80%A8%E5%BC%95%E7%99%BC%E5%85%B1%E9%B3%B4-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%BB%B6%E6%99%82%E5%8E%9F%E5%9B%A0",
-    "timestamp": "2026-11-30T01:03:43.301Z",
     "strategy": ".content-card__main"
   }
 ];
