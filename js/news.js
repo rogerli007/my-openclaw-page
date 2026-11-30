@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T12:49:23.153Z
+// Last updated: 2026-11-30T13:21:59.502Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜追蹤食環署職員集體「蛇王」開會7個鐘實質去飲茶睇戲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204183267423555584593107.jpeg/xBFYxz59bZbMtjYUDsqjFIk96kQmlTmlU0OoMlNDqDI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416647/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E8%BF%BD%E8%B9%A4%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%81%B7%E5%93%A1%E9%9B%86%E9%AB%94-%E8%9B%87%E7%8E%8B-%E9%96%8B%E6%9C%837%E5%80%8B%E9%90%98%E5%AF%A6%E8%B3%AA%E5%8E%BB%E9%A3%B2%E8%8C%B6%E7%9D%87%E6%88%B2",
+    "timestamp": "2026-11-30T13:21:59.502Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "范鴻齡卸任｜薪酬改革等心願未達成　冀下任接棒、維持團隊士氣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196448728576167936839026.jpeg/D0rf7YdtvkS1wswOOoNvNNqiTNDlQ9i9vmmOSr5pjko?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416452/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E5%82%91%E4%B8%8D%E6%9C%83%E5%9B%A0%E8%94%A1%E6%AD%BB%E8%80%8C%E7%8D%B2%E7%9B%8A-%E5%BE%8B%E5%B8%AB%E8%91%97%E9%99%AA%E5%AF%A9%E5%9C%98%E5%9F%BA%E6%96%BC%E8%AD%89%E6%93%9A%E8%A3%81%E6%B1%BA",
     "timestamp": "2026-11-30T07:03:50.247Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黎家盈凱旋創中國女性單次在軌紀錄　一文回顧港產太空人的189天",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260523/1134817381722361856496728.png/7BGh1CGXAqI_pLAL8t6x4CpRm0snYWKkskM20bJDNtE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416389/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%B1%E6%97%8B%E5%89%B5%E4%B8%AD%E5%9C%8B%E5%A5%B3%E6%80%A7%E5%96%AE%E6%AC%A1%E5%9C%A8%E8%BB%8C%E7%B4%80%E9%8C%84-%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%A7%E6%B8%AF%E7%94%A2%E5%A4%AA%E7%A9%BA%E4%BA%BA%E7%9A%84189%E5%A4%A9",
-    "timestamp": "2026-11-30T06:35:44.639Z",
     "strategy": ".content-card__main"
   }
 ];
