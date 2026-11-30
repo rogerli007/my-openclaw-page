@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T05:59:23.760Z
+// Last updated: 2026-11-30T06:35:44.639Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黎家盈凱旋創中國女性單次在軌紀錄　一文回顧港產太空人的189天",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260523/1134817381722361856496728.png/7BGh1CGXAqI_pLAL8t6x4CpRm0snYWKkskM20bJDNtE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416389/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%B1%E6%97%8B%E5%89%B5%E4%B8%AD%E5%9C%8B%E5%A5%B3%E6%80%A7%E5%96%AE%E6%AC%A1%E5%9C%A8%E8%BB%8C%E7%B4%80%E9%8C%84-%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%A7%E6%B8%AF%E7%94%A2%E5%A4%AA%E7%A9%BA%E4%BA%BA%E7%9A%84189%E5%A4%A9",
+    "timestamp": "2026-11-30T06:35:44.639Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "央視曝耗資千萬農村供水工程荒廢　村民須自行鋪管或打井水",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203724161826951168147625.png/xz0ojUeW3betAR9ExCJCxXq-AdIpX9dP2LAJidiwCYk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416147/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6-%E7%89%B9%E5%B7%A5%E5%85%A8%E7%90%83%E9%99%80%E6%A7%8D%E6%8B%89%E4%BA%BA-%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%9B%9D%E5%85%89-%E5%85%A8%E7%90%83%E8%AD%A6%E7%95%8C-%E6%9C%80%E5%BC%B7%E5%A4%A7%E8%85%A6",
     "timestamp": "2026-11-29T23:19:19.380Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西班牙大選｜首相桑切斯承認敗選　特朗普稱好消息",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416302/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AA%8D%E6%95%97%E9%81%B8-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%A5%BD%E6%B6%88%E6%81%AF",
-    "timestamp": "2026-11-29T22:59:10.910Z",
     "strategy": ".content-card__main"
   }
 ];
