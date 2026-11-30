@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T19:29:32.241Z
+// Last updated: 2026-11-30T19:45:04.473Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
+    "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
+    "timestamp": "2026-11-30T19:45:04.473Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204054364835024896061584.png/fKBibeMBNgfY1x-MSl5BFGMppoViQyuNxyNrS8cja0s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%B0%88%E4%B8%8A%E6%95%99%E8%82%B2/60416406/%E8%B7%9F%E8%91%97theo%E5%8E%BBsit%E5%A0%82-%E4%B9%98%E9%A2%A8%E7%A0%B4%E6%B5%AA%E7%9A%84%E5%8B%87%E6%B0%A3-%E5%9C%A8%E7%9C%9F%E5%AF%A6%E5%A0%B4%E6%99%AF%E4%B8%AD%E9%8D%9B%E9%80%A0-%E5%8D%B3%E6%88%B0%E5%8A%9B",
     "timestamp": "2026-11-30T13:59:03.138Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣選舉觀察｜國民黨敗選後的三堂課　民進黨也未必真贏了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203470174955507712813967.jpeg/KYoOqYzC_AZXjrOgAaziWqccU5oqKF1mUBFts1ARbbM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60416559/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89%E8%A7%80%E5%AF%9F-%E5%9C%8B%E6%B0%91%E9%BB%A8%E6%95%97%E9%81%B8%E5%BE%8C%E7%9A%84%E4%B8%89%E5%A0%82%E8%AA%B2-%E6%B0%91%E9%80%B2%E9%BB%A8%E4%B9%9F%E6%9C%AA%E5%BF%85%E7%9C%9F%E8%B4%8F%E4%BA%86",
-    "timestamp": "2026-11-30T13:33:26.528Z",
     "strategy": ".content-card__main"
   }
 ];
