@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T10:59:20.793Z
+// Last updated: 2026-11-30T11:20:29.067Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "私隱公署今年接339宗通報較去年同期增5成　政府擬修例設強制通報",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204135296971575296495718.jpeg/XZgAJWkRyZo7Zv8U3Pz5mY9QJ_ZrsyZ5SvEj80rxI_M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416584/%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2%E4%BB%8A%E5%B9%B4%E6%8E%A5339%E5%AE%97%E9%80%9A%E5%A0%B1%E8%BC%83%E5%8E%BB%E5%B9%B4%E5%90%8C%E6%9C%9F%E5%A2%9E5%E6%88%90-%E6%94%BF%E5%BA%9C%E6%93%AC%E4%BF%AE%E4%BE%8B%E8%A8%AD%E5%BC%B7%E5%88%B6%E9%80%9A%E5%A0%B1",
+    "timestamp": "2026-11-30T11:20:29.067Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周潤發加持難敵寒冬！「低調高手」鰂魚涌店結業　全港僅餘3店",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204056135523373056721834.png/VeL_oP25ipoZWkjIcisBfMSl-_xrENIQKwBaOCsAWjg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60416385/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%95%99%E5%B8%AB%E7%A9%BF%E6%88%B4%E8%B6%85%E5%A4%A7%E5%81%87%E8%83%B8%E4%B8%8A%E8%AA%B2-%E8%BD%89%E6%A0%A1%E9%81%AD%E6%A0%A1%E6%96%B9%E7%99%BC%E4%BF%A1%E6%B4%A9%E8%BA%AB%E5%88%86-%E7%8D%B2%E8%B3%A011%E8%90%AC%E5%85%83",
     "timestamp": "2026-11-30T05:22:46.459Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命｜秀茂坪邨女子墮樓　當場身亡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220724/627926011131990016835402.jpeg/r2Y_q2JPqNoRCPB0YzlE1YEAEYdQOWTKE49OpROPTqU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416402/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A8%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%BA%AB%E4%BA%A1",
-    "timestamp": "2026-11-30T04:49:53.531Z",
     "strategy": ".content-card__main"
   }
 ];
