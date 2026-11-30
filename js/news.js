@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T11:59:02.661Z
+// Last updated: 2026-11-30T12:25:46.565Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：以色列組建新政府前不應攻擊伊朗　美國未開綠燈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260705/1150329383488065536243057.jpeg/mjT6u3oTiD7mF2PAJFJ7SYLxH0CtO01G8BvYrvAb2K4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416638/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E5%BB%BA%E6%96%B0%E6%94%BF%E5%BA%9C%E5%89%8D%E4%B8%8D%E6%87%89%E6%94%BB%E6%93%8A%E4%BC%8A%E6%9C%97-%E7%BE%8E%E5%9C%8B%E6%9C%AA%E9%96%8B%E7%B6%A0%E7%87%88",
+    "timestamp": "2026-11-30T12:25:46.565Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜控辯雙方已完成結案陳詞　法官料周四退庭商議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204066166910226432462158.png/mtloBHswJxtO_aW7FQaz_Gcvw_mpQy0ir1sRmq9bEZo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416404/%E5%A4%AE%E8%A6%96%E6%9B%9D%E8%80%97%E8%B3%87%E5%8D%83%E8%90%AC%E8%BE%B2%E6%9D%91%E4%BE%9B%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%8D%92%E5%BB%A2-%E6%9D%91%E6%B0%91%E9%A0%88%E8%87%AA%E8%A1%8C%E9%8B%AA%E7%AE%A1%E6%88%96%E6%89%93%E4%BA%95%E6%B0%B4",
     "timestamp": "2026-11-30T05:59:23.760Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "網約車牌照申請教學！揸Uber合法化第一步！一文睇清考牌出車花費",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204066226528063488720495.jpeg/graaNG7HX5bzjW_AxufTN7L0bEjjzpcT8xq7_vMau_4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416405/%E7%B6%B2%E7%B4%84%E8%BB%8A%E7%89%8C%E7%85%A7%E7%94%B3%E8%AB%8B%E6%95%99%E5%AD%B8-%E4%BA%BA%E7%89%8C%E5%B9%B4%E8%B2%BB82%E5%85%83%E7%84%A1%E4%B8%8A%E9%99%90-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%85%8D%E8%A9%A6%E7%9B%B4%E5%87%BA",
-    "timestamp": "2026-11-30T05:47:23.963Z",
     "strategy": ".content-card__main"
   }
 ];
