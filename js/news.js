@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T21:45:51.958Z
+// Last updated: 2026-11-30T21:59:04.188Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英偉達擴大國安與出口管制合規計劃　增設合規官等職位助監管",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201135270192222208106843.jpeg/wg2zvSISJvoFB0FlIzvfdogxEu9mekS3t_BajrfwWo4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416695/%E8%8B%B1%E5%81%89%E9%81%94%E6%93%B4%E5%A4%A7%E5%9C%8B%E5%AE%89%E8%88%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%88%E8%A6%8F%E8%A8%88%E5%8A%83-%E5%A2%9E%E8%A8%AD%E5%90%88%E8%A6%8F%E5%AE%98%E7%AD%89%E8%81%B7%E4%BD%8D%E5%8A%A9%E7%9B%A3%E7%AE%A1",
+    "timestamp": "2026-11-30T21:59:04.188Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朝中社：金正恩已乘坐專列啟程訪華　日媒：專列12.1凌晨駛入中國",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204192644582871040718932.png/0NvaRrtQQ2YIvJ_iaWmX3JMtBiWhpEB-x98OKsffDio?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60416657/gta-6%E6%94%BB%E7%95%A5-11%E5%80%8B%E7%B5%90%E5%B1%80%E6%A2%9D%E4%BB%B6%E5%8F%8A%E8%B7%AF%E7%B7%9A%E5%9C%96-%E5%AE%B6%E5%BA%AD%E5%84%B2%E8%93%84200%E8%90%AC%E5%B0%8D%E7%B5%90%E5%B1%80%E5%A5%BD%E9%87%8D%E8%A6%81",
     "timestamp": "2026-11-30T16:21:46.857Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美股｜科技股造好　道指早段升逾百點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260325/1113610276663463936480972.jpeg/DdTsp43e3G4b1oxuI1PHcJOdWljiOKf0YwUPwmMFD8I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416676/%E7%BE%8E%E8%82%A1-%E7%A7%91%E6%8A%80%E8%82%A1%E9%80%A0%E5%A5%BD-%E9%81%93%E6%8C%87%E6%97%A9%E6%AE%B5%E5%8D%87%E9%80%BE%E7%99%BE%E9%BB%9E",
-    "timestamp": "2026-11-30T15:59:20.162Z",
     "strategy": ".content-card__main"
   }
 ];
