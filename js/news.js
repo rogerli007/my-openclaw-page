@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T18:24:11.389Z
+// Last updated: 2026-11-30T18:38:36.549Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "艾森科特：與內塔尼亞胡共組政府談判破局　利庫德集團無意團結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203945467038142464538024.jpeg/MXhBHrx5wU5wvNg-gMFQkivbNYjbFtF_f_qIyX_6iMk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416688/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%88%87%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%85%B1%E7%B5%84%E6%94%BF%E5%BA%9C%E8%AB%87%E5%88%A4%E7%A0%B4%E5%B1%80-%E5%88%A9%E5%BA%AB%E5%BE%B7%E9%9B%86%E5%9C%98%E7%84%A1%E6%84%8F%E5%9C%98%E7%B5%90",
+    "timestamp": "2026-11-30T18:38:36.549Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "艾森科特：與內塔尼亞胡共組政府談判破局　利庫德集團無意團結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260705/1150329383488065536243057.jpeg/mjT6u3oTiD7mF2PAJFJ7SYLxH0CtO01G8BvYrvAb2K4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416638/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E5%BB%BA%E6%96%B0%E6%94%BF%E5%BA%9C%E5%89%8D%E4%B8%8D%E6%87%89%E6%94%BB%E6%93%8A%E4%BC%8A%E6%9C%97-%E7%BE%8E%E5%9C%8B%E6%9C%AA%E9%96%8B%E7%B6%A0%E7%87%88",
     "timestamp": "2026-11-30T12:25:46.565Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案｜控辯雙方已完成結案陳詞　法官料周四退庭商議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186397506934673408049687.png/SDgfeDpeH0jZKQSW_lXj52KuqRkKf3CioIEBd6CBAXc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416630/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E6%8E%A7%E8%BE%AF%E9%9B%99%E6%96%B9%E5%B7%B2%E5%AE%8C%E6%88%90%E7%B5%90%E6%A1%88%E9%99%B3%E8%A9%9E-%E6%B3%95%E5%AE%98%E6%96%99%E5%91%A8%E5%9B%9B%E9%80%80%E5%BA%AD%E5%95%86%E8%AD%B0",
-    "timestamp": "2026-11-30T11:59:02.661Z",
     "strategy": ".content-card__main"
   }
 ];
