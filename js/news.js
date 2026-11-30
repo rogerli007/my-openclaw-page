@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T16:45:49.672Z
+// Last updated: 2026-11-30T16:59:16.279Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黎家盈凱旋｜揭三孩媽兼顧航天特訓與家庭分工 身教勝過千言萬語",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204234308546465792704913.jpeg/wA8aAlNv1X5-T0qhSSbLjQtdYE7ukchyLAUjRiwFI0Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416678/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%B1%E6%97%8B-%E6%8F%AD%E4%B8%89%E5%AD%A9%E5%AA%BD%E5%85%BC%E9%A1%A7%E8%88%AA%E5%A4%A9%E7%89%B9%E8%A8%93%E8%88%87%E5%AE%B6%E5%BA%AD%E5%88%86%E5%B7%A5-%E8%BA%AB%E6%95%99%E5%8B%9D%E9%81%8E%E5%8D%83%E8%A8%80%E8%90%AC%E8%AA%9E",
+    "timestamp": "2026-11-30T16:59:16.279Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黎家盈凱旋｜揭三孩媽兼顧航天特訓與家庭分工 身教勝過千言萬語",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204097123671347200253478.png/X6Y-s4Kr7Iu23Mv2OKQIl3g99825ZjOqQUQ-40FEPuM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416485/41%E6%AD%B2%E5%82%85%E5%98%89%E8%8E%89%E4%B8%AD%E5%85%AD%E5%87%BA%E9%81%93%E7%95%99%E9%81%BA%E6%86%BE-%E5%8D%8A%E5%B7%A5%E8%AE%80%E5%AD%B8%E5%A3%AB%E5%AD%B8%E4%BD%8D%E9%A6%96%E6%88%B4%E5%9B%9B%E6%96%B9%E5%B8%BD-%E6%88%91%E7%95%A2%E6%A5%AD%E5%95%A6",
     "timestamp": "2026-11-30T10:45:27.073Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "從非正式秘訪到提前官宣　金正恩首次對華國事訪問背後的戰略轉軌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204136851540021248981405.jpeg/AtHHllsnx3F4Gm_a1kp-C6GkxVmTMiFSmEsVmphLFZo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416573/%E5%BE%9E%E9%9D%9E%E6%AD%A3%E5%BC%8F%E7%A7%98%E8%A8%AA%E5%88%B0%E6%8F%90%E5%89%8D%E5%AE%98%E5%AE%A3-%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%B0%8D%E8%8F%AF%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F%E8%83%8C%E5%BE%8C%E7%9A%84%E6%88%B0%E7%95%A5%E8%BD%89%E8%BB%8C",
-    "timestamp": "2026-11-30T10:33:08.489Z",
     "strategy": ".content-card__main"
   }
 ];
