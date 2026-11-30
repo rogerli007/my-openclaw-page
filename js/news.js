@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T10:21:57.977Z
+// Last updated: 2026-11-30T10:33:08.489Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "從非正式秘訪到提前官宣　金正恩首次對華國事訪問背後的戰略轉軌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204136851540021248981405.jpeg/AtHHllsnx3F4Gm_a1kp-C6GkxVmTMiFSmEsVmphLFZo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416573/%E5%BE%9E%E9%9D%9E%E6%AD%A3%E5%BC%8F%E7%A7%98%E8%A8%AA%E5%88%B0%E6%8F%90%E5%89%8D%E5%AE%98%E5%AE%A3-%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%B0%8D%E8%8F%AF%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F%E8%83%8C%E5%BE%8C%E7%9A%84%E6%88%B0%E7%95%A5%E8%BD%89%E8%BB%8C",
+    "timestamp": "2026-11-30T10:33:08.489Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申破紀錄籌千二萬　妻陀二胎害喜喊收工　爆中風父最新病況",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204016995293990912678012.png/y6AypbP4-g2UyGZyxbsOHKVb-8BHlSz0iXF3A4lxdwM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416379/%E9%BB%8E%E5%AE%B6%E7%9B%88%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83-%E5%AD%B8%E8%80%85%E6%8C%87%E7%84%A1%E5%85%89%E8%91%97%E9%99%B8%E9%9B%A3%E5%BA%A6%E9%AB%98-%E5%A4%9A%E9%A0%85%E5%AF%A6%E9%A9%97%E5%8A%A9%E6%8B%93%E5%B1%95%E5%A4%AA%E7%A9%BA%E9%A0%98%E5%9F%9F",
     "timestamp": "2026-11-30T04:23:50.364Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "BESTie見面會2026澳門｜門票12.1開賣$780起＋購票連結＋座位表",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1203091257761468416582436.jpeg/nI27Kn0XbsHVeeSTxbGohaALmGoAqeWHEjStmxI0rZs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60415809/bestie%E8%A6%8B%E9%9D%A2%E6%9C%832026%E6%BE%B3%E9%96%80-%E9%96%80%E7%A5%A812-1%E9%96%8B%E8%B3%A3-780%E8%B5%B7-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
-    "timestamp": "2026-11-30T03:59:11.861Z",
     "strategy": ".content-card__main"
   }
 ];
