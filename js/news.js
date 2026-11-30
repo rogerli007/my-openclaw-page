@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T13:33:26.528Z
+// Last updated: 2026-11-30T13:59:03.138Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跟著Theo去Sit堂｜乘風破浪的勇氣：在真實場景中鍛造「即戰力」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204054364835024896061584.png/fKBibeMBNgfY1x-MSl5BFGMppoViQyuNxyNrS8cja0s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%B0%88%E4%B8%8A%E6%95%99%E8%82%B2/60416406/%E8%B7%9F%E8%91%97theo%E5%8E%BBsit%E5%A0%82-%E4%B9%98%E9%A2%A8%E7%A0%B4%E6%B5%AA%E7%9A%84%E5%8B%87%E6%B0%A3-%E5%9C%A8%E7%9C%9F%E5%AF%A6%E5%A0%B4%E6%99%AF%E4%B8%AD%E9%8D%9B%E9%80%A0-%E5%8D%B3%E6%88%B0%E5%8A%9B",
+    "timestamp": "2026-11-30T13:59:03.138Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台灣選舉觀察｜國民黨敗選後的三堂課　民進黨也未必真贏了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230108/688782968562651136512439.jpeg/jc2NuNAAA1GG1j-RP4pjq-KKh43R9sn3LvUK2C71Ctg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415594/%E9%A6%99%E6%B8%AF%E4%BB%94%E5%A4%AA%E7%99%BD%E6%B5%B7%E9%AE%AE%E8%88%AB%E8%AD%89%E5%B7%B2%E6%8A%B5%E4%B8%AD%E5%B1%B1%E5%BE%A9%E4%BF%AE-%E8%88%B9%E4%B8%BB%E6%96%99%E6%98%8E%E5%B9%B49%E6%9C%88%E5%89%8D%E5%9B%9E%E6%B8%AF%E5%BE%A9%E6%A5%AD%E5%BE%A9%E6%A5%AD",
     "timestamp": "2026-11-30T07:39:13.576Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角Chiikawa診所第2輪事前預約教學｜12月1 Klook搶飛別按錯這鍵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202654392340189184569348.jpeg/HeeKPB3pMa0rGNXMmhcaGasy5EzZRWU3lVT6SJVU-kg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60415190/%E7%9B%B4%E6%93%8A%E6%97%BA%E8%A7%92chiikawa%E5%BA%97%E8%A8%BA%E6%89%80%E6%96%B0%E4%B8%BB%E9%A1%8C%E5%BE%A1%E4%B8%89%E5%AE%B6%E5%8C%96%E8%BA%AB%E9%86%AB%E5%A3%AB-klook%E9%A0%90%E7%B4%84%E9%81%BF%E9%9B%B7%E6%95%99%E5%AD%B8",
-    "timestamp": "2026-11-30T07:25:06.630Z",
     "strategy": ".content-card__main"
   }
 ];
