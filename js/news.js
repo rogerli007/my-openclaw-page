@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T15:21:05.872Z
+// Last updated: 2026-11-30T15:46:11.801Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周志康老婆秘密學打鼓驚喜伴奏　兩人台上咀嘴放閃惹周志文嫉妒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204183884921573376805942.jpeg/-PHH560jLxOczNosKgrAAWscERDxfTXAutjP2rrYz9o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60416653/%E5%91%A8%E5%BF%97%E5%BA%B7%E8%80%81%E5%A9%86%E7%A7%98%E5%AF%86%E5%AD%B8%E6%89%93%E9%BC%93%E9%A9%9A%E5%96%9C%E4%BC%B4%E5%A5%8F-%E5%85%A9%E4%BA%BA%E5%8F%B0%E4%B8%8A%E5%92%80%E5%98%B4%E6%94%BE%E9%96%83%E6%83%B9%E5%91%A8%E5%BF%97%E6%96%87%E5%AB%89%E5%A6%92",
+    "timestamp": "2026-11-30T15:46:11.801Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署人員借開會去飲茶集體「蛇王」　陳凱欣：須查是否單一事件",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204123323600998400941673.png/jj8JTnq7AN_Dtoe2TK1epvEoy8Ss_o9VM0Lo5jNC6OY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416539/%E5%85%A7%E5%9C%B0%E6%97%85%E9%81%8A%E5%B9%B3%E5%8F%B0%E5%A2%A8%E9%AD%9A%E6%97%85%E8%A1%8C%E7%88%86%E7%85%B2-90%E5%BE%8C%E5%A5%B3%E5%89%B5%E5%A7%8B%E4%BA%BA%E7%96%91%E9%AB%98%E6%81%AF%E9%9B%86%E8%B3%875000%E8%90%AC%E5%BE%8C%E5%A4%B1%E8%81%AF",
     "timestamp": "2026-11-30T09:25:45.790Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廣東女沖涼被困無窗浴室！叫Siri報警失敗　體力耗盡呼吸困難險死",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204110216002539520038756.jpeg/eyOZ22pjyWxQzcN9bZztpab2cbt6zu3fqjCu8qowrvI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416492/%E5%BB%A3%E6%9D%B1%E5%A5%B3%E6%B2%96%E6%B6%BC%E8%A2%AB%E5%9B%B0%E7%84%A1%E7%AA%97%E6%B5%B4%E5%AE%A4-%E5%8F%ABsiri%E5%A0%B1%E8%AD%A6%E5%A4%B1%E6%95%97-%E9%AB%94%E5%8A%9B%E8%80%97%E7%9B%A1%E5%91%BC%E5%90%B8%E5%9B%B0%E9%9B%A3%E9%9A%AA%E6%AD%BB",
-    "timestamp": "2026-11-30T08:59:23.468Z",
     "strategy": ".content-card__main"
   }
 ];
