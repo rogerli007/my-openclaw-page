@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T14:22:06.707Z
+// Last updated: 2026-11-30T14:45:36.823Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "卓健醫療資料庫遭入侵　現暫停連接醫健通　衞生署限四周內交報告",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3997418/org/5ca039a1b8e2ff39b7812712dfa79814.jpg/C6yR48jnBgjlSTtjxtJSbqutzwoHJWmyeQKzl1MCs5c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416668/%E5%8D%93%E5%81%A5%E9%86%AB%E7%99%82%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%AD%E5%85%A5%E4%BE%B5-%E7%8F%BE%E6%9A%AB%E5%81%9C%E9%80%A3%E6%8E%A5%E9%86%AB%E5%81%A5%E9%80%9A-%E8%A1%9E%E7%94%9F%E7%BD%B2%E9%99%90%E5%9B%9B%E5%91%A8%E5%85%A7%E4%BA%A4%E5%A0%B1%E5%91%8A",
+    "timestamp": "2026-11-30T14:45:36.823Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荃灣福來邨廚房牆疑違規被拆　房署明派員到單位視察　屬實須修復",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204101724642480128365127.png/xQY8JPJoqFiEWyQQ0TdrTfkTxhQ0s3srkwz-IZMM_iE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416475/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E9%9B%A2%E5%A9%9A%E5%AE%98%E5%8F%B8%E6%9C%AA%E5%B9%B3-%E7%8F%BE%E8%BA%AB%E6%B3%95%E9%99%A2%E9%96%8B%E6%88%B0%E6%9D%8E%E9%9D%9A%E8%95%BE-%E7%96%91%E8%80%8D%E7%89%B9%E6%AC%8A%E8%A1%8C%E5%AF%86%E9%81%93%E6%83%B9%E7%88%AD%E8%AD%B0",
     "timestamp": "2026-11-30T08:26:34.962Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金正恩訪華或為特金會鋪路　專家：他見特朗普前總是先見習近平",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200120053257736192720864.jpeg/QVY_FT6GjPuG7P8VZQ5-iYEoYqyD5JCKwDjLOsA4yzo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60416446/%E9%87%91%E6%AD%A3%E6%81%A9%E8%A8%AA%E8%8F%AF%E6%88%96%E7%82%BA%E7%89%B9%E9%87%91%E6%9C%83%E9%8B%AA%E8%B7%AF-%E5%B0%88%E5%AE%B6-%E4%BB%96%E8%A6%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E7%B8%BD%E6%98%AF%E5%85%88%E8%A6%8B%E7%BF%92%E8%BF%91%E5%B9%B3",
-    "timestamp": "2026-11-30T07:50:11.077Z",
     "strategy": ".content-card__main"
   }
 ];
