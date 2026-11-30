@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T21:59:04.188Z
+// Last updated: 2026-11-30T22:21:13.833Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日大致天晴最高26度　未來一兩日部份地區炎熱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204314333937930240786295.jpeg/AmjLSUHnYpxWP8JPq9UpErZP8SoR4BuCaCPoeWgj6Hk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416689/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%9C%80%E9%AB%9826%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E9%83%A8%E4%BB%BD%E5%9C%B0%E5%8D%80%E7%82%8E%E7%86%B1",
+    "timestamp": "2026-11-30T22:21:13.833Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英偉達擴大國安與出口管制合規計劃　增設合規官等職位助監管",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204209694147612672984536.jpeg/dmNJioA6un9Wd9FFSkcdV_WoyFcgPuSmdCzX03Qs19M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416677/%E5%A7%9C%E6%BF%A4%E5%81%B7%E5%81%B7%E6%8D%A7%E8%94%A1%E5%BE%90%E5%9D%A4%E5%A0%B4-%E8%A2%AB%E4%B8%80%E7%9C%BC%E8%AA%8D%E5%87%BA-%E6%88%B4%E8%91%97%E5%8F%A3%E7%BD%A9%E6%88%91%E4%B9%9F%E8%AA%8D%E5%87%BA%E4%BD%A0",
     "timestamp": "2026-11-30T16:33:16.396Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "GTA 6攻略｜11個結局條件及路線圖　家庭儲蓄200萬對結局好重要",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204192644582871040718932.png/0NvaRrtQQ2YIvJ_iaWmX3JMtBiWhpEB-x98OKsffDio?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60416657/gta-6%E6%94%BB%E7%95%A5-11%E5%80%8B%E7%B5%90%E5%B1%80%E6%A2%9D%E4%BB%B6%E5%8F%8A%E8%B7%AF%E7%B7%9A%E5%9C%96-%E5%AE%B6%E5%BA%AD%E5%84%B2%E8%93%84200%E8%90%AC%E5%B0%8D%E7%B5%90%E5%B1%80%E5%A5%BD%E9%87%8D%E8%A6%81",
-    "timestamp": "2026-11-30T16:21:46.857Z",
     "strategy": ".content-card__main"
   }
 ];
