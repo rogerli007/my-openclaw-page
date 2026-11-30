@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T13:21:59.502Z
+// Last updated: 2026-11-30T13:33:26.528Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台灣選舉觀察｜國民黨敗選後的三堂課　民進黨也未必真贏了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203470174955507712813967.jpeg/KYoOqYzC_AZXjrOgAaziWqccU5oqKF1mUBFts1ARbbM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60416559/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89%E8%A7%80%E5%AF%9F-%E5%9C%8B%E6%B0%91%E9%BB%A8%E6%95%97%E9%81%B8%E5%BE%8C%E7%9A%84%E4%B8%89%E5%A0%82%E8%AA%B2-%E6%B0%91%E9%80%B2%E9%BB%A8%E4%B9%9F%E6%9C%AA%E5%BF%85%E7%9C%9F%E8%B4%8F%E4%BA%86",
+    "timestamp": "2026-11-30T13:33:26.528Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜追蹤食環署職員集體「蛇王」開會7個鐘實質去飲茶睇戲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202654392340189184569348.jpeg/HeeKPB3pMa0rGNXMmhcaGasy5EzZRWU3lVT6SJVU-kg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60415190/%E7%9B%B4%E6%93%8A%E6%97%BA%E8%A7%92chiikawa%E5%BA%97%E8%A8%BA%E6%89%80%E6%96%B0%E4%B8%BB%E9%A1%8C%E5%BE%A1%E4%B8%89%E5%AE%B6%E5%8C%96%E8%BA%AB%E9%86%AB%E5%A3%AB-klook%E9%A0%90%E7%B4%84%E9%81%BF%E9%9B%B7%E6%95%99%E5%AD%B8",
     "timestamp": "2026-11-30T07:25:06.630Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案｜鄺港傑不會因蔡死而獲益　律師著陪審團基於證據裁決",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196448728576167936839026.jpeg/D0rf7YdtvkS1wswOOoNvNNqiTNDlQ9i9vmmOSr5pjko?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416452/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E5%82%91%E4%B8%8D%E6%9C%83%E5%9B%A0%E8%94%A1%E6%AD%BB%E8%80%8C%E7%8D%B2%E7%9B%8A-%E5%BE%8B%E5%B8%AB%E8%91%97%E9%99%AA%E5%AF%A9%E5%9C%98%E5%9F%BA%E6%96%BC%E8%AD%89%E6%93%9A%E8%A3%81%E6%B1%BA",
-    "timestamp": "2026-11-30T07:03:50.247Z",
     "strategy": ".content-card__main"
   }
 ];
