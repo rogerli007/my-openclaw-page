@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T01:22:15.671Z
+// Last updated: 2026-11-30T01:33:22.315Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "龍翔道七旬的哥落車察看傷者　遭尾隨的士撞斃　28歲男涉危駕被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203990920681230336854036.jpeg/EahSs9irZRvZ13eAlgjYT-hcpDV-vrq8YVNQkmFTUJI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416306/%E9%BE%8D%E7%BF%94%E9%81%93%E4%B8%83%E6%97%AC%E7%9A%84%E5%93%A5%E8%90%BD%E8%BB%8A%E5%AF%9F%E7%9C%8B%E5%82%B7%E8%80%85-%E9%81%AD%E5%B0%BE%E9%9A%A8%E7%9A%84%E5%A3%AB%E6%92%9E%E6%96%83-28%E6%AD%B2%E7%94%B7%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-11-30T01:33:22.315Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "龍翔道七旬的哥落車察看傷者　遭尾隨的士撞斃　28歲男涉危駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394731346759680174203.jpeg/eDa6rBFMkvQXwrRzMODxqYU667CmCbyrzO-ZJMzvmSQ",
     "url": "https://www.hk01.com/01TV/60415969/%E5%82%85%E7%A9%8E%E7%88%86%E9%81%ADcookies%E9%9A%8A%E5%8F%8B%E6%8E%92%E6%93%A0%E5%85%A7%E5%B9%95-%E6%AF%AB%E7%84%A1%E9%A0%90%E8%AD%A6%E8%A2%AB%E5%AD%A4%E7%AB%8B-%E5%B7%A5%E4%BD%9C%E4%BE%9D%E7%84%B6%E5%BC%B7%E6%92%90",
     "timestamp": "2026-11-29T19:17:57.452Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜阿仙奴2：2逼和曼城　祖利安添巴末段救駕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203898791447498752014963.jpeg/KJUeuqs897gor1ymTptHaIRJbgAgR5WvEO2BlhDtgZY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60416290/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B42-2%E9%80%BC%E5%92%8C%E6%9B%BC%E5%9F%8E-%E7%A5%96%E5%88%A9%E5%AE%89%E6%B7%BB%E5%B7%B4%E6%9C%AB%E6%AE%B5%E6%95%91%E9%A7%95",
-    "timestamp": "2026-11-29T18:59:07.160Z",
     "strategy": ".content-card__main"
   }
 ];
