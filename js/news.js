@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T09:47:53.756Z
+// Last updated: 2026-11-30T09:59:06.250Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "四洲趣寶夾心餅｜食安中心指樣本不符營養標籤規定並呼籲停售批次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204132202946760704056789.jpeg/pA9Ts-CqkjUik3Sd07FwbRqS8d3bTYCyAEVB8gBFQfI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416549/%E5%9B%9B%E6%B4%B2%E8%B6%A3%E5%AF%B6%E5%A4%BE%E5%BF%83%E9%A4%85-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E6%8C%87%E6%A8%A3%E6%9C%AC%E4%B8%8D%E7%AC%A6%E7%87%9F%E9%A4%8A%E6%A8%99%E7%B1%A4%E8%A6%8F%E5%AE%9A%E4%B8%A6%E5%91%BC%E7%B1%B2%E5%81%9C%E5%94%AE%E6%89%B9%E6%AC%A1",
+    "timestamp": "2026-11-30T09:59:06.250Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "意大利75歲艷星參選羅馬市長　誓打造性感城市護野豬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204025955253751808542890.jpeg/w_2pNC2ldMEbmvYMEAOl6jzAXOpcS8sjHzhutR84brU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416337/%E5%BB%A3%E5%B7%9E%E9%9D%92%E5%B0%91%E5%B9%B4%E5%AE%AE%E7%AA%81%E5%9F%B7%E7%AC%A0-%E9%80%BE150%E5%AE%B6%E9%95%B7%E8%BF%BD%E8%A8%8E%E6%95%B8%E5%8D%81%E8%90%AC-%E8%B2%A0%E8%B2%AC%E4%BA%BA%E7%A8%B1%E9%9C%80%E5%8D%8A%E5%B9%B4%E9%80%80%E6%AC%BE",
     "timestamp": "2026-11-30T03:25:28.516Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台女星蘿莉塔質疑沈伯洋性取向　2品牌深夜急切割：未來不再合作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204015839775297536802571.jpeg/JZDBETCSpdN8XZn3cHrkLGDNsan5OO3rppOLJKaTiyQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416321/%E5%8F%B0%E5%A5%B3%E6%98%9F%E8%98%BF%E8%8E%89%E5%A1%94%E8%B3%AA%E7%96%91%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%80%A7%E5%8F%96%E5%90%91-2%E5%93%81%E7%89%8C%E6%B7%B1%E5%A4%9C%E6%80%A5%E5%88%87%E5%89%B2-%E6%9C%AA%E4%BE%86%E4%B8%8D%E5%86%8D%E5%90%88%E4%BD%9C",
-    "timestamp": "2026-11-30T02:59:09.352Z",
     "strategy": ".content-card__main"
   }
 ];
