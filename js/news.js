@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T10:45:27.073Z
+// Last updated: 2026-11-30T10:59:20.793Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周潤發加持難敵寒冬！「低調高手」鰂魚涌店結業　全港僅餘3店",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204129054064644096687314.jpeg/QMa_rjogcwxSnfCO8IndN0gQZ4gRwIO5_iKdNP4inTQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416575/%E5%91%A8%E6%BD%A4%E7%99%BC%E5%8A%A0%E6%8C%81%E9%9B%A3%E6%95%B5%E5%AF%92%E5%86%AC-%E4%BD%8E%E8%AA%BF%E9%AB%98%E6%89%8B-%E9%B0%82%E9%AD%9A%E6%B6%8C%E5%BA%97%E7%B5%90%E6%A5%AD-%E5%85%A8%E6%B8%AF%E5%83%85%E9%A4%983%E5%BA%97",
+    "timestamp": "2026-11-30T10:59:20.793Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "41歲傅嘉莉中六出道留遺憾　半工讀學士學位首戴四方帽：我畢業啦",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220724/627926011131990016835402.jpeg/r2Y_q2JPqNoRCPB0YzlE1YEAEYdQOWTKE49OpROPTqU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416402/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A8%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%BA%AB%E4%BA%A1",
     "timestamp": "2026-11-30T04:49:53.531Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國抖音驚現姊妹花推銷英偉達頂尖AI伺服器　遭限出口一台2350萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204036395643965440917642.jpeg/gey0A3OU5Ho_d1k7AgKdYFk4J__mDa-mDpfNrg6Xza4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416349/%E4%B8%AD%E5%9C%8B%E6%8A%96%E9%9F%B3%E9%A9%9A%E7%8F%BE%E5%A7%8A%E5%A6%B9%E8%8A%B1%E6%8E%A8%E9%8A%B7%E8%8B%B1%E5%81%89%E9%81%94%E9%A0%82%E5%B0%96ai%E4%BC%BA%E6%9C%8D%E5%99%A8-%E9%81%AD%E9%99%90%E5%87%BA%E5%8F%A3%E4%B8%80%E5%8F%B02350%E8%90%AC",
-    "timestamp": "2026-11-30T04:38:02.304Z",
     "strategy": ".content-card__main"
   }
 ];
