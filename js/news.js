@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T01:33:22.315Z
+// Last updated: 2026-11-30T01:48:52.203Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國最神秘3大帝王陵「挖不開不敢挖不能挖」　黃巢大軍也破不了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202657407675666432064817.jpeg/TRB7VyuMXyHyDr50Rjj-ZtWihwMFnOLDRJVoMUSVaDE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60414941/%E4%B8%AD%E5%9C%8B%E6%9C%80%E7%A5%9E%E7%A7%983%E5%A4%A7%E5%B8%9D%E7%8E%8B%E9%99%B5-%E6%8C%96%E4%B8%8D%E9%96%8B%E4%B8%8D%E6%95%A2%E6%8C%96%E4%B8%8D%E8%83%BD%E6%8C%96-%E9%BB%83%E5%B7%A2%E5%A4%A7%E8%BB%8D%E4%B9%9F%E7%A0%B4%E4%B8%8D%E4%BA%86",
+    "timestamp": "2026-11-30T01:48:52.203Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "龍翔道七旬的哥落車察看傷者　遭尾隨的士撞斃　28歲男涉危駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394731346759680174203.jpeg/eDa6rBFMkvQXwrRzMODxqYU667CmCbyrzO-ZJMzvmSQ",
     "url": "https://www.hk01.com/01TV/60415969/%E5%82%85%E7%A9%8E%E7%88%86%E9%81%ADcookies%E9%9A%8A%E5%8F%8B%E6%8E%92%E6%93%A0%E5%85%A7%E5%B9%95-%E6%AF%AB%E7%84%A1%E9%A0%90%E8%AD%A6%E8%A2%AB%E5%AD%A4%E7%AB%8B-%E5%B7%A5%E4%BD%9C%E4%BE%9D%E7%84%B6%E5%BC%B7%E6%92%90",
     "timestamp": "2026-11-29T19:29:24.375Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎爆遭Cookies隊友排擠內幕：毫無預警被孤立 工作依然強撐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394731346759680174203.jpeg/eDa6rBFMkvQXwrRzMODxqYU667CmCbyrzO-ZJMzvmSQ",
-    "url": "https://www.hk01.com/01TV/60415969/%E5%82%85%E7%A9%8E%E7%88%86%E9%81%ADcookies%E9%9A%8A%E5%8F%8B%E6%8E%92%E6%93%A0%E5%85%A7%E5%B9%95-%E6%AF%AB%E7%84%A1%E9%A0%90%E8%AD%A6%E8%A2%AB%E5%AD%A4%E7%AB%8B-%E5%B7%A5%E4%BD%9C%E4%BE%9D%E7%84%B6%E5%BC%B7%E6%92%90",
-    "timestamp": "2026-11-29T19:17:57.452Z",
     "strategy": ".content-card__main"
   }
 ];
