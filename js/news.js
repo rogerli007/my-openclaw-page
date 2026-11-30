@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T03:25:28.516Z
+// Last updated: 2026-11-30T03:59:11.861Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "BESTie見面會2026澳門｜門票12.1開賣$780起＋購票連結＋座位表",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1203091257761468416582436.jpeg/nI27Kn0XbsHVeeSTxbGohaALmGoAqeWHEjStmxI0rZs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60415809/bestie%E8%A6%8B%E9%9D%A2%E6%9C%832026%E6%BE%B3%E9%96%80-%E9%96%80%E7%A5%A812-1%E9%96%8B%E8%B3%A3-780%E8%B5%B7-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
+    "timestamp": "2026-11-30T03:59:11.861Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廣州青少年宮突執笠　逾150家長追討數十萬　負責人稱需半年退款",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203870750646210560043928.png/0DZ64AshrRX2AoOpTfw5sReUvaPtUnkfb5anf2-Wp38",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60416284/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%9B%9E%E5%A0%B1%E8%BA%AB%E9%AB%94%E7%8B%80%E6%B3%81%E8%89%AF%E5%A5%BD-%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F%E8%BC%89%E4%BA%BA%E9%A3%9B%E8%88%B9%E8%BF%94%E8%88%AA%E9%80%94%E4%B8%AD-%E7%9B%B4%E6%92%AD",
     "timestamp": "2026-11-29T20:45:21.593Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎拍戲在大巴上被指著罵：忍氣吞聲沒有反抗當晚全身出風疹",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203394887370674176017842.jpeg/Zbopjg-sXBpoOpPpKI6cewUKUqRKqxEoWpmOX1qZjl8",
-    "url": "https://www.hk01.com/01TV/60415970/%E5%82%85%E7%A9%8E%E6%8B%8D%E6%88%B2%E5%9C%A8%E5%A4%A7%E5%B7%B4%E4%B8%8A%E8%A2%AB%E6%8C%87%E8%91%97%E7%BD%B5-%E5%BF%8D%E6%B0%A3%E5%90%9E%E8%81%B2%E6%B2%92%E6%9C%89%E5%8F%8D%E6%8A%97%E7%95%B6%E6%99%9A%E5%85%A8%E8%BA%AB%E5%87%BA%E9%A2%A8%E7%96%B9",
-    "timestamp": "2026-11-29T20:19:57.990Z",
     "strategy": ".content-card__main"
   }
 ];
