@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T04:38:02.304Z
+// Last updated: 2026-11-30T04:49:53.531Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命｜秀茂坪邨女子墮樓　當場身亡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220724/627926011131990016835402.jpeg/r2Y_q2JPqNoRCPB0YzlE1YEAEYdQOWTKE49OpROPTqU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416402/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A8%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%BA%AB%E4%BA%A1",
+    "timestamp": "2026-11-30T04:49:53.531Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國抖音驚現姊妹花推銷英偉達頂尖AI伺服器　遭限出口一台2350萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260816/1165639003353911296627301.jpeg/0A_yNaQPVof4qHT60fv-kLfZLnmm0-v7N4UEPTeFBD0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416300/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%9C%83%E8%AB%87-%E5%82%B3%E5%9B%A0%E9%87%8D%E5%A4%A7%E5%88%86%E6%AD%A7%E8%80%8C%E7%B5%90%E6%9D%9F",
     "timestamp": "2026-11-29T21:45:17.910Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西班牙大選｜右翼人民黨得票暫領先　極右翼或歷史性入閣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416294/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E5%8F%B3%E7%BF%BC%E4%BA%BA%E6%B0%91%E9%BB%A8%E5%BE%97%E7%A5%A8%E6%9A%AB%E9%A0%98%E5%85%88-%E6%A5%B5%E5%8F%B3%E7%BF%BC%E6%88%96%E6%AD%B7%E5%8F%B2%E6%80%A7%E5%85%A5%E9%96%A3",
-    "timestamp": "2026-11-29T21:19:11.559Z",
     "strategy": ".content-card__main"
   }
 ];
