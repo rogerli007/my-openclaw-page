@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T05:35:37.190Z
+// Last updated: 2026-11-30T05:47:23.963Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "網約車牌照申請教學！揸Uber合法化第一步！一文睇清考牌出車花費",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204066226528063488720495.jpeg/graaNG7HX5bzjW_AxufTN7L0bEjjzpcT8xq7_vMau_4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416405/%E7%B6%B2%E7%B4%84%E8%BB%8A%E7%89%8C%E7%85%A7%E7%94%B3%E8%AB%8B%E6%95%99%E5%AD%B8-%E4%BA%BA%E7%89%8C%E5%B9%B4%E8%B2%BB82%E5%85%83%E7%84%A1%E4%B8%8A%E9%99%90-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%85%8D%E8%A9%A6%E7%9B%B4%E5%87%BA",
+    "timestamp": "2026-11-30T05:47:23.963Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大阪道頓堀固力果跑跑人第6代今晚熄燈！回顧歷代91年招牌演變",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203927818514206720173854.jpeg/PImn8Tz1Rkc8-j4sYnQAU5_h45oALXFdoGjpCqBo6Qo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416302/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8-%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AA%8D%E6%95%97%E9%81%B8-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%A5%BD%E6%B6%88%E6%81%AF",
     "timestamp": "2026-11-29T22:45:20.351Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日大致天晴　早上市區約20度　日間最高24度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203953153909723136675439.jpeg/SDw9kPY-5OB3SJsFUN9kNHN8sao9vDbHZXbammV22po?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416288/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E5%B8%82%E5%8D%80%E7%B4%8420%E5%BA%A6-%E6%97%A5%E9%96%93%E6%9C%80%E9%AB%9824%E5%BA%A6",
-    "timestamp": "2026-11-29T22:19:28.041Z",
     "strategy": ".content-card__main"
   }
 ];
