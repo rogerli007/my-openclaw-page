@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T05:22:46.459Z
+// Last updated: 2026-11-30T05:35:37.190Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大阪道頓堀固力果跑跑人第6代今晚熄燈！回顧歷代91年招牌演變",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204063931413303296148537.jpeg/snx8AUbZuIKPd2nx9c7TmMDKM9NaMFTzy7RxGMu0cRg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60416382/%E5%A4%A7%E9%98%AA%E9%81%93%E9%A0%93%E5%A0%80%E5%9B%BA%E5%8A%9B%E6%9E%9C%E8%B7%91%E8%B7%91%E4%BA%BA%E7%AC%AC6%E4%BB%A3%E4%BB%8A%E6%99%9A%E7%86%84%E7%87%88-%E5%9B%9E%E9%A1%A7%E6%AD%B7%E4%BB%A391%E5%B9%B4%E6%8B%9B%E7%89%8C%E6%BC%94%E8%AE%8A",
+    "timestamp": "2026-11-30T05:35:37.190Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "加拿大教師穿戴超大假胸上課　轉校遭校方發信洩身分　獲賠11萬元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203953153909723136675439.jpeg/SDw9kPY-5OB3SJsFUN9kNHN8sao9vDbHZXbammV22po?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416288/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E5%B8%82%E5%8D%80%E7%B4%8420%E5%BA%A6-%E6%97%A5%E9%96%93%E6%9C%80%E9%AB%9824%E5%BA%A6",
     "timestamp": "2026-11-29T22:19:28.041Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內塔尼亞胡與艾森科特會談　傳因重大分歧而結束",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260816/1165639003353911296627301.jpeg/0A_yNaQPVof4qHT60fv-kLfZLnmm0-v7N4UEPTeFBD0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416300/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%9C%83%E8%AB%87-%E5%82%B3%E5%9B%A0%E9%87%8D%E5%A4%A7%E5%88%86%E6%AD%A7%E8%80%8C%E7%B5%90%E6%9D%9F",
-    "timestamp": "2026-11-29T21:59:02.309Z",
     "strategy": ".content-card__main"
   }
 ];
