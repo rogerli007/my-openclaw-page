@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T16:21:46.857Z
+// Last updated: 2026-11-30T16:33:16.396Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姜濤偷偷捧蔡徐坤場　被一眼認出：戴著口罩我也認出你",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204209694147612672984536.jpeg/dmNJioA6un9Wd9FFSkcdV_WoyFcgPuSmdCzX03Qs19M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416677/%E5%A7%9C%E6%BF%A4%E5%81%B7%E5%81%B7%E6%8D%A7%E8%94%A1%E5%BE%90%E5%9D%A4%E5%A0%B4-%E8%A2%AB%E4%B8%80%E7%9C%BC%E8%AA%8D%E5%87%BA-%E6%88%B4%E8%91%97%E5%8F%A3%E7%BD%A9%E6%88%91%E4%B9%9F%E8%AA%8D%E5%87%BA%E4%BD%A0",
+    "timestamp": "2026-11-30T16:33:16.396Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "GTA 6攻略｜11個結局條件及路線圖　家庭儲蓄200萬對結局好重要",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204123642561040384659183.jpeg/_KtHEOYOQEtX3imGr596sSH0zbgxjv8g54BnZOeAZ2Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416558/%E6%96%B9%E5%8A%9B%E7%94%B3%E7%A0%B4%E7%B4%80%E9%8C%84%E7%B1%8C%E5%8D%83%E4%BA%8C%E8%90%AC-%E5%A6%BB%E9%99%80%E4%BA%8C%E8%83%8E%E5%AE%B3%E5%96%9C%E5%96%8A%E6%94%B6%E5%B7%A5-%E7%88%86%E4%B8%AD%E9%A2%A8%E7%88%B6%E6%9C%80%E6%96%B0%E7%97%85%E6%B3%81",
     "timestamp": "2026-11-30T10:21:57.977Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "四洲趣寶夾心餅｜食安中心指樣本不符營養標籤規定並呼籲停售批次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204132202946760704056789.jpeg/pA9Ts-CqkjUik3Sd07FwbRqS8d3bTYCyAEVB8gBFQfI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416549/%E5%9B%9B%E6%B4%B2%E8%B6%A3%E5%AF%B6%E5%A4%BE%E5%BF%83%E9%A4%85-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E6%8C%87%E6%A8%A3%E6%9C%AC%E4%B8%8D%E7%AC%A6%E7%87%9F%E9%A4%8A%E6%A8%99%E7%B1%A4%E8%A6%8F%E5%AE%9A%E4%B8%A6%E5%91%BC%E7%B1%B2%E5%81%9C%E5%94%AE%E6%89%B9%E6%AC%A1",
-    "timestamp": "2026-11-30T09:59:06.250Z",
     "strategy": ".content-card__main"
   }
 ];
