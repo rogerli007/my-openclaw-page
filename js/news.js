@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T11:45:35.169Z
+// Last updated: 2026-11-30T11:59:02.661Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜控辯雙方已完成結案陳詞　法官料周四退庭商議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186397506934673408049687.png/SDgfeDpeH0jZKQSW_lXj52KuqRkKf3CioIEBd6CBAXc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416630/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E6%8E%A7%E8%BE%AF%E9%9B%99%E6%96%B9%E5%B7%B2%E5%AE%8C%E6%88%90%E7%B5%90%E6%A1%88%E9%99%B3%E8%A9%9E-%E6%B3%95%E5%AE%98%E6%96%99%E5%91%A8%E5%9B%9B%E9%80%80%E5%BA%AD%E5%95%86%E8%AD%B0",
+    "timestamp": "2026-11-30T11:59:02.661Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中大研究：港生肥胖問題六年無改善　專家指AI發展致運動量下降",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204066226528063488720495.jpeg/graaNG7HX5bzjW_AxufTN7L0bEjjzpcT8xq7_vMau_4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416405/%E7%B6%B2%E7%B4%84%E8%BB%8A%E7%89%8C%E7%85%A7%E7%94%B3%E8%AB%8B%E6%95%99%E5%AD%B8-%E4%BA%BA%E7%89%8C%E5%B9%B4%E8%B2%BB82%E5%85%83%E7%84%A1%E4%B8%8A%E9%99%90-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%85%8D%E8%A9%A6%E7%9B%B4%E5%87%BA",
     "timestamp": "2026-11-30T05:47:23.963Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大阪道頓堀固力果跑跑人第6代今晚熄燈！回顧歷代91年招牌演變",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204063931413303296148537.jpeg/snx8AUbZuIKPd2nx9c7TmMDKM9NaMFTzy7RxGMu0cRg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60416382/%E5%A4%A7%E9%98%AA%E9%81%93%E9%A0%93%E5%A0%80%E5%9B%BA%E5%8A%9B%E6%9E%9C%E8%B7%91%E8%B7%91%E4%BA%BA%E7%AC%AC6%E4%BB%A3%E4%BB%8A%E6%99%9A%E7%86%84%E7%87%88-%E5%9B%9E%E9%A1%A7%E6%AD%B7%E4%BB%A391%E5%B9%B4%E6%8B%9B%E7%89%8C%E6%BC%94%E8%AE%8A",
-    "timestamp": "2026-11-30T05:35:37.190Z",
     "strategy": ".content-card__main"
   }
 ];
