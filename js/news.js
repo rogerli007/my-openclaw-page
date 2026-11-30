@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T08:59:23.468Z
+// Last updated: 2026-11-30T09:25:45.790Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地旅遊平台墨魚旅行爆煲　90後女創始人疑高息集資5000萬後失聯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204123323600998400941673.png/jj8JTnq7AN_Dtoe2TK1epvEoy8Ss_o9VM0Lo5jNC6OY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416539/%E5%85%A7%E5%9C%B0%E6%97%85%E9%81%8A%E5%B9%B3%E5%8F%B0%E5%A2%A8%E9%AD%9A%E6%97%85%E8%A1%8C%E7%88%86%E7%85%B2-90%E5%BE%8C%E5%A5%B3%E5%89%B5%E5%A7%8B%E4%BA%BA%E7%96%91%E9%AB%98%E6%81%AF%E9%9B%86%E8%B3%875000%E8%90%AC%E5%BE%8C%E5%A4%B1%E8%81%AF",
+    "timestamp": "2026-11-30T09:25:45.790Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廣東女沖涼被困無窗浴室！叫Siri報警失敗　體力耗盡呼吸困難險死",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202663694115278848857130.jpeg/ztmk1-I19Ngho9p_dyxI1NedGx7Q5tRzj2rvII9q7yA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60416344/%E5%91%A8%E6%9C%AB%E6%96%B0%E7%9B%A4%E9%A3%86%E5%8D%873-8%E5%80%8D-%E6%93%8E%E6%B5%B7ii%E6%B2%BD128%E4%BC%99%E5%90%B8%E9%87%91%E8%BF%917%E5%84%84-%E6%BB%B6%E8%98%8A2%E6%88%BF1943%E8%90%AC%E6%B2%BD",
     "timestamp": "2026-11-30T02:48:09.877Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國最神秘3大帝王陵「挖不開不敢挖不能挖」　黃巢大軍也破不了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202657407675666432064817.jpeg/TRB7VyuMXyHyDr50Rjj-ZtWihwMFnOLDRJVoMUSVaDE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60414941/%E4%B8%AD%E5%9C%8B%E6%9C%80%E7%A5%9E%E7%A7%983%E5%A4%A7%E5%B8%9D%E7%8E%8B%E9%99%B5-%E6%8C%96%E4%B8%8D%E9%96%8B%E4%B8%8D%E6%95%A2%E6%8C%96%E4%B8%8D%E8%83%BD%E6%8C%96-%E9%BB%83%E5%B7%A2%E5%A4%A7%E8%BB%8D%E4%B9%9F%E7%A0%B4%E4%B8%8D%E4%BA%86",
-    "timestamp": "2026-11-30T01:48:52.203Z",
     "strategy": ".content-card__main"
   }
 ];
