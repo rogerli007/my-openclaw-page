@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T15:46:11.801Z
+// Last updated: 2026-11-30T15:59:20.162Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美股｜科技股造好　道指早段升逾百點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260325/1113610276663463936480972.jpeg/DdTsp43e3G4b1oxuI1PHcJOdWljiOKf0YwUPwmMFD8I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416676/%E7%BE%8E%E8%82%A1-%E7%A7%91%E6%8A%80%E8%82%A1%E9%80%A0%E5%A5%BD-%E9%81%93%E6%8C%87%E6%97%A9%E6%AE%B5%E5%8D%87%E9%80%BE%E7%99%BE%E9%BB%9E",
+    "timestamp": "2026-11-30T15:59:20.162Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周志康老婆秘密學打鼓驚喜伴奏　兩人台上咀嘴放閃惹周志文嫉妒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204108675497594880825709.jpeg/-tBkYRRPAH2dmfyInxNWwxegSCjnBz9lxd1ZM8XdWTM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416520/%E6%84%8F%E5%A4%A7%E5%88%A975%E6%AD%B2%E8%89%B7%E6%98%9F%E5%8F%83%E9%81%B8%E7%BE%85%E9%A6%AC%E5%B8%82%E9%95%B7-%E8%AA%93%E6%89%93%E9%80%A0%E6%80%A7%E6%84%9F%E5%9F%8E%E5%B8%82%E8%AD%B7%E9%87%8E%E8%B1%AC",
     "timestamp": "2026-11-30T09:47:53.756Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地旅遊平台墨魚旅行爆煲　90後女創始人疑高息集資5000萬後失聯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204123323600998400941673.png/jj8JTnq7AN_Dtoe2TK1epvEoy8Ss_o9VM0Lo5jNC6OY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60416539/%E5%85%A7%E5%9C%B0%E6%97%85%E9%81%8A%E5%B9%B3%E5%8F%B0%E5%A2%A8%E9%AD%9A%E6%97%85%E8%A1%8C%E7%88%86%E7%85%B2-90%E5%BE%8C%E5%A5%B3%E5%89%B5%E5%A7%8B%E4%BA%BA%E7%96%91%E9%AB%98%E6%81%AF%E9%9B%86%E8%B3%875000%E8%90%AC%E5%BE%8C%E5%A4%B1%E8%81%AF",
-    "timestamp": "2026-11-30T09:25:45.790Z",
     "strategy": ".content-card__main"
   }
 ];
