@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T10:53:01.727Z
+// Last updated: 2026-12-01T11:23:13.032Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黎智英逾1.2億財產充公案　法官料半年內下裁決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240424/859877723252723712579836.jpeg/SbLgSokBg9iJdDEEk7BIT_x_W0ok5A3zFur4yBbq-Mg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417071/%E9%BB%8E%E6%99%BA%E8%8B%B1%E9%80%BE1-2%E5%84%84%E8%B2%A1%E7%94%A2%E5%85%85%E5%85%AC%E6%A1%88-%E6%B3%95%E5%AE%98%E6%96%99%E5%8D%8A%E5%B9%B4%E5%85%A7%E4%B8%8B%E8%A3%81%E6%B1%BA",
+    "timestamp": "2026-12-01T11:23:13.032Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩京十五日結局｜林更新身世揭盅藏真實歷史！生父鐵鉉拒降遭處死",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204400607226499072871524.jpeg/odql0x6gYPqXrd9LpMHtd7cxZFeSiN2_AFcovQBXKL0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60416780/iphone-duo-%E9%9F%93%E5%9C%8B%E5%A5%B3%E7%B6%B2%E7%B4%85%E7%9B%B4%E6%92%AD%E6%99%82%E6%89%93%E9%96%8B%E5%B1%8F%E5%B9%95-%E5%8D%B3-%E7%88%86mon-%E6%85%98%E5%8F%AB-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-01T03:56:37.363Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "拉脫維亞學生趕火車險遭撞斃　離死神僅差幾厘米｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204390687869505536174089.png/fjW8macpNXaljJPWe6D67bA1Gc2UXCksO6yiiTusook?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416743/%E6%8B%89%E8%84%AB%E7%B6%AD%E4%BA%9E%E5%AD%B8%E7%94%9F%E8%B6%95%E7%81%AB%E8%BB%8A%E9%9A%AA%E9%81%AD%E6%92%9E%E6%96%83-%E9%9B%A2%E6%AD%BB%E7%A5%9E%E5%83%85%E5%B7%AE%E5%B9%BE%E5%8E%98%E7%B1%B3-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-01T03:31:27.439Z",
     "strategy": ".content-card__main"
   }
 ];
