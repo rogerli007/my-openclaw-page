@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T05:04:33.735Z
+// Last updated: 2026-12-01T05:24:43.542Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳庭欣十億舊愛楊振源秘撻細22歲鍾翠詩　低調譜出父女戀拍拖半年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204403436389404672291580.jpeg/vqkAumo4eHM5-i80nxNxQXAp9BwgJz9HgUrz64FK8-s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416788/%E9%99%B3%E5%BA%AD%E6%AC%A3%E5%8D%81%E5%84%84%E8%88%8A%E6%84%9B%E6%A5%8A%E6%8C%AF%E6%BA%90%E7%A7%98%E6%92%BB%E7%B4%B022%E6%AD%B2%E9%8D%BE%E7%BF%A0%E8%A9%A9-%E4%BD%8E%E8%AA%BF%E8%AD%9C%E5%87%BA%E7%88%B6%E5%A5%B3%E6%88%80%E6%8B%8D%E6%8B%96%E5%8D%8A%E5%B9%B4",
+    "timestamp": "2026-12-01T05:24:43.542Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅嘉莉41歲首戴四方帽　盤點圈中好學女神有人豪擲95萬讀港大",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204314333937930240786295.jpeg/AmjLSUHnYpxWP8JPq9UpErZP8SoR4BuCaCPoeWgj6Hk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416689/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%9C%80%E9%AB%9826%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E9%83%A8%E4%BB%BD%E5%9C%B0%E5%8D%80%E7%82%8E%E7%86%B1",
     "timestamp": "2026-11-30T22:21:13.833Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英偉達擴大國安與出口管制合規計劃　增設合規官等職位助監管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201135270192222208106843.jpeg/wg2zvSISJvoFB0FlIzvfdogxEu9mekS3t_BajrfwWo4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416695/%E8%8B%B1%E5%81%89%E9%81%94%E6%93%B4%E5%A4%A7%E5%9C%8B%E5%AE%89%E8%88%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%88%E8%A6%8F%E8%A8%88%E5%8A%83-%E5%A2%9E%E8%A8%AD%E5%90%88%E8%A6%8F%E5%AE%98%E7%AD%89%E8%81%B7%E4%BD%8D%E5%8A%A9%E7%9B%A3%E7%AE%A1",
-    "timestamp": "2026-11-30T21:59:04.188Z",
     "strategy": ".content-card__main"
   }
 ];
