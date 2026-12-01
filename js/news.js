@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T12:30:44.003Z
+// Last updated: 2026-12-01T13:24:29.542Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中醫醫院再增5專病項目　包括腫瘤治療　冀改善患癌者化療副作用",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495922512269312936824.jpeg/S3UkCNA908a1K1hfp0Y8M-FSvi9-2EiH_R9KLf0fSi0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417045/%E4%B8%AD%E9%86%AB%E9%86%AB%E9%99%A2%E5%86%8D%E5%A2%9E5%E5%B0%88%E7%97%85%E9%A0%85%E7%9B%AE-%E5%8C%85%E6%8B%AC%E8%85%AB%E7%98%A4%E6%B2%BB%E7%99%82-%E5%86%80%E6%94%B9%E5%96%84%E6%82%A3%E7%99%8C%E8%80%85%E5%8C%96%E7%99%82%E5%89%AF%E4%BD%9C%E7%94%A8",
+    "timestamp": "2026-12-01T13:24:29.542Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "政府擬修例收緊狗隻管束　無牽引狗隻致咬人最高罰10萬及監禁一年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204403436389404672291580.jpeg/vqkAumo4eHM5-i80nxNxQXAp9BwgJz9HgUrz64FK8-s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416788/%E9%99%B3%E5%BA%AD%E6%AC%A3%E5%8D%81%E5%84%84%E8%88%8A%E6%84%9B%E6%A5%8A%E6%8C%AF%E6%BA%90%E7%A7%98%E6%92%BB%E7%B4%B022%E6%AD%B2%E9%8D%BE%E7%BF%A0%E8%A9%A9-%E4%BD%8E%E8%AA%BF%E8%AD%9C%E5%87%BA%E7%88%B6%E5%A5%B3%E6%88%80%E6%8B%8D%E6%8B%96%E5%8D%8A%E5%B9%B4",
     "timestamp": "2026-12-01T05:24:43.542Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅嘉莉41歲首戴四方帽　盤點圈中好學女神有人豪擲95萬讀港大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241213/944307074110590976273618.jpeg/GuwlBEI4Js7VBNFT1FKuVu4ouQkki-AZaNAeg2jQHoM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416837/%E5%82%85%E5%98%89%E8%8E%8941%E6%AD%B2%E9%A6%96%E6%88%B4%E5%9B%9B%E6%96%B9%E5%B8%BD-%E7%9B%A4%E9%BB%9E%E5%9C%88%E4%B8%AD%E5%A5%BD%E5%AD%B8%E5%A5%B3%E7%A5%9E%E6%9C%89%E4%BA%BA%E8%B1%AA%E6%93%B295%E8%90%AC%E8%AE%80%E6%B8%AF%E5%A4%A7",
-    "timestamp": "2026-12-01T05:04:33.735Z",
     "strategy": ".content-card__main"
   }
 ];
