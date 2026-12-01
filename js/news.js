@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T20:40:47.955Z
+// Last updated: 2026-12-01T21:00:10.708Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "機場夜空疑現火流星　司機載客嘩一聲　香港天文學會同捕捉畫面",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649762624638976108236.jpeg/IFNb_gqVMNbYhGUvt1uGlKnyxKhNpbABrMIHIKzCByA",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417127/%E6%A9%9F%E5%A0%B4%E5%A4%9C%E7%A9%BA%E7%96%91%E7%8F%BE%E7%81%AB%E6%B5%81%E6%98%9F-%E5%8F%B8%E6%A9%9F%E8%BC%89%E5%AE%A2%E5%98%A9%E4%B8%80%E8%81%B2-%E9%A6%99%E6%B8%AF%E5%A4%A9%E6%96%87%E5%AD%B8%E6%9C%83%E5%90%8C%E6%8D%95%E6%8D%89%E7%95%AB%E9%9D%A2",
+    "timestamp": "2026-12-01T21:00:10.708Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳國會聲明稱不認為黃樂是間諜　特朗普：聽起來非常誠實",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204399644377878528906238.png/qPlTblhIPYJ94AQr__g5r9Kw7FnuIOkXS4WFJ0uFhSc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417082/%E5%A5%B3%E5%AD%B8%E7%94%9F%E6%9D%B1%E4%BA%AC%E9%81%AD%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%8E%A8%E8%90%BD%E6%9C%88%E5%8F%B0%E4%BA%A1-%E6%97%A5%E6%9C%AC%E6%B9%A7%E7%8F%BE%E4%BF%83jr%E5%85%AC%E5%8F%B8%E5%8A%A0%E5%BF%AB%E8%A3%9D%E5%B9%95%E9%96%80%E8%81%B2%E9%9F%B3",
     "timestamp": "2026-12-01T13:41:10.417Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中醫醫院再增5專病項目　包括腫瘤治療　冀改善患癌者化療副作用",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495922512269312936824.jpeg/S3UkCNA908a1K1hfp0Y8M-FSvi9-2EiH_R9KLf0fSi0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417045/%E4%B8%AD%E9%86%AB%E9%86%AB%E9%99%A2%E5%86%8D%E5%A2%9E5%E5%B0%88%E7%97%85%E9%A0%85%E7%9B%AE-%E5%8C%85%E6%8B%AC%E8%85%AB%E7%98%A4%E6%B2%BB%E7%99%82-%E5%86%80%E6%94%B9%E5%96%84%E6%82%A3%E7%99%8C%E8%80%85%E5%8C%96%E7%99%82%E5%89%AF%E4%BD%9C%E7%94%A8",
-    "timestamp": "2026-12-01T13:24:29.542Z",
     "strategy": ".content-card__main"
   }
 ];
