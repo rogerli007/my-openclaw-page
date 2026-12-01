@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T15:52:11.664Z
+// Last updated: 2026-12-01T16:25:27.695Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跑馬地港安醫院網站遭入侵　衞生署促交調查報告　暫停連接醫健通",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3887787/org/0c1b920f8b2e3d57a120a9fb337c215e.jpg/5kYsukNYFeMEAFc2jzxJqoT7xMXJYQeXYEvD-WBLw_k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417110/%E8%B7%91%E9%A6%AC%E5%9C%B0%E6%B8%AF%E5%AE%89%E9%86%AB%E9%99%A2%E7%B6%B2%E7%AB%99%E9%81%AD%E5%85%A5%E4%BE%B5-%E8%A1%9E%E7%94%9F%E7%BD%B2%E4%BF%83%E4%BA%A4%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A-%E6%9A%AB%E5%81%9C%E9%80%A3%E6%8E%A5%E9%86%AB%E5%81%A5%E9%80%9A",
+    "timestamp": "2026-12-01T16:25:27.695Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美股｜黃仁勳赴國會聽證會　道指納指早段升逾百點　Nvidia漲逾3%",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204463327665721344248971.jpeg/zCXJmcITM2A4P-RsQscYMGjp4WBlHsAo5uCAlebggJU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60416916/%E6%9C%80%E6%96%B0%E4%BA%BA%E6%83%85%E5%85%AC%E5%83%B9%E8%A1%A82026-%E9%85%92%E6%A8%93%E9%85%92%E5%BA%976%E5%B9%B4%E9%A6%96%E5%8A%A0%E5%83%B9-200-%E7%BC%BA%E5%B8%AD%E8%A7%80%E7%A6%AE%E5%85%AC%E5%83%B9%E4%B8%80%E8%A6%BD",
     "timestamp": "2026-12-01T08:05:24.941Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美孚新邨兩房遺產貨608萬沽　40年狂升11倍　上車客深思熟慮入市",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20231029/795273164400627712320167.jpeg/kF304pRtcQPWDyKXFzA0gWYVcoDrSlm-eMZomHjGaJg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60416921/%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8%E5%85%A9%E6%88%BF%E9%81%BA%E7%94%A2%E8%B2%A8608%E8%90%AC%E6%B2%BD-40%E5%B9%B4%E7%8B%82%E5%8D%8711%E5%80%8D-%E4%B8%8A%E8%BB%8A%E5%AE%A2%E6%B7%B1%E6%80%9D%E7%86%9F%E6%85%AE%E5%85%A5%E5%B8%82",
-    "timestamp": "2026-12-01T07:54:42.387Z",
     "strategy": ".content-card__main"
   }
 ];
