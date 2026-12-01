@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T03:06:49.454Z
+// Last updated: 2026-12-01T03:31:27.439Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "拉脫維亞學生趕火車險遭撞斃　離死神僅差幾厘米｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204390687869505536174089.png/fjW8macpNXaljJPWe6D67bA1Gc2UXCksO6yiiTusook?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416743/%E6%8B%89%E8%84%AB%E7%B6%AD%E4%BA%9E%E5%AD%B8%E7%94%9F%E8%B6%95%E7%81%AB%E8%BB%8A%E9%9A%AA%E9%81%AD%E6%92%9E%E6%96%83-%E9%9B%A2%E6%AD%BB%E7%A5%9E%E5%83%85%E5%B7%AE%E5%B9%BE%E5%8E%98%E7%B1%B3-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-01T03:31:27.439Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九巴大媽放行李霸兩關愛座！趕走長者嗆：關你叉事　司機做法獲讚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230703/752593803864444928317980.jpeg/squ8H4qwdIYju7pLGtGBw8nveaxHKFWWEdF_khHRf5I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416691/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%90%A6%E8%AA%8D%E6%93%AC%E6%9A%AB%E5%81%9Copec%E6%88%90%E5%93%A1%E8%B3%87%E6%A0%BC-%E4%B9%9F%E5%90%A6%E8%AA%8D%E8%88%87%E6%B2%99%E7%89%B9%E5%AD%98%E5%9C%A8%E7%88%AD%E7%AB%AF",
     "timestamp": "2026-11-30T20:45:23.394Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "伊拉克否認擬暫停OPEC成員資格　也否認與沙特存在爭端",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230703/752593803864444928317980.jpeg/squ8H4qwdIYju7pLGtGBw8nveaxHKFWWEdF_khHRf5I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416691/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%90%A6%E8%AA%8D%E6%93%AC%E6%9A%AB%E5%81%9Copec%E6%88%90%E5%93%A1%E8%B3%87%E6%A0%BC-%E4%B9%9F%E5%90%A6%E8%AA%8D%E8%88%87%E6%B2%99%E7%89%B9%E5%AD%98%E5%9C%A8%E7%88%AD%E7%AB%AF",
-    "timestamp": "2026-11-30T20:20:55.342Z",
     "strategy": ".content-card__main"
   }
 ];
