@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T08:05:24.941Z
+// Last updated: 2026-12-01T08:28:20.667Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何廣沛大婚撞正國際刑警大會　網傳警方為婚事增佈防本尊搞笑澄清",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204467532505812992247593.jpeg/4JulL_VztATpVk0-qz7beakXrplHZX3_-1ZhdPtWYXQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416933/%E4%BD%95%E5%BB%A3%E6%B2%9B%E5%A4%A7%E5%A9%9A%E6%92%9E%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83-%E7%B6%B2%E5%82%B3%E8%AD%A6%E6%96%B9%E7%82%BA%E5%A9%9A%E4%BA%8B%E5%A2%9E%E4%BD%88%E9%98%B2%E6%9C%AC%E5%B0%8A%E6%90%9E%E7%AC%91%E6%BE%84%E6%B8%85",
+    "timestamp": "2026-12-01T08:28:20.667Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "最新人情公價表2026｜酒樓酒店6年首加價$200　缺席觀禮公價一覽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202311660476305408396504.png/l6fzFqvgl7WYGGk1zBrDfeNo5HhF3zgTvz4yY78-MmM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60414882/12%E6%98%9F%E5%BA%A7%E8%AA%B0%E6%9C%80%E8%A8%98%E4%BB%87-%E5%A4%A9%E8%A0%8D%E6%9C%89%E4%BB%87%E5%BF%85%E5%A0%B1%E9%9D%9E%E6%9C%80%E7%8B%A0-%E8%99%95%E5%A5%B3%E5%BA%A7%E7%B4%B0%E7%AF%80%E6%8E%A7%E7%BF%BB%E8%88%8A%E5%B8%B3%E6%9C%80%E6%81%90%E6%80%96",
     "timestamp": "2026-12-01T01:21:11.331Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霸王茶姬Q3淨收入增25.1%　季賺逾5億　尹登峰出任全球CEO",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260405/1117532329364033536401295.jpeg/_mIm2ZWhpmKBYFxvih_LlCrDRTBxykdIcuSGi3Lkhos?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416700/%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%ACq3%E6%B7%A8%E6%94%B6%E5%85%A5%E5%A2%9E25-1-%E5%AD%A3%E8%B3%BA%E9%80%BE5%E5%84%84-%E5%B0%B9%E7%99%BB%E5%B3%B0%E5%87%BA%E4%BB%BB%E5%85%A8%E7%90%83ceo",
-    "timestamp": "2026-12-01T00:49:05.369Z",
     "strategy": ".content-card__main"
   }
 ];
