@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T11:23:13.032Z
+// Last updated: 2026-12-01T11:37:53.802Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王灝兒升呢「王太」首談婚後低調一年原因　霸氣回應「拜金」負評",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204492433912500224295643.jpeg/tZqMFUJ95XXwJcjWFvKJQrbkDhgTUF3YGQ2o6TwNqOk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417002/%E7%8E%8B%E7%81%9D%E5%85%92%E5%8D%87%E5%91%A2-%E7%8E%8B%E5%A4%AA-%E9%A6%96%E8%AB%87%E5%A9%9A%E5%BE%8C%E4%BD%8E%E8%AA%BF%E4%B8%80%E5%B9%B4%E5%8E%9F%E5%9B%A0-%E9%9C%B8%E6%B0%A3%E5%9B%9E%E6%87%89-%E6%8B%9C%E9%87%91-%E8%B2%A0%E8%A9%95",
+    "timestamp": "2026-12-01T11:37:53.802Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黎智英逾1.2億財產充公案　法官料半年內下裁決",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202684865888129024613794.jpeg/zsNrHKuByqjFRxqlaRoFTdAdlkkys6sc8BtU_PAbVPw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60415208/01%E7%94%9F%E6%B4%BB%E8%81%96%E8%AA%95%E5%80%92%E6%95%B8%E6%9C%88%E6%9B%862026-%E8%81%AF%E4%B9%98%E8%BF%9130%E4%BA%BA%E6%B0%A3%E5%93%81%E7%89%8C-%E8%B1%AA%E9%80%81%E7%B8%BD%E5%80%BC%E9%80%BE-30%E8%90%AC%E7%A6%AE%E7%89%A9",
     "timestamp": "2026-12-01T04:26:18.947Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "iPhone Duo｜韓國女網紅直播時打開屏幕　即「爆mon」慘叫｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204400607226499072871524.jpeg/odql0x6gYPqXrd9LpMHtd7cxZFeSiN2_AFcovQBXKL0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60416780/iphone-duo-%E9%9F%93%E5%9C%8B%E5%A5%B3%E7%B6%B2%E7%B4%85%E7%9B%B4%E6%92%AD%E6%99%82%E6%89%93%E9%96%8B%E5%B1%8F%E5%B9%95-%E5%8D%B3-%E7%88%86mon-%E6%85%98%E5%8F%AB-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-01T03:56:37.363Z",
     "strategy": ".content-card__main"
   }
 ];
