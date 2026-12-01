@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T18:54:37.204Z
+// Last updated: 2026-12-01T19:06:15.960Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎北上最窮困歲月：靠兩包公仔麵度日 暴瘦不成人形",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203404925803958272508497.jpeg/Mx-la1NG4_sBLYFZNaSDlFYJGULK92eJCOZ14gjmdeI",
+    "url": "https://www.hk01.com/01TV/60415988/%E5%82%85%E7%A9%8E%E5%8C%97%E4%B8%8A%E6%9C%80%E7%AA%AE%E5%9B%B0%E6%AD%B2%E6%9C%88-%E9%9D%A0%E5%85%A9%E5%8C%85%E5%85%AC%E4%BB%94%E9%BA%B5%E5%BA%A6%E6%97%A5-%E6%9A%B4%E7%98%A6%E4%B8%8D%E6%88%90%E4%BA%BA%E5%BD%A2",
+    "timestamp": "2026-12-01T19:06:15.960Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "告別蝙蝠俠阿福！米高堅93歲辭世 兩奪奧斯卡＋回顧十大代表作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240424/859877723252723712579836.jpeg/SbLgSokBg9iJdDEEk7BIT_x_W0ok5A3zFur4yBbq-Mg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417071/%E9%BB%8E%E6%99%BA%E8%8B%B1%E9%80%BE1-2%E5%84%84%E8%B2%A1%E7%94%A2%E5%85%85%E5%85%AC%E6%A1%88-%E6%B3%95%E5%AE%98%E6%96%99%E5%8D%8A%E5%B9%B4%E5%85%A7%E4%B8%8B%E8%A3%81%E6%B1%BA",
     "timestamp": "2026-12-01T11:23:13.032Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩京十五日結局｜林更新身世揭盅藏真實歷史！生父鐵鉉拒降遭處死",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204448860093550592239476.png/arEaOubhRddMf7bG6FxjdWiCiWMgDWkBdUfJo3VHyaM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60416779/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%B5%90%E5%B1%80-%E6%9E%97%E6%9B%B4%E6%96%B0%E8%BA%AB%E4%B8%96%E6%8F%AD%E7%9B%85%E8%97%8F%E7%9C%9F%E5%AF%A6%E6%AD%B7%E5%8F%B2-%E7%94%9F%E7%88%B6%E9%90%B5%E9%89%89%E6%8B%92%E9%99%8D%E9%81%AD%E8%99%95%E6%AD%BB",
-    "timestamp": "2026-12-01T10:53:01.727Z",
     "strategy": ".content-card__main"
   }
 ];
