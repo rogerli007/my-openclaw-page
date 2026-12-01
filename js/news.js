@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T09:05:19.449Z
+// Last updated: 2026-12-01T09:25:49.784Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "骨質疏鬆免費測試｜紅十字會流動健康車12月時間表+地點+長者體檢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204485474974961664083217.png/twcrRVvHfOHU_2lhSNWyfMN9asZ-k5Jlc90NFXPdDRU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60416946/%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86%E5%85%8D%E8%B2%BB%E6%B8%AC%E8%A9%A6-%E7%B4%85%E5%8D%81%E5%AD%97%E6%9C%83%E6%B5%81%E5%8B%95%E5%81%A5%E5%BA%B7%E8%BB%8A12%E6%9C%88%E6%99%82%E9%96%93%E8%A1%A8-%E5%9C%B0%E9%BB%9E-%E9%95%B7%E8%80%85%E9%AB%94%E6%AA%A2",
+    "timestamp": "2026-12-01T09:25:49.784Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "地盤工多番在殘廁及酒店房強姦女兒　指亂倫應被接納　囚10年4月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204378355189682176812693.png/Xmx4x9oI5vg4Ml4C8TD_-OJ5Bsn3OPWn6ZfO1emXztU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60416729/%E4%B8%80%E7%B2%A5%E9%BA%B5%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-32%E6%97%A9%E5%8D%88%E8%8C%B6%E9%A4%90%E9%80%A3%E7%86%B1%E9%A3%B2%E5%86%8D%E9%80%81-5%E5%88%B8-%E9%AE%AE%E8%9D%A6%E9%9B%B2%E5%90%9E%E5%B9%B3%E5%9D%87-33%E7%9B%92",
     "timestamp": "2026-12-01T02:32:03.482Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "胡德堡槍手行刑前3日被叫停　特朗普提名法官：法治須嚴加捍衛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204369947455655936703621.jpeg/CffhJbB6hEn45RcKTEGcblcdPAafdRMC4WxuMOFsbjA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416716/%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A7%8D%E6%89%8B%E8%A1%8C%E5%88%91%E5%89%8D3%E6%97%A5%E8%A2%AB%E5%8F%AB%E5%81%9C-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%90%8D%E6%B3%95%E5%AE%98-%E6%B3%95%E6%B2%BB%E9%A0%88%E5%9A%B4%E5%8A%A0%E6%8D%8D%E8%A1%9B",
-    "timestamp": "2026-12-01T02:06:04.895Z",
     "strategy": ".content-card__main"
   }
 ];
