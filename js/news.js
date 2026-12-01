@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T18:27:15.482Z
+// Last updated: 2026-12-01T18:54:37.204Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "告別蝙蝠俠阿福！米高堅93歲辭世 兩奪奧斯卡＋回顧十大代表作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204615109641506816015742.jpeg/zd2LuPCBuzyIol5d76ZGOielygGqSwAQSlsjoEpbI6A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60417119/%E5%91%8A%E5%88%A5%E8%9D%99%E8%9D%A0%E4%BF%A0%E9%98%BF%E7%A6%8F-%E7%B1%B3%E9%AB%98%E5%A0%8593%E6%AD%B2%E8%BE%AD%E4%B8%96-%E5%85%A9%E5%A5%AA%E5%A5%A7%E6%96%AF%E5%8D%A1-%E5%9B%9E%E9%A1%A7%E5%8D%81%E5%A4%A7%E4%BB%A3%E8%A1%A8%E4%BD%9C",
+    "timestamp": "2026-12-01T18:54:37.204Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "告別蝙蝠俠阿福！米高堅93歲辭世 兩奪奧斯卡＋回顧十大代表作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204448860093550592239476.png/arEaOubhRddMf7bG6FxjdWiCiWMgDWkBdUfJo3VHyaM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60416779/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%B5%90%E5%B1%80-%E6%9E%97%E6%9B%B4%E6%96%B0%E8%BA%AB%E4%B8%96%E6%8F%AD%E7%9B%85%E8%97%8F%E7%9C%9F%E5%AF%A6%E6%AD%B7%E5%8F%B2-%E7%94%9F%E7%88%B6%E9%90%B5%E9%89%89%E6%8B%92%E9%99%8D%E9%81%AD%E8%99%95%E6%AD%BB",
     "timestamp": "2026-12-01T10:53:01.727Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "iPhone未更新極高危　開網頁恐遭黑客入侵　Telegram創辦人教避險",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260507/1129079727852621824895401.jpeg/B0ZRsm6EC_3b5xsL771sRk5mF7-ZjjQvus1ZIrrNWSI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416882/iphone%E6%9C%AA%E6%9B%B4%E6%96%B0%E6%A5%B5%E9%AB%98%E5%8D%B1-%E9%96%8B%E7%B6%B2%E9%A0%81%E6%81%90%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-telegram%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%95%99%E9%81%BF%E9%9A%AA",
-    "timestamp": "2026-12-01T10:03:04.489Z",
     "strategy": ".content-card__main"
   }
 ];
