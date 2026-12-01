@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T11:59:53.623Z
+// Last updated: 2026-12-01T12:30:44.003Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "政府擬修例收緊狗隻管束　無牽引狗隻致咬人最高罰10萬及監禁一年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260920/1178363373465636864953048.jpeg/LQii-so3kKSHfRJwygZ-88nwjoJjs2Au_XCcF_1wnBc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417059/%E6%94%BF%E5%BA%9C%E6%93%AC%E4%BF%AE%E4%BE%8B%E6%94%B6%E7%B7%8A%E7%8B%97%E9%9A%BB%E7%AE%A1%E6%9D%9F-%E7%84%A1%E7%89%BD%E5%BC%95%E7%8B%97%E9%9A%BB%E8%87%B4%E5%92%AC%E4%BA%BA%E6%9C%80%E9%AB%98%E7%BD%B010%E8%90%AC%E5%8F%8A%E7%9B%A3%E7%A6%81%E4%B8%80%E5%B9%B4",
+    "timestamp": "2026-12-01T12:30:44.003Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何廣沛結婚｜陳曉華反串做兄弟擺烏龍　遺失講稿決定即場發揮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20241213/944307074110590976273618.jpeg/GuwlBEI4Js7VBNFT1FKuVu4ouQkki-AZaNAeg2jQHoM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416837/%E5%82%85%E5%98%89%E8%8E%8941%E6%AD%B2%E9%A6%96%E6%88%B4%E5%9B%9B%E6%96%B9%E5%B8%BD-%E7%9B%A4%E9%BB%9E%E5%9C%88%E4%B8%AD%E5%A5%BD%E5%AD%B8%E5%A5%B3%E7%A5%9E%E6%9C%89%E4%BA%BA%E8%B1%AA%E6%93%B295%E8%90%AC%E8%AE%80%E6%B8%AF%E5%A4%A7",
     "timestamp": "2026-12-01T05:04:33.735Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳家亮接任浸大校長看高一線　城大校長最快本月定人選｜政圈風聲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204413674425683968645198.jpeg/SJepPbFk_L0GO8O_PjR5Wdcl7ySclBacu3xu_bt8bv0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416797/%E9%99%B3%E5%AE%B6%E4%BA%AE%E6%8E%A5%E4%BB%BB%E6%B5%B8%E5%A4%A7%E6%A0%A1%E9%95%B7%E7%9C%8B%E9%AB%98%E4%B8%80%E7%B7%9A-%E5%9F%8E%E5%A4%A7%E6%A0%A1%E9%95%B7%E6%9C%80%E5%BF%AB%E6%9C%AC%E6%9C%88%E5%AE%9A%E4%BA%BA%E9%81%B8-%E6%94%BF%E5%9C%88%E9%A2%A8%E8%81%B2",
-    "timestamp": "2026-12-01T04:53:28.892Z",
     "strategy": ".content-card__main"
   }
 ];
