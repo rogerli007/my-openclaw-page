@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T09:25:49.784Z
+// Last updated: 2026-12-01T09:52:26.617Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "江旻憓：劍擊運動員轉型議員不容易　非旅遊界出身需時證明能力",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204490781692268544214780.jpeg/1ITvRUkG287OkQ1nbotnxEns8INfDA6EwVu4y8FbuMs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417028/%E6%B1%9F%E6%97%BB%E6%86%93-%E5%8A%8D%E6%93%8A%E9%81%8B%E5%8B%95%E5%93%A1%E8%BD%89%E5%9E%8B%E8%AD%B0%E5%93%A1%E4%B8%8D%E5%AE%B9%E6%98%93-%E9%9D%9E%E6%97%85%E9%81%8A%E7%95%8C%E5%87%BA%E8%BA%AB%E9%9C%80%E6%99%82%E8%AD%89%E6%98%8E%E8%83%BD%E5%8A%9B",
+    "timestamp": "2026-12-01T09:52:26.617Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "骨質疏鬆免費測試｜紅十字會流動健康車12月時間表+地點+長者體檢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261103/1194290056521584640785190.jpeg/5dPmz7Tv_iyGT8ZdPMazFEQ0oyhtRPlqNI5RUjSOUVI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416759/%E6%A8%B9%E4%BB%81%E8%B3%87%E8%A8%8A%E5%85%A9%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%95%B6%E4%B8%AD227%E7%94%A8%E6%88%B6%E5%AD%B8%E7%94%9F%E5%A7%93%E5%90%8D-%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%AD%89%E5%A4%96%E6%B3%84",
     "timestamp": "2026-12-01T02:55:04.394Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "一粥麵快餐優惠｜$32早午茶餐連熱飲再送$5券+鮮蝦雲吞平均$33盒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204378355189682176812693.png/Xmx4x9oI5vg4Ml4C8TD_-OJ5Bsn3OPWn6ZfO1emXztU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60416729/%E4%B8%80%E7%B2%A5%E9%BA%B5%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-32%E6%97%A9%E5%8D%88%E8%8C%B6%E9%A4%90%E9%80%A3%E7%86%B1%E9%A3%B2%E5%86%8D%E9%80%81-5%E5%88%B8-%E9%AE%AE%E8%9D%A6%E9%9B%B2%E5%90%9E%E5%B9%B3%E5%9D%87-33%E7%9B%92",
-    "timestamp": "2026-12-01T02:32:03.482Z",
     "strategy": ".content-card__main"
   }
 ];
