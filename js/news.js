@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T02:06:04.895Z
+// Last updated: 2026-12-01T02:32:03.482Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "一粥麵快餐優惠｜$32早午茶餐連熱飲再送$5券+鮮蝦雲吞平均$33盒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204378355189682176812693.png/Xmx4x9oI5vg4Ml4C8TD_-OJ5Bsn3OPWn6ZfO1emXztU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60416729/%E4%B8%80%E7%B2%A5%E9%BA%B5%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-32%E6%97%A9%E5%8D%88%E8%8C%B6%E9%A4%90%E9%80%A3%E7%86%B1%E9%A3%B2%E5%86%8D%E9%80%81-5%E5%88%B8-%E9%AE%AE%E8%9D%A6%E9%9B%B2%E5%90%9E%E5%B9%B3%E5%9D%87-33%E7%9B%92",
+    "timestamp": "2026-12-01T02:32:03.482Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "胡德堡槍手行刑前3日被叫停　特朗普提名法官：法治須嚴加捍衛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
     "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
     "timestamp": "2026-11-30T19:45:04.473Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
-    "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
-    "timestamp": "2026-11-30T19:29:32.241Z",
     "strategy": ".content-card__main"
   }
 ];
