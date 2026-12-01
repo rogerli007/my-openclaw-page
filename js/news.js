@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T19:48:51.993Z
+// Last updated: 2026-12-01T20:24:04.429Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳國會聲明稱不認為黃樂是間諜　特朗普：聽起來非常誠實",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649416514867200215869.jpeg/1q9j3fGbSzCr7o5DhZ5cFBZQWb2-oxC7DJb8TgyW_E4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417123/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E8%81%B2%E6%98%8E%E7%A8%B1%E4%B8%8D%E8%AA%8D%E7%82%BA%E9%BB%83%E6%A8%82%E6%98%AF%E9%96%93%E8%AB%9C-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%81%BD%E8%B5%B7%E4%BE%86%E9%9D%9E%E5%B8%B8%E8%AA%A0%E5%AF%A6",
+    "timestamp": "2026-12-01T20:24:04.429Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "舒默連任美國參議院民主黨領袖　擊敗黨內挑戰者范霍倫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260920/1178363373465636864953048.jpeg/LQii-so3kKSHfRJwygZ-88nwjoJjs2Au_XCcF_1wnBc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417059/%E6%94%BF%E5%BA%9C%E6%93%AC%E4%BF%AE%E4%BE%8B%E6%94%B6%E7%B7%8A%E7%8B%97%E9%9A%BB%E7%AE%A1%E6%9D%9F-%E7%84%A1%E7%89%BD%E5%BC%95%E7%8B%97%E9%9A%BB%E8%87%B4%E5%92%AC%E4%BA%BA%E6%9C%80%E9%AB%98%E7%BD%B010%E8%90%AC%E5%8F%8A%E7%9B%A3%E7%A6%81%E4%B8%80%E5%B9%B4",
     "timestamp": "2026-12-01T12:30:44.003Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何廣沛結婚｜陳曉華反串做兄弟擺烏龍　遺失講稿決定即場發揮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204519524385165312190856.jpeg/fpoRcunevsf_IXFqaW2JFpVLXI2LtaUYr-1AqpXtQKo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417078/%E4%BD%95%E5%BB%A3%E6%B2%9B%E7%B5%90%E5%A9%9A-%E9%99%B3%E6%9B%89%E8%8F%AF%E5%8F%8D%E4%B8%B2%E5%81%9A%E5%85%84%E5%BC%9F%E6%93%BA%E7%83%8F%E9%BE%8D-%E9%81%BA%E5%A4%B1%E8%AC%9B%E7%A8%BF%E6%B1%BA%E5%AE%9A%E5%8D%B3%E5%A0%B4%E7%99%BC%E6%8F%AE",
-    "timestamp": "2026-12-01T11:59:53.623Z",
     "strategy": ".content-card__main"
   }
 ];
