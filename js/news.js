@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T02:55:04.394Z
+// Last updated: 2026-12-01T03:06:49.454Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九巴大媽放行李霸兩關愛座！趕走長者嗆：關你叉事　司機做法獲讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204101056028479488851937.jpeg/_faLs22XCoOd_-ALgY6z4zLnJzuLrRqWcLSy-XC0svk",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416311/%E4%B9%9D%E5%B7%B4%E5%A4%A7%E5%AA%BD%E6%94%BE%E8%A1%8C%E6%9D%8E%E9%9C%B8%E5%85%A9%E9%97%9C%E6%84%9B%E5%BA%A7-%E8%B6%95%E8%B5%B0%E9%95%B7%E8%80%85%E5%97%86-%E9%97%9C%E4%BD%A0%E5%8F%89%E4%BA%8B-%E5%8F%B8%E6%A9%9F%E5%81%9A%E6%B3%95%E7%8D%B2%E8%AE%9A",
+    "timestamp": "2026-12-01T03:06:49.454Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "樹仁資訊兩系統遭黑客入侵　當中227用戶學生姓名、身份證等外泄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230703/752593803864444928317980.jpeg/squ8H4qwdIYju7pLGtGBw8nveaxHKFWWEdF_khHRf5I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416691/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%90%A6%E8%AA%8D%E6%93%AC%E6%9A%AB%E5%81%9Copec%E6%88%90%E5%93%A1%E8%B3%87%E6%A0%BC-%E4%B9%9F%E5%90%A6%E8%AA%8D%E8%88%87%E6%B2%99%E7%89%B9%E5%AD%98%E5%9C%A8%E7%88%AD%E7%AB%AF",
     "timestamp": "2026-11-30T20:20:55.342Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
-    "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
-    "timestamp": "2026-11-30T19:59:04.620Z",
     "strategy": ".content-card__main"
   }
 ];
