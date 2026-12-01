@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T01:43:52.245Z
+// Last updated: 2026-12-01T02:06:04.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "胡德堡槍手行刑前3日被叫停　特朗普提名法官：法治須嚴加捍衛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204369947455655936703621.jpeg/CffhJbB6hEn45RcKTEGcblcdPAafdRMC4WxuMOFsbjA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416716/%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A7%8D%E6%89%8B%E8%A1%8C%E5%88%91%E5%89%8D3%E6%97%A5%E8%A2%AB%E5%8F%AB%E5%81%9C-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%90%8D%E6%B3%95%E5%AE%98-%E6%B3%95%E6%B2%BB%E9%A0%88%E5%9A%B4%E5%8A%A0%E6%8D%8D%E8%A1%9B",
+    "timestamp": "2026-12-01T02:06:04.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "哪個星座最記仇？天蠍有仇必報非最狠　這星座細節控翻舊帳最恐怖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
     "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
     "timestamp": "2026-11-30T19:29:32.241Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
-    "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
-    "timestamp": "2026-11-30T19:18:53.671Z",
     "strategy": ".content-card__main"
   }
 ];
