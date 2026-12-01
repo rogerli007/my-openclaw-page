@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T03:56:37.363Z
+// Last updated: 2026-12-01T04:26:18.947Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "01生活聖誕倒數月曆2026｜聯乘近30人氣品牌 豪送總值逾$30萬禮物",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202684865888129024613794.jpeg/zsNrHKuByqjFRxqlaRoFTdAdlkkys6sc8BtU_PAbVPw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60415208/01%E7%94%9F%E6%B4%BB%E8%81%96%E8%AA%95%E5%80%92%E6%95%B8%E6%9C%88%E6%9B%862026-%E8%81%AF%E4%B9%98%E8%BF%9130%E4%BA%BA%E6%B0%A3%E5%93%81%E7%89%8C-%E8%B1%AA%E9%80%81%E7%B8%BD%E5%80%BC%E9%80%BE-30%E8%90%AC%E7%A6%AE%E7%89%A9",
+    "timestamp": "2026-12-01T04:26:18.947Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "iPhone Duo｜韓國女網紅直播時打開屏幕　即「爆mon」慘叫｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%97%A5%E5%AA%92-%E8%BC%89%E6%9C%89%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%A2%83%E5%85%A7",
     "timestamp": "2026-11-30T21:19:54.569Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日媒：載有金正恩專列12.1凌晨駛入中國境內",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%97%A5%E5%AA%92-%E8%BC%89%E6%9C%89%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%A2%83%E5%85%A7",
-    "timestamp": "2026-11-30T20:59:01.542Z",
     "strategy": ".content-card__main"
   }
 ];
