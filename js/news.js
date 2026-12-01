@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T17:37:25.984Z
+// Last updated: 2026-12-01T17:51:22.288Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《蝙蝠俠》Michael Caine米高堅逝世享年93歲　家人陪伴安詳離開",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204610313970782208290185.jpeg/vpwtbtCXwQ1aCpuWvx3_ZVhkVdjHBonWI9H6zCPR-sw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417116/%E8%9D%99%E8%9D%A0%E4%BF%A0-michael-caine%E7%B1%B3%E9%AB%98%E5%A0%85%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B493%E6%AD%B2-%E5%AE%B6%E4%BA%BA%E9%99%AA%E4%BC%B4%E5%AE%89%E8%A9%B3%E9%9B%A2%E9%96%8B",
+    "timestamp": "2026-12-01T17:51:22.288Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎2011年遭遇毀滅性打擊：講真話無人信 看清資本操控真相",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204490781692268544214780.jpeg/1ITvRUkG287OkQ1nbotnxEns8INfDA6EwVu4y8FbuMs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417028/%E6%B1%9F%E6%97%BB%E6%86%93-%E5%8A%8D%E6%93%8A%E9%81%8B%E5%8B%95%E5%93%A1%E8%BD%89%E5%9E%8B%E8%AD%B0%E5%93%A1%E4%B8%8D%E5%AE%B9%E6%98%93-%E9%9D%9E%E6%97%85%E9%81%8A%E7%95%8C%E5%87%BA%E8%BA%AB%E9%9C%80%E6%99%82%E8%AD%89%E6%98%8E%E8%83%BD%E5%8A%9B",
     "timestamp": "2026-12-01T09:52:26.617Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "骨質疏鬆免費測試｜紅十字會流動健康車12月時間表+地點+長者體檢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204485474974961664083217.png/twcrRVvHfOHU_2lhSNWyfMN9asZ-k5Jlc90NFXPdDRU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60416946/%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86%E5%85%8D%E8%B2%BB%E6%B8%AC%E8%A9%A6-%E7%B4%85%E5%8D%81%E5%AD%97%E6%9C%83%E6%B5%81%E5%8B%95%E5%81%A5%E5%BA%B7%E8%BB%8A12%E6%9C%88%E6%99%82%E9%96%93%E8%A1%A8-%E5%9C%B0%E9%BB%9E-%E9%95%B7%E8%80%85%E9%AB%94%E6%AA%A2",
-    "timestamp": "2026-12-01T09:25:49.784Z",
     "strategy": ".content-card__main"
   }
 ];
