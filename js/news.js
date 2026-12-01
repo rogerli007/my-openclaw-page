@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T03:31:27.439Z
+// Last updated: 2026-12-01T03:56:37.363Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "iPhone Duo｜韓國女網紅直播時打開屏幕　即「爆mon」慘叫｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204400607226499072871524.jpeg/odql0x6gYPqXrd9LpMHtd7cxZFeSiN2_AFcovQBXKL0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60416780/iphone-duo-%E9%9F%93%E5%9C%8B%E5%A5%B3%E7%B6%B2%E7%B4%85%E7%9B%B4%E6%92%AD%E6%99%82%E6%89%93%E9%96%8B%E5%B1%8F%E5%B9%95-%E5%8D%B3-%E7%88%86mon-%E6%85%98%E5%8F%AB-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-01T03:56:37.363Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "拉脫維亞學生趕火車險遭撞斃　離死神僅差幾厘米｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%97%A5%E5%AA%92-%E8%BC%89%E6%9C%89%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%A2%83%E5%85%A7",
     "timestamp": "2026-11-30T20:59:01.542Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "伊拉克否認擬暫停OPEC成員資格　也否認與沙特存在爭端",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230703/752593803864444928317980.jpeg/squ8H4qwdIYju7pLGtGBw8nveaxHKFWWEdF_khHRf5I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416691/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%90%A6%E8%AA%8D%E6%93%AC%E6%9A%AB%E5%81%9Copec%E6%88%90%E5%93%A1%E8%B3%87%E6%A0%BC-%E4%B9%9F%E5%90%A6%E8%AA%8D%E8%88%87%E6%B2%99%E7%89%B9%E5%AD%98%E5%9C%A8%E7%88%AD%E7%AB%AF",
-    "timestamp": "2026-11-30T20:45:23.394Z",
     "strategy": ".content-card__main"
   }
 ];
