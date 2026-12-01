@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T07:05:16.889Z
+// Last updated: 2026-12-01T07:29:35.616Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東江水｜港府未來三年157億買東江水　每年減價1.27%　人民幣支付",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204451493466345472052714.jpeg/tZ59la3tDRc11vKiK7zXgJ82RkJ_M10Y9CWKhvQlioY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416906/%E6%9D%B1%E6%B1%9F%E6%B0%B4-%E6%B8%AF%E5%BA%9C%E6%9C%AA%E4%BE%86%E4%B8%89%E5%B9%B4157%E5%84%84%E8%B2%B7%E6%9D%B1%E6%B1%9F%E6%B0%B4-%E6%AF%8F%E5%B9%B4%E6%B8%9B%E5%83%B91-27-%E4%BA%BA%E6%B0%91%E5%B9%A3%E6%94%AF%E4%BB%98",
+    "timestamp": "2026-12-01T07:29:35.616Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《鬼影特攻：以暴制暴》笑大衛像「細鵰」　Netflix遭意大利罰款",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200907564418600960851634.jpeg/07TrpV9crg8YYRMt5Y4z93wLpesVjpQtjaRfJY2kXyU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416705/anthropic-ceo-%E7%B1%B25%E9%BB%9E%E5%8A%A0%E5%BC%B7%E5%89%8D%E6%B2%BFai%E7%9B%A3%E7%AE%A1-%E9%98%B2%E6%AD%A2%E8%B6%85%E5%87%BA%E4%BA%BA%E9%A1%9E%E5%AE%89%E5%85%A8%E7%AE%A1%E6%8E%A7%E8%83%BD%E5%8A%9B",
     "timestamp": "2026-11-30T23:45:59.385Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓女割雙眼皮手術猝逝！停呼吸15分鐘醫全不知　涉過失致死被移送",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204098281261502464485907.png/_yDZvaJmI8qNz6jDUQrCM_pe3tsQxMM7xQblVsUG5VY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60415100/%E9%9F%93%E5%A5%B3%E5%89%B2%E9%9B%99%E7%9C%BC%E7%9A%AE%E6%89%8B%E8%A1%93%E7%8C%9D%E9%80%9D-%E5%81%9C%E5%91%BC%E5%90%B815%E5%88%86%E9%90%98%E9%86%AB%E5%85%A8%E4%B8%8D%E7%9F%A5-%E6%B6%89%E9%81%8E%E5%A4%B1%E8%87%B4%E6%AD%BB%E8%A2%AB%E7%A7%BB%E9%80%81",
-    "timestamp": "2026-11-30T23:19:55.138Z",
     "strategy": ".content-card__main"
   }
 ];
