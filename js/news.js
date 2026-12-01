@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T14:01:21.978Z
+// Last updated: 2026-12-01T14:50:48.899Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌葵裕里疑路邊雜物起火　烈焰濃煙隔海清晰可見　消防海陸撲救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204562814358786048960823.jpeg/rrTpPP76UOraCpPwOQWo2LhKRchVi7i24W6MIeFujCE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417100/%E8%91%B5%E6%B6%8C%E8%91%B5%E8%A3%95%E9%87%8C%E7%96%91%E8%B7%AF%E9%82%8A%E9%9B%9C%E7%89%A9%E8%B5%B7%E7%81%AB-%E7%83%88%E7%84%B0%E6%BF%83%E7%85%99%E9%9A%94%E6%B5%B7%E6%B8%85%E6%99%B0%E5%8F%AF%E8%A6%8B-%E6%B6%88%E9%98%B2%E6%B5%B7%E9%99%B8%E6%92%B2%E6%95%91",
+    "timestamp": "2026-12-01T14:50:48.899Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳抵達美國國會山莊　準備出席聽證會接受提問",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200135674607702016032794.jpeg/HxLTQ6PbziX8ERHlQpIPdHVrxU0Anq8y81WGddZVhnU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416806/%E8%81%96%E8%AA%95%E7%AF%80%E5%8D%81%E5%A4%A7%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%B7%A8%E5%9E%8B%E6%B0%B4%E6%99%B6%E7%90%83-%E5%86%AC%E6%97%A5%E5%B0%8F%E9%8E%AE-%E9%9B%AA%E8%8A%B1%E6%98%9F%E6%B5%B7%E7%AD%89%E7%87%88%E9%A3%BE%E9%80%90%E5%80%8B%E7%9D%87",
     "timestamp": "2026-12-01T06:34:09.275Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "音樂劇《第二性》|西蒙波娃開放式愛情是解放還是枷鎖？|何故專欄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204433209555685376348591.jpeg/B4XWAZ4fk-F8PsWlPYYxWEGafhkozqoUOFQITjhUCE4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60416433/%E9%9F%B3%E6%A8%82%E5%8A%87-%E7%AC%AC%E4%BA%8C%E6%80%A7-%E8%A5%BF%E8%92%99%E6%B3%A2%E5%A8%83%E9%96%8B%E6%94%BE%E5%BC%8F%E6%84%9B%E6%83%85%E6%98%AF%E8%A7%A3%E6%94%BE%E9%82%84%E6%98%AF%E6%9E%B7%E9%8E%96-%E4%BD%95%E6%95%85%E5%B0%88%E6%AC%84",
-    "timestamp": "2026-12-01T06:02:52.040Z",
     "strategy": ".content-card__main"
   }
 ];
