@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T11:37:53.802Z
+// Last updated: 2026-12-01T11:59:53.623Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何廣沛結婚｜陳曉華反串做兄弟擺烏龍　遺失講稿決定即場發揮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204519524385165312190856.jpeg/fpoRcunevsf_IXFqaW2JFpVLXI2LtaUYr-1AqpXtQKo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417078/%E4%BD%95%E5%BB%A3%E6%B2%9B%E7%B5%90%E5%A9%9A-%E9%99%B3%E6%9B%89%E8%8F%AF%E5%8F%8D%E4%B8%B2%E5%81%9A%E5%85%84%E5%BC%9F%E6%93%BA%E7%83%8F%E9%BE%8D-%E9%81%BA%E5%A4%B1%E8%AC%9B%E7%A8%BF%E6%B1%BA%E5%AE%9A%E5%8D%B3%E5%A0%B4%E7%99%BC%E6%8F%AE",
+    "timestamp": "2026-12-01T11:59:53.623Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王灝兒升呢「王太」首談婚後低調一年原因　霸氣回應「拜金」負評",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204413674425683968645198.jpeg/SJepPbFk_L0GO8O_PjR5Wdcl7ySclBacu3xu_bt8bv0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416797/%E9%99%B3%E5%AE%B6%E4%BA%AE%E6%8E%A5%E4%BB%BB%E6%B5%B8%E5%A4%A7%E6%A0%A1%E9%95%B7%E7%9C%8B%E9%AB%98%E4%B8%80%E7%B7%9A-%E5%9F%8E%E5%A4%A7%E6%A0%A1%E9%95%B7%E6%9C%80%E5%BF%AB%E6%9C%AC%E6%9C%88%E5%AE%9A%E4%BA%BA%E9%81%B8-%E6%94%BF%E5%9C%88%E9%A2%A8%E8%81%B2",
     "timestamp": "2026-12-01T04:53:28.892Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "01生活聖誕倒數月曆2026｜聯乘近30人氣品牌 豪送總值逾$30萬禮物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202684865888129024613794.jpeg/zsNrHKuByqjFRxqlaRoFTdAdlkkys6sc8BtU_PAbVPw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60415208/01%E7%94%9F%E6%B4%BB%E8%81%96%E8%AA%95%E5%80%92%E6%95%B8%E6%9C%88%E6%9B%862026-%E8%81%AF%E4%B9%98%E8%BF%9130%E4%BA%BA%E6%B0%A3%E5%93%81%E7%89%8C-%E8%B1%AA%E9%80%81%E7%B8%BD%E5%80%BC%E9%80%BE-30%E8%90%AC%E7%A6%AE%E7%89%A9",
-    "timestamp": "2026-12-01T04:26:18.947Z",
     "strategy": ".content-card__main"
   }
 ];
