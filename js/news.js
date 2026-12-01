@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T05:24:43.542Z
+// Last updated: 2026-12-01T05:41:29.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環署人員集體「蛇王」　田北辰促查首長管理失誤：多冗員可削？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056949190573166592123076.jpeg/yyBUtRlTAPeosq_y_uoxXVRBeQehFCt4CxOodQsTqHU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416859/%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E9%9B%86%E9%AB%94-%E8%9B%87%E7%8E%8B-%E7%94%B0%E5%8C%97%E8%BE%B0%E4%BF%83%E6%9F%A5%E9%A6%96%E9%95%B7%E7%AE%A1%E7%90%86%E5%A4%B1%E8%AA%A4-%E5%A4%9A%E5%86%97%E5%93%A1%E5%8F%AF%E5%89%8A",
+    "timestamp": "2026-12-01T05:41:29.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳庭欣十億舊愛楊振源秘撻細22歲鍾翠詩　低調譜出父女戀拍拖半年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204314333937930240786295.jpeg/AmjLSUHnYpxWP8JPq9UpErZP8SoR4BuCaCPoeWgj6Hk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416689/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%9C%80%E9%AB%9826%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E9%83%A8%E4%BB%BD%E5%9C%B0%E5%8D%80%E7%82%8E%E7%86%B1",
     "timestamp": "2026-11-30T22:32:14.492Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日大致天晴最高26度　未來一兩日部份地區炎熱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204314333937930240786295.jpeg/AmjLSUHnYpxWP8JPq9UpErZP8SoR4BuCaCPoeWgj6Hk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416689/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%9C%80%E9%AB%9826%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E9%83%A8%E4%BB%BD%E5%9C%B0%E5%8D%80%E7%82%8E%E7%86%B1",
-    "timestamp": "2026-11-30T22:21:13.833Z",
     "strategy": ".content-card__main"
   }
 ];
