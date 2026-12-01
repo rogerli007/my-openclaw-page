@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T04:53:28.892Z
+// Last updated: 2026-12-01T05:04:33.735Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅嘉莉41歲首戴四方帽　盤點圈中好學女神有人豪擲95萬讀港大",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20241213/944307074110590976273618.jpeg/GuwlBEI4Js7VBNFT1FKuVu4ouQkki-AZaNAeg2jQHoM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416837/%E5%82%85%E5%98%89%E8%8E%8941%E6%AD%B2%E9%A6%96%E6%88%B4%E5%9B%9B%E6%96%B9%E5%B8%BD-%E7%9B%A4%E9%BB%9E%E5%9C%88%E4%B8%AD%E5%A5%BD%E5%AD%B8%E5%A5%B3%E7%A5%9E%E6%9C%89%E4%BA%BA%E8%B1%AA%E6%93%B295%E8%90%AC%E8%AE%80%E6%B8%AF%E5%A4%A7",
+    "timestamp": "2026-12-01T05:04:33.735Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳家亮接任浸大校長看高一線　城大校長最快本月定人選｜政圈風聲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201135270192222208106843.jpeg/wg2zvSISJvoFB0FlIzvfdogxEu9mekS3t_BajrfwWo4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416695/%E8%8B%B1%E5%81%89%E9%81%94%E6%93%B4%E5%A4%A7%E5%9C%8B%E5%AE%89%E8%88%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%88%E8%A6%8F%E8%A8%88%E5%8A%83-%E5%A2%9E%E8%A8%AD%E5%90%88%E8%A6%8F%E5%AE%98%E7%AD%89%E8%81%B7%E4%BD%8D%E5%8A%A9%E7%9B%A3%E7%AE%A1",
     "timestamp": "2026-11-30T21:59:04.188Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朝中社：金正恩已乘坐專列啟程訪華　日媒：專列12.1凌晨駛入中國",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%9C%9D%E4%B8%AD%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E5%B7%B2%E4%B9%98%E5%9D%90%E5%B0%88%E5%88%97%E5%95%9F%E7%A8%8B%E8%A8%AA%E8%8F%AF-%E6%97%A5%E5%AA%92-%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B",
-    "timestamp": "2026-11-30T21:45:51.958Z",
     "strategy": ".content-card__main"
   }
 ];
