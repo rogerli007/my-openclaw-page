@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T06:02:52.040Z
+// Last updated: 2026-12-01T06:34:09.275Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節十大好去處｜巨型水晶球、冬日小鎮、雪花星海等燈飾逐個睇",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200135674607702016032794.jpeg/HxLTQ6PbziX8ERHlQpIPdHVrxU0Anq8y81WGddZVhnU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416806/%E8%81%96%E8%AA%95%E7%AF%80%E5%8D%81%E5%A4%A7%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%B7%A8%E5%9E%8B%E6%B0%B4%E6%99%B6%E7%90%83-%E5%86%AC%E6%97%A5%E5%B0%8F%E9%8E%AE-%E9%9B%AA%E8%8A%B1%E6%98%9F%E6%B5%B7%E7%AD%89%E7%87%88%E9%A3%BE%E9%80%90%E5%80%8B%E7%9D%87",
+    "timestamp": "2026-12-01T06:34:09.275Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "音樂劇《第二性》|西蒙波娃開放式愛情是解放還是枷鎖？|何故專欄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204280463808532480506239.jpeg/1Z1JlGbIXNgqtSZioo3BK7pvsNLGD6PloLwuGqC8Lho?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416693/%E5%8A%A0%E6%8B%BF%E5%A4%A7-%E7%83%8F%E5%85%8B%E8%98%AD%E7%AD%899%E5%9C%8B%E7%B0%BD%E7%BD%B2%E5%8D%94%E5%AE%9A-%E6%88%90%E7%AB%8B%E5%85%A8%E7%90%83%E9%A6%96%E5%AE%B6%E5%9C%8B%E9%98%B2%E9%8A%80%E8%A1%8C",
     "timestamp": "2026-11-30T22:59:07.950Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "加拿大、烏克蘭等9國簽署協定　成立全球首家國防銀行",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204280463808532480506239.jpeg/1Z1JlGbIXNgqtSZioo3BK7pvsNLGD6PloLwuGqC8Lho?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416693/%E5%8A%A0%E6%8B%BF%E5%A4%A7-%E7%83%8F%E5%85%8B%E8%98%AD%E7%AD%899%E5%9C%8B%E7%B0%BD%E7%BD%B2%E5%8D%94%E5%AE%9A-%E6%88%90%E7%AB%8B%E5%85%A8%E7%90%83%E9%A6%96%E5%AE%B6%E5%9C%8B%E9%98%B2%E9%8A%80%E8%A1%8C",
-    "timestamp": "2026-11-30T22:45:22.749Z",
     "strategy": ".content-card__main"
   }
 ];
