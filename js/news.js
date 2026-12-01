@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T19:06:15.960Z
+// Last updated: 2026-12-01T19:35:57.172Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎北上最窮困歲月：靠兩包公仔麵度日 暴瘦不成人形",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203404925803958272508497.jpeg/Mx-la1NG4_sBLYFZNaSDlFYJGULK92eJCOZ14gjmdeI",
+    "url": "https://www.hk01.com/01TV/60415988/%E5%82%85%E7%A9%8E%E5%8C%97%E4%B8%8A%E6%9C%80%E7%AA%AE%E5%9B%B0%E6%AD%B2%E6%9C%88-%E9%9D%A0%E5%85%A9%E5%8C%85%E5%85%AC%E4%BB%94%E9%BA%B5%E5%BA%A6%E6%97%A5-%E6%9A%B4%E7%98%A6%E4%B8%8D%E6%88%90%E4%BA%BA%E5%BD%A2",
+    "timestamp": "2026-12-01T19:35:57.172Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎北上最窮困歲月：靠兩包公仔麵度日 暴瘦不成人形",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204492433912500224295643.jpeg/tZqMFUJ95XXwJcjWFvKJQrbkDhgTUF3YGQ2o6TwNqOk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417002/%E7%8E%8B%E7%81%9D%E5%85%92%E5%8D%87%E5%91%A2-%E7%8E%8B%E5%A4%AA-%E9%A6%96%E8%AB%87%E5%A9%9A%E5%BE%8C%E4%BD%8E%E8%AA%BF%E4%B8%80%E5%B9%B4%E5%8E%9F%E5%9B%A0-%E9%9C%B8%E6%B0%A3%E5%9B%9E%E6%87%89-%E6%8B%9C%E9%87%91-%E8%B2%A0%E8%A9%95",
     "timestamp": "2026-12-01T11:37:53.802Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黎智英逾1.2億財產充公案　法官料半年內下裁決",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240424/859877723252723712579836.jpeg/SbLgSokBg9iJdDEEk7BIT_x_W0ok5A3zFur4yBbq-Mg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417071/%E9%BB%8E%E6%99%BA%E8%8B%B1%E9%80%BE1-2%E5%84%84%E8%B2%A1%E7%94%A2%E5%85%85%E5%85%AC%E6%A1%88-%E6%B3%95%E5%AE%98%E6%96%99%E5%8D%8A%E5%B9%B4%E5%85%A7%E4%B8%8B%E8%A3%81%E6%B1%BA",
-    "timestamp": "2026-12-01T11:23:13.032Z",
     "strategy": ".content-card__main"
   }
 ];
