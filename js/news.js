@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T15:38:43.586Z
+// Last updated: 2026-12-01T15:52:11.664Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美股｜黃仁勳赴國會聽證會　道指納指早段升逾百點　Nvidia漲逾3%",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250930/1049830299971620864836107.jpeg/Zi8zOhWF2220rO4q9qvIco1UCsGv6ofY7xNO5u8TTuY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417105/%E7%BE%8E%E8%82%A1-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%B5%B4%E5%9C%8B%E6%9C%83%E8%81%BD%E8%AD%89%E6%9C%83-%E9%81%93%E6%8C%87%E7%B4%8D%E6%8C%87%E6%97%A9%E6%AE%B5%E5%8D%87%E9%80%BE%E7%99%BE%E9%BB%9E-nvidia%E6%BC%B2%E9%80%BE3",
+    "timestamp": "2026-12-01T15:52:11.664Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "20年監獄人口增46%　法國擬向囚犯收監禁費　每天5歐元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231029/795273164400627712320167.jpeg/kF304pRtcQPWDyKXFzA0gWYVcoDrSlm-eMZomHjGaJg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60416921/%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8%E5%85%A9%E6%88%BF%E9%81%BA%E7%94%A2%E8%B2%A8608%E8%90%AC%E6%B2%BD-40%E5%B9%B4%E7%8B%82%E5%8D%8711%E5%80%8D-%E4%B8%8A%E8%BB%8A%E5%AE%A2%E6%B7%B1%E6%80%9D%E7%86%9F%E6%85%AE%E5%85%A5%E5%B8%82",
     "timestamp": "2026-12-01T07:54:42.387Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東江水｜港府未來三年157億買東江水　每年減價1.27%　人民幣支付",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204451493466345472052714.jpeg/tZ59la3tDRc11vKiK7zXgJ82RkJ_M10Y9CWKhvQlioY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416906/%E6%9D%B1%E6%B1%9F%E6%B0%B4-%E6%B8%AF%E5%BA%9C%E6%9C%AA%E4%BE%86%E4%B8%89%E5%B9%B4157%E5%84%84%E8%B2%B7%E6%9D%B1%E6%B1%9F%E6%B0%B4-%E6%AF%8F%E5%B9%B4%E6%B8%9B%E5%83%B91-27-%E4%BA%BA%E6%B0%91%E5%B9%A3%E6%94%AF%E4%BB%98",
-    "timestamp": "2026-12-01T07:29:35.616Z",
     "strategy": ".content-card__main"
   }
 ];
