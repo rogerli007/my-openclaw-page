@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T06:34:09.275Z
+// Last updated: 2026-12-01T07:05:16.889Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《鬼影特攻：以暴制暴》笑大衛像「細鵰」　Netflix遭意大利罰款",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/cis/5e2c0c81e8996929d68e0efb.jpg/By4ndIy2QVro9T6o4JgQadoUgXBW4puAyk6HE8pOhxM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60396495/%E9%AC%BC%E5%BD%B1%E7%89%B9%E6%94%BB-%E4%BB%A5%E6%9A%B4%E5%88%B6%E6%9A%B4-%E7%AC%91%E5%A4%A7%E8%A1%9B%E5%83%8F-%E7%B4%B0%E9%B5%B0-netflix%E9%81%AD%E6%84%8F%E5%A4%A7%E5%88%A9%E7%BD%B0%E6%AC%BE",
+    "timestamp": "2026-12-01T07:05:16.889Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節十大好去處｜巨型水晶球、冬日小鎮、雪花星海等燈飾逐個睇",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204098281261502464485907.png/_yDZvaJmI8qNz6jDUQrCM_pe3tsQxMM7xQblVsUG5VY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60415100/%E9%9F%93%E5%A5%B3%E5%89%B2%E9%9B%99%E7%9C%BC%E7%9A%AE%E6%89%8B%E8%A1%93%E7%8C%9D%E9%80%9D-%E5%81%9C%E5%91%BC%E5%90%B815%E5%88%86%E9%90%98%E9%86%AB%E5%85%A8%E4%B8%8D%E7%9F%A5-%E6%B6%89%E9%81%8E%E5%A4%B1%E8%87%B4%E6%AD%BB%E8%A2%AB%E7%A7%BB%E9%80%81",
     "timestamp": "2026-11-30T23:19:55.138Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "加拿大、烏克蘭等9國簽署協定　成立全球首家國防銀行",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204280463808532480506239.jpeg/1Z1JlGbIXNgqtSZioo3BK7pvsNLGD6PloLwuGqC8Lho?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416693/%E5%8A%A0%E6%8B%BF%E5%A4%A7-%E7%83%8F%E5%85%8B%E8%98%AD%E7%AD%899%E5%9C%8B%E7%B0%BD%E7%BD%B2%E5%8D%94%E5%AE%9A-%E6%88%90%E7%AB%8B%E5%85%A8%E7%90%83%E9%A6%96%E5%AE%B6%E5%9C%8B%E9%98%B2%E9%8A%80%E8%A1%8C",
-    "timestamp": "2026-11-30T22:59:07.950Z",
     "strategy": ".content-card__main"
   }
 ];
