@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T14:50:48.899Z
+// Last updated: 2026-12-01T15:23:02.344Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜食環月入7萬高層疑蛇王　飲茶後買餸兼頻到投注站",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204555835619938304940328.jpeg/SqehM1b56HpBmeK3rzlS2hAj_XjtbKDZ9QeDhPUHg4Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417097/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E6%9C%88%E5%85%A57%E8%90%AC%E9%AB%98%E5%B1%A4%E7%96%91%E8%9B%87%E7%8E%8B-%E9%A3%B2%E8%8C%B6%E5%BE%8C%E8%B2%B7%E9%A4%B8%E5%85%BC%E9%A0%BB%E5%88%B0%E6%8A%95%E6%B3%A8%E7%AB%99",
+    "timestamp": "2026-12-01T15:23:02.344Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌葵裕里疑路邊雜物起火　烈焰濃煙隔海清晰可見　消防海陸撲救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/cis/5e2c0c81e8996929d68e0efb.jpg/By4ndIy2QVro9T6o4JgQadoUgXBW4puAyk6HE8pOhxM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60396495/%E9%AC%BC%E5%BD%B1%E7%89%B9%E6%94%BB-%E4%BB%A5%E6%9A%B4%E5%88%B6%E6%9A%B4-%E7%AC%91%E5%A4%A7%E8%A1%9B%E5%83%8F-%E7%B4%B0%E9%B5%B0-netflix%E9%81%AD%E6%84%8F%E5%A4%A7%E5%88%A9%E7%BD%B0%E6%AC%BE",
     "timestamp": "2026-12-01T07:05:16.889Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕節十大好去處｜巨型水晶球、冬日小鎮、雪花星海等燈飾逐個睇",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200135674607702016032794.jpeg/HxLTQ6PbziX8ERHlQpIPdHVrxU0Anq8y81WGddZVhnU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416806/%E8%81%96%E8%AA%95%E7%AF%80%E5%8D%81%E5%A4%A7%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%B7%A8%E5%9E%8B%E6%B0%B4%E6%99%B6%E7%90%83-%E5%86%AC%E6%97%A5%E5%B0%8F%E9%8E%AE-%E9%9B%AA%E8%8A%B1%E6%98%9F%E6%B5%B7%E7%AD%89%E7%87%88%E9%A3%BE%E9%80%90%E5%80%8B%E7%9D%87",
-    "timestamp": "2026-12-01T06:34:09.275Z",
     "strategy": ".content-card__main"
   }
 ];
