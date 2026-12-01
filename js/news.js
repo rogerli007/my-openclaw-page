@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T07:54:42.387Z
+// Last updated: 2026-12-01T08:05:24.941Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "最新人情公價表2026｜酒樓酒店6年首加價$200　缺席觀禮公價一覽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204463327665721344248971.jpeg/zCXJmcITM2A4P-RsQscYMGjp4WBlHsAo5uCAlebggJU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60416916/%E6%9C%80%E6%96%B0%E4%BA%BA%E6%83%85%E5%85%AC%E5%83%B9%E8%A1%A82026-%E9%85%92%E6%A8%93%E9%85%92%E5%BA%976%E5%B9%B4%E9%A6%96%E5%8A%A0%E5%83%B9-200-%E7%BC%BA%E5%B8%AD%E8%A7%80%E7%A6%AE%E5%85%AC%E5%83%B9%E4%B8%80%E8%A6%BD",
+    "timestamp": "2026-12-01T08:05:24.941Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美孚新邨兩房遺產貨608萬沽　40年狂升11倍　上車客深思熟慮入市",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260405/1117532329364033536401295.jpeg/_mIm2ZWhpmKBYFxvih_LlCrDRTBxykdIcuSGi3Lkhos?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416700/%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%ACq3%E6%B7%A8%E6%94%B6%E5%85%A5%E5%A2%9E25-1-%E5%AD%A3%E8%B3%BA%E9%80%BE5%E5%84%84-%E5%B0%B9%E7%99%BB%E5%B3%B0%E5%87%BA%E4%BB%BB%E5%85%A8%E7%90%83ceo",
     "timestamp": "2026-12-01T00:49:05.369Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Anthropic CEO 籲5點加強前沿AI監管　防止超出人類安全管控能力",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200907564418600960851634.jpeg/07TrpV9crg8YYRMt5Y4z93wLpesVjpQtjaRfJY2kXyU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416705/anthropic-ceo-%E7%B1%B25%E9%BB%9E%E5%8A%A0%E5%BC%B7%E5%89%8D%E6%B2%BFai%E7%9B%A3%E7%AE%A1-%E9%98%B2%E6%AD%A2%E8%B6%85%E5%87%BA%E4%BA%BA%E9%A1%9E%E5%AE%89%E5%85%A8%E7%AE%A1%E6%8E%A7%E8%83%BD%E5%8A%9B",
-    "timestamp": "2026-11-30T23:59:16.755Z",
     "strategy": ".content-card__main"
   }
 ];
