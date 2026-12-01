@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T17:51:22.288Z
+// Last updated: 2026-12-01T18:27:15.482Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "告別蝙蝠俠阿福！米高堅93歲辭世 兩奪奧斯卡＋回顧十大代表作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204615109641506816015742.jpeg/zd2LuPCBuzyIol5d76ZGOielygGqSwAQSlsjoEpbI6A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60417119/%E5%91%8A%E5%88%A5%E8%9D%99%E8%9D%A0%E4%BF%A0%E9%98%BF%E7%A6%8F-%E7%B1%B3%E9%AB%98%E5%A0%8593%E6%AD%B2%E8%BE%AD%E4%B8%96-%E5%85%A9%E5%A5%AA%E5%A5%A7%E6%96%AF%E5%8D%A1-%E5%9B%9E%E9%A1%A7%E5%8D%81%E5%A4%A7%E4%BB%A3%E8%A1%A8%E4%BD%9C",
+    "timestamp": "2026-12-01T18:27:15.482Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《蝙蝠俠》Michael Caine米高堅逝世享年93歲　家人陪伴安詳離開",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260507/1129079727852621824895401.jpeg/B0ZRsm6EC_3b5xsL771sRk5mF7-ZjjQvus1ZIrrNWSI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416882/iphone%E6%9C%AA%E6%9B%B4%E6%96%B0%E6%A5%B5%E9%AB%98%E5%8D%B1-%E9%96%8B%E7%B6%B2%E9%A0%81%E6%81%90%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-telegram%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%95%99%E9%81%BF%E9%9A%AA",
     "timestamp": "2026-12-01T10:03:04.489Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "江旻憓：劍擊運動員轉型議員不容易　非旅遊界出身需時證明能力",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204490781692268544214780.jpeg/1ITvRUkG287OkQ1nbotnxEns8INfDA6EwVu4y8FbuMs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417028/%E6%B1%9F%E6%97%BB%E6%86%93-%E5%8A%8D%E6%93%8A%E9%81%8B%E5%8B%95%E5%93%A1%E8%BD%89%E5%9E%8B%E8%AD%B0%E5%93%A1%E4%B8%8D%E5%AE%B9%E6%98%93-%E9%9D%9E%E6%97%85%E9%81%8A%E7%95%8C%E5%87%BA%E8%BA%AB%E9%9C%80%E6%99%82%E8%AD%89%E6%98%8E%E8%83%BD%E5%8A%9B",
-    "timestamp": "2026-12-01T09:52:26.617Z",
     "strategy": ".content-card__main"
   }
 ];
