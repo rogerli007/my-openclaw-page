@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-11-30T23:59:16.755Z
+// Last updated: 2026-12-01T00:49:05.369Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "霸王茶姬Q3淨收入增25.1%　季賺逾5億　尹登峰出任全球CEO",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260405/1117532329364033536401295.jpeg/_mIm2ZWhpmKBYFxvih_LlCrDRTBxykdIcuSGi3Lkhos?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416700/%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%ACq3%E6%B7%A8%E6%94%B6%E5%85%A5%E5%A2%9E25-1-%E5%AD%A3%E8%B3%BA%E9%80%BE5%E5%84%84-%E5%B0%B9%E7%99%BB%E5%B3%B0%E5%87%BA%E4%BB%BB%E5%85%A8%E7%90%83ceo",
+    "timestamp": "2026-12-01T00:49:05.369Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Anthropic CEO 籲5點加強前沿AI監管　防止超出人類安全管控能力",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203945467038142464538024.jpeg/MXhBHrx5wU5wvNg-gMFQkivbNYjbFtF_f_qIyX_6iMk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416688/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%88%87%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%85%B1%E7%B5%84%E6%94%BF%E5%BA%9C%E8%AB%87%E5%88%A4%E7%A0%B4%E5%B1%80-%E5%88%A9%E5%BA%AB%E5%BE%B7%E9%9B%86%E5%9C%98%E7%84%A1%E6%84%8F%E5%9C%98%E7%B5%90",
     "timestamp": "2026-11-30T18:38:36.549Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "艾森科特：與內塔尼亞胡共組政府談判破局　利庫德集團無意團結",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1203945467038142464538024.jpeg/MXhBHrx5wU5wvNg-gMFQkivbNYjbFtF_f_qIyX_6iMk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416688/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%88%87%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%85%B1%E7%B5%84%E6%94%BF%E5%BA%9C%E8%AB%87%E5%88%A4%E7%A0%B4%E5%B1%80-%E5%88%A9%E5%BA%AB%E5%BE%B7%E9%9B%86%E5%9C%98%E7%84%A1%E6%84%8F%E5%9C%98%E7%B5%90",
-    "timestamp": "2026-11-30T18:24:11.389Z",
     "strategy": ".content-card__main"
   }
 ];
