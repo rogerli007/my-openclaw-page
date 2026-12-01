@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T13:24:29.542Z
+// Last updated: 2026-12-01T13:41:10.417Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女學生東京遭中國男推落月台亡　日本湧現促JR公司加快裝幕門聲音",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204399644377878528906238.png/qPlTblhIPYJ94AQr__g5r9Kw7FnuIOkXS4WFJ0uFhSc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417082/%E5%A5%B3%E5%AD%B8%E7%94%9F%E6%9D%B1%E4%BA%AC%E9%81%AD%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%8E%A8%E8%90%BD%E6%9C%88%E5%8F%B0%E4%BA%A1-%E6%97%A5%E6%9C%AC%E6%B9%A7%E7%8F%BE%E4%BF%83jr%E5%85%AC%E5%8F%B8%E5%8A%A0%E5%BF%AB%E8%A3%9D%E5%B9%95%E9%96%80%E8%81%B2%E9%9F%B3",
+    "timestamp": "2026-12-01T13:41:10.417Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中醫醫院再增5專病項目　包括腫瘤治療　冀改善患癌者化療副作用",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056949190573166592123076.jpeg/yyBUtRlTAPeosq_y_uoxXVRBeQehFCt4CxOodQsTqHU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416859/%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E9%9B%86%E9%AB%94-%E8%9B%87%E7%8E%8B-%E7%94%B0%E5%8C%97%E8%BE%B0%E4%BF%83%E6%9F%A5%E9%A6%96%E9%95%B7%E7%AE%A1%E7%90%86%E5%A4%B1%E8%AA%A4-%E5%A4%9A%E5%86%97%E5%93%A1%E5%8F%AF%E5%89%8A",
     "timestamp": "2026-12-01T05:41:29.913Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳庭欣十億舊愛楊振源秘撻細22歲鍾翠詩　低調譜出父女戀拍拖半年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204403436389404672291580.jpeg/vqkAumo4eHM5-i80nxNxQXAp9BwgJz9HgUrz64FK8-s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416788/%E9%99%B3%E5%BA%AD%E6%AC%A3%E5%8D%81%E5%84%84%E8%88%8A%E6%84%9B%E6%A5%8A%E6%8C%AF%E6%BA%90%E7%A7%98%E6%92%BB%E7%B4%B022%E6%AD%B2%E9%8D%BE%E7%BF%A0%E8%A9%A9-%E4%BD%8E%E8%AA%BF%E8%AD%9C%E5%87%BA%E7%88%B6%E5%A5%B3%E6%88%80%E6%8B%8D%E6%8B%96%E5%8D%8A%E5%B9%B4",
-    "timestamp": "2026-12-01T05:24:43.542Z",
     "strategy": ".content-card__main"
   }
 ];
