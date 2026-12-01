@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T19:35:57.172Z
+// Last updated: 2026-12-01T19:48:51.993Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "舒默連任美國參議院民主黨領袖　擊敗黨內挑戰者范霍倫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204627715253080064840215.jpeg/XtiRTe6srR_z1mgR9EDJCKa1zdGqZGKM6PpCVej6QlU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417120/%E8%88%92%E9%BB%98%E9%80%A3%E4%BB%BB%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96-%E6%93%8A%E6%95%97%E9%BB%A8%E5%85%A7%E6%8C%91%E6%88%B0%E8%80%85%E8%8C%83%E9%9C%8D%E5%80%AB",
+    "timestamp": "2026-12-01T19:48:51.993Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎北上最窮困歲月：靠兩包公仔麵度日 暴瘦不成人形",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204519524385165312190856.jpeg/fpoRcunevsf_IXFqaW2JFpVLXI2LtaUYr-1AqpXtQKo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417078/%E4%BD%95%E5%BB%A3%E6%B2%9B%E7%B5%90%E5%A9%9A-%E9%99%B3%E6%9B%89%E8%8F%AF%E5%8F%8D%E4%B8%B2%E5%81%9A%E5%85%84%E5%BC%9F%E6%93%BA%E7%83%8F%E9%BE%8D-%E9%81%BA%E5%A4%B1%E8%AC%9B%E7%A8%BF%E6%B1%BA%E5%AE%9A%E5%8D%B3%E5%A0%B4%E7%99%BC%E6%8F%AE",
     "timestamp": "2026-12-01T11:59:53.623Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王灝兒升呢「王太」首談婚後低調一年原因　霸氣回應「拜金」負評",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204492433912500224295643.jpeg/tZqMFUJ95XXwJcjWFvKJQrbkDhgTUF3YGQ2o6TwNqOk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417002/%E7%8E%8B%E7%81%9D%E5%85%92%E5%8D%87%E5%91%A2-%E7%8E%8B%E5%A4%AA-%E9%A6%96%E8%AB%87%E5%A9%9A%E5%BE%8C%E4%BD%8E%E8%AA%BF%E4%B8%80%E5%B9%B4%E5%8E%9F%E5%9B%A0-%E9%9C%B8%E6%B0%A3%E5%9B%9E%E6%87%89-%E6%8B%9C%E9%87%91-%E8%B2%A0%E8%A9%95",
-    "timestamp": "2026-12-01T11:37:53.802Z",
     "strategy": ".content-card__main"
   }
 ];
