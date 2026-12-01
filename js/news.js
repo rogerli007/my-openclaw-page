@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T02:32:03.482Z
+// Last updated: 2026-12-01T02:55:04.394Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "樹仁資訊兩系統遭黑客入侵　當中227用戶學生姓名、身份證等外泄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261103/1194290056521584640785190.jpeg/5dPmz7Tv_iyGT8ZdPMazFEQ0oyhtRPlqNI5RUjSOUVI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416759/%E6%A8%B9%E4%BB%81%E8%B3%87%E8%A8%8A%E5%85%A9%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%95%B6%E4%B8%AD227%E7%94%A8%E6%88%B6%E5%AD%B8%E7%94%9F%E5%A7%93%E5%90%8D-%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%AD%89%E5%A4%96%E6%B3%84",
+    "timestamp": "2026-12-01T02:55:04.394Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "一粥麵快餐優惠｜$32早午茶餐連熱飲再送$5券+鮮蝦雲吞平均$33盒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
     "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
     "timestamp": "2026-11-30T19:59:04.620Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎無端捲入TVB封殺風波：頭版新聞被屈「開條件」遭高層點名",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203401508675129344983461.jpeg/TNeOMVh-BR3BGIs0rqddU9Zz-yH2IGUkb_BQw2_wUMM",
-    "url": "https://www.hk01.com/01TV/60415983/%E5%82%85%E7%A9%8E%E7%84%A1%E7%AB%AF%E6%8D%B2%E5%85%A5tvb%E5%B0%81%E6%AE%BA%E9%A2%A8%E6%B3%A2-%E9%A0%AD%E7%89%88%E6%96%B0%E8%81%9E%E8%A2%AB%E5%B1%88-%E9%96%8B%E6%A2%9D%E4%BB%B6-%E9%81%AD%E9%AB%98%E5%B1%A4%E9%BB%9E%E5%90%8D",
-    "timestamp": "2026-11-30T19:45:04.473Z",
     "strategy": ".content-card__main"
   }
 ];
