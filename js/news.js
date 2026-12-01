@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T23:46:38.561Z
+// Last updated: 2026-12-01T23:59:46.394Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朝中社：金正恩與習近平同意擴大合作　加強兩國關係為朝戰略任務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204702461030305792701563.jpeg/MFwD-Ci4gpybPiog2w2dB9wXuS4IsN6r-VPWXvlT1l4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417140/%E6%9C%9D%E4%B8%AD%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%90%8C%E6%84%8F%E6%93%B4%E5%A4%A7%E5%90%88%E4%BD%9C-%E5%8A%A0%E5%BC%B7%E5%85%A9%E5%9C%8B%E9%97%9C%E4%BF%82%E7%82%BA%E6%9C%9D%E6%88%B0%E7%95%A5%E4%BB%BB%E5%8B%99",
+    "timestamp": "2026-12-01T23:59:46.394Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "39歲女長期節食減肥胃痛2年不以為意　求醫驚揭晚期胰臟癌兼擴散",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203403034613256192247019.jpeg/iCHa8yMYllTqSPjdCu74NE5d0UdTnD4Sxn3hbcZ94W0",
     "url": "https://www.hk01.com/01TV/60415985/%E5%82%85%E7%A9%8E2011%E5%B9%B4%E9%81%AD%E9%81%87%E6%AF%80%E6%BB%85%E6%80%A7%E6%89%93%E6%93%8A-%E8%AC%9B%E7%9C%9F%E8%A9%B1%E7%84%A1%E4%BA%BA%E4%BF%A1-%E7%9C%8B%E6%B8%85%E8%B3%87%E6%9C%AC%E6%93%8D%E6%8E%A7%E7%9C%9F%E7%9B%B8",
     "timestamp": "2026-12-01T17:37:25.984Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎2011年遭遇毀滅性打擊：講真話無人信 看清資本操控真相",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203403034613256192247019.jpeg/iCHa8yMYllTqSPjdCu74NE5d0UdTnD4Sxn3hbcZ94W0",
-    "url": "https://www.hk01.com/01TV/60415985/%E5%82%85%E7%A9%8E2011%E5%B9%B4%E9%81%AD%E9%81%87%E6%AF%80%E6%BB%85%E6%80%A7%E6%89%93%E6%93%8A-%E8%AC%9B%E7%9C%9F%E8%A9%B1%E7%84%A1%E4%BA%BA%E4%BF%A1-%E7%9C%8B%E6%B8%85%E8%B3%87%E6%9C%AC%E6%93%8D%E6%8E%A7%E7%9C%9F%E7%9B%B8",
-    "timestamp": "2026-12-01T17:22:52.220Z",
     "strategy": ".content-card__main"
   }
 ];
