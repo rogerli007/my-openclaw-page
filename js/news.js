@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T21:00:10.708Z
+// Last updated: 2026-12-01T21:22:22.837Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "路透：中國10月曾在近地軌道測試太空武器",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204656085818937344186459.jpeg/XP8iBbnjg9zKKyYpJrwYQzyZ1BzySLubMoT06TKE9Ok?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417130/%E8%B7%AF%E9%80%8F-%E4%B8%AD%E5%9C%8B10%E6%9C%88%E6%9B%BE%E5%9C%A8%E8%BF%91%E5%9C%B0%E8%BB%8C%E9%81%93%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8",
+    "timestamp": "2026-12-01T21:22:22.837Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "機場夜空疑現火流星　司機載客嘩一聲　香港天文學會同捕捉畫面",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204553190482120704160749.jpeg/_qMBqhIIV08YAIA-fk5zkjAlCA7yRL2cUb_zw1G_88M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417093/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E9%81%94%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E5%B1%B1%E8%8E%8A-%E6%BA%96%E5%82%99%E5%87%BA%E5%B8%AD%E8%81%BD%E8%AD%89%E6%9C%83%E6%8E%A5%E5%8F%97%E6%8F%90%E5%95%8F",
     "timestamp": "2026-12-01T14:01:21.978Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女學生東京遭中國男推落月台亡　日本湧現促JR公司加快裝幕門聲音",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204399644377878528906238.png/qPlTblhIPYJ94AQr__g5r9Kw7FnuIOkXS4WFJ0uFhSc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417082/%E5%A5%B3%E5%AD%B8%E7%94%9F%E6%9D%B1%E4%BA%AC%E9%81%AD%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%8E%A8%E8%90%BD%E6%9C%88%E5%8F%B0%E4%BA%A1-%E6%97%A5%E6%9C%AC%E6%B9%A7%E7%8F%BE%E4%BF%83jr%E5%85%AC%E5%8F%B8%E5%8A%A0%E5%BF%AB%E8%A3%9D%E5%B9%95%E9%96%80%E8%81%B2%E9%9F%B3",
-    "timestamp": "2026-12-01T13:41:10.417Z",
     "strategy": ".content-card__main"
   }
 ];
