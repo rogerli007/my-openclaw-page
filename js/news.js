@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T16:25:27.695Z
+// Last updated: 2026-12-01T16:42:00.541Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜食環署人員疑集體蛇王　警方接部門報案交重案組跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251110/1064691590578049024260314.jpeg/_7NPo6wsELbvfwhu39YAWkPbq2vizgI2y9DIE8vQyBM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417112/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E7%96%91%E9%9B%86%E9%AB%94%E8%9B%87%E7%8E%8B-%E8%AD%A6%E6%96%B9%E6%8E%A5%E9%83%A8%E9%96%80%E5%A0%B1%E6%A1%88%E4%BA%A4%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-01T16:42:00.541Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跑馬地港安醫院網站遭入侵　衞生署促交調查報告　暫停連接醫健通",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204467532505812992247593.jpeg/4JulL_VztATpVk0-qz7beakXrplHZX3_-1ZhdPtWYXQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60416933/%E4%BD%95%E5%BB%A3%E6%B2%9B%E5%A4%A7%E5%A9%9A%E6%92%9E%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83-%E7%B6%B2%E5%82%B3%E8%AD%A6%E6%96%B9%E7%82%BA%E5%A9%9A%E4%BA%8B%E5%A2%9E%E4%BD%88%E9%98%B2%E6%9C%AC%E5%B0%8A%E6%90%9E%E7%AC%91%E6%BE%84%E6%B8%85",
     "timestamp": "2026-12-01T08:28:20.667Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "最新人情公價表2026｜酒樓酒店6年首加價$200　缺席觀禮公價一覽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204463327665721344248971.jpeg/zCXJmcITM2A4P-RsQscYMGjp4WBlHsAo5uCAlebggJU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60416916/%E6%9C%80%E6%96%B0%E4%BA%BA%E6%83%85%E5%85%AC%E5%83%B9%E8%A1%A82026-%E9%85%92%E6%A8%93%E9%85%92%E5%BA%976%E5%B9%B4%E9%A6%96%E5%8A%A0%E5%83%B9-200-%E7%BC%BA%E5%B8%AD%E8%A7%80%E7%A6%AE%E5%85%AC%E5%83%B9%E4%B8%80%E8%A6%BD",
-    "timestamp": "2026-12-01T08:05:24.941Z",
     "strategy": ".content-card__main"
   }
 ];
