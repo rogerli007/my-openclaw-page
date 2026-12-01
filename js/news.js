@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T08:48:42.019Z
+// Last updated: 2026-12-01T09:05:19.449Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "地盤工多番在殘廁及酒店房強姦女兒　指亂倫應被接納　囚10年4月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260609/1141029497538088960508461.jpeg/u8mbS3nD4MfTuHnzjKz4E1Os-N4V-hb0adpjoWnaY6E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416992/%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%A4%9A%E7%95%AA%E5%9C%A8%E6%AE%98%E5%BB%81%E5%8F%8A%E9%85%92%E5%BA%97%E6%88%BF%E5%BC%B7%E5%A7%A6%E5%A5%B3%E5%85%92-%E6%8C%87%E4%BA%82%E5%80%AB%E6%87%89%E8%A2%AB%E6%8E%A5%E7%B4%8D-%E5%9B%9A10%E5%B9%B44%E6%9C%88",
+    "timestamp": "2026-12-01T09:05:19.449Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金正恩訪華抵達人民大會堂　習近平舉行歡迎儀式",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204369947455655936703621.jpeg/CffhJbB6hEn45RcKTEGcblcdPAafdRMC4WxuMOFsbjA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416716/%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A7%8D%E6%89%8B%E8%A1%8C%E5%88%91%E5%89%8D3%E6%97%A5%E8%A2%AB%E5%8F%AB%E5%81%9C-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%90%8D%E6%B3%95%E5%AE%98-%E6%B3%95%E6%B2%BB%E9%A0%88%E5%9A%B4%E5%8A%A0%E6%8D%8D%E8%A1%9B",
     "timestamp": "2026-12-01T02:06:04.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "哪個星座最記仇？天蠍有仇必報非最狠　這星座細節控翻舊帳最恐怖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202311660476305408396504.png/l6fzFqvgl7WYGGk1zBrDfeNo5HhF3zgTvz4yY78-MmM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60414882/12%E6%98%9F%E5%BA%A7%E8%AA%B0%E6%9C%80%E8%A8%98%E4%BB%87-%E5%A4%A9%E8%A0%8D%E6%9C%89%E4%BB%87%E5%BF%85%E5%A0%B1%E9%9D%9E%E6%9C%80%E7%8B%A0-%E8%99%95%E5%A5%B3%E5%BA%A7%E7%B4%B0%E7%AF%80%E6%8E%A7%E7%BF%BB%E8%88%8A%E5%B8%B3%E6%9C%80%E6%81%90%E6%80%96",
-    "timestamp": "2026-12-01T01:43:52.245Z",
     "strategy": ".content-card__main"
   }
 ];
