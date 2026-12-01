@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T05:41:29.913Z
+// Last updated: 2026-12-01T06:02:52.040Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "音樂劇《第二性》|西蒙波娃開放式愛情是解放還是枷鎖？|何故專欄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204433209555685376348591.jpeg/B4XWAZ4fk-F8PsWlPYYxWEGafhkozqoUOFQITjhUCE4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60416433/%E9%9F%B3%E6%A8%82%E5%8A%87-%E7%AC%AC%E4%BA%8C%E6%80%A7-%E8%A5%BF%E8%92%99%E6%B3%A2%E5%A8%83%E9%96%8B%E6%94%BE%E5%BC%8F%E6%84%9B%E6%83%85%E6%98%AF%E8%A7%A3%E6%94%BE%E9%82%84%E6%98%AF%E6%9E%B7%E9%8E%96-%E4%BD%95%E6%95%85%E5%B0%88%E6%AC%84",
+    "timestamp": "2026-12-01T06:02:52.040Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署人員集體「蛇王」　田北辰促查首長管理失誤：多冗員可削？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204280463808532480506239.jpeg/1Z1JlGbIXNgqtSZioo3BK7pvsNLGD6PloLwuGqC8Lho?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416693/%E5%8A%A0%E6%8B%BF%E5%A4%A7-%E7%83%8F%E5%85%8B%E8%98%AD%E7%AD%899%E5%9C%8B%E7%B0%BD%E7%BD%B2%E5%8D%94%E5%AE%9A-%E6%88%90%E7%AB%8B%E5%85%A8%E7%90%83%E9%A6%96%E5%AE%B6%E5%9C%8B%E9%98%B2%E9%8A%80%E8%A1%8C",
     "timestamp": "2026-11-30T22:45:22.749Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日大致天晴最高26度　未來一兩日部份地區炎熱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204314333937930240786295.jpeg/AmjLSUHnYpxWP8JPq9UpErZP8SoR4BuCaCPoeWgj6Hk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60416689/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%9C%80%E9%AB%9826%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E9%83%A8%E4%BB%BD%E5%9C%B0%E5%8D%80%E7%82%8E%E7%86%B1",
-    "timestamp": "2026-11-30T22:32:14.492Z",
     "strategy": ".content-card__main"
   }
 ];
