@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T23:33:58.961Z
+// Last updated: 2026-12-01T23:46:38.561Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "39歲女長期節食減肥胃痛2年不以為意　求醫驚揭晚期胰臟癌兼擴散",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204031471245856768328961.jpeg/9nFyunogI_QHZmMb_LVBv8uRskfYOH8IT4RdXU-EXV0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60414862/39%E6%AD%B2%E5%A5%B3%E9%95%B7%E6%9C%9F%E7%AF%80%E9%A3%9F%E6%B8%9B%E8%82%A5%E8%83%83%E7%97%9B2%E5%B9%B4%E4%B8%8D%E4%BB%A5%E7%82%BA%E6%84%8F-%E6%B1%82%E9%86%AB%E9%A9%9A%E6%8F%AD%E6%99%9A%E6%9C%9F%E8%83%B0%E8%87%9F%E7%99%8C%E5%85%BC%E6%93%B4%E6%95%A3",
+    "timestamp": "2026-12-01T23:46:38.561Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "TVB主播王倩荷宣布離巢  古典美人轉戰理科攻科大碩士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203403034613256192247019.jpeg/iCHa8yMYllTqSPjdCu74NE5d0UdTnD4Sxn3hbcZ94W0",
     "url": "https://www.hk01.com/01TV/60415985/%E5%82%85%E7%A9%8E2011%E5%B9%B4%E9%81%AD%E9%81%87%E6%AF%80%E6%BB%85%E6%80%A7%E6%89%93%E6%93%8A-%E8%AC%9B%E7%9C%9F%E8%A9%B1%E7%84%A1%E4%BA%BA%E4%BF%A1-%E7%9C%8B%E6%B8%85%E8%B3%87%E6%9C%AC%E6%93%8D%E6%8E%A7%E7%9C%9F%E7%9B%B8",
     "timestamp": "2026-12-01T17:22:52.220Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "福特汽車擬2028年停止在德國生產汽車　結束當地近1世紀相關業務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204595933199732736491607.jpeg/hZr93cEUx__arU0wjFON7w5cNxwfdTeAD1tiRQ9bYkU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417111/%E7%A6%8F%E7%89%B9%E6%B1%BD%E8%BB%8A%E6%93%AC2028%E5%B9%B4%E5%81%9C%E6%AD%A2%E5%9C%A8%E5%BE%B7%E5%9C%8B%E7%94%9F%E7%94%A2%E6%B1%BD%E8%BB%8A-%E7%B5%90%E6%9D%9F%E7%95%B6%E5%9C%B0%E8%BF%911%E4%B8%96%E7%B4%80%E7%9B%B8%E9%97%9C%E6%A5%AD%E5%8B%99",
-    "timestamp": "2026-12-01T17:00:58.863Z",
     "strategy": ".content-card__main"
   }
 ];
