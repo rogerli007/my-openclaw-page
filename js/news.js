@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T22:59:28.389Z
+// Last updated: 2026-12-01T23:21:57.811Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "仙人球當凳坐？植物園奇景震驚全網　園方：成年人需為己負責",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204419901763096576853764.jpeg/TVjw2NsEign4WnfJFh7TxBk1ymBf91EztTpvkrU6b5I",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60412161/%E4%BB%99%E4%BA%BA%E7%90%83%E7%95%B6%E6%A4%85%E5%9D%90-%E6%A4%8D%E7%89%A9%E5%9C%92%E5%A5%87%E6%99%AF%E9%9C%87%E9%A9%9A%E5%85%A8%E7%B6%B2-%E5%9C%92%E6%96%B9-%E6%88%90%E5%B9%B4%E4%BA%BA%E9%9C%80%E7%82%BA%E5%B7%B1%E8%B2%A0%E8%B2%AC",
+    "timestamp": "2026-12-01T23:21:57.811Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普：不再尋求與伊朗達成協議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251110/1064691590578049024260314.jpeg/_7NPo6wsELbvfwhu39YAWkPbq2vizgI2y9DIE8vQyBM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417112/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E7%96%91%E9%9B%86%E9%AB%94%E8%9B%87%E7%8E%8B-%E8%AD%A6%E6%96%B9%E6%8E%A5%E9%83%A8%E9%96%80%E5%A0%B1%E6%A1%88%E4%BA%A4%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2",
     "timestamp": "2026-12-01T16:42:00.541Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跑馬地港安醫院網站遭入侵　衞生署促交調查報告　暫停連接醫健通",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3887787/org/0c1b920f8b2e3d57a120a9fb337c215e.jpg/5kYsukNYFeMEAFc2jzxJqoT7xMXJYQeXYEvD-WBLw_k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417110/%E8%B7%91%E9%A6%AC%E5%9C%B0%E6%B8%AF%E5%AE%89%E9%86%AB%E9%99%A2%E7%B6%B2%E7%AB%99%E9%81%AD%E5%85%A5%E4%BE%B5-%E8%A1%9E%E7%94%9F%E7%BD%B2%E4%BF%83%E4%BA%A4%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A-%E6%9A%AB%E5%81%9C%E9%80%A3%E6%8E%A5%E9%86%AB%E5%81%A5%E9%80%9A",
-    "timestamp": "2026-12-01T16:25:27.695Z",
     "strategy": ".content-card__main"
   }
 ];
