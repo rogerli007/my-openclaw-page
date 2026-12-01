@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T21:50:32.081Z
+// Last updated: 2026-12-01T22:37:44.861Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紅磡$1200萬勞力士劫案｜警重案組跟進　消息稱：兩賊落網",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204482672978563072506397.jpeg/Y4aKO4LvMM543VDJ-wmnIW8IzwJ_mMKKPXZ_uT12f7k",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417133/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E8%AD%A6%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2-%E6%B6%88%E6%81%AF%E7%A8%B1-%E5%85%A9%E8%B3%8A%E8%90%BD%E7%B6%B2",
+    "timestamp": "2026-12-01T22:37:44.861Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京JR站19歲女遭中國男推落軌亡　日媒：死者在校人緣佳成績優異",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204572241627451392984312.jpeg/OXbCzKo1G5pA1hrr2DQqehtVjKBN5QFdiGFZsIhhWbA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417106/20%E5%B9%B4%E7%9B%A3%E7%8D%84%E4%BA%BA%E5%8F%A3%E5%A2%9E46-%E6%B3%95%E5%9C%8B%E6%93%AC%E5%90%91%E5%9B%9A%E7%8A%AF%E6%94%B6%E7%9B%A3%E7%A6%81%E8%B2%BB-%E6%AF%8F%E5%A4%A95%E6%AD%90%E5%85%83",
     "timestamp": "2026-12-01T15:38:43.586Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東張西望｜食環月入7萬高層疑蛇王　飲茶後買餸兼頻到投注站",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204555835619938304940328.jpeg/SqehM1b56HpBmeK3rzlS2hAj_XjtbKDZ9QeDhPUHg4Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417097/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E6%9C%88%E5%85%A57%E8%90%AC%E9%AB%98%E5%B1%A4%E7%96%91%E8%9B%87%E7%8E%8B-%E9%A3%B2%E8%8C%B6%E5%BE%8C%E8%B2%B7%E9%A4%B8%E5%85%BC%E9%A0%BB%E5%88%B0%E6%8A%95%E6%B3%A8%E7%AB%99",
-    "timestamp": "2026-12-01T15:23:02.344Z",
     "strategy": ".content-card__main"
   }
 ];
