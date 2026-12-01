@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T22:37:44.861Z
+// Last updated: 2026-12-01T22:48:43.772Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：不再尋求與伊朗達成協議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204680994980892672705496.jpeg/AB4TGafq994GtErRRhQVNOc7ZWCkH55ZXHSp-Vx0qfk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417134/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E5%86%8D%E5%B0%8B%E6%B1%82%E8%88%87%E4%BC%8A%E6%9C%97%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0",
+    "timestamp": "2026-12-01T22:48:43.772Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紅磡$1200萬勞力士劫案｜警重案組跟進　消息稱：兩賊落網",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250930/1049830299971620864836107.jpeg/Zi8zOhWF2220rO4q9qvIco1UCsGv6ofY7xNO5u8TTuY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417105/%E7%BE%8E%E8%82%A1-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%B5%B4%E5%9C%8B%E6%9C%83%E8%81%BD%E8%AD%89%E6%9C%83-%E9%81%93%E6%8C%87%E7%B4%8D%E6%8C%87%E6%97%A9%E6%AE%B5%E5%8D%87%E9%80%BE%E7%99%BE%E9%BB%9E-nvidia%E6%BC%B2%E9%80%BE3",
     "timestamp": "2026-12-01T15:52:11.664Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "20年監獄人口增46%　法國擬向囚犯收監禁費　每天5歐元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204572241627451392984312.jpeg/OXbCzKo1G5pA1hrr2DQqehtVjKBN5QFdiGFZsIhhWbA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417106/20%E5%B9%B4%E7%9B%A3%E7%8D%84%E4%BA%BA%E5%8F%A3%E5%A2%9E46-%E6%B3%95%E5%9C%8B%E6%93%AC%E5%90%91%E5%9B%9A%E7%8A%AF%E6%94%B6%E7%9B%A3%E7%A6%81%E8%B2%BB-%E6%AF%8F%E5%A4%A95%E6%AD%90%E5%85%83",
-    "timestamp": "2026-12-01T15:38:43.586Z",
     "strategy": ".content-card__main"
   }
 ];
