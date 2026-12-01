@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T10:03:04.489Z
+// Last updated: 2026-12-01T10:53:01.727Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩京十五日結局｜林更新身世揭盅藏真實歷史！生父鐵鉉拒降遭處死",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204448860093550592239476.png/arEaOubhRddMf7bG6FxjdWiCiWMgDWkBdUfJo3VHyaM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60416779/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%B5%90%E5%B1%80-%E6%9E%97%E6%9B%B4%E6%96%B0%E8%BA%AB%E4%B8%96%E6%8F%AD%E7%9B%85%E8%97%8F%E7%9C%9F%E5%AF%A6%E6%AD%B7%E5%8F%B2-%E7%94%9F%E7%88%B6%E9%90%B5%E9%89%89%E6%8B%92%E9%99%8D%E9%81%AD%E8%99%95%E6%AD%BB",
+    "timestamp": "2026-12-01T10:53:01.727Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "iPhone未更新極高危　開網頁恐遭黑客入侵　Telegram創辦人教避險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204390687869505536174089.png/fjW8macpNXaljJPWe6D67bA1Gc2UXCksO6yiiTusook?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416743/%E6%8B%89%E8%84%AB%E7%B6%AD%E4%BA%9E%E5%AD%B8%E7%94%9F%E8%B6%95%E7%81%AB%E8%BB%8A%E9%9A%AA%E9%81%AD%E6%92%9E%E6%96%83-%E9%9B%A2%E6%AD%BB%E7%A5%9E%E5%83%85%E5%B7%AE%E5%B9%BE%E5%8E%98%E7%B1%B3-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-01T03:31:27.439Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九巴大媽放行李霸兩關愛座！趕走長者嗆：關你叉事　司機做法獲讚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204101056028479488851937.jpeg/_faLs22XCoOd_-ALgY6z4zLnJzuLrRqWcLSy-XC0svk",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416311/%E4%B9%9D%E5%B7%B4%E5%A4%A7%E5%AA%BD%E6%94%BE%E8%A1%8C%E6%9D%8E%E9%9C%B8%E5%85%A9%E9%97%9C%E6%84%9B%E5%BA%A7-%E8%B6%95%E8%B5%B0%E9%95%B7%E8%80%85%E5%97%86-%E9%97%9C%E4%BD%A0%E5%8F%89%E4%BA%8B-%E5%8F%B8%E6%A9%9F%E5%81%9A%E6%B3%95%E7%8D%B2%E8%AE%9A",
-    "timestamp": "2026-12-01T03:06:49.454Z",
     "strategy": ".content-card__main"
   }
 ];
