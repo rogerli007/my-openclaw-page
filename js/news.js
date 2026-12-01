@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T21:22:22.837Z
+// Last updated: 2026-12-01T21:36:39.315Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宏福苑一周年｜悼念活動近一周　廣福休憩處大片花海未見清場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204668994078904320904621.jpeg/INoHiwyijLILrKWAi3sp4LeKm1G31Ugdv6RvgoWkb4I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417122/%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%B8%80%E5%91%A8%E5%B9%B4-%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8B%95%E8%BF%91%E4%B8%80%E5%91%A8-%E5%BB%A3%E7%A6%8F%E4%BC%91%E6%86%A9%E8%99%95%E5%A4%A7%E7%89%87%E8%8A%B1%E6%B5%B7%E6%9C%AA%E8%A6%8B%E6%B8%85%E5%A0%B4",
+    "timestamp": "2026-12-01T21:36:39.315Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "路透：中國10月曾在近地軌道測試太空武器",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204562814358786048960823.jpeg/rrTpPP76UOraCpPwOQWo2LhKRchVi7i24W6MIeFujCE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417100/%E8%91%B5%E6%B6%8C%E8%91%B5%E8%A3%95%E9%87%8C%E7%96%91%E8%B7%AF%E9%82%8A%E9%9B%9C%E7%89%A9%E8%B5%B7%E7%81%AB-%E7%83%88%E7%84%B0%E6%BF%83%E7%85%99%E9%9A%94%E6%B5%B7%E6%B8%85%E6%99%B0%E5%8F%AF%E8%A6%8B-%E6%B6%88%E9%98%B2%E6%B5%B7%E9%99%B8%E6%92%B2%E6%95%91",
     "timestamp": "2026-12-01T14:50:48.899Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳抵達美國國會山莊　準備出席聽證會接受提問",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204553190482120704160749.jpeg/_qMBqhIIV08YAIA-fk5zkjAlCA7yRL2cUb_zw1G_88M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417093/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E9%81%94%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E5%B1%B1%E8%8E%8A-%E6%BA%96%E5%82%99%E5%87%BA%E5%B8%AD%E8%81%BD%E8%AD%89%E6%9C%83%E6%8E%A5%E5%8F%97%E6%8F%90%E5%95%8F",
-    "timestamp": "2026-12-01T14:01:21.978Z",
     "strategy": ".content-card__main"
   }
 ];
