@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T21:36:39.315Z
+// Last updated: 2026-12-01T21:50:32.081Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京JR站19歲女遭中國男推落軌亡　日媒：死者在校人緣佳成績優異",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204670067233525760413780.jpeg/PqhsUk9OPgQAInGCnw1A4IwqCU8zurLsu3G2Sbtxtkk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417131/%E6%9D%B1%E4%BA%ACjr%E7%AB%9919%E6%AD%B2%E5%A5%B3%E9%81%AD%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%8E%A8%E8%90%BD%E8%BB%8C%E4%BA%A1-%E6%97%A5%E5%AA%92-%E6%AD%BB%E8%80%85%E5%9C%A8%E6%A0%A1%E4%BA%BA%E7%B7%A3%E4%BD%B3%E6%88%90%E7%B8%BE%E5%84%AA%E7%95%B0",
+    "timestamp": "2026-12-01T21:50:32.081Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "宏福苑一周年｜悼念活動近一周　廣福休憩處大片花海未見清場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204555835619938304940328.jpeg/SqehM1b56HpBmeK3rzlS2hAj_XjtbKDZ9QeDhPUHg4Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417097/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E9%A3%9F%E7%92%B0%E6%9C%88%E5%85%A57%E8%90%AC%E9%AB%98%E5%B1%A4%E7%96%91%E8%9B%87%E7%8E%8B-%E9%A3%B2%E8%8C%B6%E5%BE%8C%E8%B2%B7%E9%A4%B8%E5%85%BC%E9%A0%BB%E5%88%B0%E6%8A%95%E6%B3%A8%E7%AB%99",
     "timestamp": "2026-12-01T15:23:02.344Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌葵裕里疑路邊雜物起火　烈焰濃煙隔海清晰可見　消防海陸撲救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204562814358786048960823.jpeg/rrTpPP76UOraCpPwOQWo2LhKRchVi7i24W6MIeFujCE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417100/%E8%91%B5%E6%B6%8C%E8%91%B5%E8%A3%95%E9%87%8C%E7%96%91%E8%B7%AF%E9%82%8A%E9%9B%9C%E7%89%A9%E8%B5%B7%E7%81%AB-%E7%83%88%E7%84%B0%E6%BF%83%E7%85%99%E9%9A%94%E6%B5%B7%E6%B8%85%E6%99%B0%E5%8F%AF%E8%A6%8B-%E6%B6%88%E9%98%B2%E6%B5%B7%E9%99%B8%E6%92%B2%E6%95%91",
-    "timestamp": "2026-12-01T14:50:48.899Z",
     "strategy": ".content-card__main"
   }
 ];
