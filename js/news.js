@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T04:26:18.947Z
+// Last updated: 2026-12-01T04:53:28.892Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳家亮接任浸大校長看高一線　城大校長最快本月定人選｜政圈風聲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204413674425683968645198.jpeg/SJepPbFk_L0GO8O_PjR5Wdcl7ySclBacu3xu_bt8bv0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416797/%E9%99%B3%E5%AE%B6%E4%BA%AE%E6%8E%A5%E4%BB%BB%E6%B5%B8%E5%A4%A7%E6%A0%A1%E9%95%B7%E7%9C%8B%E9%AB%98%E4%B8%80%E7%B7%9A-%E5%9F%8E%E5%A4%A7%E6%A0%A1%E9%95%B7%E6%9C%80%E5%BF%AB%E6%9C%AC%E6%9C%88%E5%AE%9A%E4%BA%BA%E9%81%B8-%E6%94%BF%E5%9C%88%E9%A2%A8%E8%81%B2",
+    "timestamp": "2026-12-01T04:53:28.892Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "01生活聖誕倒數月曆2026｜聯乘近30人氣品牌 豪送總值逾$30萬禮物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%9C%9D%E4%B8%AD%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E5%B7%B2%E4%B9%98%E5%9D%90%E5%B0%88%E5%88%97%E5%95%9F%E7%A8%8B%E8%A8%AA%E8%8F%AF-%E6%97%A5%E5%AA%92-%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B",
     "timestamp": "2026-11-30T21:45:51.958Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日媒：載有金正恩專列12.1凌晨駛入中國境內",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201535215026049024512630.jpeg/9Jo8EfrVRrTy43JzoxPa6ygPd_yDQfa9giY8YIImPGA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416696/%E6%97%A5%E5%AA%92-%E8%BC%89%E6%9C%89%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%88%E5%88%9712-1%E5%87%8C%E6%99%A8%E9%A7%9B%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%A2%83%E5%85%A7",
-    "timestamp": "2026-11-30T21:19:54.569Z",
     "strategy": ".content-card__main"
   }
 ];
