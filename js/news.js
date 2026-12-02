@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T05:40:53.452Z
+// Last updated: 2026-12-02T06:02:25.014Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命︱屯門寶田邨男子疑墮樓　當場不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231122/804026956432543744702316.jpeg/SLVcreUi5kN0-nIfJY7GV0gEWPeHEeptpE-WgKRPloA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417289/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%B1%AF%E9%96%80%E5%AF%B6%E7%94%B0%E9%82%A8%E7%94%B7%E5%AD%90%E7%96%91%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-02T06:02:25.014Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國留學生推人落軌致死　在日華人恐被波及？網友：不敢說中文了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204482672978563072506397.jpeg/Y4aKO4LvMM543VDJ-wmnIW8IzwJ_mMKKPXZ_uT12f7k",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417133/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E8%AD%A6%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2-%E6%B6%88%E6%81%AF%E7%A8%B1-%E5%85%A9%E8%B3%8A%E8%90%BD%E7%B6%B2",
     "timestamp": "2026-12-01T22:37:44.861Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京JR站19歲女遭中國男推落軌亡　日媒：死者在校人緣佳成績優異",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204670067233525760413780.jpeg/PqhsUk9OPgQAInGCnw1A4IwqCU8zurLsu3G2Sbtxtkk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417131/%E6%9D%B1%E4%BA%ACjr%E7%AB%9919%E6%AD%B2%E5%A5%B3%E9%81%AD%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%8E%A8%E8%90%BD%E8%BB%8C%E4%BA%A1-%E6%97%A5%E5%AA%92-%E6%AD%BB%E8%80%85%E5%9C%A8%E6%A0%A1%E4%BA%BA%E7%B7%A3%E4%BD%B3%E6%88%90%E7%B8%BE%E5%84%AA%E7%95%B0",
-    "timestamp": "2026-12-01T21:50:32.081Z",
     "strategy": ".content-card__main"
   }
 ];
