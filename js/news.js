@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T02:55:00.660Z
+// Last updated: 2026-12-02T03:06:51.738Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片│東鐵大媽撞人拒道歉：不是港人不能來？ 港女佛系應對KO獲讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495427894775808682790.jpeg/P3cX5T08N5V2tsgcqMQFp97GOnoDok6ocJr_9XCa__U",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416976/%E6%9C%89%E7%89%87-%E6%9D%B1%E9%90%B5%E5%A4%A7%E5%AA%BD%E6%92%9E%E4%BA%BA%E6%8B%92%E9%81%93%E6%AD%89-%E4%B8%8D%E6%98%AF%E6%B8%AF%E4%BA%BA%E4%B8%8D%E8%83%BD%E4%BE%86-%E6%B8%AF%E5%A5%B3%E4%BD%9B%E7%B3%BB%E6%87%89%E5%B0%8Dko%E7%8D%B2%E8%AE%9A",
+    "timestamp": "2026-12-02T03:06:51.738Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署人員集體「蛇王」　卓永興批影響公務員形象：一定不會姑息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204627715253080064840215.jpeg/XtiRTe6srR_z1mgR9EDJCKa1zdGqZGKM6PpCVej6QlU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417120/%E8%88%92%E9%BB%98%E9%80%A3%E4%BB%BB%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96-%E6%93%8A%E6%95%97%E9%BB%A8%E5%85%A7%E6%8C%91%E6%88%B0%E8%80%85%E8%8C%83%E9%9C%8D%E5%80%AB",
     "timestamp": "2026-12-01T19:48:51.993Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎北上最窮困歲月：靠兩包公仔麵度日 暴瘦不成人形",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203404925803958272508497.jpeg/Mx-la1NG4_sBLYFZNaSDlFYJGULK92eJCOZ14gjmdeI",
-    "url": "https://www.hk01.com/01TV/60415988/%E5%82%85%E7%A9%8E%E5%8C%97%E4%B8%8A%E6%9C%80%E7%AA%AE%E5%9B%B0%E6%AD%B2%E6%9C%88-%E9%9D%A0%E5%85%A9%E5%8C%85%E5%85%AC%E4%BB%94%E9%BA%B5%E5%BA%A6%E6%97%A5-%E6%9A%B4%E7%98%A6%E4%B8%8D%E6%88%90%E4%BA%BA%E5%BD%A2",
-    "timestamp": "2026-12-01T19:35:57.172Z",
     "strategy": ".content-card__main"
   }
 ];
