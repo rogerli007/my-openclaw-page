@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T01:42:54.486Z
+// Last updated: 2026-12-02T02:06:43.854Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "徐小龍｜點燃了航天夢　還要給出科研路",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204488295640207360274368.jpeg/CkEEbxQJjgrIHcyxWqmR0fnuxLZ0X8GS0eZi5NHmYuQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/01%E8%AB%96%E5%A3%87/60416816/%E5%BE%90%E5%B0%8F%E9%BE%8D-%E9%BB%9E%E7%87%83%E4%BA%86%E8%88%AA%E5%A4%A9%E5%A4%A2-%E9%82%84%E8%A6%81%E7%B5%A6%E5%87%BA%E7%A7%91%E7%A0%94%E8%B7%AF",
+    "timestamp": "2026-12-02T02:06:43.854Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴菲特離世｜不喝開水最愛櫻桃可樂　香港門店極罕　網店售$12罐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204615109641506816015742.jpeg/zd2LuPCBuzyIol5d76ZGOielygGqSwAQSlsjoEpbI6A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60417119/%E5%91%8A%E5%88%A5%E8%9D%99%E8%9D%A0%E4%BF%A0%E9%98%BF%E7%A6%8F-%E7%B1%B3%E9%AB%98%E5%A0%8593%E6%AD%B2%E8%BE%AD%E4%B8%96-%E5%85%A9%E5%A5%AA%E5%A5%A7%E6%96%AF%E5%8D%A1-%E5%9B%9E%E9%A1%A7%E5%8D%81%E5%A4%A7%E4%BB%A3%E8%A1%A8%E4%BD%9C",
     "timestamp": "2026-12-01T18:54:37.204Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "告別蝙蝠俠阿福！米高堅93歲辭世 兩奪奧斯卡＋回顧十大代表作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204615109641506816015742.jpeg/zd2LuPCBuzyIol5d76ZGOielygGqSwAQSlsjoEpbI6A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60417119/%E5%91%8A%E5%88%A5%E8%9D%99%E8%9D%A0%E4%BF%A0%E9%98%BF%E7%A6%8F-%E7%B1%B3%E9%AB%98%E5%A0%8593%E6%AD%B2%E8%BE%AD%E4%B8%96-%E5%85%A9%E5%A5%AA%E5%A5%A7%E6%96%AF%E5%8D%A1-%E5%9B%9E%E9%A1%A7%E5%8D%81%E5%A4%A7%E4%BB%A3%E8%A1%A8%E4%BD%9C",
-    "timestamp": "2026-12-01T18:27:15.482Z",
     "strategy": ".content-card__main"
   }
 ];
