@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T05:24:16.462Z
+// Last updated: 2026-12-02T05:40:53.452Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國留學生推人落軌致死　在日華人恐被波及？網友：不敢說中文了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204753981214035968579264.jpeg/5KQ6924_pq7E6Cuq2Tb8T9xbE0kg7EVOzmllWc5pZVk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60417214/%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E6%8E%A8%E4%BA%BA%E8%90%BD%E8%BB%8C%E8%87%B4%E6%AD%BB-%E5%9C%A8%E6%97%A5%E8%8F%AF%E4%BA%BA%E6%81%90%E8%A2%AB%E6%B3%A2%E5%8F%8A-%E7%B6%B2%E5%8F%8B-%E4%B8%8D%E6%95%A2%E8%AA%AA%E4%B8%AD%E6%96%87%E4%BA%86",
+    "timestamp": "2026-12-02T05:40:53.452Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴菲特育兒之道｜生前身家逾1600億美元 曾言留太多錢會毀掉孩子",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204670067233525760413780.jpeg/PqhsUk9OPgQAInGCnw1A4IwqCU8zurLsu3G2Sbtxtkk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417131/%E6%9D%B1%E4%BA%ACjr%E7%AB%9919%E6%AD%B2%E5%A5%B3%E9%81%AD%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%8E%A8%E8%90%BD%E8%BB%8C%E4%BA%A1-%E6%97%A5%E5%AA%92-%E6%AD%BB%E8%80%85%E5%9C%A8%E6%A0%A1%E4%BA%BA%E7%B7%A3%E4%BD%B3%E6%88%90%E7%B8%BE%E5%84%AA%E7%95%B0",
     "timestamp": "2026-12-01T21:50:32.081Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宏福苑一周年｜悼念活動近一周　廣福休憩處大片花海未見清場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204668994078904320904621.jpeg/INoHiwyijLILrKWAi3sp4LeKm1G31Ugdv6RvgoWkb4I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417122/%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%B8%80%E5%91%A8%E5%B9%B4-%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8B%95%E8%BF%91%E4%B8%80%E5%91%A8-%E5%BB%A3%E7%A6%8F%E4%BC%91%E6%86%A9%E8%99%95%E5%A4%A7%E7%89%87%E8%8A%B1%E6%B5%B7%E6%9C%AA%E8%A6%8B%E6%B8%85%E5%A0%B4",
-    "timestamp": "2026-12-01T21:36:39.315Z",
     "strategy": ".content-card__main"
   }
 ];
