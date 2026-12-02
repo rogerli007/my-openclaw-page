@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T10:52:53.352Z
+// Last updated: 2026-12-02T11:38:49.245Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華裔女楊蘭蘭涉醉駕案逆轉　血檢獲裁定採納　改口認罪換撤5控罪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204875796364136448976124.jpeg/zALH_QuQ6CPNK-0fugWSueBroHa0-a4gj7CE2Y-whNk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417511/%E8%8F%AF%E8%A3%94%E5%A5%B3%E6%A5%8A%E8%98%AD%E8%98%AD%E6%B6%89%E9%86%89%E9%A7%95%E6%A1%88%E9%80%86%E8%BD%89-%E8%A1%80%E6%AA%A2%E7%8D%B2%E8%A3%81%E5%AE%9A%E6%8E%A1%E7%B4%8D-%E6%94%B9%E5%8F%A3%E8%AA%8D%E7%BD%AA%E6%8F%9B%E6%92%A45%E6%8E%A7%E7%BD%AA",
+    "timestamp": "2026-12-02T11:38:49.245Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "12月紅磡新海濱變身派對基地！百大DJ電音配巨型水上聖誕老人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204752188329431040253849.jpeg/peGEJHprvyWk4r4ogU1rg1vjCk3KDdKAeboPPHm6Dzw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60417173/2026%E7%A6%AE%E9%87%91-%E4%BA%BA%E6%83%85%E5%85%AC%E5%83%B9%E5%87%BA%E7%88%90-%E7%A6%AE%E9%87%91%E6%9A%B4%E5%8D%87%E8%BF%911%E6%88%90%E5%8D%8A-%E5%A9%9A%E7%A6%AE%E5%9B%9B%E5%A4%A7%E4%BD%BF%E8%B2%BB%E7%BD%AE%E6%A5%AD%E4%B8%80%E8%A6%BD",
     "timestamp": "2026-12-02T03:30:11.427Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片│東鐵大媽撞人拒道歉：不是港人不能來？ 港女佛系應對KO獲讚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495427894775808682790.jpeg/P3cX5T08N5V2tsgcqMQFp97GOnoDok6ocJr_9XCa__U",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416976/%E6%9C%89%E7%89%87-%E6%9D%B1%E9%90%B5%E5%A4%A7%E5%AA%BD%E6%92%9E%E4%BA%BA%E6%8B%92%E9%81%93%E6%AD%89-%E4%B8%8D%E6%98%AF%E6%B8%AF%E4%BA%BA%E4%B8%8D%E8%83%BD%E4%BE%86-%E6%B8%AF%E5%A5%B3%E4%BD%9B%E7%B3%BB%E6%87%89%E5%B0%8Dko%E7%8D%B2%E8%AE%9A",
-    "timestamp": "2026-12-02T03:06:51.738Z",
     "strategy": ".content-card__main"
   }
 ];
