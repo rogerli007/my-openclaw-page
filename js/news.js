@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T06:33:34.467Z
+// Last updated: 2026-12-02T07:29:15.116Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "土瓜灣驚現老翻7仔？網民質疑侵權　DFI︰知悉情況　已作必要跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204768355060289536603795.jpeg/ZMl0fx1mZABcu-lJKzVFUUwymfoN6VxzFWAqaRVgKmk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417267/%E5%9C%9F%E7%93%9C%E7%81%A3%E9%A9%9A%E7%8F%BE%E8%80%81%E7%BF%BB7%E4%BB%94-%E7%B6%B2%E6%B0%91%E8%B3%AA%E7%96%91%E4%BE%B5%E6%AC%8A-dfi-%E7%9F%A5%E6%82%89%E6%83%85%E6%B3%81-%E5%B7%B2%E4%BD%9C%E5%BF%85%E8%A6%81%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-02T07:29:15.116Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港網絡安全事故大爆發　4大財金監管局聯合發聲　籲市民採5大措施",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204680994980892672705496.jpeg/AB4TGafq994GtErRRhQVNOc7ZWCkH55ZXHSp-Vx0qfk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417134/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E5%86%8D%E5%B0%8B%E6%B1%82%E8%88%87%E4%BC%8A%E6%9C%97%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0",
     "timestamp": "2026-12-01T22:59:28.389Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：不再尋求與伊朗達成協議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204680994980892672705496.jpeg/AB4TGafq994GtErRRhQVNOc7ZWCkH55ZXHSp-Vx0qfk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417134/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E5%86%8D%E5%B0%8B%E6%B1%82%E8%88%87%E4%BC%8A%E6%9C%97%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0",
-    "timestamp": "2026-12-01T22:48:43.772Z",
     "strategy": ".content-card__main"
   }
 ];
