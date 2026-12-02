@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T02:06:43.854Z
+// Last updated: 2026-12-02T02:33:23.749Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬天保暖｜戴冷帽致額頭痕癢？女網友教解決法　還能防沾染化妝品",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204403671652110336032865.jpeg/-ZOhu1_MTLUbCOfh6pQzXZJEKjirLwJOLfy7Ei38uxI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415116/%E5%86%AC%E5%A4%A9%E4%BF%9D%E6%9A%96-%E6%88%B4%E5%86%B7%E5%B8%BD%E8%87%B4%E9%A1%8D%E9%A0%AD%E7%97%95%E7%99%A2-%E5%A5%B3%E7%B6%B2%E5%8F%8B%E6%95%99%E8%A7%A3%E6%B1%BA%E6%B3%95-%E9%82%84%E8%83%BD%E9%98%B2%E6%B2%BE%E6%9F%93%E5%8C%96%E5%A6%9D%E5%93%81",
+    "timestamp": "2026-12-02T02:33:23.749Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "徐小龍｜點燃了航天夢　還要給出科研路",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203404925803958272508497.jpeg/Mx-la1NG4_sBLYFZNaSDlFYJGULK92eJCOZ14gjmdeI",
     "url": "https://www.hk01.com/01TV/60415988/%E5%82%85%E7%A9%8E%E5%8C%97%E4%B8%8A%E6%9C%80%E7%AA%AE%E5%9B%B0%E6%AD%B2%E6%9C%88-%E9%9D%A0%E5%85%A9%E5%8C%85%E5%85%AC%E4%BB%94%E9%BA%B5%E5%BA%A6%E6%97%A5-%E6%9A%B4%E7%98%A6%E4%B8%8D%E6%88%90%E4%BA%BA%E5%BD%A2",
     "timestamp": "2026-12-01T19:06:15.960Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "告別蝙蝠俠阿福！米高堅93歲辭世 兩奪奧斯卡＋回顧十大代表作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204615109641506816015742.jpeg/zd2LuPCBuzyIol5d76ZGOielygGqSwAQSlsjoEpbI6A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60417119/%E5%91%8A%E5%88%A5%E8%9D%99%E8%9D%A0%E4%BF%A0%E9%98%BF%E7%A6%8F-%E7%B1%B3%E9%AB%98%E5%A0%8593%E6%AD%B2%E8%BE%AD%E4%B8%96-%E5%85%A9%E5%A5%AA%E5%A5%A7%E6%96%AF%E5%8D%A1-%E5%9B%9E%E9%A1%A7%E5%8D%81%E5%A4%A7%E4%BB%A3%E8%A1%A8%E4%BD%9C",
-    "timestamp": "2026-12-01T18:54:37.204Z",
     "strategy": ".content-card__main"
   }
 ];
