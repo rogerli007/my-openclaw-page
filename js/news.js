@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T07:29:15.116Z
+// Last updated: 2026-12-02T07:54:19.864Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃一山番禺退休23年狂讚　2000呎大屋只需這租金　內地養老3優勢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204816922760187904953401.jpeg/VdOMz0CjxBY1xG3FOARUzKvnlY6W6SlJb5KC_2-Sgv8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60416960/%E9%BB%83%E4%B8%80%E5%B1%B1%E7%95%AA%E7%A6%BA%E9%80%80%E4%BC%9123%E5%B9%B4%E7%8B%82%E8%AE%9A-2000%E5%91%8E%E5%A4%A7%E5%B1%8B%E5%8F%AA%E9%9C%80%E9%80%99%E7%A7%9F%E9%87%91-%E5%85%A7%E5%9C%B0%E9%A4%8A%E8%80%813%E5%84%AA%E5%8B%A2",
+    "timestamp": "2026-12-02T07:54:19.864Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "土瓜灣驚現老翻7仔？網民質疑侵權　DFI︰知悉情況　已作必要跟進",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204419901763096576853764.jpeg/TVjw2NsEign4WnfJFh7TxBk1ymBf91EztTpvkrU6b5I",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60412161/%E4%BB%99%E4%BA%BA%E7%90%83%E7%95%B6%E6%A4%85%E5%9D%90-%E6%A4%8D%E7%89%A9%E5%9C%92%E5%A5%87%E6%99%AF%E9%9C%87%E9%A9%9A%E5%85%A8%E7%B6%B2-%E5%9C%92%E6%96%B9-%E6%88%90%E5%B9%B4%E4%BA%BA%E9%9C%80%E7%82%BA%E5%B7%B1%E8%B2%A0%E8%B2%AC",
     "timestamp": "2026-12-01T23:21:57.811Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：不再尋求與伊朗達成協議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204680994980892672705496.jpeg/AB4TGafq994GtErRRhQVNOc7ZWCkH55ZXHSp-Vx0qfk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417134/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E5%86%8D%E5%B0%8B%E6%B1%82%E8%88%87%E4%BC%8A%E6%9C%97%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0",
-    "timestamp": "2026-12-01T22:59:28.389Z",
     "strategy": ".content-card__main"
   }
 ];
