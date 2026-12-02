@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T14:42:19.537Z
+// Last updated: 2026-12-02T15:22:35.730Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "溫碧霞桃紅Bra Top現身深圳時裝周　預告夥黎瑞恩首度南沙合唱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204844554889465856341650.jpeg/9_k-1LlqjWIkvhTjGl5vej7JYBRetyoQ1vgz3tb4M94?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417368/%E6%BA%AB%E7%A2%A7%E9%9C%9E%E6%A1%83%E7%B4%85bra-top%E7%8F%BE%E8%BA%AB%E6%B7%B1%E5%9C%B3%E6%99%82%E8%A3%9D%E5%91%A8-%E9%A0%90%E5%91%8A%E5%A4%A5%E9%BB%8E%E7%91%9E%E6%81%A9%E9%A6%96%E5%BA%A6%E5%8D%97%E6%B2%99%E5%90%88%E5%94%B1",
+    "timestamp": "2026-12-02T15:22:35.730Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳與黃仁勳婚外情　美媒：英偉達女副總裁休假　風波曝光後未現身",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204768355060289536603795.jpeg/ZMl0fx1mZABcu-lJKzVFUUwymfoN6VxzFWAqaRVgKmk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417267/%E5%9C%9F%E7%93%9C%E7%81%A3%E9%A9%9A%E7%8F%BE%E8%80%81%E7%BF%BB7%E4%BB%94-%E7%B6%B2%E6%B0%91%E8%B3%AA%E7%96%91%E4%BE%B5%E6%AC%8A-dfi-%E7%9F%A5%E6%82%89%E6%83%85%E6%B3%81-%E5%B7%B2%E4%BD%9C%E5%BF%85%E8%A6%81%E8%B7%9F%E9%80%B2",
     "timestamp": "2026-12-02T07:29:15.116Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港網絡安全事故大爆發　4大財金監管局聯合發聲　籲市民採5大措施",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260410/1119339885115740160675103.jpeg/5_3W5j1Lhsymq2Gp8gNTMIrhZVFdJ0mlc0tcmHNLXJg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417336/%E6%B8%AF%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85%E5%A4%A7%E7%88%86%E7%99%BC-4%E5%A4%A7%E8%B2%A1%E9%87%91%E7%9B%A3%E7%AE%A1%E5%B1%80%E8%81%AF%E5%90%88%E7%99%BC%E8%81%B2-%E7%B1%B2%E5%B8%82%E6%B0%91%E6%8E%A15%E5%A4%A7%E6%8E%AA%E6%96%BD",
-    "timestamp": "2026-12-02T06:33:34.467Z",
     "strategy": ".content-card__main"
   }
 ];
