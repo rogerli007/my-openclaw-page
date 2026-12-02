@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T17:59:45.737Z
+// Last updated: 2026-12-02T18:56:00.967Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "德外長：俄無人機襲基輔令大使館受損　德國堅定支持烏克蘭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204982518927855616912085.jpeg/W-m63QSWfjNcwaK_shN3RyC0puWbrEYLyLDFusiwxbo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417568/%E5%BE%B7%E5%A4%96%E9%95%B7-%E4%BF%84%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E5%9F%BA%E8%BC%94%E4%BB%A4%E5%A4%A7%E4%BD%BF%E9%A4%A8%E5%8F%97%E6%90%8D-%E5%BE%B7%E5%9C%8B%E5%A0%85%E5%AE%9A%E6%94%AF%E6%8C%81%E7%83%8F%E5%85%8B%E8%98%AD",
+    "timestamp": "2026-12-02T18:56:00.967Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國成功發射迪邇六號、迪邇十一號空間試驗器組合體",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204860377259577344418630.jpeg/3qghQzQOgobGAEo-V1A43ySSi_F9mTF-CEttfQhLbX0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60417324/%E7%8E%8B%E5%A5%95%E8%8A%9D%E6%B8%AF%E5%A4%A7%E7%A2%A9%E5%A3%AB%E7%95%A2%E6%A5%AD%E6%9B%BE%E4%BB%BB%E5%A4%AE%E8%A6%96%E4%B8%BB%E6%92%AD-%E5%89%B5fabrique%E4%BB%8A%E5%B9%B4%E6%A5%AD%E7%B8%BE%E8%A1%9D30%E5%84%84",
     "timestamp": "2026-12-02T10:23:55.061Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "ATP香港網球公開賽2027｜黃澤林主場亮相　Kai Thompson首獲外卡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204854885967728640296580.jpeg/WOlvGf0w7TnM0L-d90adZdlCP7qJhRE1orMnxKKzJ8Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417463/atp%E9%A6%99%E6%B8%AF%E7%B6%B2%E7%90%83%E5%85%AC%E9%96%8B%E8%B3%BD2027-%E9%BB%83%E6%BE%A4%E6%9E%97%E4%B8%BB%E5%A0%B4%E4%BA%AE%E7%9B%B8-kai-thompson%E9%A6%96%E7%8D%B2%E5%A4%96%E5%8D%A1",
-    "timestamp": "2026-12-02T10:02:40.685Z",
     "strategy": ".content-card__main"
   }
 ];
