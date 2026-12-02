@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T20:24:37.106Z
+// Last updated: 2026-12-02T20:39:39.021Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓聯社：金正恩結束對華首次國事訪問　於天津乘搭專列返回朝鮮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204322186429468672372869.jpeg/tNzJ9yq-pi-n0jnARHYiMiQNWqJ2yrWnIDqfviA6n74?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/%E9%9F%93%E8%81%AF%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E7%B5%90%E6%9D%9F%E5%B0%8D%E8%8F%AF%E9%A6%96%E6%AC%A1%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E6%96%BC%E5%A4%A9%E6%B4%A5%E4%B9%98%E6%90%AD%E5%B0%88%E5%88%97%E8%BF%94%E5%9B%9E%E6%9C%9D%E9%AE%AE",
+    "timestamp": "2026-12-02T20:39:39.021Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎霸氣反擊「被包養」謠言：痛斥造謠者是出於自卑心理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204850028640735232042563.jpeg/7Pcu9URkCnZR96fyrsP0anqG_WM_hhy1UR3NelEdzXo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417445/pedro-pascal%E7%BD%95%E8%AB%87%E4%BA%A1%E6%AF%8D%E8%87%AA%E6%AE%BA%E5%82%B7%E7%97%9B%E6%95%B8%E5%BA%A6%E8%90%BD%E6%B7%9A-%E7%96%AB%E6%83%85%E5%BE%8C%E4%BD%8F%E8%B6%B36%E5%B9%B4airbnb",
     "timestamp": "2026-12-02T12:57:44.299Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海關機場及市內檢$3200萬私煙拘17人　部份產自地下煙廠衛生成疑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204883725846843392657430.jpeg/ShcmZThFYD2LVqXIIFl5VP73HBQatTcLkTZC7rQ2Qu4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417519/%E6%B5%B7%E9%97%9C%E6%A9%9F%E5%A0%B4%E5%8F%8A%E5%B8%82%E5%85%A7%E6%AA%A2-3200%E8%90%AC%E7%A7%81%E7%85%99%E6%8B%9817%E4%BA%BA-%E9%83%A8%E4%BB%BD%E7%94%A2%E8%87%AA%E5%9C%B0%E4%B8%8B%E7%85%99%E5%BB%A0%E8%A1%9B%E7%94%9F%E6%88%90%E7%96%91",
-    "timestamp": "2026-12-02T12:30:30.314Z",
     "strategy": ".content-card__main"
   }
 ];
