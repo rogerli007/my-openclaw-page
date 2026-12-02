@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T09:05:11.425Z
+// Last updated: 2026-12-02T09:24:53.964Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京JR月台案︱疑犯「怕被拖下軌」不推男性　曾打父母入精神病院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204670067233525760413780.jpeg/PqhsUk9OPgQAInGCnw1A4IwqCU8zurLsu3G2Sbtxtkk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417403/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E7%96%91%E7%8A%AF-%E6%80%95%E8%A2%AB%E6%8B%96%E4%B8%8B%E8%BB%8C-%E4%B8%8D%E6%8E%A8%E7%94%B7%E6%80%A7-%E6%9B%BE%E6%89%93%E7%88%B6%E6%AF%8D%E5%85%A5%E7%B2%BE%E7%A5%9E%E7%97%85%E9%99%A2",
+    "timestamp": "2026-12-02T09:24:53.964Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "汕頭店主誤以為客走試食剩菜　食客如廁折返撞正　尷尬對望片瘋傳",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204726092540153856591682.jpeg/MBNN9sAeaPwmxFNYlkCwGz95ItY3jY526Gmbw-hpm8M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417148/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96-%E4%B8%8D%E5%96%9D%E9%96%8B%E6%B0%B4%E6%9C%80%E6%84%9B%E6%AB%BB%E6%A1%83%E5%8F%AF%E6%A8%82-%E9%A6%99%E6%B8%AF%E9%96%80%E5%BA%97%E6%A5%B5%E7%BD%95-%E7%B6%B2%E5%BA%97%E5%94%AE-12%E7%BD%90",
     "timestamp": "2026-12-02T01:42:54.486Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "12月生日優惠2026｜40+自助餐/燒肉火鍋/遊樂設施 免費任玩任食",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204632510839918592712549.jpeg/RDWIr-1KICakMImJpiMfQcRkShsubvTlCtNInArTSJw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416064/12%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A02026-40-%E8%87%AA%E5%8A%A9%E9%A4%90-%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B-%E9%81%8A%E6%A8%82%E8%A8%AD%E6%96%BD-%E5%85%8D%E8%B2%BB%E4%BB%BB%E7%8E%A9%E4%BB%BB%E9%A3%9F",
-    "timestamp": "2026-12-02T00:44:05.827Z",
     "strategy": ".content-card__main"
   }
 ];
