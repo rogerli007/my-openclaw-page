@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T17:22:10.400Z
+// Last updated: 2026-12-02T17:35:15.270Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京JR月台案｜市民站外悼念枉死女大學生　有中國留學生到場獻花",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204968907052421120897036.jpeg/1OL34j0clsXkXWekMtRj3aTrGs7ELXTzHW6GNB1uhjQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417564/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E5%B8%82%E6%B0%91%E7%AB%99%E5%A4%96%E6%82%BC%E5%BF%B5%E6%9E%89%E6%AD%BB%E5%A5%B3%E5%A4%A7%E5%AD%B8%E7%94%9F-%E6%9C%89%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E5%88%B0%E5%A0%B4%E7%8D%BB%E8%8A%B1",
+    "timestamp": "2026-12-02T17:35:15.270Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎驚遇「控制狂」經理人：跟蹤上飛機、偷證件威脅",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204670067233525760413780.jpeg/PqhsUk9OPgQAInGCnw1A4IwqCU8zurLsu3G2Sbtxtkk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417403/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E7%96%91%E7%8A%AF-%E6%80%95%E8%A2%AB%E6%8B%96%E4%B8%8B%E8%BB%8C-%E4%B8%8D%E6%8E%A8%E7%94%B7%E6%80%A7-%E6%9B%BE%E6%89%93%E7%88%B6%E6%AF%8D%E5%85%A5%E7%B2%BE%E7%A5%9E%E7%97%85%E9%99%A2",
     "timestamp": "2026-12-02T09:24:53.964Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "汕頭店主誤以為客走試食剩菜　食客如廁折返撞正　尷尬對望片瘋傳",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204794491412680704204186.png/Wdhd4J2wIl9RXqB09HBrLfQxTUDPpLFBxUzrBsVM6wY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417174/%E6%B1%95%E9%A0%AD%E5%BA%97%E4%B8%BB%E8%AA%A4%E4%BB%A5%E7%82%BA%E5%AE%A2%E8%B5%B0%E8%A9%A6%E9%A3%9F%E5%89%A9%E8%8F%9C-%E9%A3%9F%E5%AE%A2%E5%A6%82%E5%BB%81%E6%8A%98%E8%BF%94%E6%92%9E%E6%AD%A3-%E5%B0%B7%E5%B0%AC%E5%B0%8D%E6%9C%9B%E7%89%87%E7%98%8B%E5%82%B3",
-    "timestamp": "2026-12-02T09:05:11.425Z",
     "strategy": ".content-card__main"
   }
 ];
