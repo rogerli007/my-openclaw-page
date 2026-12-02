@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T23:22:45.403Z
+// Last updated: 2026-12-02T23:50:04.869Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國會通過新法強制公布更多愛潑斯坦文件　送交特朗普簽署",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205059962028429312645278.jpeg/HeUvz1EeUmtE3-4Hhy2jS-YKU1pb_p3BhxHUG4cR1Bs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417586/%E7%BE%8E%E5%9C%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%96%B0%E6%B3%95%E5%BC%B7%E5%88%B6%E5%85%AC%E5%B8%83%E6%9B%B4%E5%A4%9A%E6%84%9B%E6%BD%91%E6%96%AF%E5%9D%A6%E6%96%87%E4%BB%B6-%E9%80%81%E4%BA%A4%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2",
+    "timestamp": "2026-12-02T23:50:04.869Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "睡滿8小時反傷身？研究揭「黃金睡眠時間」　睡過量死亡風險增40%",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260930/1181944438591590400345069.jpeg/mFdcXVFey8q3TyB_B3_UGpssufQe8mI33E16k_lNepM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60417561/%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E5%B9%B49%E6%9C%88%E8%87%B311%E6%9C%88%E6%9C%89%E7%B4%80%E9%8C%84%E4%BB%A5%E4%BE%86%E6%9C%80%E6%9A%96%E7%A7%8B%E5%AD%A3-%E5%B9%B3%E5%9D%87%E6%9C%80%E9%AB%9829-3%E5%BA%A6",
     "timestamp": "2026-12-02T17:02:48.693Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬會徵集創見回應社會需求　成功申請機構可獲最多400萬元資助",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204953425133965312942083.jpeg/DqYkGLjdB8Qkuh8TJTWZe80l-DfEC74OhbwCRoW8AkY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417558/%E9%A6%AC%E6%9C%83%E5%BE%B5%E9%9B%86%E5%89%B5%E8%A6%8B%E5%9B%9E%E6%87%89%E7%A4%BE%E6%9C%83%E9%9C%80%E6%B1%82-%E6%88%90%E5%8A%9F%E7%94%B3%E8%AB%8B%E6%A9%9F%E6%A7%8B%E5%8F%AF%E7%8D%B2%E6%9C%80%E5%A4%9A400%E8%90%AC%E5%85%83%E8%B3%87%E5%8A%A9",
-    "timestamp": "2026-12-02T16:25:10.040Z",
     "strategy": ".content-card__main"
   }
 ];
