@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T08:30:10.002Z
+// Last updated: 2026-12-02T08:53:55.406Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳眾議院閉門作證　議員稱他首認英偉達晶片被轉運到中國",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204417934525468672593071.jpeg/yDTRc8T-yfG502OPjykIKx4NL9lWydqDWYfkuVmH5Lk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417421/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E8%AD%B0%E5%93%A1%E7%A8%B1%E4%BB%96%E9%A6%96%E8%AA%8D%E8%8B%B1%E5%81%89%E9%81%94%E6%99%B6%E7%89%87%E8%A2%AB%E8%BD%89%E9%81%8B%E5%88%B0%E4%B8%AD%E5%9C%8B",
+    "timestamp": "2026-12-02T08:53:55.406Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國際刑警大會︱警紅磡中環一日拘兩男　涉未經許可禁飛區飛無人機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204702461030305792701563.jpeg/MFwD-Ci4gpybPiog2w2dB9wXuS4IsN6r-VPWXvlT1l4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417140/%E6%9C%9D%E4%B8%AD%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%90%8C%E6%84%8F%E6%93%B4%E5%A4%A7%E5%90%88%E4%BD%9C-%E5%8A%A0%E5%BC%B7%E5%85%A9%E5%9C%8B%E9%97%9C%E4%BF%82%E7%82%BA%E6%9C%9D%E6%88%B0%E7%95%A5%E4%BB%BB%E5%8B%99",
     "timestamp": "2026-12-01T23:59:46.394Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "39歲女長期節食減肥胃痛2年不以為意　求醫驚揭晚期胰臟癌兼擴散",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204031471245856768328961.jpeg/9nFyunogI_QHZmMb_LVBv8uRskfYOH8IT4RdXU-EXV0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60414862/39%E6%AD%B2%E5%A5%B3%E9%95%B7%E6%9C%9F%E7%AF%80%E9%A3%9F%E6%B8%9B%E8%82%A5%E8%83%83%E7%97%9B2%E5%B9%B4%E4%B8%8D%E4%BB%A5%E7%82%BA%E6%84%8F-%E6%B1%82%E9%86%AB%E9%A9%9A%E6%8F%AD%E6%99%9A%E6%9C%9F%E8%83%B0%E8%87%9F%E7%99%8C%E5%85%BC%E6%93%B4%E6%95%A3",
-    "timestamp": "2026-12-01T23:46:38.561Z",
     "strategy": ".content-card__main"
   }
 ];
