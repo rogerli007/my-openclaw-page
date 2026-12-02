@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T04:27:56.857Z
+// Last updated: 2026-12-02T04:53:42.430Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阿迪達宣稱球證「還欠阿仙奴很多」　數據揭上季英超誤判得益最多",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204751331072413696897236.jpeg/F9tz7SVvfuoHd0taxhiJDZaYpjcZmwz2q9rJC6vayQs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417152/%E9%98%BF%E8%BF%AA%E9%81%94%E5%AE%A3%E7%A8%B1%E7%90%83%E8%AD%89-%E9%82%84%E6%AC%A0%E9%98%BF%E4%BB%99%E5%A5%B4%E5%BE%88%E5%A4%9A-%E6%95%B8%E6%93%9A%E6%8F%AD%E4%B8%8A%E5%AD%A3%E8%8B%B1%E8%B6%85%E8%AA%A4%E5%88%A4%E5%BE%97%E7%9B%8A%E6%9C%80%E5%A4%9A",
+    "timestamp": "2026-12-02T04:53:42.430Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳赴美眾議院閉門受訊11小時　否認向黃樂洩露敏感資料",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204656085818937344186459.jpeg/XP8iBbnjg9zKKyYpJrwYQzyZ1BzySLubMoT06TKE9Ok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417130/%E8%B7%AF%E9%80%8F-%E4%B8%AD%E5%9C%8B10%E6%9C%88%E6%9B%BE%E5%9C%A8%E8%BF%91%E5%9C%B0%E8%BB%8C%E9%81%93%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8",
     "timestamp": "2026-12-01T21:22:22.837Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "機場夜空疑現火流星　司機載客嘩一聲　香港天文學會同捕捉畫面",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649762624638976108236.jpeg/IFNb_gqVMNbYhGUvt1uGlKnyxKhNpbABrMIHIKzCByA",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417127/%E6%A9%9F%E5%A0%B4%E5%A4%9C%E7%A9%BA%E7%96%91%E7%8F%BE%E7%81%AB%E6%B5%81%E6%98%9F-%E5%8F%B8%E6%A9%9F%E8%BC%89%E5%AE%A2%E5%98%A9%E4%B8%80%E8%81%B2-%E9%A6%99%E6%B8%AF%E5%A4%A9%E6%96%87%E5%AD%B8%E6%9C%83%E5%90%8C%E6%8D%95%E6%8D%89%E7%95%AB%E9%9D%A2",
-    "timestamp": "2026-12-01T21:00:10.708Z",
     "strategy": ".content-card__main"
   }
 ];
