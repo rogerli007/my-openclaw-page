@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T22:36:02.435Z
+// Last updated: 2026-12-02T22:49:14.923Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門兆麟苑45歲男房內暈倒　昏迷送院搶救　留醫近1日不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204582899383275520487216.jpeg/RwQc7DkC_QAxaxVNqwS7uZl-KdYk7FnsjSM7to0jO7Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417583/%E5%B1%AF%E9%96%80%E5%85%86%E9%BA%9F%E8%8B%9145%E6%AD%B2%E7%94%B7%E6%88%BF%E5%85%A7%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E7%95%99%E9%86%AB%E8%BF%911%E6%97%A5%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-02T22:49:14.923Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜阿仙奴作客遭賓福特逼和1：1　 曼聯作客1：2不敵紐卡素",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260108/1085926601574584320506423.jpeg/62mFzC3HMUG8sLnYxcP-HXIzjhSGFIS4g4SFlYOEhZU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417545/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E5%A0%B1%E6%96%99%E4%BA%BA%E7%A8%B1%E5%90%91%E5%BB%89%E7%BD%B2%E6%8A%95%E8%A8%B4%E4%B8%8D%E6%9E%9C-%E5%BB%89%E7%BD%B2-%E6%9C%83%E4%BE%9D%E6%B3%95%E8%B7%9F%E9%80%B2%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-02T15:36:43.501Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "溫碧霞桃紅Bra Top現身深圳時裝周　預告夥黎瑞恩首度南沙合唱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204844554889465856341650.jpeg/9_k-1LlqjWIkvhTjGl5vej7JYBRetyoQ1vgz3tb4M94?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417368/%E6%BA%AB%E7%A2%A7%E9%9C%9E%E6%A1%83%E7%B4%85bra-top%E7%8F%BE%E8%BA%AB%E6%B7%B1%E5%9C%B3%E6%99%82%E8%A3%9D%E5%91%A8-%E9%A0%90%E5%91%8A%E5%A4%A5%E9%BB%8E%E7%91%9E%E6%81%A9%E9%A6%96%E5%BA%A6%E5%8D%97%E6%B2%99%E5%90%88%E5%94%B1",
-    "timestamp": "2026-12-02T15:22:35.730Z",
     "strategy": ".content-card__main"
   }
 ];
