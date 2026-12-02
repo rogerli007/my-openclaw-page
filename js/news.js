@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T20:39:39.021Z
+// Last updated: 2026-12-02T20:51:10.551Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓聯社：金正恩結束對華首次國事訪問　於天津乘搭專列返回朝鮮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204322186429468672372869.jpeg/tNzJ9yq-pi-n0jnARHYiMiQNWqJ2yrWnIDqfviA6n74?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/%E9%9F%93%E8%81%AF%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E7%B5%90%E6%9D%9F%E5%B0%8D%E8%8F%AF%E9%A6%96%E6%AC%A1%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E6%96%BC%E5%A4%A9%E6%B4%A5%E4%B9%98%E6%90%AD%E5%B0%88%E5%88%97%E8%BF%94%E5%9B%9E%E6%9C%9D%E9%AE%AE",
+    "timestamp": "2026-12-02T20:51:10.551Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓聯社：金正恩結束對華首次國事訪問　於天津乘搭專列返回朝鮮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204866443292708864897635.jpeg/2Nz_ldlxp2Xu5G6WdYEbGmRVuvspPU6YJ2EsaSdhLGk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417255/%E8%82%A5%E7%89%9B%E6%89%B9%E7%99%BC%E5%83%B9%E5%8A%A0%E5%83%B93-6-%E6%9C%89%E8%82%89%E6%AA%94%E8%80%81%E9%97%86%E5%98%86%E4%B8%8D%E6%95%A2%E8%BD%89%E5%AB%81%E6%B6%88%E8%B2%BB%E8%80%85-%E7%A1%AC%E9%A3%9F%E5%8A%A0%E5%B9%85%E5%B7%AE%E9%A1%8D",
     "timestamp": "2026-12-02T13:23:43.023Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Pedro Pascal罕談亡母自殺傷痛數度落淚　疫情後住足6年Airbnb",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204850028640735232042563.jpeg/7Pcu9URkCnZR96fyrsP0anqG_WM_hhy1UR3NelEdzXo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417445/pedro-pascal%E7%BD%95%E8%AB%87%E4%BA%A1%E6%AF%8D%E8%87%AA%E6%AE%BA%E5%82%B7%E7%97%9B%E6%95%B8%E5%BA%A6%E8%90%BD%E6%B7%9A-%E7%96%AB%E6%83%85%E5%BE%8C%E4%BD%8F%E8%B6%B36%E5%B9%B4airbnb",
-    "timestamp": "2026-12-02T12:57:44.299Z",
     "strategy": ".content-card__main"
   }
 ];
