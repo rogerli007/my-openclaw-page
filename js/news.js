@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T06:02:25.014Z
+// Last updated: 2026-12-02T06:33:34.467Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港網絡安全事故大爆發　4大財金監管局聯合發聲　籲市民採5大措施",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260410/1119339885115740160675103.jpeg/5_3W5j1Lhsymq2Gp8gNTMIrhZVFdJ0mlc0tcmHNLXJg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417336/%E6%B8%AF%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85%E5%A4%A7%E7%88%86%E7%99%BC-4%E5%A4%A7%E8%B2%A1%E9%87%91%E7%9B%A3%E7%AE%A1%E5%B1%80%E8%81%AF%E5%90%88%E7%99%BC%E8%81%B2-%E7%B1%B2%E5%B8%82%E6%B0%91%E6%8E%A15%E5%A4%A7%E6%8E%AA%E6%96%BD",
+    "timestamp": "2026-12-02T06:33:34.467Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命︱屯門寶田邨男子疑墮樓　當場不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204680994980892672705496.jpeg/AB4TGafq994GtErRRhQVNOc7ZWCkH55ZXHSp-Vx0qfk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417134/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E5%86%8D%E5%B0%8B%E6%B1%82%E8%88%87%E4%BC%8A%E6%9C%97%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0",
     "timestamp": "2026-12-01T22:48:43.772Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紅磡$1200萬勞力士劫案｜警重案組跟進　消息稱：兩賊落網",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204482672978563072506397.jpeg/Y4aKO4LvMM543VDJ-wmnIW8IzwJ_mMKKPXZ_uT12f7k",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417133/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E8%AD%A6%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2-%E6%B6%88%E6%81%AF%E7%A8%B1-%E5%85%A9%E8%B3%8A%E8%90%BD%E7%B6%B2",
-    "timestamp": "2026-12-01T22:37:44.861Z",
     "strategy": ".content-card__main"
   }
 ];
