@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T00:44:05.827Z
+// Last updated: 2026-12-02T01:42:54.486Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴菲特離世｜不喝開水最愛櫻桃可樂　香港門店極罕　網店售$12罐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204726092540153856591682.jpeg/MBNN9sAeaPwmxFNYlkCwGz95ItY3jY526Gmbw-hpm8M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417148/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96-%E4%B8%8D%E5%96%9D%E9%96%8B%E6%B0%B4%E6%9C%80%E6%84%9B%E6%AB%BB%E6%A1%83%E5%8F%AF%E6%A8%82-%E9%A6%99%E6%B8%AF%E9%96%80%E5%BA%97%E6%A5%B5%E7%BD%95-%E7%B6%B2%E5%BA%97%E5%94%AE-12%E7%BD%90",
+    "timestamp": "2026-12-02T01:42:54.486Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "12月生日優惠2026｜40+自助餐/燒肉火鍋/遊樂設施 免費任玩任食",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204615109641506816015742.jpeg/zd2LuPCBuzyIol5d76ZGOielygGqSwAQSlsjoEpbI6A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60417119/%E5%91%8A%E5%88%A5%E8%9D%99%E8%9D%A0%E4%BF%A0%E9%98%BF%E7%A6%8F-%E7%B1%B3%E9%AB%98%E5%A0%8593%E6%AD%B2%E8%BE%AD%E4%B8%96-%E5%85%A9%E5%A5%AA%E5%A5%A7%E6%96%AF%E5%8D%A1-%E5%9B%9E%E9%A1%A7%E5%8D%81%E5%A4%A7%E4%BB%A3%E8%A1%A8%E4%BD%9C",
     "timestamp": "2026-12-01T18:27:15.482Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《蝙蝠俠》Michael Caine米高堅逝世享年93歲　家人陪伴安詳離開",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204610313970782208290185.jpeg/vpwtbtCXwQ1aCpuWvx3_ZVhkVdjHBonWI9H6zCPR-sw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417116/%E8%9D%99%E8%9D%A0%E4%BF%A0-michael-caine%E7%B1%B3%E9%AB%98%E5%A0%85%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B493%E6%AD%B2-%E5%AE%B6%E4%BA%BA%E9%99%AA%E4%BC%B4%E5%AE%89%E8%A9%B3%E9%9B%A2%E9%96%8B",
-    "timestamp": "2026-12-01T17:51:22.288Z",
     "strategy": ".content-card__main"
   }
 ];
