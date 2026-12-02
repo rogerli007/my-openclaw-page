@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T02:33:23.749Z
+// Last updated: 2026-12-02T02:55:00.660Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環署人員集體「蛇王」　卓永興批影響公務員形象：一定不會姑息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204748483882389504394218.jpeg/hT0HIjz3qZF_HGGkylpmNJJY0DhaN9j80WZOIdFmTiE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417205/%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E9%9B%86%E9%AB%94-%E8%9B%87%E7%8E%8B-%E5%8D%93%E6%B0%B8%E8%88%88%E6%89%B9%E5%BD%B1%E9%9F%BF%E5%85%AC%E5%8B%99%E5%93%A1%E5%BD%A2%E8%B1%A1-%E4%B8%80%E5%AE%9A%E4%B8%8D%E6%9C%83%E5%A7%91%E6%81%AF",
+    "timestamp": "2026-12-02T02:55:00.660Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬天保暖｜戴冷帽致額頭痕癢？女網友教解決法　還能防沾染化妝品",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203404925803958272508497.jpeg/Mx-la1NG4_sBLYFZNaSDlFYJGULK92eJCOZ14gjmdeI",
     "url": "https://www.hk01.com/01TV/60415988/%E5%82%85%E7%A9%8E%E5%8C%97%E4%B8%8A%E6%9C%80%E7%AA%AE%E5%9B%B0%E6%AD%B2%E6%9C%88-%E9%9D%A0%E5%85%A9%E5%8C%85%E5%85%AC%E4%BB%94%E9%BA%B5%E5%BA%A6%E6%97%A5-%E6%9A%B4%E7%98%A6%E4%B8%8D%E6%88%90%E4%BA%BA%E5%BD%A2",
     "timestamp": "2026-12-01T19:35:57.172Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎北上最窮困歲月：靠兩包公仔麵度日 暴瘦不成人形",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203404925803958272508497.jpeg/Mx-la1NG4_sBLYFZNaSDlFYJGULK92eJCOZ14gjmdeI",
-    "url": "https://www.hk01.com/01TV/60415988/%E5%82%85%E7%A9%8E%E5%8C%97%E4%B8%8A%E6%9C%80%E7%AA%AE%E5%9B%B0%E6%AD%B2%E6%9C%88-%E9%9D%A0%E5%85%A9%E5%8C%85%E5%85%AC%E4%BB%94%E9%BA%B5%E5%BA%A6%E6%97%A5-%E6%9A%B4%E7%98%A6%E4%B8%8D%E6%88%90%E4%BA%BA%E5%BD%A2",
-    "timestamp": "2026-12-01T19:06:15.960Z",
     "strategy": ".content-card__main"
   }
 ];
