@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T11:38:49.245Z
+// Last updated: 2026-12-02T11:51:42.633Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "揭地產「渣男股」兩大信號　郭氏抵讚、李氏窩心｜財經開箱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204493495092383744570269.jpeg/SDaP7J2uhNmD_h70AOmGlnCcxSRe_IumS7gZxku4GcY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60415400/%E6%8F%AD%E5%9C%B0%E7%94%A2-%E6%B8%A3%E7%94%B7%E8%82%A1-%E5%85%A9%E5%A4%A7%E4%BF%A1%E8%99%9F-%E9%83%AD%E6%B0%8F%E6%8A%B5%E8%AE%9A-%E6%9D%8E%E6%B0%8F%E7%AA%A9%E5%BF%83-%E8%B2%A1%E7%B6%93%E9%96%8B%E7%AE%B1",
+    "timestamp": "2026-12-02T11:51:42.633Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華裔女楊蘭蘭涉醉駕案逆轉　血檢獲裁定採納　改口認罪換撤5控罪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204757284714975232960178.jpeg/I19RJxSS3jXFULxThmyBeEJTFq8y_2xLtFD8vLRQ_Lw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417228/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-4%E4%B8%AD%E5%9C%8B%E5%AF%8C%E8%B1%AA%E9%A3%9F%E5%A4%A9%E5%83%B9%E5%8D%88%E9%A4%90-%E6%9C%89%E4%BA%BA%E8%96%A6%E8%82%A1%E8%B3%BA1-3%E5%84%84%E5%BE%8C%E8%82%A1%E7%A5%9E%E7%AB%8B%E9%90%B5%E5%BE%8B",
     "timestamp": "2026-12-02T04:05:53.994Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2026禮金/人情公價出爐！禮金暴升近1成半　婚禮四大使費置業一覽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204752188329431040253849.jpeg/peGEJHprvyWk4r4ogU1rg1vjCk3KDdKAeboPPHm6Dzw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60417173/2026%E7%A6%AE%E9%87%91-%E4%BA%BA%E6%83%85%E5%85%AC%E5%83%B9%E5%87%BA%E7%88%90-%E7%A6%AE%E9%87%91%E6%9A%B4%E5%8D%87%E8%BF%911%E6%88%90%E5%8D%8A-%E5%A9%9A%E7%A6%AE%E5%9B%9B%E5%A4%A7%E4%BD%BF%E8%B2%BB%E7%BD%AE%E6%A5%AD%E4%B8%80%E8%A6%BD",
-    "timestamp": "2026-12-02T03:30:11.427Z",
     "strategy": ".content-card__main"
   }
 ];
