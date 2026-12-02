@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T22:49:14.923Z
+// Last updated: 2026-12-02T22:59:52.717Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "啟德德朗邨單位廚房起火　多人報案　消防到場撲救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205052763373834240304928.jpeg/LfRFZ5IeC1SrX1G7rcCmH7cyZDVKGiChVn3H2Gx9x9g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417584/%E5%95%9F%E5%BE%B7%E5%BE%B7%E6%9C%97%E9%82%A8%E5%96%AE%E4%BD%8D%E5%BB%9A%E6%88%BF%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E6%92%B2%E6%95%91",
+    "timestamp": "2026-12-02T22:59:52.717Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門兆麟苑45歲男房內暈倒　昏迷送院搶救　留醫近1日不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204943342446579712813470.jpeg/U5qF6-W8YEYp1cnA4EmZuWzBm4DVDfdKB3xM5wd8TOc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417551/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%9C%9F%E8%A3%BD%E7%82%B8%E5%BD%88%E7%88%86%E7%82%B8-3%E6%AD%BB17%E4%BA%BA%E5%8F%97%E5%82%B7-%E6%AD%BB%E5%82%B7%E8%80%85%E5%A4%9A%E7%82%BA%E5%AD%B8%E7%AB%A5",
     "timestamp": "2026-12-02T15:51:23.649Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "食環署蛇王風波｜報料人稱向廉署投訴不果　廉署：會依法跟進調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260108/1085926601574584320506423.jpeg/62mFzC3HMUG8sLnYxcP-HXIzjhSGFIS4g4SFlYOEhZU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417545/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E5%A0%B1%E6%96%99%E4%BA%BA%E7%A8%B1%E5%90%91%E5%BB%89%E7%BD%B2%E6%8A%95%E8%A8%B4%E4%B8%8D%E6%9E%9C-%E5%BB%89%E7%BD%B2-%E6%9C%83%E4%BE%9D%E6%B3%95%E8%B7%9F%E9%80%B2%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-02T15:36:43.501Z",
     "strategy": ".content-card__main"
   }
 ];
