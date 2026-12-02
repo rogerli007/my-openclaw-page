@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T21:51:12.019Z
+// Last updated: 2026-12-02T22:22:45.380Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴菲特最後一次慶生拆幸運曲奇籤語：你的幸福如太陽般閃耀｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205039866623037440237584.jpeg/gGqadJwRdxE7CwxpFan9KLIG2W9_p2GMBJReTwSUXk8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417579/%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%BE%8C%E4%B8%80%E6%AC%A1%E6%85%B6%E7%94%9F%E6%8B%86%E5%B9%B8%E9%81%8B%E6%9B%B2%E5%A5%87%E7%B1%A4%E8%AA%9E-%E4%BD%A0%E7%9A%84%E5%B9%B8%E7%A6%8F%E5%A6%82%E5%A4%AA%E9%99%BD%E8%88%AC%E9%96%83%E8%80%80-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-02T22:22:45.380Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼城2：0列斯聯　 利物浦2：1絕殺新特蘭",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197572946676158464310924.jpeg/22dV_B_WO3foGIH2S7lLZSoYqbTcUqZPFfmc3hX5nN4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417537/%E5%82%B3%E8%88%87%E9%BB%83%E4%BB%81%E5%8B%B3%E5%A9%9A%E5%A4%96%E6%83%85-%E7%BE%8E%E5%AA%92-%E8%8B%B1%E5%81%89%E9%81%94%E5%A5%B3%E5%89%AF%E7%B8%BD%E8%A3%81%E4%BC%91%E5%81%87-%E9%A2%A8%E6%B3%A2%E6%9B%9D%E5%85%89%E5%BE%8C%E6%9C%AA%E7%8F%BE%E8%BA%AB",
     "timestamp": "2026-12-02T14:42:19.537Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "坪洲碼頭對開六旬漢疑游泳遇溺　消防救起惜當場證實不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250314/977198971761987584804597.jpeg/HdxylIsstCpuQXrb2KtrCfoSDnFJ5vvwG2QLMRtkCzE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417542/%E5%9D%AA%E6%B4%B2%E7%A2%BC%E9%A0%AD%E5%B0%8D%E9%96%8B%E5%85%AD%E6%97%AC%E6%BC%A2%E7%96%91%E6%B8%B8%E6%B3%B3%E9%81%87%E6%BA%BA-%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E6%83%9C%E7%95%B6%E5%A0%B4%E8%AD%89%E5%AF%A6%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-02T14:24:45.700Z",
     "strategy": ".content-card__main"
   }
 ];
