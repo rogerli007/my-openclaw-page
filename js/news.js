@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T17:02:48.693Z
+// Last updated: 2026-12-02T17:22:10.400Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎驚遇「控制狂」經理人：跟蹤上飛機、偷證件威脅",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203406823827181568298305.jpeg/KnwS09Omrgs1Q83-IVUz8ryuWPMtNd6C-azqLPms6iw",
+    "url": "https://www.hk01.com/01TV/60415994/%E5%82%85%E7%A9%8E%E9%A9%9A%E9%81%87-%E6%8E%A7%E5%88%B6%E7%8B%82-%E7%B6%93%E7%90%86%E4%BA%BA-%E8%B7%9F%E8%B9%A4%E4%B8%8A%E9%A3%9B%E6%A9%9F-%E5%81%B7%E8%AD%89%E4%BB%B6%E5%A8%81%E8%84%85",
+    "timestamp": "2026-12-02T17:22:10.400Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天文台：今年9月至11月有紀錄以來最暖秋季　平均最高29.3度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204794491412680704204186.png/Wdhd4J2wIl9RXqB09HBrLfQxTUDPpLFBxUzrBsVM6wY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417174/%E6%B1%95%E9%A0%AD%E5%BA%97%E4%B8%BB%E8%AA%A4%E4%BB%A5%E7%82%BA%E5%AE%A2%E8%B5%B0%E8%A9%A6%E9%A3%9F%E5%89%A9%E8%8F%9C-%E9%A3%9F%E5%AE%A2%E5%A6%82%E5%BB%81%E6%8A%98%E8%BF%94%E6%92%9E%E6%AD%A3-%E5%B0%B7%E5%B0%AC%E5%B0%8D%E6%9C%9B%E7%89%87%E7%98%8B%E5%82%B3",
     "timestamp": "2026-12-02T09:05:11.425Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳眾議院閉門作證　議員稱他首認英偉達晶片被轉運到中國",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204417934525468672593071.jpeg/yDTRc8T-yfG502OPjykIKx4NL9lWydqDWYfkuVmH5Lk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417421/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E8%AD%B0%E5%93%A1%E7%A8%B1%E4%BB%96%E9%A6%96%E8%AA%8D%E8%8B%B1%E5%81%89%E9%81%94%E6%99%B6%E7%89%87%E8%A2%AB%E8%BD%89%E9%81%8B%E5%88%B0%E4%B8%AD%E5%9C%8B",
-    "timestamp": "2026-12-02T08:53:55.406Z",
     "strategy": ".content-card__main"
   }
 ];
