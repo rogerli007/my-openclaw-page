@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T22:59:52.717Z
+// Last updated: 2026-12-02T23:22:45.403Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "睡滿8小時反傷身？研究揭「黃金睡眠時間」　睡過量死亡風險增40%",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204033322473230336417532.jpeg/zSpXB36aKZfO3I6-eHD8L4mLlENtkpcFGRjUdhkY1HY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60415313/%E7%9D%A1%E6%BB%BF8%E5%B0%8F%E6%99%82%E5%8F%8D%E5%82%B7%E8%BA%AB-%E7%A0%94%E7%A9%B6%E6%8F%AD-%E9%BB%83%E9%87%91%E7%9D%A1%E7%9C%A0%E6%99%82%E9%96%93-%E7%9D%A1%E9%81%8E%E9%87%8F%E6%AD%BB%E4%BA%A1%E9%A2%A8%E9%9A%AA%E5%A2%9E40",
+    "timestamp": "2026-12-02T23:22:45.403Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "啟德德朗邨單位廚房起火　多人報案　消防到場撲救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204953425133965312942083.jpeg/DqYkGLjdB8Qkuh8TJTWZe80l-DfEC74OhbwCRoW8AkY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417558/%E9%A6%AC%E6%9C%83%E5%BE%B5%E9%9B%86%E5%89%B5%E8%A6%8B%E5%9B%9E%E6%87%89%E7%A4%BE%E6%9C%83%E9%9C%80%E6%B1%82-%E6%88%90%E5%8A%9F%E7%94%B3%E8%AB%8B%E6%A9%9F%E6%A7%8B%E5%8F%AF%E7%8D%B2%E6%9C%80%E5%A4%9A400%E8%90%AC%E5%85%83%E8%B3%87%E5%8A%A9",
     "timestamp": "2026-12-02T16:25:10.040Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴基斯坦土製炸彈爆炸　3死17人受傷　死傷者多為學童",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204943342446579712813470.jpeg/U5qF6-W8YEYp1cnA4EmZuWzBm4DVDfdKB3xM5wd8TOc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417551/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%9C%9F%E8%A3%BD%E7%82%B8%E5%BD%88%E7%88%86%E7%82%B8-3%E6%AD%BB17%E4%BA%BA%E5%8F%97%E5%82%B7-%E6%AD%BB%E5%82%B7%E8%80%85%E5%A4%9A%E7%82%BA%E5%AD%B8%E7%AB%A5",
-    "timestamp": "2026-12-02T15:51:23.649Z",
     "strategy": ".content-card__main"
   }
 ];
