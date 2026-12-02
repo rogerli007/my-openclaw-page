@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T07:54:19.864Z
+// Last updated: 2026-12-02T08:05:59.101Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "職場最忌同上司爭對錯　5種表達話術+7對話開場句型優雅反駁主管",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196471748631990272591460.jpeg/brfW75e4chQ4wZZ8LNXAUfNOPuO-axWbUPD_RDXw_0Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60408664/%E8%81%B7%E5%A0%B4%E6%9C%80%E5%BF%8C%E5%90%8C%E4%B8%8A%E5%8F%B8%E7%88%AD%E5%B0%8D%E9%8C%AF-5%E7%A8%AE%E8%A1%A8%E9%81%94%E8%A9%B1%E8%A1%93-7%E5%B0%8D%E8%A9%B1%E9%96%8B%E5%A0%B4%E5%8F%A5%E5%9E%8B%E5%84%AA%E9%9B%85%E5%8F%8D%E9%A7%81%E4%B8%BB%E7%AE%A1",
+    "timestamp": "2026-12-02T08:05:59.101Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃一山番禺退休23年狂讚　2000呎大屋只需這租金　內地養老3優勢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204605495667593216254609.jpeg/yiDDWFg5rOglvvGw5hpuLyGG8TqfO_cVIXKO1yFyjtc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417115/tvb%E4%B8%BB%E6%92%AD%E7%8E%8B%E5%80%A9%E8%8D%B7%E5%AE%A3%E5%B8%83%E9%9B%A2%E5%B7%A2-%E5%8F%A4%E5%85%B8%E7%BE%8E%E4%BA%BA%E8%BD%89%E6%88%B0%E7%90%86%E7%A7%91%E6%94%BB%E7%A7%91%E5%A4%A7%E7%A2%A9%E5%A3%AB",
     "timestamp": "2026-12-01T23:33:58.961Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "仙人球當凳坐？植物園奇景震驚全網　園方：成年人需為己負責",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204419901763096576853764.jpeg/TVjw2NsEign4WnfJFh7TxBk1ymBf91EztTpvkrU6b5I",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60412161/%E4%BB%99%E4%BA%BA%E7%90%83%E7%95%B6%E6%A4%85%E5%9D%90-%E6%A4%8D%E7%89%A9%E5%9C%92%E5%A5%87%E6%99%AF%E9%9C%87%E9%A9%9A%E5%85%A8%E7%B6%B2-%E5%9C%92%E6%96%B9-%E6%88%90%E5%B9%B4%E4%BA%BA%E9%9C%80%E7%82%BA%E5%B7%B1%E8%B2%A0%E8%B2%AC",
-    "timestamp": "2026-12-01T23:21:57.811Z",
     "strategy": ".content-card__main"
   }
 ];
