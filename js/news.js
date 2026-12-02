@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T10:23:55.061Z
+// Last updated: 2026-12-02T10:52:53.352Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "12月紅磡新海濱變身派對基地！百大DJ電音配巨型水上聖誕老人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204868321288130560064182.jpeg/mBVmH7HfRg-yB5kar6D2M4OBqMqrwem7WUvQBFlL0AQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417503/12%E6%9C%88%E7%B4%85%E7%A3%A1%E6%96%B0%E6%B5%B7%E6%BF%B1%E8%AE%8A%E8%BA%AB%E6%B4%BE%E5%B0%8D%E5%9F%BA%E5%9C%B0-%E7%99%BE%E5%A4%A7dj%E9%9B%BB%E9%9F%B3%E9%85%8D%E5%B7%A8%E5%9E%8B%E6%B0%B4%E4%B8%8A%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA",
+    "timestamp": "2026-12-02T10:52:53.352Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔚來老闆娘港大碩士畢業曾任央視主播　創女裝品牌今年業績衝30億",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495427894775808682790.jpeg/P3cX5T08N5V2tsgcqMQFp97GOnoDok6ocJr_9XCa__U",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416976/%E6%9C%89%E7%89%87-%E6%9D%B1%E9%90%B5%E5%A4%A7%E5%AA%BD%E6%92%9E%E4%BA%BA%E6%8B%92%E9%81%93%E6%AD%89-%E4%B8%8D%E6%98%AF%E6%B8%AF%E4%BA%BA%E4%B8%8D%E8%83%BD%E4%BE%86-%E6%B8%AF%E5%A5%B3%E4%BD%9B%E7%B3%BB%E6%87%89%E5%B0%8Dko%E7%8D%B2%E8%AE%9A",
     "timestamp": "2026-12-02T03:06:51.738Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "食環署人員集體「蛇王」　卓永興批影響公務員形象：一定不會姑息",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204748483882389504394218.jpeg/hT0HIjz3qZF_HGGkylpmNJJY0DhaN9j80WZOIdFmTiE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417205/%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E9%9B%86%E9%AB%94-%E8%9B%87%E7%8E%8B-%E5%8D%93%E6%B0%B8%E8%88%88%E6%89%B9%E5%BD%B1%E9%9F%BF%E5%85%AC%E5%8B%99%E5%93%A1%E5%BD%A2%E8%B1%A1-%E4%B8%80%E5%AE%9A%E4%B8%8D%E6%9C%83%E5%A7%91%E6%81%AF",
-    "timestamp": "2026-12-02T02:55:00.660Z",
     "strategy": ".content-card__main"
   }
 ];
