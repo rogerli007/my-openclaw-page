@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T08:53:55.406Z
+// Last updated: 2026-12-02T09:05:11.425Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "汕頭店主誤以為客走試食剩菜　食客如廁折返撞正　尷尬對望片瘋傳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204794491412680704204186.png/Wdhd4J2wIl9RXqB09HBrLfQxTUDPpLFBxUzrBsVM6wY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417174/%E6%B1%95%E9%A0%AD%E5%BA%97%E4%B8%BB%E8%AA%A4%E4%BB%A5%E7%82%BA%E5%AE%A2%E8%B5%B0%E8%A9%A6%E9%A3%9F%E5%89%A9%E8%8F%9C-%E9%A3%9F%E5%AE%A2%E5%A6%82%E5%BB%81%E6%8A%98%E8%BF%94%E6%92%9E%E6%AD%A3-%E5%B0%B7%E5%B0%AC%E5%B0%8D%E6%9C%9B%E7%89%87%E7%98%8B%E5%82%B3",
+    "timestamp": "2026-12-02T09:05:11.425Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳眾議院閉門作證　議員稱他首認英偉達晶片被轉運到中國",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204632510839918592712549.jpeg/RDWIr-1KICakMImJpiMfQcRkShsubvTlCtNInArTSJw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416064/12%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A02026-40-%E8%87%AA%E5%8A%A9%E9%A4%90-%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B-%E9%81%8A%E6%A8%82%E8%A8%AD%E6%96%BD-%E5%85%8D%E8%B2%BB%E4%BB%BB%E7%8E%A9%E4%BB%BB%E9%A3%9F",
     "timestamp": "2026-12-02T00:44:05.827Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朝中社：金正恩與習近平同意擴大合作　加強兩國關係為朝戰略任務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204702461030305792701563.jpeg/MFwD-Ci4gpybPiog2w2dB9wXuS4IsN6r-VPWXvlT1l4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417140/%E6%9C%9D%E4%B8%AD%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%90%8C%E6%84%8F%E6%93%B4%E5%A4%A7%E5%90%88%E4%BD%9C-%E5%8A%A0%E5%BC%B7%E5%85%A9%E5%9C%8B%E9%97%9C%E4%BF%82%E7%82%BA%E6%9C%9D%E6%88%B0%E7%95%A5%E4%BB%BB%E5%8B%99",
-    "timestamp": "2026-12-01T23:59:46.394Z",
     "strategy": ".content-card__main"
   }
 ];
