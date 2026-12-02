@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T03:30:11.427Z
+// Last updated: 2026-12-02T04:05:53.994Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴菲特逝世｜4中國富豪食天價午餐　有人薦股賺1.3億後股神立鐵律",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204757284714975232960178.jpeg/I19RJxSS3jXFULxThmyBeEJTFq8y_2xLtFD8vLRQ_Lw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417228/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-4%E4%B8%AD%E5%9C%8B%E5%AF%8C%E8%B1%AA%E9%A3%9F%E5%A4%A9%E5%83%B9%E5%8D%88%E9%A4%90-%E6%9C%89%E4%BA%BA%E8%96%A6%E8%82%A1%E8%B3%BA1-3%E5%84%84%E5%BE%8C%E8%82%A1%E7%A5%9E%E7%AB%8B%E9%90%B5%E5%BE%8B",
+    "timestamp": "2026-12-02T04:05:53.994Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2026禮金/人情公價出爐！禮金暴升近1成半　婚禮四大使費置業一覽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649416514867200215869.jpeg/1q9j3fGbSzCr7o5DhZ5cFBZQWb2-oxC7DJb8TgyW_E4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417123/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E8%81%B2%E6%98%8E%E7%A8%B1%E4%B8%8D%E8%AA%8D%E7%82%BA%E9%BB%83%E6%A8%82%E6%98%AF%E9%96%93%E8%AB%9C-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%81%BD%E8%B5%B7%E4%BE%86%E9%9D%9E%E5%B8%B8%E8%AA%A0%E5%AF%A6",
     "timestamp": "2026-12-01T20:40:47.955Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳國會聲明稱不認為黃樂是間諜　特朗普：聽起來非常誠實",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649416514867200215869.jpeg/1q9j3fGbSzCr7o5DhZ5cFBZQWb2-oxC7DJb8TgyW_E4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417123/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E8%81%B2%E6%98%8E%E7%A8%B1%E4%B8%8D%E8%AA%8D%E7%82%BA%E9%BB%83%E6%A8%82%E6%98%AF%E9%96%93%E8%AB%9C-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%81%BD%E8%B5%B7%E4%BE%86%E9%9D%9E%E5%B8%B8%E8%AA%A0%E5%AF%A6",
-    "timestamp": "2026-12-01T20:24:04.429Z",
     "strategy": ".content-card__main"
   }
 ];
