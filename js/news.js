@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T10:02:40.685Z
+// Last updated: 2026-12-02T10:23:55.061Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔚來老闆娘港大碩士畢業曾任央視主播　創女裝品牌今年業績衝30億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204860377259577344418630.jpeg/3qghQzQOgobGAEo-V1A43ySSi_F9mTF-CEttfQhLbX0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60417324/%E7%8E%8B%E5%A5%95%E8%8A%9D%E6%B8%AF%E5%A4%A7%E7%A2%A9%E5%A3%AB%E7%95%A2%E6%A5%AD%E6%9B%BE%E4%BB%BB%E5%A4%AE%E8%A6%96%E4%B8%BB%E6%92%AD-%E5%89%B5fabrique%E4%BB%8A%E5%B9%B4%E6%A5%AD%E7%B8%BE%E8%A1%9D30%E5%84%84",
+    "timestamp": "2026-12-02T10:23:55.061Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "ATP香港網球公開賽2027｜黃澤林主場亮相　Kai Thompson首獲外卡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204748483882389504394218.jpeg/hT0HIjz3qZF_HGGkylpmNJJY0DhaN9j80WZOIdFmTiE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60417205/%E9%A3%9F%E7%92%B0%E7%BD%B2%E4%BA%BA%E5%93%A1%E9%9B%86%E9%AB%94-%E8%9B%87%E7%8E%8B-%E5%8D%93%E6%B0%B8%E8%88%88%E6%89%B9%E5%BD%B1%E9%9F%BF%E5%85%AC%E5%8B%99%E5%93%A1%E5%BD%A2%E8%B1%A1-%E4%B8%80%E5%AE%9A%E4%B8%8D%E6%9C%83%E5%A7%91%E6%81%AF",
     "timestamp": "2026-12-02T02:55:00.660Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬天保暖｜戴冷帽致額頭痕癢？女網友教解決法　還能防沾染化妝品",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204403671652110336032865.jpeg/-ZOhu1_MTLUbCOfh6pQzXZJEKjirLwJOLfy7Ei38uxI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415116/%E5%86%AC%E5%A4%A9%E4%BF%9D%E6%9A%96-%E6%88%B4%E5%86%B7%E5%B8%BD%E8%87%B4%E9%A1%8D%E9%A0%AD%E7%97%95%E7%99%A2-%E5%A5%B3%E7%B6%B2%E5%8F%8B%E6%95%99%E8%A7%A3%E6%B1%BA%E6%B3%95-%E9%82%84%E8%83%BD%E9%98%B2%E6%B2%BE%E6%9F%93%E5%8C%96%E5%A6%9D%E5%93%81",
-    "timestamp": "2026-12-02T02:33:23.749Z",
     "strategy": ".content-card__main"
   }
 ];
