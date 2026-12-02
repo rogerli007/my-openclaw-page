@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T12:30:30.314Z
+// Last updated: 2026-12-02T12:57:44.299Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Pedro Pascal罕談亡母自殺傷痛數度落淚　疫情後住足6年Airbnb",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204850028640735232042563.jpeg/7Pcu9URkCnZR96fyrsP0anqG_WM_hhy1UR3NelEdzXo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417445/pedro-pascal%E7%BD%95%E8%AB%87%E4%BA%A1%E6%AF%8D%E8%87%AA%E6%AE%BA%E5%82%B7%E7%97%9B%E6%95%B8%E5%BA%A6%E8%90%BD%E6%B7%9A-%E7%96%AB%E6%83%85%E5%BE%8C%E4%BD%8F%E8%B6%B36%E5%B9%B4airbnb",
+    "timestamp": "2026-12-02T12:57:44.299Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海關機場及市內檢$3200萬私煙拘17人　部份產自地下煙廠衛生成疑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204751331072413696897236.jpeg/F9tz7SVvfuoHd0taxhiJDZaYpjcZmwz2q9rJC6vayQs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417152/%E9%98%BF%E8%BF%AA%E9%81%94%E5%AE%A3%E7%A8%B1%E7%90%83%E8%AD%89-%E9%82%84%E6%AC%A0%E9%98%BF%E4%BB%99%E5%A5%B4%E5%BE%88%E5%A4%9A-%E6%95%B8%E6%93%9A%E6%8F%AD%E4%B8%8A%E5%AD%A3%E8%8B%B1%E8%B6%85%E8%AA%A4%E5%88%A4%E5%BE%97%E7%9B%8A%E6%9C%80%E5%A4%9A",
     "timestamp": "2026-12-02T04:53:42.430Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳赴美眾議院閉門受訊11小時　否認向黃樂洩露敏感資料",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204758941695741952239801.jpeg/-X99rbW6RRcwyPOKE1s-sKQkOhJwEWyH-TcgEvk3IBI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417236/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%B5%B4%E7%BE%8E%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%96%89%E9%96%80%E5%8F%97%E8%A8%8A11%E5%B0%8F%E6%99%82-%E5%90%A6%E8%AA%8D%E5%90%91%E9%BB%83%E6%A8%82%E6%B4%A9%E9%9C%B2%E6%95%8F%E6%84%9F%E8%B3%87%E6%96%99",
-    "timestamp": "2026-12-02T04:27:56.857Z",
     "strategy": ".content-card__main"
   }
 ];
