@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T03:06:51.738Z
+// Last updated: 2026-12-02T03:30:11.427Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2026禮金/人情公價出爐！禮金暴升近1成半　婚禮四大使費置業一覽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204752188329431040253849.jpeg/peGEJHprvyWk4r4ogU1rg1vjCk3KDdKAeboPPHm6Dzw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60417173/2026%E7%A6%AE%E9%87%91-%E4%BA%BA%E6%83%85%E5%85%AC%E5%83%B9%E5%87%BA%E7%88%90-%E7%A6%AE%E9%87%91%E6%9A%B4%E5%8D%87%E8%BF%911%E6%88%90%E5%8D%8A-%E5%A9%9A%E7%A6%AE%E5%9B%9B%E5%A4%A7%E4%BD%BF%E8%B2%BB%E7%BD%AE%E6%A5%AD%E4%B8%80%E8%A6%BD",
+    "timestamp": "2026-12-02T03:30:11.427Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片│東鐵大媽撞人拒道歉：不是港人不能來？ 港女佛系應對KO獲讚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649416514867200215869.jpeg/1q9j3fGbSzCr7o5DhZ5cFBZQWb2-oxC7DJb8TgyW_E4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417123/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E8%81%B2%E6%98%8E%E7%A8%B1%E4%B8%8D%E8%AA%8D%E7%82%BA%E9%BB%83%E6%A8%82%E6%98%AF%E9%96%93%E8%AB%9C-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%81%BD%E8%B5%B7%E4%BE%86%E9%9D%9E%E5%B8%B8%E8%AA%A0%E5%AF%A6",
     "timestamp": "2026-12-01T20:24:04.429Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "舒默連任美國參議院民主黨領袖　擊敗黨內挑戰者范霍倫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204627715253080064840215.jpeg/XtiRTe6srR_z1mgR9EDJCKa1zdGqZGKM6PpCVej6QlU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417120/%E8%88%92%E9%BB%98%E9%80%A3%E4%BB%BB%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96-%E6%93%8A%E6%95%97%E9%BB%A8%E5%85%A7%E6%8C%91%E6%88%B0%E8%80%85%E8%8C%83%E9%9C%8D%E5%80%AB",
-    "timestamp": "2026-12-01T19:48:51.993Z",
     "strategy": ".content-card__main"
   }
 ];
