@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T11:51:42.633Z
+// Last updated: 2026-12-02T12:30:30.314Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海關機場及市內檢$3200萬私煙拘17人　部份產自地下煙廠衛生成疑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204883725846843392657430.jpeg/ShcmZThFYD2LVqXIIFl5VP73HBQatTcLkTZC7rQ2Qu4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417519/%E6%B5%B7%E9%97%9C%E6%A9%9F%E5%A0%B4%E5%8F%8A%E5%B8%82%E5%85%A7%E6%AA%A2-3200%E8%90%AC%E7%A7%81%E7%85%99%E6%8B%9817%E4%BA%BA-%E9%83%A8%E4%BB%BD%E7%94%A2%E8%87%AA%E5%9C%B0%E4%B8%8B%E7%85%99%E5%BB%A0%E8%A1%9B%E7%94%9F%E6%88%90%E7%96%91",
+    "timestamp": "2026-12-02T12:30:30.314Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "揭地產「渣男股」兩大信號　郭氏抵讚、李氏窩心｜財經開箱",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204758941695741952239801.jpeg/-X99rbW6RRcwyPOKE1s-sKQkOhJwEWyH-TcgEvk3IBI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417236/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%B5%B4%E7%BE%8E%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%96%89%E9%96%80%E5%8F%97%E8%A8%8A11%E5%B0%8F%E6%99%82-%E5%90%A6%E8%AA%8D%E5%90%91%E9%BB%83%E6%A8%82%E6%B4%A9%E9%9C%B2%E6%95%8F%E6%84%9F%E8%B3%87%E6%96%99",
     "timestamp": "2026-12-02T04:27:56.857Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特逝世｜4中國富豪食天價午餐　有人薦股賺1.3億後股神立鐵律",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204757284714975232960178.jpeg/I19RJxSS3jXFULxThmyBeEJTFq8y_2xLtFD8vLRQ_Lw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417228/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-4%E4%B8%AD%E5%9C%8B%E5%AF%8C%E8%B1%AA%E9%A3%9F%E5%A4%A9%E5%83%B9%E5%8D%88%E9%A4%90-%E6%9C%89%E4%BA%BA%E8%96%A6%E8%82%A1%E8%B3%BA1-3%E5%84%84%E5%BE%8C%E8%82%A1%E7%A5%9E%E7%AB%8B%E9%90%B5%E5%BE%8B",
-    "timestamp": "2026-12-02T04:05:53.994Z",
     "strategy": ".content-card__main"
   }
 ];
