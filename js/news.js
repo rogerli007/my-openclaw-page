@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T15:51:23.649Z
+// Last updated: 2026-12-02T16:25:10.040Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬會徵集創見回應社會需求　成功申請機構可獲最多400萬元資助",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204953425133965312942083.jpeg/DqYkGLjdB8Qkuh8TJTWZe80l-DfEC74OhbwCRoW8AkY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417558/%E9%A6%AC%E6%9C%83%E5%BE%B5%E9%9B%86%E5%89%B5%E8%A6%8B%E5%9B%9E%E6%87%89%E7%A4%BE%E6%9C%83%E9%9C%80%E6%B1%82-%E6%88%90%E5%8A%9F%E7%94%B3%E8%AB%8B%E6%A9%9F%E6%A7%8B%E5%8F%AF%E7%8D%B2%E6%9C%80%E5%A4%9A400%E8%90%AC%E5%85%83%E8%B3%87%E5%8A%A9",
+    "timestamp": "2026-12-02T16:25:10.040Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴基斯坦土製炸彈爆炸　3死17人受傷　死傷者多為學童",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204828649866399744106897.jpeg/Ny8C8RZGvlszyR1bDWZOumh4dT2UpbdL4SdcQuEnXEI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417394/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83-%E8%AD%A6%E7%B4%85%E7%A3%A1%E4%B8%AD%E7%92%B0%E4%B8%80%E6%97%A5%E6%8B%98%E5%85%A9%E7%94%B7-%E6%B6%89%E6%9C%AA%E7%B6%93%E8%A8%B1%E5%8F%AF%E7%A6%81%E9%A3%9B%E5%8D%80%E9%A3%9B%E7%84%A1%E4%BA%BA%E6%A9%9F",
     "timestamp": "2026-12-02T08:30:10.002Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "職場最忌同上司爭對錯　5種表達話術+7對話開場句型優雅反駁主管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196471748631990272591460.jpeg/brfW75e4chQ4wZZ8LNXAUfNOPuO-axWbUPD_RDXw_0Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60408664/%E8%81%B7%E5%A0%B4%E6%9C%80%E5%BF%8C%E5%90%8C%E4%B8%8A%E5%8F%B8%E7%88%AD%E5%B0%8D%E9%8C%AF-5%E7%A8%AE%E8%A1%A8%E9%81%94%E8%A9%B1%E8%A1%93-7%E5%B0%8D%E8%A9%B1%E9%96%8B%E5%A0%B4%E5%8F%A5%E5%9E%8B%E5%84%AA%E9%9B%85%E5%8F%8D%E9%A7%81%E4%B8%BB%E7%AE%A1",
-    "timestamp": "2026-12-02T08:05:59.101Z",
     "strategy": ".content-card__main"
   }
 ];
