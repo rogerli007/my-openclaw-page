@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T21:23:08.089Z
+// Last updated: 2026-12-02T21:51:12.019Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼城2：0列斯聯　 利物浦2：1絕殺新特蘭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205028463459831808580697.jpeg/WsY8NekSDR7ENQ5CiNum2qd0-NcbBrBl_lDO8P5QzvA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417577/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E5%9F%8E2-0%E5%88%97%E6%96%AF%E8%81%AF-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E7%B5%95%E6%AE%BA%E6%96%B0%E7%89%B9%E8%98%AD",
+    "timestamp": "2026-12-02T21:51:12.019Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跑馬地馬場「快路」後腿卡欄　多人合力解困   需退出賽事｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250314/977198971761987584804597.jpeg/HdxylIsstCpuQXrb2KtrCfoSDnFJ5vvwG2QLMRtkCzE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417542/%E5%9D%AA%E6%B4%B2%E7%A2%BC%E9%A0%AD%E5%B0%8D%E9%96%8B%E5%85%AD%E6%97%AC%E6%BC%A2%E7%96%91%E6%B8%B8%E6%B3%B3%E9%81%87%E6%BA%BA-%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E6%83%9C%E7%95%B6%E5%A0%B4%E8%AD%89%E5%AF%A6%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-02T14:24:45.700Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金宣虎一年飾演兩種愛戀！《愛情怎麼翻譯》甜寵轉戰《魅惑》驚悚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204815481735745536975214.png/_lrQL-HE9hqHblPtkxiZdjnXsKDLIUYwqSgr0qkoK9I",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417262/%E9%87%91%E5%AE%A3%E8%99%8E%E4%B8%80%E5%B9%B4%E9%A3%BE%E6%BC%94%E5%85%A9%E7%A8%AE%E6%84%9B%E6%88%80-%E6%84%9B%E6%83%85%E6%80%8E%E9%BA%BC%E7%BF%BB%E8%AD%AF-%E7%94%9C%E5%AF%B5%E8%BD%89%E6%88%B0-%E9%AD%85%E6%83%91-%E9%A9%9A%E6%82%9A",
-    "timestamp": "2026-12-02T14:02:37.789Z",
     "strategy": ".content-card__main"
   }
 ];
