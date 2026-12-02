@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T22:22:45.380Z
+// Last updated: 2026-12-02T22:36:02.435Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜阿仙奴作客遭賓福特逼和1：1　 曼聯作客1：2不敵紐卡素",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205039703863070720672948.jpeg/0qvTE8lDKWYf6bhnxhrEw4odCt2Rm8Y4TDixRkw4sUY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417581/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E8%B3%93%E7%A6%8F%E7%89%B9%E9%80%BC%E5%92%8C1-1-%E6%9B%BC%E8%81%AF%E4%BD%9C%E5%AE%A21-2%E4%B8%8D%E6%95%B5%E7%B4%90%E5%8D%A1%E7%B4%A0",
+    "timestamp": "2026-12-02T22:36:02.435Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴菲特最後一次慶生拆幸運曲奇籤語：你的幸福如太陽般閃耀｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204844554889465856341650.jpeg/9_k-1LlqjWIkvhTjGl5vej7JYBRetyoQ1vgz3tb4M94?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417368/%E6%BA%AB%E7%A2%A7%E9%9C%9E%E6%A1%83%E7%B4%85bra-top%E7%8F%BE%E8%BA%AB%E6%B7%B1%E5%9C%B3%E6%99%82%E8%A3%9D%E5%91%A8-%E9%A0%90%E5%91%8A%E5%A4%A5%E9%BB%8E%E7%91%9E%E6%81%A9%E9%A6%96%E5%BA%A6%E5%8D%97%E6%B2%99%E5%90%88%E5%94%B1",
     "timestamp": "2026-12-02T15:22:35.730Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傳與黃仁勳婚外情　美媒：英偉達女副總裁休假　風波曝光後未現身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197572946676158464310924.jpeg/22dV_B_WO3foGIH2S7lLZSoYqbTcUqZPFfmc3hX5nN4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417537/%E5%82%B3%E8%88%87%E9%BB%83%E4%BB%81%E5%8B%B3%E5%A9%9A%E5%A4%96%E6%83%85-%E7%BE%8E%E5%AA%92-%E8%8B%B1%E5%81%89%E9%81%94%E5%A5%B3%E5%89%AF%E7%B8%BD%E8%A3%81%E4%BC%91%E5%81%87-%E9%A2%A8%E6%B3%A2%E6%9B%9D%E5%85%89%E5%BE%8C%E6%9C%AA%E7%8F%BE%E8%BA%AB",
-    "timestamp": "2026-12-02T14:42:19.537Z",
     "strategy": ".content-card__main"
   }
 ];
