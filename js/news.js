@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T04:05:53.994Z
+// Last updated: 2026-12-02T04:27:56.857Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳赴美眾議院閉門受訊11小時　否認向黃樂洩露敏感資料",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204758941695741952239801.jpeg/-X99rbW6RRcwyPOKE1s-sKQkOhJwEWyH-TcgEvk3IBI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417236/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%B5%B4%E7%BE%8E%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%96%89%E9%96%80%E5%8F%97%E8%A8%8A11%E5%B0%8F%E6%99%82-%E5%90%A6%E8%AA%8D%E5%90%91%E9%BB%83%E6%A8%82%E6%B4%A9%E9%9C%B2%E6%95%8F%E6%84%9F%E8%B3%87%E6%96%99",
+    "timestamp": "2026-12-02T04:27:56.857Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴菲特逝世｜4中國富豪食天價午餐　有人薦股賺1.3億後股神立鐵律",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649762624638976108236.jpeg/IFNb_gqVMNbYhGUvt1uGlKnyxKhNpbABrMIHIKzCByA",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417127/%E6%A9%9F%E5%A0%B4%E5%A4%9C%E7%A9%BA%E7%96%91%E7%8F%BE%E7%81%AB%E6%B5%81%E6%98%9F-%E5%8F%B8%E6%A9%9F%E8%BC%89%E5%AE%A2%E5%98%A9%E4%B8%80%E8%81%B2-%E9%A6%99%E6%B8%AF%E5%A4%A9%E6%96%87%E5%AD%B8%E6%9C%83%E5%90%8C%E6%8D%95%E6%8D%89%E7%95%AB%E9%9D%A2",
     "timestamp": "2026-12-01T21:00:10.708Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳國會聲明稱不認為黃樂是間諜　特朗普：聽起來非常誠實",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204649416514867200215869.jpeg/1q9j3fGbSzCr7o5DhZ5cFBZQWb2-oxC7DJb8TgyW_E4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417123/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E8%81%B2%E6%98%8E%E7%A8%B1%E4%B8%8D%E8%AA%8D%E7%82%BA%E9%BB%83%E6%A8%82%E6%98%AF%E9%96%93%E8%AB%9C-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%81%BD%E8%B5%B7%E4%BE%86%E9%9D%9E%E5%B8%B8%E8%AA%A0%E5%AF%A6",
-    "timestamp": "2026-12-01T20:40:47.955Z",
     "strategy": ".content-card__main"
   }
 ];
