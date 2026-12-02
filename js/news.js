@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T09:24:53.964Z
+// Last updated: 2026-12-02T09:42:41.691Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴菲特逝世｜「股神」寧願投資股票不炒樓　指房地產談判冗長難搞",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204770859995107328137504.png/zzvZHVk_30lHjUB-96PMZFH580KJ0wtcMGfPPTBnzz0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417372/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-%E8%82%A1%E7%A5%9E-%E5%AF%A7%E9%A1%98%E6%8A%95%E8%B3%87%E8%82%A1%E7%A5%A8%E4%B8%8D%E7%82%92%E6%A8%93-%E6%8C%87%E6%88%BF%E5%9C%B0%E7%94%A2%E8%AB%87%E5%88%A4%E5%86%97%E9%95%B7%E9%9B%A3%E6%90%9E",
+    "timestamp": "2026-12-02T09:42:41.691Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京JR月台案︱疑犯「怕被拖下軌」不推男性　曾打父母入精神病院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204488295640207360274368.jpeg/CkEEbxQJjgrIHcyxWqmR0fnuxLZ0X8GS0eZi5NHmYuQ?v=w1920r16_9",
     "url": "https://www.hk01.com/01%E8%AB%96%E5%A3%87/60416816/%E5%BE%90%E5%B0%8F%E9%BE%8D-%E9%BB%9E%E7%87%83%E4%BA%86%E8%88%AA%E5%A4%A9%E5%A4%A2-%E9%82%84%E8%A6%81%E7%B5%A6%E5%87%BA%E7%A7%91%E7%A0%94%E8%B7%AF",
     "timestamp": "2026-12-02T02:06:43.854Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特離世｜不喝開水最愛櫻桃可樂　香港門店極罕　網店售$12罐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204726092540153856591682.jpeg/MBNN9sAeaPwmxFNYlkCwGz95ItY3jY526Gmbw-hpm8M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417148/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96-%E4%B8%8D%E5%96%9D%E9%96%8B%E6%B0%B4%E6%9C%80%E6%84%9B%E6%AB%BB%E6%A1%83%E5%8F%AF%E6%A8%82-%E9%A6%99%E6%B8%AF%E9%96%80%E5%BA%97%E6%A5%B5%E7%BD%95-%E7%B6%B2%E5%BA%97%E5%94%AE-12%E7%BD%90",
-    "timestamp": "2026-12-02T01:42:54.486Z",
     "strategy": ".content-card__main"
   }
 ];
