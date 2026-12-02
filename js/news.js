@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T15:22:35.730Z
+// Last updated: 2026-12-02T15:36:43.501Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環署蛇王風波｜報料人稱向廉署投訴不果　廉署：會依法跟進調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260108/1085926601574584320506423.jpeg/62mFzC3HMUG8sLnYxcP-HXIzjhSGFIS4g4SFlYOEhZU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417545/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E5%A0%B1%E6%96%99%E4%BA%BA%E7%A8%B1%E5%90%91%E5%BB%89%E7%BD%B2%E6%8A%95%E8%A8%B4%E4%B8%8D%E6%9E%9C-%E5%BB%89%E7%BD%B2-%E6%9C%83%E4%BE%9D%E6%B3%95%E8%B7%9F%E9%80%B2%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-02T15:36:43.501Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "溫碧霞桃紅Bra Top現身深圳時裝周　預告夥黎瑞恩首度南沙合唱",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204816922760187904953401.jpeg/VdOMz0CjxBY1xG3FOARUzKvnlY6W6SlJb5KC_2-Sgv8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60416960/%E9%BB%83%E4%B8%80%E5%B1%B1%E7%95%AA%E7%A6%BA%E9%80%80%E4%BC%9123%E5%B9%B4%E7%8B%82%E8%AE%9A-2000%E5%91%8E%E5%A4%A7%E5%B1%8B%E5%8F%AA%E9%9C%80%E9%80%99%E7%A7%9F%E9%87%91-%E5%85%A7%E5%9C%B0%E9%A4%8A%E8%80%813%E5%84%AA%E5%8B%A2",
     "timestamp": "2026-12-02T07:54:19.864Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "土瓜灣驚現老翻7仔？網民質疑侵權　DFI︰知悉情況　已作必要跟進",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204768355060289536603795.jpeg/ZMl0fx1mZABcu-lJKzVFUUwymfoN6VxzFWAqaRVgKmk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417267/%E5%9C%9F%E7%93%9C%E7%81%A3%E9%A9%9A%E7%8F%BE%E8%80%81%E7%BF%BB7%E4%BB%94-%E7%B6%B2%E6%B0%91%E8%B3%AA%E7%96%91%E4%BE%B5%E6%AC%8A-dfi-%E7%9F%A5%E6%82%89%E6%83%85%E6%B3%81-%E5%B7%B2%E4%BD%9C%E5%BF%85%E8%A6%81%E8%B7%9F%E9%80%B2",
-    "timestamp": "2026-12-02T07:29:15.116Z",
     "strategy": ".content-card__main"
   }
 ];
