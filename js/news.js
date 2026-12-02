@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T09:42:41.691Z
+// Last updated: 2026-12-02T10:02:40.685Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "ATP香港網球公開賽2027｜黃澤林主場亮相　Kai Thompson首獲外卡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204854885967728640296580.jpeg/WOlvGf0w7TnM0L-d90adZdlCP7qJhRE1orMnxKKzJ8Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417463/atp%E9%A6%99%E6%B8%AF%E7%B6%B2%E7%90%83%E5%85%AC%E9%96%8B%E8%B3%BD2027-%E9%BB%83%E6%BE%A4%E6%9E%97%E4%B8%BB%E5%A0%B4%E4%BA%AE%E7%9B%B8-kai-thompson%E9%A6%96%E7%8D%B2%E5%A4%96%E5%8D%A1",
+    "timestamp": "2026-12-02T10:02:40.685Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴菲特逝世｜「股神」寧願投資股票不炒樓　指房地產談判冗長難搞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204403671652110336032865.jpeg/-ZOhu1_MTLUbCOfh6pQzXZJEKjirLwJOLfy7Ei38uxI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415116/%E5%86%AC%E5%A4%A9%E4%BF%9D%E6%9A%96-%E6%88%B4%E5%86%B7%E5%B8%BD%E8%87%B4%E9%A1%8D%E9%A0%AD%E7%97%95%E7%99%A2-%E5%A5%B3%E7%B6%B2%E5%8F%8B%E6%95%99%E8%A7%A3%E6%B1%BA%E6%B3%95-%E9%82%84%E8%83%BD%E9%98%B2%E6%B2%BE%E6%9F%93%E5%8C%96%E5%A6%9D%E5%93%81",
     "timestamp": "2026-12-02T02:33:23.749Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "徐小龍｜點燃了航天夢　還要給出科研路",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204488295640207360274368.jpeg/CkEEbxQJjgrIHcyxWqmR0fnuxLZ0X8GS0eZi5NHmYuQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E8%AB%96%E5%A3%87/60416816/%E5%BE%90%E5%B0%8F%E9%BE%8D-%E9%BB%9E%E7%87%83%E4%BA%86%E8%88%AA%E5%A4%A9%E5%A4%A2-%E9%82%84%E8%A6%81%E7%B5%A6%E5%87%BA%E7%A7%91%E7%A0%94%E8%B7%AF",
-    "timestamp": "2026-12-02T02:06:43.854Z",
     "strategy": ".content-card__main"
   }
 ];
