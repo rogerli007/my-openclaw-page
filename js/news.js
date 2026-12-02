@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T13:23:43.023Z
+// Last updated: 2026-12-02T14:02:37.789Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金宣虎一年飾演兩種愛戀！《愛情怎麼翻譯》甜寵轉戰《魅惑》驚悚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204815481735745536975214.png/_lrQL-HE9hqHblPtkxiZdjnXsKDLIUYwqSgr0qkoK9I",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417262/%E9%87%91%E5%AE%A3%E8%99%8E%E4%B8%80%E5%B9%B4%E9%A3%BE%E6%BC%94%E5%85%A9%E7%A8%AE%E6%84%9B%E6%88%80-%E6%84%9B%E6%83%85%E6%80%8E%E9%BA%BC%E7%BF%BB%E8%AD%AF-%E7%94%9C%E5%AF%B5%E8%BD%89%E6%88%B0-%E9%AD%85%E6%83%91-%E9%A9%9A%E6%82%9A",
+    "timestamp": "2026-12-02T14:02:37.789Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "肥牛批發價加價3.6%　有肉檔老闆嘆不敢轉嫁消費者　硬食加幅差額",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204753981214035968579264.jpeg/5KQ6924_pq7E6Cuq2Tb8T9xbE0kg7EVOzmllWc5pZVk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60417214/%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E6%8E%A8%E4%BA%BA%E8%90%BD%E8%BB%8C%E8%87%B4%E6%AD%BB-%E5%9C%A8%E6%97%A5%E8%8F%AF%E4%BA%BA%E6%81%90%E8%A2%AB%E6%B3%A2%E5%8F%8A-%E7%B6%B2%E5%8F%8B-%E4%B8%8D%E6%95%A2%E8%AA%AA%E4%B8%AD%E6%96%87%E4%BA%86",
     "timestamp": "2026-12-02T05:40:53.452Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特育兒之道｜生前身家逾1600億美元 曾言留太多錢會毀掉孩子",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204785491124162560360524.jpeg/uhkBGxUjk_U7Rl8CSKvyrNV8_eZ8l6gUcJCXenCQl3o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417237/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%B2%E5%85%92%E4%B9%8B%E9%81%93-%E7%94%9F%E5%89%8D%E8%BA%AB%E5%AE%B6%E9%80%BE1600%E5%84%84%E7%BE%8E%E5%85%83-%E6%9B%BE%E8%A8%80%E7%95%99%E5%A4%AA%E5%A4%9A%E9%8C%A2%E6%9C%83%E6%AF%80%E6%8E%89%E5%AD%A9%E5%AD%90",
-    "timestamp": "2026-12-02T05:24:16.462Z",
     "strategy": ".content-card__main"
   }
 ];
