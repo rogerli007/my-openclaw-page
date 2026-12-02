@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T04:53:42.430Z
+// Last updated: 2026-12-02T05:24:16.462Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴菲特育兒之道｜生前身家逾1600億美元 曾言留太多錢會毀掉孩子",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204785491124162560360524.jpeg/uhkBGxUjk_U7Rl8CSKvyrNV8_eZ8l6gUcJCXenCQl3o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417237/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%B2%E5%85%92%E4%B9%8B%E9%81%93-%E7%94%9F%E5%89%8D%E8%BA%AB%E5%AE%B6%E9%80%BE1600%E5%84%84%E7%BE%8E%E5%85%83-%E6%9B%BE%E8%A8%80%E7%95%99%E5%A4%AA%E5%A4%9A%E9%8C%A2%E6%9C%83%E6%AF%80%E6%8E%89%E5%AD%A9%E5%AD%90",
+    "timestamp": "2026-12-02T05:24:16.462Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿迪達宣稱球證「還欠阿仙奴很多」　數據揭上季英超誤判得益最多",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204668994078904320904621.jpeg/INoHiwyijLILrKWAi3sp4LeKm1G31Ugdv6RvgoWkb4I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417122/%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%B8%80%E5%91%A8%E5%B9%B4-%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8B%95%E8%BF%91%E4%B8%80%E5%91%A8-%E5%BB%A3%E7%A6%8F%E4%BC%91%E6%86%A9%E8%99%95%E5%A4%A7%E7%89%87%E8%8A%B1%E6%B5%B7%E6%9C%AA%E8%A6%8B%E6%B8%85%E5%A0%B4",
     "timestamp": "2026-12-01T21:36:39.315Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "路透：中國10月曾在近地軌道測試太空武器",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204656085818937344186459.jpeg/XP8iBbnjg9zKKyYpJrwYQzyZ1BzySLubMoT06TKE9Ok?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417130/%E8%B7%AF%E9%80%8F-%E4%B8%AD%E5%9C%8B10%E6%9C%88%E6%9B%BE%E5%9C%A8%E8%BF%91%E5%9C%B0%E8%BB%8C%E9%81%93%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8",
-    "timestamp": "2026-12-01T21:22:22.837Z",
     "strategy": ".content-card__main"
   }
 ];
