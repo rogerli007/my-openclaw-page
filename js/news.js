@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T15:36:43.501Z
+// Last updated: 2026-12-02T15:51:23.649Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴基斯坦土製炸彈爆炸　3死17人受傷　死傷者多為學童",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204943342446579712813470.jpeg/U5qF6-W8YEYp1cnA4EmZuWzBm4DVDfdKB3xM5wd8TOc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417551/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%9C%9F%E8%A3%BD%E7%82%B8%E5%BD%88%E7%88%86%E7%82%B8-3%E6%AD%BB17%E4%BA%BA%E5%8F%97%E5%82%B7-%E6%AD%BB%E5%82%B7%E8%80%85%E5%A4%9A%E7%82%BA%E5%AD%B8%E7%AB%A5",
+    "timestamp": "2026-12-02T15:51:23.649Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署蛇王風波｜報料人稱向廉署投訴不果　廉署：會依法跟進調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196471748631990272591460.jpeg/brfW75e4chQ4wZZ8LNXAUfNOPuO-axWbUPD_RDXw_0Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60408664/%E8%81%B7%E5%A0%B4%E6%9C%80%E5%BF%8C%E5%90%8C%E4%B8%8A%E5%8F%B8%E7%88%AD%E5%B0%8D%E9%8C%AF-5%E7%A8%AE%E8%A1%A8%E9%81%94%E8%A9%B1%E8%A1%93-7%E5%B0%8D%E8%A9%B1%E9%96%8B%E5%A0%B4%E5%8F%A5%E5%9E%8B%E5%84%AA%E9%9B%85%E5%8F%8D%E9%A7%81%E4%B8%BB%E7%AE%A1",
     "timestamp": "2026-12-02T08:05:59.101Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃一山番禺退休23年狂讚　2000呎大屋只需這租金　內地養老3優勢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204816922760187904953401.jpeg/VdOMz0CjxBY1xG3FOARUzKvnlY6W6SlJb5KC_2-Sgv8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60416960/%E9%BB%83%E4%B8%80%E5%B1%B1%E7%95%AA%E7%A6%BA%E9%80%80%E4%BC%9123%E5%B9%B4%E7%8B%82%E8%AE%9A-2000%E5%91%8E%E5%A4%A7%E5%B1%8B%E5%8F%AA%E9%9C%80%E9%80%99%E7%A7%9F%E9%87%91-%E5%85%A7%E5%9C%B0%E9%A4%8A%E8%80%813%E5%84%AA%E5%8B%A2",
-    "timestamp": "2026-12-02T07:54:19.864Z",
     "strategy": ".content-card__main"
   }
 ];
