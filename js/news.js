@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-01T23:59:46.394Z
+// Last updated: 2026-12-02T00:44:05.827Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "12月生日優惠2026｜40+自助餐/燒肉火鍋/遊樂設施 免費任玩任食",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204632510839918592712549.jpeg/RDWIr-1KICakMImJpiMfQcRkShsubvTlCtNInArTSJw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416064/12%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A02026-40-%E8%87%AA%E5%8A%A9%E9%A4%90-%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B-%E9%81%8A%E6%A8%82%E8%A8%AD%E6%96%BD-%E5%85%8D%E8%B2%BB%E4%BB%BB%E7%8E%A9%E4%BB%BB%E9%A3%9F",
+    "timestamp": "2026-12-02T00:44:05.827Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朝中社：金正恩與習近平同意擴大合作　加強兩國關係為朝戰略任務",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204610313970782208290185.jpeg/vpwtbtCXwQ1aCpuWvx3_ZVhkVdjHBonWI9H6zCPR-sw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417116/%E8%9D%99%E8%9D%A0%E4%BF%A0-michael-caine%E7%B1%B3%E9%AB%98%E5%A0%85%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B493%E6%AD%B2-%E5%AE%B6%E4%BA%BA%E9%99%AA%E4%BC%B4%E5%AE%89%E8%A9%B3%E9%9B%A2%E9%96%8B",
     "timestamp": "2026-12-01T17:51:22.288Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎2011年遭遇毀滅性打擊：講真話無人信 看清資本操控真相",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203403034613256192247019.jpeg/iCHa8yMYllTqSPjdCu74NE5d0UdTnD4Sxn3hbcZ94W0",
-    "url": "https://www.hk01.com/01TV/60415985/%E5%82%85%E7%A9%8E2011%E5%B9%B4%E9%81%AD%E9%81%87%E6%AF%80%E6%BB%85%E6%80%A7%E6%89%93%E6%93%8A-%E8%AC%9B%E7%9C%9F%E8%A9%B1%E7%84%A1%E4%BA%BA%E4%BF%A1-%E7%9C%8B%E6%B8%85%E8%B3%87%E6%9C%AC%E6%93%8D%E6%8E%A7%E7%9C%9F%E7%9B%B8",
-    "timestamp": "2026-12-01T17:37:25.984Z",
     "strategy": ".content-card__main"
   }
 ];
