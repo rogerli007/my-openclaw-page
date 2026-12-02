@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T20:51:10.551Z
+// Last updated: 2026-12-02T21:23:08.089Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跑馬地馬場「快路」後腿卡欄　多人合力解困   需退出賽事｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205019839886790656803624.jpeg/1hAMX6TqvW7ht2Og12ZwuPBFnlPcwDQrK_yvDSv8rw0",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417576/%E8%B7%91%E9%A6%AC%E5%9C%B0%E9%A6%AC%E5%A0%B4-%E5%BF%AB%E8%B7%AF-%E5%BE%8C%E8%85%BF%E5%8D%A1%E6%AC%84-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E8%A7%A3%E5%9B%B0-%E9%9C%80%E9%80%80%E5%87%BA%E8%B3%BD%E4%BA%8B-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-02T21:23:08.089Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓聯社：金正恩結束對華首次國事訪問　於天津乘搭專列返回朝鮮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204815481735745536975214.png/_lrQL-HE9hqHblPtkxiZdjnXsKDLIUYwqSgr0qkoK9I",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417262/%E9%87%91%E5%AE%A3%E8%99%8E%E4%B8%80%E5%B9%B4%E9%A3%BE%E6%BC%94%E5%85%A9%E7%A8%AE%E6%84%9B%E6%88%80-%E6%84%9B%E6%83%85%E6%80%8E%E9%BA%BC%E7%BF%BB%E8%AD%AF-%E7%94%9C%E5%AF%B5%E8%BD%89%E6%88%B0-%E9%AD%85%E6%83%91-%E9%A9%9A%E6%82%9A",
     "timestamp": "2026-12-02T14:02:37.789Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "肥牛批發價加價3.6%　有肉檔老闆嘆不敢轉嫁消費者　硬食加幅差額",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204866443292708864897635.jpeg/2Nz_ldlxp2Xu5G6WdYEbGmRVuvspPU6YJ2EsaSdhLGk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417255/%E8%82%A5%E7%89%9B%E6%89%B9%E7%99%BC%E5%83%B9%E5%8A%A0%E5%83%B93-6-%E6%9C%89%E8%82%89%E6%AA%94%E8%80%81%E9%97%86%E5%98%86%E4%B8%8D%E6%95%A2%E8%BD%89%E5%AB%81%E6%B6%88%E8%B2%BB%E8%80%85-%E7%A1%AC%E9%A3%9F%E5%8A%A0%E5%B9%85%E5%B7%AE%E9%A1%8D",
-    "timestamp": "2026-12-02T13:23:43.023Z",
     "strategy": ".content-card__main"
   }
 ];
