@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T12:57:44.299Z
+// Last updated: 2026-12-02T13:23:43.023Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "肥牛批發價加價3.6%　有肉檔老闆嘆不敢轉嫁消費者　硬食加幅差額",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204866443292708864897635.jpeg/2Nz_ldlxp2Xu5G6WdYEbGmRVuvspPU6YJ2EsaSdhLGk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417255/%E8%82%A5%E7%89%9B%E6%89%B9%E7%99%BC%E5%83%B9%E5%8A%A0%E5%83%B93-6-%E6%9C%89%E8%82%89%E6%AA%94%E8%80%81%E9%97%86%E5%98%86%E4%B8%8D%E6%95%A2%E8%BD%89%E5%AB%81%E6%B6%88%E8%B2%BB%E8%80%85-%E7%A1%AC%E9%A3%9F%E5%8A%A0%E5%B9%85%E5%B7%AE%E9%A1%8D",
+    "timestamp": "2026-12-02T13:23:43.023Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Pedro Pascal罕談亡母自殺傷痛數度落淚　疫情後住足6年Airbnb",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204785491124162560360524.jpeg/uhkBGxUjk_U7Rl8CSKvyrNV8_eZ8l6gUcJCXenCQl3o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417237/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%B2%E5%85%92%E4%B9%8B%E9%81%93-%E7%94%9F%E5%89%8D%E8%BA%AB%E5%AE%B6%E9%80%BE1600%E5%84%84%E7%BE%8E%E5%85%83-%E6%9B%BE%E8%A8%80%E7%95%99%E5%A4%AA%E5%A4%9A%E9%8C%A2%E6%9C%83%E6%AF%80%E6%8E%89%E5%AD%A9%E5%AD%90",
     "timestamp": "2026-12-02T05:24:16.462Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿迪達宣稱球證「還欠阿仙奴很多」　數據揭上季英超誤判得益最多",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204751331072413696897236.jpeg/F9tz7SVvfuoHd0taxhiJDZaYpjcZmwz2q9rJC6vayQs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417152/%E9%98%BF%E8%BF%AA%E9%81%94%E5%AE%A3%E7%A8%B1%E7%90%83%E8%AD%89-%E9%82%84%E6%AC%A0%E9%98%BF%E4%BB%99%E5%A5%B4%E5%BE%88%E5%A4%9A-%E6%95%B8%E6%93%9A%E6%8F%AD%E4%B8%8A%E5%AD%A3%E8%8B%B1%E8%B6%85%E8%AA%A4%E5%88%A4%E5%BE%97%E7%9B%8A%E6%9C%80%E5%A4%9A",
-    "timestamp": "2026-12-02T04:53:42.430Z",
     "strategy": ".content-card__main"
   }
 ];
