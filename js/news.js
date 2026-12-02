@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T14:02:37.789Z
+// Last updated: 2026-12-02T14:24:45.700Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "坪洲碼頭對開六旬漢疑游泳遇溺　消防救起惜當場證實不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250314/977198971761987584804597.jpeg/HdxylIsstCpuQXrb2KtrCfoSDnFJ5vvwG2QLMRtkCzE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417542/%E5%9D%AA%E6%B4%B2%E7%A2%BC%E9%A0%AD%E5%B0%8D%E9%96%8B%E5%85%AD%E6%97%AC%E6%BC%A2%E7%96%91%E6%B8%B8%E6%B3%B3%E9%81%87%E6%BA%BA-%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E6%83%9C%E7%95%B6%E5%A0%B4%E8%AD%89%E5%AF%A6%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-02T14:24:45.700Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金宣虎一年飾演兩種愛戀！《愛情怎麼翻譯》甜寵轉戰《魅惑》驚悚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231122/804026956432543744702316.jpeg/SLVcreUi5kN0-nIfJY7GV0gEWPeHEeptpE-WgKRPloA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417289/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%B1%AF%E9%96%80%E5%AF%B6%E7%94%B0%E9%82%A8%E7%94%B7%E5%AD%90%E7%96%91%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-02T06:02:25.014Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國留學生推人落軌致死　在日華人恐被波及？網友：不敢說中文了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204753981214035968579264.jpeg/5KQ6924_pq7E6Cuq2Tb8T9xbE0kg7EVOzmllWc5pZVk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60417214/%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E6%8E%A8%E4%BA%BA%E8%90%BD%E8%BB%8C%E8%87%B4%E6%AD%BB-%E5%9C%A8%E6%97%A5%E8%8F%AF%E4%BA%BA%E6%81%90%E8%A2%AB%E6%B3%A2%E5%8F%8A-%E7%B6%B2%E5%8F%8B-%E4%B8%8D%E6%95%A2%E8%AA%AA%E4%B8%AD%E6%96%87%E4%BA%86",
-    "timestamp": "2026-12-02T05:40:53.452Z",
     "strategy": ".content-card__main"
   }
 ];
