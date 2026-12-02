@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-02T17:48:02.051Z
+// Last updated: 2026-12-02T17:59:45.737Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國成功發射迪邇六號、迪邇十一號空間試驗器組合體",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204970700515840000360182.jpeg/6X0uX2cHP5mEiva8raOXAxQke0xMxX8S4GddIOBnXSA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417567/%E4%B8%AD%E5%9C%8B%E6%88%90%E5%8A%9F%E7%99%BC%E5%B0%84%E8%BF%AA%E9%82%87%E5%85%AD%E8%99%9F-%E8%BF%AA%E9%82%87%E5%8D%81%E4%B8%80%E8%99%9F%E7%A9%BA%E9%96%93%E8%A9%A6%E9%A9%97%E5%99%A8%E7%B5%84%E5%90%88%E9%AB%94",
+    "timestamp": "2026-12-02T17:59:45.737Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國成功發射迪邇六號、迪邇十一號空間試驗器組合體",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204854885967728640296580.jpeg/WOlvGf0w7TnM0L-d90adZdlCP7qJhRE1orMnxKKzJ8Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417463/atp%E9%A6%99%E6%B8%AF%E7%B6%B2%E7%90%83%E5%85%AC%E9%96%8B%E8%B3%BD2027-%E9%BB%83%E6%BE%A4%E6%9E%97%E4%B8%BB%E5%A0%B4%E4%BA%AE%E7%9B%B8-kai-thompson%E9%A6%96%E7%8D%B2%E5%A4%96%E5%8D%A1",
     "timestamp": "2026-12-02T10:02:40.685Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特逝世｜「股神」寧願投資股票不炒樓　指房地產談判冗長難搞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204770859995107328137504.png/zzvZHVk_30lHjUB-96PMZFH580KJ0wtcMGfPPTBnzz0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417372/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-%E8%82%A1%E7%A5%9E-%E5%AF%A7%E9%A1%98%E6%8A%95%E8%B3%87%E8%82%A1%E7%A5%A8%E4%B8%8D%E7%82%92%E6%A8%93-%E6%8C%87%E6%88%BF%E5%9C%B0%E7%94%A2%E8%AB%87%E5%88%A4%E5%86%97%E9%95%B7%E9%9B%A3%E6%90%9E",
-    "timestamp": "2026-12-02T09:42:41.691Z",
     "strategy": ".content-card__main"
   }
 ];
