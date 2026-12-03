@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T11:37:54.491Z
+// Last updated: 2026-12-03T11:50:59.435Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北海道纜車掛滿三文魚吹寒風　網民誤當限定手信　揭吃貨心寒真相",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205165837657313280942538.png/xXG9Nsd1qv2BVe1pjuHCO9pB9nwIoNoUbEYGLmxGBi4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417757/%E5%8C%97%E6%B5%B7%E9%81%93%E7%BA%9C%E8%BB%8A%E6%8E%9B%E6%BB%BF%E4%B8%89%E6%96%87%E9%AD%9A%E5%90%B9%E5%AF%92%E9%A2%A8-%E7%B6%B2%E6%B0%91%E8%AA%A4%E7%95%B6%E9%99%90%E5%AE%9A%E6%89%8B%E4%BF%A1-%E6%8F%AD%E5%90%83%E8%B2%A8%E5%BF%83%E5%AF%92%E7%9C%9F%E7%9B%B8",
+    "timestamp": "2026-12-03T11:50:59.435Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北海道纜車掛滿三文魚吹寒風　網民誤當限定手信　揭吃貨心寒真相",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204797455913193472596021.jpeg/mKm2WCVUFFvIGjvExN8hg38kZSvBc5-TKdy9kSncvZE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417235/%E8%A7%80%E5%A1%98%E5%A5%87%E6%99%AF-%E4%BF%9D%E6%99%82%E6%8D%B74%E9%96%80%E6%8A%8A%E6%89%8B%E6%8E%9B%E9%9B%9E%E7%BF%BC-%E7%B6%B2%E6%B0%91-%E5%AE%9A%E9%A2%A8%E7%BF%BC-%E6%8B%86%E8%A7%A3%E6%9C%89%E5%AF%A6%E9%9A%9B%E7%94%A8%E9%80%94",
     "timestamp": "2026-12-03T04:06:42.566Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Uber香港推按小時包車　6人車「XXL包車」1小時$400包15公里里程",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205120837397516288890136.jpeg/BPEbl5sLYxwccsvEYPgduaw3Le_jnDcCsC7LtLAuy7Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417661/uber%E9%A6%99%E6%B8%AF%E6%8E%A8%E6%8C%89%E5%B0%8F%E6%99%82%E5%8C%85%E8%BB%8A-6%E4%BA%BA%E8%BB%8A-xxl%E5%8C%85%E8%BB%8A-1%E5%B0%8F%E6%99%82-400%E5%8C%8515%E5%85%AC%E9%87%8C%E9%87%8C%E7%A8%8B",
-    "timestamp": "2026-12-03T03:51:46.643Z",
     "strategy": ".content-card__main"
   }
 ];
