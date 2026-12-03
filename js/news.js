@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T11:22:56.538Z
+// Last updated: 2026-12-03T11:37:54.491Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北海道纜車掛滿三文魚吹寒風　網民誤當限定手信　揭吃貨心寒真相",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205165837657313280942538.png/xXG9Nsd1qv2BVe1pjuHCO9pB9nwIoNoUbEYGLmxGBi4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417757/%E5%8C%97%E6%B5%B7%E9%81%93%E7%BA%9C%E8%BB%8A%E6%8E%9B%E6%BB%BF%E4%B8%89%E6%96%87%E9%AD%9A%E5%90%B9%E5%AF%92%E9%A2%A8-%E7%B6%B2%E6%B0%91%E8%AA%A4%E7%95%B6%E9%99%90%E5%AE%9A%E6%89%8B%E4%BF%A1-%E6%8F%AD%E5%90%83%E8%B2%A8%E5%BF%83%E5%AF%92%E7%9C%9F%E7%9B%B8",
+    "timestamp": "2026-12-03T11:37:54.491Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鰂魚涌七姊妹道爆水管｜水務署：爭取周五上午6時恢復沖廁水供應",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205120837397516288890136.jpeg/BPEbl5sLYxwccsvEYPgduaw3Le_jnDcCsC7LtLAuy7Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417661/uber%E9%A6%99%E6%B8%AF%E6%8E%A8%E6%8C%89%E5%B0%8F%E6%99%82%E5%8C%85%E8%BB%8A-6%E4%BA%BA%E8%BB%8A-xxl%E5%8C%85%E8%BB%8A-1%E5%B0%8F%E6%99%82-400%E5%8C%8515%E5%85%AC%E9%87%8C%E9%87%8C%E7%A8%8B",
     "timestamp": "2026-12-03T03:51:46.643Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "雅曼達施菲9年婚姻結束　曾讚夫如陰陽互補　現稱離婚是正確決定",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205110306209009664174269.png/RaZSSG43P2NmSsZ4nKKyzRSr5FCQM7BRjc_cNI3P3DQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417632/%E9%9B%85%E6%9B%BC%E9%81%94%E6%96%BD%E8%8F%B29%E5%B9%B4%E5%A9%9A%E5%A7%BB%E7%B5%90%E6%9D%9F-%E6%9B%BE%E8%AE%9A%E5%A4%AB%E5%A6%82%E9%99%B0%E9%99%BD%E4%BA%92%E8%A3%9C-%E7%8F%BE%E7%A8%B1%E9%9B%A2%E5%A9%9A%E6%98%AF%E6%AD%A3%E7%A2%BA%E6%B1%BA%E5%AE%9A",
-    "timestamp": "2026-12-03T03:26:15.722Z",
     "strategy": ".content-card__main"
   }
 ];
