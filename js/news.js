@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T17:22:50.181Z
+// Last updated: 2026-12-03T17:37:37.085Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "觀塘單位傳異味　消防爆門發現2貓1貓屍　愛協到場跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205328743371902976130854.jpeg/GVYFshiIR2bqS1cqvIWn7RonUJgFO4jJSkwhIXBMISE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417991/%E8%A7%80%E5%A1%98%E5%96%AE%E4%BD%8D%E5%82%B3%E7%95%B0%E5%91%B3-%E6%B6%88%E9%98%B2%E7%88%86%E9%96%80%E7%99%BC%E7%8F%BE2%E8%B2%931%E8%B2%93%E5%B1%8D-%E6%84%9B%E5%8D%94%E5%88%B0%E5%A0%B4%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-03T17:37:37.085Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎走過輕生邊緣的感悟：原來不被理解才是心理最健康的狀態",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205172111820197888065284.png/DDEt91cr_Rp7Rg8cuEv0ifEhMvPe4qJbwur_xcLq_8U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417672/%E6%88%91%E7%9A%84%E6%9C%89%E7%BD%AA%E4%B9%8B%E4%BA%BA-%E4%BB%BB%E6%99%82%E5%AE%8C-%E8%AE%8A%E8%89%B2%E9%BE%8D%E5%BC%8F-%E7%A9%BF%E8%A1%A3%E5%AF%86%E7%A2%BC%E6%9B%9D%E5%85%89-%E9%81%87%E5%8D%B1%E6%A9%9F%E5%BF%85%E7%A9%BF%E7%B4%85%E8%A1%A3",
     "timestamp": "2026-12-03T09:53:06.091Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京JR案｜疑犯據報拒走出拘留所改書面送檢　宿友爆原定今周返國",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204399644377878528906238.png/qPlTblhIPYJ94AQr__g5r9Kw7FnuIOkXS4WFJ0uFhSc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417822/%E6%9D%B1%E4%BA%ACjr%E6%A1%88-%E7%96%91%E7%8A%AF%E6%93%9A%E5%A0%B1%E6%8B%92%E8%B5%B0%E5%87%BA%E6%8B%98%E7%95%99%E6%89%80%E6%94%B9%E6%9B%B8%E9%9D%A2%E9%80%81%E6%AA%A2-%E5%AE%BF%E5%8F%8B%E7%88%86%E5%8E%9F%E5%AE%9A%E4%BB%8A%E5%91%A8%E8%BF%94%E5%9C%8B",
-    "timestamp": "2026-12-03T09:27:33.461Z",
     "strategy": ".content-card__main"
   }
 ];
