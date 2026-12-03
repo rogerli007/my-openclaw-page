@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T23:35:52.695Z
+// Last updated: 2026-12-03T23:47:17.618Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "【今日睇乜】梁家輝衛詩雅《空槍》Netflix上架　TVB《逐玉》結局",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205232102295998464219053.jpeg/sOOf__JnkU9PJWthOQncpgjdDum1ARldZ6lE-WepRPk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417928/%E4%BB%8A%E6%97%A5%E7%9D%87%E4%B9%9C-%E6%A2%81%E5%AE%B6%E8%BC%9D%E8%A1%9B%E8%A9%A9%E9%9B%85-%E7%A9%BA%E6%A7%8D-netflix%E4%B8%8A%E6%9E%B6-tvb-%E9%80%90%E7%8E%89-%E7%B5%90%E5%B1%80",
+    "timestamp": "2026-12-03T23:47:17.618Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "65歲婦手指變粗半年以為衰老　求醫驚揭晚期肺癌　附5大常見症狀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409419270885376452971.jpeg/vcPmJ6SpOE2qYEu5HTysuTJWBMvOoS__TIJ0jEyCdIw",
     "url": "https://www.hk01.com/01TV/60416005/%E5%82%85%E7%A9%8E%E9%A6%96%E8%AB%87%E8%B5%B0%E9%9F%B3%E9%99%B0%E5%BD%B1-%E8%A2%AB%E5%98%B2-%E5%90%83%E4%BA%86%E5%B1%8E-%E5%A4%9A%E5%B9%B4%E6%84%9F%E8%8E%AB%E5%A4%A7%E7%BE%9E%E8%BE%B1",
     "timestamp": "2026-12-03T18:24:35.979Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳曝與黃樂婚外情始末時間線　首公開認曾出軌英偉達公司高層",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197604064225923072273419.jpeg/gFThz6AkinHFfFb_XTREBgPfhHBPzd_TDbdodQ23aHU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417992/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%9D%E8%88%87%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E5%A7%8B%E6%9C%AB%E6%99%82%E9%96%93%E7%B7%9A-%E9%A6%96%E5%85%AC%E9%96%8B%E8%AA%8D%E6%9B%BE%E5%87%BA%E8%BB%8C%E8%8B%B1%E5%81%89%E9%81%94%E5%85%AC%E5%8F%B8%E9%AB%98%E5%B1%A4",
-    "timestamp": "2026-12-03T17:51:18.541Z",
     "strategy": ".content-card__main"
   }
 ];
