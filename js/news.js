@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T14:24:10.568Z
+// Last updated: 2026-12-03T14:41:48.759Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李蔓瑩低胸做GYM大騷身材　遭教練突襲拉低上衣網民狂Cue伍允龍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205151117625790464708926.jpeg/7D49T4ArRH_247Q09p12bugt1TTUkKi05J4ixeSeIsU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60417680/%E6%9D%8E%E8%94%93%E7%91%A9%E4%BD%8E%E8%83%B8%E5%81%9Agym%E5%A4%A7%E9%A8%B7%E8%BA%AB%E6%9D%90-%E9%81%AD%E6%95%99%E7%B7%B4%E7%AA%81%E8%A5%B2%E6%8B%89%E4%BD%8E%E4%B8%8A%E8%A1%A3%E7%B6%B2%E6%B0%91%E7%8B%82cue%E4%BC%8D%E5%85%81%E9%BE%8D",
+    "timestamp": "2026-12-03T14:41:48.759Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "再婚皇后｜李世榮揭接戲初衷　預告菈絲塔第二季才迎「真正黑化」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205147140171501568049527.jpeg/GWHSI9hp0sGUFmBctItyyWNMM6ueHR1CucXJ5LnFyeQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417712/%E5%9C%9F%E7%93%9C%E7%81%A3%E4%BE%BF%E5%88%A9%E5%BA%97%E6%BC%8F%E5%A4%9C%E6%8B%86%E6%92%9E-7%E4%BB%94-%E6%8B%9B%E7%89%8C-%E5%8D%B0%E5%BA%A6%E7%B1%8D%E8%80%81%E9%97%86%E7%A8%B1%E6%94%B9%E5%AE%B6%E9%84%89%E7%89%B9%E8%89%B2%E5%95%86%E6%A8%99",
     "timestamp": "2026-12-03T06:03:04.978Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "司機避警危駕揭藏5人身份證　5人均無錄口供　官問警有無查㗎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260724/1157121936623407104432971.jpeg/-JrdXx8NU7xHvBZuI6DY9Ng7USNJaURs-fE9qfnxPak?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417724/%E5%8F%B8%E6%A9%9F%E9%81%BF%E8%AD%A6%E5%8D%B1%E9%A7%95%E6%8F%AD%E8%97%8F5%E4%BA%BA%E8%BA%AB%E4%BB%BD%E8%AD%89-5%E4%BA%BA%E5%9D%87%E7%84%A1%E9%8C%84%E5%8F%A3%E4%BE%9B-%E5%AE%98%E5%95%8F%E8%AD%A6%E6%9C%89%E7%84%A1%E6%9F%A5%E3%97%8E",
-    "timestamp": "2026-12-03T05:41:57.608Z",
     "strategy": ".content-card__main"
   }
 ];
