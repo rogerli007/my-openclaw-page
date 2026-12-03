@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T14:41:48.759Z
+// Last updated: 2026-12-03T15:03:03.577Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鄭嘉穎愛子戲院被淋頭　被問會否多陪睇戲黑面寸爆：你都幾得意喎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205282418576068608716392.jpeg/R8LnEtMPH8Fb3n9JklXqxOpTk1EWytaCBN0aiT7dGok?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417974/%E9%84%AD%E5%98%89%E7%A9%8E%E6%84%9B%E5%AD%90%E6%88%B2%E9%99%A2%E8%A2%AB%E6%B7%8B%E9%A0%AD-%E8%A2%AB%E5%95%8F%E6%9C%83%E5%90%A6%E5%A4%9A%E9%99%AA%E7%9D%87%E6%88%B2%E9%BB%91%E9%9D%A2%E5%AF%B8%E7%88%86-%E4%BD%A0%E9%83%BD%E5%B9%BE%E5%BE%97%E6%84%8F%E5%96%8E",
+    "timestamp": "2026-12-03T15:03:03.577Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李蔓瑩低胸做GYM大騷身材　遭教練突襲拉低上衣網民狂Cue伍允龍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205149295003570176495801.png/OQZ78_hAX1qDLokqrNFdwe-3SWeVsMaSnTe0HZ03tB0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60417676/%E6%B0%B4%E4%B8%AD%E9%A9%9A%E7%8F%BE-%E4%BA%BA%E9%AB%94%E6%AE%98%E8%82%A2-%E8%AD%A6%E6%96%B9%E5%B0%81%E9%8E%96%E7%8F%BE%E5%A0%B4%E6%92%883%E5%B0%8F%E6%99%82-%E4%B8%8A%E5%B2%B8%E5%A7%8B%E7%9F%A5%E4%B8%80%E5%A0%B4%E7%83%8F%E9%BE%8D",
     "timestamp": "2026-12-03T06:34:07.305Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "土瓜灣便利店漏夜拆撞「7仔」招牌　印度籍老闆稱改家鄉特色商標",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205147140171501568049527.jpeg/GWHSI9hp0sGUFmBctItyyWNMM6ueHR1CucXJ5LnFyeQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417712/%E5%9C%9F%E7%93%9C%E7%81%A3%E4%BE%BF%E5%88%A9%E5%BA%97%E6%BC%8F%E5%A4%9C%E6%8B%86%E6%92%9E-7%E4%BB%94-%E6%8B%9B%E7%89%8C-%E5%8D%B0%E5%BA%A6%E7%B1%8D%E8%80%81%E9%97%86%E7%A8%B1%E6%94%B9%E5%AE%B6%E9%84%89%E7%89%B9%E8%89%B2%E5%95%86%E6%A8%99",
-    "timestamp": "2026-12-03T06:03:04.978Z",
     "strategy": ".content-card__main"
   }
 ];
