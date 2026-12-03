@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T11:01:21.261Z
+// Last updated: 2026-12-03T11:22:56.538Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鰂魚涌七姊妹道爆水管｜水務署：爭取周五上午6時恢復沖廁水供應",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205237651515379712621583.jpeg/4xRttnTiaNiiGELRtDqlbv8pOmy9vaU6c_LuonPy7qI",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417938/%E9%B0%82%E9%AD%9A%E6%B6%8C%E4%B8%83%E5%A7%8A%E5%A6%B9%E9%81%93%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E5%8B%99%E7%BD%B2-%E7%88%AD%E5%8F%96%E5%91%A8%E4%BA%94%E4%B8%8A%E5%8D%886%E6%99%82%E6%81%A2%E5%BE%A9%E6%B2%96%E5%BB%81%E6%B0%B4%E4%BE%9B%E6%87%89",
+    "timestamp": "2026-12-03T11:22:56.538Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "粉嶺上水刺鼻味｜消防：接7宗報案　未發現有毒氣體　共23人送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205110306209009664174269.png/RaZSSG43P2NmSsZ4nKKyzRSr5FCQM7BRjc_cNI3P3DQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417632/%E9%9B%85%E6%9B%BC%E9%81%94%E6%96%BD%E8%8F%B29%E5%B9%B4%E5%A9%9A%E5%A7%BB%E7%B5%90%E6%9D%9F-%E6%9B%BE%E8%AE%9A%E5%A4%AB%E5%A6%82%E9%99%B0%E9%99%BD%E4%BA%92%E8%A3%9C-%E7%8F%BE%E7%A8%B1%E9%9B%A2%E5%A9%9A%E6%98%AF%E6%AD%A3%E7%A2%BA%E6%B1%BA%E5%AE%9A",
     "timestamp": "2026-12-03T03:26:15.722Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "食環署蛇王｜袁旭健：11月中涉事人報告被訪始得悉　事前未接舉報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204493412351348736305948.jpeg/egP0EPKbXxnUAIJMdi4qBmQKb9b55-66H2kvBzppLwc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417592/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E8%A2%81%E6%97%AD%E5%81%A5-11%E6%9C%88%E4%B8%AD%E6%B6%89%E4%BA%8B%E4%BA%BA%E5%A0%B1%E5%91%8A%E8%A2%AB%E8%A8%AA%E5%A7%8B%E5%BE%97%E6%82%89-%E4%BA%8B%E5%89%8D%E6%9C%AA%E6%8E%A5%E8%88%89%E5%A0%B1",
-    "timestamp": "2026-12-03T02:57:48.471Z",
     "strategy": ".content-card__main"
   }
 ];
