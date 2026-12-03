@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T19:04:26.020Z
+// Last updated: 2026-12-03T19:21:01.940Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎單身9年領悟無條件的愛：從愛貓身上學會不求回報的幸福",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409392817410048683045.jpeg/oHjdjsyqxHkyMjtGI7PuJ-YjJhyYk0qF7XRzx-10c8c",
+    "url": "https://www.hk01.com/01TV/60416007/%E5%82%85%E7%A9%8E%E5%96%AE%E8%BA%AB9%E5%B9%B4%E9%A0%98%E6%82%9F%E7%84%A1%E6%A2%9D%E4%BB%B6%E7%9A%84%E6%84%9B-%E5%BE%9E%E6%84%9B%E8%B2%93%E8%BA%AB%E4%B8%8A%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%B1%82%E5%9B%9E%E5%A0%B1%E7%9A%84%E5%B9%B8%E7%A6%8F",
+    "timestamp": "2026-12-03T19:21:01.940Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎單身9年領悟無條件的愛：從愛貓身上學會不求回報的幸福",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205237651515379712621583.jpeg/4xRttnTiaNiiGELRtDqlbv8pOmy9vaU6c_LuonPy7qI",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417938/%E9%B0%82%E9%AD%9A%E6%B6%8C%E4%B8%83%E5%A7%8A%E5%A6%B9%E9%81%93%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E5%8B%99%E7%BD%B2-%E7%88%AD%E5%8F%96%E5%91%A8%E4%BA%94%E4%B8%8A%E5%8D%886%E6%99%82%E6%81%A2%E5%BE%A9%E6%B2%96%E5%BB%81%E6%B0%B4%E4%BE%9B%E6%87%89",
     "timestamp": "2026-12-03T11:22:56.538Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "粉嶺上水刺鼻味｜消防：接7宗報案　未發現有毒氣體　共23人送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205149023871307776590178.jpeg/E0XiM5frlgDhWM59Ll0acuu8Q3GTAIkpic9qJqPPaiY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417930/%E7%B2%89%E5%B6%BA%E4%B8%8A%E6%B0%B4%E5%88%BA%E9%BC%BB%E5%91%B3-%E6%B6%88%E9%98%B2-%E6%8E%A57%E5%AE%97%E5%A0%B1%E6%A1%88-%E6%9C%AA%E7%99%BC%E7%8F%BE%E6%9C%89%E6%AF%92%E6%B0%A3%E9%AB%94-%E5%85%B123%E4%BA%BA%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-03T11:01:21.261Z",
     "strategy": ".content-card__main"
   }
 ];
