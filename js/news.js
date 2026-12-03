@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T15:53:05.926Z
+// Last updated: 2026-12-03T16:25:06.714Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曼聯英超3連敗降班機率急升至近4成　紅魔鬼護級還有什麼本錢？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205305630911369216796045.jpeg/vdat-1Ftzeb2Tvp_-SauamTtzm2BsYWGo835RqPN-UY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417985/%E6%9B%BC%E8%81%AF%E8%8B%B1%E8%B6%853%E9%80%A3%E6%95%97%E9%99%8D%E7%8F%AD%E6%A9%9F%E7%8E%87%E6%80%A5%E5%8D%87%E8%87%B3%E8%BF%914%E6%88%90-%E7%B4%85%E9%AD%94%E9%AC%BC%E8%AD%B7%E7%B4%9A%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%AC%E9%8C%A2",
+    "timestamp": "2026-12-03T16:25:06.714Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警尖沙咀K11對開設路障　截停可疑私家車檢毒品　司機助查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205142585539039232214593.jpeg/i3wqc7hHqafsW6tJNeEutTQXgUFjNFj0lvlHqZb5R6k?v=w1920",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60417696/%E6%9C%89%E7%89%87-%E6%B8%AF%E7%94%B7%E5%BB%A3%E5%B7%9E%E9%85%92%E5%BA%97%E5%A4%A7%E9%AC%A7%E5%89%8D%E5%8F%B0-%E8%8B%B1%E6%96%87%E6%80%92%E5%90%BC%E5%A5%B3%E8%81%B7%E5%93%A1%E5%85%BC%E6%89%93%E7%BF%BB%E6%B0%B4%E6%9D%AF-shut-up",
     "timestamp": "2026-12-03T08:29:17.927Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特逝世｜紐交所投影肖像悼念　最愛扒房騰空包廂放可樂致意",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205185812354830336310894.jpeg/COeQclkFgOmzSt262CI1g6GV6LcATlFc2SZIztkmSM4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417805/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-%E7%B4%90%E4%BA%A4%E6%89%80%E6%8A%95%E5%BD%B1%E8%82%96%E5%83%8F%E6%82%BC%E5%BF%B5-%E6%9C%80%E6%84%9B%E6%89%92%E6%88%BF%E9%A8%B0%E7%A9%BA%E5%8C%85%E5%BB%82%E6%94%BE%E5%8F%AF%E6%A8%82%E8%87%B4%E6%84%8F",
-    "timestamp": "2026-12-03T08:05:51.699Z",
     "strategy": ".content-card__main"
   }
 ];
