@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T01:44:24.068Z
+// Last updated: 2026-12-03T02:09:07.909Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "3大生肖女脾氣愈兇愈旺夫！屬蛇獨立有主見　能助另一半事業發展",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261022/1189971915737927680379405.jpeg/wEjIoDL8oMhV-p4_M5Bd_VNb-DID7sAd-i-BxfovgcU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60402491/3%E5%A4%A7%E7%94%9F%E8%82%96%E5%A5%B3%E8%84%BE%E6%B0%A3%E6%84%88%E5%85%87%E6%84%88%E6%97%BA%E5%A4%AB-%E5%B1%AC%E8%9B%87%E7%8D%A8%E7%AB%8B%E6%9C%89%E4%B8%BB%E8%A6%8B-%E8%83%BD%E5%8A%A9%E5%8F%A6%E4%B8%80%E5%8D%8A%E4%BA%8B%E6%A5%AD%E7%99%BC%E5%B1%95",
+    "timestamp": "2026-12-03T02:09:07.909Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京JR月台案｜女死者照片曝光　市民站外悼念　有中國留學生獻花",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204970700515840000360182.jpeg/6X0uX2cHP5mEiva8raOXAxQke0xMxX8S4GddIOBnXSA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417567/%E4%B8%AD%E5%9C%8B%E6%88%90%E5%8A%9F%E7%99%BC%E5%B0%84%E8%BF%AA%E9%82%87%E5%85%AD%E8%99%9F-%E8%BF%AA%E9%82%87%E5%8D%81%E4%B8%80%E8%99%9F%E7%A9%BA%E9%96%93%E8%A9%A6%E9%A9%97%E5%99%A8%E7%B5%84%E5%90%88%E9%AB%94",
     "timestamp": "2026-12-02T17:48:02.051Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京JR月台案｜市民站外悼念枉死女大學生　有中國留學生到場獻花",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204968907052421120897036.jpeg/1OL34j0clsXkXWekMtRj3aTrGs7ELXTzHW6GNB1uhjQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417564/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E5%B8%82%E6%B0%91%E7%AB%99%E5%A4%96%E6%82%BC%E5%BF%B5%E6%9E%89%E6%AD%BB%E5%A5%B3%E5%A4%A7%E5%AD%B8%E7%94%9F-%E6%9C%89%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E5%88%B0%E5%A0%B4%E7%8D%BB%E8%8A%B1",
-    "timestamp": "2026-12-02T17:35:15.270Z",
     "strategy": ".content-card__main"
   }
 ];
