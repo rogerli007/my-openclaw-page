@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T06:34:07.305Z
+// Last updated: 2026-12-03T07:05:45.818Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "F✦FOREVER 恆星之城演唱會2027澳門｜門票攻略＋購票連結＋座位表",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204810792386433024743860.jpeg/UOeFhHvJGACXF8r-cASvDpOvu_0VkuoGBVnaGwVZ2hs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417332/f-forever-%E6%81%86%E6%98%9F%E4%B9%8B%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%832027%E6%BE%B3%E9%96%80-%E9%96%80%E7%A5%A8%E6%94%BB%E7%95%A5-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
+    "timestamp": "2026-12-03T07:05:45.818Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "水中驚現「人體殘肢」　警方封鎖現場撈3小時　上岸始知一場烏龍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205039703863070720672948.jpeg/0qvTE8lDKWYf6bhnxhrEw4odCt2Rm8Y4TDixRkw4sUY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417581/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E8%B3%93%E7%A6%8F%E7%89%B9%E9%80%BC%E5%92%8C1-1-%E6%9B%BC%E8%81%AF%E4%BD%9C%E5%AE%A21-2%E4%B8%8D%E6%95%B5%E7%B4%90%E5%8D%A1%E7%B4%A0",
     "timestamp": "2026-12-02T22:36:02.435Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特最後一次慶生拆幸運曲奇籤語：你的幸福如太陽般閃耀｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205039866623037440237584.jpeg/gGqadJwRdxE7CwxpFan9KLIG2W9_p2GMBJReTwSUXk8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417579/%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%BE%8C%E4%B8%80%E6%AC%A1%E6%85%B6%E7%94%9F%E6%8B%86%E5%B9%B8%E9%81%8B%E6%9B%B2%E5%A5%87%E7%B1%A4%E8%AA%9E-%E4%BD%A0%E7%9A%84%E5%B9%B8%E7%A6%8F%E5%A6%82%E5%A4%AA%E9%99%BD%E8%88%AC%E9%96%83%E8%80%80-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-02T22:22:45.380Z",
     "strategy": ".content-card__main"
   }
 ];
