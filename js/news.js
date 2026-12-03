@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T17:51:18.541Z
+// Last updated: 2026-12-03T18:24:35.979Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎首談走音陰影：被嘲「吃了屎」多年感莫大羞辱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409419270885376452971.jpeg/vcPmJ6SpOE2qYEu5HTysuTJWBMvOoS__TIJ0jEyCdIw",
+    "url": "https://www.hk01.com/01TV/60416005/%E5%82%85%E7%A9%8E%E9%A6%96%E8%AB%87%E8%B5%B0%E9%9F%B3%E9%99%B0%E5%BD%B1-%E8%A2%AB%E5%98%B2-%E5%90%83%E4%BA%86%E5%B1%8E-%E5%A4%9A%E5%B9%B4%E6%84%9F%E8%8E%AB%E5%A4%A7%E7%BE%9E%E8%BE%B1",
+    "timestamp": "2026-12-03T18:24:35.979Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳曝與黃樂婚外情始末時間線　首公開認曾出軌英偉達公司高層",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205161855824171008870942.jpeg/-unM0G_MHWgnPld0HIHef6U08_gUaRwYObvJoTm7yaE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417747/spotify2026%E5%BB%A3%E6%9D%B1%E6%AD%8C%E5%8D%81%E5%BC%B7-mc-%E7%94%B7%E4%BA%BA%E6%80%8E%E5%8F%AF%E4%BB%A5-%E6%8E%92%E7%AC%AC%E5%9B%9B-%E9%8F%A1%E4%BB%94%E5%BE%97%E4%B8%80%E5%80%8B%E5%85%A5",
     "timestamp": "2026-12-03T10:40:42.771Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜50歲中國商人在菲律賓辦公室遭行刑式槍殺　保安攔截同遇害",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205205582961709056721394.jpeg/uraSs300FaGwfp6GG3s23z7Mcu42xi3_am-6wGpvusA",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417855/%E6%9C%89%E7%89%87-50%E6%AD%B2%E4%B8%AD%E5%9C%8B%E5%95%86%E4%BA%BA%E5%9C%A8%E8%8F%B2%E5%BE%8B%E8%B3%93%E8%BE%A6%E5%85%AC%E5%AE%A4%E9%81%AD%E8%A1%8C%E5%88%91%E5%BC%8F%E6%A7%8D%E6%AE%BA-%E4%BF%9D%E5%AE%89%E6%94%94%E6%88%AA%E5%90%8C%E9%81%87%E5%AE%B3",
-    "timestamp": "2026-12-03T10:23:38.211Z",
     "strategy": ".content-card__main"
   }
 ];
