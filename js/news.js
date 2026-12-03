@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T08:29:17.927Z
+// Last updated: 2026-12-03T08:54:45.485Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港交所研增「朝6晚1」早夜市！港股或加時10小時　諮詢至1月底",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20221103/664788788366544896730985.png/XH0Cag84b7Dymn7MDRAH9pd2roUDaqPJSNWOBUjVjgU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417853/%E6%B8%AF%E4%BA%A4%E6%89%80%E7%A0%94%E5%A2%9E-%E6%9C%9D6%E6%99%9A1-%E6%97%A9%E5%A4%9C%E5%B8%82-%E6%B8%AF%E8%82%A1%E6%88%96%E5%8A%A0%E6%99%8210%E5%B0%8F%E6%99%82-%E8%AB%AE%E8%A9%A2%E8%87%B31%E6%9C%88%E5%BA%95",
+    "timestamp": "2026-12-03T08:54:45.485Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片│港男廣州酒店大鬧前台　英文怒吼女職員兼打翻水杯：Shut up",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204033322473230336417532.jpeg/zSpXB36aKZfO3I6-eHD8L4mLlENtkpcFGRjUdhkY1HY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60415313/%E7%9D%A1%E6%BB%BF8%E5%B0%8F%E6%99%82%E5%8F%8D%E5%82%B7%E8%BA%AB-%E7%A0%94%E7%A9%B6%E6%8F%AD-%E9%BB%83%E9%87%91%E7%9D%A1%E7%9C%A0%E6%99%82%E9%96%93-%E7%9D%A1%E9%81%8E%E9%87%8F%E6%AD%BB%E4%BA%A1%E9%A2%A8%E9%9A%AA%E5%A2%9E40",
     "timestamp": "2026-12-02T23:22:45.403Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "啟德德朗邨單位廚房起火　多人報案　消防到場撲救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205052763373834240304928.jpeg/LfRFZ5IeC1SrX1G7rcCmH7cyZDVKGiChVn3H2Gx9x9g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417584/%E5%95%9F%E5%BE%B7%E5%BE%B7%E6%9C%97%E9%82%A8%E5%96%AE%E4%BD%8D%E5%BB%9A%E6%88%BF%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E6%92%B2%E6%95%91",
-    "timestamp": "2026-12-02T22:59:52.717Z",
     "strategy": ".content-card__main"
   }
 ];
