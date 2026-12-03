@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T17:01:07.698Z
+// Last updated: 2026-12-03T17:22:50.181Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎走過輕生邊緣的感悟：原來不被理解才是心理最健康的狀態",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409402309120000641239.jpeg/duTlju6O9MmZSrPJAT6Dg8gWei7Zc5eI9wZO5PcGTuQ",
+    "url": "https://www.hk01.com/01TV/60416004/%E5%82%85%E7%A9%8E%E8%B5%B0%E9%81%8E%E8%BC%95%E7%94%9F%E9%82%8A%E7%B7%A3%E7%9A%84%E6%84%9F%E6%82%9F-%E5%8E%9F%E4%BE%86%E4%B8%8D%E8%A2%AB%E7%90%86%E8%A7%A3%E6%89%8D%E6%98%AF%E5%BF%83%E7%90%86%E6%9C%80%E5%81%A5%E5%BA%B7%E7%9A%84%E7%8B%80%E6%85%8B",
+    "timestamp": "2026-12-03T17:22:50.181Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "棉被使用期限只有5年？ 5大材質壽命大不同 附清洗及收納貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204399644377878528906238.png/qPlTblhIPYJ94AQr__g5r9Kw7FnuIOkXS4WFJ0uFhSc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417822/%E6%9D%B1%E4%BA%ACjr%E6%A1%88-%E7%96%91%E7%8A%AF%E6%93%9A%E5%A0%B1%E6%8B%92%E8%B5%B0%E5%87%BA%E6%8B%98%E7%95%99%E6%89%80%E6%94%B9%E6%9B%B8%E9%9D%A2%E9%80%81%E6%AA%A2-%E5%AE%BF%E5%8F%8B%E7%88%86%E5%8E%9F%E5%AE%9A%E4%BB%8A%E5%91%A8%E8%BF%94%E5%9C%8B",
     "timestamp": "2026-12-03T09:27:33.461Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "社工守則修訂沒了護人權字眼正諮詢　社工局主席：改表達沒改意念",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240907/909077864773586944903627.jpeg/IapT_pKYXFU7Up-oHXRsAcYftIf9ytRd3eeoU93nqFM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417847/%E7%A4%BE%E5%B7%A5%E5%AE%88%E5%89%87%E4%BF%AE%E8%A8%82%E6%B2%92%E4%BA%86%E8%AD%B7%E4%BA%BA%E6%AC%8A%E5%AD%97%E7%9C%BC%E6%AD%A3%E8%AB%AE%E8%A9%A2-%E7%A4%BE%E5%B7%A5%E5%B1%80%E4%B8%BB%E5%B8%AD-%E6%94%B9%E8%A1%A8%E9%81%94%E6%B2%92%E6%94%B9%E6%84%8F%E5%BF%B5",
-    "timestamp": "2026-12-03T09:06:09.024Z",
     "strategy": ".content-card__main"
   }
 ];
