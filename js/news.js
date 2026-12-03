@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T15:23:05.249Z
+// Last updated: 2026-12-03T15:53:05.926Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警尖沙咀K11對開設路障　截停可疑私家車檢毒品　司機助查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205301269426606080641257.jpeg/WOIH5AbqcKhAlEd-3Orcfl-X6HXTe1IdUH6ZNGp-mTQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417980/%E8%AD%A6%E5%B0%96%E6%B2%99%E5%92%80k11%E5%B0%8D%E9%96%8B%E8%A8%AD%E8%B7%AF%E9%9A%9C-%E6%88%AA%E5%81%9C%E5%8F%AF%E7%96%91%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%AA%A2%E6%AF%92%E5%93%81-%E5%8F%B8%E6%A9%9F%E5%8A%A9%E6%9F%A5",
+    "timestamp": "2026-12-03T15:53:05.926Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "醫管局主席陳健波上任後首訪公立醫院　冀與前線交流解決人手難題",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205185812354830336310894.jpeg/COeQclkFgOmzSt262CI1g6GV6LcATlFc2SZIztkmSM4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417805/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-%E7%B4%90%E4%BA%A4%E6%89%80%E6%8A%95%E5%BD%B1%E8%82%96%E5%83%8F%E6%82%BC%E5%BF%B5-%E6%9C%80%E6%84%9B%E6%89%92%E6%88%BF%E9%A8%B0%E7%A9%BA%E5%8C%85%E5%BB%82%E6%94%BE%E5%8F%AF%E6%A8%82%E8%87%B4%E6%84%8F",
     "timestamp": "2026-12-03T08:05:51.699Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "F✦FOREVER 恆星之城演唱會2027澳門｜門票攻略＋購票連結＋座位表",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204810792386433024743860.jpeg/UOeFhHvJGACXF8r-cASvDpOvu_0VkuoGBVnaGwVZ2hs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417332/f-forever-%E6%81%86%E6%98%9F%E4%B9%8B%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%832027%E6%BE%B3%E9%96%80-%E9%96%80%E7%A5%A8%E6%94%BB%E7%95%A5-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
-    "timestamp": "2026-12-03T07:05:45.818Z",
     "strategy": ".content-card__main"
   }
 ];
