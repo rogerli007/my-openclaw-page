@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T01:20:26.301Z
+// Last updated: 2026-12-03T01:44:24.068Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京JR月台案｜女死者照片曝光　市民站外悼念　有中國留學生獻花",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204968907052421120897036.jpeg/1OL34j0clsXkXWekMtRj3aTrGs7ELXTzHW6GNB1uhjQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417564/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E5%A5%B3%E6%AD%BB%E8%80%85%E7%85%A7%E7%89%87%E6%9B%9D%E5%85%89-%E5%B8%82%E6%B0%91%E7%AB%99%E5%A4%96%E6%82%BC%E5%BF%B5-%E6%9C%89%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E7%8D%BB%E8%8A%B1",
+    "timestamp": "2026-12-03T01:44:24.068Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "來稿｜當AI學會偽造人臉與聲音　如何守住人的權利與尊嚴？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204968907052421120897036.jpeg/1OL34j0clsXkXWekMtRj3aTrGs7ELXTzHW6GNB1uhjQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417564/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E5%B8%82%E6%B0%91%E7%AB%99%E5%A4%96%E6%82%BC%E5%BF%B5%E6%9E%89%E6%AD%BB%E5%A5%B3%E5%A4%A7%E5%AD%B8%E7%94%9F-%E6%9C%89%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E5%88%B0%E5%A0%B4%E7%8D%BB%E8%8A%B1",
     "timestamp": "2026-12-02T17:35:15.270Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎驚遇「控制狂」經理人：跟蹤上飛機、偷證件威脅",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203406823827181568298305.jpeg/KnwS09Omrgs1Q83-IVUz8ryuWPMtNd6C-azqLPms6iw",
-    "url": "https://www.hk01.com/01TV/60415994/%E5%82%85%E7%A9%8E%E9%A9%9A%E9%81%87-%E6%8E%A7%E5%88%B6%E7%8B%82-%E7%B6%93%E7%90%86%E4%BA%BA-%E8%B7%9F%E8%B9%A4%E4%B8%8A%E9%A3%9B%E6%A9%9F-%E5%81%B7%E8%AD%89%E4%BB%B6%E5%A8%81%E8%84%85",
-    "timestamp": "2026-12-02T17:22:10.400Z",
     "strategy": ".content-card__main"
   }
 ];
