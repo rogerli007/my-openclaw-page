@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T21:21:34.802Z
+// Last updated: 2026-12-03T21:33:54.013Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紅磡$1200萬勞力士劫案｜兩被捕男被暫控　案件今日提堂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205156867324514304305824.jpeg/PrdUJ98pOuxP0AAIGmc1kMHlVS2GTR8oIzXn3CM159w",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418001/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E5%85%A9%E8%A2%AB%E6%8D%95%E7%94%B7%E8%A2%AB%E6%9A%AB%E6%8E%A7-%E6%A1%88%E4%BB%B6%E4%BB%8A%E6%97%A5%E6%8F%90%E5%A0%82",
+    "timestamp": "2026-12-03T21:33:54.013Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紅磡$1200萬勞力士劫案｜兩被捕男被暫控　案件今日提堂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205282418576068608716392.jpeg/R8LnEtMPH8Fb3n9JklXqxOpTk1EWytaCBN0aiT7dGok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417974/%E9%84%AD%E5%98%89%E7%A9%8E%E6%84%9B%E5%AD%90%E6%88%B2%E9%99%A2%E8%A2%AB%E6%B7%8B%E9%A0%AD-%E8%A2%AB%E5%95%8F%E6%9C%83%E5%90%A6%E5%A4%9A%E9%99%AA%E7%9D%87%E6%88%B2%E9%BB%91%E9%9D%A2%E5%AF%B8%E7%88%86-%E4%BD%A0%E9%83%BD%E5%B9%BE%E5%BE%97%E6%84%8F%E5%96%8E",
     "timestamp": "2026-12-03T15:03:03.577Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李蔓瑩低胸做GYM大騷身材　遭教練突襲拉低上衣網民狂Cue伍允龍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205151117625790464708926.jpeg/7D49T4ArRH_247Q09p12bugt1TTUkKi05J4ixeSeIsU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60417680/%E6%9D%8E%E8%94%93%E7%91%A9%E4%BD%8E%E8%83%B8%E5%81%9Agym%E5%A4%A7%E9%A8%B7%E8%BA%AB%E6%9D%90-%E9%81%AD%E6%95%99%E7%B7%B4%E7%AA%81%E8%A5%B2%E6%8B%89%E4%BD%8E%E4%B8%8A%E8%A1%A3%E7%B6%B2%E6%B0%91%E7%8B%82cue%E4%BC%8D%E5%85%81%E9%BE%8D",
-    "timestamp": "2026-12-03T14:41:48.759Z",
     "strategy": ".content-card__main"
   }
 ];
