@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T05:41:57.608Z
+// Last updated: 2026-12-03T06:03:04.978Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "土瓜灣便利店漏夜拆撞「7仔」招牌　印度籍老闆稱改家鄉特色商標",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205147140171501568049527.jpeg/GWHSI9hp0sGUFmBctItyyWNMM6ueHR1CucXJ5LnFyeQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417712/%E5%9C%9F%E7%93%9C%E7%81%A3%E4%BE%BF%E5%88%A9%E5%BA%97%E6%BC%8F%E5%A4%9C%E6%8B%86%E6%92%9E-7%E4%BB%94-%E6%8B%9B%E7%89%8C-%E5%8D%B0%E5%BA%A6%E7%B1%8D%E8%80%81%E9%97%86%E7%A8%B1%E6%94%B9%E5%AE%B6%E9%84%89%E7%89%B9%E8%89%B2%E5%95%86%E6%A8%99",
+    "timestamp": "2026-12-03T06:03:04.978Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "司機避警危駕揭藏5人身份證　5人均無錄口供　官問警有無查㗎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205028463459831808580697.jpeg/WsY8NekSDR7ENQ5CiNum2qd0-NcbBrBl_lDO8P5QzvA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417577/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E5%9F%8E2-0%E5%88%97%E6%96%AF%E8%81%AF-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E7%B5%95%E6%AE%BA%E6%96%B0%E7%89%B9%E8%98%AD",
     "timestamp": "2026-12-02T21:51:12.019Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跑馬地馬場「快路」後腿卡欄　多人合力解困   需退出賽事｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205019839886790656803624.jpeg/1hAMX6TqvW7ht2Og12ZwuPBFnlPcwDQrK_yvDSv8rw0",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417576/%E8%B7%91%E9%A6%AC%E5%9C%B0%E9%A6%AC%E5%A0%B4-%E5%BF%AB%E8%B7%AF-%E5%BE%8C%E8%85%BF%E5%8D%A1%E6%AC%84-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E8%A7%A3%E5%9B%B0-%E9%9C%80%E9%80%80%E5%87%BA%E8%B3%BD%E4%BA%8B-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-02T21:23:08.089Z",
     "strategy": ".content-card__main"
   }
 ];
