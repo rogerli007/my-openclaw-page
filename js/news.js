@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T05:24:33.609Z
+// Last updated: 2026-12-03T05:41:57.608Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "司機避警危駕揭藏5人身份證　5人均無錄口供　官問警有無查㗎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260724/1157121936623407104432971.jpeg/-JrdXx8NU7xHvBZuI6DY9Ng7USNJaURs-fE9qfnxPak?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417724/%E5%8F%B8%E6%A9%9F%E9%81%BF%E8%AD%A6%E5%8D%B1%E9%A7%95%E6%8F%AD%E8%97%8F5%E4%BA%BA%E8%BA%AB%E4%BB%BD%E8%AD%89-5%E4%BA%BA%E5%9D%87%E7%84%A1%E9%8C%84%E5%8F%A3%E4%BE%9B-%E5%AE%98%E5%95%8F%E8%AD%A6%E6%9C%89%E7%84%A1%E6%9F%A5%E3%97%8E",
+    "timestamp": "2026-12-03T05:41:57.608Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署蛇王｜工會顧問批事件離譜　每月兩日「暫離崗位」絕非放假",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205019839886790656803624.jpeg/1hAMX6TqvW7ht2Og12ZwuPBFnlPcwDQrK_yvDSv8rw0",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417576/%E8%B7%91%E9%A6%AC%E5%9C%B0%E9%A6%AC%E5%A0%B4-%E5%BF%AB%E8%B7%AF-%E5%BE%8C%E8%85%BF%E5%8D%A1%E6%AC%84-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E8%A7%A3%E5%9B%B0-%E9%9C%80%E9%80%80%E5%87%BA%E8%B3%BD%E4%BA%8B-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-02T21:23:08.089Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓聯社：金正恩結束對華首次國事訪問　於天津乘搭專列返回朝鮮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204322186429468672372869.jpeg/tNzJ9yq-pi-n0jnARHYiMiQNWqJ2yrWnIDqfviA6n74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/%E9%9F%93%E8%81%AF%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E7%B5%90%E6%9D%9F%E5%B0%8D%E8%8F%AF%E9%A6%96%E6%AC%A1%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E6%96%BC%E5%A4%A9%E6%B4%A5%E4%B9%98%E6%90%AD%E5%B0%88%E5%88%97%E8%BF%94%E5%9B%9E%E6%9C%9D%E9%AE%AE",
-    "timestamp": "2026-12-02T20:51:10.551Z",
     "strategy": ".content-card__main"
   }
 ];
