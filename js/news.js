@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T02:09:07.909Z
+// Last updated: 2026-12-03T02:36:23.709Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Shake Shack 與 POP MART 攜手打造限定NYOTA聯乘系列",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205102390919827456086457.png/40O7fzpOOB5NPDIjNYsmvPvvGLkokb6TWz0PnVs9D50?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60417627/shake-shack-%E8%88%87-pop-mart-%E6%94%9C%E6%89%8B%E6%89%93%E9%80%A0%E9%99%90%E5%AE%9Anyota%E8%81%AF%E4%B9%98%E7%B3%BB%E5%88%97",
+    "timestamp": "2026-12-03T02:36:23.709Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "3大生肖女脾氣愈兇愈旺夫！屬蛇獨立有主見　能助另一半事業發展",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204970700515840000360182.jpeg/6X0uX2cHP5mEiva8raOXAxQke0xMxX8S4GddIOBnXSA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417567/%E4%B8%AD%E5%9C%8B%E6%88%90%E5%8A%9F%E7%99%BC%E5%B0%84%E8%BF%AA%E9%82%87%E5%85%AD%E8%99%9F-%E8%BF%AA%E9%82%87%E5%8D%81%E4%B8%80%E8%99%9F%E7%A9%BA%E9%96%93%E8%A9%A6%E9%A9%97%E5%99%A8%E7%B5%84%E5%90%88%E9%AB%94",
     "timestamp": "2026-12-02T17:59:45.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國成功發射迪邇六號、迪邇十一號空間試驗器組合體",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204970700515840000360182.jpeg/6X0uX2cHP5mEiva8raOXAxQke0xMxX8S4GddIOBnXSA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417567/%E4%B8%AD%E5%9C%8B%E6%88%90%E5%8A%9F%E7%99%BC%E5%B0%84%E8%BF%AA%E9%82%87%E5%85%AD%E8%99%9F-%E8%BF%AA%E9%82%87%E5%8D%81%E4%B8%80%E8%99%9F%E7%A9%BA%E9%96%93%E8%A9%A6%E9%A9%97%E5%99%A8%E7%B5%84%E5%90%88%E9%AB%94",
-    "timestamp": "2026-12-02T17:48:02.051Z",
     "strategy": ".content-card__main"
   }
 ];
