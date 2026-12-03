@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T11:50:59.435Z
+// Last updated: 2026-12-03T12:58:36.495Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳醫科院院長顏寧團隊《Nature》論文被指篡改數據　疑學術不端",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205261990663032832142760.jpeg/vD4Tz4gVHbbFME-m_MsSBNLDYbo6Rut24eGhY-HhoWM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417955/%E6%B7%B1%E5%9C%B3%E9%86%AB%E7%A7%91%E9%99%A2%E9%99%A2%E9%95%B7%E9%A1%8F%E5%AF%A7%E5%9C%98%E9%9A%8A-nature-%E8%AB%96%E6%96%87%E8%A2%AB%E6%8C%87%E7%AF%A1%E6%94%B9%E6%95%B8%E6%93%9A-%E7%96%91%E5%AD%B8%E8%A1%93%E4%B8%8D%E7%AB%AF",
+    "timestamp": "2026-12-03T12:58:36.495Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北海道纜車掛滿三文魚吹寒風　網民誤當限定手信　揭吃貨心寒真相",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205130885637083136031497.jpeg/oMujfsHNwiNS9279Gs_GNVS17jtk3KWXFguYpRYLmKU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417664/deepseek%E9%96%8B%E6%BA%90%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A2%BC-%E7%BD%95%E8%A6%8B%E6%8A%AB%E9%9C%B2%E5%9C%8B%E7%94%A2%E6%99%B6%E7%89%87%E7%9C%9F%E5%AF%A6%E6%80%A7%E8%83%BD%E5%8F%8A%E6%94%B6%E5%85%A5",
     "timestamp": "2026-12-03T04:29:11.368Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "觀塘奇景│保時捷4門把手掛雞翼　網民：定風翼？　拆解有實際用途",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204797455913193472596021.jpeg/mKm2WCVUFFvIGjvExN8hg38kZSvBc5-TKdy9kSncvZE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417235/%E8%A7%80%E5%A1%98%E5%A5%87%E6%99%AF-%E4%BF%9D%E6%99%82%E6%8D%B74%E9%96%80%E6%8A%8A%E6%89%8B%E6%8E%9B%E9%9B%9E%E7%BF%BC-%E7%B6%B2%E6%B0%91-%E5%AE%9A%E9%A2%A8%E7%BF%BC-%E6%8B%86%E8%A7%A3%E6%9C%89%E5%AF%A6%E9%9A%9B%E7%94%A8%E9%80%94",
-    "timestamp": "2026-12-03T04:06:42.566Z",
     "strategy": ".content-card__main"
   }
 ];
