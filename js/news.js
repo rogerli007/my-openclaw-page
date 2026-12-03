@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T10:23:38.211Z
+// Last updated: 2026-12-03T10:40:42.771Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Spotify2026廣東歌十強｜ MC《男人怎可以》排第四  鏡仔得一個入",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205161855824171008870942.jpeg/-unM0G_MHWgnPld0HIHef6U08_gUaRwYObvJoTm7yaE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417747/spotify2026%E5%BB%A3%E6%9D%B1%E6%AD%8C%E5%8D%81%E5%BC%B7-mc-%E7%94%B7%E4%BA%BA%E6%80%8E%E5%8F%AF%E4%BB%A5-%E6%8E%92%E7%AC%AC%E5%9B%9B-%E9%8F%A1%E4%BB%94%E5%BE%97%E4%B8%80%E5%80%8B%E5%85%A5",
+    "timestamp": "2026-12-03T10:40:42.771Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜50歲中國商人在菲律賓辦公室遭行刑式槍殺　保安攔截同遇害",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205102390919827456086457.png/40O7fzpOOB5NPDIjNYsmvPvvGLkokb6TWz0PnVs9D50?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60417627/shake-shack-%E8%88%87-pop-mart-%E6%94%9C%E6%89%8B%E6%89%93%E9%80%A0%E9%99%90%E5%AE%9Anyota%E8%81%AF%E4%B9%98%E7%B3%BB%E5%88%97",
     "timestamp": "2026-12-03T02:36:23.709Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "3大生肖女脾氣愈兇愈旺夫！屬蛇獨立有主見　能助另一半事業發展",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261022/1189971915737927680379405.jpeg/wEjIoDL8oMhV-p4_M5Bd_VNb-DID7sAd-i-BxfovgcU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60402491/3%E5%A4%A7%E7%94%9F%E8%82%96%E5%A5%B3%E8%84%BE%E6%B0%A3%E6%84%88%E5%85%87%E6%84%88%E6%97%BA%E5%A4%AB-%E5%B1%AC%E8%9B%87%E7%8D%A8%E7%AB%8B%E6%9C%89%E4%B8%BB%E8%A6%8B-%E8%83%BD%E5%8A%A9%E5%8F%A6%E4%B8%80%E5%8D%8A%E4%BA%8B%E6%A5%AD%E7%99%BC%E5%B1%95",
-    "timestamp": "2026-12-03T02:09:07.909Z",
     "strategy": ".content-card__main"
   }
 ];
