@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T20:00:00.054Z
+// Last updated: 2026-12-03T20:22:38.920Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳公開聽證會｜特朗普發文力挺　斥質詢民主黨參議員誠信破產",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
+    "timestamp": "2026-12-03T20:22:38.920Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳公開聽證會｜特朗普發文力挺　斥質詢民主黨參議員誠信破產",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205261990663032832142760.jpeg/vD4Tz4gVHbbFME-m_MsSBNLDYbo6Rut24eGhY-HhoWM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417955/%E6%B7%B1%E5%9C%B3%E9%86%AB%E7%A7%91%E9%99%A2%E9%99%A2%E9%95%B7%E9%A1%8F%E5%AF%A7%E5%9C%98%E9%9A%8A-nature-%E8%AB%96%E6%96%87%E8%A2%AB%E6%8C%87%E7%AF%A1%E6%94%B9%E6%95%B8%E6%93%9A-%E7%96%91%E5%AD%B8%E8%A1%93%E4%B8%8D%E7%AB%AF",
     "timestamp": "2026-12-03T12:58:36.495Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北海道纜車掛滿三文魚吹寒風　網民誤當限定手信　揭吃貨心寒真相",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205165837657313280942538.png/xXG9Nsd1qv2BVe1pjuHCO9pB9nwIoNoUbEYGLmxGBi4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417757/%E5%8C%97%E6%B5%B7%E9%81%93%E7%BA%9C%E8%BB%8A%E6%8E%9B%E6%BB%BF%E4%B8%89%E6%96%87%E9%AD%9A%E5%90%B9%E5%AF%92%E9%A2%A8-%E7%B6%B2%E6%B0%91%E8%AA%A4%E7%95%B6%E9%99%90%E5%AE%9A%E6%89%8B%E4%BF%A1-%E6%8F%AD%E5%90%83%E8%B2%A8%E5%BF%83%E5%AF%92%E7%9C%9F%E7%9B%B8",
-    "timestamp": "2026-12-03T11:50:59.435Z",
     "strategy": ".content-card__main"
   }
 ];
