@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T20:22:38.920Z
+// Last updated: 2026-12-03T20:37:05.447Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門港鐵巴士疑尿袋起火　女乘客邊問邊踩撲火：有冇滅火筒｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205371453415886848976850.jpeg/ZgZzAnggJbyfMepW1_LqB1QirPSynM6-3M6tedzOrXk",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417999/%E5%B1%AF%E9%96%80%E6%B8%AF%E9%90%B5%E5%B7%B4%E5%A3%AB%E7%96%91%E5%B0%BF%E8%A2%8B%E8%B5%B7%E7%81%AB-%E5%A5%B3%E4%B9%98%E5%AE%A2%E9%82%8A%E5%95%8F%E9%82%8A%E8%B8%A9%E6%92%B2%E7%81%AB-%E6%9C%89%E5%86%87%E6%BB%85%E7%81%AB%E7%AD%92-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-03T20:37:05.447Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳公開聽證會｜特朗普發文力挺　斥質詢民主黨參議員誠信破產",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417819/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-03%E9%A0%AD%E7%8D%8E1400%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
     "timestamp": "2026-12-03T13:40:21.476Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳醫科院院長顏寧團隊《Nature》論文被指篡改數據　疑學術不端",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205261990663032832142760.jpeg/vD4Tz4gVHbbFME-m_MsSBNLDYbo6Rut24eGhY-HhoWM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417955/%E6%B7%B1%E5%9C%B3%E9%86%AB%E7%A7%91%E9%99%A2%E9%99%A2%E9%95%B7%E9%A1%8F%E5%AF%A7%E5%9C%98%E9%9A%8A-nature-%E8%AB%96%E6%96%87%E8%A2%AB%E6%8C%87%E7%AF%A1%E6%94%B9%E6%95%B8%E6%93%9A-%E7%96%91%E5%AD%B8%E8%A1%93%E4%B8%8D%E7%AB%AF",
-    "timestamp": "2026-12-03T12:58:36.495Z",
     "strategy": ".content-card__main"
   }
 ];
