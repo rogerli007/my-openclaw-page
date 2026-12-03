@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T22:54:06.347Z
+// Last updated: 2026-12-03T23:23:13.647Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "玫瑰戰爭｜靈堂遺照為AI合成  馬國明加陳豪變成李尚正",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205325972727926784541289.jpeg/zx4KzQNxi7CvLSLqxEKfflF_pRnhQmtTgX1HNoF9RzY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417993/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E9%9D%88%E5%A0%82%E9%81%BA%E7%85%A7%E7%82%BAai%E5%90%88%E6%88%90-%E9%A6%AC%E5%9C%8B%E6%98%8E%E5%8A%A0%E9%99%B3%E8%B1%AA%E8%AE%8A%E6%88%90%E6%9D%8E%E5%B0%9A%E6%AD%A3",
+    "timestamp": "2026-12-03T23:23:13.647Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "雨夜之徒｜林過雲獄中鑽研紫微斗數　前懲教職員爆逢雨天焦躁不安",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205328743371902976130854.jpeg/GVYFshiIR2bqS1cqvIWn7RonUJgFO4jJSkwhIXBMISE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417991/%E8%A7%80%E5%A1%98%E5%96%AE%E4%BD%8D%E5%82%B3%E7%95%B0%E5%91%B3-%E6%B6%88%E9%98%B2%E7%88%86%E9%96%80%E7%99%BC%E7%8F%BE2%E8%B2%931%E8%B2%93%E5%B1%8D-%E6%84%9B%E5%8D%94%E5%88%B0%E5%A0%B4%E8%B7%9F%E9%80%B2",
     "timestamp": "2026-12-03T17:37:37.085Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎走過輕生邊緣的感悟：原來不被理解才是心理最健康的狀態",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409402309120000641239.jpeg/duTlju6O9MmZSrPJAT6Dg8gWei7Zc5eI9wZO5PcGTuQ",
-    "url": "https://www.hk01.com/01TV/60416004/%E5%82%85%E7%A9%8E%E8%B5%B0%E9%81%8E%E8%BC%95%E7%94%9F%E9%82%8A%E7%B7%A3%E7%9A%84%E6%84%9F%E6%82%9F-%E5%8E%9F%E4%BE%86%E4%B8%8D%E8%A2%AB%E7%90%86%E8%A7%A3%E6%89%8D%E6%98%AF%E5%BF%83%E7%90%86%E6%9C%80%E5%81%A5%E5%BA%B7%E7%9A%84%E7%8B%80%E6%85%8B",
-    "timestamp": "2026-12-03T17:22:50.181Z",
     "strategy": ".content-card__main"
   }
 ];
