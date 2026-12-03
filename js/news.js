@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T04:53:17.149Z
+// Last updated: 2026-12-03T05:24:33.609Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環署蛇王｜工會顧問批事件離譜　每月兩日「暫離崗位」絕非放假",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/259604/org/880dc5101644dab1b79cb8eb93138daf.JPG/i8vMnn1B-wuTUllH3-udwVOVa3NtwNI4dA1GL3QNRi8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417706/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E5%B7%A5%E6%9C%83%E9%A1%A7%E5%95%8F%E6%89%B9%E4%BA%8B%E4%BB%B6%E9%9B%A2%E8%AD%9C-%E6%AF%8F%E6%9C%88%E5%85%A9%E6%97%A5-%E6%9A%AB%E9%9B%A2%E5%B4%97%E4%BD%8D-%E7%B5%95%E9%9D%9E%E6%94%BE%E5%81%87",
+    "timestamp": "2026-12-03T05:24:33.609Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荃錦公路近香港槍會兩車相撞　兩人受傷送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204322186429468672372869.jpeg/tNzJ9yq-pi-n0jnARHYiMiQNWqJ2yrWnIDqfviA6n74?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/%E9%9F%93%E8%81%AF%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E7%B5%90%E6%9D%9F%E5%B0%8D%E8%8F%AF%E9%A6%96%E6%AC%A1%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E6%96%BC%E5%A4%A9%E6%B4%A5%E4%B9%98%E6%90%AD%E5%B0%88%E5%88%97%E8%BF%94%E5%9B%9E%E6%9C%9D%E9%AE%AE",
     "timestamp": "2026-12-02T20:51:10.551Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓聯社：金正恩結束對華首次國事訪問　於天津乘搭專列返回朝鮮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204322186429468672372869.jpeg/tNzJ9yq-pi-n0jnARHYiMiQNWqJ2yrWnIDqfviA6n74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/%E9%9F%93%E8%81%AF%E7%A4%BE-%E9%87%91%E6%AD%A3%E6%81%A9%E7%B5%90%E6%9D%9F%E5%B0%8D%E8%8F%AF%E9%A6%96%E6%AC%A1%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E6%96%BC%E5%A4%A9%E6%B4%A5%E4%B9%98%E6%90%AD%E5%B0%88%E5%88%97%E8%BF%94%E5%9B%9E%E6%9C%9D%E9%AE%AE",
-    "timestamp": "2026-12-02T20:39:39.021Z",
     "strategy": ".content-card__main"
   }
 ];
