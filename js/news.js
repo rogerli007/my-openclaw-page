@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T22:36:40.518Z
+// Last updated: 2026-12-03T22:49:04.593Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "雨夜之徒｜林過雲獄中鑽研紫微斗數　前懲教職員爆逢雨天焦躁不安",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205234318452985856754823.jpeg/RYseM9ZY1Tppr-4IsBaWpDZb7BLnB4A3pYDbrKWA26w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417840/%E9%9B%A8%E5%A4%9C%E4%B9%8B%E5%BE%92-%E6%9E%97%E9%81%8E%E9%9B%B2%E7%8D%84%E4%B8%AD%E9%91%BD%E7%A0%94%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8-%E5%89%8D%E6%87%B2%E6%95%99%E8%81%B7%E5%93%A1%E7%88%86%E9%80%A2%E9%9B%A8%E5%A4%A9%E7%84%A6%E8%BA%81%E4%B8%8D%E5%AE%89",
+    "timestamp": "2026-12-03T22:49:04.593Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "雨夜之徒｜林過雲獄中鑽研紫微斗數　前懲教職員爆逢雨天焦躁不安",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205316457353711616124358.jpeg/VWm_1zt8XzcQN8w2MLIHPCmGcF8NX8Yi-q2SaPqtkmg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416692/%E6%A3%89%E8%A2%AB%E4%BD%BF%E7%94%A8%E6%9C%9F%E9%99%90%E5%8F%AA%E6%9C%895%E5%B9%B4-5%E5%A4%A7%E6%9D%90%E8%B3%AA%E5%A3%BD%E5%91%BD%E5%A4%A7%E4%B8%8D%E5%90%8C-%E9%99%84%E6%B8%85%E6%B4%97%E5%8F%8A%E6%94%B6%E7%B4%8D%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-03T17:01:07.698Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "棉被使用期限只有5年？ 5大材質壽命大不同 附清洗及收納貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205316457353711616124358.jpeg/VWm_1zt8XzcQN8w2MLIHPCmGcF8NX8Yi-q2SaPqtkmg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416692/%E6%A3%89%E8%A2%AB%E4%BD%BF%E7%94%A8%E6%9C%9F%E9%99%90%E5%8F%AA%E6%9C%895%E5%B9%B4-5%E5%A4%A7%E6%9D%90%E8%B3%AA%E5%A3%BD%E5%91%BD%E5%A4%A7%E4%B8%8D%E5%90%8C-%E9%99%84%E6%B8%85%E6%B4%97%E5%8F%8A%E6%94%B6%E7%B4%8D%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-03T16:43:02.711Z",
     "strategy": ".content-card__main"
   }
 ];
