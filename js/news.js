@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T09:53:06.091Z
+// Last updated: 2026-12-03T10:23:38.211Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜50歲中國商人在菲律賓辦公室遭行刑式槍殺　保安攔截同遇害",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205205582961709056721394.jpeg/uraSs300FaGwfp6GG3s23z7Mcu42xi3_am-6wGpvusA",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417855/%E6%9C%89%E7%89%87-50%E6%AD%B2%E4%B8%AD%E5%9C%8B%E5%95%86%E4%BA%BA%E5%9C%A8%E8%8F%B2%E5%BE%8B%E8%B3%93%E8%BE%A6%E5%85%AC%E5%AE%A4%E9%81%AD%E8%A1%8C%E5%88%91%E5%BC%8F%E6%A7%8D%E6%AE%BA-%E4%BF%9D%E5%AE%89%E6%94%94%E6%88%AA%E5%90%8C%E9%81%87%E5%AE%B3",
+    "timestamp": "2026-12-03T10:23:38.211Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "我的有罪之人｜任時完「變色龍式」穿衣密碼曝光　遇危機必穿紅衣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261022/1189971915737927680379405.jpeg/wEjIoDL8oMhV-p4_M5Bd_VNb-DID7sAd-i-BxfovgcU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60402491/3%E5%A4%A7%E7%94%9F%E8%82%96%E5%A5%B3%E8%84%BE%E6%B0%A3%E6%84%88%E5%85%87%E6%84%88%E6%97%BA%E5%A4%AB-%E5%B1%AC%E8%9B%87%E7%8D%A8%E7%AB%8B%E6%9C%89%E4%B8%BB%E8%A6%8B-%E8%83%BD%E5%8A%A9%E5%8F%A6%E4%B8%80%E5%8D%8A%E4%BA%8B%E6%A5%AD%E7%99%BC%E5%B1%95",
     "timestamp": "2026-12-03T02:09:07.909Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京JR月台案｜女死者照片曝光　市民站外悼念　有中國留學生獻花",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204968907052421120897036.jpeg/1OL34j0clsXkXWekMtRj3aTrGs7ELXTzHW6GNB1uhjQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417564/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E5%A5%B3%E6%AD%BB%E8%80%85%E7%85%A7%E7%89%87%E6%9B%9D%E5%85%89-%E5%B8%82%E6%B0%91%E7%AB%99%E5%A4%96%E6%82%BC%E5%BF%B5-%E6%9C%89%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E7%8D%BB%E8%8A%B1",
-    "timestamp": "2026-12-03T01:44:24.068Z",
     "strategy": ".content-card__main"
   }
 ];
