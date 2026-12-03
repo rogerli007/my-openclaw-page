@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T18:24:35.979Z
+// Last updated: 2026-12-03T19:04:26.020Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傅穎單身9年領悟無條件的愛：從愛貓身上學會不求回報的幸福",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409392817410048683045.jpeg/oHjdjsyqxHkyMjtGI7PuJ-YjJhyYk0qF7XRzx-10c8c",
+    "url": "https://www.hk01.com/01TV/60416007/%E5%82%85%E7%A9%8E%E5%96%AE%E8%BA%AB9%E5%B9%B4%E9%A0%98%E6%82%9F%E7%84%A1%E6%A2%9D%E4%BB%B6%E7%9A%84%E6%84%9B-%E5%BE%9E%E6%84%9B%E8%B2%93%E8%BA%AB%E4%B8%8A%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%B1%82%E5%9B%9E%E5%A0%B1%E7%9A%84%E5%B9%B8%E7%A6%8F",
+    "timestamp": "2026-12-03T19:04:26.020Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傅穎首談走音陰影：被嘲「吃了屎」多年感莫大羞辱",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205149023871307776590178.jpeg/E0XiM5frlgDhWM59Ll0acuu8Q3GTAIkpic9qJqPPaiY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417930/%E7%B2%89%E5%B6%BA%E4%B8%8A%E6%B0%B4%E5%88%BA%E9%BC%BB%E5%91%B3-%E6%B6%88%E9%98%B2-%E6%8E%A57%E5%AE%97%E5%A0%B1%E6%A1%88-%E6%9C%AA%E7%99%BC%E7%8F%BE%E6%9C%89%E6%AF%92%E6%B0%A3%E9%AB%94-%E5%85%B123%E4%BA%BA%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-03T11:01:21.261Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Spotify2026廣東歌十強｜ MC《男人怎可以》排第四  鏡仔得一個入",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205161855824171008870942.jpeg/-unM0G_MHWgnPld0HIHef6U08_gUaRwYObvJoTm7yaE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417747/spotify2026%E5%BB%A3%E6%9D%B1%E6%AD%8C%E5%8D%81%E5%BC%B7-mc-%E7%94%B7%E4%BA%BA%E6%80%8E%E5%8F%AF%E4%BB%A5-%E6%8E%92%E7%AC%AC%E5%9B%9B-%E9%8F%A1%E4%BB%94%E5%BE%97%E4%B8%80%E5%80%8B%E5%85%A5",
-    "timestamp": "2026-12-03T10:40:42.771Z",
     "strategy": ".content-card__main"
   }
 ];
