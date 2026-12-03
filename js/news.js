@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T08:05:51.699Z
+// Last updated: 2026-12-03T08:29:17.927Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片│港男廣州酒店大鬧前台　英文怒吼女職員兼打翻水杯：Shut up",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205142585539039232214593.jpeg/i3wqc7hHqafsW6tJNeEutTQXgUFjNFj0lvlHqZb5R6k?v=w1920",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60417696/%E6%9C%89%E7%89%87-%E6%B8%AF%E7%94%B7%E5%BB%A3%E5%B7%9E%E9%85%92%E5%BA%97%E5%A4%A7%E9%AC%A7%E5%89%8D%E5%8F%B0-%E8%8B%B1%E6%96%87%E6%80%92%E5%90%BC%E5%A5%B3%E8%81%B7%E5%93%A1%E5%85%BC%E6%89%93%E7%BF%BB%E6%B0%B4%E6%9D%AF-shut-up",
+    "timestamp": "2026-12-03T08:29:17.927Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴菲特逝世｜紐交所投影肖像悼念　最愛扒房騰空包廂放可樂致意",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205052763373834240304928.jpeg/LfRFZ5IeC1SrX1G7rcCmH7cyZDVKGiChVn3H2Gx9x9g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417584/%E5%95%9F%E5%BE%B7%E5%BE%B7%E6%9C%97%E9%82%A8%E5%96%AE%E4%BD%8D%E5%BB%9A%E6%88%BF%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E6%92%B2%E6%95%91",
     "timestamp": "2026-12-02T22:59:52.717Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門兆麟苑45歲男房內暈倒　昏迷送院搶救　留醫近1日不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204582899383275520487216.jpeg/RwQc7DkC_QAxaxVNqwS7uZl-KdYk7FnsjSM7to0jO7Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417583/%E5%B1%AF%E9%96%80%E5%85%86%E9%BA%9F%E8%8B%9145%E6%AD%B2%E7%94%B7%E6%88%BF%E5%85%A7%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E7%95%99%E9%86%AB%E8%BF%911%E6%97%A5%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-02T22:49:14.923Z",
     "strategy": ".content-card__main"
   }
 ];
