@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T21:02:10.489Z
+// Last updated: 2026-12-03T21:21:34.802Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紅磡$1200萬勞力士劫案｜兩被捕男被暫控　案件今日提堂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205156867324514304305824.jpeg/PrdUJ98pOuxP0AAIGmc1kMHlVS2GTR8oIzXn3CM159w",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418001/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E5%85%A9%E8%A2%AB%E6%8D%95%E7%94%B7%E8%A2%AB%E6%9A%AB%E6%8E%A7-%E6%A1%88%E4%BB%B6%E4%BB%8A%E6%97%A5%E6%8F%90%E5%A0%82",
+    "timestamp": "2026-12-03T21:21:34.802Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跑馬地豪宅露台趟門疑無鎖上　英國短毛貓飛墮平台亡　男貓主被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205151117625790464708926.jpeg/7D49T4ArRH_247Q09p12bugt1TTUkKi05J4ixeSeIsU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60417680/%E6%9D%8E%E8%94%93%E7%91%A9%E4%BD%8E%E8%83%B8%E5%81%9Agym%E5%A4%A7%E9%A8%B7%E8%BA%AB%E6%9D%90-%E9%81%AD%E6%95%99%E7%B7%B4%E7%AA%81%E8%A5%B2%E6%8B%89%E4%BD%8E%E4%B8%8A%E8%A1%A3%E7%B6%B2%E6%B0%91%E7%8B%82cue%E4%BC%8D%E5%85%81%E9%BE%8D",
     "timestamp": "2026-12-03T14:41:48.759Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "再婚皇后｜李世榮揭接戲初衷　預告菈絲塔第二季才迎「真正黑化」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205200629119586304154982.png/P7rFh54uDEagSNWx92HW1NEbVFhp3TtOSfMEJEnzBCQ",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417856/%E5%86%8D%E5%A9%9A%E7%9A%87%E5%90%8E-%E6%9D%8E%E4%B8%96%E6%A6%AE%E6%8F%AD%E6%8E%A5%E6%88%B2%E5%88%9D%E8%A1%B7-%E9%A0%90%E5%91%8A%E8%8F%88%E7%B5%B2%E5%A1%94%E7%AC%AC%E4%BA%8C%E5%AD%A3%E6%89%8D%E8%BF%8E-%E7%9C%9F%E6%AD%A3%E9%BB%91%E5%8C%96",
-    "timestamp": "2026-12-03T14:24:10.568Z",
     "strategy": ".content-card__main"
   }
 ];
