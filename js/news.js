@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T21:48:19.239Z
+// Last updated: 2026-12-03T21:59:16.559Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大角咀老人院七旬男院友火燒尿片擲床　九旬女院友腳傷　阿伯被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205397449984708608813206.jpeg/6eOCWjRYR5InA7l_RTJgAm9LCB_I_Z60jIhOBYyITgU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418004/%E5%A4%A7%E8%A7%92%E5%92%80%E8%80%81%E4%BA%BA%E9%99%A2%E4%B8%83%E6%97%AC%E7%94%B7%E9%99%A2%E5%8F%8B%E7%81%AB%E7%87%92%E5%B0%BF%E7%89%87%E6%93%B2%E5%BA%8A-%E4%B9%9D%E6%97%AC%E5%A5%B3%E9%99%A2%E5%8F%8B%E8%85%B3%E5%82%B7-%E9%98%BF%E4%BC%AF%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-03T21:59:16.559Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "世界氣象組織：破紀錄厄爾尼諾將至少持續至明年3月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205301269426606080641257.jpeg/WOIH5AbqcKhAlEd-3Orcfl-X6HXTe1IdUH6ZNGp-mTQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417980/%E8%AD%A6%E5%B0%96%E6%B2%99%E5%92%80k11%E5%B0%8D%E9%96%8B%E8%A8%AD%E8%B7%AF%E9%9A%9C-%E6%88%AA%E5%81%9C%E5%8F%AF%E7%96%91%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%AA%A2%E6%AF%92%E5%93%81-%E5%8F%B8%E6%A9%9F%E5%8A%A9%E6%9F%A5",
     "timestamp": "2026-12-03T15:53:05.926Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫管局主席陳健波上任後首訪公立醫院　冀與前線交流解決人手難題",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205292705106628608238960.jpeg/1hccF4kQBEJQO9RPSdb5nBiE_9YaDDuDoALAYKACwGA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417979/%E9%86%AB%E7%AE%A1%E5%B1%80%E4%B8%BB%E5%B8%AD%E9%99%B3%E5%81%A5%E6%B3%A2%E4%B8%8A%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E5%85%AC%E7%AB%8B%E9%86%AB%E9%99%A2-%E5%86%80%E8%88%87%E5%89%8D%E7%B7%9A%E4%BA%A4%E6%B5%81%E8%A7%A3%E6%B1%BA%E4%BA%BA%E6%89%8B%E9%9B%A3%E9%A1%8C",
-    "timestamp": "2026-12-03T15:23:05.249Z",
     "strategy": ".content-card__main"
   }
 ];
