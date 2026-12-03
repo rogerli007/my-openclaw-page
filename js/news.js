@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T06:03:04.978Z
+// Last updated: 2026-12-03T06:34:07.305Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "水中驚現「人體殘肢」　警方封鎖現場撈3小時　上岸始知一場烏龍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205149295003570176495801.png/OQZ78_hAX1qDLokqrNFdwe-3SWeVsMaSnTe0HZ03tB0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60417676/%E6%B0%B4%E4%B8%AD%E9%A9%9A%E7%8F%BE-%E4%BA%BA%E9%AB%94%E6%AE%98%E8%82%A2-%E8%AD%A6%E6%96%B9%E5%B0%81%E9%8E%96%E7%8F%BE%E5%A0%B4%E6%92%883%E5%B0%8F%E6%99%82-%E4%B8%8A%E5%B2%B8%E5%A7%8B%E7%9F%A5%E4%B8%80%E5%A0%B4%E7%83%8F%E9%BE%8D",
+    "timestamp": "2026-12-03T06:34:07.305Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "土瓜灣便利店漏夜拆撞「7仔」招牌　印度籍老闆稱改家鄉特色商標",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205039866623037440237584.jpeg/gGqadJwRdxE7CwxpFan9KLIG2W9_p2GMBJReTwSUXk8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417579/%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%BE%8C%E4%B8%80%E6%AC%A1%E6%85%B6%E7%94%9F%E6%8B%86%E5%B9%B8%E9%81%8B%E6%9B%B2%E5%A5%87%E7%B1%A4%E8%AA%9E-%E4%BD%A0%E7%9A%84%E5%B9%B8%E7%A6%8F%E5%A6%82%E5%A4%AA%E9%99%BD%E8%88%AC%E9%96%83%E8%80%80-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-02T22:22:45.380Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼城2：0列斯聯　 利物浦2：1絕殺新特蘭",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205028463459831808580697.jpeg/WsY8NekSDR7ENQ5CiNum2qd0-NcbBrBl_lDO8P5QzvA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417577/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E5%9F%8E2-0%E5%88%97%E6%96%AF%E8%81%AF-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E7%B5%95%E6%AE%BA%E6%96%B0%E7%89%B9%E8%98%AD",
-    "timestamp": "2026-12-02T21:51:12.019Z",
     "strategy": ".content-card__main"
   }
 ];
