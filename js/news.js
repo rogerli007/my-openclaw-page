@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T16:43:02.711Z
+// Last updated: 2026-12-03T17:01:07.698Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "棉被使用期限只有5年？ 5大材質壽命大不同 附清洗及收納貼士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205316457353711616124358.jpeg/VWm_1zt8XzcQN8w2MLIHPCmGcF8NX8Yi-q2SaPqtkmg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416692/%E6%A3%89%E8%A2%AB%E4%BD%BF%E7%94%A8%E6%9C%9F%E9%99%90%E5%8F%AA%E6%9C%895%E5%B9%B4-5%E5%A4%A7%E6%9D%90%E8%B3%AA%E5%A3%BD%E5%91%BD%E5%A4%A7%E4%B8%8D%E5%90%8C-%E9%99%84%E6%B8%85%E6%B4%97%E5%8F%8A%E6%94%B6%E7%B4%8D%E8%B2%BC%E5%A3%AB",
+    "timestamp": "2026-12-03T17:01:07.698Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "棉被使用期限只有5年？ 5大材質壽命大不同 附清洗及收納貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240907/909077864773586944903627.jpeg/IapT_pKYXFU7Up-oHXRsAcYftIf9ytRd3eeoU93nqFM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417847/%E7%A4%BE%E5%B7%A5%E5%AE%88%E5%89%87%E4%BF%AE%E8%A8%82%E6%B2%92%E4%BA%86%E8%AD%B7%E4%BA%BA%E6%AC%8A%E5%AD%97%E7%9C%BC%E6%AD%A3%E8%AB%AE%E8%A9%A2-%E7%A4%BE%E5%B7%A5%E5%B1%80%E4%B8%BB%E5%B8%AD-%E6%94%B9%E8%A1%A8%E9%81%94%E6%B2%92%E6%94%B9%E6%84%8F%E5%BF%B5",
     "timestamp": "2026-12-03T09:06:09.024Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港交所研增「朝6晚1」早夜市！港股或加時10小時　諮詢至1月底",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20221103/664788788366544896730985.png/XH0Cag84b7Dymn7MDRAH9pd2roUDaqPJSNWOBUjVjgU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417853/%E6%B8%AF%E4%BA%A4%E6%89%80%E7%A0%94%E5%A2%9E-%E6%9C%9D6%E6%99%9A1-%E6%97%A9%E5%A4%9C%E5%B8%82-%E6%B8%AF%E8%82%A1%E6%88%96%E5%8A%A0%E6%99%8210%E5%B0%8F%E6%99%82-%E8%AB%AE%E8%A9%A2%E8%87%B31%E6%9C%88%E5%BA%95",
-    "timestamp": "2026-12-03T08:54:45.485Z",
     "strategy": ".content-card__main"
   }
 ];
