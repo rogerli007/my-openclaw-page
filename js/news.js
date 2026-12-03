@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T13:40:21.476Z
+// Last updated: 2026-12-03T13:54:10.736Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩12.05頭獎800萬攪珠前攻略！6個最旺號碼+2招增中獎機會",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261105/1195132002630635520968450.jpeg/FvC0IjrnlSRwXE9RMgQy_VShzJTCeNOfWDUOO1g1Djs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417971/%E5%85%AD%E5%90%88%E5%BD%A912-05%E9%A0%AD%E7%8D%8E800%E8%90%AC%E6%94%AA%E7%8F%A0%E5%89%8D%E6%94%BB%E7%95%A5-6%E5%80%8B%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC-2%E6%8B%9B%E5%A2%9E%E4%B8%AD%E7%8D%8E%E6%A9%9F%E6%9C%83",
+    "timestamp": "2026-12-03T13:54:10.736Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期12.03頭獎1400萬即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/259604/org/880dc5101644dab1b79cb8eb93138daf.JPG/i8vMnn1B-wuTUllH3-udwVOVa3NtwNI4dA1GL3QNRi8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417706/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E5%B7%A5%E6%9C%83%E9%A1%A7%E5%95%8F%E6%89%B9%E4%BA%8B%E4%BB%B6%E9%9B%A2%E8%AD%9C-%E6%AF%8F%E6%9C%88%E5%85%A9%E6%97%A5-%E6%9A%AB%E9%9B%A2%E5%B4%97%E4%BD%8D-%E7%B5%95%E9%9D%9E%E6%94%BE%E5%81%87",
     "timestamp": "2026-12-03T05:24:33.609Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荃錦公路近香港槍會兩車相撞　兩人受傷送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205141758271295488187950.jpeg/5v3aK22PPznHkFEj1jNj5Nd-7YfOGnkUK17rxCte68Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417702/%E8%8D%83%E9%8C%A6%E5%85%AC%E8%B7%AF%E8%BF%91%E9%A6%99%E6%B8%AF%E6%A7%8D%E6%9C%83%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%85%A9%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-03T04:53:17.149Z",
     "strategy": ".content-card__main"
   }
 ];
