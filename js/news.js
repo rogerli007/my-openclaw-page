@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T12:58:36.495Z
+// Last updated: 2026-12-03T13:40:21.476Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期12.03頭獎1400萬即時攪珠｜中獎號碼+派彩獎金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417819/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-03%E9%A0%AD%E7%8D%8E1400%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
+    "timestamp": "2026-12-03T13:40:21.476Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳醫科院院長顏寧團隊《Nature》論文被指篡改數據　疑學術不端",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205141758271295488187950.jpeg/5v3aK22PPznHkFEj1jNj5Nd-7YfOGnkUK17rxCte68Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417702/%E8%8D%83%E9%8C%A6%E5%85%AC%E8%B7%AF%E8%BF%91%E9%A6%99%E6%B8%AF%E6%A7%8D%E6%9C%83%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%85%A9%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-03T04:53:17.149Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "DeepSeek開源華為昇騰推理代碼　罕見披露國產晶片真實性能及收入",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205130885637083136031497.jpeg/oMujfsHNwiNS9279Gs_GNVS17jtk3KWXFguYpRYLmKU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60417664/deepseek%E9%96%8B%E6%BA%90%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A2%BC-%E7%BD%95%E8%A6%8B%E6%8A%AB%E9%9C%B2%E5%9C%8B%E7%94%A2%E6%99%B6%E7%89%87%E7%9C%9F%E5%AF%A6%E6%80%A7%E8%83%BD%E5%8F%8A%E6%94%B6%E5%85%A5",
-    "timestamp": "2026-12-03T04:29:11.368Z",
     "strategy": ".content-card__main"
   }
 ];
