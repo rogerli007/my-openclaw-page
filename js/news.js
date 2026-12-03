@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T03:26:15.722Z
+// Last updated: 2026-12-03T03:51:46.643Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Uber香港推按小時包車　6人車「XXL包車」1小時$400包15公里里程",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205120837397516288890136.jpeg/BPEbl5sLYxwccsvEYPgduaw3Le_jnDcCsC7LtLAuy7Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417661/uber%E9%A6%99%E6%B8%AF%E6%8E%A8%E6%8C%89%E5%B0%8F%E6%99%82%E5%8C%85%E8%BB%8A-6%E4%BA%BA%E8%BB%8A-xxl%E5%8C%85%E8%BB%8A-1%E5%B0%8F%E6%99%82-400%E5%8C%8515%E5%85%AC%E9%87%8C%E9%87%8C%E7%A8%8B",
+    "timestamp": "2026-12-03T03:51:46.643Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "雅曼達施菲9年婚姻結束　曾讚夫如陰陽互補　現稱離婚是正確決定",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204988189018689536453067.jpeg/TQU2I3TcSp1Qs-Kg8QWjk9ZO1OY_EkogB_u-HQf7vh0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417569/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%88%87%E6%8B%8D%E6%AA%94%E8%8A%92%E6%A0%BC%E5%85%88%E5%BE%8C%E9%80%9D%E4%B8%96-%E6%98%94%E4%B8%BB%E6%8C%81%E8%82%A1%E6%9D%B1%E6%9C%83%E7%89%87%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA-%E4%BB%96%E5%80%91%E9%87%8D%E8%81%9A%E4%BA%86",
     "timestamp": "2026-12-02T19:35:36.333Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴菲特與拍檔芒格先後逝世　昔主持股東會片掀回憶殺：他們重聚了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204988189018689536453067.jpeg/TQU2I3TcSp1Qs-Kg8QWjk9ZO1OY_EkogB_u-HQf7vh0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417569/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%88%87%E6%8B%8D%E6%AA%94%E8%8A%92%E6%A0%BC%E5%85%88%E5%BE%8C%E9%80%9D%E4%B8%96-%E6%98%94%E4%B8%BB%E6%8C%81%E8%82%A1%E6%9D%B1%E6%9C%83%E7%89%87%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA-%E4%BB%96%E5%80%91%E9%87%8D%E8%81%9A%E4%BA%86",
-    "timestamp": "2026-12-02T19:22:03.287Z",
     "strategy": ".content-card__main"
   }
 ];
