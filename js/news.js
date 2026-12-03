@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T23:23:13.647Z
+// Last updated: 2026-12-03T23:35:52.695Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "65歲婦手指變粗半年以為衰老　求醫驚揭晚期肺癌　附5大常見症狀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205115059429183488314085.jpeg/FfozxgBACIWI2E-6R8pQRjT2elPYA1LKet8193rfNfc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60416507/65%E6%AD%B2%E5%A9%A6%E6%89%8B%E6%8C%87%E8%AE%8A%E7%B2%97%E5%8D%8A%E5%B9%B4%E4%BB%A5%E7%82%BA%E8%A1%B0%E8%80%81-%E6%B1%82%E9%86%AB%E9%A9%9A%E6%8F%AD%E6%99%9A%E6%9C%9F%E8%82%BA%E7%99%8C-%E9%99%845%E5%A4%A7%E5%B8%B8%E8%A6%8B%E7%97%87%E7%8B%80",
+    "timestamp": "2026-12-03T23:35:52.695Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "玫瑰戰爭｜靈堂遺照為AI合成  馬國明加陳豪變成李尚正",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197604064225923072273419.jpeg/gFThz6AkinHFfFb_XTREBgPfhHBPzd_TDbdodQ23aHU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417992/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%9D%E8%88%87%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E5%A7%8B%E6%9C%AB%E6%99%82%E9%96%93%E7%B7%9A-%E9%A6%96%E5%85%AC%E9%96%8B%E8%AA%8D%E6%9B%BE%E5%87%BA%E8%BB%8C%E8%8B%B1%E5%81%89%E9%81%94%E5%85%AC%E5%8F%B8%E9%AB%98%E5%B1%A4",
     "timestamp": "2026-12-03T17:51:18.541Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "觀塘單位傳異味　消防爆門發現2貓1貓屍　愛協到場跟進",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205328743371902976130854.jpeg/GVYFshiIR2bqS1cqvIWn7RonUJgFO4jJSkwhIXBMISE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417991/%E8%A7%80%E5%A1%98%E5%96%AE%E4%BD%8D%E5%82%B3%E7%95%B0%E5%91%B3-%E6%B6%88%E9%98%B2%E7%88%86%E9%96%80%E7%99%BC%E7%8F%BE2%E8%B2%931%E8%B2%93%E5%B1%8D-%E6%84%9B%E5%8D%94%E5%88%B0%E5%A0%B4%E8%B7%9F%E9%80%B2",
-    "timestamp": "2026-12-03T17:37:37.085Z",
     "strategy": ".content-card__main"
   }
 ];
