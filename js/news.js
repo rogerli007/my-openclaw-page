@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T22:22:08.227Z
+// Last updated: 2026-12-03T22:36:40.518Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "雨夜之徒｜林過雲獄中鑽研紫微斗數　前懲教職員爆逢雨天焦躁不安",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205234318452985856754823.jpeg/RYseM9ZY1Tppr-4IsBaWpDZb7BLnB4A3pYDbrKWA26w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417840/%E9%9B%A8%E5%A4%9C%E4%B9%8B%E5%BE%92-%E6%9E%97%E9%81%8E%E9%9B%B2%E7%8D%84%E4%B8%AD%E9%91%BD%E7%A0%94%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8-%E5%89%8D%E6%87%B2%E6%95%99%E8%81%B7%E5%93%A1%E7%88%86%E9%80%A2%E9%9B%A8%E5%A4%A9%E7%84%A6%E8%BA%81%E4%B8%8D%E5%AE%89",
+    "timestamp": "2026-12-03T22:36:40.518Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕禮物2026｜點亮冬日造型的質感之選 盤點TUDOR四款矚目腕錶",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205316457353711616124358.jpeg/VWm_1zt8XzcQN8w2MLIHPCmGcF8NX8Yi-q2SaPqtkmg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416692/%E6%A3%89%E8%A2%AB%E4%BD%BF%E7%94%A8%E6%9C%9F%E9%99%90%E5%8F%AA%E6%9C%895%E5%B9%B4-5%E5%A4%A7%E6%9D%90%E8%B3%AA%E5%A3%BD%E5%91%BD%E5%A4%A7%E4%B8%8D%E5%90%8C-%E9%99%84%E6%B8%85%E6%B4%97%E5%8F%8A%E6%94%B6%E7%B4%8D%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-03T16:43:02.711Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "曼聯英超3連敗降班機率急升至近4成　紅魔鬼護級還有什麼本錢？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205305630911369216796045.jpeg/vdat-1Ftzeb2Tvp_-SauamTtzm2BsYWGo835RqPN-UY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417985/%E6%9B%BC%E8%81%AF%E8%8B%B1%E8%B6%853%E9%80%A3%E6%95%97%E9%99%8D%E7%8F%AD%E6%A9%9F%E7%8E%87%E6%80%A5%E5%8D%87%E8%87%B3%E8%BF%914%E6%88%90-%E7%B4%85%E9%AD%94%E9%AC%BC%E8%AD%B7%E7%B4%9A%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%AC%E9%8C%A2",
-    "timestamp": "2026-12-03T16:25:06.714Z",
     "strategy": ".content-card__main"
   }
 ];
