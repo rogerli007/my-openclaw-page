@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T09:27:33.461Z
+// Last updated: 2026-12-03T09:53:06.091Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "我的有罪之人｜任時完「變色龍式」穿衣密碼曝光　遇危機必穿紅衣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205172111820197888065284.png/DDEt91cr_Rp7Rg8cuEv0ifEhMvPe4qJbwur_xcLq_8U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417672/%E6%88%91%E7%9A%84%E6%9C%89%E7%BD%AA%E4%B9%8B%E4%BA%BA-%E4%BB%BB%E6%99%82%E5%AE%8C-%E8%AE%8A%E8%89%B2%E9%BE%8D%E5%BC%8F-%E7%A9%BF%E8%A1%A3%E5%AF%86%E7%A2%BC%E6%9B%9D%E5%85%89-%E9%81%87%E5%8D%B1%E6%A9%9F%E5%BF%85%E7%A9%BF%E7%B4%85%E8%A1%A3",
+    "timestamp": "2026-12-03T09:53:06.091Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京JR案｜疑犯據報拒走出拘留所改書面送檢　宿友爆原定今周返國",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204968907052421120897036.jpeg/1OL34j0clsXkXWekMtRj3aTrGs7ELXTzHW6GNB1uhjQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417564/%E6%9D%B1%E4%BA%ACjr%E6%9C%88%E5%8F%B0%E6%A1%88-%E5%A5%B3%E6%AD%BB%E8%80%85%E7%85%A7%E7%89%87%E6%9B%9D%E5%85%89-%E5%B8%82%E6%B0%91%E7%AB%99%E5%A4%96%E6%82%BC%E5%BF%B5-%E6%9C%89%E4%B8%AD%E5%9C%8B%E7%95%99%E5%AD%B8%E7%94%9F%E7%8D%BB%E8%8A%B1",
     "timestamp": "2026-12-03T01:44:24.068Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "來稿｜當AI學會偽造人臉與聲音　如何守住人的權利與尊嚴？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204841278836051968052873.jpeg/OdId9grZnbnfblITTtzbNaPaAlrL5OW_nnlFTZ55RU0?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E8%AB%96%E5%A3%87/60417271/%E4%BE%86%E7%A8%BF-%E7%95%B6ai%E5%AD%B8%E6%9C%83%E5%81%BD%E9%80%A0%E4%BA%BA%E8%87%89%E8%88%87%E8%81%B2%E9%9F%B3-%E5%A6%82%E4%BD%95%E5%AE%88%E4%BD%8F%E4%BA%BA%E7%9A%84%E6%AC%8A%E5%88%A9%E8%88%87%E5%B0%8A%E5%9A%B4",
-    "timestamp": "2026-12-03T01:20:26.301Z",
     "strategy": ".content-card__main"
   }
 ];
