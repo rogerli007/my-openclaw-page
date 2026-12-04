@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T17:19:22.434Z
+// Last updated: 2026-12-04T17:59:04.642Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元朗大棠明年1.27辦北都熱氣球節　主辦測試載客升空　冀通過發牌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205654338211418112820743.jpeg/XEuiv9RmxC-1ejiVs3iHNx8jYWSmqL-NJouQaw-LkGs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418410/%E5%85%83%E6%9C%97%E5%A4%A7%E6%A3%A0%E6%98%8E%E5%B9%B41-27%E8%BE%A6%E5%8C%97%E9%83%BD%E7%86%B1%E6%B0%A3%E7%90%83%E7%AF%80-%E4%B8%BB%E8%BE%A6%E6%B8%AC%E8%A9%A6%E8%BC%89%E5%AE%A2%E5%8D%87%E7%A9%BA-%E5%86%80%E9%80%9A%E9%81%8E%E7%99%BC%E7%89%8C",
+    "timestamp": "2026-12-04T17:59:04.642Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申揭名字由來：原名「方勁申」 象徵有力的猴子",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193427909780443136506273.jpeg/lmr4SP1YdcO2otPoUYwPduzoecqsDJUv1zzRju080Y4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418365/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%B7%A5%E6%A5%AD%E9%82%A8%E5%B7%A5%E5%9C%B0%E7%99%BC%E7%8F%BE%E6%87%B7%E7%96%91%E5%AD%90%E5%BD%88-%E8%AD%A6%E6%AA%A2%E8%B5%B0%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-04T10:45:35.735Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "謝玲玲重提與林建岳離婚「化危機為轉機」　疑隔空勉勵愛女林恬兒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205582324750618624548376.jpeg/50kEbxIeUS_rhPQbqvSLtZXX98f8S3YkVP6bq1T-m6s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418328/%E8%AC%9D%E7%8E%B2%E7%8E%B2%E9%87%8D%E6%8F%90%E8%88%87%E6%9E%97%E5%BB%BA%E5%B2%B3%E9%9B%A2%E5%A9%9A-%E5%8C%96%E5%8D%B1%E6%A9%9F%E7%82%BA%E8%BD%89%E6%A9%9F-%E7%96%91%E9%9A%94%E7%A9%BA%E5%8B%89%E5%8B%B5%E6%84%9B%E5%A5%B3%E6%9E%97%E6%81%AC%E5%85%92",
-    "timestamp": "2026-12-04T10:20:51.345Z",
     "strategy": ".content-card__main"
   }
 ];
