@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T15:58:58.204Z
+// Last updated: 2026-12-04T16:22:14.998Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Android用家注意：新型木馬「TZRat」偷播螢幕　竊取網銀及驗證碼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205220877126340608462590.jpeg/ZO5uzWNn1V4uA7S13i1OJvOIKMUyiiz0NC-qrTQvqq0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60417870/android%E7%94%A8%E5%AE%B6%E6%B3%A8%E6%84%8F-%E6%96%B0%E5%9E%8B%E6%9C%A8%E9%A6%AC-tzrat-%E5%81%B7%E6%92%AD%E8%9E%A2%E5%B9%95-%E7%AB%8A%E5%8F%96%E7%B6%B2%E9%8A%80%E5%8F%8A%E9%A9%97%E8%AD%89%E7%A2%BC",
+    "timestamp": "2026-12-04T16:22:14.998Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "土瓜灣的士撞女途人　傷者倒地清醒送院　警不排除行人衝紅燈肇禍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202312319388880896327491.jpeg/IUelUKmt3P7qvyu8Kv44ksHN6fDjfLU2W7E5zVuxOc0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60406116/pokefest-2026-%E9%81%8E%E8%90%AC%E5%91%8E%E5%8D%A1%E5%B1%95d2%E8%88%89%E8%A1%8C-%E7%8D%A8%E5%AE%B6%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88%E5%85%A5%E5%A0%B4-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90",
     "timestamp": "2026-12-04T09:21:42.937Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "專訪|寫《大狀王》後竟搞綁架？高世章親自填詞打造《狼狽行動》",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205561033591099392971850.jpeg/URquk57VU5gtToJXErEwP3LIi2y0CENYC73q-Qu96vk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60418219/%E5%B0%88%E8%A8%AA-%E5%AF%AB-%E5%A4%A7%E7%8B%80%E7%8E%8B-%E5%BE%8C%E7%AB%9F%E6%90%9E%E7%B6%81%E6%9E%B6-%E9%AB%98%E4%B8%96%E7%AB%A0%E8%A6%AA%E8%87%AA%E5%A1%AB%E8%A9%9E%E6%89%93%E9%80%A0-%E7%8B%BC%E7%8B%BD%E8%A1%8C%E5%8B%95",
-    "timestamp": "2026-12-04T08:59:21.962Z",
     "strategy": ".content-card__main"
   }
 ];
