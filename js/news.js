@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T03:37:19.756Z
+// Last updated: 2026-12-04T03:48:24.643Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國家憲法日｜林定國：憲法與特區血脈相連　須共同捍衛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205484130175815680902876.jpeg/GhDhniwJ1M1Drz0P6VCJlgokv8YVlz-1e0_6xntP-sY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418094/%E5%9C%8B%E5%AE%B6%E6%86%B2%E6%B3%95%E6%97%A5-%E6%9E%97%E5%AE%9A%E5%9C%8B-%E6%86%B2%E6%B3%95%E8%88%87%E7%89%B9%E5%8D%80%E8%A1%80%E8%84%88%E7%9B%B8%E9%80%A3-%E9%A0%88%E5%85%B1%E5%90%8C%E6%8D%8D%E8%A1%9B",
+    "timestamp": "2026-12-04T03:48:24.643Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2027年會有好運嗎？選1字測未來大運　財富事業家庭出現重大轉機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205156867324514304305824.jpeg/PrdUJ98pOuxP0AAIGmc1kMHlVS2GTR8oIzXn3CM159w",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418001/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E5%85%A9%E8%A2%AB%E6%8D%95%E7%94%B7%E8%A2%AB%E6%9A%AB%E6%8E%A7-%E6%A1%88%E4%BB%B6%E4%BB%8A%E6%97%A5%E6%8F%90%E5%A0%82",
     "timestamp": "2026-12-03T21:33:54.013Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紅磡$1200萬勞力士劫案｜兩被捕男被暫控　案件今日提堂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205156867324514304305824.jpeg/PrdUJ98pOuxP0AAIGmc1kMHlVS2GTR8oIzXn3CM159w",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418001/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E5%85%A9%E8%A2%AB%E6%8D%95%E7%94%B7%E8%A2%AB%E6%9A%AB%E6%8E%A7-%E6%A1%88%E4%BB%B6%E4%BB%8A%E6%97%A5%E6%8F%90%E5%A0%82",
-    "timestamp": "2026-12-03T21:21:34.802Z",
     "strategy": ".content-card__main"
   }
 ];
