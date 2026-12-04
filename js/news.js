@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T22:29:45.638Z
+// Last updated: 2026-12-04T22:45:10.857Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約華人移民遭童黨毆打重創　9天後傷重不治　美媒曝光施襲影片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205770179879899136356729.jpeg/vZNzl8Jqeg1STUNhihMe02fjM-y1hXeyZYh48GWIePA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418434/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E7%A7%BB%E6%B0%91%E9%81%AD%E7%AB%A5%E9%BB%A8%E6%AF%86%E6%89%93%E9%87%8D%E5%89%B5-9%E5%A4%A9%E5%BE%8C%E5%82%B7%E9%87%8D%E4%B8%8D%E6%B2%BB-%E7%BE%8E%E5%AA%92%E6%9B%9D%E5%85%89%E6%96%BD%E8%A5%B2%E5%BD%B1%E7%89%87",
+    "timestamp": "2026-12-04T22:45:10.857Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "環球視野‧智領新局：全天候投資策略投資活動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240609/876441219448705024728539.jpeg/GOLS7H7LtYNRu5dEI-WrtSxj--soeOs6lClf_JQpX_w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418421/%E9%A7%90%E6%97%A5%E7%BE%8E%E8%BB%8D%E6%87%89%E5%B0%8D%E5%A3%AB%E5%85%B5%E4%B8%8D%E7%95%B6%E8%A1%8C%E7%82%BA-12%E6%9C%887%E6%97%A5%E8%B5%B7%E6%94%B6%E7%B7%8A%E9%80%B2%E5%87%BA%E9%85%92%E5%90%A7%E6%99%82%E9%99%90%E7%A6%81%E4%BB%A4",
     "timestamp": "2026-12-04T16:59:19.089Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "駐日美軍應對士兵不當行為　12月7日起收緊進出酒吧時限禁令",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240609/876441219448705024728539.jpeg/GOLS7H7LtYNRu5dEI-WrtSxj--soeOs6lClf_JQpX_w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418421/%E9%A7%90%E6%97%A5%E7%BE%8E%E8%BB%8D%E6%87%89%E5%B0%8D%E5%A3%AB%E5%85%B5%E4%B8%8D%E7%95%B6%E8%A1%8C%E7%82%BA-12%E6%9C%887%E6%97%A5%E8%B5%B7%E6%94%B6%E7%B7%8A%E9%80%B2%E5%87%BA%E9%85%92%E5%90%A7%E6%99%82%E9%99%90%E7%A6%81%E4%BB%A4",
-    "timestamp": "2026-12-04T16:44:55.551Z",
     "strategy": ".content-card__main"
   }
 ];
