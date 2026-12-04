@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T21:59:09.250Z
+// Last updated: 2026-12-04T22:18:36.804Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "環球視野‧智領新局：全天候投資策略投資活動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502165624295424628734.jpeg/F18VXJsXgyZ_kpyxqt4JzSOg_JROfQ0Ys17LUbNey1E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417378/%E7%92%B0%E7%90%83%E8%A6%96%E9%87%8E-%E6%99%BA%E9%A0%98%E6%96%B0%E5%B1%80-%E5%85%A8%E5%A4%A9%E5%80%99%E6%8A%95%E8%B3%87%E7%AD%96%E7%95%A5%E6%8A%95%E8%B3%87%E6%B4%BB%E5%8B%95",
+    "timestamp": "2026-12-04T22:18:36.804Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜今日初時有一兩陣雨　市區最高氣溫27度　下周逐步轉涼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205220877126340608462590.jpeg/ZO5uzWNn1V4uA7S13i1OJvOIKMUyiiz0NC-qrTQvqq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60417870/android%E7%94%A8%E5%AE%B6%E6%B3%A8%E6%84%8F-%E6%96%B0%E5%9E%8B%E6%9C%A8%E9%A6%AC-tzrat-%E5%81%B7%E6%92%AD%E8%9E%A2%E5%B9%95-%E7%AB%8A%E5%8F%96%E7%B6%B2%E9%8A%80%E5%8F%8A%E9%A9%97%E8%AD%89%E7%A2%BC",
     "timestamp": "2026-12-04T16:22:14.998Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "土瓜灣的士撞女途人　傷者倒地清醒送院　警不排除行人衝紅燈肇禍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205666604289888256318762.jpeg/BbMXI6BlaogCnrIt5u6iG15lCvjmF6pnDTV1Tw01dU8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418420/%E5%9C%9F%E7%93%9C%E7%81%A3%E7%9A%84%E5%A3%AB%E6%92%9E%E5%A5%B3%E9%80%94%E4%BA%BA-%E5%82%B7%E8%80%85%E5%80%92%E5%9C%B0%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2-%E8%AD%A6%E4%B8%8D%E6%8E%92%E9%99%A4%E8%A1%8C%E4%BA%BA%E8%A1%9D%E7%B4%85%E7%87%88%E8%82%87%E7%A6%8D",
-    "timestamp": "2026-12-04T15:58:58.204Z",
     "strategy": ".content-card__main"
   }
 ];
