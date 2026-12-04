@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T11:59:17.918Z
+// Last updated: 2026-12-04T12:49:29.682Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張｜食環蛇王13人下場曝光　陸偉雄警告：革職失長俸臨尾香",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205621469569093632718693.png/d8BDKzrDZmxyeU4nJwt6-ziz4VtfC3qn5jZ-FeY2fhU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418386/%E6%9D%B1%E5%BC%B5-%E9%A3%9F%E7%92%B0%E8%9B%87%E7%8E%8B13%E4%BA%BA%E4%B8%8B%E5%A0%B4%E6%9B%9D%E5%85%89-%E9%99%B8%E5%81%89%E9%9B%84%E8%AD%A6%E5%91%8A-%E9%9D%A9%E8%81%B7%E5%A4%B1%E9%95%B7%E4%BF%B8%E8%87%A8%E5%B0%BE%E9%A6%99",
+    "timestamp": "2026-12-04T12:49:29.682Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "24歲湖南女主播遭入室殺害　30歲男爬窗入屋疑謀財案件細節曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205486705780461568208615.jpeg/f0B4tD9CnDrgYgR8at-ndAXYNbmUcWHvlfGInZXxiJ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60418061/%E5%A4%A7%E5%9D%91%E9%80%B1%E6%9C%AB%E5%A5%BD%E5%8E%BB%E8%99%95-victorinox%E9%99%90%E5%AE%9A%E5%BA%97%E5%85%8D%E8%B2%BB%E5%8D%B0%E6%98%8E%E4%BF%A1%E7%89%87%E5%85%BC%E8%87%AA%E8%A8%82%E8%BB%8D%E5%88%80%E6%98%8E%E4%BF%A1%E7%89%87",
     "timestamp": "2026-12-04T05:45:21.331Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案判刑│鄺球3父子謀殺罪成　法官為何稱「本案是屠殺」？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205512355815886848172653.jpeg/McBS82gGjRr7cOeH1Hn8ZqA4abJShg3Ljf7CyI3-wsg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418142/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-%E9%84%BA%E7%90%833%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90-%E6%B3%95%E5%AE%98%E7%82%BA%E4%BD%95%E7%A8%B1-%E6%9C%AC%E6%A1%88%E6%98%AF%E5%B1%A0%E6%AE%BA",
-    "timestamp": "2026-12-04T05:32:21.065Z",
     "strategy": ".content-card__main"
   }
 ];
