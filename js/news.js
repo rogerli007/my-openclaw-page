@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T04:20:57.267Z
+// Last updated: 2026-12-04T04:45:48.176Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜3人非法處理屍體罪成　囚3年9個月至7年　鄺球刑期最長",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186398705092136960794650.png/3_TqH2qEgNT0332cNj6tNrPFKLZUL6lHTEqKfUxKin0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418130/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-3%E4%BA%BA%E9%9D%9E%E6%B3%95%E8%99%95%E7%90%86%E5%B1%8D%E9%AB%94%E7%BD%AA%E6%88%90-%E5%9B%9A3%E5%B9%B49%E5%80%8B%E6%9C%88%E8%87%B37%E5%B9%B4-%E9%84%BA%E7%90%83%E5%88%91%E6%9C%9F%E6%9C%80%E9%95%B7",
+    "timestamp": "2026-12-04T04:45:48.176Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩京十五日｜央視轉文匯報劇評掀熱議　批主角光環過重淡化小人物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199696290733101056849215.jpeg/u-ROIfXZ0Q10s_TyDgLiKjJirtwZRT52Mxa9mTMWvZk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60408626/%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A92026-%E9%BB%9E%E4%BA%AE%E5%86%AC%E6%97%A5%E9%80%A0%E5%9E%8B%E7%9A%84%E8%B3%AA%E6%84%9F%E4%B9%8B%E9%81%B8-%E7%9B%A4%E9%BB%9Etudor%E5%9B%9B%E6%AC%BE%E7%9F%9A%E7%9B%AE%E8%85%95%E9%8C%B6",
     "timestamp": "2026-12-03T22:22:08.227Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大角咀老人院七旬男院友火燒尿片擲床　九旬女院友腳傷　阿伯被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205397449984708608813206.jpeg/6eOCWjRYR5InA7l_RTJgAm9LCB_I_Z60jIhOBYyITgU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418004/%E5%A4%A7%E8%A7%92%E5%92%80%E8%80%81%E4%BA%BA%E9%99%A2%E4%B8%83%E6%97%AC%E7%94%B7%E9%99%A2%E5%8F%8B%E7%81%AB%E7%87%92%E5%B0%BF%E7%89%87%E6%93%B2%E5%BA%8A-%E4%B9%9D%E6%97%AC%E5%A5%B3%E9%99%A2%E5%8F%8B%E8%85%B3%E5%82%B7-%E9%98%BF%E4%BC%AF%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-03T21:59:16.559Z",
     "strategy": ".content-card__main"
   }
 ];
