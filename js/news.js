@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T17:59:04.642Z
+// Last updated: 2026-12-04T18:22:39.352Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港會計師公會資訊系統遭黑客入侵　11萬名會員資料被非法盜取",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205705003113648128439806.jpeg/Ndt3DGsHBUqqCOehl88H16OyI24ZfospW-3ZCWHt2Qk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418429/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-11%E8%90%AC%E5%90%8D%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E8%A2%AB%E9%9D%9E%E6%B3%95%E7%9B%9C%E5%8F%96",
+    "timestamp": "2026-12-04T18:22:39.352Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "元朗大棠明年1.27辦北都熱氣球節　主辦測試載客升空　冀通過發牌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205594983160090624831452.jpeg/_x0Bg_PGU1_8uwHFDmeiov5CFSZ6a0Hi36ESHN-hEhw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418361/%E8%A7%80%E5%A1%98%E5%96%AE%E4%BD%8D%E9%81%BA3%E6%B4%BB%E8%B2%931%E8%B2%93%E5%B1%8D%E5%82%B3%E7%95%B0%E5%91%B3-%E8%AD%A6%E6%8B%9833%E6%AD%B2%E5%A5%B3%E4%B8%BB%E4%BA%BA%E6%B6%89%E6%AE%98%E9%85%B7%E5%B0%8D%E5%BE%85%E5%8B%95%E7%89%A9",
     "timestamp": "2026-12-04T10:59:13.683Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "將軍澳工業邨工地發現懷疑子彈　警檢走調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193427909780443136506273.jpeg/lmr4SP1YdcO2otPoUYwPduzoecqsDJUv1zzRju080Y4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418365/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%B7%A5%E6%A5%AD%E9%82%A8%E5%B7%A5%E5%9C%B0%E7%99%BC%E7%8F%BE%E6%87%B7%E7%96%91%E5%AD%90%E5%BD%88-%E8%AD%A6%E6%AA%A2%E8%B5%B0%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-04T10:45:35.735Z",
     "strategy": ".content-card__main"
   }
 ];
