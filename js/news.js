@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T13:45:24.993Z
+// Last updated: 2026-12-04T13:59:29.679Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案・一片看清｜52日審訊全紀錄　鄺家三父子謀殺罪成囚終身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205610599447269376193275.jpeg/ZndcVLWiS9IXjS1cdZMw-D22AJlnk38CrkRCAq5EQgI",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418292/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E4%B8%80%E7%89%87%E7%9C%8B%E6%B8%85-52%E6%97%A5%E5%AF%A9%E8%A8%8A%E5%85%A8%E7%B4%80%E9%8C%84-%E9%84%BA%E5%AE%B6%E4%B8%89%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90%E5%9B%9A%E7%B5%82%E8%BA%AB",
+    "timestamp": "2026-12-04T13:59:29.679Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吳彥祖爆拍《旺角黑夜》特別妒忌張栢芝　點名激讚：就一個天才",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205530430271393792185942.jpeg/YSFAzLGyUcInYV6V7DYOXa1T1eB10rWKtVeU_LVXlPw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418191/%E6%B8%B8%E6%B3%B3%E7%9F%AD%E6%B1%A0%E4%B8%96%E9%8C%A6%E8%B3%BD-%E4%B8%AD%E5%9C%8B%E9%9A%8A%E5%96%AE%E6%97%A5%E6%91%98%E5%85%A9%E9%87%91-%E5%BC%B5%E5%B1%95%E7%A2%A9%E7%A0%B4%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84%E5%94%90%E9%8C%A2%E5%A9%B7%E8%A1%9B%E5%86%95",
     "timestamp": "2026-12-04T07:21:17.658Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傳字節最大境外數據中心受阻！　美晶片禁令引93億貸款急煞停",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260916/1176950281330495488631805.jpeg/N5UpgW8IAwRB0flxUynYRyBhZOCSgeTJV7e-LFe3viw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60418198/%E5%82%B3%E5%AD%97%E7%AF%80%E6%9C%80%E5%A4%A7%E5%A2%83%E5%A4%96%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83%E5%8F%97%E9%98%BB-%E7%BE%8E%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E5%BC%9593%E5%84%84%E8%B2%B8%E6%AC%BE%E6%80%A5%E7%85%9E%E5%81%9C",
-    "timestamp": "2026-12-04T06:52:44.956Z",
     "strategy": ".content-card__main"
   }
 ];
