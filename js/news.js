@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T18:22:39.352Z
+// Last updated: 2026-12-04T18:35:42.464Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港會計師公會資訊系統遭黑客入侵　11萬人個人資料外洩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205705003113648128439806.jpeg/Ndt3DGsHBUqqCOehl88H16OyI24ZfospW-3ZCWHt2Qk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418429/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-11%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9",
+    "timestamp": "2026-12-04T18:35:42.464Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港會計師公會資訊系統遭黑客入侵　11萬名會員資料被非法盜取",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205572632875896832390642.jpeg/qQ3HVHdwb5_lcheq0wJB8tk99XQX9EFlzvQij870Io8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60417758/%E7%9B%B4%E6%92%83dior-beauty%E8%81%96%E8%AA%95%E7%94%9C%E8%9C%9C%E5%A4%A2%E5%B7%A5%E5%A0%B4-7%E7%B1%B3%E9%AB%98%E8%96%91%E9%A4%85%E8%81%96%E8%AA%95%E6%A8%B9-%E7%B5%95%E4%BD%B3%E6%89%93%E5%8D%A1%E6%94%BB%E7%95%A5",
     "timestamp": "2026-12-04T11:19:44.676Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "觀塘單位遺3活貓1貓屍傳異味　警拘33歲女主人涉殘酷對待動物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205594983160090624831452.jpeg/_x0Bg_PGU1_8uwHFDmeiov5CFSZ6a0Hi36ESHN-hEhw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418361/%E8%A7%80%E5%A1%98%E5%96%AE%E4%BD%8D%E9%81%BA3%E6%B4%BB%E8%B2%931%E8%B2%93%E5%B1%8D%E5%82%B3%E7%95%B0%E5%91%B3-%E8%AD%A6%E6%8B%9833%E6%AD%B2%E5%A5%B3%E4%B8%BB%E4%BA%BA%E6%B6%89%E6%AE%98%E9%85%B7%E5%B0%8D%E5%BE%85%E5%8B%95%E7%89%A9",
-    "timestamp": "2026-12-04T10:59:13.683Z",
     "strategy": ".content-card__main"
   }
 ];
