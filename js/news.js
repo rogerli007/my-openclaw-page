@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T02:26:37.541Z
+// Last updated: 2026-12-04T02:47:52.010Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜九三閱兵｢53431｣正名｢攻擊-12｣　首亮相珠海航展重協同組網",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205466567786106880037824.png/Wj6YSaLlk49uyOXyzCFv79MJ27bEUrawFZyALxWcgC8",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418035/%E6%9C%89%E7%89%87-%E4%B9%9D%E4%B8%89%E9%96%B1%E5%85%B5-53431-%E6%AD%A3%E5%90%8D-%E6%94%BB%E6%93%8A-12-%E9%A6%96%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E9%87%8D%E5%8D%94%E5%90%8C%E7%B5%84%E7%B6%B2",
+    "timestamp": "2026-12-04T02:47:52.010Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "優化公務員紀律機制生效　楊何蓓茵：堵塞用心不良者拖延逃避漏洞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205371453415886848976850.jpeg/ZgZzAnggJbyfMepW1_LqB1QirPSynM6-3M6tedzOrXk",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417999/%E5%B1%AF%E9%96%80%E6%B8%AF%E9%90%B5%E5%B7%B4%E5%A3%AB%E7%96%91%E5%B0%BF%E8%A2%8B%E8%B5%B7%E7%81%AB-%E5%A5%B3%E4%B9%98%E5%AE%A2%E9%82%8A%E5%95%8F%E9%82%8A%E8%B8%A9%E6%92%B2%E7%81%AB-%E6%9C%89%E5%86%87%E6%BB%85%E7%81%AB%E7%AD%92-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-03T20:37:05.447Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳公開聽證會｜特朗普發文力挺　斥質詢民主黨參議員誠信破產",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
-    "timestamp": "2026-12-03T20:22:38.920Z",
     "strategy": ".content-card__main"
   }
 ];
