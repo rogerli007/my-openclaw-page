@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T00:49:19.651Z
+// Last updated: 2026-12-04T01:32:17.040Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WSJ爆魯比奧閉門潑冷水　普京無意結束俄烏戰爭　白宮陷分歧",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418012/wsj%E7%88%86%E9%AD%AF%E6%AF%94%E5%A5%A7%E9%96%89%E9%96%80%E6%BD%91%E5%86%B7%E6%B0%B4-%E6%99%AE%E4%BA%AC%E7%84%A1%E6%84%8F%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E7%99%BD%E5%AE%AE%E9%99%B7%E5%88%86%E6%AD%A7",
+    "timestamp": "2026-12-04T01:32:17.040Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國際刑警大會｜在港圓滿閉幕會旗交卡塔爾　通過打擊AI網罪等決議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
     "timestamp": "2026-12-03T19:47:21.732Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎單身9年領悟無條件的愛：從愛貓身上學會不求回報的幸福",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409392817410048683045.jpeg/oHjdjsyqxHkyMjtGI7PuJ-YjJhyYk0qF7XRzx-10c8c",
-    "url": "https://www.hk01.com/01TV/60416007/%E5%82%85%E7%A9%8E%E5%96%AE%E8%BA%AB9%E5%B9%B4%E9%A0%98%E6%82%9F%E7%84%A1%E6%A2%9D%E4%BB%B6%E7%9A%84%E6%84%9B-%E5%BE%9E%E6%84%9B%E8%B2%93%E8%BA%AB%E4%B8%8A%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%B1%82%E5%9B%9E%E5%A0%B1%E7%9A%84%E5%B9%B8%E7%A6%8F",
-    "timestamp": "2026-12-03T19:21:01.940Z",
     "strategy": ".content-card__main"
   }
 ];
