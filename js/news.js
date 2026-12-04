@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T11:19:44.676Z
+// Last updated: 2026-12-04T11:46:02.087Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城迴旋處私家車撞欄剷草地　據悉避警追截失事　司機被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205602896587001856873214.jpeg/quEL40YVtbVHMKXarClVC60TwgUWZK5AU_OQeFPzkHg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418371/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E8%BF%B4%E6%97%8B%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84%E5%89%B7%E8%8D%89%E5%9C%B0-%E6%93%9A%E6%82%89%E9%81%BF%E8%AD%A6%E8%BF%BD%E6%88%AA%E5%A4%B1%E4%BA%8B-%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-04T11:46:02.087Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "直撃Dior Beauty聖誕甜蜜夢工場！7米高薑餅聖誕樹、絕佳打卡攻略",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205478394561564672259713.jpeg/8ao2KH3wOTvquxkcOifNAvQyNJKCO9oaHKp8mRyqfJk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418067/lululemon%E8%A9%A6%E8%A1%A3%E5%BE%8C%E9%A1%A7%E5%AE%A2%E8%A2%AB%E7%95%B6%E5%A0%B4%E6%90%9C%E8%A2%8B-%E5%93%81%E7%89%8C%E6%96%B9%E8%A7%A3%E5%83%B1%E6%B6%89%E4%BA%8B%E4%BF%9D%E5%AE%89%E5%85%BC%E8%B3%A0%E5%84%9F%E8%90%AC%E5%85%83",
     "timestamp": "2026-12-04T05:21:15.231Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中環廣場頂藏巨型時鐘　4格燈柱解密　天文台認證！抬頭即知幾點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205505346672529408261890.jpeg/zaY4VyJv9Dki-oQsuyJ98M1XwWqLwrvFI1zeliNc3pY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60417866/%E4%B8%AD%E7%92%B0%E5%BB%A3%E5%A0%B4%E9%A0%82%E8%97%8F%E5%B7%A8%E5%9E%8B%E6%99%82%E9%90%98-4%E6%A0%BC%E7%87%88%E6%9F%B1%E8%A7%A3%E5%AF%86-%E5%A4%A9%E6%96%87%E5%8F%B0%E8%AA%8D%E8%AD%89-%E6%8A%AC%E9%A0%AD%E5%8D%B3%E7%9F%A5%E5%B9%BE%E9%BB%9E",
-    "timestamp": "2026-12-04T04:58:59.261Z",
     "strategy": ".content-card__main"
   }
 ];
