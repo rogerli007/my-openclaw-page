@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T05:32:21.065Z
+// Last updated: 2026-12-04T05:45:21.331Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大坑週末好去處！Victorinox限定店免費印明信片兼自訂軍刀明信片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205486705780461568208615.jpeg/f0B4tD9CnDrgYgR8at-ndAXYNbmUcWHvlfGInZXxiJ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60418061/%E5%A4%A7%E5%9D%91%E9%80%B1%E6%9C%AB%E5%A5%BD%E5%8E%BB%E8%99%95-victorinox%E9%99%90%E5%AE%9A%E5%BA%97%E5%85%8D%E8%B2%BB%E5%8D%B0%E6%98%8E%E4%BF%A1%E7%89%87%E5%85%BC%E8%87%AA%E8%A8%82%E8%BB%8D%E5%88%80%E6%98%8E%E4%BF%A1%E7%89%87",
+    "timestamp": "2026-12-04T05:45:21.331Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案判刑│鄺球3父子謀殺罪成　法官為何稱「本案是屠殺」？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205325972727926784541289.jpeg/zx4KzQNxi7CvLSLqxEKfflF_pRnhQmtTgX1HNoF9RzY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417993/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E9%9D%88%E5%A0%82%E9%81%BA%E7%85%A7%E7%82%BAai%E5%90%88%E6%88%90-%E9%A6%AC%E5%9C%8B%E6%98%8E%E5%8A%A0%E9%99%B3%E8%B1%AA%E8%AE%8A%E6%88%90%E6%9D%8E%E5%B0%9A%E6%AD%A3",
     "timestamp": "2026-12-03T23:23:13.647Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "雨夜之徒｜林過雲獄中鑽研紫微斗數　前懲教職員爆逢雨天焦躁不安",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205234318452985856754823.jpeg/RYseM9ZY1Tppr-4IsBaWpDZb7BLnB4A3pYDbrKWA26w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417840/%E9%9B%A8%E5%A4%9C%E4%B9%8B%E5%BE%92-%E6%9E%97%E9%81%8E%E9%9B%B2%E7%8D%84%E4%B8%AD%E9%91%BD%E7%A0%94%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8-%E5%89%8D%E6%87%B2%E6%95%99%E8%81%B7%E5%93%A1%E7%88%86%E9%80%A2%E9%9B%A8%E5%A4%A9%E7%84%A6%E8%BA%81%E4%B8%8D%E5%AE%89",
-    "timestamp": "2026-12-03T22:54:06.347Z",
     "strategy": ".content-card__main"
   }
 ];
