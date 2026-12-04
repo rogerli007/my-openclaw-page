@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T06:52:44.956Z
+// Last updated: 2026-12-04T07:21:17.658Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "游泳短池世錦賽｜中國隊單日摘兩金　張展碩破世界紀錄唐錢婷衛冕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205530430271393792185942.jpeg/YSFAzLGyUcInYV6V7DYOXa1T1eB10rWKtVeU_LVXlPw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418191/%E6%B8%B8%E6%B3%B3%E7%9F%AD%E6%B1%A0%E4%B8%96%E9%8C%A6%E8%B3%BD-%E4%B8%AD%E5%9C%8B%E9%9A%8A%E5%96%AE%E6%97%A5%E6%91%98%E5%85%A9%E9%87%91-%E5%BC%B5%E5%B1%95%E7%A2%A9%E7%A0%B4%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84%E5%94%90%E9%8C%A2%E5%A9%B7%E8%A1%9B%E5%86%95",
+    "timestamp": "2026-12-04T07:21:17.658Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳字節最大境外數據中心受阻！　美晶片禁令引93億貸款急煞停",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/1678065/org/8fa76c10b3c9584cd72b5d790e13d7b6.jpg/3fnDdIogIun_x4SbAg2D-1HXo0EoFXMarZKHt62Sh7c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60417901/%E5%BC%B7%E7%A9%8D%E9%87%9111%E6%9C%88%E4%BA%BA%E5%9D%87%E8%9D%95%E8%BF%917%E5%8D%83-%E7%A9%8D%E9%87%91%E8%A9%95%E7%B4%9A%E7%B1%B2%E5%AD%B8%E5%B7%B4%E8%8F%B2%E7%89%B9-%E5%A0%85%E5%AE%88%E9%95%B7%E7%B7%9A%E6%8A%95%E8%B3%87%E7%B4%80%E5%BE%8B",
     "timestamp": "2026-12-04T00:00:10.754Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "【今日睇乜】梁家輝衛詩雅《空槍》Netflix上架　TVB《逐玉》結局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205232102295998464219053.jpeg/sOOf__JnkU9PJWthOQncpgjdDum1ARldZ6lE-WepRPk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417928/%E4%BB%8A%E6%97%A5%E7%9D%87%E4%B9%9C-%E6%A2%81%E5%AE%B6%E8%BC%9D%E8%A1%9B%E8%A9%A9%E9%9B%85-%E7%A9%BA%E6%A7%8D-netflix%E4%B8%8A%E6%9E%B6-tvb-%E9%80%90%E7%8E%89-%E7%B5%90%E5%B1%80",
-    "timestamp": "2026-12-03T23:47:17.618Z",
     "strategy": ".content-card__main"
   }
 ];
