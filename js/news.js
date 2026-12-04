@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T14:45:28.699Z
+// Last updated: 2026-12-04T14:59:12.728Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜尖沙咀兩地牌私家車疑行錯路逆線　黃格仔倒車轉彎情況驚險",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205655407737966592930175.jpeg/dtSK7-jMTQ7f7WCDPgKTZK_PVkPGLldMOMuJhTjLiYU",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418409/%E6%9C%89%E7%89%87-%E5%B0%96%E6%B2%99%E5%92%80%E5%85%A9%E5%9C%B0%E7%89%8C%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%96%91%E8%A1%8C%E9%8C%AF%E8%B7%AF%E9%80%86%E7%B7%9A-%E9%BB%83%E6%A0%BC%E4%BB%94%E5%80%92%E8%BB%8A%E8%BD%89%E5%BD%8E%E6%83%85%E6%B3%81%E9%A9%9A%E9%9A%AA",
+    "timestamp": "2026-12-04T14:59:12.728Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "電器「一過保養期就壞」成話題　為何AI科技大爆發產品質量卻變差",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205553241379573760239784.png/lUT4BJa5cDPckfDeX6uB1cw-Tkn6ENDQKTrvxSk678U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418246/%E8%B3%87%E6%B7%B1%E9%9B%BB%E5%BD%B1%E4%BA%BA%E6%9E%97%E8%8F%AF%E5%85%A8%E5%AF%93%E6%89%80%E7%8C%9D%E9%80%9D%E7%B5%82%E5%B9%B466%E6%AD%B2-%E6%A5%8A%E5%87%A1%E6%99%92ai%E9%81%BA%E4%BD%9C-%E5%82%B7%E9%80%9D-%E6%82%BC%E7%9F%A5%E9%9F%B3",
     "timestamp": "2026-12-04T08:18:16.179Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案判刑｜官指中華文化重視遺體　難想像比本案更嚴重的案情",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230307/709781159088754688014953.jpeg/__1sxcFSJjU_HYdkG7_rTRE_KUXQPawCmlQhhLNUIYQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415646/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-%E5%AE%98%E6%8C%87%E4%B8%AD%E8%8F%AF%E6%96%87%E5%8C%96%E9%87%8D%E8%A6%96%E9%81%BA%E9%AB%94-%E9%9B%A3%E6%83%B3%E5%83%8F%E6%AF%94%E6%9C%AC%E6%A1%88%E6%9B%B4%E5%9A%B4%E9%87%8D%E7%9A%84%E6%A1%88%E6%83%85",
-    "timestamp": "2026-12-04T07:59:03.371Z",
     "strategy": ".content-card__main"
   }
 ];
