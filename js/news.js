@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T01:32:17.040Z
+// Last updated: 2026-12-04T01:58:57.866Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環蛇王風波其他工會同遭殃　往開會申請被拖　署方：正優化安排",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/2455523/org/c218222c1f0048f4288da56cee3cf56b.jpg/j9Fr4T1BD1eTQNLOdTWmWv1AOrCNDs6-vZSz1r2Us9Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418017/%E9%A3%9F%E7%92%B0%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2%E5%85%B6%E4%BB%96%E5%B7%A5%E6%9C%83%E5%90%8C%E9%81%AD%E6%AE%83-%E5%BE%80%E9%96%8B%E6%9C%83%E7%94%B3%E8%AB%8B%E8%A2%AB%E6%8B%96-%E7%BD%B2%E6%96%B9-%E6%AD%A3%E5%84%AA%E5%8C%96%E5%AE%89%E6%8E%92",
+    "timestamp": "2026-12-04T01:58:57.866Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WSJ爆魯比奧閉門潑冷水　普京無意結束俄烏戰爭　白宮陷分歧",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
     "timestamp": "2026-12-03T20:00:00.054Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳公開聽證會｜特朗普發文力挺　斥質詢民主黨參議員誠信破產",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
-    "timestamp": "2026-12-03T19:47:21.732Z",
     "strategy": ".content-card__main"
   }
 ];
