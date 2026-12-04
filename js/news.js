@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T01:58:57.866Z
+// Last updated: 2026-12-04T02:26:37.541Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "優化公務員紀律機制生效　楊何蓓茵：堵塞用心不良者拖延逃避漏洞",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260224/1103078092819664896185704.jpeg/VR5oTuroOs4DeurLbJAsm4904fp2lLtpu96PY6Hej2M?v=w1920",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418040/%E5%84%AA%E5%8C%96%E5%85%AC%E5%8B%99%E5%93%A1%E7%B4%80%E5%BE%8B%E6%A9%9F%E5%88%B6%E7%94%9F%E6%95%88-%E6%A5%8A%E4%BD%95%E8%93%93%E8%8C%B5-%E5%A0%B5%E5%A1%9E%E7%94%A8%E5%BF%83%E4%B8%8D%E8%89%AF%E8%80%85%E6%8B%96%E5%BB%B6%E9%80%83%E9%81%BF%E6%BC%8F%E6%B4%9E",
+    "timestamp": "2026-12-04T02:26:37.541Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環蛇王風波其他工會同遭殃　往開會申請被拖　署方：正優化安排",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
     "timestamp": "2026-12-03T20:22:38.920Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳公開聽證會｜特朗普發文力挺　斥質詢民主黨參議員誠信破產",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205363009552125952526143.jpeg/eqlkVa7V2FV9vNeQVeP0XAXJ8bw-zIkgv2mpL79pqS8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417996/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E7%99%BC%E6%96%87%E5%8A%9B%E6%8C%BA-%E6%96%A5%E8%B3%AA%E8%A9%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%8F%83%E8%AD%B0%E5%93%A1%E8%AA%A0%E4%BF%A1%E7%A0%B4%E7%94%A2",
-    "timestamp": "2026-12-03T20:00:00.054Z",
     "strategy": ".content-card__main"
   }
 ];
