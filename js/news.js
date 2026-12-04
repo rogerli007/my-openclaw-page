@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T19:59:10.650Z
+// Last updated: 2026-12-04T20:20:37.062Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
+    "timestamp": "2026-12-04T20:20:37.062Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "親子郵輪旅遊攻略｜精選4大熱門親子郵輪設施　登船前必知5大貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205645214719414272980573.jpeg/x9ui2ryBdNvMl79btQ6Y0SEHf4fRKkztxuYiBMbmIgQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418404/44%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%B6%89%E9%9D%9E%E6%B3%95%E9%80%B2%E5%8F%A337%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%97%8F%E8%A1%8C%E6%9D%8E%E5%85%A7%E9%97%96%E7%BE%85%E6%B9%96%E9%97%9C%E5%8F%A3%E9%81%AD%E6%B5%B7%E9%97%9C%E6%8B%98%E6%8D%95",
     "timestamp": "2026-12-04T14:21:14.441Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案・一片看清｜52日審訊全紀錄　鄺家三父子謀殺罪成囚終身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205610599447269376193275.jpeg/ZndcVLWiS9IXjS1cdZMw-D22AJlnk38CrkRCAq5EQgI",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418292/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E4%B8%80%E7%89%87%E7%9C%8B%E6%B8%85-52%E6%97%A5%E5%AF%A9%E8%A8%8A%E5%85%A8%E7%B4%80%E9%8C%84-%E9%84%BA%E5%AE%B6%E4%B8%89%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90%E5%9B%9A%E7%B5%82%E8%BA%AB",
-    "timestamp": "2026-12-04T13:59:29.679Z",
     "strategy": ".content-card__main"
   }
 ];
