@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T22:18:36.804Z
+// Last updated: 2026-12-04T22:29:45.638Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "環球視野‧智領新局：全天候投資策略投資活動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502165624295424628734.jpeg/F18VXJsXgyZ_kpyxqt4JzSOg_JROfQ0Ys17LUbNey1E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417378/%E7%92%B0%E7%90%83%E8%A6%96%E9%87%8E-%E6%99%BA%E9%A0%98%E6%96%B0%E5%B1%80-%E5%85%A8%E5%A4%A9%E5%80%99%E6%8A%95%E8%B3%87%E7%AD%96%E7%95%A5%E6%8A%95%E8%B3%87%E6%B4%BB%E5%8B%95",
+    "timestamp": "2026-12-04T22:29:45.638Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "環球視野‧智領新局：全天候投資策略投資活動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240609/876441219448705024728539.jpeg/GOLS7H7LtYNRu5dEI-WrtSxj--soeOs6lClf_JQpX_w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418421/%E9%A7%90%E6%97%A5%E7%BE%8E%E8%BB%8D%E6%87%89%E5%B0%8D%E5%A3%AB%E5%85%B5%E4%B8%8D%E7%95%B6%E8%A1%8C%E7%82%BA-12%E6%9C%887%E6%97%A5%E8%B5%B7%E6%94%B6%E7%B7%8A%E9%80%B2%E5%87%BA%E9%85%92%E5%90%A7%E6%99%82%E9%99%90%E7%A6%81%E4%BB%A4",
     "timestamp": "2026-12-04T16:44:55.551Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Android用家注意：新型木馬「TZRat」偷播螢幕　竊取網銀及驗證碼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205220877126340608462590.jpeg/ZO5uzWNn1V4uA7S13i1OJvOIKMUyiiz0NC-qrTQvqq0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60417870/android%E7%94%A8%E5%AE%B6%E6%B3%A8%E6%84%8F-%E6%96%B0%E5%9E%8B%E6%9C%A8%E9%A6%AC-tzrat-%E5%81%B7%E6%92%AD%E8%9E%A2%E5%B9%95-%E7%AB%8A%E5%8F%96%E7%B6%B2%E9%8A%80%E5%8F%8A%E9%A9%97%E8%AD%89%E7%A2%BC",
-    "timestamp": "2026-12-04T16:22:14.998Z",
     "strategy": ".content-card__main"
   }
 ];
