@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T04:45:48.176Z
+// Last updated: 2026-12-04T04:58:59.261Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中環廣場頂藏巨型時鐘　4格燈柱解密　天文台認證！抬頭即知幾點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205505346672529408261890.jpeg/zaY4VyJv9Dki-oQsuyJ98M1XwWqLwrvFI1zeliNc3pY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60417866/%E4%B8%AD%E7%92%B0%E5%BB%A3%E5%A0%B4%E9%A0%82%E8%97%8F%E5%B7%A8%E5%9E%8B%E6%99%82%E9%90%98-4%E6%A0%BC%E7%87%88%E6%9F%B1%E8%A7%A3%E5%AF%86-%E5%A4%A9%E6%96%87%E5%8F%B0%E8%AA%8D%E8%AD%89-%E6%8A%AC%E9%A0%AD%E5%8D%B3%E7%9F%A5%E5%B9%BE%E9%BB%9E",
+    "timestamp": "2026-12-04T04:58:59.261Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜3人非法處理屍體罪成　囚3年9個月至7年　鄺球刑期最長",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205234318452985856754823.jpeg/RYseM9ZY1Tppr-4IsBaWpDZb7BLnB4A3pYDbrKWA26w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417840/%E9%9B%A8%E5%A4%9C%E4%B9%8B%E5%BE%92-%E6%9E%97%E9%81%8E%E9%9B%B2%E7%8D%84%E4%B8%AD%E9%91%BD%E7%A0%94%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8-%E5%89%8D%E6%87%B2%E6%95%99%E8%81%B7%E5%93%A1%E7%88%86%E9%80%A2%E9%9B%A8%E5%A4%A9%E7%84%A6%E8%BA%81%E4%B8%8D%E5%AE%89",
     "timestamp": "2026-12-03T22:36:40.518Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕禮物2026｜點亮冬日造型的質感之選 盤點TUDOR四款矚目腕錶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199696290733101056849215.jpeg/u-ROIfXZ0Q10s_TyDgLiKjJirtwZRT52Mxa9mTMWvZk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60408626/%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A92026-%E9%BB%9E%E4%BA%AE%E5%86%AC%E6%97%A5%E9%80%A0%E5%9E%8B%E7%9A%84%E8%B3%AA%E6%84%9F%E4%B9%8B%E9%81%B8-%E7%9B%A4%E9%BB%9Etudor%E5%9B%9B%E6%AC%BE%E7%9F%9A%E7%9B%AE%E8%85%95%E9%8C%B6",
-    "timestamp": "2026-12-03T22:22:08.227Z",
     "strategy": ".content-card__main"
   }
 ];
