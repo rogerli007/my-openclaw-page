@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T20:20:37.062Z
+// Last updated: 2026-12-04T20:45:44.883Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
+    "timestamp": "2026-12-04T20:45:44.883Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205645214719414272980573.jpeg/x9ui2ryBdNvMl79btQ6Y0SEHf4fRKkztxuYiBMbmIgQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418404/44%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%B6%89%E9%9D%9E%E6%B3%95%E9%80%B2%E5%8F%A337%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%97%8F%E8%A1%8C%E6%9D%8E%E5%85%A7%E9%97%96%E7%BE%85%E6%B9%96%E9%97%9C%E5%8F%A3%E9%81%AD%E6%B5%B7%E9%97%9C%E6%8B%98%E6%8D%95",
     "timestamp": "2026-12-04T14:31:49.964Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "44歲內地漢涉非法進口37隻活鳥　藏行李內闖羅湖關口遭海關拘捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205645214719414272980573.jpeg/x9ui2ryBdNvMl79btQ6Y0SEHf4fRKkztxuYiBMbmIgQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418404/44%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%B6%89%E9%9D%9E%E6%B3%95%E9%80%B2%E5%8F%A337%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%97%8F%E8%A1%8C%E6%9D%8E%E5%85%A7%E9%97%96%E7%BE%85%E6%B9%96%E9%97%9C%E5%8F%A3%E9%81%AD%E6%B5%B7%E9%97%9C%E6%8B%98%E6%8D%95",
-    "timestamp": "2026-12-04T14:21:14.441Z",
     "strategy": ".content-card__main"
   }
 ];
