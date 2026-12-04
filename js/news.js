@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T03:23:37.517Z
+// Last updated: 2026-12-04T03:37:19.756Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2027年會有好運嗎？選1字測未來大運　財富事業家庭出現重大轉機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202567601654337536159680.jpeg/lYd-DrIZWqtgfUNmppoqlcpyELLpWgrtWxs3S1sbN0s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60414975/2027%E5%B9%B4%E6%9C%83%E6%9C%89%E5%A5%BD%E9%81%8B%E5%97%8E-%E9%81%B81%E5%AD%97%E6%B8%AC%E6%9C%AA%E4%BE%86%E5%A4%A7%E9%81%8B-%E8%B2%A1%E5%AF%8C%E4%BA%8B%E6%A5%AD%E5%AE%B6%E5%BA%AD%E5%87%BA%E7%8F%BE%E9%87%8D%E5%A4%A7%E8%BD%89%E6%A9%9F",
+    "timestamp": "2026-12-04T03:37:19.756Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "健康工房揭秘　舵手創業因父患癌　港品牌貫穿清朝牌匾與太空大豆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205156867324514304305824.jpeg/PrdUJ98pOuxP0AAIGmc1kMHlVS2GTR8oIzXn3CM159w",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418001/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E5%85%A9%E8%A2%AB%E6%8D%95%E7%94%B7%E8%A2%AB%E6%9A%AB%E6%8E%A7-%E6%A1%88%E4%BB%B6%E4%BB%8A%E6%97%A5%E6%8F%90%E5%A0%82",
     "timestamp": "2026-12-03T21:21:34.802Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跑馬地豪宅露台趟門疑無鎖上　英國短毛貓飛墮平台亡　男貓主被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205378949194977280038495.jpeg/XGd_ByLHAWliqaLK6-4zu_9VL0D5vfz6zmkZFPRpGRQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418000/%E8%B7%91%E9%A6%AC%E5%9C%B0%E8%B1%AA%E5%AE%85%E9%9C%B2%E5%8F%B0%E8%B6%9F%E9%96%80%E7%96%91%E7%84%A1%E9%8E%96%E4%B8%8A-%E8%8B%B1%E5%9C%8B%E7%9F%AD%E6%AF%9B%E8%B2%93%E9%A3%9B%E5%A2%AE%E5%B9%B3%E5%8F%B0%E4%BA%A1-%E7%94%B7%E8%B2%93%E4%B8%BB%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-03T21:02:10.489Z",
     "strategy": ".content-card__main"
   }
 ];
