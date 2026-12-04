@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T14:31:49.964Z
+// Last updated: 2026-12-04T14:45:28.699Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "電器「一過保養期就壞」成話題　為何AI科技大爆發產品質量卻變差",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205538010515378176574326.jpeg/V0l5KcB-2JOR8BaxZHdOpy5iKKgv52Jpl0DJEZdAyRE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417459/%E9%9B%BB%E5%99%A8-%E4%B8%80%E9%81%8E%E4%BF%9D%E9%A4%8A%E6%9C%9F%E5%B0%B1%E5%A3%9E-%E6%88%90%E8%A9%B1%E9%A1%8C-%E7%82%BA%E4%BD%95ai%E7%A7%91%E6%8A%80%E5%A4%A7%E7%88%86%E7%99%BC%E7%94%A2%E5%93%81%E8%B3%AA%E9%87%8F%E5%8D%BB%E8%AE%8A%E5%B7%AE",
+    "timestamp": "2026-12-04T14:45:28.699Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "44歲內地漢涉非法進口37隻活鳥　藏行李內闖羅湖關口遭海關拘捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230307/709781159088754688014953.jpeg/__1sxcFSJjU_HYdkG7_rTRE_KUXQPawCmlQhhLNUIYQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415646/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-%E5%AE%98%E6%8C%87%E4%B8%AD%E8%8F%AF%E6%96%87%E5%8C%96%E9%87%8D%E8%A6%96%E9%81%BA%E9%AB%94-%E9%9B%A3%E6%83%B3%E5%83%8F%E6%AF%94%E6%9C%AC%E6%A1%88%E6%9B%B4%E5%9A%B4%E9%87%8D%E7%9A%84%E6%A1%88%E6%83%85",
     "timestamp": "2026-12-04T07:59:03.371Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案判刑│7比1裁決、米線示愛論引熱議　陪審團主控官成熱搜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205531284663701504498725.jpeg/Itexd4ceUVn10JXgD8KJvvXbJ-x5s3jI1B-m3NQfptw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A0%94%E6%95%B8%E6%89%80/60418192/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-7%E6%AF%941%E8%A3%81%E6%B1%BA-%E7%B1%B3%E7%B7%9A%E7%A4%BA%E6%84%9B%E8%AB%96%E5%BC%95%E7%86%B1%E8%AD%B0-%E9%99%AA%E5%AF%A9%E5%9C%98%E4%B8%BB%E6%8E%A7%E5%AE%98%E6%88%90%E7%86%B1%E6%90%9C",
-    "timestamp": "2026-12-04T07:45:12.490Z",
     "strategy": ".content-card__main"
   }
 ];
