@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T23:19:02.047Z
+// Last updated: 2026-12-04T23:45:21.296Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WSJ：美軍F-16戰機霍爾木茲海峽附近墜毀　機師獲救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260312/1108800042828828672796350.jpeg/cAQ2og1Zk4ktHHAnAnTIOgup_6G47Y8tSPaJnEj2iZw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418437/wsj-%E7%BE%8E%E8%BB%8Df-16%E6%88%B0%E6%A9%9F%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E6%B5%B7%E5%B3%BD%E9%99%84%E8%BF%91%E5%A2%9C%E6%AF%80-%E6%A9%9F%E5%B8%AB%E7%8D%B2%E6%95%91",
+    "timestamp": "2026-12-04T23:45:21.296Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地夫婦拾50克金條！1700人與失主同名　警1招翻13年前檔案尋人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205705003113648128439806.jpeg/Ndt3DGsHBUqqCOehl88H16OyI24ZfospW-3ZCWHt2Qk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418429/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-11%E8%90%AC%E5%90%8D%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E8%A2%AB%E9%9D%9E%E6%B3%95%E7%9B%9C%E5%8F%96",
     "timestamp": "2026-12-04T18:22:39.352Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "元朗大棠明年1.27辦北都熱氣球節　主辦測試載客升空　冀通過發牌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205654338211418112820743.jpeg/XEuiv9RmxC-1ejiVs3iHNx8jYWSmqL-NJouQaw-LkGs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418410/%E5%85%83%E6%9C%97%E5%A4%A7%E6%A3%A0%E6%98%8E%E5%B9%B41-27%E8%BE%A6%E5%8C%97%E9%83%BD%E7%86%B1%E6%B0%A3%E7%90%83%E7%AF%80-%E4%B8%BB%E8%BE%A6%E6%B8%AC%E8%A9%A6%E8%BC%89%E5%AE%A2%E5%8D%87%E7%A9%BA-%E5%86%80%E9%80%9A%E9%81%8E%E7%99%BC%E7%89%8C",
-    "timestamp": "2026-12-04T17:59:04.642Z",
     "strategy": ".content-card__main"
   }
 ];
