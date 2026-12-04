@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T08:18:16.179Z
+// Last updated: 2026-12-04T08:36:49.054Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "63歲苑瓊丹面容浮腫惹患病疑雲　現身自嘲變「丹丹BB」滿滿骨膠原",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205548417783173120746590.jpeg/EZErdbHFq__3BhMRaw3j1ODsbNU8_NxzQa6TBUGukwU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418116/63%E6%AD%B2%E8%8B%91%E7%93%8A%E4%B8%B9%E9%9D%A2%E5%AE%B9%E6%B5%AE%E8%85%AB%E6%83%B9%E6%82%A3%E7%97%85%E7%96%91%E9%9B%B2-%E7%8F%BE%E8%BA%AB%E8%87%AA%E5%98%B2%E8%AE%8A-%E4%B8%B9%E4%B8%B9bb-%E6%BB%BF%E6%BB%BF%E9%AA%A8%E8%86%A0%E5%8E%9F",
+    "timestamp": "2026-12-04T08:36:49.054Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "資深電影人林華全寓所猝逝終年66歲　楊凡晒AI遺作《傷逝》悼知音",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205466567786106880037824.png/Wj6YSaLlk49uyOXyzCFv79MJ27bEUrawFZyALxWcgC8",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418035/%E6%9C%89%E7%89%87-%E4%B9%9D%E4%B8%89%E9%96%B1%E5%85%B5-53431-%E6%AD%A3%E5%90%8D-%E6%94%BB%E6%93%8A-12-%E9%A6%96%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E9%87%8D%E5%8D%94%E5%90%8C%E7%B5%84%E7%B6%B2",
     "timestamp": "2026-12-04T02:47:52.010Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "優化公務員紀律機制生效　楊何蓓茵：堵塞用心不良者拖延逃避漏洞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260224/1103078092819664896185704.jpeg/VR5oTuroOs4DeurLbJAsm4904fp2lLtpu96PY6Hej2M?v=w1920",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418040/%E5%84%AA%E5%8C%96%E5%85%AC%E5%8B%99%E5%93%A1%E7%B4%80%E5%BE%8B%E6%A9%9F%E5%88%B6%E7%94%9F%E6%95%88-%E6%A5%8A%E4%BD%95%E8%93%93%E8%8C%B5-%E5%A0%B5%E5%A1%9E%E7%94%A8%E5%BF%83%E4%B8%8D%E8%89%AF%E8%80%85%E6%8B%96%E5%BB%B6%E9%80%83%E9%81%BF%E6%BC%8F%E6%B4%9E",
-    "timestamp": "2026-12-04T02:26:37.541Z",
     "strategy": ".content-card__main"
   }
 ];
