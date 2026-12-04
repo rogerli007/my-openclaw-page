@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T09:45:24.567Z
+// Last updated: 2026-12-04T10:20:51.345Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "謝玲玲重提與林建岳離婚「化危機為轉機」　疑隔空勉勵愛女林恬兒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205582324750618624548376.jpeg/50kEbxIeUS_rhPQbqvSLtZXX98f8S3YkVP6bq1T-m6s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418328/%E8%AC%9D%E7%8E%B2%E7%8E%B2%E9%87%8D%E6%8F%90%E8%88%87%E6%9E%97%E5%BB%BA%E5%B2%B3%E9%9B%A2%E5%A9%9A-%E5%8C%96%E5%8D%B1%E6%A9%9F%E7%82%BA%E8%BD%89%E6%A9%9F-%E7%96%91%E9%9A%94%E7%A9%BA%E5%8B%89%E5%8B%B5%E6%84%9B%E5%A5%B3%E6%9E%97%E6%81%AC%E5%85%92",
+    "timestamp": "2026-12-04T10:20:51.345Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "入境處全港反黑工搜餐廳、裝修單位及地盤　1周內拘23人包括4僱主",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418051/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83-%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83%E5%85%AD%E5%A4%A7%E7%9E%AC%E9%96%93-%E8%A2%AB%E5%95%8F-%E4%BD%A0%E8%A6%BA%E5%BE%97%E8%B2%93%E7%8E%8B%E9%82%84%E6%B4%BB%E7%9D%80%E5%97%8E",
     "timestamp": "2026-12-04T03:59:22.185Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國家憲法日｜林定國：憲法與特區血脈相連　須共同捍衛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205484130175815680902876.jpeg/GhDhniwJ1M1Drz0P6VCJlgokv8YVlz-1e0_6xntP-sY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418094/%E5%9C%8B%E5%AE%B6%E6%86%B2%E6%B3%95%E6%97%A5-%E6%9E%97%E5%AE%9A%E5%9C%8B-%E6%86%B2%E6%B3%95%E8%88%87%E7%89%B9%E5%8D%80%E8%A1%80%E8%84%88%E7%9B%B8%E9%80%A3-%E9%A0%88%E5%85%B1%E5%90%8C%E6%8D%8D%E8%A1%9B",
-    "timestamp": "2026-12-04T03:48:24.643Z",
     "strategy": ".content-card__main"
   }
 ];
