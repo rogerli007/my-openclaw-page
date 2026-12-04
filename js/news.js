@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T21:45:08.374Z
+// Last updated: 2026-12-04T21:59:09.250Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜今日初時有一兩陣雨　市區最高氣溫27度　下周逐步轉涼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205759550154608640352041.jpeg/W_P75bCymIOYsCn03F3XKJb9BSyMHzXMlpM7KKyTOyg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60418423/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%88%9D%E6%99%82%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8-%E5%B8%82%E5%8D%80%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB27%E5%BA%A6-%E4%B8%8B%E5%91%A8%E9%80%90%E6%AD%A5%E8%BD%89%E6%B6%BC",
+    "timestamp": "2026-12-04T21:59:09.250Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "青衣25歲男約交收　遭刀錘指嚇劫$20萬勞力士錶和$6000　3賊在逃",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205666604289888256318762.jpeg/BbMXI6BlaogCnrIt5u6iG15lCvjmF6pnDTV1Tw01dU8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418420/%E5%9C%9F%E7%93%9C%E7%81%A3%E7%9A%84%E5%A3%AB%E6%92%9E%E5%A5%B3%E9%80%94%E4%BA%BA-%E5%82%B7%E8%80%85%E5%80%92%E5%9C%B0%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2-%E8%AD%A6%E4%B8%8D%E6%8E%92%E9%99%A4%E8%A1%8C%E4%BA%BA%E8%A1%9D%E7%B4%85%E7%87%88%E8%82%87%E7%A6%8D",
     "timestamp": "2026-12-04T15:58:58.204Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "25歲中國女留學生陳屍意大利海邊　中方領館促盡快查明死因",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205659152542601216297501.jpeg/0EobLkVAdEOpiSg1R0P31oygaFOMwNbm6VCMTOlQjEw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418408/25%E6%AD%B2%E4%B8%AD%E5%9C%8B%E5%A5%B3%E7%95%99%E5%AD%B8%E7%94%9F%E9%99%B3%E5%B1%8D%E6%84%8F%E5%A4%A7%E5%88%A9%E6%B5%B7%E9%82%8A-%E4%B8%AD%E6%96%B9%E9%A0%98%E9%A4%A8%E4%BF%83%E7%9B%A1%E5%BF%AB%E6%9F%A5%E6%98%8E%E6%AD%BB%E5%9B%A0",
-    "timestamp": "2026-12-04T15:20:13.181Z",
     "strategy": ".content-card__main"
   }
 ];
