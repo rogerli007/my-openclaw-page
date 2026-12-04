@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T19:45:30.609Z
+// Last updated: 2026-12-04T19:59:10.650Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "親子郵輪旅遊攻略｜精選4大熱門親子郵輪設施　登船前必知5大貼士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715683132837888859172.jpeg/gmZn8aKrgTFDgZCtpMZoIs5FuSVVQSkjiXo0hYl6NIU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417183/%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E6%97%85%E9%81%8A%E6%94%BB%E7%95%A5-%E7%B2%BE%E9%81%B84%E5%A4%A7%E7%86%B1%E9%96%80%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E8%A8%AD%E6%96%BD-%E7%99%BB%E8%88%B9%E5%89%8D%E5%BF%85%E7%9F%A55%E5%A4%A7%E8%B2%BC%E5%A3%AB",
+    "timestamp": "2026-12-04T19:59:10.650Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "親子郵輪旅遊攻略｜精選4大熱門親子郵輪設施　登船前必知5大貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205610599447269376193275.jpeg/ZndcVLWiS9IXjS1cdZMw-D22AJlnk38CrkRCAq5EQgI",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418292/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E4%B8%80%E7%89%87%E7%9C%8B%E6%B8%85-52%E6%97%A5%E5%AF%A9%E8%A8%8A%E5%85%A8%E7%B4%80%E9%8C%84-%E9%84%BA%E5%AE%B6%E4%B8%89%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90%E5%9B%9A%E7%B5%82%E8%BA%AB",
     "timestamp": "2026-12-04T13:59:29.679Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "吳彥祖爆拍《旺角黑夜》特別妒忌張栢芝　點名激讚：就一個天才",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205592495388364800934810.jpeg/vJRm3mvRR9vUSo8k1V9LNtxbxm9z_gk1Al9DIAJfQyA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418297/%E5%90%B3%E5%BD%A5%E7%A5%96%E7%88%86%E6%8B%8D-%E6%97%BA%E8%A7%92%E9%BB%91%E5%A4%9C-%E7%89%B9%E5%88%A5%E5%A6%92%E5%BF%8C%E5%BC%B5%E6%A0%A2%E8%8A%9D-%E9%BB%9E%E5%90%8D%E6%BF%80%E8%AE%9A-%E5%B0%B1%E4%B8%80%E5%80%8B%E5%A4%A9%E6%89%8D",
-    "timestamp": "2026-12-04T13:45:24.993Z",
     "strategy": ".content-card__main"
   }
 ];
