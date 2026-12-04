@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T11:46:02.087Z
+// Last updated: 2026-12-04T11:59:17.918Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "24歲湖南女主播遭入室殺害　30歲男爬窗入屋疑謀財案件細節曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205610967090597888320874.png/WWU-jKv78QA8TsQdhrLZLj4POSBa4mZRZfgKHGX4Chw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418374/24%E6%AD%B2%E6%B9%96%E5%8D%97%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%AE%BA%E5%AE%B3-30%E6%AD%B2%E7%94%B7%E7%88%AC%E7%AA%97%E5%85%A5%E5%B1%8B%E7%96%91%E8%AC%80%E8%B2%A1%E6%A1%88%E4%BB%B6%E7%B4%B0%E7%AF%80%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-04T11:59:17.918Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城迴旋處私家車撞欄剷草地　據悉避警追截失事　司機被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205512355815886848172653.jpeg/McBS82gGjRr7cOeH1Hn8ZqA4abJShg3Ljf7CyI3-wsg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418142/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-%E9%84%BA%E7%90%833%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90-%E6%B3%95%E5%AE%98%E7%82%BA%E4%BD%95%E7%A8%B1-%E6%9C%AC%E6%A1%88%E6%98%AF%E5%B1%A0%E6%AE%BA",
     "timestamp": "2026-12-04T05:32:21.065Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "lululemon試衣後顧客被當場搜袋　品牌方解僱涉事保安兼賠償萬元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205478394561564672259713.jpeg/8ao2KH3wOTvquxkcOifNAvQyNJKCO9oaHKp8mRyqfJk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418067/lululemon%E8%A9%A6%E8%A1%A3%E5%BE%8C%E9%A1%A7%E5%AE%A2%E8%A2%AB%E7%95%B6%E5%A0%B4%E6%90%9C%E8%A2%8B-%E5%93%81%E7%89%8C%E6%96%B9%E8%A7%A3%E5%83%B1%E6%B6%89%E4%BA%8B%E4%BF%9D%E5%AE%89%E5%85%BC%E8%B3%A0%E5%84%9F%E8%90%AC%E5%85%83",
-    "timestamp": "2026-12-04T05:21:15.231Z",
     "strategy": ".content-card__main"
   }
 ];
