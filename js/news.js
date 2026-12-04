@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T03:59:22.185Z
+// Last updated: 2026-12-04T04:20:57.267Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩京十五日｜央視轉文匯報劇評掀熱議　批主角光環過重淡化小人物",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205484693898661888076923.png/9xsScJf3dnq4d7Gv0TKhuRCB1yWst7iL52s47OdrOOw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418070/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E5%A4%AE%E8%A6%96%E8%BD%89%E6%96%87%E5%8C%AF%E5%A0%B1%E5%8A%87%E8%A9%95%E6%8E%80%E7%86%B1%E8%AD%B0-%E6%89%B9%E4%B8%BB%E8%A7%92%E5%85%89%E7%92%B0%E9%81%8E%E9%87%8D%E6%B7%A1%E5%8C%96%E5%B0%8F%E4%BA%BA%E7%89%A9",
+    "timestamp": "2026-12-04T04:20:57.267Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳聽證會｜公開聽證會六大瞬間　被問「你覺得貓王還活着嗎」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205397449984708608813206.jpeg/6eOCWjRYR5InA7l_RTJgAm9LCB_I_Z60jIhOBYyITgU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418004/%E5%A4%A7%E8%A7%92%E5%92%80%E8%80%81%E4%BA%BA%E9%99%A2%E4%B8%83%E6%97%AC%E7%94%B7%E9%99%A2%E5%8F%8B%E7%81%AB%E7%87%92%E5%B0%BF%E7%89%87%E6%93%B2%E5%BA%8A-%E4%B9%9D%E6%97%AC%E5%A5%B3%E9%99%A2%E5%8F%8B%E8%85%B3%E5%82%B7-%E9%98%BF%E4%BC%AF%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-03T21:59:16.559Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "世界氣象組織：破紀錄厄爾尼諾將至少持續至明年3月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205396204217700352341258.jpeg/Rxabi_l-x1ooMep66jCn5XrFCaspm-2TgwlRT4MJUU8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418002/%E4%B8%96%E7%95%8C%E6%B0%A3%E8%B1%A1%E7%B5%84%E7%B9%94-%E7%A0%B4%E7%B4%80%E9%8C%84%E5%8E%84%E7%88%BE%E5%B0%BC%E8%AB%BE%E5%B0%87%E8%87%B3%E5%B0%91%E6%8C%81%E7%BA%8C%E8%87%B3%E6%98%8E%E5%B9%B43%E6%9C%88",
-    "timestamp": "2026-12-03T21:48:19.239Z",
     "strategy": ".content-card__main"
   }
 ];
