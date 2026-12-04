@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T16:22:14.998Z
+// Last updated: 2026-12-04T16:44:55.551Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "駐日美軍應對士兵不當行為　12月7日起收緊進出酒吧時限禁令",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240609/876441219448705024728539.jpeg/GOLS7H7LtYNRu5dEI-WrtSxj--soeOs6lClf_JQpX_w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418421/%E9%A7%90%E6%97%A5%E7%BE%8E%E8%BB%8D%E6%87%89%E5%B0%8D%E5%A3%AB%E5%85%B5%E4%B8%8D%E7%95%B6%E8%A1%8C%E7%82%BA-12%E6%9C%887%E6%97%A5%E8%B5%B7%E6%94%B6%E7%B7%8A%E9%80%B2%E5%87%BA%E9%85%92%E5%90%A7%E6%99%82%E9%99%90%E7%A6%81%E4%BB%A4",
+    "timestamp": "2026-12-04T16:44:55.551Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Android用家注意：新型木馬「TZRat」偷播螢幕　竊取網銀及驗證碼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205574098122444800980521.jpeg/aI6ea3njn_yncxXVh_o5JQQRIJa6lGl4wUsRWsFLEVo",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418138/%E9%9B%99%E5%AD%90%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A82026-12-14%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%BC%94-%E5%B9%BE%E9%BB%9E%E7%9D%87%E5%88%B0-%E9%99%846%E5%A4%A7%E8%A7%80%E8%B3%9E%E9%BB%9E-%E7%9B%B4%E6%92%AD",
     "timestamp": "2026-12-04T09:33:23.606Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "PokeFest 2026｜過萬呎卡展D2舉行!獨家門票優先入場+購票連結",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202312319388880896327491.jpeg/IUelUKmt3P7qvyu8Kv44ksHN6fDjfLU2W7E5zVuxOc0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60406116/pokefest-2026-%E9%81%8E%E8%90%AC%E5%91%8E%E5%8D%A1%E5%B1%95d2%E8%88%89%E8%A1%8C-%E7%8D%A8%E5%AE%B6%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88%E5%85%A5%E5%A0%B4-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90",
-    "timestamp": "2026-12-04T09:21:42.937Z",
     "strategy": ".content-card__main"
   }
 ];
