@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T15:20:13.181Z
+// Last updated: 2026-12-04T15:58:58.204Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "土瓜灣的士撞女途人　傷者倒地清醒送院　警不排除行人衝紅燈肇禍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205666604289888256318762.jpeg/BbMXI6BlaogCnrIt5u6iG15lCvjmF6pnDTV1Tw01dU8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418420/%E5%9C%9F%E7%93%9C%E7%81%A3%E7%9A%84%E5%A3%AB%E6%92%9E%E5%A5%B3%E9%80%94%E4%BA%BA-%E5%82%B7%E8%80%85%E5%80%92%E5%9C%B0%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2-%E8%AD%A6%E4%B8%8D%E6%8E%92%E9%99%A4%E8%A1%8C%E4%BA%BA%E8%A1%9D%E7%B4%85%E7%87%88%E8%82%87%E7%A6%8D",
+    "timestamp": "2026-12-04T15:58:58.204Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "25歲中國女留學生陳屍意大利海邊　中方領館促盡快查明死因",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205561033591099392971850.jpeg/URquk57VU5gtToJXErEwP3LIi2y0CENYC73q-Qu96vk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60418219/%E5%B0%88%E8%A8%AA-%E5%AF%AB-%E5%A4%A7%E7%8B%80%E7%8E%8B-%E5%BE%8C%E7%AB%9F%E6%90%9E%E7%B6%81%E6%9E%B6-%E9%AB%98%E4%B8%96%E7%AB%A0%E8%A6%AA%E8%87%AA%E5%A1%AB%E8%A9%9E%E6%89%93%E9%80%A0-%E7%8B%BC%E7%8B%BD%E8%A1%8C%E5%8B%95",
     "timestamp": "2026-12-04T08:59:21.962Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "63歲苑瓊丹面容浮腫惹患病疑雲　現身自嘲變「丹丹BB」滿滿骨膠原",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205548417783173120746590.jpeg/EZErdbHFq__3BhMRaw3j1ODsbNU8_NxzQa6TBUGukwU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418116/63%E6%AD%B2%E8%8B%91%E7%93%8A%E4%B8%B9%E9%9D%A2%E5%AE%B9%E6%B5%AE%E8%85%AB%E6%83%B9%E6%82%A3%E7%97%85%E7%96%91%E9%9B%B2-%E7%8F%BE%E8%BA%AB%E8%87%AA%E5%98%B2%E8%AE%8A-%E4%B8%B9%E4%B8%B9bb-%E6%BB%BF%E6%BB%BF%E9%AA%A8%E8%86%A0%E5%8E%9F",
-    "timestamp": "2026-12-04T08:36:49.054Z",
     "strategy": ".content-card__main"
   }
 ];
