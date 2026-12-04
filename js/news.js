@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T02:47:52.010Z
+// Last updated: 2026-12-04T02:59:26.164Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕親子電影推介｜精選20套Netflix Disney+電影 附片長劇情介紹",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205026116004220928763524.jpeg/t5j1E7SaJGa-XwsCSjX0yWHsGv5M_QVIWJY4TliWOE4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417126/%E8%81%96%E8%AA%95%E8%A6%AA%E5%AD%90%E9%9B%BB%E5%BD%B1%E6%8E%A8%E4%BB%8B-%E7%B2%BE%E9%81%B820%E5%A5%97netflix-disney-%E9%9B%BB%E5%BD%B1-%E9%99%84%E7%89%87%E9%95%B7%E5%8A%87%E6%83%85%E4%BB%8B%E7%B4%B9",
+    "timestamp": "2026-12-04T02:59:26.164Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜九三閱兵｢53431｣正名｢攻擊-12｣　首亮相珠海航展重協同組網",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205378949194977280038495.jpeg/XGd_ByLHAWliqaLK6-4zu_9VL0D5vfz6zmkZFPRpGRQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418000/%E8%B7%91%E9%A6%AC%E5%9C%B0%E8%B1%AA%E5%AE%85%E9%9C%B2%E5%8F%B0%E8%B6%9F%E9%96%80%E7%96%91%E7%84%A1%E9%8E%96%E4%B8%8A-%E8%8B%B1%E5%9C%8B%E7%9F%AD%E6%AF%9B%E8%B2%93%E9%A3%9B%E5%A2%AE%E5%B9%B3%E5%8F%B0%E4%BA%A1-%E7%94%B7%E8%B2%93%E4%B8%BB%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-03T20:51:26.414Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門港鐵巴士疑尿袋起火　女乘客邊問邊踩撲火：有冇滅火筒｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205371453415886848976850.jpeg/ZgZzAnggJbyfMepW1_LqB1QirPSynM6-3M6tedzOrXk",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417999/%E5%B1%AF%E9%96%80%E6%B8%AF%E9%90%B5%E5%B7%B4%E5%A3%AB%E7%96%91%E5%B0%BF%E8%A2%8B%E8%B5%B7%E7%81%AB-%E5%A5%B3%E4%B9%98%E5%AE%A2%E9%82%8A%E5%95%8F%E9%82%8A%E8%B8%A9%E6%92%B2%E7%81%AB-%E6%9C%89%E5%86%87%E6%BB%85%E7%81%AB%E7%AD%92-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-03T20:37:05.447Z",
     "strategy": ".content-card__main"
   }
 ];
