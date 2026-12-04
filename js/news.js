@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T14:59:12.728Z
+// Last updated: 2026-12-04T15:20:13.181Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "25歲中國女留學生陳屍意大利海邊　中方領館促盡快查明死因",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205659152542601216297501.jpeg/0EobLkVAdEOpiSg1R0P31oygaFOMwNbm6VCMTOlQjEw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418408/25%E6%AD%B2%E4%B8%AD%E5%9C%8B%E5%A5%B3%E7%95%99%E5%AD%B8%E7%94%9F%E9%99%B3%E5%B1%8D%E6%84%8F%E5%A4%A7%E5%88%A9%E6%B5%B7%E9%82%8A-%E4%B8%AD%E6%96%B9%E9%A0%98%E9%A4%A8%E4%BF%83%E7%9B%A1%E5%BF%AB%E6%9F%A5%E6%98%8E%E6%AD%BB%E5%9B%A0",
+    "timestamp": "2026-12-04T15:20:13.181Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜尖沙咀兩地牌私家車疑行錯路逆線　黃格仔倒車轉彎情況驚險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205548417783173120746590.jpeg/EZErdbHFq__3BhMRaw3j1ODsbNU8_NxzQa6TBUGukwU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418116/63%E6%AD%B2%E8%8B%91%E7%93%8A%E4%B8%B9%E9%9D%A2%E5%AE%B9%E6%B5%AE%E8%85%AB%E6%83%B9%E6%82%A3%E7%97%85%E7%96%91%E9%9B%B2-%E7%8F%BE%E8%BA%AB%E8%87%AA%E5%98%B2%E8%AE%8A-%E4%B8%B9%E4%B8%B9bb-%E6%BB%BF%E6%BB%BF%E9%AA%A8%E8%86%A0%E5%8E%9F",
     "timestamp": "2026-12-04T08:36:49.054Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "資深電影人林華全寓所猝逝終年66歲　楊凡晒AI遺作《傷逝》悼知音",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205553241379573760239784.png/lUT4BJa5cDPckfDeX6uB1cw-Tkn6ENDQKTrvxSk678U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418246/%E8%B3%87%E6%B7%B1%E9%9B%BB%E5%BD%B1%E4%BA%BA%E6%9E%97%E8%8F%AF%E5%85%A8%E5%AF%93%E6%89%80%E7%8C%9D%E9%80%9D%E7%B5%82%E5%B9%B466%E6%AD%B2-%E6%A5%8A%E5%87%A1%E6%99%92ai%E9%81%BA%E4%BD%9C-%E5%82%B7%E9%80%9D-%E6%82%BC%E7%9F%A5%E9%9F%B3",
-    "timestamp": "2026-12-04T08:18:16.179Z",
     "strategy": ".content-card__main"
   }
 ];
