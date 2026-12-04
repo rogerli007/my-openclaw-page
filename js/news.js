@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T21:19:20.532Z
+// Last updated: 2026-12-04T21:45:08.374Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "青衣25歲男約交收　遭刀錘指嚇劫$20萬勞力士錶和$6000　3賊在逃",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205754946041942016847396.jpeg/MbPJ4SyGyb7O9o9CSBpU9duCUTzFpnPZEvzMayj8zGs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418433/%E9%9D%92%E8%A1%A325%E6%AD%B2%E7%94%B7%E7%B4%84%E4%BA%A4%E6%94%B6-%E9%81%AD%E5%88%80%E9%8C%98%E6%8C%87%E5%9A%87%E5%8A%AB-20%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E9%8C%B6%E5%92%8C-6000-3%E8%B3%8A%E5%9C%A8%E9%80%83",
+    "timestamp": "2026-12-04T21:45:08.374Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205659152542601216297501.jpeg/0EobLkVAdEOpiSg1R0P31oygaFOMwNbm6VCMTOlQjEw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418408/25%E6%AD%B2%E4%B8%AD%E5%9C%8B%E5%A5%B3%E7%95%99%E5%AD%B8%E7%94%9F%E9%99%B3%E5%B1%8D%E6%84%8F%E5%A4%A7%E5%88%A9%E6%B5%B7%E9%82%8A-%E4%B8%AD%E6%96%B9%E9%A0%98%E9%A4%A8%E4%BF%83%E7%9B%A1%E5%BF%AB%E6%9F%A5%E6%98%8E%E6%AD%BB%E5%9B%A0",
     "timestamp": "2026-12-04T15:20:13.181Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜尖沙咀兩地牌私家車疑行錯路逆線　黃格仔倒車轉彎情況驚險",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205655407737966592930175.jpeg/dtSK7-jMTQ7f7WCDPgKTZK_PVkPGLldMOMuJhTjLiYU",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418409/%E6%9C%89%E7%89%87-%E5%B0%96%E6%B2%99%E5%92%80%E5%85%A9%E5%9C%B0%E7%89%8C%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%96%91%E8%A1%8C%E9%8C%AF%E8%B7%AF%E9%80%86%E7%B7%9A-%E9%BB%83%E6%A0%BC%E4%BB%94%E5%80%92%E8%BB%8A%E8%BD%89%E5%BD%8E%E6%83%85%E6%B3%81%E9%A9%9A%E9%9A%AA",
-    "timestamp": "2026-12-04T14:59:12.728Z",
     "strategy": ".content-card__main"
   }
 ];
