@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T10:45:35.735Z
+// Last updated: 2026-12-04T10:59:13.683Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "觀塘單位遺3活貓1貓屍傳異味　警拘33歲女主人涉殘酷對待動物",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205594983160090624831452.jpeg/_x0Bg_PGU1_8uwHFDmeiov5CFSZ6a0Hi36ESHN-hEhw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418361/%E8%A7%80%E5%A1%98%E5%96%AE%E4%BD%8D%E9%81%BA3%E6%B4%BB%E8%B2%931%E8%B2%93%E5%B1%8D%E5%82%B3%E7%95%B0%E5%91%B3-%E8%AD%A6%E6%8B%9833%E6%AD%B2%E5%A5%B3%E4%B8%BB%E4%BA%BA%E6%B6%89%E6%AE%98%E9%85%B7%E5%B0%8D%E5%BE%85%E5%8B%95%E7%89%A9",
+    "timestamp": "2026-12-04T10:59:13.683Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "將軍澳工業邨工地發現懷疑子彈　警檢走調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186398705092136960794650.png/3_TqH2qEgNT0332cNj6tNrPFKLZUL6lHTEqKfUxKin0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418130/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-3%E4%BA%BA%E9%9D%9E%E6%B3%95%E8%99%95%E7%90%86%E5%B1%8D%E9%AB%94%E7%BD%AA%E6%88%90-%E5%9B%9A3%E5%B9%B49%E5%80%8B%E6%9C%88%E8%87%B37%E5%B9%B4-%E9%84%BA%E7%90%83%E5%88%91%E6%9C%9F%E6%9C%80%E9%95%B7",
     "timestamp": "2026-12-04T04:45:48.176Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩京十五日｜央視轉文匯報劇評掀熱議　批主角光環過重淡化小人物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205484693898661888076923.png/9xsScJf3dnq4d7Gv0TKhuRCB1yWst7iL52s47OdrOOw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418070/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E5%A4%AE%E8%A6%96%E8%BD%89%E6%96%87%E5%8C%AF%E5%A0%B1%E5%8A%87%E8%A9%95%E6%8E%80%E7%86%B1%E8%AD%B0-%E6%89%B9%E4%B8%BB%E8%A7%92%E5%85%89%E7%92%B0%E9%81%8E%E9%87%8D%E6%B7%A1%E5%8C%96%E5%B0%8F%E4%BA%BA%E7%89%A9",
-    "timestamp": "2026-12-04T04:20:57.267Z",
     "strategy": ".content-card__main"
   }
 ];
