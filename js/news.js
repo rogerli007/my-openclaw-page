@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T03:48:24.643Z
+// Last updated: 2026-12-04T03:59:22.185Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳聽證會｜公開聽證會六大瞬間　被問「你覺得貓王還活着嗎」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418051/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83-%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83%E5%85%AD%E5%A4%A7%E7%9E%AC%E9%96%93-%E8%A2%AB%E5%95%8F-%E4%BD%A0%E8%A6%BA%E5%BE%97%E8%B2%93%E7%8E%8B%E9%82%84%E6%B4%BB%E7%9D%80%E5%97%8E",
+    "timestamp": "2026-12-04T03:59:22.185Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國家憲法日｜林定國：憲法與特區血脈相連　須共同捍衛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205396204217700352341258.jpeg/Rxabi_l-x1ooMep66jCn5XrFCaspm-2TgwlRT4MJUU8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418002/%E4%B8%96%E7%95%8C%E6%B0%A3%E8%B1%A1%E7%B5%84%E7%B9%94-%E7%A0%B4%E7%B4%80%E9%8C%84%E5%8E%84%E7%88%BE%E5%B0%BC%E8%AB%BE%E5%B0%87%E8%87%B3%E5%B0%91%E6%8C%81%E7%BA%8C%E8%87%B3%E6%98%8E%E5%B9%B43%E6%9C%88",
     "timestamp": "2026-12-03T21:48:19.239Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紅磡$1200萬勞力士劫案｜兩被捕男被暫控　案件今日提堂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205156867324514304305824.jpeg/PrdUJ98pOuxP0AAIGmc1kMHlVS2GTR8oIzXn3CM159w",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418001/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E5%85%A9%E8%A2%AB%E6%8D%95%E7%94%B7%E8%A2%AB%E6%9A%AB%E6%8E%A7-%E6%A1%88%E4%BB%B6%E4%BB%8A%E6%97%A5%E6%8F%90%E5%A0%82",
-    "timestamp": "2026-12-03T21:33:54.013Z",
     "strategy": ".content-card__main"
   }
 ];
