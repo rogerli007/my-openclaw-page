@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T14:21:14.441Z
+// Last updated: 2026-12-04T14:31:49.964Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "44歲內地漢涉非法進口37隻活鳥　藏行李內闖羅湖關口遭海關拘捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205645214719414272980573.jpeg/x9ui2ryBdNvMl79btQ6Y0SEHf4fRKkztxuYiBMbmIgQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418404/44%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%B6%89%E9%9D%9E%E6%B3%95%E9%80%B2%E5%8F%A337%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%97%8F%E8%A1%8C%E6%9D%8E%E5%85%A7%E9%97%96%E7%BE%85%E6%B9%96%E9%97%9C%E5%8F%A3%E9%81%AD%E6%B5%B7%E9%97%9C%E6%8B%98%E6%8D%95",
+    "timestamp": "2026-12-04T14:31:49.964Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "44歲內地漢涉非法進口37隻活鳥　藏行李內闖羅湖關口遭海關拘捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205531284663701504498725.jpeg/Itexd4ceUVn10JXgD8KJvvXbJ-x5s3jI1B-m3NQfptw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A0%94%E6%95%B8%E6%89%80/60418192/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-7%E6%AF%941%E8%A3%81%E6%B1%BA-%E7%B1%B3%E7%B7%9A%E7%A4%BA%E6%84%9B%E8%AB%96%E5%BC%95%E7%86%B1%E8%AD%B0-%E9%99%AA%E5%AF%A9%E5%9C%98%E4%B8%BB%E6%8E%A7%E5%AE%98%E6%88%90%E7%86%B1%E6%90%9C",
     "timestamp": "2026-12-04T07:45:12.490Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案判刑│鄺球3父子謀殺罪成判終身監禁　內地網民：蒼天有眼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205542121814102016198027.jpeg/pmai7U1qOnO20T9zLACbpkneHjrYvzVDF2QLNBdkCzQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418196/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-%E9%84%BA%E7%90%833%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90%E5%88%A4%E7%B5%82%E8%BA%AB%E7%9B%A3%E7%A6%81-%E5%85%A7%E5%9C%B0%E7%B6%B2%E6%B0%91-%E8%92%BC%E5%A4%A9%E6%9C%89%E7%9C%BC",
-    "timestamp": "2026-12-04T07:32:52.963Z",
     "strategy": ".content-card__main"
   }
 ];
