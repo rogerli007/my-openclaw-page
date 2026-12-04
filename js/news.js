@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T08:59:21.962Z
+// Last updated: 2026-12-04T09:21:42.937Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "PokeFest 2026｜過萬呎卡展D2舉行!獨家門票優先入場+購票連結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202312319388880896327491.jpeg/IUelUKmt3P7qvyu8Kv44ksHN6fDjfLU2W7E5zVuxOc0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60406116/pokefest-2026-%E9%81%8E%E8%90%AC%E5%91%8E%E5%8D%A1%E5%B1%95d2%E8%88%89%E8%A1%8C-%E7%8D%A8%E5%AE%B6%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88%E5%85%A5%E5%A0%B4-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90",
+    "timestamp": "2026-12-04T09:21:42.937Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "專訪|寫《大狀王》後竟搞綁架？高世章親自填詞打造《狼狽行動》",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204811437294227456690785.jpeg/ODTPl-XgQSmWM7kGRrSPENB_uo2FRRKlxtWL7MbVi-w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60417291/%E5%81%A5%E5%BA%B7%E5%B7%A5%E6%88%BF%E6%8F%AD%E7%A7%98-%E8%88%B5%E6%89%8B%E5%89%B5%E6%A5%AD%E5%9B%A0%E7%88%B6%E6%82%A3%E7%99%8C-%E6%B8%AF%E5%93%81%E7%89%8C%E8%B2%AB%E7%A9%BF%E6%B8%85%E6%9C%9D%E7%89%8C%E5%8C%BE%E8%88%87%E5%A4%AA%E7%A9%BA%E5%A4%A7%E8%B1%86",
     "timestamp": "2026-12-04T03:23:37.517Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕親子電影推介｜精選20套Netflix Disney+電影 附片長劇情介紹",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205026116004220928763524.jpeg/t5j1E7SaJGa-XwsCSjX0yWHsGv5M_QVIWJY4TliWOE4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417126/%E8%81%96%E8%AA%95%E8%A6%AA%E5%AD%90%E9%9B%BB%E5%BD%B1%E6%8E%A8%E4%BB%8B-%E7%B2%BE%E9%81%B820%E5%A5%97netflix-disney-%E9%9B%BB%E5%BD%B1-%E9%99%84%E7%89%87%E9%95%B7%E5%8A%87%E6%83%85%E4%BB%8B%E7%B4%B9",
-    "timestamp": "2026-12-04T02:59:26.164Z",
     "strategy": ".content-card__main"
   }
 ];
