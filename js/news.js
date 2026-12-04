@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T09:21:42.937Z
+// Last updated: 2026-12-04T09:33:23.606Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "雙子座流星雨2026｜12.14香港上演　幾點睇到？附6大觀賞點＋直播",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205574098122444800980521.jpeg/aI6ea3njn_yncxXVh_o5JQQRIJa6lGl4wUsRWsFLEVo",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418138/%E9%9B%99%E5%AD%90%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A82026-12-14%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%BC%94-%E5%B9%BE%E9%BB%9E%E7%9D%87%E5%88%B0-%E9%99%846%E5%A4%A7%E8%A7%80%E8%B3%9E%E9%BB%9E-%E7%9B%B4%E6%92%AD",
+    "timestamp": "2026-12-04T09:33:23.606Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "PokeFest 2026｜過萬呎卡展D2舉行!獨家門票優先入場+購票連結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202567601654337536159680.jpeg/lYd-DrIZWqtgfUNmppoqlcpyELLpWgrtWxs3S1sbN0s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60414975/2027%E5%B9%B4%E6%9C%83%E6%9C%89%E5%A5%BD%E9%81%8B%E5%97%8E-%E9%81%B81%E5%AD%97%E6%B8%AC%E6%9C%AA%E4%BE%86%E5%A4%A7%E9%81%8B-%E8%B2%A1%E5%AF%8C%E4%BA%8B%E6%A5%AD%E5%AE%B6%E5%BA%AD%E5%87%BA%E7%8F%BE%E9%87%8D%E5%A4%A7%E8%BD%89%E6%A9%9F",
     "timestamp": "2026-12-04T03:37:19.756Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "健康工房揭秘　舵手創業因父患癌　港品牌貫穿清朝牌匾與太空大豆",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204811437294227456690785.jpeg/ODTPl-XgQSmWM7kGRrSPENB_uo2FRRKlxtWL7MbVi-w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60417291/%E5%81%A5%E5%BA%B7%E5%B7%A5%E6%88%BF%E6%8F%AD%E7%A7%98-%E8%88%B5%E6%89%8B%E5%89%B5%E6%A5%AD%E5%9B%A0%E7%88%B6%E6%82%A3%E7%99%8C-%E6%B8%AF%E5%93%81%E7%89%8C%E8%B2%AB%E7%A9%BF%E6%B8%85%E6%9C%9D%E7%89%8C%E5%8C%BE%E8%88%87%E5%A4%AA%E7%A9%BA%E5%A4%A7%E8%B1%86",
-    "timestamp": "2026-12-04T03:23:37.517Z",
     "strategy": ".content-card__main"
   }
 ];
