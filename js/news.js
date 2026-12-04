@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T18:47:05.534Z
+// Last updated: 2026-12-04T18:59:16.885Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「雷神」澳洲宣傳復仇者5遭突襲　涉事男去年曾強攬Ariana Grande",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715611569623040786903.png/5rnULTYHEoyQKyxOKxl-VCvKRq7hGafzDM2HXgzNh14?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418427/%E9%9B%B7%E7%A5%9E-%E6%BE%B3%E6%B4%B2%E5%AE%A3%E5%82%B3%E5%BE%A9%E4%BB%87%E8%80%855%E9%81%AD%E7%AA%81%E8%A5%B2-%E6%B6%89%E4%BA%8B%E7%94%B7%E5%8E%BB%E5%B9%B4%E6%9B%BE%E5%BC%B7%E6%94%ACariana-grande",
+    "timestamp": "2026-12-04T18:59:16.885Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港會計師公會資訊系統遭黑客入侵　11萬人個人資料外洩",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205610967090597888320874.png/WWU-jKv78QA8TsQdhrLZLj4POSBa4mZRZfgKHGX4Chw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418374/24%E6%AD%B2%E6%B9%96%E5%8D%97%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%AE%BA%E5%AE%B3-30%E6%AD%B2%E7%94%B7%E7%88%AC%E7%AA%97%E5%85%A5%E5%B1%8B%E7%96%91%E8%AC%80%E8%B2%A1%E6%A1%88%E4%BB%B6%E7%B4%B0%E7%AF%80%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-04T11:59:17.918Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城迴旋處私家車撞欄剷草地　據悉避警追截失事　司機被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205602896587001856873214.jpeg/quEL40YVtbVHMKXarClVC60TwgUWZK5AU_OQeFPzkHg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418371/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E8%BF%B4%E6%97%8B%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84%E5%89%B7%E8%8D%89%E5%9C%B0-%E6%93%9A%E6%82%89%E9%81%BF%E8%AD%A6%E8%BF%BD%E6%88%AA%E5%A4%B1%E4%BA%8B-%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-04T11:46:02.087Z",
     "strategy": ".content-card__main"
   }
 ];
