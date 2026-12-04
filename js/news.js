@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T05:45:21.331Z
+// Last updated: 2026-12-04T05:59:21.260Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜譚耀文拍片激讚主控郭莎樂好嘢　舉拳歡呼：大快人心！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205519205521166336094261.jpeg/M6Ee6rM_EkGln1oeyeUYY_r9Mxxh9vq-zo0JvM6NCbw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418170/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E8%AD%9A%E8%80%80%E6%96%87%E6%8B%8D%E7%89%87%E6%BF%80%E8%AE%9A%E4%B8%BB%E6%8E%A7%E9%83%AD%E8%8E%8E%E6%A8%82%E5%A5%BD%E5%98%A2-%E8%88%89%E6%8B%B3%E6%AD%A1%E5%91%BC-%E5%A4%A7%E5%BF%AB%E4%BA%BA%E5%BF%83",
+    "timestamp": "2026-12-04T05:59:21.260Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大坑週末好去處！Victorinox限定店免費印明信片兼自訂軍刀明信片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205115059429183488314085.jpeg/FfozxgBACIWI2E-6R8pQRjT2elPYA1LKet8193rfNfc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60416507/65%E6%AD%B2%E5%A9%A6%E6%89%8B%E6%8C%87%E8%AE%8A%E7%B2%97%E5%8D%8A%E5%B9%B4%E4%BB%A5%E7%82%BA%E8%A1%B0%E8%80%81-%E6%B1%82%E9%86%AB%E9%A9%9A%E6%8F%AD%E6%99%9A%E6%9C%9F%E8%82%BA%E7%99%8C-%E9%99%845%E5%A4%A7%E5%B8%B8%E8%A6%8B%E7%97%87%E7%8B%80",
     "timestamp": "2026-12-03T23:35:52.695Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "玫瑰戰爭｜靈堂遺照為AI合成  馬國明加陳豪變成李尚正",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205325972727926784541289.jpeg/zx4KzQNxi7CvLSLqxEKfflF_pRnhQmtTgX1HNoF9RzY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417993/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E9%9D%88%E5%A0%82%E9%81%BA%E7%85%A7%E7%82%BAai%E5%90%88%E6%88%90-%E9%A6%AC%E5%9C%8B%E6%98%8E%E5%8A%A0%E9%99%B3%E8%B1%AA%E8%AE%8A%E6%88%90%E6%9D%8E%E5%B0%9A%E6%AD%A3",
-    "timestamp": "2026-12-03T23:23:13.647Z",
     "strategy": ".content-card__main"
   }
 ];
