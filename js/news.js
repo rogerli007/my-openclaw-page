@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T09:33:23.606Z
+// Last updated: 2026-12-04T09:45:24.567Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "入境處全港反黑工搜餐廳、裝修單位及地盤　1周內拘23人包括4僱主",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205573297845047296274136.jpeg/YsXXMBjpdfjlMpdRKG354JNRDx-xWF1uUvKMNlLyjDY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418299/%E5%85%A5%E5%A2%83%E8%99%95%E5%85%A8%E6%B8%AF%E5%8F%8D%E9%BB%91%E5%B7%A5%E6%90%9C%E9%A4%90%E5%BB%B3-%E8%A3%9D%E4%BF%AE%E5%96%AE%E4%BD%8D%E5%8F%8A%E5%9C%B0%E7%9B%A4-1%E5%91%A8%E5%85%A7%E6%8B%9823%E4%BA%BA%E5%8C%85%E6%8B%AC4%E5%83%B1%E4%B8%BB",
+    "timestamp": "2026-12-04T09:45:24.567Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "雙子座流星雨2026｜12.14香港上演　幾點睇到？附6大觀賞點＋直播",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205484130175815680902876.jpeg/GhDhniwJ1M1Drz0P6VCJlgokv8YVlz-1e0_6xntP-sY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418094/%E5%9C%8B%E5%AE%B6%E6%86%B2%E6%B3%95%E6%97%A5-%E6%9E%97%E5%AE%9A%E5%9C%8B-%E6%86%B2%E6%B3%95%E8%88%87%E7%89%B9%E5%8D%80%E8%A1%80%E8%84%88%E7%9B%B8%E9%80%A3-%E9%A0%88%E5%85%B1%E5%90%8C%E6%8D%8D%E8%A1%9B",
     "timestamp": "2026-12-04T03:48:24.643Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2027年會有好運嗎？選1字測未來大運　財富事業家庭出現重大轉機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202567601654337536159680.jpeg/lYd-DrIZWqtgfUNmppoqlcpyELLpWgrtWxs3S1sbN0s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60414975/2027%E5%B9%B4%E6%9C%83%E6%9C%89%E5%A5%BD%E9%81%8B%E5%97%8E-%E9%81%B81%E5%AD%97%E6%B8%AC%E6%9C%AA%E4%BE%86%E5%A4%A7%E9%81%8B-%E8%B2%A1%E5%AF%8C%E4%BA%8B%E6%A5%AD%E5%AE%B6%E5%BA%AD%E5%87%BA%E7%8F%BE%E9%87%8D%E5%A4%A7%E8%BD%89%E6%A9%9F",
-    "timestamp": "2026-12-04T03:37:19.756Z",
     "strategy": ".content-card__main"
   }
 ];
