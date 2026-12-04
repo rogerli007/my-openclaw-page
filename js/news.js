@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T10:20:51.345Z
+// Last updated: 2026-12-04T10:45:35.735Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "將軍澳工業邨工地發現懷疑子彈　警檢走調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193427909780443136506273.jpeg/lmr4SP1YdcO2otPoUYwPduzoecqsDJUv1zzRju080Y4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418365/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%B7%A5%E6%A5%AD%E9%82%A8%E5%B7%A5%E5%9C%B0%E7%99%BC%E7%8F%BE%E6%87%B7%E7%96%91%E5%AD%90%E5%BD%88-%E8%AD%A6%E6%AA%A2%E8%B5%B0%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-04T10:45:35.735Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "謝玲玲重提與林建岳離婚「化危機為轉機」　疑隔空勉勵愛女林恬兒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205484693898661888076923.png/9xsScJf3dnq4d7Gv0TKhuRCB1yWst7iL52s47OdrOOw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418070/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E5%A4%AE%E8%A6%96%E8%BD%89%E6%96%87%E5%8C%AF%E5%A0%B1%E5%8A%87%E8%A9%95%E6%8E%80%E7%86%B1%E8%AD%B0-%E6%89%B9%E4%B8%BB%E8%A7%92%E5%85%89%E7%92%B0%E9%81%8E%E9%87%8D%E6%B7%A1%E5%8C%96%E5%B0%8F%E4%BA%BA%E7%89%A9",
     "timestamp": "2026-12-04T04:20:57.267Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳聽證會｜公開聽證會六大瞬間　被問「你覺得貓王還活着嗎」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418051/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83-%E5%85%AC%E9%96%8B%E8%81%BD%E8%AD%89%E6%9C%83%E5%85%AD%E5%A4%A7%E7%9E%AC%E9%96%93-%E8%A2%AB%E5%95%8F-%E4%BD%A0%E8%A6%BA%E5%BE%97%E8%B2%93%E7%8E%8B%E9%82%84%E6%B4%BB%E7%9D%80%E5%97%8E",
-    "timestamp": "2026-12-04T03:59:22.185Z",
     "strategy": ".content-card__main"
   }
 ];
