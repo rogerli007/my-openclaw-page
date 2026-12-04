@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T10:59:13.683Z
+// Last updated: 2026-12-04T11:19:44.676Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "直撃Dior Beauty聖誕甜蜜夢工場！7米高薑餅聖誕樹、絕佳打卡攻略",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205572632875896832390642.jpeg/qQ3HVHdwb5_lcheq0wJB8tk99XQX9EFlzvQij870Io8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60417758/%E7%9B%B4%E6%92%83dior-beauty%E8%81%96%E8%AA%95%E7%94%9C%E8%9C%9C%E5%A4%A2%E5%B7%A5%E5%A0%B4-7%E7%B1%B3%E9%AB%98%E8%96%91%E9%A4%85%E8%81%96%E8%AA%95%E6%A8%B9-%E7%B5%95%E4%BD%B3%E6%89%93%E5%8D%A1%E6%94%BB%E7%95%A5",
+    "timestamp": "2026-12-04T11:19:44.676Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "觀塘單位遺3活貓1貓屍傳異味　警拘33歲女主人涉殘酷對待動物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205505346672529408261890.jpeg/zaY4VyJv9Dki-oQsuyJ98M1XwWqLwrvFI1zeliNc3pY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60417866/%E4%B8%AD%E7%92%B0%E5%BB%A3%E5%A0%B4%E9%A0%82%E8%97%8F%E5%B7%A8%E5%9E%8B%E6%99%82%E9%90%98-4%E6%A0%BC%E7%87%88%E6%9F%B1%E8%A7%A3%E5%AF%86-%E5%A4%A9%E6%96%87%E5%8F%B0%E8%AA%8D%E8%AD%89-%E6%8A%AC%E9%A0%AD%E5%8D%B3%E7%9F%A5%E5%B9%BE%E9%BB%9E",
     "timestamp": "2026-12-04T04:58:59.261Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案｜3人非法處理屍體罪成　囚3年9個月至7年　鄺球刑期最長",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186398705092136960794650.png/3_TqH2qEgNT0332cNj6tNrPFKLZUL6lHTEqKfUxKin0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418130/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-3%E4%BA%BA%E9%9D%9E%E6%B3%95%E8%99%95%E7%90%86%E5%B1%8D%E9%AB%94%E7%BD%AA%E6%88%90-%E5%9B%9A3%E5%B9%B49%E5%80%8B%E6%9C%88%E8%87%B37%E5%B9%B4-%E9%84%BA%E7%90%83%E5%88%91%E6%9C%9F%E6%9C%80%E9%95%B7",
-    "timestamp": "2026-12-04T04:45:48.176Z",
     "strategy": ".content-card__main"
   }
 ];
