@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T07:32:52.963Z
+// Last updated: 2026-12-04T07:45:12.490Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案判刑│7比1裁決、米線示愛論引熱議　陪審團主控官成熱搜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205531284663701504498725.jpeg/Itexd4ceUVn10JXgD8KJvvXbJ-x5s3jI1B-m3NQfptw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A0%94%E6%95%B8%E6%89%80/60418192/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-7%E6%AF%941%E8%A3%81%E6%B1%BA-%E7%B1%B3%E7%B7%9A%E7%A4%BA%E6%84%9B%E8%AB%96%E5%BC%95%E7%86%B1%E8%AD%B0-%E9%99%AA%E5%AF%A9%E5%9C%98%E4%B8%BB%E6%8E%A7%E5%AE%98%E6%88%90%E7%86%B1%E6%90%9C",
+    "timestamp": "2026-12-04T07:45:12.490Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案判刑│鄺球3父子謀殺罪成判終身監禁　內地網民：蒼天有眼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418012/wsj%E7%88%86%E9%AD%AF%E6%AF%94%E5%A5%A7%E9%96%89%E9%96%80%E6%BD%91%E5%86%B7%E6%B0%B4-%E6%99%AE%E4%BA%AC%E7%84%A1%E6%84%8F%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E7%99%BD%E5%AE%AE%E9%99%B7%E5%88%86%E6%AD%A7",
     "timestamp": "2026-12-04T01:32:17.040Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國際刑警大會｜在港圓滿閉幕會旗交卡塔爾　通過打擊AI網罪等決議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205441551191248896917348.jpeg/R6DtjD6cBt9RYENy0uEOyfUTjpC2a9s8lOwXKZTsFyk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418011/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83-%E5%9C%A8%E6%B8%AF%E5%9C%93%E6%BB%BF%E9%96%89%E5%B9%95%E6%9C%83%E6%97%97%E4%BA%A4%E5%8D%A1%E5%A1%94%E7%88%BE-%E9%80%9A%E9%81%8E%E6%89%93%E6%93%8Aai%E7%B6%B2%E7%BD%AA%E7%AD%89%E6%B1%BA%E8%AD%B0",
-    "timestamp": "2026-12-04T00:49:19.651Z",
     "strategy": ".content-card__main"
   }
 ];
