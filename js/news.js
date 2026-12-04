@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T23:45:21.296Z
+// Last updated: 2026-12-04T23:58:53.542Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍F-16戰機據報霍爾木茲墜毀機師獲救　特朗普：未確定事件起因",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260312/1108800042828828672796350.jpeg/cAQ2og1Zk4ktHHAnAnTIOgup_6G47Y8tSPaJnEj2iZw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418437/%E7%BE%8E%E8%BB%8Df-16%E6%88%B0%E6%A9%9F%E6%93%9A%E5%A0%B1%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E5%A2%9C%E6%AF%80%E6%A9%9F%E5%B8%AB%E7%8D%B2%E6%95%91-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E7%A2%BA%E5%AE%9A%E4%BA%8B%E4%BB%B6%E8%B5%B7%E5%9B%A0",
+    "timestamp": "2026-12-04T23:58:53.542Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WSJ：美軍F-16戰機霍爾木茲海峽附近墜毀　機師獲救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205705003113648128439806.jpeg/Ndt3DGsHBUqqCOehl88H16OyI24ZfospW-3ZCWHt2Qk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418429/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-11%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9",
     "timestamp": "2026-12-04T18:35:42.464Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港會計師公會資訊系統遭黑客入侵　11萬名會員資料被非法盜取",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205705003113648128439806.jpeg/Ndt3DGsHBUqqCOehl88H16OyI24ZfospW-3ZCWHt2Qk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418429/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-11%E8%90%AC%E5%90%8D%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E8%A2%AB%E9%9D%9E%E6%B3%95%E7%9B%9C%E5%8F%96",
-    "timestamp": "2026-12-04T18:22:39.352Z",
     "strategy": ".content-card__main"
   }
 ];
