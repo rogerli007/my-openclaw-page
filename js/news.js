@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-03T23:47:17.618Z
+// Last updated: 2026-12-04T00:00:10.754Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "強積金11月人均蝕近7千　積金評級籲學巴菲特　堅守長線投資紀律",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/1678065/org/8fa76c10b3c9584cd72b5d790e13d7b6.jpg/3fnDdIogIun_x4SbAg2D-1HXo0EoFXMarZKHt62Sh7c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60417901/%E5%BC%B7%E7%A9%8D%E9%87%9111%E6%9C%88%E4%BA%BA%E5%9D%87%E8%9D%95%E8%BF%917%E5%8D%83-%E7%A9%8D%E9%87%91%E8%A9%95%E7%B4%9A%E7%B1%B2%E5%AD%B8%E5%B7%B4%E8%8F%B2%E7%89%B9-%E5%A0%85%E5%AE%88%E9%95%B7%E7%B7%9A%E6%8A%95%E8%B3%87%E7%B4%80%E5%BE%8B",
+    "timestamp": "2026-12-04T00:00:10.754Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【今日睇乜】梁家輝衛詩雅《空槍》Netflix上架　TVB《逐玉》結局",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409392817410048683045.jpeg/oHjdjsyqxHkyMjtGI7PuJ-YjJhyYk0qF7XRzx-10c8c",
     "url": "https://www.hk01.com/01TV/60416007/%E5%82%85%E7%A9%8E%E5%96%AE%E8%BA%AB9%E5%B9%B4%E9%A0%98%E6%82%9F%E7%84%A1%E6%A2%9D%E4%BB%B6%E7%9A%84%E6%84%9B-%E5%BE%9E%E6%84%9B%E8%B2%93%E8%BA%AB%E4%B8%8A%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%B1%82%E5%9B%9E%E5%A0%B1%E7%9A%84%E5%B9%B8%E7%A6%8F",
     "timestamp": "2026-12-03T19:04:26.020Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎首談走音陰影：被嘲「吃了屎」多年感莫大羞辱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409419270885376452971.jpeg/vcPmJ6SpOE2qYEu5HTysuTJWBMvOoS__TIJ0jEyCdIw",
-    "url": "https://www.hk01.com/01TV/60416005/%E5%82%85%E7%A9%8E%E9%A6%96%E8%AB%87%E8%B5%B0%E9%9F%B3%E9%99%B0%E5%BD%B1-%E8%A2%AB%E5%98%B2-%E5%90%83%E4%BA%86%E5%B1%8E-%E5%A4%9A%E5%B9%B4%E6%84%9F%E8%8E%AB%E5%A4%A7%E7%BE%9E%E8%BE%B1",
-    "timestamp": "2026-12-03T18:24:35.979Z",
     "strategy": ".content-card__main"
   }
 ];
