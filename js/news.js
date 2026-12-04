@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T04:58:59.261Z
+// Last updated: 2026-12-04T05:21:15.231Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "lululemon試衣後顧客被當場搜袋　品牌方解僱涉事保安兼賠償萬元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205478394561564672259713.jpeg/8ao2KH3wOTvquxkcOifNAvQyNJKCO9oaHKp8mRyqfJk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418067/lululemon%E8%A9%A6%E8%A1%A3%E5%BE%8C%E9%A1%A7%E5%AE%A2%E8%A2%AB%E7%95%B6%E5%A0%B4%E6%90%9C%E8%A2%8B-%E5%93%81%E7%89%8C%E6%96%B9%E8%A7%A3%E5%83%B1%E6%B6%89%E4%BA%8B%E4%BF%9D%E5%AE%89%E5%85%BC%E8%B3%A0%E5%84%9F%E8%90%AC%E5%85%83",
+    "timestamp": "2026-12-04T05:21:15.231Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中環廣場頂藏巨型時鐘　4格燈柱解密　天文台認證！抬頭即知幾點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205234318452985856754823.jpeg/RYseM9ZY1Tppr-4IsBaWpDZb7BLnB4A3pYDbrKWA26w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417840/%E9%9B%A8%E5%A4%9C%E4%B9%8B%E5%BE%92-%E6%9E%97%E9%81%8E%E9%9B%B2%E7%8D%84%E4%B8%AD%E9%91%BD%E7%A0%94%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8-%E5%89%8D%E6%87%B2%E6%95%99%E8%81%B7%E5%93%A1%E7%88%86%E9%80%A2%E9%9B%A8%E5%A4%A9%E7%84%A6%E8%BA%81%E4%B8%8D%E5%AE%89",
     "timestamp": "2026-12-03T22:49:04.593Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "雨夜之徒｜林過雲獄中鑽研紫微斗數　前懲教職員爆逢雨天焦躁不安",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205234318452985856754823.jpeg/RYseM9ZY1Tppr-4IsBaWpDZb7BLnB4A3pYDbrKWA26w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60417840/%E9%9B%A8%E5%A4%9C%E4%B9%8B%E5%BE%92-%E6%9E%97%E9%81%8E%E9%9B%B2%E7%8D%84%E4%B8%AD%E9%91%BD%E7%A0%94%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8-%E5%89%8D%E6%87%B2%E6%95%99%E8%81%B7%E5%93%A1%E7%88%86%E9%80%A2%E9%9B%A8%E5%A4%A9%E7%84%A6%E8%BA%81%E4%B8%8D%E5%AE%89",
-    "timestamp": "2026-12-03T22:36:40.518Z",
     "strategy": ".content-card__main"
   }
 ];
