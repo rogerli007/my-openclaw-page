@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T05:59:21.260Z
+// Last updated: 2026-12-04T06:52:44.956Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳字節最大境外數據中心受阻！　美晶片禁令引93億貸款急煞停",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260916/1176950281330495488631805.jpeg/N5UpgW8IAwRB0flxUynYRyBhZOCSgeTJV7e-LFe3viw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60418198/%E5%82%B3%E5%AD%97%E7%AF%80%E6%9C%80%E5%A4%A7%E5%A2%83%E5%A4%96%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83%E5%8F%97%E9%98%BB-%E7%BE%8E%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E5%BC%9593%E5%84%84%E8%B2%B8%E6%AC%BE%E6%80%A5%E7%85%9E%E5%81%9C",
+    "timestamp": "2026-12-04T06:52:44.956Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜譚耀文拍片激讚主控郭莎樂好嘢　舉拳歡呼：大快人心！",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205232102295998464219053.jpeg/sOOf__JnkU9PJWthOQncpgjdDum1ARldZ6lE-WepRPk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417928/%E4%BB%8A%E6%97%A5%E7%9D%87%E4%B9%9C-%E6%A2%81%E5%AE%B6%E8%BC%9D%E8%A1%9B%E8%A9%A9%E9%9B%85-%E7%A9%BA%E6%A7%8D-netflix%E4%B8%8A%E6%9E%B6-tvb-%E9%80%90%E7%8E%89-%E7%B5%90%E5%B1%80",
     "timestamp": "2026-12-03T23:47:17.618Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "65歲婦手指變粗半年以為衰老　求醫驚揭晚期肺癌　附5大常見症狀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205115059429183488314085.jpeg/FfozxgBACIWI2E-6R8pQRjT2elPYA1LKet8193rfNfc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60416507/65%E6%AD%B2%E5%A9%A6%E6%89%8B%E6%8C%87%E8%AE%8A%E7%B2%97%E5%8D%8A%E5%B9%B4%E4%BB%A5%E7%82%BA%E8%A1%B0%E8%80%81-%E6%B1%82%E9%86%AB%E9%A9%9A%E6%8F%AD%E6%99%9A%E6%9C%9F%E8%82%BA%E7%99%8C-%E9%99%845%E5%A4%A7%E5%B8%B8%E8%A6%8B%E7%97%87%E7%8B%80",
-    "timestamp": "2026-12-03T23:35:52.695Z",
     "strategy": ".content-card__main"
   }
 ];
