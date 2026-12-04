@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T02:59:26.164Z
+// Last updated: 2026-12-04T03:23:37.517Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "健康工房揭秘　舵手創業因父患癌　港品牌貫穿清朝牌匾與太空大豆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204811437294227456690785.jpeg/ODTPl-XgQSmWM7kGRrSPENB_uo2FRRKlxtWL7MbVi-w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60417291/%E5%81%A5%E5%BA%B7%E5%B7%A5%E6%88%BF%E6%8F%AD%E7%A7%98-%E8%88%B5%E6%89%8B%E5%89%B5%E6%A5%AD%E5%9B%A0%E7%88%B6%E6%82%A3%E7%99%8C-%E6%B8%AF%E5%93%81%E7%89%8C%E8%B2%AB%E7%A9%BF%E6%B8%85%E6%9C%9D%E7%89%8C%E5%8C%BE%E8%88%87%E5%A4%AA%E7%A9%BA%E5%A4%A7%E8%B1%86",
+    "timestamp": "2026-12-04T03:23:37.517Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕親子電影推介｜精選20套Netflix Disney+電影 附片長劇情介紹",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205378949194977280038495.jpeg/XGd_ByLHAWliqaLK6-4zu_9VL0D5vfz6zmkZFPRpGRQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418000/%E8%B7%91%E9%A6%AC%E5%9C%B0%E8%B1%AA%E5%AE%85%E9%9C%B2%E5%8F%B0%E8%B6%9F%E9%96%80%E7%96%91%E7%84%A1%E9%8E%96%E4%B8%8A-%E8%8B%B1%E5%9C%8B%E7%9F%AD%E6%AF%9B%E8%B2%93%E9%A3%9B%E5%A2%AE%E5%B9%B3%E5%8F%B0%E4%BA%A1-%E7%94%B7%E8%B2%93%E4%B8%BB%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-03T21:02:10.489Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跑馬地豪宅露台趟門疑無鎖上　英國短毛貓飛墮平台亡　男貓主被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205378949194977280038495.jpeg/XGd_ByLHAWliqaLK6-4zu_9VL0D5vfz6zmkZFPRpGRQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418000/%E8%B7%91%E9%A6%AC%E5%9C%B0%E8%B1%AA%E5%AE%85%E9%9C%B2%E5%8F%B0%E8%B6%9F%E9%96%80%E7%96%91%E7%84%A1%E9%8E%96%E4%B8%8A-%E8%8B%B1%E5%9C%8B%E7%9F%AD%E6%AF%9B%E8%B2%93%E9%A3%9B%E5%A2%AE%E5%B9%B3%E5%8F%B0%E4%BA%A1-%E7%94%B7%E8%B2%93%E4%B8%BB%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-03T20:51:26.414Z",
     "strategy": ".content-card__main"
   }
 ];
