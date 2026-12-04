@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T16:59:19.089Z
+// Last updated: 2026-12-04T17:19:22.434Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申揭名字由來：原名「方勁申」 象徵有力的猴子",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205562351969898496741058.jpeg/xgTL13tQ7aI5xZPMolgSkW8uing702wg-8H9RPvB_UQ",
+    "url": "https://www.hk01.com/01TV/60418272/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%8F%AD%E5%90%8D%E5%AD%97%E7%94%B1%E4%BE%86-%E5%8E%9F%E5%90%8D-%E6%96%B9%E5%8B%81%E7%94%B3-%E8%B1%A1%E5%BE%B5%E6%9C%89%E5%8A%9B%E7%9A%84%E7%8C%B4%E5%AD%90",
+    "timestamp": "2026-12-04T17:19:22.434Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "駐日美軍應對士兵不當行為　12月7日起收緊進出酒吧時限禁令",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205582324750618624548376.jpeg/50kEbxIeUS_rhPQbqvSLtZXX98f8S3YkVP6bq1T-m6s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418328/%E8%AC%9D%E7%8E%B2%E7%8E%B2%E9%87%8D%E6%8F%90%E8%88%87%E6%9E%97%E5%BB%BA%E5%B2%B3%E9%9B%A2%E5%A9%9A-%E5%8C%96%E5%8D%B1%E6%A9%9F%E7%82%BA%E8%BD%89%E6%A9%9F-%E7%96%91%E9%9A%94%E7%A9%BA%E5%8B%89%E5%8B%B5%E6%84%9B%E5%A5%B3%E6%9E%97%E6%81%AC%E5%85%92",
     "timestamp": "2026-12-04T10:20:51.345Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "入境處全港反黑工搜餐廳、裝修單位及地盤　1周內拘23人包括4僱主",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205573297845047296274136.jpeg/YsXXMBjpdfjlMpdRKG354JNRDx-xWF1uUvKMNlLyjDY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418299/%E5%85%A5%E5%A2%83%E8%99%95%E5%85%A8%E6%B8%AF%E5%8F%8D%E9%BB%91%E5%B7%A5%E6%90%9C%E9%A4%90%E5%BB%B3-%E8%A3%9D%E4%BF%AE%E5%96%AE%E4%BD%8D%E5%8F%8A%E5%9C%B0%E7%9B%A4-1%E5%91%A8%E5%85%A7%E6%8B%9823%E4%BA%BA%E5%8C%85%E6%8B%AC4%E5%83%B1%E4%B8%BB",
-    "timestamp": "2026-12-04T09:45:24.567Z",
     "strategy": ".content-card__main"
   }
 ];
