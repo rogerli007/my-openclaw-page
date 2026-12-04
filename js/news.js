@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T00:00:10.754Z
+// Last updated: 2026-12-04T00:49:19.651Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國際刑警大會｜在港圓滿閉幕會旗交卡塔爾　通過打擊AI網罪等決議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205441551191248896917348.jpeg/R6DtjD6cBt9RYENy0uEOyfUTjpC2a9s8lOwXKZTsFyk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418011/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83-%E5%9C%A8%E6%B8%AF%E5%9C%93%E6%BB%BF%E9%96%89%E5%B9%95%E6%9C%83%E6%97%97%E4%BA%A4%E5%8D%A1%E5%A1%94%E7%88%BE-%E9%80%9A%E9%81%8E%E6%89%93%E6%93%8Aai%E7%B6%B2%E7%BD%AA%E7%AD%89%E6%B1%BA%E8%AD%B0",
+    "timestamp": "2026-12-04T00:49:19.651Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "強積金11月人均蝕近7千　積金評級籲學巴菲特　堅守長線投資紀律",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409392817410048683045.jpeg/oHjdjsyqxHkyMjtGI7PuJ-YjJhyYk0qF7XRzx-10c8c",
     "url": "https://www.hk01.com/01TV/60416007/%E5%82%85%E7%A9%8E%E5%96%AE%E8%BA%AB9%E5%B9%B4%E9%A0%98%E6%82%9F%E7%84%A1%E6%A2%9D%E4%BB%B6%E7%9A%84%E6%84%9B-%E5%BE%9E%E6%84%9B%E8%B2%93%E8%BA%AB%E4%B8%8A%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%B1%82%E5%9B%9E%E5%A0%B1%E7%9A%84%E5%B9%B8%E7%A6%8F",
     "timestamp": "2026-12-03T19:21:01.940Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傅穎單身9年領悟無條件的愛：從愛貓身上學會不求回報的幸福",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261128/1203409392817410048683045.jpeg/oHjdjsyqxHkyMjtGI7PuJ-YjJhyYk0qF7XRzx-10c8c",
-    "url": "https://www.hk01.com/01TV/60416007/%E5%82%85%E7%A9%8E%E5%96%AE%E8%BA%AB9%E5%B9%B4%E9%A0%98%E6%82%9F%E7%84%A1%E6%A2%9D%E4%BB%B6%E7%9A%84%E6%84%9B-%E5%BE%9E%E6%84%9B%E8%B2%93%E8%BA%AB%E4%B8%8A%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%B1%82%E5%9B%9E%E5%A0%B1%E7%9A%84%E5%B9%B8%E7%A6%8F",
-    "timestamp": "2026-12-03T19:04:26.020Z",
     "strategy": ".content-card__main"
   }
 ];
