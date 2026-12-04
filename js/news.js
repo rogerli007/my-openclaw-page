@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-04T07:45:12.490Z
+// Last updated: 2026-12-04T07:59:03.371Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案判刑｜官指中華文化重視遺體　難想像比本案更嚴重的案情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230307/709781159088754688014953.jpeg/__1sxcFSJjU_HYdkG7_rTRE_KUXQPawCmlQhhLNUIYQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415646/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E5%88%A4%E5%88%91-%E5%AE%98%E6%8C%87%E4%B8%AD%E8%8F%AF%E6%96%87%E5%8C%96%E9%87%8D%E8%A6%96%E9%81%BA%E9%AB%94-%E9%9B%A3%E6%83%B3%E5%83%8F%E6%AF%94%E6%9C%AC%E6%A1%88%E6%9B%B4%E5%9A%B4%E9%87%8D%E7%9A%84%E6%A1%88%E6%83%85",
+    "timestamp": "2026-12-04T07:59:03.371Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案判刑│7比1裁決、米線示愛論引熱議　陪審團主控官成熱搜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/2455523/org/c218222c1f0048f4288da56cee3cf56b.jpg/j9Fr4T1BD1eTQNLOdTWmWv1AOrCNDs6-vZSz1r2Us9Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418017/%E9%A3%9F%E7%92%B0%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2%E5%85%B6%E4%BB%96%E5%B7%A5%E6%9C%83%E5%90%8C%E9%81%AD%E6%AE%83-%E5%BE%80%E9%96%8B%E6%9C%83%E7%94%B3%E8%AB%8B%E8%A2%AB%E6%8B%96-%E7%BD%B2%E6%96%B9-%E6%AD%A3%E5%84%AA%E5%8C%96%E5%AE%89%E6%8E%92",
     "timestamp": "2026-12-04T01:58:57.866Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "WSJ爆魯比奧閉門潑冷水　普京無意結束俄烏戰爭　白宮陷分歧",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418012/wsj%E7%88%86%E9%AD%AF%E6%AF%94%E5%A5%A7%E9%96%89%E9%96%80%E6%BD%91%E5%86%B7%E6%B0%B4-%E6%99%AE%E4%BA%AC%E7%84%A1%E6%84%8F%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E7%99%BD%E5%AE%AE%E9%99%B7%E5%88%86%E6%AD%A7",
-    "timestamp": "2026-12-04T01:32:17.040Z",
     "strategy": ".content-card__main"
   }
 ];
