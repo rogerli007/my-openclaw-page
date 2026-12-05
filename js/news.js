@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T10:44:53.539Z
+// Last updated: 2026-12-05T10:58:51.381Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "此刻的生活｜古力娜扎演豪門闊太遭家暴催生　克制哭戲撕花瓶標籤",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205897951285612544563290.png/JGBweeMo27Mc4kL4o6WdEzUuww7GpDpbjHcIJIx3CCQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418492/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB-%E5%8F%A4%E5%8A%9B%E5%A8%9C%E6%89%8E%E6%BC%94%E8%B1%AA%E9%96%80%E9%97%8A%E5%A4%AA%E9%81%AD%E5%AE%B6%E6%9A%B4%E5%82%AC%E7%94%9F-%E5%85%8B%E5%88%B6%E5%93%AD%E6%88%B2%E6%92%95%E8%8A%B1%E7%93%B6%E6%A8%99%E7%B1%A4",
+    "timestamp": "2026-12-05T10:58:51.381Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "青山醫院開放日｜入場人次達1.8萬　能以病人角度感受幻聽處境",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418465/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E5%86%8D%E8%87%A8-%E7%9C%BE%E8%AD%B0%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E5%AE%9A12-10%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89",
     "timestamp": "2026-12-05T04:32:06.239Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳聽證會再臨　眾議院情報委員會定12.10閉門作證",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418465/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E5%86%8D%E8%87%A8-%E7%9C%BE%E8%AD%B0%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E5%AE%9A12-10%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89",
-    "timestamp": "2026-12-05T04:21:15.040Z",
     "strategy": ".content-card__main"
   }
 ];
