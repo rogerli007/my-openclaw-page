@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T06:25:58.358Z
+// Last updated: 2026-12-05T06:50:14.857Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "復仇者聯盟5｜《蜘蛛俠》重映彩蛋曝光！奇異博士遭末日博士追殺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502435812970496164873.png/1yncQzBNzflSlmMZyGWqee2YDRt312S4BtVGUAbVRlA",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418023/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E8%9C%98%E8%9B%9B%E4%BF%A0-%E9%87%8D%E6%98%A0%E5%BD%A9%E8%9B%8B%E6%9B%9D%E5%85%89-%E5%A5%87%E7%95%B0%E5%8D%9A%E5%A3%AB%E9%81%AD%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E8%BF%BD%E6%AE%BA",
+    "timestamp": "2026-12-05T06:50:14.857Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "趙麗穎戲路到底有多廣？從仙俠到正劇封后　網民讚其為角色萬花筒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205641420841422848584960.jpeg/HKAnGwr64HZ9HShc-RTvQz-hweLCyJrXGaQZ1BmkGdQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417464/patrick-sir%E6%9B%AC5%E6%AD%B2%E4%BB%94%E5%81%9A%E9%81%8B%E5%8B%95%E6%9B%9D%E5%85%89%E8%B1%AA%E5%AE%85%E8%8A%B1%E5%9C%92-%E9%99%B3%E6%95%8F%E4%B9%8B-%E7%BE%A8%E6%85%95%E5%95%B2%E8%A1%AB%E5%A5%BD%E5%BF%AB%E4%B9%BE",
     "timestamp": "2026-12-05T00:58:15.427Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Patrick Sir曬5歲仔做運動曝光豪宅花園　陳敏之：羨慕啲衫好快乾",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205641420841422848584960.jpeg/HKAnGwr64HZ9HShc-RTvQz-hweLCyJrXGaQZ1BmkGdQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417464/patrick-sir%E6%9B%AC5%E6%AD%B2%E4%BB%94%E5%81%9A%E9%81%8B%E5%8B%95%E6%9B%9D%E5%85%89%E8%B1%AA%E5%AE%85%E8%8A%B1%E5%9C%92-%E9%99%B3%E6%95%8F%E4%B9%8B-%E7%BE%A8%E6%85%95%E5%95%B2%E8%A1%AB%E5%A5%BD%E5%BF%AB%E4%B9%BE",
-    "timestamp": "2026-12-05T00:36:34.062Z",
     "strategy": ".content-card__main"
   }
 ];
