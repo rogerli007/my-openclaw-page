@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T01:20:50.099Z
+// Last updated: 2026-12-05T01:48:13.399Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女友突報喜懷孕　興奮喊「你要當爸爸了」　他傻眼：早確診無精症",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205546440173031424453792.jpeg/wRgCWml96M9KyTyubIbFkGPe8AGrvR_w5PM2meTzNpk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60418220/%E5%A5%B3%E5%8F%8B%E7%AA%81%E5%A0%B1%E5%96%9C%E6%87%B7%E5%AD%95-%E8%88%88%E5%A5%AE%E5%96%8A-%E4%BD%A0%E8%A6%81%E7%95%B6%E7%88%B8%E7%88%B8%E4%BA%86-%E4%BB%96%E5%82%BB%E7%9C%BC-%E6%97%A9%E7%A2%BA%E8%A8%BA%E7%84%A1%E7%B2%BE%E7%97%87",
+    "timestamp": "2026-12-05T01:48:13.399Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜蔡與鄺家關係亦涉金錢　好時財富共享　利益受損動殺機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715683132837888859172.jpeg/gmZn8aKrgTFDgZCtpMZoIs5FuSVVQSkjiXo0hYl6NIU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417183/%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E6%97%85%E9%81%8A%E6%94%BB%E7%95%A5-%E7%B2%BE%E9%81%B84%E5%A4%A7%E7%86%B1%E9%96%80%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E8%A8%AD%E6%96%BD-%E7%99%BB%E8%88%B9%E5%89%8D%E5%BF%85%E7%9F%A55%E5%A4%A7%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-04T19:29:39.668Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "親子郵輪旅遊攻略｜精選4大熱門親子郵輪設施　登船前必知5大貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715683132837888859172.jpeg/gmZn8aKrgTFDgZCtpMZoIs5FuSVVQSkjiXo0hYl6NIU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417183/%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E6%97%85%E9%81%8A%E6%94%BB%E7%95%A5-%E7%B2%BE%E9%81%B84%E5%A4%A7%E7%86%B1%E9%96%80%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E8%A8%AD%E6%96%BD-%E7%99%BB%E8%88%B9%E5%89%8D%E5%BF%85%E7%9F%A55%E5%A4%A7%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-04T19:17:51.769Z",
     "strategy": ".content-card__main"
   }
 ];
