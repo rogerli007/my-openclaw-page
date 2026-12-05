@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T15:45:07.554Z
+// Last updated: 2026-12-05T15:59:03.769Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "謝玲玲帶四子女同遊馬來西亞　陪伴婚變林恬兒散心重展笑容",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206017531815399424879613.jpeg/0beutTRAKadHFPY3fpvIyHY0ROP-bjOE7Tkv_-05L_8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418620/%E8%AC%9D%E7%8E%B2%E7%8E%B2%E5%B8%B6%E5%9B%9B%E5%AD%90%E5%A5%B3%E5%90%8C%E9%81%8A%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E-%E9%99%AA%E4%BC%B4%E5%A9%9A%E8%AE%8A%E6%9E%97%E6%81%AC%E5%85%92%E6%95%A3%E5%BF%83%E9%87%8D%E5%B1%95%E7%AC%91%E5%AE%B9",
+    "timestamp": "2026-12-05T15:59:03.769Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓國啦啦隊女神姜秀京專訪　秘技多多「擅長劈腿」還會唱中文歌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205932968971866112652308.jpeg/0mLTWjIySst4fDdifC5vvMwoAKKpyRI2gYMllIGDJZQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418565/22%E6%AD%B2%E5%8D%9A%E5%A3%AB%E7%94%9F%E9%9D%9E%E6%B3%95%E7%A9%BF%E8%B6%8A%E9%9B%AA%E5%B1%B1%E5%A4%B1%E8%81%AF28%E5%A4%A9-%E9%9A%8A%E5%8F%8B%E6%8A%98%E8%BF%94%E7%8D%A8%E8%87%AA%E8%A1%9D%E9%A0%82%E6%90%9C%E6%95%91%E5%85%A9%E8%BC%AA%E7%84%A1%E6%9E%9C",
     "timestamp": "2026-12-05T09:45:20.080Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓團NTX誤當麥玲玲係專業Rapper　相隔廿年挑戰K-Pop一Take過跳唱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205927666138484736056812.jpeg/w6BcVXsGG5m0Sn2Ky18mad3GDTokj68bM2wt4zNsLeM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418555/%E9%9F%93%E5%9C%98ntx%E8%AA%A4%E7%95%B6%E9%BA%A5%E7%8E%B2%E7%8E%B2%E4%BF%82%E5%B0%88%E6%A5%ADrapper-%E7%9B%B8%E9%9A%94%E5%BB%BF%E5%B9%B4%E6%8C%91%E6%88%B0k-pop%E4%B8%80take%E9%81%8E%E8%B7%B3%E5%94%B1",
-    "timestamp": "2026-12-05T09:20:18.171Z",
     "strategy": ".content-card__main"
   }
 ];
