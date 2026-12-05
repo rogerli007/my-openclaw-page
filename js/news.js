@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T21:29:39.278Z
+// Last updated: 2026-12-05T21:44:57.444Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯3：1挫高雲地利終結11場不勝　馬菲奧斯根夏梅開二度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206114103806922752435079.jpeg/A3I6Al51us-BRGS1-t829taiZf-c2cOkmgcAJpoHACY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418639/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E7%B5%82%E7%B5%9011%E5%A0%B4%E4%B8%8D%E5%8B%9D-%E9%A6%AC%E8%8F%B2%E5%A5%A7%E6%96%AF%E6%A0%B9%E5%A4%8F%E6%A2%85%E9%96%8B%E4%BA%8C%E5%BA%A6",
+    "timestamp": "2026-12-05T21:44:57.444Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯3：1挫高雲地利終結11場不勝　馬菲奧斯根夏梅開二度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202943703698640896925076.jpeg/SrYlp0wTGtojYZQjxfNSnq8_aJPsE4gUESbaixEm2os?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415378/%E9%9F%93%E5%9C%8B%E5%95%A6%E5%95%A6%E9%9A%8A%E5%A5%B3%E7%A5%9E%E5%A7%9C%E7%A7%80%E4%BA%AC%E5%B0%88%E8%A8%AA-%E7%A7%98%E6%8A%80%E5%A4%9A%E5%A4%9A-%E6%93%85%E9%95%B7%E5%8A%88%E8%85%BF-%E9%82%84%E6%9C%83%E5%94%B1%E4%B8%AD%E6%96%87%E6%AD%8C",
     "timestamp": "2026-12-05T15:45:07.554Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "安徽母匿衣櫃陪女玩捉迷藏　驚聞奶奶說壞話教唆　網民疑擺拍造假",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205508507831373824063954.png/8LAEsBxFnPCF0TYkAccZY2Bm_d1NBVBZ8UA5IPFAOSA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418028/%E5%AE%89%E5%BE%BD%E6%AF%8D%E5%8C%BF%E8%A1%A3%E6%AB%83%E9%99%AA%E5%A5%B3%E7%8E%A9%E6%8D%89%E8%BF%B7%E8%97%8F-%E9%A9%9A%E8%81%9E%E5%A5%B6%E5%A5%B6%E8%AA%AA%E5%A3%9E%E8%A9%B1%E6%95%99%E5%94%86-%E7%B6%B2%E6%B0%91%E7%96%91%E6%93%BA%E6%8B%8D%E9%80%A0%E5%81%87",
-    "timestamp": "2026-12-05T15:19:17.565Z",
     "strategy": ".content-card__main"
   }
 ];
