@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T04:21:15.040Z
+// Last updated: 2026-12-05T04:32:06.239Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳聽證會再臨　眾議院情報委員會定12.10閉門作證",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418465/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E5%86%8D%E8%87%A8-%E7%9C%BE%E8%AD%B0%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E5%AE%9A12-10%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89",
+    "timestamp": "2026-12-05T04:32:06.239Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳聽證會再臨　眾議院情報委員會定12.10閉門作證",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502165624295424628734.jpeg/F18VXJsXgyZ_kpyxqt4JzSOg_JROfQ0Ys17LUbNey1E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417378/%E7%92%B0%E7%90%83%E8%A6%96%E9%87%8E-%E6%99%BA%E9%A0%98%E6%96%B0%E5%B1%80-%E5%85%A8%E5%A4%A9%E5%80%99%E6%8A%95%E8%B3%87%E7%AD%96%E7%95%A5%E6%8A%95%E8%B3%87%E6%B4%BB%E5%8B%95",
     "timestamp": "2026-12-04T22:29:45.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "環球視野‧智領新局：全天候投資策略投資活動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502165624295424628734.jpeg/F18VXJsXgyZ_kpyxqt4JzSOg_JROfQ0Ys17LUbNey1E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417378/%E7%92%B0%E7%90%83%E8%A6%96%E9%87%8E-%E6%99%BA%E9%A0%98%E6%96%B0%E5%B1%80-%E5%85%A8%E5%A4%A9%E5%80%99%E6%8A%95%E8%B3%87%E7%AD%96%E7%95%A5%E6%8A%95%E8%B3%87%E6%B4%BB%E5%8B%95",
-    "timestamp": "2026-12-04T22:18:36.804Z",
     "strategy": ".content-card__main"
   }
 ];
