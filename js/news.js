@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T13:29:46.190Z
+// Last updated: 2026-12-05T13:45:19.553Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "水務署電子申請系統遭黑客入侵　曾發出驗證碼電郵　提醒切勿理會",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260721/1156300591106887680460925.jpeg/sD-AtRuq4O1FQotGbT2irtEKLo8mXNzA-wFWwfsBVsE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418606/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%9B%BE%E7%99%BC%E5%87%BA%E9%A9%97%E8%AD%89%E7%A2%BC%E9%9B%BB%E9%83%B5-%E6%8F%90%E9%86%92%E5%88%87%E5%8B%BF%E7%90%86%E6%9C%83",
+    "timestamp": "2026-12-05T13:45:19.553Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜車主突遭追逾16萬天價泊車費　東張介入車場即暫停追數",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20210705/488731477941424128619045.png/l_lPXhaZ6POlXQtNbvLyCiYEAgEIF6WMNvTiADb04gA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411830/%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%A0%A1%E7%B6%B2-%E5%8D%87%E4%B8%AD%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D27-%E8%8B%B1%E4%B8%AD%E5%AD%B8%E9%A1%8D%E5%8F%8A%E9%9D%A2%E8%A9%A6%E6%BA%96%E5%89%87-%E5%85%A8%E5%8D%80%E4%B8%AD%E5%AD%B8%E5%90%8D%E5%96%AE",
     "timestamp": "2026-12-05T07:20:10.738Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "復仇者聯盟5｜《蜘蛛俠》重映彩蛋曝光！奇異博士遭末日博士追殺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502435812970496164873.png/1yncQzBNzflSlmMZyGWqee2YDRt312S4BtVGUAbVRlA",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418023/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E8%9C%98%E8%9B%9B%E4%BF%A0-%E9%87%8D%E6%98%A0%E5%BD%A9%E8%9B%8B%E6%9B%9D%E5%85%89-%E5%A5%87%E7%95%B0%E5%8D%9A%E5%A3%AB%E9%81%AD%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E8%BF%BD%E6%AE%BA",
-    "timestamp": "2026-12-05T06:50:14.857Z",
     "strategy": ".content-card__main"
   }
 ];
