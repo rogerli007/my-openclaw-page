@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T12:59:15.736Z
+// Last updated: 2026-12-05T13:13:17.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京JR推人案　小池百合子歸咎抗日電影　環球時報批右翼煽動輿論",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205989315469905920213806.png/xU9X0rhX8Xp0yew6VO5YqeROXxfhnKUnbsyXzW7Ml80?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418599/%E6%9D%B1%E4%BA%ACjr%E6%8E%A8%E4%BA%BA%E6%A1%88-%E5%B0%8F%E6%B1%A0%E7%99%BE%E5%90%88%E5%AD%90%E6%AD%B8%E5%92%8E%E6%8A%97%E6%97%A5%E9%9B%BB%E5%BD%B1-%E7%92%B0%E7%90%83%E6%99%82%E5%A0%B1%E6%89%B9%E5%8F%B3%E7%BF%BC%E7%85%BD%E5%8B%95%E8%BC%BF%E8%AB%96",
+    "timestamp": "2026-12-05T13:13:17.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "疾風勁草｜郭京飛暗助周冬雨　借宋茜掩護反被追蹤　3集反轉不斷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205846562001915904827506.png/MQF26w_G7Q9bUkoNVZ9NSi1uzAhnKkjAIy6G-iMuhvo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418454/%E8%B6%99%E9%BA%97%E7%A9%8E%E6%88%B2%E8%B7%AF%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%BB%A3-%E5%BE%9E%E4%BB%99%E4%BF%A0%E5%88%B0%E6%AD%A3%E5%8A%87%E5%B0%81%E5%90%8E-%E7%B6%B2%E6%B0%91%E8%AE%9A%E5%85%B6%E7%82%BA%E8%A7%92%E8%89%B2%E8%90%AC%E8%8A%B1%E7%AD%92",
     "timestamp": "2026-12-05T06:25:58.358Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "福建瀋海高速公路隧道26死　調查指死者多為起火貨車後方大巴乘客",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205882337573736448894532.png/WTcTo4BQy4r1o4OjvDH0KMvQ-Ikii5HNUuyu71Lsru8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418498/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E8%AA%BF%E6%9F%A5%E6%8C%87%E6%AD%BB%E8%80%85%E5%A4%9A%E7%82%BA%E8%B5%B7%E7%81%AB%E8%B2%A8%E8%BB%8A%E5%BE%8C%E6%96%B9%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2",
-    "timestamp": "2026-12-05T05:59:08.868Z",
     "strategy": ".content-card__main"
   }
 ];
