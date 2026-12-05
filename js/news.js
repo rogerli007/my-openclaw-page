@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T12:31:34.786Z
+// Last updated: 2026-12-05T12:59:15.736Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "疾風勁草｜郭京飛暗助周冬雨　借宋茜掩護反被追蹤　3集反轉不斷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205944454079320064935218.png/BS-PT7EwIuqvYVw9KqHDD_aP_Tnx2GwADdDuDA3Q7gw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418549/%E7%96%BE%E9%A2%A8%E5%8B%81%E8%8D%89-%E9%83%AD%E4%BA%AC%E9%A3%9B%E6%9A%97%E5%8A%A9%E5%91%A8%E5%86%AC%E9%9B%A8-%E5%80%9F%E5%AE%8B%E8%8C%9C%E6%8E%A9%E8%AD%B7%E5%8F%8D%E8%A2%AB%E8%BF%BD%E8%B9%A4-3%E9%9B%86%E5%8F%8D%E8%BD%89%E4%B8%8D%E6%96%B7",
+    "timestamp": "2026-12-05T12:59:15.736Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "75歲劉永神隱逾年激罕露面　曾背家暴污名認花心累事與黎燕珊離婚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205882337573736448894532.png/WTcTo4BQy4r1o4OjvDH0KMvQ-Ikii5HNUuyu71Lsru8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418498/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E8%AA%BF%E6%9F%A5%E6%8C%87%E6%AD%BB%E8%80%85%E5%A4%9A%E7%82%BA%E8%B5%B7%E7%81%AB%E8%B2%A8%E8%BB%8A%E5%BE%8C%E6%96%B9%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2",
     "timestamp": "2026-12-05T05:59:08.868Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "福建瀋海高速公路隧道26死｜仍有10人留醫　兩人危殆住ICU",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205876656523186176740165.png/AVmv0RTL-FfPrc2P3LuYi5TKB3qy3Tp4dK3NgXStzYE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418503/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E4%BB%8D%E6%9C%8910%E4%BA%BA%E7%95%99%E9%86%AB-%E5%85%A9%E4%BA%BA%E5%8D%B1%E6%AE%86%E4%BD%8Ficu",
-    "timestamp": "2026-12-05T05:45:31.550Z",
     "strategy": ".content-card__main"
   }
 ];
