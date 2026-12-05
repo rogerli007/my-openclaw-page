@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T17:18:31.715Z
+// Last updated: 2026-12-05T17:29:32.769Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
+    "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
+    "timestamp": "2026-12-05T17:29:32.769Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205958750578413568254763.jpeg/wDYx5s9UlhpDvKL3SyxOHdwHbRDUW8rHl7FExpexRMY",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418583/%E6%9C%89%E7%89%87-%E9%A6%99%E6%B8%AF%E4%BB%94%E8%8F%AF%E5%AF%8C%E9%82%A8%E7%88%86%E6%B0%B4%E7%AE%A1-%E9%B9%B9%E6%B0%B4%E6%9F%B1%E5%99%B4%E5%B0%84%E9%80%BE3%E7%B1%B3%E9%AB%98-%E6%9C%AA%E6%9C%89%E5%BD%B1%E9%9F%BF%E8%A1%8C%E8%BB%8A%E7%B7%9A",
     "timestamp": "2026-12-05T11:18:34.430Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "此刻的生活｜古力娜扎演豪門闊太遭家暴催生　克制哭戲撕花瓶標籤",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205897951285612544563290.png/JGBweeMo27Mc4kL4o6WdEzUuww7GpDpbjHcIJIx3CCQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418492/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB-%E5%8F%A4%E5%8A%9B%E5%A8%9C%E6%89%8E%E6%BC%94%E8%B1%AA%E9%96%80%E9%97%8A%E5%A4%AA%E9%81%AD%E5%AE%B6%E6%9A%B4%E5%82%AC%E7%94%9F-%E5%85%8B%E5%88%B6%E5%93%AD%E6%88%B2%E6%92%95%E8%8A%B1%E7%93%B6%E6%A8%99%E7%B1%A4",
-    "timestamp": "2026-12-05T10:58:51.381Z",
     "strategy": ".content-card__main"
   }
 ];
