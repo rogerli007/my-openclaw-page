@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T15:19:17.565Z
+// Last updated: 2026-12-05T15:45:07.554Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓國啦啦隊女神姜秀京專訪　秘技多多「擅長劈腿」還會唱中文歌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202943703698640896925076.jpeg/SrYlp0wTGtojYZQjxfNSnq8_aJPsE4gUESbaixEm2os?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415378/%E9%9F%93%E5%9C%8B%E5%95%A6%E5%95%A6%E9%9A%8A%E5%A5%B3%E7%A5%9E%E5%A7%9C%E7%A7%80%E4%BA%AC%E5%B0%88%E8%A8%AA-%E7%A7%98%E6%8A%80%E5%A4%9A%E5%A4%9A-%E6%93%85%E9%95%B7%E5%8A%88%E8%85%BF-%E9%82%84%E6%9C%83%E5%94%B1%E4%B8%AD%E6%96%87%E6%AD%8C",
+    "timestamp": "2026-12-05T15:45:07.554Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "安徽母匿衣櫃陪女玩捉迷藏　驚聞奶奶說壞話教唆　網民疑擺拍造假",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205927666138484736056812.jpeg/w6BcVXsGG5m0Sn2Ky18mad3GDTokj68bM2wt4zNsLeM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418555/%E9%9F%93%E5%9C%98ntx%E8%AA%A4%E7%95%B6%E9%BA%A5%E7%8E%B2%E7%8E%B2%E4%BF%82%E5%B0%88%E6%A5%ADrapper-%E7%9B%B8%E9%9A%94%E5%BB%BF%E5%B9%B4%E6%8C%91%E6%88%B0k-pop%E4%B8%80take%E9%81%8E%E8%B7%B3%E5%94%B1",
     "timestamp": "2026-12-05T09:20:18.171Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "J.Y. PARK演唱會2027台北｜門票優先/公售攻略＋購票連結＋座位表",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205657681663102976832947.jpeg/PjD3dzPWx7JW95BwFDtNtsEzCe5DkWb4tVW5NrVVuTY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418411/j-y-park%E6%BC%94%E5%94%B1%E6%9C%832027%E5%8F%B0%E5%8C%97-%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88-%E5%85%AC%E5%94%AE%E6%94%BB%E7%95%A5-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
-    "timestamp": "2026-12-05T08:59:09.836Z",
     "strategy": ".content-card__main"
   }
 ];
