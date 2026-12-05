@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T13:59:17.745Z
+// Last updated: 2026-12-05T14:19:14.532Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Vogue編輯曬大學生求職信嘲「扶貧中」掀眾怒　涉事員工火速離職",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206000652023500800920576.jpeg/bDBrXXyoUjqMmYA_XhYgjMEo8bDredb1HM2jNxzNozc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418607/vogue%E7%B7%A8%E8%BC%AF%E6%9B%AC%E5%A4%A7%E5%AD%B8%E7%94%9F%E6%B1%82%E8%81%B7%E4%BF%A1%E5%98%B2-%E6%89%B6%E8%B2%A7%E4%B8%AD-%E6%8E%80%E7%9C%BE%E6%80%92-%E6%B6%89%E4%BA%8B%E5%93%A1%E5%B7%A5%E7%81%AB%E9%80%9F%E9%9B%A2%E8%81%B7",
+    "timestamp": "2026-12-05T14:19:14.532Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬鞍山信義新村村屋起火　一度傳爆炸聲濃煙沖天　消防開喉救熄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261114/1198236467382456320493057.png/VECc3QyUrxl_we1zSxJMy6ce8ULZI943l_QAGpf0ABo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418542/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83%E6%96%87%E5%AD%97%E7%B4%80%E9%8C%84-5%E6%9C%88%E9%99%AA%E7%89%B9%E6%9C%97%E6%99%AE%E8%A8%AA%E8%8F%AF%E6%99%82%E5%8C%97%E4%BA%AC%E8%A6%8B%E9%BB%83%E6%A8%82",
     "timestamp": "2026-12-05T08:21:49.434Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "福建瀋海高速公路隧道26死｜濃煙倒灌　對向司機棄車狂奔救6人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205859971820949504128306.jpeg/WjFGQhLhde2eHx0B1Z_5uy0uvHT1eNDvX6nxgV-p8YE?v=w1920",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418490/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E6%BF%83%E7%85%99%E5%80%92%E7%81%8C-%E5%B0%8D%E5%90%91%E5%8F%B8%E6%A9%9F%E6%A3%84%E8%BB%8A%E7%8B%82%E5%A5%94%E6%95%916%E4%BA%BA",
-    "timestamp": "2026-12-05T07:45:20.160Z",
     "strategy": ".content-card__main"
   }
 ];
