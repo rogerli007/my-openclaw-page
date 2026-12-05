@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T02:59:03.384Z
+// Last updated: 2026-12-05T03:21:32.331Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳慧琳魚網透視裝現身 自爆先斬後奏怕老公詐型：一定唔會畀我著",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205840176836775936510497.jpeg/KkF6eYk84p-1Y5gd58OHSlUIXB0B1KDxmZN1u5mTdbs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418469/%E9%99%B3%E6%85%A7%E7%90%B3%E9%AD%9A%E7%B6%B2%E9%80%8F%E8%A6%96%E8%A3%9D%E7%8F%BE%E8%BA%AB-%E8%87%AA%E7%88%86%E5%85%88%E6%96%AC%E5%BE%8C%E5%A5%8F%E6%80%95%E8%80%81%E5%85%AC%E8%A9%90%E5%9E%8B-%E4%B8%80%E5%AE%9A%E5%94%94%E6%9C%83%E7%95%80%E6%88%91%E8%91%97",
+    "timestamp": "2026-12-05T03:21:32.331Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中九龍繞道12.6全線通車懶人包　收費、駕駛貼士、巴士線一文看清",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
     "timestamp": "2026-12-04T20:58:55.133Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
-    "timestamp": "2026-12-04T20:45:44.883Z",
     "strategy": ".content-card__main"
   }
 ];
