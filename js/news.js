@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T22:59:08.463Z
+// Last updated: 2026-12-05T23:18:52.967Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "智障女拒相親！父母持木棍狂毆被控故意傷害　免坐牢被指刑罰過輕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205938398787801088902543.png/kiXy7Rthz2JbnVI8J0hsTSj-zIUElHJnBjMrjwYzK48?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60418546/%E6%99%BA%E9%9A%9C%E5%A5%B3%E6%8B%92%E7%9B%B8%E8%A6%AA-%E7%88%B6%E6%AF%8D%E6%8C%81%E6%9C%A8%E6%A3%8D%E7%8B%82%E6%AF%86%E8%A2%AB%E6%8E%A7%E6%95%85%E6%84%8F%E5%82%B7%E5%AE%B3-%E5%85%8D%E5%9D%90%E7%89%A2%E8%A2%AB%E6%8C%87%E5%88%91%E7%BD%B0%E9%81%8E%E8%BC%95",
+    "timestamp": "2026-12-05T23:18:52.967Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯3:1挫高雲地利取聯賽第2勝  普帥呼籲球迷要團結一致",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206043621640376320143587.jpeg/BGvVl94JBcMAX-eOCjtNLRPxAKdbhZi6_fSHev30h3o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418631/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%A4%A6%E5%A0%B4%E6%81%90%E8%A5%B25%E6%AD%BB14%E5%82%B7-%E9%80%BE20%E4%BA%BA%E8%B3%AA%E8%A2%AB%E8%84%85%E6%8C%81%E5%8C%85%E6%8B%AC%E5%A4%96%E5%9C%8B%E4%BA%BA",
     "timestamp": "2026-12-05T16:58:59.853Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東華2026｜「三分鏇」劉穎鏇帶病蒙眼射籃球照中　獲讚：真心勁",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206043274037432320473265.png/gRnKSobaiCF5kmCy7YER9VIUmh28Pux7rRIWdq0SFnY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418630/%E6%9D%B1%E8%8F%AF2026-%E4%B8%89%E5%88%86%E9%8F%87-%E5%8A%89%E7%A9%8E%E9%8F%87%E5%B8%B6%E7%97%85%E8%92%99%E7%9C%BC%E5%B0%84%E7%B1%83%E7%90%83%E7%85%A7%E4%B8%AD-%E7%8D%B2%E8%AE%9A-%E7%9C%9F%E5%BF%83%E5%8B%81",
-    "timestamp": "2026-12-05T16:44:57.005Z",
     "strategy": ".content-card__main"
   }
 ];
