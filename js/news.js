@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T13:45:19.553Z
+// Last updated: 2026-12-05T13:59:17.745Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬鞍山信義新村村屋起火　一度傳爆炸聲濃煙沖天　消防開喉救熄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205999454574874624931750.jpeg/89053N17rjCLJ2CQggC3YEqTg7jHUOk7g2llfINpZXw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418610/%E9%A6%AC%E9%9E%8D%E5%B1%B1%E4%BF%A1%E7%BE%A9%E6%96%B0%E6%9D%91%E6%9D%91%E5%B1%8B%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2%E6%BF%83%E7%85%99%E6%B2%96%E5%A4%A9-%E6%B6%88%E9%98%B2%E9%96%8B%E5%96%89%E6%95%91%E7%86%84",
+    "timestamp": "2026-12-05T13:59:17.745Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "水務署電子申請系統遭黑客入侵　曾發出驗證碼電郵　提醒切勿理會",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205859971820949504128306.jpeg/WjFGQhLhde2eHx0B1Z_5uy0uvHT1eNDvX6nxgV-p8YE?v=w1920",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418490/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E6%BF%83%E7%85%99%E5%80%92%E7%81%8C-%E5%B0%8D%E5%90%91%E5%8F%B8%E6%A9%9F%E6%A3%84%E8%BB%8A%E7%8B%82%E5%A5%94%E6%95%916%E4%BA%BA",
     "timestamp": "2026-12-05T07:45:20.160Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深水埗校網｜升中自行分配27　英中學額及面試準則　全區中學名單",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20210705/488731477941424128619045.png/l_lPXhaZ6POlXQtNbvLyCiYEAgEIF6WMNvTiADb04gA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411830/%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%A0%A1%E7%B6%B2-%E5%8D%87%E4%B8%AD%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D27-%E8%8B%B1%E4%B8%AD%E5%AD%B8%E9%A1%8D%E5%8F%8A%E9%9D%A2%E8%A9%A6%E6%BA%96%E5%89%87-%E5%85%A8%E5%8D%80%E4%B8%AD%E5%AD%B8%E5%90%8D%E5%96%AE",
-    "timestamp": "2026-12-05T07:20:10.738Z",
     "strategy": ".content-card__main"
   }
 ];
