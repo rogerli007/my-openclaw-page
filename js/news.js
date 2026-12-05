@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T10:19:32.475Z
+// Last updated: 2026-12-05T10:44:53.539Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "青山醫院開放日｜入場人次達1.8萬　能以病人角度感受幻聽處境",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205941186976550912460721.jpeg/o7dix10tKCuc3hMxsVswe1yU_MCgIo_EnHwtsrp8LbI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418569/%E9%9D%92%E5%B1%B1%E9%86%AB%E9%99%A2%E9%96%8B%E6%94%BE%E6%97%A5-%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E9%81%941-8%E8%90%AC-%E8%83%BD%E4%BB%A5%E7%97%85%E4%BA%BA%E8%A7%92%E5%BA%A6%E6%84%9F%E5%8F%97%E5%B9%BB%E8%81%BD%E8%99%95%E5%A2%83",
+    "timestamp": "2026-12-05T10:44:53.539Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍上班連續兩派東涌公屋　欲寫信拒絕等三派　過來人揭成功經歷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418465/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E5%86%8D%E8%87%A8-%E7%9C%BE%E8%AD%B0%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E5%AE%9A12-10%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89",
     "timestamp": "2026-12-05T04:21:15.040Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中九龍繞道九龍灣段12.6通車　陳茂波：打通一條重要交通大動脈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205849559910060032823095.jpeg/4wcjH476cSDfHD47-pZ-hodaZuYpPk091fL-Q9Xy_kM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418478/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E4%B9%9D%E9%BE%8D%E7%81%A3%E6%AE%B512-6%E9%80%9A%E8%BB%8A-%E9%99%B3%E8%8C%82%E6%B3%A2-%E6%89%93%E9%80%9A%E4%B8%80%E6%A2%9D%E9%87%8D%E8%A6%81%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%8B%95%E8%84%88",
-    "timestamp": "2026-12-05T03:58:58.339Z",
     "strategy": ".content-card__main"
   }
 ];
