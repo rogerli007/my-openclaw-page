@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T03:21:32.331Z
+// Last updated: 2026-12-05T03:33:20.614Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地掀高蛋白食品瘋潮　MUJI星巴克也標榜　健康密碼還是陷阱？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205111557822877696491352.jpeg/90po0G0KEr_NqIRP8lVMCt37zy3GTgSpZ3fz0md389I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416436/%E5%85%A7%E5%9C%B0%E6%8E%80%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%9F%E5%93%81%E7%98%8B%E6%BD%AE-muji%E6%98%9F%E5%B7%B4%E5%85%8B%E4%B9%9F%E6%A8%99%E6%A6%9C-%E5%81%A5%E5%BA%B7%E5%AF%86%E7%A2%BC%E9%82%84%E6%98%AF%E9%99%B7%E9%98%B1",
+    "timestamp": "2026-12-05T03:33:20.614Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳慧琳魚網透視裝現身 自爆先斬後奏怕老公詐型：一定唔會畀我著",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
     "timestamp": "2026-12-04T21:19:20.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
-    "timestamp": "2026-12-04T20:58:55.133Z",
     "strategy": ".content-card__main"
   }
 ];
