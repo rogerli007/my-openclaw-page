@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T13:13:17.895Z
+// Last updated: 2026-12-05T13:29:46.190Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜車主突遭追逾16萬天價泊車費　東張介入車場即暫停追數",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205987935514529792587302.png/VbVDrZP4J20pKbXOI4LBRIJHBVUUuYhk-zEPevsxD3o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418601/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E8%BB%8A%E4%B8%BB%E7%AA%81%E9%81%AD%E8%BF%BD%E9%80%BE16%E8%90%AC%E5%A4%A9%E5%83%B9%E6%B3%8A%E8%BB%8A%E8%B2%BB-%E6%9D%B1%E5%BC%B5%E4%BB%8B%E5%85%A5%E8%BB%8A%E5%A0%B4%E5%8D%B3%E6%9A%AB%E5%81%9C%E8%BF%BD%E6%95%B8",
+    "timestamp": "2026-12-05T13:29:46.190Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京JR推人案　小池百合子歸咎抗日電影　環球時報批右翼煽動輿論",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502435812970496164873.png/1yncQzBNzflSlmMZyGWqee2YDRt312S4BtVGUAbVRlA",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418023/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E8%9C%98%E8%9B%9B%E4%BF%A0-%E9%87%8D%E6%98%A0%E5%BD%A9%E8%9B%8B%E6%9B%9D%E5%85%89-%E5%A5%87%E7%95%B0%E5%8D%9A%E5%A3%AB%E9%81%AD%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E8%BF%BD%E6%AE%BA",
     "timestamp": "2026-12-05T06:50:14.857Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "趙麗穎戲路到底有多廣？從仙俠到正劇封后　網民讚其為角色萬花筒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205846562001915904827506.png/MQF26w_G7Q9bUkoNVZ9NSi1uzAhnKkjAIy6G-iMuhvo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418454/%E8%B6%99%E9%BA%97%E7%A9%8E%E6%88%B2%E8%B7%AF%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%BB%A3-%E5%BE%9E%E4%BB%99%E4%BF%A0%E5%88%B0%E6%AD%A3%E5%8A%87%E5%B0%81%E5%90%8E-%E7%B6%B2%E6%B0%91%E8%AE%9A%E5%85%B6%E7%82%BA%E8%A7%92%E8%89%B2%E8%90%AC%E8%8A%B1%E7%AD%92",
-    "timestamp": "2026-12-05T06:25:58.358Z",
     "strategy": ".content-card__main"
   }
 ];
