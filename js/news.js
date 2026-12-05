@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T08:59:09.836Z
+// Last updated: 2026-12-05T09:20:18.171Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓團NTX誤當麥玲玲係專業Rapper　相隔廿年挑戰K-Pop一Take過跳唱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205927666138484736056812.jpeg/w6BcVXsGG5m0Sn2Ky18mad3GDTokj68bM2wt4zNsLeM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418555/%E9%9F%93%E5%9C%98ntx%E8%AA%A4%E7%95%B6%E9%BA%A5%E7%8E%B2%E7%8E%B2%E4%BF%82%E5%B0%88%E6%A5%ADrapper-%E7%9B%B8%E9%9A%94%E5%BB%BF%E5%B9%B4%E6%8C%91%E6%88%B0k-pop%E4%B8%80take%E9%81%8E%E8%B7%B3%E5%94%B1",
+    "timestamp": "2026-12-05T09:20:18.171Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "J.Y. PARK演唱會2027台北｜門票優先/公售攻略＋購票連結＋座位表",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205840176836775936510497.jpeg/KkF6eYk84p-1Y5gd58OHSlUIXB0B1KDxmZN1u5mTdbs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418469/%E9%99%B3%E6%85%A7%E7%90%B3%E9%AD%9A%E7%B6%B2%E9%80%8F%E8%A6%96%E8%A3%9D%E7%8F%BE%E8%BA%AB-%E8%87%AA%E7%88%86%E5%85%88%E6%96%AC%E5%BE%8C%E5%A5%8F%E6%80%95%E8%80%81%E5%85%AC%E8%A9%90%E5%9E%8B-%E4%B8%80%E5%AE%9A%E5%94%94%E6%9C%83%E7%95%80%E6%88%91%E8%91%97",
     "timestamp": "2026-12-05T03:21:32.331Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中九龍繞道12.6全線通車懶人包　收費、駕駛貼士、巴士線一文看清",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202953817428070400104857.jpeg/D1qkLHmJv92b_vzxsn17XmJdZXQNr6lB4wHYmuMB2Jo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418456/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%9312-6%E5%85%A8%E7%B7%9A%E9%80%9A%E8%BB%8A%E6%87%B6%E4%BA%BA%E5%8C%85-%E6%94%B6%E8%B2%BB-%E9%A7%95%E9%A7%9B%E8%B2%BC%E5%A3%AB-%E5%B7%B4%E5%A3%AB%E7%B7%9A%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85",
-    "timestamp": "2026-12-05T02:59:03.384Z",
     "strategy": ".content-card__main"
   }
 ];
