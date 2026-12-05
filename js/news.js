@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T10:58:51.381Z
+// Last updated: 2026-12-05T11:18:34.430Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜香港仔華富邨爆水管　鹹水柱噴射逾3米高　未有影響行車線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205958750578413568254763.jpeg/wDYx5s9UlhpDvKL3SyxOHdwHbRDUW8rHl7FExpexRMY",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418583/%E6%9C%89%E7%89%87-%E9%A6%99%E6%B8%AF%E4%BB%94%E8%8F%AF%E5%AF%8C%E9%82%A8%E7%88%86%E6%B0%B4%E7%AE%A1-%E9%B9%B9%E6%B0%B4%E6%9F%B1%E5%99%B4%E5%B0%84%E9%80%BE3%E7%B1%B3%E9%AB%98-%E6%9C%AA%E6%9C%89%E5%BD%B1%E9%9F%BF%E8%A1%8C%E8%BB%8A%E7%B7%9A",
+    "timestamp": "2026-12-05T11:18:34.430Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "此刻的生活｜古力娜扎演豪門闊太遭家暴催生　克制哭戲撕花瓶標籤",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205862559152869376732986.png/aQqQY5k1_1uxmri5Pa0CNrOYx5_dmnx1YYictmGInLY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418496/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E5%BB%A3%E6%9D%B1%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%A3%84%E8%B5%B7%E7%81%AB%E6%8E%9B%E8%BB%8A%E7%8D%A8%E8%87%AA%E9%80%83%E7%94%9F%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-05T04:45:06.079Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳聽證會再臨　眾議院情報委員會定12.10閉門作證",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205361732969566208230478.jpeg/cI89FhiKbya4IR2U11SmhCXqDQViQayCbK6FtWyuhbU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418465/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E5%86%8D%E8%87%A8-%E7%9C%BE%E8%AD%B0%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E5%AE%9A12-10%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89",
-    "timestamp": "2026-12-05T04:32:06.239Z",
     "strategy": ".content-card__main"
   }
 ];
