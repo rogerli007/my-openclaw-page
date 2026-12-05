@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T14:19:14.532Z
+// Last updated: 2026-12-05T14:45:19.133Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜車路士主場3球大勝利物浦　巴高拿換邊後兩黃一紅被逐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206012799633854464297068.jpeg/Z006iP7q5m0uP1mtLl0JypeSv3qYXBF-96W1JPeltSQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418589/%E8%8B%B1%E8%B6%85-%E8%BB%8A%E8%B7%AF%E5%A3%AB%E4%B8%BB%E5%A0%B43%E7%90%83%E5%A4%A7%E5%8B%9D%E5%88%A9%E7%89%A9%E6%B5%A6-%E5%B7%B4%E9%AB%98%E6%8B%BF%E6%8F%9B%E9%82%8A%E5%BE%8C%E5%85%A9%E9%BB%83%E4%B8%80%E7%B4%85%E8%A2%AB%E9%80%90",
+    "timestamp": "2026-12-05T14:45:19.133Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Vogue編輯曬大學生求職信嘲「扶貧中」掀眾怒　涉事員工火速離職",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205908999786991616912037.jpeg/P7n1wh8nMByUV408kAk2XFJvaAuVJuEyLUhkYC1IZGA",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60418533/%E5%B7%B4%E8%A5%BF%E5%A5%B3%E8%AD%B0%E5%93%A1%E6%BC%94%E8%AA%AA%E4%B8%AD%E9%80%94%E5%8F%B0%E4%B8%8B%E7%AA%81%E5%82%B3-%E5%91%BB%E5%90%9F%E8%81%B2-%E7%B6%93%E5%85%B8%E6%83%A1%E4%BD%9C%E5%8A%87%E6%83%B9%E5%85%A8%E5%A0%B4%E5%A4%A7%E7%AC%91",
     "timestamp": "2026-12-05T08:33:00.768Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳閉門聽證會文字紀錄：5月陪特朗普訪華時北京見黃樂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261114/1198236467382456320493057.png/VECc3QyUrxl_we1zSxJMy6ce8ULZI943l_QAGpf0ABo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418542/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83%E6%96%87%E5%AD%97%E7%B4%80%E9%8C%84-5%E6%9C%88%E9%99%AA%E7%89%B9%E6%9C%97%E6%99%AE%E8%A8%AA%E8%8F%AF%E6%99%82%E5%8C%97%E4%BA%AC%E8%A6%8B%E9%BB%83%E6%A8%82",
-    "timestamp": "2026-12-05T08:21:49.434Z",
     "strategy": ".content-card__main"
   }
 ];
