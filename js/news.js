@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T03:45:29.154Z
+// Last updated: 2026-12-05T03:58:58.339Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中九龍繞道九龍灣段12.6通車　陳茂波：打通一條重要交通大動脈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205849559910060032823095.jpeg/4wcjH476cSDfHD47-pZ-hodaZuYpPk091fL-Q9Xy_kM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418478/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E4%B9%9D%E9%BE%8D%E7%81%A3%E6%AE%B512-6%E9%80%9A%E8%BB%8A-%E9%99%B3%E8%8C%82%E6%B3%A2-%E6%89%93%E9%80%9A%E4%B8%80%E6%A2%9D%E9%87%8D%E8%A6%81%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%8B%95%E8%84%88",
+    "timestamp": "2026-12-05T03:58:58.339Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荔枝角玩具開倉7千呎工廈千款貨$10起｜LEGO／迪士尼／漫威／車仔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205759550154608640352041.jpeg/W_P75bCymIOYsCn03F3XKJb9BSyMHzXMlpM7KKyTOyg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60418423/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%88%9D%E6%99%82%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8-%E5%B8%82%E5%8D%80%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB27%E5%BA%A6-%E4%B8%8B%E5%91%A8%E9%80%90%E6%AD%A5%E8%BD%89%E6%B6%BC",
     "timestamp": "2026-12-04T21:59:09.250Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "青衣25歲男約交收　遭刀錘指嚇劫$20萬勞力士錶和$6000　3賊在逃",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205754946041942016847396.jpeg/MbPJ4SyGyb7O9o9CSBpU9duCUTzFpnPZEvzMayj8zGs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418433/%E9%9D%92%E8%A1%A325%E6%AD%B2%E7%94%B7%E7%B4%84%E4%BA%A4%E6%94%B6-%E9%81%AD%E5%88%80%E9%8C%98%E6%8C%87%E5%9A%87%E5%8A%AB-20%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E9%8C%B6%E5%92%8C-6000-3%E8%B3%8A%E5%9C%A8%E9%80%83",
-    "timestamp": "2026-12-04T21:45:08.374Z",
     "strategy": ".content-card__main"
   }
 ];
