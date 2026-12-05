@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T11:18:34.430Z
+// Last updated: 2026-12-05T11:45:00.891Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "28Hse小紅書貼假租盤廣告　10港漂生失$15萬　警放蛇拘2主腦緝3人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205960981398687744248915.jpeg/07xxW5vBXL674-oiR5seqGy-zegLp7PhRlTwvWNU8L0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418584/28hse%E5%B0%8F%E7%B4%85%E6%9B%B8%E8%B2%BC%E5%81%87%E7%A7%9F%E7%9B%A4%E5%BB%A3%E5%91%8A-10%E6%B8%AF%E6%BC%82%E7%94%9F%E5%A4%B1-15%E8%90%AC-%E8%AD%A6%E6%94%BE%E8%9B%87%E6%8B%982%E4%B8%BB%E8%85%A6%E7%B7%9D3%E4%BA%BA",
+    "timestamp": "2026-12-05T11:45:00.891Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜香港仔華富邨爆水管　鹹水柱噴射逾3米高　未有影響行車線",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205829895398100992835920.jpeg/4ovn6GAYTe-PPBOGMZ0KOm0FfJzaETlJmOt405jreNM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418455/%E9%A3%9B%E8%B6%8A3-13%E7%B1%B3%E7%9B%AE%E6%A8%99%E4%B8%96%E7%95%8C%E5%86%A0%E8%BB%8D-14%E6%AD%B2bmx%E5%BB%A3%E6%9D%B1%E5%B0%8F%E5%B0%87%E6%89%93%E7%A0%B4%E5%B0%8F%E8%BC%AA%E8%BB%8A%E5%81%A5%E5%8A%9B%E5%A3%AB%E7%B4%80%E9%8C%84",
     "timestamp": "2026-12-05T04:59:10.382Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "福建瀋海高速公路隧道26死｜廣東貨車司機棄起火掛車獨自逃生被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205862559152869376732986.png/aQqQY5k1_1uxmri5Pa0CNrOYx5_dmnx1YYictmGInLY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418496/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E5%BB%A3%E6%9D%B1%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%A3%84%E8%B5%B7%E7%81%AB%E6%8E%9B%E8%BB%8A%E7%8D%A8%E8%87%AA%E9%80%83%E7%94%9F%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-05T04:45:06.079Z",
     "strategy": ".content-card__main"
   }
 ];
