@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T05:45:31.550Z
+// Last updated: 2026-12-05T05:59:08.868Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "福建瀋海高速公路隧道26死　調查指死者多為起火貨車後方大巴乘客",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205882337573736448894532.png/WTcTo4BQy4r1o4OjvDH0KMvQ-Ikii5HNUuyu71Lsru8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418498/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E8%AA%BF%E6%9F%A5%E6%8C%87%E6%AD%BB%E8%80%85%E5%A4%9A%E7%82%BA%E8%B5%B7%E7%81%AB%E8%B2%A8%E8%BB%8A%E5%BE%8C%E6%96%B9%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2",
+    "timestamp": "2026-12-05T05:59:08.868Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "福建瀋海高速公路隧道26死｜仍有10人留醫　兩人危殆住ICU",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260312/1108800042828828672796350.jpeg/cAQ2og1Zk4ktHHAnAnTIOgup_6G47Y8tSPaJnEj2iZw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418437/%E7%BE%8E%E8%BB%8Df-16%E6%88%B0%E6%A9%9F%E6%93%9A%E5%A0%B1%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E5%A2%9C%E6%AF%80%E6%A9%9F%E5%B8%AB%E7%8D%B2%E6%95%91-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E7%A2%BA%E5%AE%9A%E4%BA%8B%E4%BB%B6%E8%B5%B7%E5%9B%A0",
     "timestamp": "2026-12-04T23:58:53.542Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "WSJ：美軍F-16戰機霍爾木茲海峽附近墜毀　機師獲救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260312/1108800042828828672796350.jpeg/cAQ2og1Zk4ktHHAnAnTIOgup_6G47Y8tSPaJnEj2iZw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418437/wsj-%E7%BE%8E%E8%BB%8Df-16%E6%88%B0%E6%A9%9F%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E6%B5%B7%E5%B3%BD%E9%99%84%E8%BF%91%E5%A2%9C%E6%AF%80-%E6%A9%9F%E5%B8%AB%E7%8D%B2%E6%95%91",
-    "timestamp": "2026-12-04T23:45:21.296Z",
     "strategy": ".content-card__main"
   }
 ];
