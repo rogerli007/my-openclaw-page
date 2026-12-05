@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T21:56:53.115Z
+// Last updated: 2026-12-05T22:29:22.690Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "普京出席核動力破冰船下水儀式　稱將發展北極運輸走廊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206127107797684224971620.jpeg/q7WnqPPT4l6Oli_5cFvxyO4ql_M-GLxbMy8QiTMvEIk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418640/%E6%99%AE%E4%BA%AC%E5%87%BA%E5%B8%AD%E6%A0%B8%E5%8B%95%E5%8A%9B%E7%A0%B4%E5%86%B0%E8%88%B9%E4%B8%8B%E6%B0%B4%E5%84%80%E5%BC%8F-%E7%A8%B1%E5%B0%87%E7%99%BC%E5%B1%95%E5%8C%97%E6%A5%B5%E9%81%8B%E8%BC%B8%E8%B5%B0%E5%BB%8A",
+    "timestamp": "2026-12-05T22:29:22.690Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大雪天氣｜今日多雲　日間部份時間有陽光炎熱　市區最高氣溫28度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206030466503675904214058.jpeg/cNJh3qB0TSZV1ZtZrAI-mj6wW1EiGaQBDGEuhgxhLoY",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418626/%E5%A4%A7%E5%9C%8D%E8%80%81%E5%A9%A6%E7%96%91%E9%9D%9E%E6%B3%95%E6%93%BA%E8%B3%A3%E9%81%AD%E9%A3%9F%E7%92%B0%E7%BD%B2%E7%A5%A8%E6%8E%A7-%E6%8B%92%E5%90%88%E4%BD%9C%E6%8E%A8%E8%B7%8C%E8%81%B7%E5%93%A1%E9%A9%9A%E5%8B%95%E8%AD%A6%E6%96%B9-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-05T16:19:39.849Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "謝玲玲帶四子女同遊馬來西亞　陪伴婚變林恬兒散心重展笑容",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206017531815399424879613.jpeg/0beutTRAKadHFPY3fpvIyHY0ROP-bjOE7Tkv_-05L_8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418620/%E8%AC%9D%E7%8E%B2%E7%8E%B2%E5%B8%B6%E5%9B%9B%E5%AD%90%E5%A5%B3%E5%90%8C%E9%81%8A%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E-%E9%99%AA%E4%BC%B4%E5%A9%9A%E8%AE%8A%E6%9E%97%E6%81%AC%E5%85%92%E6%95%A3%E5%BF%83%E9%87%8D%E5%B1%95%E7%AC%91%E5%AE%B9",
-    "timestamp": "2026-12-05T15:59:03.769Z",
     "strategy": ".content-card__main"
   }
 ];
