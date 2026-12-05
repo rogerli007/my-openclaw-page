@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T16:44:57.005Z
+// Last updated: 2026-12-05T16:58:59.853Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴基斯坦礦場恐襲5死14傷　逾20人質被脅持包括外國人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206043621640376320143587.jpeg/BGvVl94JBcMAX-eOCjtNLRPxAKdbhZi6_fSHev30h3o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418631/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%A4%A6%E5%A0%B4%E6%81%90%E8%A5%B25%E6%AD%BB14%E5%82%B7-%E9%80%BE20%E4%BA%BA%E8%B3%AA%E8%A2%AB%E8%84%85%E6%8C%81%E5%8C%85%E6%8B%AC%E5%A4%96%E5%9C%8B%E4%BA%BA",
+    "timestamp": "2026-12-05T16:58:59.853Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東華2026｜「三分鏇」劉穎鏇帶病蒙眼射籃球照中　獲讚：真心勁",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205941186976550912460721.jpeg/o7dix10tKCuc3hMxsVswe1yU_MCgIo_EnHwtsrp8LbI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418569/%E9%9D%92%E5%B1%B1%E9%86%AB%E9%99%A2%E9%96%8B%E6%94%BE%E6%97%A5-%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E9%81%941-8%E8%90%AC-%E8%83%BD%E4%BB%A5%E7%97%85%E4%BA%BA%E8%A7%92%E5%BA%A6%E6%84%9F%E5%8F%97%E5%B9%BB%E8%81%BD%E8%99%95%E5%A2%83",
     "timestamp": "2026-12-05T10:44:53.539Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍上班連續兩派東涌公屋　欲寫信拒絕等三派　過來人揭成功經歷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205718799546847232745903.png/Fd7RCwTsVCjWC9F5Fv7D6IIS_T1eDpq_4OgHhuDoB4Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418033/%E4%B9%9D%E9%BE%8D%E4%B8%8A%E7%8F%AD%E9%80%A3%E7%BA%8C%E5%85%A9%E6%B4%BE%E6%9D%B1%E6%B6%8C%E5%85%AC%E5%B1%8B-%E6%AC%B2%E5%AF%AB%E4%BF%A1%E6%8B%92%E7%B5%95%E7%AD%89%E4%B8%89%E6%B4%BE-%E9%81%8E%E4%BE%86%E4%BA%BA%E6%8F%AD%E6%88%90%E5%8A%9F%E7%B6%93%E6%AD%B7",
-    "timestamp": "2026-12-05T10:19:32.475Z",
     "strategy": ".content-card__main"
   }
 ];
