@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T17:58:56.626Z
+// Last updated: 2026-12-05T18:21:19.550Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "石硤尾連鎖快餐店疑塌假天花　女食客「中頭獎」　網民籲送院驗傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206064545278201856754321.jpeg/AfxP7athUeyzACTseXiW7LdTjXeT2d4_pGicT6RonE8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418633/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E9%80%A3%E9%8E%96%E5%BF%AB%E9%A4%90%E5%BA%97%E7%96%91%E5%A1%8C%E5%81%87%E5%A4%A9%E8%8A%B1-%E5%A5%B3%E9%A3%9F%E5%AE%A2-%E4%B8%AD%E9%A0%AD%E7%8D%8E-%E7%B6%B2%E6%B0%91%E7%B1%B2%E9%80%81%E9%99%A2%E9%A9%97%E5%82%B7",
+    "timestamp": "2026-12-05T18:21:19.550Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕童裝2026｜一田、Daiso、3Coins 聖誕裝+頭飾 $88有交易",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205945513581481984804657.jpeg/9bCXWQxaApj3m6lVNewkvCSiwFGXPV5sDtjFRg7YxUY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418574/75%E6%AD%B2%E5%8A%89%E6%B0%B8%E7%A5%9E%E9%9A%B1%E9%80%BE%E5%B9%B4%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%9B%BE%E8%83%8C%E5%AE%B6%E6%9A%B4%E6%B1%A1%E5%90%8D%E8%AA%8D%E8%8A%B1%E5%BF%83%E7%B4%AF%E4%BA%8B%E8%88%87%E9%BB%8E%E7%87%95%E7%8F%8A%E9%9B%A2%E5%A9%9A",
     "timestamp": "2026-12-05T12:31:34.786Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "75歲劉永神隱逾年激罕露面　曾背家暴污名認花心累事與黎燕珊離婚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205945513581481984804657.jpeg/9bCXWQxaApj3m6lVNewkvCSiwFGXPV5sDtjFRg7YxUY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418574/75%E6%AD%B2%E5%8A%89%E6%B0%B8%E7%A5%9E%E9%9A%B1%E9%80%BE%E5%B9%B4%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%9B%BE%E8%83%8C%E5%AE%B6%E6%9A%B4%E6%B1%A1%E5%90%8D%E8%AA%8D%E8%8A%B1%E5%BF%83%E7%B4%AF%E4%BA%8B%E8%88%87%E9%BB%8E%E7%87%95%E7%8F%8A%E9%9B%A2%E5%A9%9A",
-    "timestamp": "2026-12-05T12:23:34.661Z",
     "strategy": ".content-card__main"
   }
 ];
