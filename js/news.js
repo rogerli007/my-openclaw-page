@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T16:58:59.853Z
+// Last updated: 2026-12-05T17:18:31.715Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
+    "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
+    "timestamp": "2026-12-05T17:18:31.715Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴基斯坦礦場恐襲5死14傷　逾20人質被脅持包括外國人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205897951285612544563290.png/JGBweeMo27Mc4kL4o6WdEzUuww7GpDpbjHcIJIx3CCQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418492/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB-%E5%8F%A4%E5%8A%9B%E5%A8%9C%E6%89%8E%E6%BC%94%E8%B1%AA%E9%96%80%E9%97%8A%E5%A4%AA%E9%81%AD%E5%AE%B6%E6%9A%B4%E5%82%AC%E7%94%9F-%E5%85%8B%E5%88%B6%E5%93%AD%E6%88%B2%E6%92%95%E8%8A%B1%E7%93%B6%E6%A8%99%E7%B1%A4",
     "timestamp": "2026-12-05T10:58:51.381Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "青山醫院開放日｜入場人次達1.8萬　能以病人角度感受幻聽處境",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205941186976550912460721.jpeg/o7dix10tKCuc3hMxsVswe1yU_MCgIo_EnHwtsrp8LbI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418569/%E9%9D%92%E5%B1%B1%E9%86%AB%E9%99%A2%E9%96%8B%E6%94%BE%E6%97%A5-%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E9%81%941-8%E8%90%AC-%E8%83%BD%E4%BB%A5%E7%97%85%E4%BA%BA%E8%A7%92%E5%BA%A6%E6%84%9F%E5%8F%97%E5%B9%BB%E8%81%BD%E8%99%95%E5%A2%83",
-    "timestamp": "2026-12-05T10:44:53.539Z",
     "strategy": ".content-card__main"
   }
 ];
