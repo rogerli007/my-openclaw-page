@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T03:33:20.614Z
+// Last updated: 2026-12-05T03:45:29.154Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "荔枝角玩具開倉7千呎工廈千款貨$10起｜LEGO／迪士尼／漫威／車仔",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205535023327875072812306.jpeg/SZZtRtjg2hF62ZNKX7rvom5zp198G22G1VkTFtVZExY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60418154/%E8%81%96%E8%AA%95%E7%8E%A9%E5%85%B7%E9%96%8B%E5%80%892026-%E8%8D%94%E6%9E%9D%E8%A7%92%E5%B7%A5%E5%BB%887%E5%8D%83%E5%91%8E%E6%8E%83%E8%B2%A8%E6%94%BB%E7%95%A5-%E7%81%AB%E6%9F%B4%E7%9B%92%E8%BB%8A%E4%BB%94-100%E4%BA%94%E9%83%A8",
+    "timestamp": "2026-12-05T03:45:29.154Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地掀高蛋白食品瘋潮　MUJI星巴克也標榜　健康密碼還是陷阱？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205754946041942016847396.jpeg/MbPJ4SyGyb7O9o9CSBpU9duCUTzFpnPZEvzMayj8zGs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418433/%E9%9D%92%E8%A1%A325%E6%AD%B2%E7%94%B7%E7%B4%84%E4%BA%A4%E6%94%B6-%E9%81%AD%E5%88%80%E9%8C%98%E6%8C%87%E5%9A%87%E5%8A%AB-20%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E9%8C%B6%E5%92%8C-6000-3%E8%B3%8A%E5%9C%A8%E9%80%83",
     "timestamp": "2026-12-04T21:45:08.374Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普前國安顧問博爾頓涉不當處理機密文件　遭判囚6個月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
-    "timestamp": "2026-12-04T21:19:20.532Z",
     "strategy": ".content-card__main"
   }
 ];
