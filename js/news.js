@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T05:20:09.076Z
+// Last updated: 2026-12-05T05:45:31.550Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "福建瀋海高速公路隧道26死｜仍有10人留醫　兩人危殆住ICU",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205876656523186176740165.png/AVmv0RTL-FfPrc2P3LuYi5TKB3qy3Tp4dK3NgXStzYE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418503/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E4%BB%8D%E6%9C%8910%E4%BA%BA%E7%95%99%E9%86%AB-%E5%85%A9%E4%BA%BA%E5%8D%B1%E6%AE%86%E4%BD%8Ficu",
+    "timestamp": "2026-12-05T05:45:31.550Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中西區校網｜升中自行分配27　英中學額及面試準則　全區中學名單",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260312/1108800042828828672796350.jpeg/cAQ2og1Zk4ktHHAnAnTIOgup_6G47Y8tSPaJnEj2iZw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418437/wsj-%E7%BE%8E%E8%BB%8Df-16%E6%88%B0%E6%A9%9F%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E6%B5%B7%E5%B3%BD%E9%99%84%E8%BF%91%E5%A2%9C%E6%AF%80-%E6%A9%9F%E5%B8%AB%E7%8D%B2%E6%95%91",
     "timestamp": "2026-12-04T23:45:21.296Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地夫婦拾50克金條！1700人與失主同名　警1招翻13年前檔案尋人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205582924158603264846712.jpeg/p8dJsXSRXFeYuPgYfbqSZBphitXNJi8c_jgDvv44A74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417785/%E5%AF%A7%E6%B3%A2%E5%A4%AB%E5%A9%A6%E5%B1%8B%E8%8B%91%E6%95%A3%E6%AD%A5%E5%9F%B750%E5%85%8B%E9%87%91%E6%A2%9D-%E8%AD%A6%E7%BF%BB13%E5%B9%B4%E5%89%8D%E6%AA%94%E6%A1%88%E5%B0%8B%E5%A4%B1%E4%B8%BB%E6%8F%AD%E8%8C%B6%E5%A3%BA%E7%9B%92%E7%83%8F%E9%BE%8D",
-    "timestamp": "2026-12-04T23:19:02.047Z",
     "strategy": ".content-card__main"
   }
 ];
