@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T18:32:04.067Z
+// Last updated: 2026-12-05T18:58:52.161Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "清水灣道獨立屋遭爆竊　42歲男損失$94萬財物　包括勞力士名錶",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206068979039211520951827.jpeg/shIrNDwJdQORz3yp7Jh60G-6oSIyRnBLhE5Li75OS4s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418635/%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E7%8D%A8%E7%AB%8B%E5%B1%8B%E9%81%AD%E7%88%86%E7%AB%8A-42%E6%AD%B2%E7%94%B7%E6%90%8D%E5%A4%B1-94%E8%90%AC%E8%B2%A1%E7%89%A9-%E5%8C%85%E6%8B%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%90%8D%E9%8C%B6",
+    "timestamp": "2026-12-05T18:58:52.161Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國MI6局長示警AI或帶來風險　籲西方與中國設立熱線應對危機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205989315469905920213806.png/xU9X0rhX8Xp0yew6VO5YqeROXxfhnKUnbsyXzW7Ml80?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418599/%E6%9D%B1%E4%BA%ACjr%E6%8E%A8%E4%BA%BA%E6%A1%88-%E5%B0%8F%E6%B1%A0%E7%99%BE%E5%90%88%E5%AD%90%E6%AD%B8%E5%92%8E%E6%8A%97%E6%97%A5%E9%9B%BB%E5%BD%B1-%E7%92%B0%E7%90%83%E6%99%82%E5%A0%B1%E6%89%B9%E5%8F%B3%E7%BF%BC%E7%85%BD%E5%8B%95%E8%BC%BF%E8%AB%96",
     "timestamp": "2026-12-05T13:13:17.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "疾風勁草｜郭京飛暗助周冬雨　借宋茜掩護反被追蹤　3集反轉不斷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205944454079320064935218.png/BS-PT7EwIuqvYVw9KqHDD_aP_Tnx2GwADdDuDA3Q7gw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418549/%E7%96%BE%E9%A2%A8%E5%8B%81%E8%8D%89-%E9%83%AD%E4%BA%AC%E9%A3%9B%E6%9A%97%E5%8A%A9%E5%91%A8%E5%86%AC%E9%9B%A8-%E5%80%9F%E5%AE%8B%E8%8C%9C%E6%8E%A9%E8%AD%B7%E5%8F%8D%E8%A2%AB%E8%BF%BD%E8%B9%A4-3%E9%9B%86%E5%8F%8D%E8%BD%89%E4%B8%8D%E6%96%B7",
-    "timestamp": "2026-12-05T12:59:15.736Z",
     "strategy": ".content-card__main"
   }
 ];
