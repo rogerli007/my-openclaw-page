@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T21:44:57.444Z
+// Last updated: 2026-12-05T21:56:53.115Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大雪天氣｜今日多雲　日間部份時間有陽光炎熱　市區最高氣溫28度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206121045006749696875932.jpeg/NmBxmIbWiIvpBp5Mu1wxTbClYGx0lGlNGBVUrCIVVKw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60418636/%E5%A4%A7%E9%9B%AA%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%9A%E9%9B%B2-%E6%97%A5%E9%96%93%E9%83%A8%E4%BB%BD%E6%99%82%E9%96%93%E6%9C%89%E9%99%BD%E5%85%89%E7%82%8E%E7%86%B1-%E5%B8%82%E5%8D%80%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB28%E5%BA%A6",
+    "timestamp": "2026-12-05T21:56:53.115Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯3：1挫高雲地利終結11場不勝　馬菲奧斯根夏梅開二度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206017531815399424879613.jpeg/0beutTRAKadHFPY3fpvIyHY0ROP-bjOE7Tkv_-05L_8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418620/%E8%AC%9D%E7%8E%B2%E7%8E%B2%E5%B8%B6%E5%9B%9B%E5%AD%90%E5%A5%B3%E5%90%8C%E9%81%8A%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E-%E9%99%AA%E4%BC%B4%E5%A9%9A%E8%AE%8A%E6%9E%97%E6%81%AC%E5%85%92%E6%95%A3%E5%BF%83%E9%87%8D%E5%B1%95%E7%AC%91%E5%AE%B9",
     "timestamp": "2026-12-05T15:59:03.769Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓國啦啦隊女神姜秀京專訪　秘技多多「擅長劈腿」還會唱中文歌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202943703698640896925076.jpeg/SrYlp0wTGtojYZQjxfNSnq8_aJPsE4gUESbaixEm2os?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415378/%E9%9F%93%E5%9C%8B%E5%95%A6%E5%95%A6%E9%9A%8A%E5%A5%B3%E7%A5%9E%E5%A7%9C%E7%A7%80%E4%BA%AC%E5%B0%88%E8%A8%AA-%E7%A7%98%E6%8A%80%E5%A4%9A%E5%A4%9A-%E6%93%85%E9%95%B7%E5%8A%88%E8%85%BF-%E9%82%84%E6%9C%83%E5%94%B1%E4%B8%AD%E6%96%87%E6%AD%8C",
-    "timestamp": "2026-12-05T15:45:07.554Z",
     "strategy": ".content-card__main"
   }
 ];
