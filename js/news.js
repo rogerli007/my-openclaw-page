@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T19:45:15.889Z
+// Last updated: 2026-12-05T20:19:05.498Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申簽約立下「讀書優先」條款：大學趣事多到被踢出課堂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566030944931840543092.jpeg/QmnVuk7CoQeTCw5wtjIA1S-Ee5pJ4wGIdGiXfnRol34",
+    "url": "https://www.hk01.com/01TV/60418285/%E6%96%B9%E5%8A%9B%E7%94%B3%E7%B0%BD%E7%B4%84%E7%AB%8B%E4%B8%8B-%E8%AE%80%E6%9B%B8%E5%84%AA%E5%85%88-%E6%A2%9D%E6%AC%BE-%E5%A4%A7%E5%AD%B8%E8%B6%A3%E4%BA%8B%E5%A4%9A%E5%88%B0%E8%A2%AB%E8%B8%A2%E5%87%BA%E8%AA%B2%E5%A0%82",
+    "timestamp": "2026-12-05T20:19:05.498Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申在美漸漸融入：與隊友變熟 憑大學錄取入行",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205999454574874624931750.jpeg/89053N17rjCLJ2CQggC3YEqTg7jHUOk7g2llfINpZXw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418610/%E9%A6%AC%E9%9E%8D%E5%B1%B1%E4%BF%A1%E7%BE%A9%E6%96%B0%E6%9D%91%E6%9D%91%E5%B1%8B%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2%E6%BF%83%E7%85%99%E6%B2%96%E5%A4%A9-%E6%B6%88%E9%98%B2%E9%96%8B%E5%96%89%E6%95%91%E7%86%84",
     "timestamp": "2026-12-05T13:59:17.745Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "水務署電子申請系統遭黑客入侵　曾發出驗證碼電郵　提醒切勿理會",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260721/1156300591106887680460925.jpeg/sD-AtRuq4O1FQotGbT2irtEKLo8mXNzA-wFWwfsBVsE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418606/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%9B%BE%E7%99%BC%E5%87%BA%E9%A9%97%E8%AD%89%E7%A2%BC%E9%9B%BB%E9%83%B5-%E6%8F%90%E9%86%92%E5%88%87%E5%8B%BF%E7%90%86%E6%9C%83",
-    "timestamp": "2026-12-05T13:45:19.553Z",
     "strategy": ".content-card__main"
   }
 ];
