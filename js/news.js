@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T15:59:03.769Z
+// Last updated: 2026-12-05T16:19:39.849Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大圍老婦疑非法擺賣遭食環署票控　拒合作推跌職員驚動警方｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206030466503675904214058.jpeg/cNJh3qB0TSZV1ZtZrAI-mj6wW1EiGaQBDGEuhgxhLoY",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418626/%E5%A4%A7%E5%9C%8D%E8%80%81%E5%A9%A6%E7%96%91%E9%9D%9E%E6%B3%95%E6%93%BA%E8%B3%A3%E9%81%AD%E9%A3%9F%E7%92%B0%E7%BD%B2%E7%A5%A8%E6%8E%A7-%E6%8B%92%E5%90%88%E4%BD%9C%E6%8E%A8%E8%B7%8C%E8%81%B7%E5%93%A1%E9%A9%9A%E5%8B%95%E8%AD%A6%E6%96%B9-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-05T16:19:39.849Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "謝玲玲帶四子女同遊馬來西亞　陪伴婚變林恬兒散心重展笑容",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205168765449277440854023.jpeg/FvLTCLMIhlEIfRaOFTmON8BCzmMN-dDE3RBjWd0QY1k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417777/%E4%B8%96%E4%B8%AD%E9%81%8B2026-%E8%94%A3%E5%8D%93%E7%86%B9%E5%88%9D%E6%88%B0%E4%B8%96%E7%95%8C%E5%A4%A7%E8%88%9E%E5%8F%B0-%E8%BD%89%E9%A0%85%E8%B7%A8%E6%AC%84%E5%85%A9%E7%A0%B4%E6%B8%AF%E7%B8%BE%E8%B7%91%E5%87%BA%E4%B8%80%E7%89%87%E5%A4%A9",
     "timestamp": "2026-12-05T09:58:58.800Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "22歲博士生非法穿越雪山失聯28天　隊友折返獨自衝頂搜救兩輪無果",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205932968971866112652308.jpeg/0mLTWjIySst4fDdifC5vvMwoAKKpyRI2gYMllIGDJZQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418565/22%E6%AD%B2%E5%8D%9A%E5%A3%AB%E7%94%9F%E9%9D%9E%E6%B3%95%E7%A9%BF%E8%B6%8A%E9%9B%AA%E5%B1%B1%E5%A4%B1%E8%81%AF28%E5%A4%A9-%E9%9A%8A%E5%8F%8B%E6%8A%98%E8%BF%94%E7%8D%A8%E8%87%AA%E8%A1%9D%E9%A0%82%E6%90%9C%E6%95%91%E5%85%A9%E8%BC%AA%E7%84%A1%E6%9E%9C",
-    "timestamp": "2026-12-05T09:45:20.080Z",
     "strategy": ".content-card__main"
   }
 ];
