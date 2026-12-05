@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T04:59:10.382Z
+// Last updated: 2026-12-05T05:20:09.076Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中西區校網｜升中自行分配27　英中學額及面試準則　全區中學名單",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230228/707363060574064640289430.jpeg/XL9ycHMcQs9Tnbzq38pfpXhl_ypUrtxtyKWUr8illK8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411818/%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%A0%A1%E7%B6%B2-%E5%8D%87%E4%B8%AD%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D27-%E8%8B%B1%E4%B8%AD%E5%AD%B8%E9%A1%8D%E5%8F%8A%E9%9D%A2%E8%A9%A6%E6%BA%96%E5%89%87-%E5%85%A8%E5%8D%80%E4%B8%AD%E5%AD%B8%E5%90%8D%E5%96%AE",
+    "timestamp": "2026-12-05T05:20:09.076Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛越3.13米目標世界冠軍！14歲BMX廣東小將打破小輪車健力士紀錄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205582924158603264846712.jpeg/p8dJsXSRXFeYuPgYfbqSZBphitXNJi8c_jgDvv44A74?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60417785/%E5%AF%A7%E6%B3%A2%E5%A4%AB%E5%A9%A6%E5%B1%8B%E8%8B%91%E6%95%A3%E6%AD%A5%E5%9F%B750%E5%85%8B%E9%87%91%E6%A2%9D-%E8%AD%A6%E7%BF%BB13%E5%B9%B4%E5%89%8D%E6%AA%94%E6%A1%88%E5%B0%8B%E5%A4%B1%E4%B8%BB%E6%8F%AD%E8%8C%B6%E5%A3%BA%E7%9B%92%E7%83%8F%E9%BE%8D",
     "timestamp": "2026-12-04T23:19:02.047Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紐約華人移民遭童黨毆打重創　9天後傷重不治　美媒曝光施襲影片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205770179879899136356729.jpeg/vZNzl8Jqeg1STUNhihMe02fjM-y1hXeyZYh48GWIePA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418434/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E7%A7%BB%E6%B0%91%E9%81%AD%E7%AB%A5%E9%BB%A8%E6%AF%86%E6%89%93%E9%87%8D%E5%89%B5-9%E5%A4%A9%E5%BE%8C%E5%82%B7%E9%87%8D%E4%B8%8D%E6%B2%BB-%E7%BE%8E%E5%AA%92%E6%9B%9D%E5%85%89%E6%96%BD%E8%A5%B2%E5%BD%B1%E7%89%87",
-    "timestamp": "2026-12-04T22:59:03.630Z",
     "strategy": ".content-card__main"
   }
 ];
