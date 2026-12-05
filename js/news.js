@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T08:21:49.434Z
+// Last updated: 2026-12-05T08:33:00.768Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴西女議員演說中途台下突傳「呻吟聲」　經典惡作劇惹全場大笑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205908999786991616912037.jpeg/P7n1wh8nMByUV408kAk2XFJvaAuVJuEyLUhkYC1IZGA",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60418533/%E5%B7%B4%E8%A5%BF%E5%A5%B3%E8%AD%B0%E5%93%A1%E6%BC%94%E8%AA%AA%E4%B8%AD%E9%80%94%E5%8F%B0%E4%B8%8B%E7%AA%81%E5%82%B3-%E5%91%BB%E5%90%9F%E8%81%B2-%E7%B6%93%E5%85%B8%E6%83%A1%E4%BD%9C%E5%8A%87%E6%83%B9%E5%85%A8%E5%A0%B4%E5%A4%A7%E7%AC%91",
+    "timestamp": "2026-12-05T08:33:00.768Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳閉門聽證會文字紀錄：5月陪特朗普訪華時北京見黃樂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205821964204118016860537.jpeg/1FCF_pI0Fc90c1oFyjfQOIoAiuSrSs79cd9FoXHfRaE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418446/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89%E9%80%90%E5%AD%97%E7%A8%BF-%E6%8F%90%E9%BB%83%E6%A8%82113%E6%AC%A1-%E8%AA%AA%E4%B8%8D%E8%A8%98%E5%BE%97138%E6%AC%A1%E4%B8%8D%E7%9F%A5%E9%81%93122%E6%AC%A1",
     "timestamp": "2026-12-05T02:24:01.996Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英偉達推遲發布季度財報　董事會正調查黃仁勳及公司違規行為",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261111/1197139090307289088258307.jpeg/vmWzRDAoNP7jNG03nL3y26FTFiwZT_zY9CVdbPQlXWw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418441/%E8%8B%B1%E5%81%89%E9%81%94%E6%8E%A8%E9%81%B2%E7%99%BC%E5%B8%83%E5%AD%A3%E5%BA%A6%E8%B2%A1%E5%A0%B1-%E8%91%A3%E4%BA%8B%E6%9C%83%E6%AD%A3%E8%AA%BF%E6%9F%A5%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8F%8A%E5%85%AC%E5%8F%B8%E9%81%95%E8%A6%8F%E8%A1%8C%E7%82%BA",
-    "timestamp": "2026-12-05T01:59:06.737Z",
     "strategy": ".content-card__main"
   }
 ];
