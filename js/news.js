@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T07:45:20.160Z
+// Last updated: 2026-12-05T08:21:49.434Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳閉門聽證會文字紀錄：5月陪特朗普訪華時北京見黃樂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261114/1198236467382456320493057.png/VECc3QyUrxl_we1zSxJMy6ce8ULZI943l_QAGpf0ABo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418542/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83%E6%96%87%E5%AD%97%E7%B4%80%E9%8C%84-5%E6%9C%88%E9%99%AA%E7%89%B9%E6%9C%97%E6%99%AE%E8%A8%AA%E8%8F%AF%E6%99%82%E5%8C%97%E4%BA%AC%E8%A6%8B%E9%BB%83%E6%A8%82",
+    "timestamp": "2026-12-05T08:21:49.434Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "福建瀋海高速公路隧道26死｜濃煙倒灌　對向司機棄車狂奔救6人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261111/1197139090307289088258307.jpeg/vmWzRDAoNP7jNG03nL3y26FTFiwZT_zY9CVdbPQlXWw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418441/%E8%8B%B1%E5%81%89%E9%81%94%E6%8E%A8%E9%81%B2%E7%99%BC%E5%B8%83%E5%AD%A3%E5%BA%A6%E8%B2%A1%E5%A0%B1-%E8%91%A3%E4%BA%8B%E6%9C%83%E6%AD%A3%E8%AA%BF%E6%9F%A5%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8F%8A%E5%85%AC%E5%8F%B8%E9%81%95%E8%A6%8F%E8%A1%8C%E7%82%BA",
     "timestamp": "2026-12-05T01:59:06.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女友突報喜懷孕　興奮喊「你要當爸爸了」　他傻眼：早確診無精症",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205546440173031424453792.jpeg/wRgCWml96M9KyTyubIbFkGPe8AGrvR_w5PM2meTzNpk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60418220/%E5%A5%B3%E5%8F%8B%E7%AA%81%E5%A0%B1%E5%96%9C%E6%87%B7%E5%AD%95-%E8%88%88%E5%A5%AE%E5%96%8A-%E4%BD%A0%E8%A6%81%E7%95%B6%E7%88%B8%E7%88%B8%E4%BA%86-%E4%BB%96%E5%82%BB%E7%9C%BC-%E6%97%A9%E7%A2%BA%E8%A8%BA%E7%84%A1%E7%B2%BE%E7%97%87",
-    "timestamp": "2026-12-05T01:48:13.399Z",
     "strategy": ".content-card__main"
   }
 ];
