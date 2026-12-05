@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T08:33:00.768Z
+// Last updated: 2026-12-05T08:45:10.431Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女神配對計劃2｜何沛珈受負評影響想放棄Oscar ：唔想佢受牽連",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205849415860883456971452.jpeg/baqteiMJmX5fkg6t5r0l6wW-x2IP8J4qF4pffheKX34?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418485/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E4%BD%95%E6%B2%9B%E7%8F%88%E5%8F%97%E8%B2%A0%E8%A9%95%E5%BD%B1%E9%9F%BF%E6%83%B3%E6%94%BE%E6%A3%84oscar-%E5%94%94%E6%83%B3%E4%BD%A2%E5%8F%97%E7%89%BD%E9%80%A3",
+    "timestamp": "2026-12-05T08:45:10.431Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴西女議員演說中途台下突傳「呻吟聲」　經典惡作劇惹全場大笑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205821964204118016860537.jpeg/1FCF_pI0Fc90c1oFyjfQOIoAiuSrSs79cd9FoXHfRaE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418446/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89%E9%80%90%E5%AD%97%E7%A8%BF-%E6%8F%90%E9%BB%83%E6%A8%82113%E6%AC%A1-%E8%AA%AA%E4%B8%8D%E8%A8%98%E5%BE%97138%E6%AC%A1%E4%B8%8D%E7%9F%A5%E9%81%93122%E6%AC%A1",
     "timestamp": "2026-12-05T02:36:47.406Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳眾院作證逐字稿：提黃樂113次　說不記得138次不知道122次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205821964204118016860537.jpeg/1FCF_pI0Fc90c1oFyjfQOIoAiuSrSs79cd9FoXHfRaE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418446/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89%E9%80%90%E5%AD%97%E7%A8%BF-%E6%8F%90%E9%BB%83%E6%A8%82113%E6%AC%A1-%E8%AA%AA%E4%B8%8D%E8%A8%98%E5%BE%97138%E6%AC%A1%E4%B8%8D%E7%9F%A5%E9%81%93122%E6%AC%A1",
-    "timestamp": "2026-12-05T02:24:01.996Z",
     "strategy": ".content-card__main"
   }
 ];
