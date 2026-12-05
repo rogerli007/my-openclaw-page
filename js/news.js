@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T04:32:06.239Z
+// Last updated: 2026-12-05T04:45:06.079Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "福建瀋海高速公路隧道26死｜廣東貨車司機棄起火掛車獨自逃生被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205862559152869376732986.png/aQqQY5k1_1uxmri5Pa0CNrOYx5_dmnx1YYictmGInLY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418496/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E5%BB%A3%E6%9D%B1%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%A3%84%E8%B5%B7%E7%81%AB%E6%8E%9B%E8%BB%8A%E7%8D%A8%E8%87%AA%E9%80%83%E7%94%9F%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-05T04:45:06.079Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳聽證會再臨　眾議院情報委員會定12.10閉門作證",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205770179879899136356729.jpeg/vZNzl8Jqeg1STUNhihMe02fjM-y1hXeyZYh48GWIePA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418434/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E7%A7%BB%E6%B0%91%E9%81%AD%E7%AB%A5%E9%BB%A8%E6%AF%86%E6%89%93%E9%87%8D%E5%89%B5-9%E5%A4%A9%E5%BE%8C%E5%82%B7%E9%87%8D%E4%B8%8D%E6%B2%BB-%E7%BE%8E%E5%AA%92%E6%9B%9D%E5%85%89%E6%96%BD%E8%A5%B2%E5%BD%B1%E7%89%87",
     "timestamp": "2026-12-04T22:45:10.857Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "環球視野‧智領新局：全天候投資策略投資活動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205502165624295424628734.jpeg/F18VXJsXgyZ_kpyxqt4JzSOg_JROfQ0Ys17LUbNey1E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417378/%E7%92%B0%E7%90%83%E8%A6%96%E9%87%8E-%E6%99%BA%E9%A0%98%E6%96%B0%E5%B1%80-%E5%85%A8%E5%A4%A9%E5%80%99%E6%8A%95%E8%B3%87%E7%AD%96%E7%95%A5%E6%8A%95%E8%B3%87%E6%B4%BB%E5%8B%95",
-    "timestamp": "2026-12-04T22:29:45.638Z",
     "strategy": ".content-card__main"
   }
 ];
