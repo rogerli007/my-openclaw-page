@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T19:17:42.746Z
+// Last updated: 2026-12-05T19:45:15.889Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申在美漸漸融入：與隊友變熟 憑大學錄取入行",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566028289937408135872.jpeg/PNG4bnfjMIZZcGg3fSGtRllp8jQNQmifUxBqaVMQamk",
+    "url": "https://www.hk01.com/01TV/60418284/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%9C%A8%E7%BE%8E%E6%BC%B8%E6%BC%B8%E8%9E%8D%E5%85%A5-%E8%88%87%E9%9A%8A%E5%8F%8B%E8%AE%8A%E7%86%9F-%E6%86%91%E5%A4%A7%E5%AD%B8%E9%8C%84%E5%8F%96%E5%85%A5%E8%A1%8C",
+    "timestamp": "2026-12-05T19:45:15.889Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申在美漸漸融入：與隊友變熟 憑大學錄取入行",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260721/1156300591106887680460925.jpeg/sD-AtRuq4O1FQotGbT2irtEKLo8mXNzA-wFWwfsBVsE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418606/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%9B%BE%E7%99%BC%E5%87%BA%E9%A9%97%E8%AD%89%E7%A2%BC%E9%9B%BB%E9%83%B5-%E6%8F%90%E9%86%92%E5%88%87%E5%8B%BF%E7%90%86%E6%9C%83",
     "timestamp": "2026-12-05T13:45:19.553Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東張西望｜車主突遭追逾16萬天價泊車費　東張介入車場即暫停追數",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205987935514529792587302.png/VbVDrZP4J20pKbXOI4LBRIJHBVUUuYhk-zEPevsxD3o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418601/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E8%BB%8A%E4%B8%BB%E7%AA%81%E9%81%AD%E8%BF%BD%E9%80%BE16%E8%90%AC%E5%A4%A9%E5%83%B9%E6%B3%8A%E8%BB%8A%E8%B2%BB-%E6%9D%B1%E5%BC%B5%E4%BB%8B%E5%85%A5%E8%BB%8A%E5%A0%B4%E5%8D%B3%E6%9A%AB%E5%81%9C%E8%BF%BD%E6%95%B8",
-    "timestamp": "2026-12-05T13:29:46.190Z",
     "strategy": ".content-card__main"
   }
 ];
