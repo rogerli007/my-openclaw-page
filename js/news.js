@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T22:29:22.690Z
+// Last updated: 2026-12-05T22:59:08.463Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯3:1挫高雲地利取聯賽第2勝  普帥呼籲球迷要團結一致",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206136509992800256601249.jpeg/-4FUnxahcqwfZqpjpYahYu3L3ufCT2654Sd6TeEnek0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418642/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E5%8F%96%E8%81%AF%E8%B3%BD%E7%AC%AC2%E5%8B%9D-%E6%99%AE%E5%B8%A5%E5%91%BC%E7%B1%B2%E7%90%83%E8%BF%B7%E8%A6%81%E5%9C%98%E7%B5%90%E4%B8%80%E8%87%B4",
+    "timestamp": "2026-12-05T22:59:08.463Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "普京出席核動力破冰船下水儀式　稱將發展北極運輸走廊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206043274037432320473265.png/gRnKSobaiCF5kmCy7YER9VIUmh28Pux7rRIWdq0SFnY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418630/%E6%9D%B1%E8%8F%AF2026-%E4%B8%89%E5%88%86%E9%8F%87-%E5%8A%89%E7%A9%8E%E9%8F%87%E5%B8%B6%E7%97%85%E8%92%99%E7%9C%BC%E5%B0%84%E7%B1%83%E7%90%83%E7%85%A7%E4%B8%AD-%E7%8D%B2%E8%AE%9A-%E7%9C%9F%E5%BF%83%E5%8B%81",
     "timestamp": "2026-12-05T16:44:57.005Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大圍老婦疑非法擺賣遭食環署票控　拒合作推跌職員驚動警方｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206030466503675904214058.jpeg/cNJh3qB0TSZV1ZtZrAI-mj6wW1EiGaQBDGEuhgxhLoY",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418626/%E5%A4%A7%E5%9C%8D%E8%80%81%E5%A9%A6%E7%96%91%E9%9D%9E%E6%B3%95%E6%93%BA%E8%B3%A3%E9%81%AD%E9%A3%9F%E7%92%B0%E7%BD%B2%E7%A5%A8%E6%8E%A7-%E6%8B%92%E5%90%88%E4%BD%9C%E6%8E%A8%E8%B7%8C%E8%81%B7%E5%93%A1%E9%A9%9A%E5%8B%95%E8%AD%A6%E6%96%B9-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-05T16:19:39.849Z",
     "strategy": ".content-card__main"
   }
 ];
