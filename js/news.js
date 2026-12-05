@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T00:58:15.427Z
+// Last updated: 2026-12-05T01:20:50.099Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜蔡與鄺家關係亦涉金錢　好時財富共享　利益受損動殺機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250609/1008774866817519616827650.jpeg/gaeBezRnA6efu-JC4WeWXh-dbfiYvExBs2JwK7NicCs",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415640/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E8%94%A1%E8%88%87%E9%84%BA%E5%AE%B6%E9%97%9C%E4%BF%82%E4%BA%A6%E6%B6%89%E9%87%91%E9%8C%A2-%E5%A5%BD%E6%99%82%E8%B2%A1%E5%AF%8C%E5%85%B1%E4%BA%AB-%E5%88%A9%E7%9B%8A%E5%8F%97%E6%90%8D%E5%8B%95%E6%AE%BA%E6%A9%9F",
+    "timestamp": "2026-12-05T01:20:50.099Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Patrick Sir曬5歲仔做運動曝光豪宅花園　陳敏之：羨慕啲衫好快乾",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715683132837888859172.jpeg/gmZn8aKrgTFDgZCtpMZoIs5FuSVVQSkjiXo0hYl6NIU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417183/%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E6%97%85%E9%81%8A%E6%94%BB%E7%95%A5-%E7%B2%BE%E9%81%B84%E5%A4%A7%E7%86%B1%E9%96%80%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E8%A8%AD%E6%96%BD-%E7%99%BB%E8%88%B9%E5%89%8D%E5%BF%85%E7%9F%A55%E5%A4%A7%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-04T19:17:51.769Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「雷神」澳洲宣傳復仇者5遭突襲　涉事男去年曾強攬Ariana Grande",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715611569623040786903.png/5rnULTYHEoyQKyxOKxl-VCvKRq7hGafzDM2HXgzNh14?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418427/%E9%9B%B7%E7%A5%9E-%E6%BE%B3%E6%B4%B2%E5%AE%A3%E5%82%B3%E5%BE%A9%E4%BB%87%E8%80%855%E9%81%AD%E7%AA%81%E8%A5%B2-%E6%B6%89%E4%BA%8B%E7%94%B7%E5%8E%BB%E5%B9%B4%E6%9B%BE%E5%BC%B7%E6%94%ACariana-grande",
-    "timestamp": "2026-12-04T18:59:16.885Z",
     "strategy": ".content-card__main"
   }
 ];
