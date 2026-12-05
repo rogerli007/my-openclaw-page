@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T23:18:52.967Z
+// Last updated: 2026-12-05T23:29:35.842Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜賓福特主場1：1逼和曼城",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206145571794980864164857.jpeg/DRliJsAcPidfyJqwouolw7mkq_lICj47LfKZnS3ymZ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418643/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E6%9B%BC%E5%9F%8E",
+    "timestamp": "2026-12-05T23:29:35.842Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "智障女拒相親！父母持木棍狂毆被控故意傷害　免坐牢被指刑罰過輕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
     "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
     "timestamp": "2026-12-05T17:18:31.715Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴基斯坦礦場恐襲5死14傷　逾20人質被脅持包括外國人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206043621640376320143587.jpeg/BGvVl94JBcMAX-eOCjtNLRPxAKdbhZi6_fSHev30h3o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418631/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%A4%A6%E5%A0%B4%E6%81%90%E8%A5%B25%E6%AD%BB14%E5%82%B7-%E9%80%BE20%E4%BA%BA%E8%B3%AA%E8%A2%AB%E8%84%85%E6%8C%81%E5%8C%85%E6%8B%AC%E5%A4%96%E5%9C%8B%E4%BA%BA",
-    "timestamp": "2026-12-05T16:58:59.853Z",
     "strategy": ".content-card__main"
   }
 ];
