@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T14:58:59.271Z
+// Last updated: 2026-12-05T15:19:17.565Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "安徽母匿衣櫃陪女玩捉迷藏　驚聞奶奶說壞話教唆　網民疑擺拍造假",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205508507831373824063954.png/8LAEsBxFnPCF0TYkAccZY2Bm_d1NBVBZ8UA5IPFAOSA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418028/%E5%AE%89%E5%BE%BD%E6%AF%8D%E5%8C%BF%E8%A1%A3%E6%AB%83%E9%99%AA%E5%A5%B3%E7%8E%A9%E6%8D%89%E8%BF%B7%E8%97%8F-%E9%A9%9A%E8%81%9E%E5%A5%B6%E5%A5%B6%E8%AA%AA%E5%A3%9E%E8%A9%B1%E6%95%99%E5%94%86-%E7%B6%B2%E6%B0%91%E7%96%91%E6%93%BA%E6%8B%8D%E9%80%A0%E5%81%87",
+    "timestamp": "2026-12-05T15:19:17.565Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東華2026｜阮浩棕車頂跳火圈煙火狂噴　陳曉華半空激戰合力籌60萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205657681663102976832947.jpeg/PjD3dzPWx7JW95BwFDtNtsEzCe5DkWb4tVW5NrVVuTY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418411/j-y-park%E6%BC%94%E5%94%B1%E6%9C%832027%E5%8F%B0%E5%8C%97-%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88-%E5%85%AC%E5%94%AE%E6%94%BB%E7%95%A5-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
     "timestamp": "2026-12-05T08:59:09.836Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神配對計劃2｜何沛珈受負評影響想放棄Oscar ：唔想佢受牽連",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205849415860883456971452.jpeg/baqteiMJmX5fkg6t5r0l6wW-x2IP8J4qF4pffheKX34?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418485/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E4%BD%95%E6%B2%9B%E7%8F%88%E5%8F%97%E8%B2%A0%E8%A9%95%E5%BD%B1%E9%9F%BF%E6%83%B3%E6%94%BE%E6%A3%84oscar-%E5%94%94%E6%83%B3%E4%BD%A2%E5%8F%97%E7%89%BD%E9%80%A3",
-    "timestamp": "2026-12-05T08:45:10.431Z",
     "strategy": ".content-card__main"
   }
 ];
