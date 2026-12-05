@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T14:45:19.133Z
+// Last updated: 2026-12-05T14:58:59.271Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東華2026｜阮浩棕車頂跳火圈煙火狂噴　陳曉華半空激戰合力籌60萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206017921759842304390824.png/yBsK5R-vL91yCNLJtz6CyI-tJ-heoiCtouRkG6LkZBs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418619/%E6%9D%B1%E8%8F%AF2026-%E9%98%AE%E6%B5%A9%E6%A3%95%E8%BB%8A%E9%A0%82%E8%B7%B3%E7%81%AB%E5%9C%88%E7%85%99%E7%81%AB%E7%8B%82%E5%99%B4-%E9%99%B3%E6%9B%89%E8%8F%AF%E5%8D%8A%E7%A9%BA%E6%BF%80%E6%88%B0%E5%90%88%E5%8A%9B%E7%B1%8C60%E8%90%AC",
+    "timestamp": "2026-12-05T14:58:59.271Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜車路士主場3球大勝利物浦　巴高拿換邊後兩黃一紅被逐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205849415860883456971452.jpeg/baqteiMJmX5fkg6t5r0l6wW-x2IP8J4qF4pffheKX34?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418485/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E4%BD%95%E6%B2%9B%E7%8F%88%E5%8F%97%E8%B2%A0%E8%A9%95%E5%BD%B1%E9%9F%BF%E6%83%B3%E6%94%BE%E6%A3%84oscar-%E5%94%94%E6%83%B3%E4%BD%A2%E5%8F%97%E7%89%BD%E9%80%A3",
     "timestamp": "2026-12-05T08:45:10.431Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴西女議員演說中途台下突傳「呻吟聲」　經典惡作劇惹全場大笑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205908999786991616912037.jpeg/P7n1wh8nMByUV408kAk2XFJvaAuVJuEyLUhkYC1IZGA",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60418533/%E5%B7%B4%E8%A5%BF%E5%A5%B3%E8%AD%B0%E5%93%A1%E6%BC%94%E8%AA%AA%E4%B8%AD%E9%80%94%E5%8F%B0%E4%B8%8B%E7%AA%81%E5%82%B3-%E5%91%BB%E5%90%9F%E8%81%B2-%E7%B6%93%E5%85%B8%E6%83%A1%E4%BD%9C%E5%8A%87%E6%83%B9%E5%85%A8%E5%A0%B4%E5%A4%A7%E7%AC%91",
-    "timestamp": "2026-12-05T08:33:00.768Z",
     "strategy": ".content-card__main"
   }
 ];
