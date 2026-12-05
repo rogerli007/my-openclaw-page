@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T09:45:20.080Z
+// Last updated: 2026-12-05T09:58:58.800Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "世中運2026｜蔣卓熹初戰世界大舞台　轉項跨欄兩破港績跑出一片天",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205168765449277440854023.jpeg/FvLTCLMIhlEIfRaOFTmON8BCzmMN-dDE3RBjWd0QY1k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60417777/%E4%B8%96%E4%B8%AD%E9%81%8B2026-%E8%94%A3%E5%8D%93%E7%86%B9%E5%88%9D%E6%88%B0%E4%B8%96%E7%95%8C%E5%A4%A7%E8%88%9E%E5%8F%B0-%E8%BD%89%E9%A0%85%E8%B7%A8%E6%AC%84%E5%85%A9%E7%A0%B4%E6%B8%AF%E7%B8%BE%E8%B7%91%E5%87%BA%E4%B8%80%E7%89%87%E5%A4%A9",
+    "timestamp": "2026-12-05T09:58:58.800Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "22歲博士生非法穿越雪山失聯28天　隊友折返獨自衝頂搜救兩輪無果",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205535023327875072812306.jpeg/SZZtRtjg2hF62ZNKX7rvom5zp198G22G1VkTFtVZExY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60418154/%E8%81%96%E8%AA%95%E7%8E%A9%E5%85%B7%E9%96%8B%E5%80%892026-%E8%8D%94%E6%9E%9D%E8%A7%92%E5%B7%A5%E5%BB%887%E5%8D%83%E5%91%8E%E6%8E%83%E8%B2%A8%E6%94%BB%E7%95%A5-%E7%81%AB%E6%9F%B4%E7%9B%92%E8%BB%8A%E4%BB%94-100%E4%BA%94%E9%83%A8",
     "timestamp": "2026-12-05T03:45:29.154Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地掀高蛋白食品瘋潮　MUJI星巴克也標榜　健康密碼還是陷阱？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205111557822877696491352.jpeg/90po0G0KEr_NqIRP8lVMCt37zy3GTgSpZ3fz0md389I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416436/%E5%85%A7%E5%9C%B0%E6%8E%80%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%9F%E5%93%81%E7%98%8B%E6%BD%AE-muji%E6%98%9F%E5%B7%B4%E5%85%8B%E4%B9%9F%E6%A8%99%E6%A6%9C-%E5%81%A5%E5%BA%B7%E5%AF%86%E7%A2%BC%E9%82%84%E6%98%AF%E9%99%B7%E9%98%B1",
-    "timestamp": "2026-12-05T03:33:20.614Z",
     "strategy": ".content-card__main"
   }
 ];
