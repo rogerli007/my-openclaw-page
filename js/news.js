@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T09:20:18.171Z
+// Last updated: 2026-12-05T09:45:20.080Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "22歲博士生非法穿越雪山失聯28天　隊友折返獨自衝頂搜救兩輪無果",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205932968971866112652308.jpeg/0mLTWjIySst4fDdifC5vvMwoAKKpyRI2gYMllIGDJZQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418565/22%E6%AD%B2%E5%8D%9A%E5%A3%AB%E7%94%9F%E9%9D%9E%E6%B3%95%E7%A9%BF%E8%B6%8A%E9%9B%AA%E5%B1%B1%E5%A4%B1%E8%81%AF28%E5%A4%A9-%E9%9A%8A%E5%8F%8B%E6%8A%98%E8%BF%94%E7%8D%A8%E8%87%AA%E8%A1%9D%E9%A0%82%E6%90%9C%E6%95%91%E5%85%A9%E8%BC%AA%E7%84%A1%E6%9E%9C",
+    "timestamp": "2026-12-05T09:45:20.080Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓團NTX誤當麥玲玲係專業Rapper　相隔廿年挑戰K-Pop一Take過跳唱",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205111557822877696491352.jpeg/90po0G0KEr_NqIRP8lVMCt37zy3GTgSpZ3fz0md389I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416436/%E5%85%A7%E5%9C%B0%E6%8E%80%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%9F%E5%93%81%E7%98%8B%E6%BD%AE-muji%E6%98%9F%E5%B7%B4%E5%85%8B%E4%B9%9F%E6%A8%99%E6%A6%9C-%E5%81%A5%E5%BA%B7%E5%AF%86%E7%A2%BC%E9%82%84%E6%98%AF%E9%99%B7%E9%98%B1",
     "timestamp": "2026-12-05T03:33:20.614Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳慧琳魚網透視裝現身 自爆先斬後奏怕老公詐型：一定唔會畀我著",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205840176836775936510497.jpeg/KkF6eYk84p-1Y5gd58OHSlUIXB0B1KDxmZN1u5mTdbs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418469/%E9%99%B3%E6%85%A7%E7%90%B3%E9%AD%9A%E7%B6%B2%E9%80%8F%E8%A6%96%E8%A3%9D%E7%8F%BE%E8%BA%AB-%E8%87%AA%E7%88%86%E5%85%88%E6%96%AC%E5%BE%8C%E5%A5%8F%E6%80%95%E8%80%81%E5%85%AC%E8%A9%90%E5%9E%8B-%E4%B8%80%E5%AE%9A%E5%94%94%E6%9C%83%E7%95%80%E6%88%91%E8%91%97",
-    "timestamp": "2026-12-05T03:21:32.331Z",
     "strategy": ".content-card__main"
   }
 ];
