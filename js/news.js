@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T11:45:00.891Z
+// Last updated: 2026-12-05T12:23:34.661Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "75歲劉永神隱逾年激罕露面　曾背家暴污名認花心累事與黎燕珊離婚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205945513581481984804657.jpeg/9bCXWQxaApj3m6lVNewkvCSiwFGXPV5sDtjFRg7YxUY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418574/75%E6%AD%B2%E5%8A%89%E6%B0%B8%E7%A5%9E%E9%9A%B1%E9%80%BE%E5%B9%B4%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%9B%BE%E8%83%8C%E5%AE%B6%E6%9A%B4%E6%B1%A1%E5%90%8D%E8%AA%8D%E8%8A%B1%E5%BF%83%E7%B4%AF%E4%BA%8B%E8%88%87%E9%BB%8E%E7%87%95%E7%8F%8A%E9%9B%A2%E5%A9%9A",
+    "timestamp": "2026-12-05T12:23:34.661Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "28Hse小紅書貼假租盤廣告　10港漂生失$15萬　警放蛇拘2主腦緝3人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230228/707363060574064640289430.jpeg/XL9ycHMcQs9Tnbzq38pfpXhl_ypUrtxtyKWUr8illK8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411818/%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%A0%A1%E7%B6%B2-%E5%8D%87%E4%B8%AD%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D27-%E8%8B%B1%E4%B8%AD%E5%AD%B8%E9%A1%8D%E5%8F%8A%E9%9D%A2%E8%A9%A6%E6%BA%96%E5%89%87-%E5%85%A8%E5%8D%80%E4%B8%AD%E5%AD%B8%E5%90%8D%E5%96%AE",
     "timestamp": "2026-12-05T05:20:09.076Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛越3.13米目標世界冠軍！14歲BMX廣東小將打破小輪車健力士紀錄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205829895398100992835920.jpeg/4ovn6GAYTe-PPBOGMZ0KOm0FfJzaETlJmOt405jreNM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418455/%E9%A3%9B%E8%B6%8A3-13%E7%B1%B3%E7%9B%AE%E6%A8%99%E4%B8%96%E7%95%8C%E5%86%A0%E8%BB%8D-14%E6%AD%B2bmx%E5%BB%A3%E6%9D%B1%E5%B0%8F%E5%B0%87%E6%89%93%E7%A0%B4%E5%B0%8F%E8%BC%AA%E8%BB%8A%E5%81%A5%E5%8A%9B%E5%A3%AB%E7%B4%80%E9%8C%84",
-    "timestamp": "2026-12-05T04:59:10.382Z",
     "strategy": ".content-card__main"
   }
 ];
