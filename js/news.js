@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T09:58:58.800Z
+// Last updated: 2026-12-05T10:19:32.475Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍上班連續兩派東涌公屋　欲寫信拒絕等三派　過來人揭成功經歷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205718799546847232745903.png/Fd7RCwTsVCjWC9F5Fv7D6IIS_T1eDpq_4OgHhuDoB4Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418033/%E4%B9%9D%E9%BE%8D%E4%B8%8A%E7%8F%AD%E9%80%A3%E7%BA%8C%E5%85%A9%E6%B4%BE%E6%9D%B1%E6%B6%8C%E5%85%AC%E5%B1%8B-%E6%AC%B2%E5%AF%AB%E4%BF%A1%E6%8B%92%E7%B5%95%E7%AD%89%E4%B8%89%E6%B4%BE-%E9%81%8E%E4%BE%86%E4%BA%BA%E6%8F%AD%E6%88%90%E5%8A%9F%E7%B6%93%E6%AD%B7",
+    "timestamp": "2026-12-05T10:19:32.475Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "世中運2026｜蔣卓熹初戰世界大舞台　轉項跨欄兩破港績跑出一片天",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205849559910060032823095.jpeg/4wcjH476cSDfHD47-pZ-hodaZuYpPk091fL-Q9Xy_kM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418478/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E4%B9%9D%E9%BE%8D%E7%81%A3%E6%AE%B512-6%E9%80%9A%E8%BB%8A-%E9%99%B3%E8%8C%82%E6%B3%A2-%E6%89%93%E9%80%9A%E4%B8%80%E6%A2%9D%E9%87%8D%E8%A6%81%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%8B%95%E8%84%88",
     "timestamp": "2026-12-05T03:58:58.339Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荔枝角玩具開倉7千呎工廈千款貨$10起｜LEGO／迪士尼／漫威／車仔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205535023327875072812306.jpeg/SZZtRtjg2hF62ZNKX7rvom5zp198G22G1VkTFtVZExY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60418154/%E8%81%96%E8%AA%95%E7%8E%A9%E5%85%B7%E9%96%8B%E5%80%892026-%E8%8D%94%E6%9E%9D%E8%A7%92%E5%B7%A5%E5%BB%887%E5%8D%83%E5%91%8E%E6%8E%83%E8%B2%A8%E6%94%BB%E7%95%A5-%E7%81%AB%E6%9F%B4%E7%9B%92%E8%BB%8A%E4%BB%94-100%E4%BA%94%E9%83%A8",
-    "timestamp": "2026-12-05T03:45:29.154Z",
     "strategy": ".content-card__main"
   }
 ];
