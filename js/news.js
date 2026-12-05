@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T17:45:02.455Z
+// Last updated: 2026-12-05T17:58:56.626Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕童裝2026｜一田、Daiso、3Coins 聖誕裝+頭飾 $88有交易",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205846115950268416284795.jpeg/8AHMxxSdQ_AIFWgghC12myFeToUTRFtlDBGG_wwRhv8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417466/%E8%81%96%E8%AA%95%E7%AB%A5%E8%A3%9D2026-%E4%B8%80%E7%94%B0-daiso-3coins-%E8%81%96%E8%AA%95%E8%A3%9D-%E9%A0%AD%E9%A3%BE-88%E6%9C%89%E4%BA%A4%E6%98%93",
+    "timestamp": "2026-12-05T17:58:56.626Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205945513581481984804657.jpeg/9bCXWQxaApj3m6lVNewkvCSiwFGXPV5sDtjFRg7YxUY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418574/75%E6%AD%B2%E5%8A%89%E6%B0%B8%E7%A5%9E%E9%9A%B1%E9%80%BE%E5%B9%B4%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%9B%BE%E8%83%8C%E5%AE%B6%E6%9A%B4%E6%B1%A1%E5%90%8D%E8%AA%8D%E8%8A%B1%E5%BF%83%E7%B4%AF%E4%BA%8B%E8%88%87%E9%BB%8E%E7%87%95%E7%8F%8A%E9%9B%A2%E5%A9%9A",
     "timestamp": "2026-12-05T12:23:34.661Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "28Hse小紅書貼假租盤廣告　10港漂生失$15萬　警放蛇拘2主腦緝3人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205960981398687744248915.jpeg/07xxW5vBXL674-oiR5seqGy-zegLp7PhRlTwvWNU8L0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418584/28hse%E5%B0%8F%E7%B4%85%E6%9B%B8%E8%B2%BC%E5%81%87%E7%A7%9F%E7%9B%A4%E5%BB%A3%E5%91%8A-10%E6%B8%AF%E6%BC%82%E7%94%9F%E5%A4%B1-15%E8%90%AC-%E8%AD%A6%E6%94%BE%E8%9B%87%E6%8B%982%E4%B8%BB%E8%85%A6%E7%B7%9D3%E4%BA%BA",
-    "timestamp": "2026-12-05T11:45:00.891Z",
     "strategy": ".content-card__main"
   }
 ];
