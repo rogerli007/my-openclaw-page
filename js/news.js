@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T06:50:14.857Z
+// Last updated: 2026-12-05T07:20:10.738Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗校網｜升中自行分配27　英中學額及面試準則　全區中學名單",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20210705/488731477941424128619045.png/l_lPXhaZ6POlXQtNbvLyCiYEAgEIF6WMNvTiADb04gA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411830/%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%A0%A1%E7%B6%B2-%E5%8D%87%E4%B8%AD%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D27-%E8%8B%B1%E4%B8%AD%E5%AD%B8%E9%A1%8D%E5%8F%8A%E9%9D%A2%E8%A9%A6%E6%BA%96%E5%89%87-%E5%85%A8%E5%8D%80%E4%B8%AD%E5%AD%B8%E5%90%8D%E5%96%AE",
+    "timestamp": "2026-12-05T07:20:10.738Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "復仇者聯盟5｜《蜘蛛俠》重映彩蛋曝光！奇異博士遭末日博士追殺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250609/1008774866817519616827650.jpeg/gaeBezRnA6efu-JC4WeWXh-dbfiYvExBs2JwK7NicCs",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415640/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E8%94%A1%E8%88%87%E9%84%BA%E5%AE%B6%E9%97%9C%E4%BF%82%E4%BA%A6%E6%B6%89%E9%87%91%E9%8C%A2-%E5%A5%BD%E6%99%82%E8%B2%A1%E5%AF%8C%E5%85%B1%E4%BA%AB-%E5%88%A9%E7%9B%8A%E5%8F%97%E6%90%8D%E5%8B%95%E6%AE%BA%E6%A9%9F",
     "timestamp": "2026-12-05T01:20:50.099Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Patrick Sir曬5歲仔做運動曝光豪宅花園　陳敏之：羨慕啲衫好快乾",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205641420841422848584960.jpeg/HKAnGwr64HZ9HShc-RTvQz-hweLCyJrXGaQZ1BmkGdQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60417464/patrick-sir%E6%9B%AC5%E6%AD%B2%E4%BB%94%E5%81%9A%E9%81%8B%E5%8B%95%E6%9B%9D%E5%85%89%E8%B1%AA%E5%AE%85%E8%8A%B1%E5%9C%92-%E9%99%B3%E6%95%8F%E4%B9%8B-%E7%BE%A8%E6%85%95%E5%95%B2%E8%A1%AB%E5%A5%BD%E5%BF%AB%E4%B9%BE",
-    "timestamp": "2026-12-05T00:58:15.427Z",
     "strategy": ".content-card__main"
   }
 ];
