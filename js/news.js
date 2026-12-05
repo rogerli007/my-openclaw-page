@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T12:23:34.661Z
+// Last updated: 2026-12-05T12:31:34.786Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "75歲劉永神隱逾年激罕露面　曾背家暴污名認花心累事與黎燕珊離婚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205945513581481984804657.jpeg/9bCXWQxaApj3m6lVNewkvCSiwFGXPV5sDtjFRg7YxUY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418574/75%E6%AD%B2%E5%8A%89%E6%B0%B8%E7%A5%9E%E9%9A%B1%E9%80%BE%E5%B9%B4%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%9B%BE%E8%83%8C%E5%AE%B6%E6%9A%B4%E6%B1%A1%E5%90%8D%E8%AA%8D%E8%8A%B1%E5%BF%83%E7%B4%AF%E4%BA%8B%E8%88%87%E9%BB%8E%E7%87%95%E7%8F%8A%E9%9B%A2%E5%A9%9A",
+    "timestamp": "2026-12-05T12:31:34.786Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "75歲劉永神隱逾年激罕露面　曾背家暴污名認花心累事與黎燕珊離婚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205876656523186176740165.png/AVmv0RTL-FfPrc2P3LuYi5TKB3qy3Tp4dK3NgXStzYE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418503/%E7%A6%8F%E5%BB%BA%E7%80%8B%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%9326%E6%AD%BB-%E4%BB%8D%E6%9C%8910%E4%BA%BA%E7%95%99%E9%86%AB-%E5%85%A9%E4%BA%BA%E5%8D%B1%E6%AE%86%E4%BD%8Ficu",
     "timestamp": "2026-12-05T05:45:31.550Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中西區校網｜升中自行分配27　英中學額及面試準則　全區中學名單",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230228/707363060574064640289430.jpeg/XL9ycHMcQs9Tnbzq38pfpXhl_ypUrtxtyKWUr8illK8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411818/%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%A0%A1%E7%B6%B2-%E5%8D%87%E4%B8%AD%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D27-%E8%8B%B1%E4%B8%AD%E5%AD%B8%E9%A1%8D%E5%8F%8A%E9%9D%A2%E8%A9%A6%E6%BA%96%E5%89%87-%E5%85%A8%E5%8D%80%E4%B8%AD%E5%AD%B8%E5%90%8D%E5%96%AE",
-    "timestamp": "2026-12-05T05:20:09.076Z",
     "strategy": ".content-card__main"
   }
 ];
