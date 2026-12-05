@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T02:24:01.996Z
+// Last updated: 2026-12-05T02:36:47.406Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳眾院作證逐字稿：提黃樂113次　說不記得138次不知道122次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205821964204118016860537.jpeg/1FCF_pI0Fc90c1oFyjfQOIoAiuSrSs79cd9FoXHfRaE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418446/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89%E9%80%90%E5%AD%97%E7%A8%BF-%E6%8F%90%E9%BB%83%E6%A8%82113%E6%AC%A1-%E8%AA%AA%E4%B8%8D%E8%A8%98%E5%BE%97138%E6%AC%A1%E4%B8%8D%E7%9F%A5%E9%81%93122%E6%AC%A1",
+    "timestamp": "2026-12-05T02:36:47.406Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳眾院作證逐字稿：提黃樂113次　說不記得138次不知道122次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205731926325858304937406.jpeg/t8xIPxNUGJODZgACgaSQmxqRibBWjtVnVr2gMla9oDI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418430/%E7%89%B9%E6%9C%97%E6%99%AE%E5%89%8D%E5%9C%8B%E5%AE%89%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E6%B6%89%E4%B8%8D%E7%95%B6%E8%99%95%E7%90%86%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6-%E9%81%AD%E5%88%A4%E5%9B%9A6%E5%80%8B%E6%9C%88",
     "timestamp": "2026-12-04T20:20:37.062Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "親子郵輪旅遊攻略｜精選4大熱門親子郵輪設施　登船前必知5大貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205715683132837888859172.jpeg/gmZn8aKrgTFDgZCtpMZoIs5FuSVVQSkjiXo0hYl6NIU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417183/%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E6%97%85%E9%81%8A%E6%94%BB%E7%95%A5-%E7%B2%BE%E9%81%B84%E5%A4%A7%E7%86%B1%E9%96%80%E8%A6%AA%E5%AD%90%E9%83%B5%E8%BC%AA%E8%A8%AD%E6%96%BD-%E7%99%BB%E8%88%B9%E5%89%8D%E5%BF%85%E7%9F%A55%E5%A4%A7%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-04T19:59:10.650Z",
     "strategy": ".content-card__main"
   }
 ];
