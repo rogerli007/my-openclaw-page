@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T17:29:32.769Z
+// Last updated: 2026-12-05T17:45:02.455Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
+    "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
+    "timestamp": "2026-12-05T17:45:02.455Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205960981398687744248915.jpeg/07xxW5vBXL674-oiR5seqGy-zegLp7PhRlTwvWNU8L0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418584/28hse%E5%B0%8F%E7%B4%85%E6%9B%B8%E8%B2%BC%E5%81%87%E7%A7%9F%E7%9B%A4%E5%BB%A3%E5%91%8A-10%E6%B8%AF%E6%BC%82%E7%94%9F%E5%A4%B1-15%E8%90%AC-%E8%AD%A6%E6%94%BE%E8%9B%87%E6%8B%982%E4%B8%BB%E8%85%A6%E7%B7%9D3%E4%BA%BA",
     "timestamp": "2026-12-05T11:45:00.891Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜香港仔華富邨爆水管　鹹水柱噴射逾3米高　未有影響行車線",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205958750578413568254763.jpeg/wDYx5s9UlhpDvKL3SyxOHdwHbRDUW8rHl7FExpexRMY",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418583/%E6%9C%89%E7%89%87-%E9%A6%99%E6%B8%AF%E4%BB%94%E8%8F%AF%E5%AF%8C%E9%82%A8%E7%88%86%E6%B0%B4%E7%AE%A1-%E9%B9%B9%E6%B0%B4%E6%9F%B1%E5%99%B4%E5%B0%84%E9%80%BE3%E7%B1%B3%E9%AB%98-%E6%9C%AA%E6%9C%89%E5%BD%B1%E9%9F%BF%E8%A1%8C%E8%BB%8A%E7%B7%9A",
-    "timestamp": "2026-12-05T11:18:34.430Z",
     "strategy": ".content-card__main"
   }
 ];
