@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T20:29:45.332Z
+// Last updated: 2026-12-05T20:45:15.845Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍槍決胡德堡案兇手　65年來首例　法院最後一刻再駁回暫緩請求",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206101483930521600508479.jpeg/nO1J_1PPoSW3QOvKxgCzWW7GNoAS1rUixyFEqschRKo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418638/%E7%BE%8E%E8%BB%8D%E6%A7%8D%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A1%88%E5%85%87%E6%89%8B-65%E5%B9%B4%E4%BE%86%E9%A6%96%E4%BE%8B-%E6%B3%95%E9%99%A2%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%BB%E5%86%8D%E9%A7%81%E5%9B%9E%E6%9A%AB%E7%B7%A9%E8%AB%8B%E6%B1%82",
+    "timestamp": "2026-12-05T20:45:15.845Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍槍決胡德堡案兇手　65年來首例　法院最後一刻再駁回暫緩請求",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206012799633854464297068.jpeg/Z006iP7q5m0uP1mtLl0JypeSv3qYXBF-96W1JPeltSQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418589/%E8%8B%B1%E8%B6%85-%E8%BB%8A%E8%B7%AF%E5%A3%AB%E4%B8%BB%E5%A0%B43%E7%90%83%E5%A4%A7%E5%8B%9D%E5%88%A9%E7%89%A9%E6%B5%A6-%E5%B7%B4%E9%AB%98%E6%8B%BF%E6%8F%9B%E9%82%8A%E5%BE%8C%E5%85%A9%E9%BB%83%E4%B8%80%E7%B4%85%E8%A2%AB%E9%80%90",
     "timestamp": "2026-12-05T14:45:19.133Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Vogue編輯曬大學生求職信嘲「扶貧中」掀眾怒　涉事員工火速離職",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206000652023500800920576.jpeg/bDBrXXyoUjqMmYA_XhYgjMEo8bDredb1HM2jNxzNozc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418607/vogue%E7%B7%A8%E8%BC%AF%E6%9B%AC%E5%A4%A7%E5%AD%B8%E7%94%9F%E6%B1%82%E8%81%B7%E4%BF%A1%E5%98%B2-%E6%89%B6%E8%B2%A7%E4%B8%AD-%E6%8E%80%E7%9C%BE%E6%80%92-%E6%B6%89%E4%BA%8B%E5%93%A1%E5%B7%A5%E7%81%AB%E9%80%9F%E9%9B%A2%E8%81%B7",
-    "timestamp": "2026-12-05T14:19:14.532Z",
     "strategy": ".content-card__main"
   }
 ];
