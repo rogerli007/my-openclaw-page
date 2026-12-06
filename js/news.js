@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T14:30:00.759Z
+// Last updated: 2026-12-06T14:45:02.166Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "無綫新聞主播王倩荷宣布離巢　粉絲爆辛酸史：患支氣管炎硬撐開工",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206293436580237312782349.jpeg/NczlXjvoSnBaCgS34mO1cK1keEBZLWfVxUOVDsVDlQ4",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418683/%E7%84%A1%E7%B6%AB%E6%96%B0%E8%81%9E%E4%B8%BB%E6%92%AD%E7%8E%8B%E5%80%A9%E8%8D%B7%E5%AE%A3%E5%B8%83%E9%9B%A2%E5%B7%A2-%E7%B2%89%E7%B5%B2%E7%88%86%E8%BE%9B%E9%85%B8%E5%8F%B2-%E6%82%A3%E6%94%AF%E6%B0%A3%E7%AE%A1%E7%82%8E%E7%A1%AC%E6%92%90%E9%96%8B%E5%B7%A5",
+    "timestamp": "2026-12-06T14:45:02.166Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國參議院民主黨領袖舒默宣布不尋求2028年連任",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206283777987317760123496.jpeg/rxRPiidoGpueiH0LmEotzLMCpS5iRWAzZ6iVL12olS8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418755/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E5%8F%A4%E5%A4%A9%E7%A5%A5%E5%98%86%E6%B3%95%E5%BA%AD%E6%9C%AA%E6%8F%AD%E8%AC%8E%E5%9C%98-%E6%80%92%E8%BD%9F%E4%B8%89%E9%84%BA-%E5%A5%BD%E6%88%90%E5%8A%9F%E5%9F%8B%E6%B2%92%E5%92%97%E5%80%8B%E7%9C%9F%E7%9B%B8",
     "timestamp": "2026-12-06T08:34:05.269Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大圍柏傲莊周末沽出250個車位　套現約5.9億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206280701612134400786329.jpeg/GgZzUnRSbQow8GJ1yDmcVCz46iBzLfvtNlDclDZQ3JQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60418756/%E5%A4%A7%E5%9C%8D%E6%9F%8F%E5%82%B2%E8%8E%8A%E5%91%A8%E6%9C%AB%E6%B2%BD%E5%87%BA250%E5%80%8B%E8%BB%8A%E4%BD%8D-%E5%A5%97%E7%8F%BE%E7%B4%845-9%E5%84%84",
-    "timestamp": "2026-12-06T08:22:43.786Z",
     "strategy": ".content-card__main"
   }
 ];
