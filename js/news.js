@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T08:45:09.839Z
+// Last updated: 2026-12-06T09:20:32.892Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "伊朗10歲女童疑因拒絕指控母親　遭生父潑滾水亂刀「榮譽處決」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250623/1013859175341494272460952.jpeg/sE4CRXHPZRLnKhviXg8msMzdQb7wRJkQ9mrvzPZq78w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418765/%E4%BC%8A%E6%9C%9710%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%96%91%E5%9B%A0%E6%8B%92%E7%B5%95%E6%8C%87%E6%8E%A7%E6%AF%8D%E8%A6%AA-%E9%81%AD%E7%94%9F%E7%88%B6%E6%BD%91%E6%BB%BE%E6%B0%B4%E4%BA%82%E5%88%80-%E6%A6%AE%E8%AD%BD%E8%99%95%E6%B1%BA",
+    "timestamp": "2026-12-06T09:20:32.892Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黑客入侵｜保險箱都要錢　私隱專員提醒企業將網絡安全納營運成本",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206148747977822208015278.jpeg/PDhW_VJbw0bAYXgWXEubla6civae6I3rS-bLuEvmy7g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60418644/%E9%82%B1%E5%BD%A5%E7%AD%92%E9%99%B3%E6%B3%B3%E4%BC%BD%E5%90%8C%E6%97%A5%E5%87%BA%E7%A2%9F-marf-%E4%B8%89%E5%B9%B4%E4%BE%86%E6%8B%BC%E5%9C%96%E4%BD%9C%E5%93%81-winka-%E4%BB%A5%E6%97%A5%E8%A8%98%E7%82%BA%E9%A1%8C",
     "timestamp": "2026-12-06T02:38:16.397Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "食環署蛇王｜署長袁旭健：仍信任尊重工會　不會實地監察開會情況",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205558262993391616861954.jpeg/jtvEGU8eBUpKMoAIKERK77q_DaSIwOU70tuFlPfbhZQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418672/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E7%BD%B2%E9%95%B7%E8%A2%81%E6%97%AD%E5%81%A5-%E4%BB%8D%E4%BF%A1%E4%BB%BB%E5%B0%8A%E9%87%8D%E5%B7%A5%E6%9C%83-%E4%B8%8D%E6%9C%83%E5%AF%A6%E5%9C%B0%E7%9B%A3%E5%AF%9F%E9%96%8B%E6%9C%83%E6%83%85%E6%B3%81",
-    "timestamp": "2026-12-06T02:25:02.639Z",
     "strategy": ".content-card__main"
   }
 ];
