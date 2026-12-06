@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T19:45:06.693Z
+// Last updated: 2026-12-06T20:19:28.755Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
+    "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
+    "timestamp": "2026-12-06T20:19:28.755Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206267718739693568642807.jpeg/I9a7jDLKodTSFOOSibLdbq0goNqAFG6WYRkz52EZM-c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418737/%E5%90%8D%E5%B0%8E%E5%BC%B5%E5%A0%85%E5%BA%AD%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E5%8F%AF%E6%84%9B%E5%AD%AB%E5%A5%B3%E7%9C%9F%E5%AE%B9-%E4%B8%89%E5%AD%90%E5%A5%B3%E7%AB%9F%E5%85%A8%E6%98%AF%E5%90%8D%E6%A0%A1%E5%AD%B8%E9%9C%B8",
     "timestamp": "2026-12-06T13:58:55.234Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意｜九州北部暴雨破12月紀錄　多地大雨警告福岡取消馬拉松",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206353303772860416401283.png/TkPcSdZ4FKft7LuaGYjpKCQ1Z0_msKDl_IENAPyBDQA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418816/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E4%B9%9D%E5%B7%9E%E5%8C%97%E9%83%A8%E6%9A%B4%E9%9B%A8%E7%A0%B412%E6%9C%88%E7%B4%80%E9%8C%84-%E5%A4%9A%E5%9C%B0%E5%A4%A7%E9%9B%A8%E8%AD%A6%E5%91%8A%E7%A6%8F%E5%B2%A1%E5%8F%96%E6%B6%88%E9%A6%AC%E6%8B%89%E6%9D%BE",
-    "timestamp": "2026-12-06T13:18:52.623Z",
     "strategy": ".content-card__main"
   }
 ];
