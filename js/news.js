@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T20:59:09.037Z
+// Last updated: 2026-12-06T21:29:38.272Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍：墜毀F-16戰機遭同袍錯誤鎖定目標　機師緊急彈射",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205953919503568896854026.jpeg/dGBqUyHeAgLEUiLB9apeJ426STzlPsiHHEzQURxM0FE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418846/%E7%BE%8E%E8%BB%8D-%E5%A2%9C%E6%AF%80f-16%E6%88%B0%E6%A9%9F%E9%81%AD%E5%90%8C%E8%A2%8D%E9%8C%AF%E8%AA%A4%E9%8E%96%E5%AE%9A%E7%9B%AE%E6%A8%99-%E6%A9%9F%E5%B8%AB%E7%B7%8A%E6%80%A5%E5%BD%88%E5%B0%84",
+    "timestamp": "2026-12-06T21:29:38.272Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206293436580237312782349.jpeg/NczlXjvoSnBaCgS34mO1cK1keEBZLWfVxUOVDsVDlQ4",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418683/%E7%84%A1%E7%B6%AB%E6%96%B0%E8%81%9E%E4%B8%BB%E6%92%AD%E7%8E%8B%E5%80%A9%E8%8D%B7%E5%AE%A3%E5%B8%83%E9%9B%A2%E5%B7%A2-%E7%B2%89%E7%B5%B2%E7%88%86%E8%BE%9B%E9%85%B8%E5%8F%B2-%E6%82%A3%E6%94%AF%E6%B0%A3%E7%AE%A1%E7%82%8E%E7%A1%AC%E6%92%90%E9%96%8B%E5%B7%A5",
     "timestamp": "2026-12-06T14:45:02.166Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國參議院民主黨領袖舒默宣布不尋求2028年連任",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251001/1049990361750966272624015.jpeg/XC1M7y6bUd0-Q_1ayzsWEof_USktRqpGwuivZsLor2Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418828/%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98%E5%AE%A3%E5%B8%83%E4%B8%8D%E5%B0%8B%E6%B1%822028%E5%B9%B4%E9%80%A3%E4%BB%BB",
-    "timestamp": "2026-12-06T14:30:00.759Z",
     "strategy": ".content-card__main"
   }
 ];
