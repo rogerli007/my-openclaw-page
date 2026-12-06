@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T07:59:03.019Z
+// Last updated: 2026-12-06T08:22:43.786Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大圍柏傲莊周末沽出250個車位　套現約5.9億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206280701612134400786329.jpeg/GgZzUnRSbQow8GJ1yDmcVCz46iBzLfvtNlDclDZQ3JQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60418756/%E5%A4%A7%E5%9C%8D%E6%9F%8F%E5%82%B2%E8%8E%8A%E5%91%A8%E6%9C%AB%E6%B2%BD%E5%87%BA250%E5%80%8B%E8%BB%8A%E4%BD%8D-%E5%A5%97%E7%8F%BE%E7%B4%845-9%E5%84%84",
+    "timestamp": "2026-12-06T08:22:43.786Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中九繞道九龍灣段｜隧道僅左線往茶果嶺　專家建議提早選定行車線",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205504190495854592172580.jpeg/eWKIeWlA7BOeGKfCB8QMm1tS2N6HBfp04qq9ouKqvaI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415114/%E6%99%82%E9%90%98%E9%85%92%E5%BA%97%E7%AB%9F%E6%98%AF%E9%9A%B1%E4%B8%96%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%96%AE%E8%A6%AA%E7%88%B8%E7%88%B8%E5%88%86%E4%BA%AB%E5%B8%B6%E5%85%92%E5%AD%90%E7%9F%AD%E7%A7%9F4%E5%B0%8F%E6%99%82%E9%AB%94%E9%A9%97",
     "timestamp": "2026-12-06T01:48:12.245Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地網紅教買BB衫給愛犬試穿即退　家長怒轟恐播真菌　律師指犯法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205868743331155968589642.png/rKl9TyK-rLvnvaZO9qX4srSFRH5Qz6mA7e1lFO3tZRQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418447/%E5%85%A7%E5%9C%B0%E7%B6%B2%E7%B4%85%E6%95%99%E8%B2%B7%E5%AC%B0%E5%85%92%E6%9C%8D%E7%B5%A6%E6%84%9B%E7%8A%AC%E8%A9%A6%E7%A9%BF%E5%8D%B3%E9%80%80-%E5%AE%B6%E9%95%B7%E8%BD%9F%E6%81%90%E6%92%AD%E7%9C%9F%E8%8F%8C-%E5%BE%8B%E5%B8%AB%E6%8C%87%E7%8A%AF%E6%B3%95",
-    "timestamp": "2026-12-06T01:29:47.336Z",
     "strategy": ".content-card__main"
   }
 ];
