@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T00:38:28.494Z
+// Last updated: 2026-12-06T01:01:02.330Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六號幹線早上7時全線通車　直擊中九龍繞道通車一刻情況",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206166934278639616061278.png/GoKVTk0KcAV9FrHEiHidC5xEyqyo2L-Mo5G0DaORtA0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418534/%E5%85%AD%E8%99%9F%E5%B9%B9%E7%B7%9A%E6%97%A9%E4%B8%8A7%E6%99%82%E5%85%A8%E7%B7%9A%E9%80%9A%E8%BB%8A-%E7%9B%B4%E6%93%8A%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E9%80%9A%E8%BB%8A%E4%B8%80%E5%88%BB%E6%83%85%E6%B3%81",
+    "timestamp": "2026-12-06T01:01:02.330Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "百億千金李嘉穎「Thirty Free」生日暗藏玄機　老公缺席屢傳婚變",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205846115950268416284795.jpeg/8AHMxxSdQ_AIFWgghC12myFeToUTRFtlDBGG_wwRhv8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417466/%E8%81%96%E8%AA%95%E7%AB%A5%E8%A3%9D2026-%E4%B8%80%E7%94%B0-daiso-3coins-%E8%81%96%E8%AA%95%E8%A3%9D-%E9%A0%AD%E9%A3%BE-88%E6%9C%89%E4%BA%A4%E6%98%93",
     "timestamp": "2026-12-05T17:58:56.626Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
-    "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
-    "timestamp": "2026-12-05T17:45:02.455Z",
     "strategy": ".content-card__main"
   }
 ];
