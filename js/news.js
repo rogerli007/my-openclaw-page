@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T05:19:58.277Z
+// Last updated: 2026-12-06T05:45:35.772Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佘詩曼從後攬方中信合照側頭疑避親密　獲網民讚有已婚男自覺性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206239942699651072706435.jpeg/bNF5rCcKN_L3WxWEqItN2YtQGIl0h5idWtto7VrbaO0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418701/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%BE%9E%E5%BE%8C%E6%94%AC%E6%96%B9%E4%B8%AD%E4%BF%A1%E5%90%88%E7%85%A7%E5%81%B4%E9%A0%AD%E7%96%91%E9%81%BF%E8%A6%AA%E5%AF%86-%E7%8D%B2%E7%B6%B2%E6%B0%91%E8%AE%9A%E6%9C%89%E5%B7%B2%E5%A9%9A%E7%94%B7%E8%87%AA%E8%A6%BA%E6%80%A7",
+    "timestamp": "2026-12-06T05:45:35.772Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "疾風勁草｜宋茜「賢妻」面具藏不住！3大日常細節暗示身份不簡單",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206136509992800256601249.jpeg/-4FUnxahcqwfZqpjpYahYu3L3ufCT2654Sd6TeEnek0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418642/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E5%8F%96%E8%81%AF%E8%B3%BD%E7%AC%AC2%E5%8B%9D-%E6%99%AE%E5%B8%A5%E5%91%BC%E7%B1%B2%E7%90%83%E8%BF%B7%E8%A6%81%E5%9C%98%E7%B5%90%E4%B8%80%E8%87%B4",
     "timestamp": "2026-12-05T22:59:08.463Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "普京出席核動力破冰船下水儀式　稱將發展北極運輸走廊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206127107797684224971620.jpeg/q7WnqPPT4l6Oli_5cFvxyO4ql_M-GLxbMy8QiTMvEIk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418640/%E6%99%AE%E4%BA%AC%E5%87%BA%E5%B8%AD%E6%A0%B8%E5%8B%95%E5%8A%9B%E7%A0%B4%E5%86%B0%E8%88%B9%E4%B8%8B%E6%B0%B4%E5%84%80%E5%BC%8F-%E7%A8%B1%E5%B0%87%E7%99%BC%E5%B1%95%E5%8C%97%E6%A5%B5%E9%81%8B%E8%BC%B8%E8%B5%B0%E5%BB%8A",
-    "timestamp": "2026-12-05T22:29:22.690Z",
     "strategy": ".content-card__main"
   }
 ];
