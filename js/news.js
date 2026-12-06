@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T10:29:58.748Z
+// Last updated: 2026-12-06T10:45:05.669Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新田錦繡花園對開　綠Van直剷迴旋處草被　初步12人傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206315101750038528703651.jpeg/O4-_FyrpWPOchuSLrdHqR9DZmXAa2bfg7NgbSOzYG0g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418792/%E6%96%B0%E7%94%B0%E9%8C%A6%E7%B9%A1%E8%8A%B1%E5%9C%92%E5%B0%8D%E9%96%8B-%E7%B6%A0van%E7%9B%B4%E5%89%B7%E8%BF%B4%E6%97%8B%E8%99%95%E8%8D%89%E8%A2%AB-%E5%88%9D%E6%AD%A512%E4%BA%BA%E5%82%B7",
+    "timestamp": "2026-12-06T10:45:05.669Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "消委會推「選擇資訊通」App　每周發布產品測試　AI提供消費貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206196675819868160394620.jpeg/8zoSzI-jnyXmkY3FFH3Q3hTmNnfxFE0GHNRL4xzUS-M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418667/%E9%80%90%E7%8E%89-%E5%A5%AA%E6%84%9B%E5%A5%87%E8%97%9D-%E5%B9%B4%E5%BA%A6%E5%8A%87%E7%8E%8B-%E5%BC%B5%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E7%94%9C%E8%9C%9C%E4%BA%92%E5%8B%95%E4%BB%A4%E7%B6%B2%E6%B0%91%E8%B5%B7%E5%93%84",
     "timestamp": "2026-12-06T03:59:22.602Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紐約華人廚師遭毆打亡惹公憤　民眾跨橋示威怒吼討公道",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206205915938689024839621.jpeg/4xwkUMRt18vxfGwfmRzBtFnv22lx9BRhOrnXiDq514g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418685/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%AD%E6%AF%86%E6%89%93%E4%BA%A1%E6%83%B9%E5%85%AC%E6%86%A4-%E6%B0%91%E7%9C%BE%E8%B7%A8%E6%A9%8B%E7%A4%BA%E5%A8%81%E6%80%92%E5%90%BC%E8%A8%8E%E5%85%AC%E9%81%93",
-    "timestamp": "2026-12-06T03:35:56.889Z",
     "strategy": ".content-card__main"
   }
 ];
