@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T02:38:16.397Z
+// Last updated: 2026-12-06T02:59:00.731Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國「南天門」計劃　新型概念戰機「寒光」乙型亮相珠海航展",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206194509008867328364158.jpeg/W9EyagulP2YXKAQ7PXHjPuouxwgzkpizvfsul737Lpc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418675/%E4%B8%AD%E5%9C%8B-%E5%8D%97%E5%A4%A9%E9%96%80-%E8%A8%88%E5%8A%83-%E6%96%B0%E5%9E%8B%E6%A6%82%E5%BF%B5%E6%88%B0%E6%A9%9F-%E5%AF%92%E5%85%89-%E4%B9%99%E5%9E%8B%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
+    "timestamp": "2026-12-06T02:59:00.731Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "邱彥筒陳泳伽同日出碟　Marf：三年來拼圖作品 Winka：以日記為題",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566030944931840543092.jpeg/QmnVuk7CoQeTCw5wtjIA1S-Ee5pJ4wGIdGiXfnRol34",
     "url": "https://www.hk01.com/01TV/60418285/%E6%96%B9%E5%8A%9B%E7%94%B3%E7%B0%BD%E7%B4%84%E7%AB%8B%E4%B8%8B-%E8%AE%80%E6%9B%B8%E5%84%AA%E5%85%88-%E6%A2%9D%E6%AC%BE-%E5%A4%A7%E5%AD%B8%E8%B6%A3%E4%BA%8B%E5%A4%9A%E5%88%B0%E8%A2%AB%E8%B8%A2%E5%87%BA%E8%AA%B2%E5%A0%82",
     "timestamp": "2026-12-05T20:19:05.498Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申在美漸漸融入：與隊友變熟 憑大學錄取入行",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566028289937408135872.jpeg/PNG4bnfjMIZZcGg3fSGtRllp8jQNQmifUxBqaVMQamk",
-    "url": "https://www.hk01.com/01TV/60418284/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%9C%A8%E7%BE%8E%E6%BC%B8%E6%BC%B8%E8%9E%8D%E5%85%A5-%E8%88%87%E9%9A%8A%E5%8F%8B%E8%AE%8A%E7%86%9F-%E6%86%91%E5%A4%A7%E5%AD%B8%E9%8C%84%E5%8F%96%E5%85%A5%E8%A1%8C",
-    "timestamp": "2026-12-05T19:45:15.889Z",
     "strategy": ".content-card__main"
   }
 ];
