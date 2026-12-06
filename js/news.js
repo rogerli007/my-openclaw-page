@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T02:59:00.731Z
+// Last updated: 2026-12-06T03:22:51.189Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車cam｜馬路驚現紙皮堆　鐵騎士閃避不及輾過　失平衡重摔倒地",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206198366845800448691078.jpeg/qOuWytnuAm7UykM2uYfEs89PxN9kH5DXHMldIxzJXSM",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418680/%E8%BB%8Acam-%E9%A6%AC%E8%B7%AF%E9%A9%9A%E7%8F%BE%E7%B4%99%E7%9A%AE%E5%A0%86-%E9%90%B5%E9%A8%8E%E5%A3%AB%E9%96%83%E9%81%BF%E4%B8%8D%E5%8F%8A%E8%BC%BE%E9%81%8E-%E5%A4%B1%E5%B9%B3%E8%A1%A1%E9%87%8D%E6%91%94%E5%80%92%E5%9C%B0",
+    "timestamp": "2026-12-06T03:22:51.189Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國「南天門」計劃　新型概念戰機「寒光」乙型亮相珠海航展",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206101483930521600508479.jpeg/nO1J_1PPoSW3QOvKxgCzWW7GNoAS1rUixyFEqschRKo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418638/%E7%BE%8E%E8%BB%8D%E6%A7%8D%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A1%88%E5%85%87%E6%89%8B-65%E5%B9%B4%E4%BE%86%E9%A6%96%E4%BE%8B-%E6%B3%95%E9%99%A2%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%BB%E5%86%8D%E9%A7%81%E5%9B%9E%E6%9A%AB%E7%B7%A9%E8%AB%8B%E6%B1%82",
     "timestamp": "2026-12-05T20:29:45.332Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申簽約立下「讀書優先」條款：大學趣事多到被踢出課堂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566030944931840543092.jpeg/QmnVuk7CoQeTCw5wtjIA1S-Ee5pJ4wGIdGiXfnRol34",
-    "url": "https://www.hk01.com/01TV/60418285/%E6%96%B9%E5%8A%9B%E7%94%B3%E7%B0%BD%E7%B4%84%E7%AB%8B%E4%B8%8B-%E8%AE%80%E6%9B%B8%E5%84%AA%E5%85%88-%E6%A2%9D%E6%AC%BE-%E5%A4%A7%E5%AD%B8%E8%B6%A3%E4%BA%8B%E5%A4%9A%E5%88%B0%E8%A2%AB%E8%B8%A2%E5%87%BA%E8%AA%B2%E5%A0%82",
-    "timestamp": "2026-12-05T20:19:05.498Z",
     "strategy": ".content-card__main"
   }
 ];
