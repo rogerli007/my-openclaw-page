@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T01:29:47.336Z
+// Last updated: 2026-12-06T01:48:12.245Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "時鐘酒店竟是隱世親子好去處？單親爸爸分享帶兒子短租4小時體驗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205504190495854592172580.jpeg/eWKIeWlA7BOeGKfCB8QMm1tS2N6HBfp04qq9ouKqvaI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415114/%E6%99%82%E9%90%98%E9%85%92%E5%BA%97%E7%AB%9F%E6%98%AF%E9%9A%B1%E4%B8%96%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%96%AE%E8%A6%AA%E7%88%B8%E7%88%B8%E5%88%86%E4%BA%AB%E5%B8%B6%E5%85%92%E5%AD%90%E7%9F%AD%E7%A7%9F4%E5%B0%8F%E6%99%82%E9%AB%94%E9%A9%97",
+    "timestamp": "2026-12-06T01:48:12.245Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地網紅教買BB衫給愛犬試穿即退　家長怒轟恐播真菌　律師指犯法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206068582174167040529716.jpeg/wXLQT5FF-W0l_cfy3NREvMglqxzsEAoAiLJ7PYiyez0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418634/%E8%8B%B1%E5%9C%8Bmi6%E5%B1%80%E9%95%B7%E7%A4%BA%E8%AD%A6ai%E6%88%96%E5%B8%B6%E4%BE%86%E9%A2%A8%E9%9A%AA-%E7%B1%B2%E8%A5%BF%E6%96%B9%E8%88%87%E4%B8%AD%E5%9C%8B%E8%A8%AD%E7%AB%8B%E7%86%B1%E7%B7%9A%E6%87%89%E5%B0%8D%E5%8D%B1%E6%A9%9F",
     "timestamp": "2026-12-05T18:32:04.067Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "石硤尾連鎖快餐店疑塌假天花　女食客「中頭獎」　網民籲送院驗傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206064545278201856754321.jpeg/AfxP7athUeyzACTseXiW7LdTjXeT2d4_pGicT6RonE8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418633/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E9%80%A3%E9%8E%96%E5%BF%AB%E9%A4%90%E5%BA%97%E7%96%91%E5%A1%8C%E5%81%87%E5%A4%A9%E8%8A%B1-%E5%A5%B3%E9%A3%9F%E5%AE%A2-%E4%B8%AD%E9%A0%AD%E7%8D%8E-%E7%B6%B2%E6%B0%91%E7%B1%B2%E9%80%81%E9%99%A2%E9%A9%97%E5%82%B7",
-    "timestamp": "2026-12-05T18:21:19.550Z",
     "strategy": ".content-card__main"
   }
 ];
