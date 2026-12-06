@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T11:29:38.055Z
+// Last updated: 2026-12-06T11:44:54.441Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "YS KASTLE初登《歡樂滿東華》震撼全場 與軒仔、王祖藍同節目演出",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206330865974513664643098.jpeg/wS9FuTy8OWq1AvwhXNvDgnL1OyA_VJGWWjvsm1o77Js?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418804/ys-kastle%E5%88%9D%E7%99%BB-%E6%AD%A1%E6%A8%82%E6%BB%BF%E6%9D%B1%E8%8F%AF-%E9%9C%87%E6%92%BC%E5%85%A8%E5%A0%B4-%E8%88%87%E8%BB%92%E4%BB%94-%E7%8E%8B%E7%A5%96%E8%97%8D%E5%90%8C%E7%AF%80%E7%9B%AE%E6%BC%94%E5%87%BA",
+    "timestamp": "2026-12-06T11:44:54.441Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大灣區共享｢尿袋｣實現三地通借通還　首批5品牌逾萬台設備試點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206221219288846336045963.jpeg/i4Q-YyW3WpfFwNKWu9itS72im9_5mZQ5Tbt-c027fnM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418666/%E7%96%BE%E9%A2%A8%E5%8B%81%E8%8D%89-%E5%AE%8B%E8%8C%9C-%E8%B3%A2%E5%A6%BB-%E9%9D%A2%E5%85%B7%E8%97%8F%E4%B8%8D%E4%BD%8F-3%E5%A4%A7%E6%97%A5%E5%B8%B8%E7%B4%B0%E7%AF%80%E6%9A%97%E7%A4%BA%E8%BA%AB%E4%BB%BD%E4%B8%8D%E7%B0%A1%E5%96%AE",
     "timestamp": "2026-12-06T05:19:58.277Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中九龍繞道｜實測將軍澳至奧海城20分鐘　扣除等燈時間比舊路稍快",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206215656882573312603259.png/TV2Pm1yWzqefiU66LTI2ch7oJVI1-T-o0wsovtMLKL4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418691/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E5%AF%A6%E6%B8%AC%E5%B0%87%E8%BB%8D%E6%BE%B3%E8%87%B3%E5%A5%A7%E6%B5%B7%E5%9F%8E20%E5%88%86%E9%90%98-%E6%89%A3%E9%99%A4%E7%AD%89%E7%87%88%E6%99%82%E9%96%93%E6%AF%94%E8%88%8A%E8%B7%AF%E7%A8%8D%E5%BF%AB",
-    "timestamp": "2026-12-06T04:59:00.054Z",
     "strategy": ".content-card__main"
   }
 ];
