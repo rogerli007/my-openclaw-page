@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T09:45:32.986Z
+// Last updated: 2026-12-06T09:58:56.176Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中九龍繞道｜東行出口改路牌可往將軍澳　01統計1小時9車違例切線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206301020238909440843025.png/MoVmff6MlnM0961ypEdWxGiRZ4YinHaHFiXctDMl3LQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418773/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E6%9D%B1%E8%A1%8C%E5%87%BA%E5%8F%A3%E6%94%B9%E8%B7%AF%E7%89%8C%E5%8F%AF%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3-01%E7%B5%B1%E8%A8%881%E5%B0%8F%E6%99%829%E8%BB%8A%E9%81%95%E4%BE%8B%E5%88%87%E7%B7%9A",
+    "timestamp": "2026-12-06T09:58:56.176Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西灣河太安樓47年租書店百得書局周六結業　老闆稱有感情但無不捨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206198366845800448691078.jpeg/qOuWytnuAm7UykM2uYfEs89PxN9kH5DXHMldIxzJXSM",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418680/%E8%BB%8Acam-%E9%A6%AC%E8%B7%AF%E9%A9%9A%E7%8F%BE%E7%B4%99%E7%9A%AE%E5%A0%86-%E9%90%B5%E9%A8%8E%E5%A3%AB%E9%96%83%E9%81%BF%E4%B8%8D%E5%8F%8A%E8%BC%BE%E9%81%8E-%E5%A4%B1%E5%B9%B3%E8%A1%A1%E9%87%8D%E6%91%94%E5%80%92%E5%9C%B0",
     "timestamp": "2026-12-06T03:22:51.189Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國「南天門」計劃　新型概念戰機「寒光」乙型亮相珠海航展",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206194509008867328364158.jpeg/W9EyagulP2YXKAQ7PXHjPuouxwgzkpizvfsul737Lpc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418675/%E4%B8%AD%E5%9C%8B-%E5%8D%97%E5%A4%A9%E9%96%80-%E8%A8%88%E5%8A%83-%E6%96%B0%E5%9E%8B%E6%A6%82%E5%BF%B5%E6%88%B0%E6%A9%9F-%E5%AF%92%E5%85%89-%E4%B9%99%E5%9E%8B%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
-    "timestamp": "2026-12-06T02:59:00.731Z",
     "strategy": ".content-card__main"
   }
 ];
