@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T11:18:27.034Z
+// Last updated: 2026-12-06T11:29:38.055Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大灣區共享｢尿袋｣實現三地通借通還　首批5品牌逾萬台設備試點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206328935021809664952137.jpeg/-S78m06OjyEpiRCl5HatQuKfzGZoeGgxXtc-b17XPm8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418803/%E5%A4%A7%E7%81%A3%E5%8D%80%E5%85%B1%E4%BA%AB-%E5%B0%BF%E8%A2%8B-%E5%AF%A6%E7%8F%BE%E4%B8%89%E5%9C%B0%E9%80%9A%E5%80%9F%E9%80%9A%E9%82%84-%E9%A6%96%E6%89%B95%E5%93%81%E7%89%8C%E9%80%BE%E8%90%AC%E5%8F%B0%E8%A8%AD%E5%82%99%E8%A9%A6%E9%BB%9E",
+    "timestamp": "2026-12-06T11:29:38.055Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大圍站老婦非法擺賣｜食環：多次警告檢控仍再犯　被帶署控兩罪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206215656882573312603259.png/TV2Pm1yWzqefiU66LTI2ch7oJVI1-T-o0wsovtMLKL4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418691/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E5%AF%A6%E6%B8%AC%E5%B0%87%E8%BB%8D%E6%BE%B3%E8%87%B3%E5%A5%A7%E6%B5%B7%E5%9F%8E20%E5%88%86%E9%90%98-%E6%89%A3%E9%99%A4%E7%AD%89%E7%87%88%E6%99%82%E9%96%93%E6%AF%94%E8%88%8A%E8%B7%AF%E7%A8%8D%E5%BF%AB",
     "timestamp": "2026-12-06T04:59:00.054Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鍾南山遭AI假冒賣黑指甲藥　聲音表情全被複製　本人打假批失控",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206213698104856576346978.jpeg/9hlrN1BcyZh-kJoVyJdOgQqKWEI0KkfTFnELsxZxC7M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418687/%E9%8D%BE%E5%8D%97%E5%B1%B1%E9%81%ADai%E5%81%87%E5%86%92%E8%B3%A3%E9%BB%91%E6%8C%87%E7%94%B2%E8%97%A5-%E8%81%B2%E9%9F%B3%E8%A1%A8%E6%83%85%E5%85%A8%E8%A2%AB%E8%A4%87%E8%A3%BD-%E6%9C%AC%E4%BA%BA%E6%89%93%E5%81%87%E6%89%B9%E5%A4%B1%E6%8E%A7",
-    "timestamp": "2026-12-06T04:45:28.193Z",
     "strategy": ".content-card__main"
   }
 ];
