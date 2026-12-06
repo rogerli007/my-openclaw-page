@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T15:59:01.053Z
+// Last updated: 2026-12-06T16:19:30.929Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭柏妍小背心做瑜伽前傾罕曬事業線　入行半工讀考獲碩士毅力驚人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206332816225210368637814.jpeg/4YC1f2bPMEfsPbUcMAG0sCCmlCe6BAbNdYFiYnWBYmI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60418770/%E9%83%AD%E6%9F%8F%E5%A6%8D%E5%B0%8F%E8%83%8C%E5%BF%83%E5%81%9A%E7%91%9C%E4%BC%BD%E5%89%8D%E5%82%BE%E7%BD%95%E6%9B%AC%E4%BA%8B%E6%A5%AD%E7%B7%9A-%E5%85%A5%E8%A1%8C%E5%8D%8A%E5%B7%A5%E8%AE%80%E8%80%83%E7%8D%B2%E7%A2%A9%E5%A3%AB%E6%AF%85%E5%8A%9B%E9%A9%9A%E4%BA%BA",
+    "timestamp": "2026-12-06T16:19:30.929Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "浸會醫院兩度通報網站資料外泄　私隱署：或涉102名病人及員工",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206309082907021312315407.jpeg/z8agDVv7fUbRgxzSRvgKOi50h0nTQ57606s13dOrNd0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418788/%E6%B6%88%E5%A7%94%E6%9C%83%E6%8E%A8-%E9%81%B8%E6%93%87%E8%B3%87%E8%A8%8A%E9%80%9A-app-%E6%AF%8F%E5%91%A8%E7%99%BC%E5%B8%83%E7%94%A2%E5%93%81%E6%B8%AC%E8%A9%A6-ai%E6%8F%90%E4%BE%9B%E6%B6%88%E8%B2%BB%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-06T10:29:58.748Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中九龍繞道｜東行出口改路牌可往將軍澳　01統計1小時9車違例切線",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206301020238909440843025.png/MoVmff6MlnM0961ypEdWxGiRZ4YinHaHFiXctDMl3LQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418773/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E6%9D%B1%E8%A1%8C%E5%87%BA%E5%8F%A3%E6%94%B9%E8%B7%AF%E7%89%8C%E5%8F%AF%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3-01%E7%B5%B1%E8%A8%881%E5%B0%8F%E6%99%829%E8%BB%8A%E9%81%95%E4%BE%8B%E5%88%87%E7%B7%9A",
-    "timestamp": "2026-12-06T09:58:56.176Z",
     "strategy": ".content-card__main"
   }
 ];
