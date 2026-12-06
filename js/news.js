@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T04:45:28.193Z
+// Last updated: 2026-12-06T04:59:00.054Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中九龍繞道｜實測將軍澳至奧海城20分鐘　扣除等燈時間比舊路稍快",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206215656882573312603259.png/TV2Pm1yWzqefiU66LTI2ch7oJVI1-T-o0wsovtMLKL4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418691/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E5%AF%A6%E6%B8%AC%E5%B0%87%E8%BB%8D%E6%BE%B3%E8%87%B3%E5%A5%A7%E6%B5%B7%E5%9F%8E20%E5%88%86%E9%90%98-%E6%89%A3%E9%99%A4%E7%AD%89%E7%87%88%E6%99%82%E9%96%93%E6%AF%94%E8%88%8A%E8%B7%AF%E7%A8%8D%E5%BF%AB",
+    "timestamp": "2026-12-06T04:59:00.054Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鍾南山遭AI假冒賣黑指甲藥　聲音表情全被複製　本人打假批失控",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206121045006749696875932.jpeg/NmBxmIbWiIvpBp5Mu1wxTbClYGx0lGlNGBVUrCIVVKw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60418636/%E5%A4%A7%E9%9B%AA%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%9A%E9%9B%B2-%E6%97%A5%E9%96%93%E9%83%A8%E4%BB%BD%E6%99%82%E9%96%93%E6%9C%89%E9%99%BD%E5%85%89%E7%82%8E%E7%86%B1-%E5%B8%82%E5%8D%80%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB28%E5%BA%A6",
     "timestamp": "2026-12-05T21:56:53.115Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯3：1挫高雲地利終結11場不勝　馬菲奧斯根夏梅開二度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206114103806922752435079.jpeg/A3I6Al51us-BRGS1-t829taiZf-c2cOkmgcAJpoHACY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418639/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E7%B5%82%E7%B5%9011%E5%A0%B4%E4%B8%8D%E5%8B%9D-%E9%A6%AC%E8%8F%B2%E5%A5%A7%E6%96%AF%E6%A0%B9%E5%A4%8F%E6%A2%85%E9%96%8B%E4%BA%8C%E5%BA%A6",
-    "timestamp": "2026-12-05T21:44:57.444Z",
     "strategy": ".content-card__main"
   }
 ];
