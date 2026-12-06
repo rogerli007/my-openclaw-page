@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T10:59:07.224Z
+// Last updated: 2026-12-06T11:18:27.034Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大圍站老婦非法擺賣｜食環：多次警告檢控仍再犯　被帶署控兩罪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206030466503675904214058.jpeg/cNJh3qB0TSZV1ZtZrAI-mj6wW1EiGaQBDGEuhgxhLoY",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418796/%E5%A4%A7%E5%9C%8D%E7%AB%99%E8%80%81%E5%A9%A6%E9%9D%9E%E6%B3%95%E6%93%BA%E8%B3%A3-%E9%A3%9F%E7%92%B0-%E5%A4%9A%E6%AC%A1%E8%AD%A6%E5%91%8A%E6%AA%A2%E6%8E%A7%E4%BB%8D%E5%86%8D%E7%8A%AF-%E8%A2%AB%E5%B8%B6%E7%BD%B2%E6%8E%A7%E5%85%A9%E7%BD%AA",
+    "timestamp": "2026-12-06T11:18:27.034Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "｢留美｣乖仔寄百張NVIDIA顯卡　杭州翁幫代收竟變電騙洗錢幫兇遭拘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206213698104856576346978.jpeg/9hlrN1BcyZh-kJoVyJdOgQqKWEI0KkfTFnELsxZxC7M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418687/%E9%8D%BE%E5%8D%97%E5%B1%B1%E9%81%ADai%E5%81%87%E5%86%92%E8%B3%A3%E9%BB%91%E6%8C%87%E7%94%B2%E8%97%A5-%E8%81%B2%E9%9F%B3%E8%A1%A8%E6%83%85%E5%85%A8%E8%A2%AB%E8%A4%87%E8%A3%BD-%E6%9C%AC%E4%BA%BA%E6%89%93%E5%81%87%E6%89%B9%E5%A4%B1%E6%8E%A7",
     "timestamp": "2026-12-06T04:45:28.193Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍槍決胡德堡案兇手　美媒：士兵多角度拍行刑片送五角大樓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261010/1185487974930845696475968.jpeg/2NxfAO82xGm-rpg-bYZ3Ik_6Jg8tctGZqkXw-6pF8Ps?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418695/%E7%BE%8E%E8%BB%8D%E6%A7%8D%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A1%88%E5%85%87%E6%89%8B-%E7%BE%8E%E5%AA%92-%E5%A3%AB%E5%85%B5%E5%A4%9A%E8%A7%92%E5%BA%A6%E6%8B%8D%E8%A1%8C%E5%88%91%E7%89%87%E9%80%81%E4%BA%94%E8%A7%92%E5%A4%A7%E6%A8%93",
-    "timestamp": "2026-12-06T04:32:11.171Z",
     "strategy": ".content-card__main"
   }
 ];
