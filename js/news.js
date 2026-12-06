@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T01:58:56.224Z
+// Last updated: 2026-12-06T02:25:02.639Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環署蛇王｜署長袁旭健：仍信任尊重工會　不會實地監察開會情況",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205558262993391616861954.jpeg/jtvEGU8eBUpKMoAIKERK77q_DaSIwOU70tuFlPfbhZQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418672/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E7%BD%B2%E9%95%B7%E8%A2%81%E6%97%AD%E5%81%A5-%E4%BB%8D%E4%BF%A1%E4%BB%BB%E5%B0%8A%E9%87%8D%E5%B7%A5%E6%9C%83-%E4%B8%8D%E6%9C%83%E5%AF%A6%E5%9C%B0%E7%9B%A3%E5%AF%9F%E9%96%8B%E6%9C%83%E6%83%85%E6%B3%81",
+    "timestamp": "2026-12-06T02:25:02.639Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "時鐘酒店竟是隱世親子好去處？單親爸爸分享帶兒子短租4小時體驗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566028289937408135872.jpeg/PNG4bnfjMIZZcGg3fSGtRllp8jQNQmifUxBqaVMQamk",
     "url": "https://www.hk01.com/01TV/60418284/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%9C%A8%E7%BE%8E%E6%BC%B8%E6%BC%B8%E8%9E%8D%E5%85%A5-%E8%88%87%E9%9A%8A%E5%8F%8B%E8%AE%8A%E7%86%9F-%E6%86%91%E5%A4%A7%E5%AD%B8%E9%8C%84%E5%8F%96%E5%85%A5%E8%A1%8C",
     "timestamp": "2026-12-05T19:17:42.746Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "清水灣道獨立屋遭爆竊　42歲男損失$94萬財物　包括勞力士名錶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206068979039211520951827.jpeg/shIrNDwJdQORz3yp7Jh60G-6oSIyRnBLhE5Li75OS4s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418635/%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E7%8D%A8%E7%AB%8B%E5%B1%8B%E9%81%AD%E7%88%86%E7%AB%8A-42%E6%AD%B2%E7%94%B7%E6%90%8D%E5%A4%B1-94%E8%90%AC%E8%B2%A1%E7%89%A9-%E5%8C%85%E6%8B%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%90%8D%E9%8C%B6",
-    "timestamp": "2026-12-05T18:58:52.161Z",
     "strategy": ".content-card__main"
   }
 ];
