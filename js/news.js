@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T15:29:30.769Z
+// Last updated: 2026-12-06T15:44:55.037Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "江疏影遭影射秘婚、片酬翻千萬拒借錢忘恩負義　網列3線索打臉",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206312375989309440127405.png/ba46z6C9FfOHlhnqUQwDnFRpowX42LkTYt4MmWLeDJk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418781/%E6%B1%9F%E7%96%8F%E5%BD%B1%E9%81%AD%E5%BD%B1%E5%B0%84%E7%A7%98%E5%A9%9A-%E7%89%87%E9%85%AC%E7%BF%BB%E5%8D%83%E8%90%AC%E6%8B%92%E5%80%9F%E9%8C%A2%E5%BF%98%E6%81%A9%E8%B2%A0%E7%BE%A9-%E7%B6%B2%E5%88%973%E7%B7%9A%E7%B4%A2%E6%89%93%E8%87%89",
+    "timestamp": "2026-12-06T15:44:55.037Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "古諮會周四討論筲箕灣前鯉魚門要塞7項目評級　要塞堡壘擬議一級",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206292226901020672953184.jpeg/gw2MTjramQ2wQuZiuWzcz2jboDBfHezEUo2M0lKNjNI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418764/%E8%A5%BF%E7%81%A3%E6%B2%B3%E5%A4%AA%E5%AE%89%E6%A8%9347%E5%B9%B4%E7%A7%9F%E6%9B%B8%E5%BA%97%E7%99%BE%E5%BE%97%E6%9B%B8%E5%B1%80%E5%91%A8%E5%85%AD%E7%B5%90%E6%A5%AD-%E8%80%81%E9%97%86%E7%A8%B1%E6%9C%89%E6%84%9F%E6%83%85%E4%BD%86%E7%84%A1%E4%B8%8D%E6%8D%A8",
     "timestamp": "2026-12-06T09:45:32.986Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "伊朗10歲女童疑因拒絕指控母親　遭生父潑滾水亂刀「榮譽處決」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250623/1013859175341494272460952.jpeg/sE4CRXHPZRLnKhviXg8msMzdQb7wRJkQ9mrvzPZq78w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418765/%E4%BC%8A%E6%9C%9710%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%96%91%E5%9B%A0%E6%8B%92%E7%B5%95%E6%8C%87%E6%8E%A7%E6%AF%8D%E8%A6%AA-%E9%81%AD%E7%94%9F%E7%88%B6%E6%BD%91%E6%BB%BE%E6%B0%B4%E4%BA%82%E5%88%80-%E6%A6%AE%E8%AD%BD%E8%99%95%E6%B1%BA",
-    "timestamp": "2026-12-06T09:20:32.892Z",
     "strategy": ".content-card__main"
   }
 ];
