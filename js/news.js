@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T22:58:55.193Z
+// Last updated: 2026-12-06T23:18:52.422Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "10歲女童患罕見病入無菌室缺錢治療　懂事勸母放棄：死了再生1個",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206295250763517952869251.png/lU0qGqjB311h23z24q61T_MVWv_9ZkYik15LvpNeS74?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418749/10%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%82%A3%E7%BD%95%E8%A6%8B%E7%97%85%E5%85%A5%E7%84%A1%E8%8F%8C%E5%AE%A4%E7%BC%BA%E9%8C%A2%E6%B2%BB%E7%99%82-%E6%87%82%E4%BA%8B%E5%8B%B8%E6%AF%8D%E6%94%BE%E6%A3%84-%E6%AD%BB%E4%BA%86%E5%86%8D%E7%94%9F1%E5%80%8B",
+    "timestamp": "2026-12-06T23:18:52.422Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜新清水灣道女子驚現行車線　邊行邊睇電話　對頭車閃燈提醒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172245161762099200759632.jpeg/QQRkG5ZAnnIsra5PY_Y4mp4thNehHISnkAoenZAKHp0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418833/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E5%B1%86%E6%BB%BF-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%96%E5%AE%A3%E5%B8%83%E7%B5%84%E5%BB%BA%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C",
     "timestamp": "2026-12-06T16:45:02.961Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭柏妍小背心做瑜伽前傾罕曬事業線　入行半工讀考獲碩士毅力驚人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206332816225210368637814.jpeg/4YC1f2bPMEfsPbUcMAG0sCCmlCe6BAbNdYFiYnWBYmI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60418770/%E9%83%AD%E6%9F%8F%E5%A6%8D%E5%B0%8F%E8%83%8C%E5%BF%83%E5%81%9A%E7%91%9C%E4%BC%BD%E5%89%8D%E5%82%BE%E7%BD%95%E6%9B%AC%E4%BA%8B%E6%A5%AD%E7%B7%9A-%E5%85%A5%E8%A1%8C%E5%8D%8A%E5%B7%A5%E8%AE%80%E8%80%83%E7%8D%B2%E7%A2%A9%E5%A3%AB%E6%AF%85%E5%8A%9B%E9%A9%9A%E4%BA%BA",
-    "timestamp": "2026-12-06T16:19:30.929Z",
     "strategy": ".content-card__main"
   }
 ];
