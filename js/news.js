@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T13:18:52.623Z
+// Last updated: 2026-12-06T13:58:55.234Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "名導張堅庭首度公開可愛孫女真容　三子女竟全是名校學霸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206267718739693568642807.jpeg/I9a7jDLKodTSFOOSibLdbq0goNqAFG6WYRkz52EZM-c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418737/%E5%90%8D%E5%B0%8E%E5%BC%B5%E5%A0%85%E5%BA%AD%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E5%8F%AF%E6%84%9B%E5%AD%AB%E5%A5%B3%E7%9C%9F%E5%AE%B9-%E4%B8%89%E5%AD%90%E5%A5%B3%E7%AB%9F%E5%85%A8%E6%98%AF%E5%90%8D%E6%A0%A1%E5%AD%B8%E9%9C%B8",
+    "timestamp": "2026-12-06T13:58:55.234Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊日注意｜九州北部暴雨破12月紀錄　多地大雨警告福岡取消馬拉松",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206264565482917888120436.jpeg/MeqgITWHXOj7TPRKQoFEUQxml6x0N63oJxvPgycbz4M?v=w1920",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418729/%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE-%E9%9C%B0%E5%BD%88%E6%A9%9F%E6%A7%8D-%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%8F%AF%E9%80%A3%E8%BD%9F100%E7%99%BC%E5%B0%88%E5%85%8B%E7%84%A1%E4%BA%BA%E6%A9%9F-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-06T07:45:15.391Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "全球首款｢霰彈機槍｣亮相珠海航展　可連轟100發專克無人機｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206264565482917888120436.jpeg/MeqgITWHXOj7TPRKQoFEUQxml6x0N63oJxvPgycbz4M?v=w1920",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418729/%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE-%E9%9C%B0%E5%BD%88%E6%A9%9F%E6%A7%8D-%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%8F%AF%E9%80%A3%E8%BD%9F100%E7%99%BC%E5%B0%88%E5%85%8B%E7%84%A1%E4%BA%BA%E6%A9%9F-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-06T07:20:33.156Z",
     "strategy": ".content-card__main"
   }
 ];
