@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-05T23:45:16.250Z
+// Last updated: 2026-12-06T00:38:28.494Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "百億千金李嘉穎「Thirty Free」生日暗藏玄機　老公缺席屢傳婚變",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205992318239248384169824.jpeg/17ocq-XGDx43hMcD8nDpSo8ZSQORFXgGB4Oj7QeDo-0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418406/%E7%99%BE%E5%84%84%E5%8D%83%E9%87%91%E6%9D%8E%E5%98%89%E7%A9%8E-thirty-free-%E7%94%9F%E6%97%A5%E6%9A%97%E8%97%8F%E7%8E%84%E6%A9%9F-%E8%80%81%E5%85%AC%E7%BC%BA%E5%B8%AD%E5%B1%A2%E5%82%B3%E5%A9%9A%E8%AE%8A",
+    "timestamp": "2026-12-06T00:38:28.494Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜賓福特主場1：1逼和曼城",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
     "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
     "timestamp": "2026-12-05T17:45:02.455Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205565982878208000615792.jpeg/_sqcJtbS0l8hafFmMhPOBdhGzh6d7RDRlcoZrZXKGa0",
-    "url": "https://www.hk01.com/01TV/60418282/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%B5%B4%E7%BE%8E%E7%89%B9%E8%A8%93%E5%82%99%E6%88%B0%E5%A5%A7%E9%81%8B-%E8%A8%93%E7%B7%B4%E9%87%8F%E7%BF%BB%E5%80%8D-%E9%81%A9%E6%87%89%E4%B8%8D%E4%BA%86%E7%95%B6%E5%9C%B0%E7%9A%84%E8%A8%93%E7%B7%B4%E5%BC%B7%E5%BA%A6",
-    "timestamp": "2026-12-05T17:29:32.769Z",
     "strategy": ".content-card__main"
   }
 ];
