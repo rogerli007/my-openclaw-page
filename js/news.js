@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T04:32:11.171Z
+// Last updated: 2026-12-06T04:45:28.193Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾南山遭AI假冒賣黑指甲藥　聲音表情全被複製　本人打假批失控",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206213698104856576346978.jpeg/9hlrN1BcyZh-kJoVyJdOgQqKWEI0KkfTFnELsxZxC7M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418687/%E9%8D%BE%E5%8D%97%E5%B1%B1%E9%81%ADai%E5%81%87%E5%86%92%E8%B3%A3%E9%BB%91%E6%8C%87%E7%94%B2%E8%97%A5-%E8%81%B2%E9%9F%B3%E8%A1%A8%E6%83%85%E5%85%A8%E8%A2%AB%E8%A4%87%E8%A3%BD-%E6%9C%AC%E4%BA%BA%E6%89%93%E5%81%87%E6%89%B9%E5%A4%B1%E6%8E%A7",
+    "timestamp": "2026-12-06T04:45:28.193Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍槍決胡德堡案兇手　美媒：士兵多角度拍行刑片送五角大樓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206114103806922752435079.jpeg/A3I6Al51us-BRGS1-t829taiZf-c2cOkmgcAJpoHACY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418639/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E7%B5%82%E7%B5%9011%E5%A0%B4%E4%B8%8D%E5%8B%9D-%E9%A6%AC%E8%8F%B2%E5%A5%A7%E6%96%AF%E6%A0%B9%E5%A4%8F%E6%A2%85%E9%96%8B%E4%BA%8C%E5%BA%A6",
     "timestamp": "2026-12-05T21:44:57.444Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯3：1挫高雲地利終結11場不勝　馬菲奧斯根夏梅開二度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206114103806922752435079.jpeg/A3I6Al51us-BRGS1-t829taiZf-c2cOkmgcAJpoHACY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418639/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E7%B5%82%E7%B5%9011%E5%A0%B4%E4%B8%8D%E5%8B%9D-%E9%A6%AC%E8%8F%B2%E5%A5%A7%E6%96%AF%E6%A0%B9%E5%A4%8F%E6%A2%85%E9%96%8B%E4%BA%8C%E5%BA%A6",
-    "timestamp": "2026-12-05T21:29:39.278Z",
     "strategy": ".content-card__main"
   }
 ];
