@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T23:18:52.422Z
+// Last updated: 2026-12-06T23:44:56.081Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "富婆韓馬利移居中山生活簡樸勁貼地　猛料胞妹罕露面曾奪友誼小姐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206347204529229824759802.png/FiJ5e3qJurIIDE1kVrg2xGyPSRydssQWHcmjEh3JoxI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418805/%E5%AF%8C%E5%A9%86%E9%9F%93%E9%A6%AC%E5%88%A9%E7%A7%BB%E5%B1%85%E4%B8%AD%E5%B1%B1%E7%94%9F%E6%B4%BB%E7%B0%A1%E6%A8%B8%E5%8B%81%E8%B2%BC%E5%9C%B0-%E7%8C%9B%E6%96%99%E8%83%9E%E5%A6%B9%E7%BD%95%E9%9C%B2%E9%9D%A2%E6%9B%BE%E5%A5%AA%E5%8F%8B%E8%AA%BC%E5%B0%8F%E5%A7%90",
+    "timestamp": "2026-12-06T23:44:56.081Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "10歲女童患罕見病入無菌室缺錢治療　懂事勸母放棄：死了再生1個",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172245161762099200759632.jpeg/QQRkG5ZAnnIsra5PY_Y4mp4thNehHISnkAoenZAKHp0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418833/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E5%B1%86%E6%BB%BF-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%96%E5%AE%A3%E5%B8%83%E7%B5%84%E5%BB%BA%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C",
     "timestamp": "2026-12-06T16:59:10.216Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以色列組閣期屆滿　艾森科特或宣布組建少數派政府",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172245161762099200759632.jpeg/QQRkG5ZAnnIsra5PY_Y4mp4thNehHISnkAoenZAKHp0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418833/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E5%B1%86%E6%BB%BF-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%96%E5%AE%A3%E5%B8%83%E7%B5%84%E5%BB%BA%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C",
-    "timestamp": "2026-12-06T16:45:02.961Z",
     "strategy": ".content-card__main"
   }
 ];
