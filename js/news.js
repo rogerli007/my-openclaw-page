@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T18:31:51.526Z
+// Last updated: 2026-12-06T18:45:02.783Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美參議院民主黨領袖舒默：不於2028年尋求連任　是交棒適當時機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260104/1084461309090598912076518.jpeg/vcf05kj4CsYxmeM3cKZhnRKP32zKb2wUz108o89dPKM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418840/%E7%BE%8E%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98-%E4%B8%8D%E6%96%BC2028%E5%B9%B4%E5%B0%8B%E6%B1%82%E9%80%A3%E4%BB%BB-%E6%98%AF%E4%BA%A4%E6%A3%92%E9%81%A9%E7%95%B6%E6%99%82%E6%A9%9F",
+    "timestamp": "2026-12-06T18:45:02.783Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美參議院民主黨領袖舒默：不於2028年尋求連任　是交棒適當時機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206331943336022016853046.jpeg/dkQ6ge2hdKzpWC50FjpSClLYTLPXl7Egbowi2G6MItg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418806/%E6%8A%95%E8%B3%87%E7%BD%B2%E4%BB%8A%E5%B9%B4%E9%A6%96%E5%8D%81%E5%80%8B%E6%9C%88%E5%8A%A9%E8%BF%91600%E4%BC%81%E6%A5%AD-%E9%99%B3%E8%8C%82%E6%B3%A2-%E6%8B%9B%E5%95%86%E5%BC%95%E8%B3%87%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E9%80%B2%E5%B1%95",
     "timestamp": "2026-12-06T11:58:57.646Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "YS KASTLE初登《歡樂滿東華》震撼全場 與軒仔、王祖藍同節目演出",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206330865974513664643098.jpeg/wS9FuTy8OWq1AvwhXNvDgnL1OyA_VJGWWjvsm1o77Js?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418804/ys-kastle%E5%88%9D%E7%99%BB-%E6%AD%A1%E6%A8%82%E6%BB%BF%E6%9D%B1%E8%8F%AF-%E9%9C%87%E6%92%BC%E5%85%A8%E5%A0%B4-%E8%88%87%E8%BB%92%E4%BB%94-%E7%8E%8B%E7%A5%96%E8%97%8D%E5%90%8C%E7%AF%80%E7%9B%AE%E6%BC%94%E5%87%BA",
-    "timestamp": "2026-12-06T11:44:54.441Z",
     "strategy": ".content-card__main"
   }
 ];
