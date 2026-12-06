@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T19:18:02.886Z
+// Last updated: 2026-12-06T19:29:33.272Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
+    "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
+    "timestamp": "2026-12-06T19:29:33.272Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206340597225361408160872.jpeg/b-55bqCHiKfG9IBi-Yvg2EpXWaSgJN9fWFTzFVhU8xU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418809/%E8%AD%A6%E8%81%AF%E6%B5%B7%E9%97%9C%E8%A5%BF%E8%B2%A2%E5%8F%8D%E8%B5%B0%E7%A7%81-%E8%B2%A8%E8%BB%8A%E6%AA%A2-355%E8%90%AC%E7%A7%81%E7%85%99-%E6%95%B8%E7%94%B7%E7%99%BB%E5%BF%AB%E8%89%87%E9%80%83%E5%BE%80%E5%85%A7%E5%9C%B0%E6%96%B9%E5%90%91",
     "timestamp": "2026-12-06T12:59:12.380Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東張西望｜日收9000不明來電轟炸　驚變天價帳單月費89蚊變6822蚊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206346494618112000180426.jpeg/vRp9-nocQxXqreKTdEcxJ0e6LQPfS92V4KG17OChtew?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418808/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E6%97%A5%E6%94%B69000%E4%B8%8D%E6%98%8E%E4%BE%86%E9%9B%BB%E8%BD%9F%E7%82%B8-%E9%A9%9A%E8%AE%8A%E5%A4%A9%E5%83%B9%E5%B8%B3%E5%96%AE%E6%9C%88%E8%B2%BB89%E8%9A%8A%E8%AE%8A6822%E8%9A%8A",
-    "timestamp": "2026-12-06T12:47:04.285Z",
     "strategy": ".content-card__main"
   }
 ];
