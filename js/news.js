@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T10:45:05.669Z
+// Last updated: 2026-12-06T10:59:07.224Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "｢留美｣乖仔寄百張NVIDIA顯卡　杭州翁幫代收竟變電騙洗錢幫兇遭拘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206318871494004736403289.jpeg/__cmoNaZegsH23DUIGiCHqdNZqGWGUzhHiBRBh4gUQY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418793/%E7%95%99%E7%BE%8E-%E4%B9%96%E4%BB%94%E5%AF%84%E7%99%BE%E5%BC%B5nvidia%E9%A1%AF%E5%8D%A1-%E6%9D%AD%E5%B7%9E%E7%BF%81%E5%B9%AB%E4%BB%A3%E6%94%B6%E7%AB%9F%E8%AE%8A%E9%9B%BB%E9%A8%99%E6%B4%97%E9%8C%A2%E5%B9%AB%E5%85%87%E9%81%AD%E6%8B%98",
+    "timestamp": "2026-12-06T10:59:07.224Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新田錦繡花園對開　綠Van直剷迴旋處草被　初步12人傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261010/1185487974930845696475968.jpeg/2NxfAO82xGm-rpg-bYZ3Ik_6Jg8tctGZqkXw-6pF8Ps?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418695/%E7%BE%8E%E8%BB%8D%E6%A7%8D%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A1%88%E5%85%87%E6%89%8B-%E7%BE%8E%E5%AA%92-%E5%A3%AB%E5%85%B5%E5%A4%9A%E8%A7%92%E5%BA%A6%E6%8B%8D%E8%A1%8C%E5%88%91%E7%89%87%E9%80%81%E4%BA%94%E8%A7%92%E5%A4%A7%E6%A8%93",
     "timestamp": "2026-12-06T04:32:11.171Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《逐玉》奪愛奇藝「年度劇王」　張凌赫田曦薇甜蜜互動令網民起哄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206196675819868160394620.jpeg/8zoSzI-jnyXmkY3FFH3Q3hTmNnfxFE0GHNRL4xzUS-M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418667/%E9%80%90%E7%8E%89-%E5%A5%AA%E6%84%9B%E5%A5%87%E8%97%9D-%E5%B9%B4%E5%BA%A6%E5%8A%87%E7%8E%8B-%E5%BC%B5%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E7%94%9C%E8%9C%9C%E4%BA%92%E5%8B%95%E4%BB%A4%E7%B6%B2%E6%B0%91%E8%B5%B7%E5%93%84",
-    "timestamp": "2026-12-06T03:59:22.602Z",
     "strategy": ".content-card__main"
   }
 ];
