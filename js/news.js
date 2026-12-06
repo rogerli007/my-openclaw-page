@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T05:45:35.772Z
+// Last updated: 2026-12-06T05:59:07.444Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佘詩曼從後攬方中信合照側頭疑避親密　獲網民讚有已婚男自覺性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206239942699651072706435.jpeg/bNF5rCcKN_L3WxWEqItN2YtQGIl0h5idWtto7VrbaO0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418701/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%BE%9E%E5%BE%8C%E6%94%AC%E6%96%B9%E4%B8%AD%E4%BF%A1%E5%90%88%E7%85%A7%E5%81%B4%E9%A0%AD%E7%96%91%E9%81%BF%E8%A6%AA%E5%AF%86-%E7%8D%B2%E7%B6%B2%E6%B0%91%E8%AE%9A%E6%9C%89%E5%B7%B2%E5%A9%9A%E7%94%B7%E8%87%AA%E8%A6%BA%E6%80%A7",
+    "timestamp": "2026-12-06T05:59:07.444Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佘詩曼從後攬方中信合照側頭疑避親密　獲網民讚有已婚男自覺性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205938398787801088902543.png/kiXy7Rthz2JbnVI8J0hsTSj-zIUElHJnBjMrjwYzK48?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60418546/%E6%99%BA%E9%9A%9C%E5%A5%B3%E6%8B%92%E7%9B%B8%E8%A6%AA-%E7%88%B6%E6%AF%8D%E6%8C%81%E6%9C%A8%E6%A3%8D%E7%8B%82%E6%AF%86%E8%A2%AB%E6%8E%A7%E6%95%85%E6%84%8F%E5%82%B7%E5%AE%B3-%E5%85%8D%E5%9D%90%E7%89%A2%E8%A2%AB%E6%8C%87%E5%88%91%E7%BD%B0%E9%81%8E%E8%BC%95",
     "timestamp": "2026-12-05T23:18:52.967Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯3:1挫高雲地利取聯賽第2勝  普帥呼籲球迷要團結一致",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206136509992800256601249.jpeg/-4FUnxahcqwfZqpjpYahYu3L3ufCT2654Sd6TeEnek0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418642/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF3-1%E6%8C%AB%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9%E5%8F%96%E8%81%AF%E8%B3%BD%E7%AC%AC2%E5%8B%9D-%E6%99%AE%E5%B8%A5%E5%91%BC%E7%B1%B2%E7%90%83%E8%BF%B7%E8%A6%81%E5%9C%98%E7%B5%90%E4%B8%80%E8%87%B4",
-    "timestamp": "2026-12-05T22:59:08.463Z",
     "strategy": ".content-card__main"
   }
 ];
