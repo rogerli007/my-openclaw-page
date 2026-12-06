@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T12:47:04.285Z
+// Last updated: 2026-12-06T12:59:12.380Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警聯海關西貢反走私　貨車檢$355萬私煙　數男登快艇逃往內地方向",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206340597225361408160872.jpeg/b-55bqCHiKfG9IBi-Yvg2EpXWaSgJN9fWFTzFVhU8xU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418809/%E8%AD%A6%E8%81%AF%E6%B5%B7%E9%97%9C%E8%A5%BF%E8%B2%A2%E5%8F%8D%E8%B5%B0%E7%A7%81-%E8%B2%A8%E8%BB%8A%E6%AA%A2-355%E8%90%AC%E7%A7%81%E7%85%99-%E6%95%B8%E7%94%B7%E7%99%BB%E5%BF%AB%E8%89%87%E9%80%83%E5%BE%80%E5%85%A7%E5%9C%B0%E6%96%B9%E5%90%91",
+    "timestamp": "2026-12-06T12:59:12.380Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜日收9000不明來電轟炸　驚變天價帳單月費89蚊變6822蚊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418719/%E6%B8%AF%E9%90%B5%E4%B8%AD%E7%92%B0%E7%AB%99%E5%B0%8D%E9%96%8B%E8%B2%A8%E7%89%A9%E8%B5%B7%E7%81%AB-%E8%AD%A6%E5%88%97%E7%B8%B1%E7%81%AB%E4%BA%A4%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2",
     "timestamp": "2026-12-06T06:50:20.175Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宏利醫生應用程式遭未經授權存取　私隱署：涉7.5萬客及經紀資料",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251114/1065960583959941120547813.jpeg/eJ4tejtehsRipT6lf9wSCbXtNc2spk0a3fWQcN31kHA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418714/%E5%AE%8F%E5%88%A9%E9%86%AB%E7%94%9F%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%B6%897-5%E8%90%AC%E5%AE%A2%E5%8F%8A%E7%B6%93%E7%B4%80%E8%B3%87%E6%96%99",
-    "timestamp": "2026-12-06T06:26:03.020Z",
     "strategy": ".content-card__main"
   }
 ];
