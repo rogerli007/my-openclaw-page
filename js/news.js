@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T18:45:02.783Z
+// Last updated: 2026-12-06T18:59:02.976Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜北倫敦打吡　阿仙奴作客1：1逼和熱刺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206431972579086336864130.jpeg/6kEp4DWBKW1LsYI-vY_RXxZOrMdu5RZj94DL5PeAy-Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418841/%E8%8B%B1%E8%B6%85-%E5%8C%97%E5%80%AB%E6%95%A6%E6%89%93%E5%90%A1-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A21-1%E9%80%BC%E5%92%8C%E7%86%B1%E5%88%BA",
+    "timestamp": "2026-12-06T18:59:02.976Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美參議院民主黨領袖舒默：不於2028年尋求連任　是交棒適當時機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206337449345683456608912.jpeg/rCrDEVXjlOq-gPveZVHiUZ1_DAmMt2m0pnHLVZxxy1U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418798/%E5%BC%B5%E8%80%80%E6%A8%91%E8%8F%AF%E5%80%AB%E8%A5%BF%E4%BA%9E%E9%A6%AC%E6%8B%89%E6%9D%BE%E8%B7%91%E5%87%BA2%E5%B0%8F%E6%99%8218%E5%88%86-1%E7%A7%92%E5%8A%9B%E5%A3%93%E8%8E%8A%E5%8F%B8%E6%9A%98%E6%88%90%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%89%E5%BF%AB",
     "timestamp": "2026-12-06T12:23:20.465Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "投資署今年首十個月助近600企業　陳茂波︰招商引資取得一定進展",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206331943336022016853046.jpeg/dkQ6ge2hdKzpWC50FjpSClLYTLPXl7Egbowi2G6MItg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418806/%E6%8A%95%E8%B3%87%E7%BD%B2%E4%BB%8A%E5%B9%B4%E9%A6%96%E5%8D%81%E5%80%8B%E6%9C%88%E5%8A%A9%E8%BF%91600%E4%BC%81%E6%A5%AD-%E9%99%B3%E8%8C%82%E6%B3%A2-%E6%8B%9B%E5%95%86%E5%BC%95%E8%B3%87%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E9%80%B2%E5%B1%95",
-    "timestamp": "2026-12-06T11:58:57.646Z",
     "strategy": ".content-card__main"
   }
 ];
