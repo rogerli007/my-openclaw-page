@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T09:58:56.176Z
+// Last updated: 2026-12-06T10:29:58.748Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "消委會推「選擇資訊通」App　每周發布產品測試　AI提供消費貼士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206309082907021312315407.jpeg/z8agDVv7fUbRgxzSRvgKOi50h0nTQ57606s13dOrNd0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418788/%E6%B6%88%E5%A7%94%E6%9C%83%E6%8E%A8-%E9%81%B8%E6%93%87%E8%B3%87%E8%A8%8A%E9%80%9A-app-%E6%AF%8F%E5%91%A8%E7%99%BC%E5%B8%83%E7%94%A2%E5%93%81%E6%B8%AC%E8%A9%A6-ai%E6%8F%90%E4%BE%9B%E6%B6%88%E8%B2%BB%E8%B2%BC%E5%A3%AB",
+    "timestamp": "2026-12-06T10:29:58.748Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中九龍繞道｜東行出口改路牌可往將軍澳　01統計1小時9車違例切線",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206205915938689024839621.jpeg/4xwkUMRt18vxfGwfmRzBtFnv22lx9BRhOrnXiDq514g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418685/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%AD%E6%AF%86%E6%89%93%E4%BA%A1%E6%83%B9%E5%85%AC%E6%86%A4-%E6%B0%91%E7%9C%BE%E8%B7%A8%E6%A9%8B%E7%A4%BA%E5%A8%81%E6%80%92%E5%90%BC%E8%A8%8E%E5%85%AC%E9%81%93",
     "timestamp": "2026-12-06T03:35:56.889Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車cam｜馬路驚現紙皮堆　鐵騎士閃避不及輾過　失平衡重摔倒地",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206198366845800448691078.jpeg/qOuWytnuAm7UykM2uYfEs89PxN9kH5DXHMldIxzJXSM",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418680/%E8%BB%8Acam-%E9%A6%AC%E8%B7%AF%E9%A9%9A%E7%8F%BE%E7%B4%99%E7%9A%AE%E5%A0%86-%E9%90%B5%E9%A8%8E%E5%A3%AB%E9%96%83%E9%81%BF%E4%B8%8D%E5%8F%8A%E8%BC%BE%E9%81%8E-%E5%A4%B1%E5%B9%B3%E8%A1%A1%E9%87%8D%E6%91%94%E5%80%92%E5%9C%B0",
-    "timestamp": "2026-12-06T03:22:51.189Z",
     "strategy": ".content-card__main"
   }
 ];
