@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T23:44:56.081Z
+// Last updated: 2026-12-06T23:59:01.921Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港股2027上半年目標26000點｜伍禮賢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205572744863813632803527.jpeg/Sutv5qLLMsKb43qrqgNv2YJeyscV7Ur-uFoCybhaAsk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60418295/%E6%B8%AF%E8%82%A12027%E4%B8%8A%E5%8D%8A%E5%B9%B4%E7%9B%AE%E6%A8%9926000%E9%BB%9E-%E4%BC%8D%E7%A6%AE%E8%B3%A2",
+    "timestamp": "2026-12-06T23:59:01.921Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "富婆韓馬利移居中山生活簡樸勁貼地　猛料胞妹罕露面曾奪友誼小姐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206414466573406208275681.png/RFrjHESu7V7jNZm5r_l0BASwv0-pB01C7FI_mexSP5k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418839/%E6%B2%99%E7%89%B9%E5%9C%B0%E6%A8%99%E8%B2%BB%E8%96%A9%E5%88%A9%E4%BA%9E%E5%A1%94%E9%81%AD%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%94%BB%E6%93%8A-%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E6%89%BF%E8%AA%8D%E8%B2%AC%E4%BB%BB",
     "timestamp": "2026-12-06T17:29:29.512Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以色列組閣期屆滿　艾森科特或宣布組建少數派政府",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172245161762099200759632.jpeg/QQRkG5ZAnnIsra5PY_Y4mp4thNehHISnkAoenZAKHp0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418833/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E5%B1%86%E6%BB%BF-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%96%E5%AE%A3%E5%B8%83%E7%B5%84%E5%BB%BA%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C",
-    "timestamp": "2026-12-06T16:59:10.216Z",
     "strategy": ".content-card__main"
   }
 ];
