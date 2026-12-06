@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T08:34:05.269Z
+// Last updated: 2026-12-06T08:45:09.839Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黑客入侵｜保險箱都要錢　私隱專員提醒企業將網絡安全納營運成本",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204136452598796288634729.jpeg/GKjMVBEdJCDXne2lWh8IyGVhiVtQFfNUfcNi7FjDYuw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418760/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E4%BF%9D%E9%9A%AA%E7%AE%B1%E9%83%BD%E8%A6%81%E9%8C%A2-%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E6%8F%90%E9%86%92%E4%BC%81%E6%A5%AD%E5%B0%87%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E7%B4%8D%E7%87%9F%E9%81%8B%E6%88%90%E6%9C%AC",
+    "timestamp": "2026-12-06T08:45:09.839Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜古天祥嘆法庭未揭謎團　怒轟三鄺：好成功埋沒咗個真相",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205558262993391616861954.jpeg/jtvEGU8eBUpKMoAIKERK77q_DaSIwOU70tuFlPfbhZQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418672/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E7%BD%B2%E9%95%B7%E8%A2%81%E6%97%AD%E5%81%A5-%E4%BB%8D%E4%BF%A1%E4%BB%BB%E5%B0%8A%E9%87%8D%E5%B7%A5%E6%9C%83-%E4%B8%8D%E6%9C%83%E5%AF%A6%E5%9C%B0%E7%9B%A3%E5%AF%9F%E9%96%8B%E6%9C%83%E6%83%85%E6%B3%81",
     "timestamp": "2026-12-06T02:25:02.639Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "時鐘酒店竟是隱世親子好去處？單親爸爸分享帶兒子短租4小時體驗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205504190495854592172580.jpeg/eWKIeWlA7BOeGKfCB8QMm1tS2N6HBfp04qq9ouKqvaI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415114/%E6%99%82%E9%90%98%E9%85%92%E5%BA%97%E7%AB%9F%E6%98%AF%E9%9A%B1%E4%B8%96%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%96%AE%E8%A6%AA%E7%88%B8%E7%88%B8%E5%88%86%E4%BA%AB%E5%B8%B6%E5%85%92%E5%AD%90%E7%9F%AD%E7%A7%9F4%E5%B0%8F%E6%99%82%E9%AB%94%E9%A9%97",
-    "timestamp": "2026-12-06T01:58:56.224Z",
     "strategy": ".content-card__main"
   }
 ];
