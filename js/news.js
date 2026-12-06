@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T05:59:07.444Z
+// Last updated: 2026-12-06T06:26:03.020Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宏利醫生應用程式遭未經授權存取　私隱署：涉7.5萬客及經紀資料",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251114/1065960583959941120547813.jpeg/eJ4tejtehsRipT6lf9wSCbXtNc2spk0a3fWQcN31kHA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418714/%E5%AE%8F%E5%88%A9%E9%86%AB%E7%94%9F%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%B6%897-5%E8%90%AC%E5%AE%A2%E5%8F%8A%E7%B6%93%E7%B4%80%E8%B3%87%E6%96%99",
+    "timestamp": "2026-12-06T06:26:03.020Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佘詩曼從後攬方中信合照側頭疑避親密　獲網民讚有已婚男自覺性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206145571794980864164857.jpeg/DRliJsAcPidfyJqwouolw7mkq_lICj47LfKZnS3ymZ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418643/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E6%9B%BC%E5%9F%8E",
     "timestamp": "2026-12-05T23:29:35.842Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "智障女拒相親！父母持木棍狂毆被控故意傷害　免坐牢被指刑罰過輕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205938398787801088902543.png/kiXy7Rthz2JbnVI8J0hsTSj-zIUElHJnBjMrjwYzK48?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60418546/%E6%99%BA%E9%9A%9C%E5%A5%B3%E6%8B%92%E7%9B%B8%E8%A6%AA-%E7%88%B6%E6%AF%8D%E6%8C%81%E6%9C%A8%E6%A3%8D%E7%8B%82%E6%AF%86%E8%A2%AB%E6%8E%A7%E6%95%85%E6%84%8F%E5%82%B7%E5%AE%B3-%E5%85%8D%E5%9D%90%E7%89%A2%E8%A2%AB%E6%8C%87%E5%88%91%E7%BD%B0%E9%81%8E%E8%BC%95",
-    "timestamp": "2026-12-05T23:18:52.967Z",
     "strategy": ".content-card__main"
   }
 ];
