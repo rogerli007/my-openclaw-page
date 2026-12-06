@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T15:18:39.713Z
+// Last updated: 2026-12-06T15:29:30.769Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "古諮會周四討論筲箕灣前鯉魚門要塞7項目評級　要塞堡壘擬議一級",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206381542901813248986725.jpeg/fdifcsCyqJmIBQ8GNp1_iFhpXmXdATjPDBRbCAwUWwg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418825/%E5%8F%A4%E8%AB%AE%E6%9C%83%E5%91%A8%E5%9B%9B%E8%A8%8E%E8%AB%96%E7%AD%B2%E7%AE%95%E7%81%A3%E5%89%8D%E9%AF%89%E9%AD%9A%E9%96%80%E8%A6%81%E5%A1%9E7%E9%A0%85%E7%9B%AE%E8%A9%95%E7%B4%9A-%E8%A6%81%E5%A1%9E%E5%A0%A1%E5%A3%98%E6%93%AC%E8%AD%B0%E4%B8%80%E7%B4%9A",
+    "timestamp": "2026-12-06T15:29:30.769Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "古諮會周四討論筲箕灣前鯉魚門要塞7項目評級　要塞堡壘擬議一級",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250623/1013859175341494272460952.jpeg/sE4CRXHPZRLnKhviXg8msMzdQb7wRJkQ9mrvzPZq78w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418765/%E4%BC%8A%E6%9C%9710%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%96%91%E5%9B%A0%E6%8B%92%E7%B5%95%E6%8C%87%E6%8E%A7%E6%AF%8D%E8%A6%AA-%E9%81%AD%E7%94%9F%E7%88%B6%E6%BD%91%E6%BB%BE%E6%B0%B4%E4%BA%82%E5%88%80-%E6%A6%AE%E8%AD%BD%E8%99%95%E6%B1%BA",
     "timestamp": "2026-12-06T09:20:32.892Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黑客入侵｜保險箱都要錢　私隱專員提醒企業將網絡安全納營運成本",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204136452598796288634729.jpeg/GKjMVBEdJCDXne2lWh8IyGVhiVtQFfNUfcNi7FjDYuw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418760/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E4%BF%9D%E9%9A%AA%E7%AE%B1%E9%83%BD%E8%A6%81%E9%8C%A2-%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E6%8F%90%E9%86%92%E4%BC%81%E6%A5%AD%E5%B0%87%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E7%B4%8D%E7%87%9F%E9%81%8B%E6%88%90%E6%9C%AC",
-    "timestamp": "2026-12-06T08:45:09.839Z",
     "strategy": ".content-card__main"
   }
 ];
