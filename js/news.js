@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T17:29:29.512Z
+// Last updated: 2026-12-06T17:45:04.119Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "江華大仔陳耀淙結婚娶中學同學  拒發明星夢做公立醫院護士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206420498112581632127839.jpeg/R8png7C2Ctdixci1iBlvSJWpngXBsIqJn9sKvJ_bCrw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418835/%E6%B1%9F%E8%8F%AF%E5%A4%A7%E4%BB%94%E9%99%B3%E8%80%80%E6%B7%99%E7%B5%90%E5%A9%9A%E5%A8%B6%E4%B8%AD%E5%AD%B8%E5%90%8C%E5%AD%B8-%E6%8B%92%E7%99%BC%E6%98%8E%E6%98%9F%E5%A4%A2%E5%81%9A%E5%85%AC%E7%AB%8B%E9%86%AB%E9%99%A2%E8%AD%B7%E5%A3%AB",
+    "timestamp": "2026-12-06T17:45:04.119Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙特地標費薩利亞塔遭無人機攻擊　胡塞武裝承認責任",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206328935021809664952137.jpeg/-S78m06OjyEpiRCl5HatQuKfzGZoeGgxXtc-b17XPm8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418803/%E5%A4%A7%E7%81%A3%E5%8D%80%E5%85%B1%E4%BA%AB-%E5%B0%BF%E8%A2%8B-%E5%AF%A6%E7%8F%BE%E4%B8%89%E5%9C%B0%E9%80%9A%E5%80%9F%E9%80%9A%E9%82%84-%E9%A6%96%E6%89%B95%E5%93%81%E7%89%8C%E9%80%BE%E8%90%AC%E5%8F%B0%E8%A8%AD%E5%82%99%E8%A9%A6%E9%BB%9E",
     "timestamp": "2026-12-06T11:29:38.055Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大圍站老婦非法擺賣｜食環：多次警告檢控仍再犯　被帶署控兩罪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1206030466503675904214058.jpeg/cNJh3qB0TSZV1ZtZrAI-mj6wW1EiGaQBDGEuhgxhLoY",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418796/%E5%A4%A7%E5%9C%8D%E7%AB%99%E8%80%81%E5%A9%A6%E9%9D%9E%E6%B3%95%E6%93%BA%E8%B3%A3-%E9%A3%9F%E7%92%B0-%E5%A4%9A%E6%AC%A1%E8%AD%A6%E5%91%8A%E6%AA%A2%E6%8E%A7%E4%BB%8D%E5%86%8D%E7%8A%AF-%E8%A2%AB%E5%B8%B6%E7%BD%B2%E6%8E%A7%E5%85%A9%E7%BD%AA",
-    "timestamp": "2026-12-06T11:18:27.034Z",
     "strategy": ".content-card__main"
   }
 ];
