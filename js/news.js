@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T06:26:03.020Z
+// Last updated: 2026-12-06T06:50:20.175Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港鐵中環站對開貨物起火　警列縱火交重案組跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418719/%E6%B8%AF%E9%90%B5%E4%B8%AD%E7%92%B0%E7%AB%99%E5%B0%8D%E9%96%8B%E8%B2%A8%E7%89%A9%E8%B5%B7%E7%81%AB-%E8%AD%A6%E5%88%97%E7%B8%B1%E7%81%AB%E4%BA%A4%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-06T06:50:20.175Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "宏利醫生應用程式遭未經授權存取　私隱署：涉7.5萬客及經紀資料",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206145571794980864164857.jpeg/DRliJsAcPidfyJqwouolw7mkq_lICj47LfKZnS3ymZ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418643/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E6%9B%BC%E5%9F%8E",
     "timestamp": "2026-12-05T23:45:16.250Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜賓福特主場1：1逼和曼城",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206145571794980864164857.jpeg/DRliJsAcPidfyJqwouolw7mkq_lICj47LfKZnS3ymZ0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418643/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E6%9B%BC%E5%9F%8E",
-    "timestamp": "2026-12-05T23:29:35.842Z",
     "strategy": ".content-card__main"
   }
 ];
