@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T22:45:04.865Z
+// Last updated: 2026-12-06T22:58:55.193Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜新清水灣道女子驚現行車線　邊行邊睇電話　對頭車閃燈提醒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206498780162035712316782.png/UrvwbL0wrowKgtAVcOMJudUHU9rqlwgXNGmK_jRpiv4",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418849/%E6%9C%89%E7%89%87-%E6%96%B0%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E5%A5%B3%E5%AD%90%E9%A9%9A%E7%8F%BE%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E9%82%8A%E8%A1%8C%E9%82%8A%E7%9D%87%E9%9B%BB%E8%A9%B1-%E5%B0%8D%E9%A0%AD%E8%BB%8A%E9%96%83%E7%87%88%E6%8F%90%E9%86%92",
+    "timestamp": "2026-12-06T22:58:55.193Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深水埗電單車輕貨車相撞　46歲鐵騎士連人帶車倒地　受傷送院治理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206332816225210368637814.jpeg/4YC1f2bPMEfsPbUcMAG0sCCmlCe6BAbNdYFiYnWBYmI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60418770/%E9%83%AD%E6%9F%8F%E5%A6%8D%E5%B0%8F%E8%83%8C%E5%BF%83%E5%81%9A%E7%91%9C%E4%BC%BD%E5%89%8D%E5%82%BE%E7%BD%95%E6%9B%AC%E4%BA%8B%E6%A5%AD%E7%B7%9A-%E5%85%A5%E8%A1%8C%E5%8D%8A%E5%B7%A5%E8%AE%80%E8%80%83%E7%8D%B2%E7%A2%A9%E5%A3%AB%E6%AF%85%E5%8A%9B%E9%A9%9A%E4%BA%BA",
     "timestamp": "2026-12-06T16:19:30.929Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "浸會醫院兩度通報網站資料外泄　私隱署：或涉102名病人及員工",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261116/1198957309783445504015927.jpeg/Yhokvppip8AgV46ojB-4bKJpB6ojIJSeUgXUMVIF1DE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418831/%E6%B5%B8%E6%9C%83%E9%86%AB%E9%99%A2%E5%85%A9%E5%BA%A6%E9%80%9A%E5%A0%B1%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%88%96%E6%B6%89102%E5%90%8D%E7%97%85%E4%BA%BA%E5%8F%8A%E5%93%A1%E5%B7%A5",
-    "timestamp": "2026-12-06T15:59:01.053Z",
     "strategy": ".content-card__main"
   }
 ];
