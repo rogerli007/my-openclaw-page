@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T12:23:20.465Z
+// Last updated: 2026-12-06T12:47:04.285Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜日收9000不明來電轟炸　驚變天價帳單月費89蚊變6822蚊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206346494618112000180426.jpeg/vRp9-nocQxXqreKTdEcxJ0e6LQPfS92V4KG17OChtew?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418808/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E6%97%A5%E6%94%B69000%E4%B8%8D%E6%98%8E%E4%BE%86%E9%9B%BB%E8%BD%9F%E7%82%B8-%E9%A9%9A%E8%AE%8A%E5%A4%A9%E5%83%B9%E5%B8%B3%E5%96%AE%E6%9C%88%E8%B2%BB89%E8%9A%8A%E8%AE%8A6822%E8%9A%8A",
+    "timestamp": "2026-12-06T12:47:04.285Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "張耀樑華倫西亞馬拉松跑出2小時18分　1秒力壓莊司暘成香港第三快",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251114/1065960583959941120547813.jpeg/eJ4tejtehsRipT6lf9wSCbXtNc2spk0a3fWQcN31kHA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418714/%E5%AE%8F%E5%88%A9%E9%86%AB%E7%94%9F%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%B6%897-5%E8%90%AC%E5%AE%A2%E5%8F%8A%E7%B6%93%E7%B4%80%E8%B3%87%E6%96%99",
     "timestamp": "2026-12-06T06:26:03.020Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "佘詩曼從後攬方中信合照側頭疑避親密　獲網民讚有已婚男自覺性",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206239942699651072706435.jpeg/bNF5rCcKN_L3WxWEqItN2YtQGIl0h5idWtto7VrbaO0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418701/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%BE%9E%E5%BE%8C%E6%94%AC%E6%96%B9%E4%B8%AD%E4%BF%A1%E5%90%88%E7%85%A7%E5%81%B4%E9%A0%AD%E7%96%91%E9%81%BF%E8%A6%AA%E5%AF%86-%E7%8D%B2%E7%B6%B2%E6%B0%91%E8%AE%9A%E6%9C%89%E5%B7%B2%E5%A9%9A%E7%94%B7%E8%87%AA%E8%A6%BA%E6%80%A7",
-    "timestamp": "2026-12-06T05:59:07.444Z",
     "strategy": ".content-card__main"
   }
 ];
