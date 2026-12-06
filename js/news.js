@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T04:59:00.054Z
+// Last updated: 2026-12-06T05:19:58.277Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "疾風勁草｜宋茜「賢妻」面具藏不住！3大日常細節暗示身份不簡單",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206221219288846336045963.jpeg/i4Q-YyW3WpfFwNKWu9itS72im9_5mZQ5Tbt-c027fnM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60418666/%E7%96%BE%E9%A2%A8%E5%8B%81%E8%8D%89-%E5%AE%8B%E8%8C%9C-%E8%B3%A2%E5%A6%BB-%E9%9D%A2%E5%85%B7%E8%97%8F%E4%B8%8D%E4%BD%8F-3%E5%A4%A7%E6%97%A5%E5%B8%B8%E7%B4%B0%E7%AF%80%E6%9A%97%E7%A4%BA%E8%BA%AB%E4%BB%BD%E4%B8%8D%E7%B0%A1%E5%96%AE",
+    "timestamp": "2026-12-06T05:19:58.277Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中九龍繞道｜實測將軍澳至奧海城20分鐘　扣除等燈時間比舊路稍快",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206127107797684224971620.jpeg/q7WnqPPT4l6Oli_5cFvxyO4ql_M-GLxbMy8QiTMvEIk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418640/%E6%99%AE%E4%BA%AC%E5%87%BA%E5%B8%AD%E6%A0%B8%E5%8B%95%E5%8A%9B%E7%A0%B4%E5%86%B0%E8%88%B9%E4%B8%8B%E6%B0%B4%E5%84%80%E5%BC%8F-%E7%A8%B1%E5%B0%87%E7%99%BC%E5%B1%95%E5%8C%97%E6%A5%B5%E9%81%8B%E8%BC%B8%E8%B5%B0%E5%BB%8A",
     "timestamp": "2026-12-05T22:29:22.690Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大雪天氣｜今日多雲　日間部份時間有陽光炎熱　市區最高氣溫28度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206121045006749696875932.jpeg/NmBxmIbWiIvpBp5Mu1wxTbClYGx0lGlNGBVUrCIVVKw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60418636/%E5%A4%A7%E9%9B%AA%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%9A%E9%9B%B2-%E6%97%A5%E9%96%93%E9%83%A8%E4%BB%BD%E6%99%82%E9%96%93%E6%9C%89%E9%99%BD%E5%85%89%E7%82%8E%E7%86%B1-%E5%B8%82%E5%8D%80%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB28%E5%BA%A6",
-    "timestamp": "2026-12-05T21:56:53.115Z",
     "strategy": ".content-card__main"
   }
 ];
