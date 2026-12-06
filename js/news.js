@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T16:45:02.961Z
+// Last updated: 2026-12-06T16:59:10.216Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以色列組閣期屆滿　艾森科特或宣布組建少數派政府",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172245161762099200759632.jpeg/QQRkG5ZAnnIsra5PY_Y4mp4thNehHISnkAoenZAKHp0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418833/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E5%B1%86%E6%BB%BF-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%96%E5%AE%A3%E5%B8%83%E7%B5%84%E5%BB%BA%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C",
+    "timestamp": "2026-12-06T16:59:10.216Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以色列組閣期屆滿　艾森科特或宣布組建少數派政府",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206318871494004736403289.jpeg/__cmoNaZegsH23DUIGiCHqdNZqGWGUzhHiBRBh4gUQY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418793/%E7%95%99%E7%BE%8E-%E4%B9%96%E4%BB%94%E5%AF%84%E7%99%BE%E5%BC%B5nvidia%E9%A1%AF%E5%8D%A1-%E6%9D%AD%E5%B7%9E%E7%BF%81%E5%B9%AB%E4%BB%A3%E6%94%B6%E7%AB%9F%E8%AE%8A%E9%9B%BB%E9%A8%99%E6%B4%97%E9%8C%A2%E5%B9%AB%E5%85%87%E9%81%AD%E6%8B%98",
     "timestamp": "2026-12-06T10:59:07.224Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新田錦繡花園對開　綠Van直剷迴旋處草被　初步12人傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206315101750038528703651.jpeg/O4-_FyrpWPOchuSLrdHqR9DZmXAa2bfg7NgbSOzYG0g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418792/%E6%96%B0%E7%94%B0%E9%8C%A6%E7%B9%A1%E8%8A%B1%E5%9C%92%E5%B0%8D%E9%96%8B-%E7%B6%A0van%E7%9B%B4%E5%89%B7%E8%BF%B4%E6%97%8B%E8%99%95%E8%8D%89%E8%A2%AB-%E5%88%9D%E6%AD%A512%E4%BA%BA%E5%82%B7",
-    "timestamp": "2026-12-06T10:45:05.669Z",
     "strategy": ".content-card__main"
   }
 ];
