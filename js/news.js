@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T02:25:02.639Z
+// Last updated: 2026-12-06T02:38:16.397Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "邱彥筒陳泳伽同日出碟　Marf：三年來拼圖作品 Winka：以日記為題",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206148747977822208015278.jpeg/PDhW_VJbw0bAYXgWXEubla6civae6I3rS-bLuEvmy7g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60418644/%E9%82%B1%E5%BD%A5%E7%AD%92%E9%99%B3%E6%B3%B3%E4%BC%BD%E5%90%8C%E6%97%A5%E5%87%BA%E7%A2%9F-marf-%E4%B8%89%E5%B9%B4%E4%BE%86%E6%8B%BC%E5%9C%96%E4%BD%9C%E5%93%81-winka-%E4%BB%A5%E6%97%A5%E8%A8%98%E7%82%BA%E9%A1%8C",
+    "timestamp": "2026-12-06T02:38:16.397Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署蛇王｜署長袁旭健：仍信任尊重工會　不會實地監察開會情況",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566028289937408135872.jpeg/PNG4bnfjMIZZcGg3fSGtRllp8jQNQmifUxBqaVMQamk",
     "url": "https://www.hk01.com/01TV/60418284/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%9C%A8%E7%BE%8E%E6%BC%B8%E6%BC%B8%E8%9E%8D%E5%85%A5-%E8%88%87%E9%9A%8A%E5%8F%8B%E8%AE%8A%E7%86%9F-%E6%86%91%E5%A4%A7%E5%AD%B8%E9%8C%84%E5%8F%96%E5%85%A5%E8%A1%8C",
     "timestamp": "2026-12-05T19:45:15.889Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申在美漸漸融入：與隊友變熟 憑大學錄取入行",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205566028289937408135872.jpeg/PNG4bnfjMIZZcGg3fSGtRllp8jQNQmifUxBqaVMQamk",
-    "url": "https://www.hk01.com/01TV/60418284/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%9C%A8%E7%BE%8E%E6%BC%B8%E6%BC%B8%E8%9E%8D%E5%85%A5-%E8%88%87%E9%9A%8A%E5%8F%8B%E8%AE%8A%E7%86%9F-%E6%86%91%E5%A4%A7%E5%AD%B8%E9%8C%84%E5%8F%96%E5%85%A5%E8%A1%8C",
-    "timestamp": "2026-12-05T19:17:42.746Z",
     "strategy": ".content-card__main"
   }
 ];
