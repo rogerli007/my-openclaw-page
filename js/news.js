@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T12:59:12.380Z
+// Last updated: 2026-12-06T13:18:52.623Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊日注意｜九州北部暴雨破12月紀錄　多地大雨警告福岡取消馬拉松",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206353303772860416401283.png/TkPcSdZ4FKft7LuaGYjpKCQ1Z0_msKDl_IENAPyBDQA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418816/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E4%B9%9D%E5%B7%9E%E5%8C%97%E9%83%A8%E6%9A%B4%E9%9B%A8%E7%A0%B412%E6%9C%88%E7%B4%80%E9%8C%84-%E5%A4%9A%E5%9C%B0%E5%A4%A7%E9%9B%A8%E8%AD%A6%E5%91%8A%E7%A6%8F%E5%B2%A1%E5%8F%96%E6%B6%88%E9%A6%AC%E6%8B%89%E6%9D%BE",
+    "timestamp": "2026-12-06T13:18:52.623Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警聯海關西貢反走私　貨車檢$355萬私煙　數男登快艇逃往內地方向",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206264565482917888120436.jpeg/MeqgITWHXOj7TPRKQoFEUQxml6x0N63oJxvPgycbz4M?v=w1920",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418729/%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE-%E9%9C%B0%E5%BD%88%E6%A9%9F%E6%A7%8D-%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%8F%AF%E9%80%A3%E8%BD%9F100%E7%99%BC%E5%B0%88%E5%85%8B%E7%84%A1%E4%BA%BA%E6%A9%9F-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-06T07:20:33.156Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港鐵中環站對開貨物起火　警列縱火交重案組跟進",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418719/%E6%B8%AF%E9%90%B5%E4%B8%AD%E7%92%B0%E7%AB%99%E5%B0%8D%E9%96%8B%E8%B2%A8%E7%89%A9%E8%B5%B7%E7%81%AB-%E8%AD%A6%E5%88%97%E7%B8%B1%E7%81%AB%E4%BA%A4%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2",
-    "timestamp": "2026-12-06T06:50:20.175Z",
     "strategy": ".content-card__main"
   }
 ];
