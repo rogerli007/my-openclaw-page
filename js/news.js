@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T01:01:02.330Z
+// Last updated: 2026-12-06T01:29:47.336Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地網紅教買BB衫給愛犬試穿即退　家長怒轟恐播真菌　律師指犯法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205868743331155968589642.png/rKl9TyK-rLvnvaZO9qX4srSFRH5Qz6mA7e1lFO3tZRQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418447/%E5%85%A7%E5%9C%B0%E7%B6%B2%E7%B4%85%E6%95%99%E8%B2%B7%E5%AC%B0%E5%85%92%E6%9C%8D%E7%B5%A6%E6%84%9B%E7%8A%AC%E8%A9%A6%E7%A9%BF%E5%8D%B3%E9%80%80-%E5%AE%B6%E9%95%B7%E8%BD%9F%E6%81%90%E6%92%AD%E7%9C%9F%E8%8F%8C-%E5%BE%8B%E5%B8%AB%E6%8C%87%E7%8A%AF%E6%B3%95",
+    "timestamp": "2026-12-06T01:29:47.336Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六號幹線早上7時全線通車　直擊中九龍繞道通車一刻情況",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206064545278201856754321.jpeg/AfxP7athUeyzACTseXiW7LdTjXeT2d4_pGicT6RonE8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418633/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E9%80%A3%E9%8E%96%E5%BF%AB%E9%A4%90%E5%BA%97%E7%96%91%E5%A1%8C%E5%81%87%E5%A4%A9%E8%8A%B1-%E5%A5%B3%E9%A3%9F%E5%AE%A2-%E4%B8%AD%E9%A0%AD%E7%8D%8E-%E7%B6%B2%E6%B0%91%E7%B1%B2%E9%80%81%E9%99%A2%E9%A9%97%E5%82%B7",
     "timestamp": "2026-12-05T18:21:19.550Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕童裝2026｜一田、Daiso、3Coins 聖誕裝+頭飾 $88有交易",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205846115950268416284795.jpeg/8AHMxxSdQ_AIFWgghC12myFeToUTRFtlDBGG_wwRhv8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417466/%E8%81%96%E8%AA%95%E7%AB%A5%E8%A3%9D2026-%E4%B8%80%E7%94%B0-daiso-3coins-%E8%81%96%E8%AA%95%E8%A3%9D-%E9%A0%AD%E9%A3%BE-88%E6%9C%89%E4%BA%A4%E6%98%93",
-    "timestamp": "2026-12-05T17:58:56.626Z",
     "strategy": ".content-card__main"
   }
 ];
