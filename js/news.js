@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T15:44:55.037Z
+// Last updated: 2026-12-06T15:59:01.053Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "浸會醫院兩度通報網站資料外泄　私隱署：或涉102名病人及員工",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261116/1198957309783445504015927.jpeg/Yhokvppip8AgV46ojB-4bKJpB6ojIJSeUgXUMVIF1DE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418831/%E6%B5%B8%E6%9C%83%E9%86%AB%E9%99%A2%E5%85%A9%E5%BA%A6%E9%80%9A%E5%A0%B1%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%88%96%E6%B6%89102%E5%90%8D%E7%97%85%E4%BA%BA%E5%8F%8A%E5%93%A1%E5%B7%A5",
+    "timestamp": "2026-12-06T15:59:01.053Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "江疏影遭影射秘婚、片酬翻千萬拒借錢忘恩負義　網列3線索打臉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206301020238909440843025.png/MoVmff6MlnM0961ypEdWxGiRZ4YinHaHFiXctDMl3LQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418773/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E6%9D%B1%E8%A1%8C%E5%87%BA%E5%8F%A3%E6%94%B9%E8%B7%AF%E7%89%8C%E5%8F%AF%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3-01%E7%B5%B1%E8%A8%881%E5%B0%8F%E6%99%829%E8%BB%8A%E9%81%95%E4%BE%8B%E5%88%87%E7%B7%9A",
     "timestamp": "2026-12-06T09:58:56.176Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西灣河太安樓47年租書店百得書局周六結業　老闆稱有感情但無不捨",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206292226901020672953184.jpeg/gw2MTjramQ2wQuZiuWzcz2jboDBfHezEUo2M0lKNjNI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418764/%E8%A5%BF%E7%81%A3%E6%B2%B3%E5%A4%AA%E5%AE%89%E6%A8%9347%E5%B9%B4%E7%A7%9F%E6%9B%B8%E5%BA%97%E7%99%BE%E5%BE%97%E6%9B%B8%E5%B1%80%E5%91%A8%E5%85%AD%E7%B5%90%E6%A5%AD-%E8%80%81%E9%97%86%E7%A8%B1%E6%9C%89%E6%84%9F%E6%83%85%E4%BD%86%E7%84%A1%E4%B8%8D%E6%8D%A8",
-    "timestamp": "2026-12-06T09:45:32.986Z",
     "strategy": ".content-card__main"
   }
 ];
