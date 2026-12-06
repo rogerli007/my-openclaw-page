@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T22:18:57.912Z
+// Last updated: 2026-12-06T22:45:04.865Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗電單車輕貨車相撞　46歲鐵騎士連人帶車倒地　受傷送院治理",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206492546692288512430592.jpeg/tuzLiswUOuhD8wW7MuGN4ebpHhn2XLCYE_uGiRP7hok?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418848/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%9B%BB%E5%96%AE%E8%BB%8A%E8%BC%95%E8%B2%A8%E8%BB%8A%E7%9B%B8%E6%92%9E-46%E6%AD%B2%E9%90%B5%E9%A8%8E%E5%A3%AB%E9%80%A3%E4%BA%BA%E5%B8%B6%E8%BB%8A%E5%80%92%E5%9C%B0-%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
+    "timestamp": "2026-12-06T22:45:04.865Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "十大屋苑周末10宗成交　創14周新高　買家年底加快入市",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261116/1198957309783445504015927.jpeg/Yhokvppip8AgV46ojB-4bKJpB6ojIJSeUgXUMVIF1DE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418831/%E6%B5%B8%E6%9C%83%E9%86%AB%E9%99%A2%E5%85%A9%E5%BA%A6%E9%80%9A%E5%A0%B1%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%88%96%E6%B6%89102%E5%90%8D%E7%97%85%E4%BA%BA%E5%8F%8A%E5%93%A1%E5%B7%A5",
     "timestamp": "2026-12-06T15:59:01.053Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "江疏影遭影射秘婚、片酬翻千萬拒借錢忘恩負義　網列3線索打臉",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206312375989309440127405.png/ba46z6C9FfOHlhnqUQwDnFRpowX42LkTYt4MmWLeDJk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418781/%E6%B1%9F%E7%96%8F%E5%BD%B1%E9%81%AD%E5%BD%B1%E5%B0%84%E7%A7%98%E5%A9%9A-%E7%89%87%E9%85%AC%E7%BF%BB%E5%8D%83%E8%90%AC%E6%8B%92%E5%80%9F%E9%8C%A2%E5%BF%98%E6%81%A9%E8%B2%A0%E7%BE%A9-%E7%B6%B2%E5%88%973%E7%B7%9A%E7%B4%A2%E6%89%93%E8%87%89",
-    "timestamp": "2026-12-06T15:44:55.037Z",
     "strategy": ".content-card__main"
   }
 ];
