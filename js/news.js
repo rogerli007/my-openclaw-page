@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T21:45:07.583Z
+// Last updated: 2026-12-06T21:58:55.881Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美司法部長：無證據顯示英偉達或黃仁勳涉及犯罪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205850644921978880239067.jpeg/9sVp44N_oHz7unhh8TNd2H6oLFs3boWClag4wJWoOMA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418836/%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7-%E7%84%A1%E8%AD%89%E6%93%9A%E9%A1%AF%E7%A4%BA%E8%8B%B1%E5%81%89%E9%81%94%E6%88%96%E9%BB%83%E4%BB%81%E5%8B%B3%E6%B6%89%E5%8F%8A%E7%8A%AF%E7%BD%AA",
+    "timestamp": "2026-12-06T21:58:55.881Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍：墜毀F-16戰機遭同袍錯誤鎖定目標　機師緊急彈射",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206381542901813248986725.jpeg/fdifcsCyqJmIBQ8GNp1_iFhpXmXdATjPDBRbCAwUWwg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418825/%E5%8F%A4%E8%AB%AE%E6%9C%83%E5%91%A8%E5%9B%9B%E8%A8%8E%E8%AB%96%E7%AD%B2%E7%AE%95%E7%81%A3%E5%89%8D%E9%AF%89%E9%AD%9A%E9%96%80%E8%A6%81%E5%A1%9E7%E9%A0%85%E7%9B%AE%E8%A9%95%E7%B4%9A-%E8%A6%81%E5%A1%9E%E5%A0%A1%E5%A3%98%E6%93%AC%E8%AD%B0%E4%B8%80%E7%B4%9A",
     "timestamp": "2026-12-06T15:29:30.769Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古諮會周四討論筲箕灣前鯉魚門要塞7項目評級　要塞堡壘擬議一級",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206381542901813248986725.jpeg/fdifcsCyqJmIBQ8GNp1_iFhpXmXdATjPDBRbCAwUWwg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418825/%E5%8F%A4%E8%AB%AE%E6%9C%83%E5%91%A8%E5%9B%9B%E8%A8%8E%E8%AB%96%E7%AD%B2%E7%AE%95%E7%81%A3%E5%89%8D%E9%AF%89%E9%AD%9A%E9%96%80%E8%A6%81%E5%A1%9E7%E9%A0%85%E7%9B%AE%E8%A9%95%E7%B4%9A-%E8%A6%81%E5%A1%9E%E5%A0%A1%E5%A3%98%E6%93%AC%E8%AD%B0%E4%B8%80%E7%B4%9A",
-    "timestamp": "2026-12-06T15:18:39.713Z",
     "strategy": ".content-card__main"
   }
 ];
