@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T16:19:30.929Z
+// Last updated: 2026-12-06T16:45:02.961Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以色列組閣期屆滿　艾森科特或宣布組建少數派政府",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172245161762099200759632.jpeg/QQRkG5ZAnnIsra5PY_Y4mp4thNehHISnkAoenZAKHp0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418833/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E5%B1%86%E6%BB%BF-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%96%E5%AE%A3%E5%B8%83%E7%B5%84%E5%BB%BA%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C",
+    "timestamp": "2026-12-06T16:45:02.961Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭柏妍小背心做瑜伽前傾罕曬事業線　入行半工讀考獲碩士毅力驚人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206315101750038528703651.jpeg/O4-_FyrpWPOchuSLrdHqR9DZmXAa2bfg7NgbSOzYG0g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418792/%E6%96%B0%E7%94%B0%E9%8C%A6%E7%B9%A1%E8%8A%B1%E5%9C%92%E5%B0%8D%E9%96%8B-%E7%B6%A0van%E7%9B%B4%E5%89%B7%E8%BF%B4%E6%97%8B%E8%99%95%E8%8D%89%E8%A2%AB-%E5%88%9D%E6%AD%A512%E4%BA%BA%E5%82%B7",
     "timestamp": "2026-12-06T10:45:05.669Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "消委會推「選擇資訊通」App　每周發布產品測試　AI提供消費貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206309082907021312315407.jpeg/z8agDVv7fUbRgxzSRvgKOi50h0nTQ57606s13dOrNd0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418788/%E6%B6%88%E5%A7%94%E6%9C%83%E6%8E%A8-%E9%81%B8%E6%93%87%E8%B3%87%E8%A8%8A%E9%80%9A-app-%E6%AF%8F%E5%91%A8%E7%99%BC%E5%B8%83%E7%94%A2%E5%93%81%E6%B8%AC%E8%A9%A6-ai%E6%8F%90%E4%BE%9B%E6%B6%88%E8%B2%BB%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-06T10:29:58.748Z",
     "strategy": ".content-card__main"
   }
 ];
