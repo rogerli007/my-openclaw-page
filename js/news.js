@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T07:45:15.391Z
+// Last updated: 2026-12-06T07:59:03.019Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中九繞道九龍灣段｜隧道僅左線往茶果嶺　專家建議提早選定行車線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206236481564184576943762.jpeg/2eg5KmVIcsEbpX7PIhuSDw1VVl3mSISGbdcq_23XKv8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418706/%E4%B8%AD%E4%B9%9D%E7%B9%9E%E9%81%93%E4%B9%9D%E9%BE%8D%E7%81%A3%E6%AE%B5-%E9%9A%A7%E9%81%93%E5%83%85%E5%B7%A6%E7%B7%9A%E5%BE%80%E8%8C%B6%E6%9E%9C%E5%B6%BA-%E5%B0%88%E5%AE%B6%E5%BB%BA%E8%AD%B0%E6%8F%90%E6%97%A9%E9%81%B8%E5%AE%9A%E8%A1%8C%E8%BB%8A%E7%B7%9A",
+    "timestamp": "2026-12-06T07:59:03.019Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "全球首款｢霰彈機槍｣亮相珠海航展　可連轟100發專克無人機｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205868743331155968589642.png/rKl9TyK-rLvnvaZO9qX4srSFRH5Qz6mA7e1lFO3tZRQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418447/%E5%85%A7%E5%9C%B0%E7%B6%B2%E7%B4%85%E6%95%99%E8%B2%B7%E5%AC%B0%E5%85%92%E6%9C%8D%E7%B5%A6%E6%84%9B%E7%8A%AC%E8%A9%A6%E7%A9%BF%E5%8D%B3%E9%80%80-%E5%AE%B6%E9%95%B7%E8%BD%9F%E6%81%90%E6%92%AD%E7%9C%9F%E8%8F%8C-%E5%BE%8B%E5%B8%AB%E6%8C%87%E7%8A%AF%E6%B3%95",
     "timestamp": "2026-12-06T01:29:47.336Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六號幹線早上7時全線通車　直擊中九龍繞道通車一刻情況",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206166934278639616061278.png/GoKVTk0KcAV9FrHEiHidC5xEyqyo2L-Mo5G0DaORtA0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418534/%E5%85%AD%E8%99%9F%E5%B9%B9%E7%B7%9A%E6%97%A9%E4%B8%8A7%E6%99%82%E5%85%A8%E7%B7%9A%E9%80%9A%E8%BB%8A-%E7%9B%B4%E6%93%8A%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E9%80%9A%E8%BB%8A%E4%B8%80%E5%88%BB%E6%83%85%E6%B3%81",
-    "timestamp": "2026-12-06T01:01:02.330Z",
     "strategy": ".content-card__main"
   }
 ];
