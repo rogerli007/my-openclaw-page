@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T07:20:33.156Z
+// Last updated: 2026-12-06T07:45:15.391Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "全球首款｢霰彈機槍｣亮相珠海航展　可連轟100發專克無人機｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206264565482917888120436.jpeg/MeqgITWHXOj7TPRKQoFEUQxml6x0N63oJxvPgycbz4M?v=w1920",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418729/%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE-%E9%9C%B0%E5%BD%88%E6%A9%9F%E6%A7%8D-%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%8F%AF%E9%80%A3%E8%BD%9F100%E7%99%BC%E5%B0%88%E5%85%8B%E7%84%A1%E4%BA%BA%E6%A9%9F-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-06T07:45:15.391Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "全球首款｢霰彈機槍｣亮相珠海航展　可連轟100發專克無人機｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206166934278639616061278.png/GoKVTk0KcAV9FrHEiHidC5xEyqyo2L-Mo5G0DaORtA0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418534/%E5%85%AD%E8%99%9F%E5%B9%B9%E7%B7%9A%E6%97%A9%E4%B8%8A7%E6%99%82%E5%85%A8%E7%B7%9A%E9%80%9A%E8%BB%8A-%E7%9B%B4%E6%93%8A%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E9%80%9A%E8%BB%8A%E4%B8%80%E5%88%BB%E6%83%85%E6%B3%81",
     "timestamp": "2026-12-06T01:01:02.330Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "百億千金李嘉穎「Thirty Free」生日暗藏玄機　老公缺席屢傳婚變",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205992318239248384169824.jpeg/17ocq-XGDx43hMcD8nDpSo8ZSQORFXgGB4Oj7QeDo-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418406/%E7%99%BE%E5%84%84%E5%8D%83%E9%87%91%E6%9D%8E%E5%98%89%E7%A9%8E-thirty-free-%E7%94%9F%E6%97%A5%E6%9A%97%E8%97%8F%E7%8E%84%E6%A9%9F-%E8%80%81%E5%85%AC%E7%BC%BA%E5%B8%AD%E5%B1%A2%E5%82%B3%E5%A9%9A%E8%AE%8A",
-    "timestamp": "2026-12-06T00:38:28.494Z",
     "strategy": ".content-card__main"
   }
 ];
