@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T21:58:55.881Z
+// Last updated: 2026-12-06T22:18:57.912Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "十大屋苑周末10宗成交　創14周新高　買家年底加快入市",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250217/968225726950019072340968.jpeg/56vWwe7I1md5_U0GGUspuH7Iy7N54roBjPy1oLr8taA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60418821/%E5%8D%81%E5%A4%A7%E5%B1%8B%E8%8B%91%E5%91%A8%E6%9C%AB10%E5%AE%97%E6%88%90%E4%BA%A4-%E5%89%B514%E5%91%A8%E6%96%B0%E9%AB%98-%E8%B2%B7%E5%AE%B6%E5%B9%B4%E5%BA%95%E5%8A%A0%E5%BF%AB%E5%85%A5%E5%B8%82",
+    "timestamp": "2026-12-06T22:18:57.912Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美司法部長：無證據顯示英偉達或黃仁勳涉及犯罪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206312375989309440127405.png/ba46z6C9FfOHlhnqUQwDnFRpowX42LkTYt4MmWLeDJk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418781/%E6%B1%9F%E7%96%8F%E5%BD%B1%E9%81%AD%E5%BD%B1%E5%B0%84%E7%A7%98%E5%A9%9A-%E7%89%87%E9%85%AC%E7%BF%BB%E5%8D%83%E8%90%AC%E6%8B%92%E5%80%9F%E9%8C%A2%E5%BF%98%E6%81%A9%E8%B2%A0%E7%BE%A9-%E7%B6%B2%E5%88%973%E7%B7%9A%E7%B4%A2%E6%89%93%E8%87%89",
     "timestamp": "2026-12-06T15:44:55.037Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古諮會周四討論筲箕灣前鯉魚門要塞7項目評級　要塞堡壘擬議一級",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206381542901813248986725.jpeg/fdifcsCyqJmIBQ8GNp1_iFhpXmXdATjPDBRbCAwUWwg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418825/%E5%8F%A4%E8%AB%AE%E6%9C%83%E5%91%A8%E5%9B%9B%E8%A8%8E%E8%AB%96%E7%AD%B2%E7%AE%95%E7%81%A3%E5%89%8D%E9%AF%89%E9%AD%9A%E9%96%80%E8%A6%81%E5%A1%9E7%E9%A0%85%E7%9B%AE%E8%A9%95%E7%B4%9A-%E8%A6%81%E5%A1%9E%E5%A0%A1%E5%A3%98%E6%93%AC%E8%AD%B0%E4%B8%80%E7%B4%9A",
-    "timestamp": "2026-12-06T15:29:30.769Z",
     "strategy": ".content-card__main"
   }
 ];
