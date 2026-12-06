@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T19:29:33.272Z
+// Last updated: 2026-12-06T19:45:06.693Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
+    "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
+    "timestamp": "2026-12-06T19:45:06.693Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206353303772860416401283.png/TkPcSdZ4FKft7LuaGYjpKCQ1Z0_msKDl_IENAPyBDQA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418816/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E4%B9%9D%E5%B7%9E%E5%8C%97%E9%83%A8%E6%9A%B4%E9%9B%A8%E7%A0%B412%E6%9C%88%E7%B4%80%E9%8C%84-%E5%A4%9A%E5%9C%B0%E5%A4%A7%E9%9B%A8%E8%AD%A6%E5%91%8A%E7%A6%8F%E5%B2%A1%E5%8F%96%E6%B6%88%E9%A6%AC%E6%8B%89%E6%9D%BE",
     "timestamp": "2026-12-06T13:18:52.623Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警聯海關西貢反走私　貨車檢$355萬私煙　數男登快艇逃往內地方向",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206340597225361408160872.jpeg/b-55bqCHiKfG9IBi-Yvg2EpXWaSgJN9fWFTzFVhU8xU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418809/%E8%AD%A6%E8%81%AF%E6%B5%B7%E9%97%9C%E8%A5%BF%E8%B2%A2%E5%8F%8D%E8%B5%B0%E7%A7%81-%E8%B2%A8%E8%BB%8A%E6%AA%A2-355%E8%90%AC%E7%A7%81%E7%85%99-%E6%95%B8%E7%94%B7%E7%99%BB%E5%BF%AB%E8%89%87%E9%80%83%E5%BE%80%E5%85%A7%E5%9C%B0%E6%96%B9%E5%90%91",
-    "timestamp": "2026-12-06T12:59:12.380Z",
     "strategy": ".content-card__main"
   }
 ];
