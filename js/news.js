@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T03:22:51.189Z
+// Last updated: 2026-12-06T03:35:56.889Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約華人廚師遭毆打亡惹公憤　民眾跨橋示威怒吼討公道",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206205915938689024839621.jpeg/4xwkUMRt18vxfGwfmRzBtFnv22lx9BRhOrnXiDq514g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418685/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%AD%E6%AF%86%E6%89%93%E4%BA%A1%E6%83%B9%E5%85%AC%E6%86%A4-%E6%B0%91%E7%9C%BE%E8%B7%A8%E6%A9%8B%E7%A4%BA%E5%A8%81%E6%80%92%E5%90%BC%E8%A8%8E%E5%85%AC%E9%81%93",
+    "timestamp": "2026-12-06T03:35:56.889Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車cam｜馬路驚現紙皮堆　鐵騎士閃避不及輾過　失平衡重摔倒地",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206101483930521600508479.jpeg/nO1J_1PPoSW3QOvKxgCzWW7GNoAS1rUixyFEqschRKo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418638/%E7%BE%8E%E8%BB%8D%E6%A7%8D%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A1%88%E5%85%87%E6%89%8B-65%E5%B9%B4%E4%BE%86%E9%A6%96%E4%BE%8B-%E6%B3%95%E9%99%A2%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%BB%E5%86%8D%E9%A7%81%E5%9B%9E%E6%9A%AB%E7%B7%A9%E8%AB%8B%E6%B1%82",
     "timestamp": "2026-12-05T20:45:15.845Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍槍決胡德堡案兇手　65年來首例　法院最後一刻再駁回暫緩請求",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206101483930521600508479.jpeg/nO1J_1PPoSW3QOvKxgCzWW7GNoAS1rUixyFEqschRKo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418638/%E7%BE%8E%E8%BB%8D%E6%A7%8D%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A1%88%E5%85%87%E6%89%8B-65%E5%B9%B4%E4%BE%86%E9%A6%96%E4%BE%8B-%E6%B3%95%E9%99%A2%E6%9C%80%E5%BE%8C%E4%B8%80%E5%88%BB%E5%86%8D%E9%A7%81%E5%9B%9E%E6%9A%AB%E7%B7%A9%E8%AB%8B%E6%B1%82",
-    "timestamp": "2026-12-05T20:29:45.332Z",
     "strategy": ".content-card__main"
   }
 ];
