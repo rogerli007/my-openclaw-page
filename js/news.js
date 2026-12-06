@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T13:58:55.234Z
+// Last updated: 2026-12-06T14:19:04.330Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國參議院民主黨領袖舒默宣布不尋求2028年連任",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251001/1049990361750966272624015.jpeg/XC1M7y6bUd0-Q_1ayzsWEof_USktRqpGwuivZsLor2Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418828/%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98%E5%AE%A3%E5%B8%83%E4%B8%8D%E5%B0%8B%E6%B1%822028%E5%B9%B4%E9%80%A3%E4%BB%BB",
+    "timestamp": "2026-12-06T14:19:04.330Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "名導張堅庭首度公開可愛孫女真容　三子女竟全是名校學霸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206236481564184576943762.jpeg/2eg5KmVIcsEbpX7PIhuSDw1VVl3mSISGbdcq_23XKv8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418706/%E4%B8%AD%E4%B9%9D%E7%B9%9E%E9%81%93%E4%B9%9D%E9%BE%8D%E7%81%A3%E6%AE%B5-%E9%9A%A7%E9%81%93%E5%83%85%E5%B7%A6%E7%B7%9A%E5%BE%80%E8%8C%B6%E6%9E%9C%E5%B6%BA-%E5%B0%88%E5%AE%B6%E5%BB%BA%E8%AD%B0%E6%8F%90%E6%97%A9%E9%81%B8%E5%AE%9A%E8%A1%8C%E8%BB%8A%E7%B7%9A",
     "timestamp": "2026-12-06T07:59:03.019Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "全球首款｢霰彈機槍｣亮相珠海航展　可連轟100發專克無人機｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206264565482917888120436.jpeg/MeqgITWHXOj7TPRKQoFEUQxml6x0N63oJxvPgycbz4M?v=w1920",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418729/%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE-%E9%9C%B0%E5%BD%88%E6%A9%9F%E6%A7%8D-%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%8F%AF%E9%80%A3%E8%BD%9F100%E7%99%BC%E5%B0%88%E5%85%8B%E7%84%A1%E4%BA%BA%E6%A9%9F-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-06T07:45:15.391Z",
     "strategy": ".content-card__main"
   }
 ];
