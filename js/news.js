@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T09:58:53.886Z
+// Last updated: 2026-12-07T10:20:54.692Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "副總理張國清兼任上海市委書記　接替落馬陳吉寧",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206672729323868160106274.jpeg/skpovSNy6r567_ZLg4h4IbfNnPhGe_w8VsIINFbCCDQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419157/%E5%89%AF%E7%B8%BD%E7%90%86%E5%BC%B5%E5%9C%8B%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E6%9B%B8%E8%A8%98-%E6%8E%A5%E6%9B%BF%E8%90%BD%E9%A6%AC%E9%99%B3%E5%90%89%E5%AF%A7",
+    "timestamp": "2026-12-07T10:20:54.692Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "團結香港基金倡發展三類可再生能源　善用北都閒置土地建太陽能場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206568609682296832493012.jpeg/cubDkgORLGxytahTh3YheTmW1W5BM1eEb1aO4G9WjuA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418916/%E6%B1%9F%E8%A5%BF%E8%90%8D%E9%84%89%E7%85%99%E8%8A%B1%E7%88%86%E7%AB%B9%E5%BB%A0%E7%99%BC%E7%94%9F%E7%88%86%E7%82%B8-%E5%82%B7%E4%BA%A1%E6%83%85%E6%B3%81%E4%B8%8D%E6%98%8E",
     "timestamp": "2026-12-07T03:24:57.273Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "NordVPN 78% off限時優惠碼！解鎖ChatGPT海外功能與日本搶飛攻略",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204775959706734592953614.jpeg/DP79zSgfiar7MJ64DkH3Em9urr-OnK3iFkWAoxZFgKM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416999/nordvpn-78-off%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E7%A2%BC-%E8%A7%A3%E9%8E%96chatgpt%E6%B5%B7%E5%A4%96%E5%8A%9F%E8%83%BD%E8%88%87%E6%97%A5%E6%9C%AC%E6%90%B6%E9%A3%9B%E6%94%BB%E7%95%A5",
-    "timestamp": "2026-12-07T02:58:54.535Z",
     "strategy": ".content-card__main"
   }
 ];
