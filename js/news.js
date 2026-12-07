@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T12:25:09.168Z
+// Last updated: 2026-12-07T12:40:49.429Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳浙江一女子懸掛小米SU7車外遭拖行　一路淒厲尖叫褲都甩｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206707220834684928107268.jpeg/F_xyHwemRA8rtEXnt59_ZkXxmJtlcTyooL6rjaC-q40?v=w1920",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419198/%E5%82%B3%E6%B5%99%E6%B1%9F%E4%B8%80%E5%A5%B3%E5%AD%90%E6%87%B8%E6%8E%9B%E5%B0%8F%E7%B1%B3su7%E8%BB%8A%E5%A4%96%E9%81%AD%E6%8B%96%E8%A1%8C-%E4%B8%80%E8%B7%AF%E6%B7%92%E5%8E%B2%E5%B0%96%E5%8F%AB%E8%A4%B2%E9%83%BD%E7%94%A9-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-07T12:40:49.429Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "莊思敏自爆遭前夫借題發揮逼離婚　打多幾通老公電話竟成導火線",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260429/1126170526038364160716950.jpeg/iuZSZZhSTdBdIlx-CT3HeKncmGeqvf0dkwdBoJMHQaA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418977/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E9%99%B3%E8%8C%82%E6%B3%A2-%E5%B7%B2%E5%B1%95%E9%96%8B%E7%B1%8C%E5%82%99-%E6%96%99%E6%9C%AC%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E5%B8%B3%E7%9B%AE%E9%8C%84%E7%9B%88%E9%A4%98",
     "timestamp": "2026-12-07T05:36:09.953Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珠海航展‧有片│第五代隱形戰機殲-35A飛行表演　｢低空通場｣極吸睛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206588524334157824162354.jpeg/U4DzsK6Nfngts1nD4-_24CobRj9SOcF8xFye-sRcnvo",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418957/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E6%9C%89%E7%89%87-%E7%AC%AC%E4%BA%94%E4%BB%A3%E9%9A%B1%E5%BD%A2%E6%88%B0%E6%A9%9F%E6%AE%B2-35a%E9%A3%9B%E8%A1%8C%E8%A1%A8%E6%BC%94-%E4%BD%8E%E7%A9%BA%E9%80%9A%E5%A0%B4-%E6%A5%B5%E5%90%B8%E7%9D%9B",
-    "timestamp": "2026-12-07T05:22:54.399Z",
     "strategy": ".content-card__main"
   }
 ];
