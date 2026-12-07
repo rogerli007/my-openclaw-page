@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T23:19:36.714Z
+// Last updated: 2026-12-07T23:45:24.830Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西方道德光環褪色　跨國企業被迫走向供應鏈「雙軌制」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/2066536/org/b21b80957235fc57528960cba2bbca08.jpg/0Wigyvi_RRNjwMm1w3PJPfTKpIjEbP0L519w8-dfcPM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60419201/%E8%A5%BF%E6%96%B9%E9%81%93%E5%BE%B7%E5%85%89%E7%92%B0%E8%A4%AA%E8%89%B2-%E8%B7%A8%E5%9C%8B%E4%BC%81%E6%A5%AD%E8%A2%AB%E8%BF%AB%E8%B5%B0%E5%90%91%E4%BE%9B%E6%87%89%E9%8F%88-%E9%9B%99%E8%BB%8C%E5%88%B6",
+    "timestamp": "2026-12-07T23:45:24.830Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廣東街頭突下「鈔票雨」　疑夫妻吵架高空擲錢　2男拾近萬交警方",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206775753396457472612730.jpeg/M3lKOjj9V84MJLr9yYqLuPPtAlRq4rqsiO3XzYjt180?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419231/%E6%B2%B9%E5%B0%96%E8%AD%A6%E5%8D%80%E9%A6%9611%E5%80%8B%E6%9C%88%E6%8A%84%E7%89%8C%E8%BF%9115%E8%90%AC%E5%BC%B5-%E6%98%A8%E5%86%8D%E6%89%93%E6%93%8A%E9%81%95%E6%B3%8A%E7%99%BC823%E5%91%8A%E7%A5%A8%E6%8B%966%E8%BB%8A",
     "timestamp": "2026-12-07T17:19:34.047Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
-    "timestamp": "2026-12-07T16:59:22.640Z",
     "strategy": ".content-card__main"
   }
 ];
