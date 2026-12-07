@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T01:21:57.536Z
+// Last updated: 2026-12-07T01:48:38.565Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "狂搖猛扯兼尿片塞嘴阻喊　深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206354039541862400865034.jpeg/-YKDUF0ymAKdKkghxICX_lxqqSWnev1y2riO-dq4jvk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418813/%E7%8B%82%E6%90%96%E7%8C%9B%E6%89%AF%E5%85%BC%E5%B0%BF%E7%89%87%E5%A1%9E%E5%98%B4%E9%98%BB%E5%96%8A-%E6%B7%B1%E5%9C%B3%E9%AB%98%E8%96%AA%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E6%97%A5%E6%97%A5%E6%96%BD%E6%9A%B4%E8%87%B4%E5%AC%B0%E5%85%92%E8%85%A6%E5%87%BA%E8%A1%80",
+    "timestamp": "2026-12-07T01:48:38.565Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西環國光書局營業至12.11　屹立逾半世紀　店方：一切將成為歷史",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206431972579086336864130.jpeg/6kEp4DWBKW1LsYI-vY_RXxZOrMdu5RZj94DL5PeAy-Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418841/%E8%8B%B1%E8%B6%85-%E5%8C%97%E5%80%AB%E6%95%A6%E6%89%93%E5%90%A1-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A21-1%E9%80%BC%E5%92%8C%E7%86%B1%E5%88%BA",
     "timestamp": "2026-12-06T18:59:02.976Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美參議院民主黨領袖舒默：不於2028年尋求連任　是交棒適當時機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260104/1084461309090598912076518.jpeg/vcf05kj4CsYxmeM3cKZhnRKP32zKb2wUz108o89dPKM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418840/%E7%BE%8E%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98-%E4%B8%8D%E6%96%BC2028%E5%B9%B4%E5%B0%8B%E6%B1%82%E9%80%A3%E4%BB%BB-%E6%98%AF%E4%BA%A4%E6%A3%92%E9%81%A9%E7%95%B6%E6%99%82%E6%A9%9F",
-    "timestamp": "2026-12-06T18:45:02.783Z",
     "strategy": ".content-card__main"
   }
 ];
