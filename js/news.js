@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T16:32:29.415Z
+// Last updated: 2026-12-07T16:45:41.861Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
+    "timestamp": "2026-12-07T16:45:41.861Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260821/1167319297949700096715439.jpeg/OmyxoSdISYd8Db92s4jsavwzgHMYbfmYCTLrsTMy67E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418992/%E6%97%BA%E8%A7%92%E6%A8%93%E4%B8%8A%E8%B2%A1%E5%8B%99%E5%85%AC%E5%8F%B8%E7%94%B7%E5%AD%90%E4%BA%AE%E5%88%80%E7%A8%B1%E6%89%93%E5%8A%AB-%E7%B5%82%E7%A9%BA%E6%89%8B%E9%80%83%E9%80%B8-%E8%81%B7%E5%93%A1%E8%BF%BD%E6%88%AA%E7%84%A1%E6%9E%9C%E5%A0%B1%E8%AD%A6",
     "timestamp": "2026-12-07T10:59:08.312Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "HOKA聯乘冰島66°North推漸變鞋面Tor Ultra Lo！附香港發售情報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206679745878560768360981.jpeg/r9vNo2UDHyjQ84TprY_om6yN6aWPI5e7eZQPWXmUD1k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60419117/hoka%E8%81%AF%E4%B9%98%E5%86%B0%E5%B3%B666-north%E6%8E%A8%E6%BC%B8%E8%AE%8A%E9%9E%8B%E9%9D%A2tor-ultra-lo-%E9%99%84%E9%A6%99%E6%B8%AF%E7%99%BC%E5%94%AE%E6%83%85%E5%A0%B1",
-    "timestamp": "2026-12-07T10:45:21.929Z",
     "strategy": ".content-card__main"
   }
 ];
