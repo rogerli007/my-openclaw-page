@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T04:23:37.432Z
+// Last updated: 2026-12-07T04:35:14.973Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜新特蘭一球險勝紐卡素　曼聯今月鬥三護級隊成搶分關鍵",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206585460676104192127865.jpeg/sTOPL2bLmfLKe0Yc2Y2GVhLNsVJUmWMGwVhpyMFYacg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418868/%E8%8B%B1%E8%B6%85-%E6%96%B0%E7%89%B9%E8%98%AD%E4%B8%80%E7%90%83%E9%9A%AA%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0-%E6%9B%BC%E8%81%AF%E4%BB%8A%E6%9C%88%E9%AC%A5%E4%B8%89%E8%AD%B7%E7%B4%9A%E9%9A%8A%E6%88%90%E6%90%B6%E5%88%86%E9%97%9C%E9%8D%B5",
+    "timestamp": "2026-12-07T04:35:14.973Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "超市驚見$108金雞蛋｜真的能吃？網民：金色記憶球　日原廠揭真身",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205953919503568896854026.jpeg/dGBqUyHeAgLEUiLB9apeJ426STzlPsiHHEzQURxM0FE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418846/%E7%BE%8E%E8%BB%8D-%E5%A2%9C%E6%AF%80f-16%E6%88%B0%E6%A9%9F%E9%81%AD%E5%90%8C%E8%A2%8D%E9%8C%AF%E8%AA%A4%E9%8E%96%E5%AE%9A%E7%9B%AE%E6%A8%99-%E6%A9%9F%E5%B8%AB%E7%B7%8A%E6%80%A5%E5%BD%88%E5%B0%84",
     "timestamp": "2026-12-06T21:29:38.272Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
-    "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
-    "timestamp": "2026-12-06T20:59:09.037Z",
     "strategy": ".content-card__main"
   }
 ];
