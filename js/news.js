@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T15:45:54.128Z
+// Last updated: 2026-12-07T15:58:55.072Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "楊千嬅談陳慧琳「頒獎禮論」翻Hit　以《GTA》為喻：都係一場遊戲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206743954549116928450987.jpeg/g-GIV1g-WbuMjjacx_WloO1HRhnKbsHq1Z3NydWdzck?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419214/%E6%A5%8A%E5%8D%83%E5%AC%85%E8%AB%87%E9%99%B3%E6%85%A7%E7%90%B3-%E9%A0%92%E7%8D%8E%E7%A6%AE%E8%AB%96-%E7%BF%BBhit-%E4%BB%A5-gta-%E7%82%BA%E5%96%BB-%E9%83%BD%E4%BF%82%E4%B8%80%E5%A0%B4%E9%81%8A%E6%88%B2",
+    "timestamp": "2026-12-07T15:58:55.072Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "楊千嬅談陳慧琳「頒獎禮論」翻Hit　以《GTA》為喻：都係一場遊戲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206647958716551168021763.jpeg/RpmhWvF9O-jlT8yKTW_UzMP5qn2tSI-RSIR3q22Ed6s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419061/%E5%9C%98%E7%B5%90%E9%A6%99%E6%B8%AF%E5%9F%BA%E9%87%91%E5%80%A1%E7%99%BC%E5%B1%95%E4%B8%89%E9%A1%9E%E5%8F%AF%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90-%E5%96%84%E7%94%A8%E5%8C%97%E9%83%BD%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E5%BB%BA%E5%A4%AA%E9%99%BD%E8%83%BD%E5%A0%B4",
     "timestamp": "2026-12-07T09:58:53.886Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "垃圾桶執到寶！美31歲男欠下巨債靠拾荒「年賺14萬美元」逆轉人生",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206640416292605952740912.jpeg/pDVnAEawldusvkl-LjibtHERLnSsnF6imflHPZn5Rz0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60419046/%E5%9E%83%E5%9C%BE%E6%A1%B6%E5%9F%B7%E5%88%B0%E5%AF%B6-%E7%BE%8E31%E6%AD%B2%E7%94%B7%E6%AC%A0%E4%B8%8B%E5%B7%A8%E5%82%B5%E9%9D%A0%E6%8B%BE%E8%8D%92-%E5%B9%B4%E8%B3%BA14%E8%90%AC%E7%BE%8E%E5%85%83-%E9%80%86%E8%BD%89%E4%BA%BA%E7%94%9F",
-    "timestamp": "2026-12-07T09:38:41.940Z",
     "strategy": ".content-card__main"
   }
 ];
