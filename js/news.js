@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T20:19:43.049Z
+// Last updated: 2026-12-07T20:45:39.767Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申首次擔正男主角：兩部電影同日上映的奇妙經歷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581301134921728961530.jpeg/ccbQrDsuSeYEbfyklduDJr1rzywHoR8Uc01k1nNNZNY",
+    "url": "https://www.hk01.com/01TV/60418341/%E6%96%B9%E5%8A%9B%E7%94%B3%E9%A6%96%E6%AC%A1%E6%93%94%E6%AD%A3%E7%94%B7%E4%B8%BB%E8%A7%92-%E5%85%A9%E9%83%A8%E9%9B%BB%E5%BD%B1%E5%90%8C%E6%97%A5%E4%B8%8A%E6%98%A0%E7%9A%84%E5%A5%87%E5%A6%99%E7%B6%93%E6%AD%B7",
+    "timestamp": "2026-12-07T20:45:39.767Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申首次擔正男主角：兩部電影同日上映的奇妙經歷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206738406114070528892015.png/57SlCNs0lA2wqX40HYVzYUE0OCUNMvNZKd3D0indw9I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419216/%E5%85%8B%E7%BE%85%E5%9C%B0%E4%BA%9E%E9%A6%96%E9%83%BD%E6%A9%9F%E5%A0%B4%E9%81%87%E7%82%B8%E5%BD%88%E5%A8%81%E8%84%85-%E4%B8%80%E5%BA%A6%E6%9A%AB%E5%81%9C%E9%81%8B%E4%BD%9C%E6%95%B8%E5%B0%8F%E6%99%82",
     "timestamp": "2026-12-07T14:45:36.716Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "河套創科園區12億批出五組創科用地　招商局、華潤及富途等中標",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733673706033152245031.png/u3t8fna3MNAqTZ-2ibJbRLk0FVSSerB2u5mkn7uZpJ8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419213/%E6%B2%B3%E5%A5%97%E5%89%B5%E7%A7%91%E5%9C%92%E5%8D%8012%E5%84%84%E6%89%B9%E5%87%BA%E4%BA%94%E7%B5%84%E5%89%B5%E7%A7%91%E7%94%A8%E5%9C%B0-%E6%8B%9B%E5%95%86%E5%B1%80-%E8%8F%AF%E6%BD%A4%E5%8F%8A%E5%AF%8C%E9%80%94%E7%AD%89%E4%B8%AD%E6%A8%99",
-    "timestamp": "2026-12-07T14:33:07.223Z",
     "strategy": ".content-card__main"
   }
 ];
