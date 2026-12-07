@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T16:59:22.640Z
+// Last updated: 2026-12-07T17:19:34.047Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油尖警區首11個月抄牌近15萬張　昨再打擊違泊發823告票拖6車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206775753396457472612730.jpeg/M3lKOjj9V84MJLr9yYqLuPPtAlRq4rqsiO3XzYjt180?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419231/%E6%B2%B9%E5%B0%96%E8%AD%A6%E5%8D%80%E9%A6%9611%E5%80%8B%E6%9C%88%E6%8A%84%E7%89%8C%E8%BF%9115%E8%90%AC%E5%BC%B5-%E6%98%A8%E5%86%8D%E6%89%93%E6%93%8A%E9%81%95%E6%B3%8A%E7%99%BC823%E5%91%8A%E7%A5%A8%E6%8B%966%E8%BB%8A",
+    "timestamp": "2026-12-07T17:19:34.047Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206170350077874176483179.jpeg/9MM_Vhw7GymGAqpPnK0jXpH4ron9ClKw_gxIav4MSGo",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419179/%E8%A5%BF%E8%B2%A2%E5%85%AC%E8%B7%AF%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%B6%8A%E9%9B%99%E7%99%BD%E7%B7%9A-%E9%80%86%E7%B7%9A%E9%9A%AA%E6%92%9E%E4%BF%9D%E6%AF%8D%E8%BB%8A-58%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E5%B8%B6%E7%BD%B2",
     "timestamp": "2026-12-07T11:45:27.463Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜舟山馬拉松奇葩跑手「嘴當水槍」狂噴義工　遭組委禁賽兩年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206642516724551680052764.png/2bBz0dSoarQEcsQUb-QpiKqTO0LYlp17UP8UW1D_FFs",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419070/%E6%9C%89%E7%89%87-%E8%88%9F%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE%E5%A5%87%E8%91%A9%E8%B7%91%E6%89%8B-%E5%98%B4%E7%95%B6%E6%B0%B4%E6%A7%8D-%E7%8B%82%E5%99%B4%E7%BE%A9%E5%B7%A5-%E9%81%AD%E7%B5%84%E5%A7%94%E7%A6%81%E8%B3%BD%E5%85%A9%E5%B9%B4",
-    "timestamp": "2026-12-07T11:30:14.479Z",
     "strategy": ".content-card__main"
   }
 ];
