@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T15:58:55.072Z
+// Last updated: 2026-12-07T16:21:25.473Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "IB 2030課程改革　學生從解決社區問題學習　靠背誦難面對AI挑戰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206152801508397056813245.jpeg/o7aitevuNxnixEJ8eq4ZJOuvUrNhnLd1Nr5IoTa-SKE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60418646/ib-2030%E8%AA%B2%E7%A8%8B%E6%94%B9%E9%9D%A9-%E5%AD%B8%E7%94%9F%E5%BE%9E%E8%A7%A3%E6%B1%BA%E7%A4%BE%E5%8D%80%E5%95%8F%E9%A1%8C%E5%AD%B8%E7%BF%92-%E9%9D%A0%E8%83%8C%E8%AA%A6%E9%9B%A3%E9%9D%A2%E5%B0%8Dai%E6%8C%91%E6%88%B0",
+    "timestamp": "2026-12-07T16:21:25.473Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "楊千嬅談陳慧琳「頒獎禮論」翻Hit　以《GTA》為喻：都係一場遊戲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206672729323868160106274.jpeg/skpovSNy6r567_ZLg4h4IbfNnPhGe_w8VsIINFbCCDQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419157/%E5%89%AF%E7%B8%BD%E7%90%86%E5%BC%B5%E5%9C%8B%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E6%9B%B8%E8%A8%98-%E6%8E%A5%E6%9B%BF%E8%90%BD%E9%A6%AC%E9%99%B3%E5%90%89%E5%AF%A7",
     "timestamp": "2026-12-07T10:20:54.692Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "團結香港基金倡發展三類可再生能源　善用北都閒置土地建太陽能場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206647958716551168021763.jpeg/RpmhWvF9O-jlT8yKTW_UzMP5qn2tSI-RSIR3q22Ed6s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419061/%E5%9C%98%E7%B5%90%E9%A6%99%E6%B8%AF%E5%9F%BA%E9%87%91%E5%80%A1%E7%99%BC%E5%B1%95%E4%B8%89%E9%A1%9E%E5%8F%AF%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90-%E5%96%84%E7%94%A8%E5%8C%97%E9%83%BD%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E5%BB%BA%E5%A4%AA%E9%99%BD%E8%83%BD%E5%A0%B4",
-    "timestamp": "2026-12-07T09:58:53.886Z",
     "strategy": ".content-card__main"
   }
 ];
