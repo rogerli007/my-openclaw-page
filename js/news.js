@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T11:59:18.165Z
+// Last updated: 2026-12-07T12:25:09.168Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "莊思敏自爆遭前夫借題發揮逼離婚　打多幾通老公電話竟成導火線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206604320900911104580637.jpeg/ivN3c-kXC5cOEFmj1-x1dLY27AvMFuJHgdbtJYHW7SU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418933/%E8%8E%8A%E6%80%9D%E6%95%8F%E8%87%AA%E7%88%86%E9%81%AD%E5%89%8D%E5%A4%AB%E5%80%9F%E9%A1%8C%E7%99%BC%E6%8F%AE%E9%80%BC%E9%9B%A2%E5%A9%9A-%E6%89%93%E5%A4%9A%E5%B9%BE%E9%80%9A%E8%80%81%E5%85%AC%E9%9B%BB%E8%A9%B1%E7%AB%9F%E6%88%90%E5%B0%8E%E7%81%AB%E7%B7%9A",
+    "timestamp": "2026-12-07T12:25:09.168Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Tesla美股盤前急瀉逾9%　宣布終止收購SpaceX談判",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206588524334157824162354.jpeg/U4DzsK6Nfngts1nD4-_24CobRj9SOcF8xFye-sRcnvo",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418957/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E6%9C%89%E7%89%87-%E7%AC%AC%E4%BA%94%E4%BB%A3%E9%9A%B1%E5%BD%A2%E6%88%B0%E6%A9%9F%E6%AE%B2-35a%E9%A3%9B%E8%A1%8C%E8%A1%A8%E6%BC%94-%E4%BD%8E%E7%A9%BA%E9%80%9A%E5%A0%B4-%E6%A5%B5%E5%90%B8%E7%9D%9B",
     "timestamp": "2026-12-07T05:22:54.399Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "央視指平價網購衫暗藏一級致癌物並超標27倍 聞化學刺鼻氣味即丟",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206577276460732416130769.jpeg/1psaUWNEIzXOqJgMheD_tBs18WZ8iRaSEWlQaBFpUGg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417776/%E5%A4%AE%E8%A6%96%E6%8C%87%E5%B9%B3%E5%83%B9%E7%B6%B2%E8%B3%BC%E8%A1%AB%E6%9A%97%E8%97%8F%E4%B8%80%E7%B4%9A%E8%87%B4%E7%99%8C%E7%89%A9%E4%B8%A6%E8%B6%85%E6%A8%9927%E5%80%8D-%E8%81%9E%E5%8C%96%E5%AD%B8%E5%88%BA%E9%BC%BB%E6%B0%A3%E5%91%B3%E5%8D%B3%E4%B8%9F",
-    "timestamp": "2026-12-07T04:49:40.543Z",
     "strategy": ".content-card__main"
   }
 ];
