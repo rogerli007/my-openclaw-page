@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T08:48:06.097Z
+// Last updated: 2026-12-07T08:58:59.738Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新蒲崗巴士相撞30傷｜九巴：暫停兩車長駕駛職務　配合警方調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206599064011935744678150.jpeg/7N9wvgMCK0vsuz9xIkUytTZzrodQ8ivJHnEb0idxG9I?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419110/%E6%96%B0%E8%92%B2%E5%B4%97%E5%B7%B4%E5%A3%AB%E7%9B%B8%E6%92%9E30%E5%82%B7-%E4%B9%9D%E5%B7%B4-%E6%9A%AB%E5%81%9C%E5%85%A9%E8%BB%8A%E9%95%B7%E9%A7%95%E9%A7%9B%E8%81%B7%E5%8B%99-%E9%85%8D%E5%90%88%E8%AD%A6%E6%96%B9%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-07T08:58:59.738Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新科議員｢王妃｣自爆小學遭一群人誘拍裸照教師也有份　被威脅外流",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206354039541862400865034.jpeg/-YKDUF0ymAKdKkghxICX_lxqqSWnev1y2riO-dq4jvk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418813/%E7%8B%82%E6%90%96%E7%8C%9B%E6%89%AF%E5%85%BC%E5%B0%BF%E7%89%87%E5%A1%9E%E5%98%B4%E9%98%BB%E5%96%8A-%E6%B7%B1%E5%9C%B3%E9%AB%98%E8%96%AA%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E6%97%A5%E6%97%A5%E6%96%BD%E6%9A%B4%E8%87%B4%E5%AC%B0%E5%85%92%E8%85%A6%E5%87%BA%E8%A1%80",
     "timestamp": "2026-12-07T01:48:38.565Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西環國光書局營業至12.11　屹立逾半世紀　店方：一切將成為歷史",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206529609579892736186074.jpeg/_eBbQZ8bPYX3XPH2sI6F-qkM-TJ4j6vgZ7Qyeme0Mno?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418856/%E8%A5%BF%E7%92%B0%E5%9C%8B%E5%85%89%E6%9B%B8%E5%B1%80%E7%87%9F%E6%A5%AD%E8%87%B312-11-%E5%B1%B9%E7%AB%8B%E9%80%BE%E5%8D%8A%E4%B8%96%E7%B4%80-%E5%BA%97%E6%96%B9-%E4%B8%80%E5%88%87%E5%B0%87%E6%88%90%E7%82%BA%E6%AD%B7%E5%8F%B2",
-    "timestamp": "2026-12-07T01:21:57.536Z",
     "strategy": ".content-card__main"
   }
 ];
