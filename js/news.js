@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T21:45:24.672Z
+// Last updated: 2026-12-07T21:59:05.533Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今有幾陣驟雨沿岸有霧　最高27度　明日冷鋒橫過",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206846439062376448651973.jpeg/v-AgfmX5D7ObnhAvJDZ5igndYFqWRO9rDrOzmg6zs5o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419237/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%9C%89%E5%B9%BE%E9%99%A3%E9%A9%9F%E9%9B%A8%E6%B2%BF%E5%B2%B8%E6%9C%89%E9%9C%A7-%E6%9C%80%E9%AB%9827%E5%BA%A6-%E6%98%8E%E6%97%A5%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E",
+    "timestamp": "2026-12-07T21:59:05.533Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206743954549116928450987.jpeg/g-GIV1g-WbuMjjacx_WloO1HRhnKbsHq1Z3NydWdzck?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419214/%E6%A5%8A%E5%8D%83%E5%AC%85%E8%AB%87%E9%99%B3%E6%85%A7%E7%90%B3-%E9%A0%92%E7%8D%8E%E7%A6%AE%E8%AB%96-%E7%BF%BBhit-%E4%BB%A5-gta-%E7%82%BA%E5%96%BB-%E9%83%BD%E4%BF%82%E4%B8%80%E5%A0%B4%E9%81%8A%E6%88%B2",
     "timestamp": "2026-12-07T15:58:55.072Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "楊千嬅談陳慧琳「頒獎禮論」翻Hit　以《GTA》為喻：都係一場遊戲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206743954549116928450987.jpeg/g-GIV1g-WbuMjjacx_WloO1HRhnKbsHq1Z3NydWdzck?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419214/%E6%A5%8A%E5%8D%83%E5%AC%85%E8%AB%87%E9%99%B3%E6%85%A7%E7%90%B3-%E9%A0%92%E7%8D%8E%E7%A6%AE%E8%AB%96-%E7%BF%BBhit-%E4%BB%A5-gta-%E7%82%BA%E5%96%BB-%E9%83%BD%E4%BF%82%E4%B8%80%E5%A0%B4%E9%81%8A%E6%88%B2",
-    "timestamp": "2026-12-07T15:45:54.128Z",
     "strategy": ".content-card__main"
   }
 ];
