@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T04:49:40.543Z
+// Last updated: 2026-12-07T05:22:54.399Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珠海航展‧有片│第五代隱形戰機殲-35A飛行表演　｢低空通場｣極吸睛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206588524334157824162354.jpeg/U4DzsK6Nfngts1nD4-_24CobRj9SOcF8xFye-sRcnvo",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418957/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E6%9C%89%E7%89%87-%E7%AC%AC%E4%BA%94%E4%BB%A3%E9%9A%B1%E5%BD%A2%E6%88%B0%E6%A9%9F%E6%AE%B2-35a%E9%A3%9B%E8%A1%8C%E8%A1%A8%E6%BC%94-%E4%BD%8E%E7%A9%BA%E9%80%9A%E5%A0%B4-%E6%A5%B5%E5%90%B8%E7%9D%9B",
+    "timestamp": "2026-12-07T05:22:54.399Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "央視指平價網購衫暗藏一級致癌物並超標27倍 聞化學刺鼻氣味即丟",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205850644921978880239067.jpeg/9sVp44N_oHz7unhh8TNd2H6oLFs3boWClag4wJWoOMA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418836/%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7-%E7%84%A1%E8%AD%89%E6%93%9A%E9%A1%AF%E7%A4%BA%E8%8B%B1%E5%81%89%E9%81%94%E6%88%96%E9%BB%83%E4%BB%81%E5%8B%B3%E6%B6%89%E5%8F%8A%E7%8A%AF%E7%BD%AA",
     "timestamp": "2026-12-06T21:58:55.881Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍：墜毀F-16戰機遭同袍錯誤鎖定目標　機師緊急彈射",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205953919503568896854026.jpeg/dGBqUyHeAgLEUiLB9apeJ426STzlPsiHHEzQURxM0FE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418846/%E7%BE%8E%E8%BB%8D-%E5%A2%9C%E6%AF%80f-16%E6%88%B0%E6%A9%9F%E9%81%AD%E5%90%8C%E8%A2%8D%E9%8C%AF%E8%AA%A4%E9%8E%96%E5%AE%9A%E7%9B%AE%E6%A8%99-%E6%A9%9F%E5%B8%AB%E7%B7%8A%E6%80%A5%E5%BD%88%E5%B0%84",
-    "timestamp": "2026-12-06T21:45:07.583Z",
     "strategy": ".content-card__main"
   }
 ];
