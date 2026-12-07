@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T07:38:43.291Z
+// Last updated: 2026-12-07T07:59:05.040Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜案情曲折如電影　法官「減飯時」令案件如期審結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261111/1197206170968788992213596.jpeg/R3CRtc4VrHB8Hyntnh4WtqXVX5ur5ZU8yifFOsonxTo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415644/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E6%A1%88%E6%83%85%E6%9B%B2%E6%8A%98%E5%A6%82%E9%9B%BB%E5%BD%B1-%E6%B3%95%E5%AE%98-%E6%B8%9B%E9%A3%AF%E6%99%82-%E4%BB%A4%E6%A1%88%E4%BB%B6%E5%A6%82%E6%9C%9F%E5%AF%A9%E7%B5%90",
+    "timestamp": "2026-12-07T07:59:05.040Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "乒乓混合團體世界盃｜國乒大勝日本實現四連霸　王楚欽重拾信心",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230807/765229902424182784627019.jpeg/TQ_LKf0pEu6qBOFO-2iq9h13WRMRriG688Z82PPGfNg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60417919/%E6%B0%B4%E7%93%B6%E5%BA%A7%E7%94%B7%E6%80%A7%E6%A0%BC13%E5%A4%A7%E7%89%B9%E8%B3%AA-%E5%96%9C%E6%AD%A1%E4%B8%80%E5%80%8B%E4%BA%BA%E7%9A%84%E8%88%89%E5%8B%95-%E5%A5%BD%E6%84%9F%E6%9A%97%E7%A4%BA%E6%9C%89%E9%80%99%E4%BA%9B",
     "timestamp": "2026-12-07T00:38:34.317Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港股2027上半年目標26000點｜伍禮賢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205572744863813632803527.jpeg/Sutv5qLLMsKb43qrqgNv2YJeyscV7Ur-uFoCybhaAsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60418295/%E6%B8%AF%E8%82%A12027%E4%B8%8A%E5%8D%8A%E5%B9%B4%E7%9B%AE%E6%A8%9926000%E9%BB%9E-%E4%BC%8D%E7%A6%AE%E8%B3%A2",
-    "timestamp": "2026-12-06T23:59:01.921Z",
     "strategy": ".content-card__main"
   }
 ];
