@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T01:01:28.347Z
+// Last updated: 2026-12-07T01:21:57.536Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西環國光書局營業至12.11　屹立逾半世紀　店方：一切將成為歷史",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206529609579892736186074.jpeg/_eBbQZ8bPYX3XPH2sI6F-qkM-TJ4j6vgZ7Qyeme0Mno?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418856/%E8%A5%BF%E7%92%B0%E5%9C%8B%E5%85%89%E6%9B%B8%E5%B1%80%E7%87%9F%E6%A5%AD%E8%87%B312-11-%E5%B1%B9%E7%AB%8B%E9%80%BE%E5%8D%8A%E4%B8%96%E7%B4%80-%E5%BA%97%E6%96%B9-%E4%B8%80%E5%88%87%E5%B0%87%E6%88%90%E7%82%BA%E6%AD%B7%E5%8F%B2",
+    "timestamp": "2026-12-07T01:21:57.536Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "太子非華裔男街頭遭3男襲擊　歹徒乘私家車逃　警列傷人調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260104/1084461309090598912076518.jpeg/vcf05kj4CsYxmeM3cKZhnRKP32zKb2wUz108o89dPKM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418840/%E7%BE%8E%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98-%E4%B8%8D%E6%96%BC2028%E5%B9%B4%E5%B0%8B%E6%B1%82%E9%80%A3%E4%BB%BB-%E6%98%AF%E4%BA%A4%E6%A3%92%E9%81%A9%E7%95%B6%E6%99%82%E6%A9%9F",
     "timestamp": "2026-12-06T18:45:02.783Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美參議院民主黨領袖舒默：不於2028年尋求連任　是交棒適當時機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260104/1084461309090598912076518.jpeg/vcf05kj4CsYxmeM3cKZhnRKP32zKb2wUz108o89dPKM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418840/%E7%BE%8E%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98-%E4%B8%8D%E6%96%BC2028%E5%B9%B4%E5%B0%8B%E6%B1%82%E9%80%A3%E4%BB%BB-%E6%98%AF%E4%BA%A4%E6%A3%92%E9%81%A9%E7%95%B6%E6%99%82%E6%A9%9F",
-    "timestamp": "2026-12-06T18:31:51.526Z",
     "strategy": ".content-card__main"
   }
 ];
