@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T20:45:39.767Z
+// Last updated: 2026-12-07T20:59:01.879Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
+    "timestamp": "2026-12-07T20:59:01.879Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申首次擔正男主角：兩部電影同日上映的奇妙經歷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206738406114070528892015.png/57SlCNs0lA2wqX40HYVzYUE0OCUNMvNZKd3D0indw9I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419216/%E5%85%8B%E7%BE%85%E5%9C%B0%E4%BA%9E%E9%A6%96%E9%83%BD%E6%A9%9F%E5%A0%B4%E9%81%87%E7%82%B8%E5%BD%88%E5%A8%81%E8%84%85-%E4%B8%80%E5%BA%A6%E6%9A%AB%E5%81%9C%E9%81%8B%E4%BD%9C%E6%95%B8%E5%B0%8F%E6%99%82",
     "timestamp": "2026-12-07T14:59:19.034Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "克羅地亞首都機場遇炸彈威脅　一度暫停運作數小時",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206738406114070528892015.png/57SlCNs0lA2wqX40HYVzYUE0OCUNMvNZKd3D0indw9I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419216/%E5%85%8B%E7%BE%85%E5%9C%B0%E4%BA%9E%E9%A6%96%E9%83%BD%E6%A9%9F%E5%A0%B4%E9%81%87%E7%82%B8%E5%BD%88%E5%A8%81%E8%84%85-%E4%B8%80%E5%BA%A6%E6%9A%AB%E5%81%9C%E9%81%8B%E4%BD%9C%E6%95%B8%E5%B0%8F%E6%99%82",
-    "timestamp": "2026-12-07T14:45:36.716Z",
     "strategy": ".content-card__main"
   }
 ];
