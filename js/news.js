@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T22:19:35.798Z
+// Last updated: 2026-12-07T22:45:33.852Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王喜揭《烈火雄心II》黑幕　轟一細節全錯害慘張可頤：場戲X散晒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733270272708608751432.jpeg/SjavR6EClaIxHxZNicMc7WNad94BZ4qJcc9_TnHPf04?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419120/%E7%8E%8B%E5%96%9C%E6%8F%AD-%E7%83%88%E7%81%AB%E9%9B%84%E5%BF%83ii-%E9%BB%91%E5%B9%95-%E8%BD%9F%E4%B8%80%E7%B4%B0%E7%AF%80%E5%85%A8%E9%8C%AF%E5%AE%B3%E6%85%98%E5%BC%B5%E5%8F%AF%E9%A0%A4-%E5%A0%B4%E6%88%B2x%E6%95%A3%E6%99%92",
+    "timestamp": "2026-12-07T22:45:33.852Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "常盤貴子訪港悼張國榮　憶哥哥教應付狗仔隊　最愛食小籠包｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
     "timestamp": "2026-12-07T16:32:29.415Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "IB 2030課程改革　學生從解決社區問題學習　靠背誦難面對AI挑戰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206152801508397056813245.jpeg/o7aitevuNxnixEJ8eq4ZJOuvUrNhnLd1Nr5IoTa-SKE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60418646/ib-2030%E8%AA%B2%E7%A8%8B%E6%94%B9%E9%9D%A9-%E5%AD%B8%E7%94%9F%E5%BE%9E%E8%A7%A3%E6%B1%BA%E7%A4%BE%E5%8D%80%E5%95%8F%E9%A1%8C%E5%AD%B8%E7%BF%92-%E9%9D%A0%E8%83%8C%E8%AA%A6%E9%9B%A3%E9%9D%A2%E5%B0%8Dai%E6%8C%91%E6%88%B0",
-    "timestamp": "2026-12-07T16:21:25.473Z",
     "strategy": ".content-card__main"
   }
 ];
