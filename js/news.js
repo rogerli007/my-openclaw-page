@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T12:40:49.429Z
+// Last updated: 2026-12-07T12:59:05.286Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "火場追兇｜許凱新造型演火調員！獵罪圖鑑導演操刀　破湖中自燃案",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206671342338838528297483.png/GmvHXM1QrQHRBVhRWuQDJf-9A1mw8Lm3ZlMHkWZTB5E",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419129/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87-%E8%A8%B1%E5%87%B1%E6%96%B0%E9%80%A0%E5%9E%8B%E6%BC%94%E7%81%AB%E8%AA%BF%E5%93%A1-%E7%8D%B5%E7%BD%AA%E5%9C%96%E9%91%91%E5%B0%8E%E6%BC%94%E6%93%8D%E5%88%80-%E7%A0%B4%E6%B9%96%E4%B8%AD%E8%87%AA%E7%87%83%E6%A1%88",
+    "timestamp": "2026-12-07T12:59:05.286Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳浙江一女子懸掛小米SU7車外遭拖行　一路淒厲尖叫褲都甩｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206601020369539072410635.jpeg/pCsDNtwTquMl06W4CKbdxIIwbwRGgMLYHGIyaBxiMmg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418810/%E6%B3%B0%E5%9C%8B%E5%A3%BD%E5%8F%B8%E9%83%8E%E5%90%9E%E6%8B%BF%E9%AD%9A%E5%A3%BD%E5%8F%B8%E7%96%91%E7%8F%BE%E6%B4%BB%E8%9F%B2-%E5%9A%B4%E9%87%8D%E6%81%90%E5%BC%95%E7%99%BC%E8%83%83%E7%A9%BF%E5%AD%94%E6%95%97%E8%A1%80%E7%97%87",
     "timestamp": "2026-12-07T05:47:44.591Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "財政預算案2027｜陳茂波：已展開籌備　料本年度綜合帳目錄盈餘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260429/1126170526038364160716950.jpeg/iuZSZZhSTdBdIlx-CT3HeKncmGeqvf0dkwdBoJMHQaA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418977/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E9%99%B3%E8%8C%82%E6%B3%A2-%E5%B7%B2%E5%B1%95%E9%96%8B%E7%B1%8C%E5%82%99-%E6%96%99%E6%9C%AC%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E5%B8%B3%E7%9B%AE%E9%8C%84%E7%9B%88%E9%A4%98",
-    "timestamp": "2026-12-07T05:36:09.953Z",
     "strategy": ".content-card__main"
   }
 ];
