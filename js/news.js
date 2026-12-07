@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T13:45:11.402Z
+// Last updated: 2026-12-07T13:58:58.532Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港大校委會本科生代表懸空一年　11校董發公開信要求校方交代進展",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260910/1174724115324473344397810.jpeg/GOqLqrhacc_Y9ZZHA7l4Q2xiVgJ3n_Inwn_92-d__ds?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419199/%E6%B8%AF%E5%A4%A7%E6%A0%A1%E5%A7%94%E6%9C%83%E6%9C%AC%E7%A7%91%E7%94%9F%E4%BB%A3%E8%A1%A8%E6%87%B8%E7%A9%BA%E4%B8%80%E5%B9%B4-11%E6%A0%A1%E8%91%A3%E7%99%BC%E5%85%AC%E9%96%8B%E4%BF%A1%E8%A6%81%E6%B1%82%E6%A0%A1%E6%96%B9%E4%BA%A4%E4%BB%A3%E9%80%B2%E5%B1%95",
+    "timestamp": "2026-12-07T13:58:58.532Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳馬拉松遇極端高溫高濕天氣　51人送醫　有跑手患熱射病入ICU",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206614192778383360923605.jpeg/aKgEzxaVwAyQsND8uJ8WSYvcsIbwYf94CHhGKAh4Rig?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418929/%E4%B9%92%E4%B9%93%E6%B7%B7%E5%90%88%E5%9C%98%E9%AB%94%E4%B8%96%E7%95%8C%E7%9B%83-%E5%9C%8B%E4%B9%92%E5%A4%A7%E5%8B%9D%E6%97%A5%E6%9C%AC%E5%AF%A6%E7%8F%BE%E5%9B%9B%E9%80%A3%E9%9C%B8-%E7%8E%8B%E6%A5%9A%E6%AC%BD%E9%87%8D%E6%8B%BE%E4%BF%A1%E5%BF%83",
     "timestamp": "2026-12-07T07:38:43.291Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西灣河休班警疑醉酒搶的士撞油站　涉危駕及普通襲擊5罪被捕停職",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203716268402675712790416.jpeg/tQqnS-gKtShYQuNNSN9EYCtTvl-Bi_nmI310miN9dJo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416146/%E8%A5%BF%E7%81%A3%E6%B2%B3%E4%BC%91%E7%8F%AD%E8%AD%A6%E7%96%91%E9%86%89%E9%85%92%E6%90%B6%E7%9A%84%E5%A3%AB%E6%92%9E%E6%B2%B9%E7%AB%99-%E6%B6%89%E5%8D%B1%E9%A7%95%E5%8F%8A%E6%99%AE%E9%80%9A%E8%A5%B2%E6%93%8A5%E7%BD%AA%E8%A2%AB%E6%8D%95%E5%81%9C%E8%81%B7",
-    "timestamp": "2026-12-07T07:02:45.314Z",
     "strategy": ".content-card__main"
   }
 ];
