@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T08:58:59.738Z
+// Last updated: 2026-12-07T09:38:41.940Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "垃圾桶執到寶！美31歲男欠下巨債靠拾荒「年賺14萬美元」逆轉人生",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206640416292605952740912.jpeg/pDVnAEawldusvkl-LjibtHERLnSsnF6imflHPZn5Rz0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60419046/%E5%9E%83%E5%9C%BE%E6%A1%B6%E5%9F%B7%E5%88%B0%E5%AF%B6-%E7%BE%8E31%E6%AD%B2%E7%94%B7%E6%AC%A0%E4%B8%8B%E5%B7%A8%E5%82%B5%E9%9D%A0%E6%8B%BE%E8%8D%92-%E5%B9%B4%E8%B3%BA14%E8%90%AC%E7%BE%8E%E5%85%83-%E9%80%86%E8%BD%89%E4%BA%BA%E7%94%9F",
+    "timestamp": "2026-12-07T09:38:41.940Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新蒲崗巴士相撞30傷｜九巴：暫停兩車長駕駛職務　配合警方調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206354039541862400865034.jpeg/-YKDUF0ymAKdKkghxICX_lxqqSWnev1y2riO-dq4jvk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418813/%E7%8B%82%E6%90%96%E7%8C%9B%E6%89%AF%E5%85%BC%E5%B0%BF%E7%89%87%E5%A1%9E%E5%98%B4%E9%98%BB%E5%96%8A-%E6%B7%B1%E5%9C%B3%E9%AB%98%E8%96%AA%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E6%97%A5%E6%97%A5%E6%96%BD%E6%9A%B4%E8%87%B4%E5%AC%B0%E5%85%92%E8%85%A6%E5%87%BA%E8%A1%80",
     "timestamp": "2026-12-07T01:59:25.749Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "狂搖猛扯兼尿片塞嘴阻喊　深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206354039541862400865034.jpeg/-YKDUF0ymAKdKkghxICX_lxqqSWnev1y2riO-dq4jvk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418813/%E7%8B%82%E6%90%96%E7%8C%9B%E6%89%AF%E5%85%BC%E5%B0%BF%E7%89%87%E5%A1%9E%E5%98%B4%E9%98%BB%E5%96%8A-%E6%B7%B1%E5%9C%B3%E9%AB%98%E8%96%AA%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E6%97%A5%E6%97%A5%E6%96%BD%E6%9A%B4%E8%87%B4%E5%AC%B0%E5%85%92%E8%85%A6%E5%87%BA%E8%A1%80",
-    "timestamp": "2026-12-07T01:48:38.565Z",
     "strategy": ".content-card__main"
   }
 ];
