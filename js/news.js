@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T05:22:54.399Z
+// Last updated: 2026-12-07T05:36:09.953Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "財政預算案2027｜陳茂波：已展開籌備　料本年度綜合帳目錄盈餘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260429/1126170526038364160716950.jpeg/iuZSZZhSTdBdIlx-CT3HeKncmGeqvf0dkwdBoJMHQaA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418977/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E9%99%B3%E8%8C%82%E6%B3%A2-%E5%B7%B2%E5%B1%95%E9%96%8B%E7%B1%8C%E5%82%99-%E6%96%99%E6%9C%AC%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E5%B8%B3%E7%9B%AE%E9%8C%84%E7%9B%88%E9%A4%98",
+    "timestamp": "2026-12-07T05:36:09.953Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珠海航展‧有片│第五代隱形戰機殲-35A飛行表演　｢低空通場｣極吸睛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250217/968225726950019072340968.jpeg/56vWwe7I1md5_U0GGUspuH7Iy7N54roBjPy1oLr8taA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60418821/%E5%8D%81%E5%A4%A7%E5%B1%8B%E8%8B%91%E5%91%A8%E6%9C%AB10%E5%AE%97%E6%88%90%E4%BA%A4-%E5%89%B514%E5%91%A8%E6%96%B0%E9%AB%98-%E8%B2%B7%E5%AE%B6%E5%B9%B4%E5%BA%95%E5%8A%A0%E5%BF%AB%E5%85%A5%E5%B8%82",
     "timestamp": "2026-12-06T22:18:57.912Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美司法部長：無證據顯示英偉達或黃仁勳涉及犯罪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205850644921978880239067.jpeg/9sVp44N_oHz7unhh8TNd2H6oLFs3boWClag4wJWoOMA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418836/%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7-%E7%84%A1%E8%AD%89%E6%93%9A%E9%A1%AF%E7%A4%BA%E8%8B%B1%E5%81%89%E9%81%94%E6%88%96%E9%BB%83%E4%BB%81%E5%8B%B3%E6%B6%89%E5%8F%8A%E7%8A%AF%E7%BD%AA",
-    "timestamp": "2026-12-06T21:58:55.881Z",
     "strategy": ".content-card__main"
   }
 ];
