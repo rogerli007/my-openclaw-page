@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T03:51:18.612Z
+// Last updated: 2026-12-07T04:23:37.432Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "超市驚見$108金雞蛋｜真的能吃？網民：金色記憶球　日原廠揭真身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206584560477802496764083.jpeg/BDzoM8aiufSB_tu7QlUZtJXOlXC2UzXT3Nh-PtzYfj4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418912/%E8%B6%85%E5%B8%82%E9%A9%9A%E8%A6%8B-108%E9%87%91%E9%9B%9E%E8%9B%8B-%E7%9C%9F%E7%9A%84%E8%83%BD%E5%90%83-%E7%B6%B2%E6%B0%91-%E9%87%91%E8%89%B2%E8%A8%98%E6%86%B6%E7%90%83-%E6%97%A5%E5%8E%9F%E5%BB%A0%E6%8F%AD%E7%9C%9F%E8%BA%AB",
+    "timestamp": "2026-12-07T04:23:37.432Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "貿發局人事部門經理請親妹未申報　官稱姑且畀次機會　姊妹判社服",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
     "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
     "timestamp": "2026-12-06T20:59:09.037Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
-    "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
-    "timestamp": "2026-12-06T20:45:02.639Z",
     "strategy": ".content-card__main"
   }
 ];
