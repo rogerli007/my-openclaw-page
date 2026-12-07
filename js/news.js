@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T05:59:15.026Z
+// Last updated: 2026-12-07T06:29:52.410Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北海道馬路驚現10KG巨型章魚！網笑：在大阪早被師奶撿回家加菜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206608535077523456423578.jpeg/sTZcH3wtt1fbJcI3yLUhdqDMZup990YuwfOAtcHzgLU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60418983/%E5%8C%97%E6%B5%B7%E9%81%93%E9%A6%AC%E8%B7%AF%E9%A9%9A%E7%8F%BE10kg%E5%B7%A8%E5%9E%8B%E7%AB%A0%E9%AD%9A-%E7%B6%B2%E7%AC%91-%E5%9C%A8%E5%A4%A7%E9%98%AA%E6%97%A9%E8%A2%AB%E5%B8%AB%E5%A5%B6%E6%92%BF%E5%9B%9E%E5%AE%B6%E5%8A%A0%E8%8F%9C",
+    "timestamp": "2026-12-07T06:29:52.410Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "譚旻萱舞台劇男友黃澤林大力支持　被問見到康堤會否尷尬立即落閘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206295250763517952869251.png/lU0qGqjB311h23z24q61T_MVWv_9ZkYik15LvpNeS74?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418749/10%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%82%A3%E7%BD%95%E8%A6%8B%E7%97%85%E5%85%A5%E7%84%A1%E8%8F%8C%E5%AE%A4%E7%BC%BA%E9%8C%A2%E6%B2%BB%E7%99%82-%E6%87%82%E4%BA%8B%E5%8B%B8%E6%AF%8D%E6%94%BE%E6%A3%84-%E6%AD%BB%E4%BA%86%E5%86%8D%E7%94%9F1%E5%80%8B",
     "timestamp": "2026-12-06T23:18:52.422Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜新清水灣道女子驚現行車線　邊行邊睇電話　對頭車閃燈提醒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206498780162035712316782.png/UrvwbL0wrowKgtAVcOMJudUHU9rqlwgXNGmK_jRpiv4",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418849/%E6%9C%89%E7%89%87-%E6%96%B0%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E5%A5%B3%E5%AD%90%E9%A9%9A%E7%8F%BE%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E9%82%8A%E8%A1%8C%E9%82%8A%E7%9D%87%E9%9B%BB%E8%A9%B1-%E5%B0%8D%E9%A0%AD%E8%BB%8A%E9%96%83%E7%87%88%E6%8F%90%E9%86%92",
-    "timestamp": "2026-12-06T22:58:55.193Z",
     "strategy": ".content-card__main"
   }
 ];
