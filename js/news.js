@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T12:59:05.286Z
+// Last updated: 2026-12-07T13:21:43.185Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "百老匯院線系統遭入侵　涉3萬會員電話、電郵等　不涉信用卡資料",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251001/1050113429576224768982361.jpeg/Ephwm4JljDs-PltFlRYlMqMXuV1qVtdZR2-YbkdvmG4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419204/%E7%99%BE%E8%80%81%E5%8C%AF%E9%99%A2%E7%B7%9A%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%B6%893%E8%90%AC%E6%9C%83%E5%93%A1%E9%9B%BB%E8%A9%B1-%E9%9B%BB%E9%83%B5%E7%AD%89-%E4%B8%8D%E6%B6%89%E4%BF%A1%E7%94%A8%E5%8D%A1%E8%B3%87%E6%96%99",
+    "timestamp": "2026-12-07T13:21:43.185Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "火場追兇｜許凱新造型演火調員！獵罪圖鑑導演操刀　破湖中自燃案",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206606599750160384136570.jpeg/kQBo8ou9sj7XaueLLPpgsbv9CKUEy0Y-oaeGmISnhpg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418988/%E8%AD%9A%E6%97%BB%E8%90%B1%E8%88%9E%E5%8F%B0%E5%8A%87%E7%94%B7%E5%8F%8B%E9%BB%83%E6%BE%A4%E6%9E%97%E5%A4%A7%E5%8A%9B%E6%94%AF%E6%8C%81-%E8%A2%AB%E5%95%8F%E8%A6%8B%E5%88%B0%E5%BA%B7%E5%A0%A4%E6%9C%83%E5%90%A6%E5%B0%B7%E5%B0%AC%E7%AB%8B%E5%8D%B3%E8%90%BD%E9%96%98",
     "timestamp": "2026-12-07T05:59:15.026Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "泰國壽司郎吞拿魚壽司疑現活蟲 嚴重恐引發胃穿孔敗血症",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206601020369539072410635.jpeg/pCsDNtwTquMl06W4CKbdxIIwbwRGgMLYHGIyaBxiMmg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418810/%E6%B3%B0%E5%9C%8B%E5%A3%BD%E5%8F%B8%E9%83%8E%E5%90%9E%E6%8B%BF%E9%AD%9A%E5%A3%BD%E5%8F%B8%E7%96%91%E7%8F%BE%E6%B4%BB%E8%9F%B2-%E5%9A%B4%E9%87%8D%E6%81%90%E5%BC%95%E7%99%BC%E8%83%83%E7%A9%BF%E5%AD%94%E6%95%97%E8%A1%80%E7%97%87",
-    "timestamp": "2026-12-07T05:47:44.591Z",
     "strategy": ".content-card__main"
   }
 ];
