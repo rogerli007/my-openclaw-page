@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T02:58:54.535Z
+// Last updated: 2026-12-07T03:24:57.273Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "江西萍鄉煙花爆竹廠發生爆炸　傷亡情況不明",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206568609682296832493012.jpeg/cubDkgORLGxytahTh3YheTmW1W5BM1eEb1aO4G9WjuA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418916/%E6%B1%9F%E8%A5%BF%E8%90%8D%E9%84%89%E7%85%99%E8%8A%B1%E7%88%86%E7%AB%B9%E5%BB%A0%E7%99%BC%E7%94%9F%E7%88%86%E7%82%B8-%E5%82%B7%E4%BA%A1%E6%83%85%E6%B3%81%E4%B8%8D%E6%98%8E",
+    "timestamp": "2026-12-07T03:24:57.273Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "NordVPN 78% off限時優惠碼！解鎖ChatGPT海外功能與日本搶飛攻略",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
     "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
     "timestamp": "2026-12-06T19:45:06.693Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
-    "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
-    "timestamp": "2026-12-06T19:29:33.272Z",
     "strategy": ".content-card__main"
   }
 ];
