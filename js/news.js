@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T10:59:08.312Z
+// Last updated: 2026-12-07T11:30:14.479Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜舟山馬拉松奇葩跑手「嘴當水槍」狂噴義工　遭組委禁賽兩年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206642516724551680052764.png/2bBz0dSoarQEcsQUb-QpiKqTO0LYlp17UP8UW1D_FFs",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419070/%E6%9C%89%E7%89%87-%E8%88%9F%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE%E5%A5%87%E8%91%A9%E8%B7%91%E6%89%8B-%E5%98%B4%E7%95%B6%E6%B0%B4%E6%A7%8D-%E7%8B%82%E5%99%B4%E7%BE%A9%E5%B7%A5-%E9%81%AD%E7%B5%84%E5%A7%94%E7%A6%81%E8%B3%BD%E5%85%A9%E5%B9%B4",
+    "timestamp": "2026-12-07T11:30:14.479Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角樓上財務公司男子亮刀稱打劫　終空手逃逸　職員追截無果報警",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206584560477802496764083.jpeg/BDzoM8aiufSB_tu7QlUZtJXOlXC2UzXT3Nh-PtzYfj4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418912/%E8%B6%85%E5%B8%82%E9%A9%9A%E8%A6%8B-108%E9%87%91%E9%9B%9E%E8%9B%8B-%E7%9C%9F%E7%9A%84%E8%83%BD%E5%90%83-%E7%B6%B2%E6%B0%91-%E9%87%91%E8%89%B2%E8%A8%98%E6%86%B6%E7%90%83-%E6%97%A5%E5%8E%9F%E5%BB%A0%E6%8F%AD%E7%9C%9F%E8%BA%AB",
     "timestamp": "2026-12-07T04:23:37.432Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "貿發局人事部門經理請親妹未申報　官稱姑且畀次機會　姊妹判社服",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20210128/431463403970629632097328.jpeg/CXlCvFgI7KJ20NfkqXPuJzl4UIs5uCiCttle5bbZXuU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418932/%E8%B2%BF%E7%99%BC%E5%B1%80%E4%BA%BA%E4%BA%8B%E9%83%A8%E9%96%80%E7%B6%93%E7%90%86%E8%AB%8B%E8%A6%AA%E5%A6%B9%E6%9C%AA%E7%94%B3%E5%A0%B1-%E5%AE%98%E7%A8%B1%E5%A7%91%E4%B8%94%E7%95%80%E6%AC%A1%E6%A9%9F%E6%9C%83-%E5%A7%8A%E5%A6%B9%E5%88%A4%E7%A4%BE%E6%9C%8D",
-    "timestamp": "2026-12-07T03:51:18.612Z",
     "strategy": ".content-card__main"
   }
 ];
