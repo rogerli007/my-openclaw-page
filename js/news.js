@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T06:29:52.410Z
+// Last updated: 2026-12-07T07:02:45.314Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西灣河休班警疑醉酒搶的士撞油站　涉危駕及普通襲擊5罪被捕停職",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203716268402675712790416.jpeg/tQqnS-gKtShYQuNNSN9EYCtTvl-Bi_nmI310miN9dJo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416146/%E8%A5%BF%E7%81%A3%E6%B2%B3%E4%BC%91%E7%8F%AD%E8%AD%A6%E7%96%91%E9%86%89%E9%85%92%E6%90%B6%E7%9A%84%E5%A3%AB%E6%92%9E%E6%B2%B9%E7%AB%99-%E6%B6%89%E5%8D%B1%E9%A7%95%E5%8F%8A%E6%99%AE%E9%80%9A%E8%A5%B2%E6%93%8A5%E7%BD%AA%E8%A2%AB%E6%8D%95%E5%81%9C%E8%81%B7",
+    "timestamp": "2026-12-07T07:02:45.314Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北海道馬路驚現10KG巨型章魚！網笑：在大阪早被師奶撿回家加菜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206347204529229824759802.png/FiJ5e3qJurIIDE1kVrg2xGyPSRydssQWHcmjEh3JoxI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418805/%E5%AF%8C%E5%A9%86%E9%9F%93%E9%A6%AC%E5%88%A9%E7%A7%BB%E5%B1%85%E4%B8%AD%E5%B1%B1%E7%94%9F%E6%B4%BB%E7%B0%A1%E6%A8%B8%E5%8B%81%E8%B2%BC%E5%9C%B0-%E7%8C%9B%E6%96%99%E8%83%9E%E5%A6%B9%E7%BD%95%E9%9C%B2%E9%9D%A2%E6%9B%BE%E5%A5%AA%E5%8F%8B%E8%AA%BC%E5%B0%8F%E5%A7%90",
     "timestamp": "2026-12-06T23:44:56.081Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "10歲女童患罕見病入無菌室缺錢治療　懂事勸母放棄：死了再生1個",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206295250763517952869251.png/lU0qGqjB311h23z24q61T_MVWv_9ZkYik15LvpNeS74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418749/10%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%82%A3%E7%BD%95%E8%A6%8B%E7%97%85%E5%85%A5%E7%84%A1%E8%8F%8C%E5%AE%A4%E7%BC%BA%E9%8C%A2%E6%B2%BB%E7%99%82-%E6%87%82%E4%BA%8B%E5%8B%B8%E6%AF%8D%E6%94%BE%E6%A3%84-%E6%AD%BB%E4%BA%86%E5%86%8D%E7%94%9F1%E5%80%8B",
-    "timestamp": "2026-12-06T23:18:52.422Z",
     "strategy": ".content-card__main"
   }
 ];
