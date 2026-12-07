@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T04:35:14.973Z
+// Last updated: 2026-12-07T04:49:40.543Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "央視指平價網購衫暗藏一級致癌物並超標27倍 聞化學刺鼻氣味即丟",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206577276460732416130769.jpeg/1psaUWNEIzXOqJgMheD_tBs18WZ8iRaSEWlQaBFpUGg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417776/%E5%A4%AE%E8%A6%96%E6%8C%87%E5%B9%B3%E5%83%B9%E7%B6%B2%E8%B3%BC%E8%A1%AB%E6%9A%97%E8%97%8F%E4%B8%80%E7%B4%9A%E8%87%B4%E7%99%8C%E7%89%A9%E4%B8%A6%E8%B6%85%E6%A8%9927%E5%80%8D-%E8%81%9E%E5%8C%96%E5%AD%B8%E5%88%BA%E9%BC%BB%E6%B0%A3%E5%91%B3%E5%8D%B3%E4%B8%9F",
+    "timestamp": "2026-12-07T04:49:40.543Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜新特蘭一球險勝紐卡素　曼聯今月鬥三護級隊成搶分關鍵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205953919503568896854026.jpeg/dGBqUyHeAgLEUiLB9apeJ426STzlPsiHHEzQURxM0FE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418846/%E7%BE%8E%E8%BB%8D-%E5%A2%9C%E6%AF%80f-16%E6%88%B0%E6%A9%9F%E9%81%AD%E5%90%8C%E8%A2%8D%E9%8C%AF%E8%AA%A4%E9%8E%96%E5%AE%9A%E7%9B%AE%E6%A8%99-%E6%A9%9F%E5%B8%AB%E7%B7%8A%E6%80%A5%E5%BD%88%E5%B0%84",
     "timestamp": "2026-12-06T21:45:07.583Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍：墜毀F-16戰機遭同袍錯誤鎖定目標　機師緊急彈射",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205953919503568896854026.jpeg/dGBqUyHeAgLEUiLB9apeJ426STzlPsiHHEzQURxM0FE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418846/%E7%BE%8E%E8%BB%8D-%E5%A2%9C%E6%AF%80f-16%E6%88%B0%E6%A9%9F%E9%81%AD%E5%90%8C%E8%A2%8D%E9%8C%AF%E8%AA%A4%E9%8E%96%E5%AE%9A%E7%9B%AE%E6%A8%99-%E6%A9%9F%E5%B8%AB%E7%B7%8A%E6%80%A5%E5%BD%88%E5%B0%84",
-    "timestamp": "2026-12-06T21:29:38.272Z",
     "strategy": ".content-card__main"
   }
 ];
