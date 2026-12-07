@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T15:20:44.215Z
+// Last updated: 2026-12-07T15:45:54.128Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "楊千嬅談陳慧琳「頒獎禮論」翻Hit　以《GTA》為喻：都係一場遊戲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206743954549116928450987.jpeg/g-GIV1g-WbuMjjacx_WloO1HRhnKbsHq1Z3NydWdzck?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419214/%E6%A5%8A%E5%8D%83%E5%AC%85%E8%AB%87%E9%99%B3%E6%85%A7%E7%90%B3-%E9%A0%92%E7%8D%8E%E7%A6%AE%E8%AB%96-%E7%BF%BBhit-%E4%BB%A5-gta-%E7%82%BA%E5%96%BB-%E9%83%BD%E4%BF%82%E4%B8%80%E5%A0%B4%E9%81%8A%E6%88%B2",
+    "timestamp": "2026-12-07T15:45:54.128Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "73歲阿B鍾鎮濤高調官宣中山置業　紅地氈步入場榮升「明星業主」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206640416292605952740912.jpeg/pDVnAEawldusvkl-LjibtHERLnSsnF6imflHPZn5Rz0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60419046/%E5%9E%83%E5%9C%BE%E6%A1%B6%E5%9F%B7%E5%88%B0%E5%AF%B6-%E7%BE%8E31%E6%AD%B2%E7%94%B7%E6%AC%A0%E4%B8%8B%E5%B7%A8%E5%82%B5%E9%9D%A0%E6%8B%BE%E8%8D%92-%E5%B9%B4%E8%B3%BA14%E8%90%AC%E7%BE%8E%E5%85%83-%E9%80%86%E8%BD%89%E4%BA%BA%E7%94%9F",
     "timestamp": "2026-12-07T09:38:41.940Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新蒲崗巴士相撞30傷｜九巴：暫停兩車長駕駛職務　配合警方調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206599064011935744678150.jpeg/7N9wvgMCK0vsuz9xIkUytTZzrodQ8ivJHnEb0idxG9I?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419110/%E6%96%B0%E8%92%B2%E5%B4%97%E5%B7%B4%E5%A3%AB%E7%9B%B8%E6%92%9E30%E5%82%B7-%E4%B9%9D%E5%B7%B4-%E6%9A%AB%E5%81%9C%E5%85%A9%E8%BB%8A%E9%95%B7%E9%A7%95%E9%A7%9B%E8%81%B7%E5%8B%99-%E9%85%8D%E5%90%88%E8%AD%A6%E6%96%B9%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-07T08:58:59.738Z",
     "strategy": ".content-card__main"
   }
 ];
