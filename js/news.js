@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T05:47:44.591Z
+// Last updated: 2026-12-07T05:59:15.026Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "譚旻萱舞台劇男友黃澤林大力支持　被問見到康堤會否尷尬立即落閘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206606599750160384136570.jpeg/kQBo8ou9sj7XaueLLPpgsbv9CKUEy0Y-oaeGmISnhpg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418988/%E8%AD%9A%E6%97%BB%E8%90%B1%E8%88%9E%E5%8F%B0%E5%8A%87%E7%94%B7%E5%8F%8B%E9%BB%83%E6%BE%A4%E6%9E%97%E5%A4%A7%E5%8A%9B%E6%94%AF%E6%8C%81-%E8%A2%AB%E5%95%8F%E8%A6%8B%E5%88%B0%E5%BA%B7%E5%A0%A4%E6%9C%83%E5%90%A6%E5%B0%B7%E5%B0%AC%E7%AB%8B%E5%8D%B3%E8%90%BD%E9%96%98",
+    "timestamp": "2026-12-07T05:59:15.026Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "泰國壽司郎吞拿魚壽司疑現活蟲 嚴重恐引發胃穿孔敗血症",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206498780162035712316782.png/UrvwbL0wrowKgtAVcOMJudUHU9rqlwgXNGmK_jRpiv4",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418849/%E6%9C%89%E7%89%87-%E6%96%B0%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E5%A5%B3%E5%AD%90%E9%A9%9A%E7%8F%BE%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E9%82%8A%E8%A1%8C%E9%82%8A%E7%9D%87%E9%9B%BB%E8%A9%B1-%E5%B0%8D%E9%A0%AD%E8%BB%8A%E9%96%83%E7%87%88%E6%8F%90%E9%86%92",
     "timestamp": "2026-12-06T22:58:55.193Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深水埗電單車輕貨車相撞　46歲鐵騎士連人帶車倒地　受傷送院治理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206492546692288512430592.jpeg/tuzLiswUOuhD8wW7MuGN4ebpHhn2XLCYE_uGiRP7hok?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418848/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%9B%BB%E5%96%AE%E8%BB%8A%E8%BC%95%E8%B2%A8%E8%BB%8A%E7%9B%B8%E6%92%9E-46%E6%AD%B2%E9%90%B5%E9%A8%8E%E5%A3%AB%E9%80%A3%E4%BA%BA%E5%B8%B6%E8%BB%8A%E5%80%92%E5%9C%B0-%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
-    "timestamp": "2026-12-06T22:45:04.865Z",
     "strategy": ".content-card__main"
   }
 ];
