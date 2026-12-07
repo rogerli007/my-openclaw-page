@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T22:45:33.852Z
+// Last updated: 2026-12-07T22:59:08.638Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "將軍澳道吊臂車墮20米深山坡　秀茂坪道往將軍澳隧道方向全線封閉",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206857853369847808428719.jpeg/gMHsiX1aRnTwqUa9jArA4qMDFA1FIPHZJ4uJwieLicI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419244/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%81%93%E5%90%8A%E8%87%82%E8%BB%8A%E5%A2%AE20%E7%B1%B3%E6%B7%B1%E5%B1%B1%E5%9D%A1-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%81%93%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E6%96%B9%E5%90%91%E5%85%A8%E7%B7%9A%E5%B0%81%E9%96%89",
+    "timestamp": "2026-12-07T22:59:08.638Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王喜揭《烈火雄心II》黑幕　轟一細節全錯害慘張可頤：場戲X散晒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
     "timestamp": "2026-12-07T16:45:41.861Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
-    "timestamp": "2026-12-07T16:32:29.415Z",
     "strategy": ".content-card__main"
   }
 ];
