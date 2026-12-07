@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T11:30:14.479Z
+// Last updated: 2026-12-07T11:45:27.463Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西貢公路私家車越雙白線　逆線險撞保母車　58歲司機涉危駕被帶署",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206170350077874176483179.jpeg/9MM_Vhw7GymGAqpPnK0jXpH4ron9ClKw_gxIav4MSGo",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419179/%E8%A5%BF%E8%B2%A2%E5%85%AC%E8%B7%AF%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%B6%8A%E9%9B%99%E7%99%BD%E7%B7%9A-%E9%80%86%E7%B7%9A%E9%9A%AA%E6%92%9E%E4%BF%9D%E6%AF%8D%E8%BB%8A-58%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E5%B8%B6%E7%BD%B2",
+    "timestamp": "2026-12-07T11:45:27.463Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜舟山馬拉松奇葩跑手「嘴當水槍」狂噴義工　遭組委禁賽兩年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206585460676104192127865.jpeg/sTOPL2bLmfLKe0Yc2Y2GVhLNsVJUmWMGwVhpyMFYacg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418868/%E8%8B%B1%E8%B6%85-%E6%96%B0%E7%89%B9%E8%98%AD%E4%B8%80%E7%90%83%E9%9A%AA%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0-%E6%9B%BC%E8%81%AF%E4%BB%8A%E6%9C%88%E9%AC%A5%E4%B8%89%E8%AD%B7%E7%B4%9A%E9%9A%8A%E6%88%90%E6%90%B6%E5%88%86%E9%97%9C%E9%8D%B5",
     "timestamp": "2026-12-07T04:35:14.973Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "超市驚見$108金雞蛋｜真的能吃？網民：金色記憶球　日原廠揭真身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206584560477802496764083.jpeg/BDzoM8aiufSB_tu7QlUZtJXOlXC2UzXT3Nh-PtzYfj4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418912/%E8%B6%85%E5%B8%82%E9%A9%9A%E8%A6%8B-108%E9%87%91%E9%9B%9E%E8%9B%8B-%E7%9C%9F%E7%9A%84%E8%83%BD%E5%90%83-%E7%B6%B2%E6%B0%91-%E9%87%91%E8%89%B2%E8%A8%98%E6%86%B6%E7%90%83-%E6%97%A5%E5%8E%9F%E5%BB%A0%E6%8F%AD%E7%9C%9F%E8%BA%AB",
-    "timestamp": "2026-12-07T04:23:37.432Z",
     "strategy": ".content-card__main"
   }
 ];
