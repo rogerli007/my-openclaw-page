@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T13:21:43.185Z
+// Last updated: 2026-12-07T13:33:04.800Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "晚上睡不著？研究揭元兇竟是「月球引力」　高峰期讓人晚睡30分鐘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206628620794073088095126.png/4gb1bwv-3BHPr-cR6_cFmYEiiAWwjUKB6APfNOgD3zQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419039/%E6%99%9A%E4%B8%8A%E7%9D%A1%E4%B8%8D%E8%91%97-%E7%A0%94%E7%A9%B6%E6%8F%AD%E5%85%83%E5%85%87%E7%AB%9F%E6%98%AF-%E6%9C%88%E7%90%83%E5%BC%95%E5%8A%9B-%E9%AB%98%E5%B3%B0%E6%9C%9F%E8%AE%93%E4%BA%BA%E6%99%9A%E7%9D%A130%E5%88%86%E9%90%98",
+    "timestamp": "2026-12-07T13:33:04.800Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "百老匯院線系統遭入侵　涉3萬會員電話、電郵等　不涉信用卡資料",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206608535077523456423578.jpeg/sTZcH3wtt1fbJcI3yLUhdqDMZup990YuwfOAtcHzgLU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60418983/%E5%8C%97%E6%B5%B7%E9%81%93%E9%A6%AC%E8%B7%AF%E9%A9%9A%E7%8F%BE10kg%E5%B7%A8%E5%9E%8B%E7%AB%A0%E9%AD%9A-%E7%B6%B2%E7%AC%91-%E5%9C%A8%E5%A4%A7%E9%98%AA%E6%97%A9%E8%A2%AB%E5%B8%AB%E5%A5%B6%E6%92%BF%E5%9B%9E%E5%AE%B6%E5%8A%A0%E8%8F%9C",
     "timestamp": "2026-12-07T06:29:52.410Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "譚旻萱舞台劇男友黃澤林大力支持　被問見到康堤會否尷尬立即落閘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206606599750160384136570.jpeg/kQBo8ou9sj7XaueLLPpgsbv9CKUEy0Y-oaeGmISnhpg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418988/%E8%AD%9A%E6%97%BB%E8%90%B1%E8%88%9E%E5%8F%B0%E5%8A%87%E7%94%B7%E5%8F%8B%E9%BB%83%E6%BE%A4%E6%9E%97%E5%A4%A7%E5%8A%9B%E6%94%AF%E6%8C%81-%E8%A2%AB%E5%95%8F%E8%A6%8B%E5%88%B0%E5%BA%B7%E5%A0%A4%E6%9C%83%E5%90%A6%E5%B0%B7%E5%B0%AC%E7%AB%8B%E5%8D%B3%E8%90%BD%E9%96%98",
-    "timestamp": "2026-12-07T05:59:15.026Z",
     "strategy": ".content-card__main"
   }
 ];
