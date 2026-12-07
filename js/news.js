@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T21:59:05.533Z
+// Last updated: 2026-12-07T22:19:35.798Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "常盤貴子訪港悼張國榮　憶哥哥教應付狗仔隊　最愛食小籠包｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206803228889452544253186.jpeg/Af12IvRY3bfoahL1MdSnR7c6xE2UIhFfgyYNUIMmDVA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419239/%E5%B8%B8%E7%9B%A4%E8%B2%B4%E5%AD%90%E8%A8%AA%E6%B8%AF%E6%82%BC%E5%BC%B5%E5%9C%8B%E6%A6%AE-%E6%86%B6%E5%93%A5%E5%93%A5%E6%95%99%E6%87%89%E4%BB%98%E7%8B%97%E4%BB%94%E9%9A%8A-%E6%9C%80%E6%84%9B%E9%A3%9F%E5%B0%8F%E7%B1%A0%E5%8C%85-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-07T22:19:35.798Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今有幾陣驟雨沿岸有霧　最高27度　明日冷鋒橫過",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206152801508397056813245.jpeg/o7aitevuNxnixEJ8eq4ZJOuvUrNhnLd1Nr5IoTa-SKE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60418646/ib-2030%E8%AA%B2%E7%A8%8B%E6%94%B9%E9%9D%A9-%E5%AD%B8%E7%94%9F%E5%BE%9E%E8%A7%A3%E6%B1%BA%E7%A4%BE%E5%8D%80%E5%95%8F%E9%A1%8C%E5%AD%B8%E7%BF%92-%E9%9D%A0%E8%83%8C%E8%AA%A6%E9%9B%A3%E9%9D%A2%E5%B0%8Dai%E6%8C%91%E6%88%B0",
     "timestamp": "2026-12-07T16:21:25.473Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "楊千嬅談陳慧琳「頒獎禮論」翻Hit　以《GTA》為喻：都係一場遊戲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206743954549116928450987.jpeg/g-GIV1g-WbuMjjacx_WloO1HRhnKbsHq1Z3NydWdzck?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419214/%E6%A5%8A%E5%8D%83%E5%AC%85%E8%AB%87%E9%99%B3%E6%85%A7%E7%90%B3-%E9%A0%92%E7%8D%8E%E7%A6%AE%E8%AB%96-%E7%BF%BBhit-%E4%BB%A5-gta-%E7%82%BA%E5%96%BB-%E9%83%BD%E4%BF%82%E4%B8%80%E5%A0%B4%E9%81%8A%E6%88%B2",
-    "timestamp": "2026-12-07T15:58:55.072Z",
     "strategy": ".content-card__main"
   }
 ];
