@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T03:24:57.273Z
+// Last updated: 2026-12-07T03:40:10.046Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "50歲林心如5大瘦身秘訣：高蛋白211餐盤＋普拉提修身　保持少女感",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260924/1179749972980011008452937.jpeg/en60tMzVOG7DTOYJSfsvkYydpY1ki132pX-83KV_vNw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60393226/50%E6%AD%B2%E6%9E%97%E5%BF%83%E5%A6%825%E5%A4%A7%E7%98%A6%E8%BA%AB%E7%A7%98%E8%A8%A3-%E9%AB%98%E8%9B%8B%E7%99%BD211%E9%A4%90%E7%9B%A4-%E6%99%AE%E6%8B%89%E6%8F%90%E4%BF%AE%E8%BA%AB-%E4%BF%9D%E6%8C%81%E5%B0%91%E5%A5%B3%E6%84%9F",
+    "timestamp": "2026-12-07T03:40:10.046Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "江西萍鄉煙花爆竹廠發生爆炸　傷亡情況不明",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
     "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
     "timestamp": "2026-12-06T20:19:28.755Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
-    "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
-    "timestamp": "2026-12-06T19:45:06.693Z",
     "strategy": ".content-card__main"
   }
 ];
