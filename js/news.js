@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T18:36:58.116Z
+// Last updated: 2026-12-07T18:42:09.270Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澤連斯基訪英晤威廉王子等　貝安德確認下月交付一批遠程導彈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206788164358770688786091.jpeg/BU3iQTWI4BNjMEeMUnSVf1-WdRFsfCCX7rClye6wpck?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419234/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%A8%AA%E8%8B%B1%E6%99%A4%E5%A8%81%E5%BB%89%E7%8E%8B%E5%AD%90%E7%AD%89-%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%A2%BA%E8%AA%8D%E4%B8%8B%E6%9C%88%E4%BA%A4%E4%BB%98%E4%B8%80%E6%89%B9%E9%81%A0%E7%A8%8B%E5%B0%8E%E5%BD%88",
+    "timestamp": "2026-12-07T18:42:09.270Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澤連斯基訪英晤威廉王子等　貝安德確認下月交付一批遠程導彈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251001/1050113429576224768982361.jpeg/Ephwm4JljDs-PltFlRYlMqMXuV1qVtdZR2-YbkdvmG4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419204/%E7%99%BE%E8%80%81%E5%8C%AF%E9%99%A2%E7%B7%9A%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%B6%893%E8%90%AC%E6%9C%83%E5%93%A1%E9%9B%BB%E8%A9%B1-%E9%9B%BB%E9%83%B5%E7%AD%89-%E4%B8%8D%E6%B6%89%E4%BF%A1%E7%94%A8%E5%8D%A1%E8%B3%87%E6%96%99",
     "timestamp": "2026-12-07T13:21:43.185Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "火場追兇｜許凱新造型演火調員！獵罪圖鑑導演操刀　破湖中自燃案",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206671342338838528297483.png/GmvHXM1QrQHRBVhRWuQDJf-9A1mw8Lm3ZlMHkWZTB5E",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419129/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87-%E8%A8%B1%E5%87%B1%E6%96%B0%E9%80%A0%E5%9E%8B%E6%BC%94%E7%81%AB%E8%AA%BF%E5%93%A1-%E7%8D%B5%E7%BD%AA%E5%9C%96%E9%91%91%E5%B0%8E%E6%BC%94%E6%93%8D%E5%88%80-%E7%A0%B4%E6%B9%96%E4%B8%AD%E8%87%AA%E7%87%83%E6%A1%88",
-    "timestamp": "2026-12-07T12:59:05.286Z",
     "strategy": ".content-card__main"
   }
 ];
