@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T03:40:10.046Z
+// Last updated: 2026-12-07T03:51:18.612Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貿發局人事部門經理請親妹未申報　官稱姑且畀次機會　姊妹判社服",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20210128/431463403970629632097328.jpeg/CXlCvFgI7KJ20NfkqXPuJzl4UIs5uCiCttle5bbZXuU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418932/%E8%B2%BF%E7%99%BC%E5%B1%80%E4%BA%BA%E4%BA%8B%E9%83%A8%E9%96%80%E7%B6%93%E7%90%86%E8%AB%8B%E8%A6%AA%E5%A6%B9%E6%9C%AA%E7%94%B3%E5%A0%B1-%E5%AE%98%E7%A8%B1%E5%A7%91%E4%B8%94%E7%95%80%E6%AC%A1%E6%A9%9F%E6%9C%83-%E5%A7%8A%E5%A6%B9%E5%88%A4%E7%A4%BE%E6%9C%8D",
+    "timestamp": "2026-12-07T03:51:18.612Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "50歲林心如5大瘦身秘訣：高蛋白211餐盤＋普拉提修身　保持少女感",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
     "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
     "timestamp": "2026-12-06T20:45:02.639Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577307142492160486097.jpeg/JwE3btHRFJhOJ9J8Lf1vHXxxYpnBAnw9CQgXHgkIFx4",
-    "url": "https://www.hk01.com/01TV/60418327/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90%E7%9A%84%E7%9B%B2%E9%BB%9E-%E5%9F%B7%E8%91%97-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%80-%E5%8D%BB%E5%9B%B0%E4%BD%8F%E8%87%AA%E5%B7%B1",
-    "timestamp": "2026-12-06T20:19:28.755Z",
     "strategy": ".content-card__main"
   }
 ];
