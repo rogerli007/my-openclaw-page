@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T01:48:38.565Z
+// Last updated: 2026-12-07T01:59:25.749Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "狂搖猛扯兼尿片塞嘴阻喊　深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206354039541862400865034.jpeg/-YKDUF0ymAKdKkghxICX_lxqqSWnev1y2riO-dq4jvk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418813/%E7%8B%82%E6%90%96%E7%8C%9B%E6%89%AF%E5%85%BC%E5%B0%BF%E7%89%87%E5%A1%9E%E5%98%B4%E9%98%BB%E5%96%8A-%E6%B7%B1%E5%9C%B3%E9%AB%98%E8%96%AA%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E6%97%A5%E6%97%A5%E6%96%BD%E6%9A%B4%E8%87%B4%E5%AC%B0%E5%85%92%E8%85%A6%E5%87%BA%E8%A1%80",
+    "timestamp": "2026-12-07T01:59:25.749Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "狂搖猛扯兼尿片塞嘴阻喊　深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
     "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
     "timestamp": "2026-12-06T19:18:02.886Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜北倫敦打吡　阿仙奴作客1：1逼和熱刺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206431972579086336864130.jpeg/6kEp4DWBKW1LsYI-vY_RXxZOrMdu5RZj94DL5PeAy-Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418841/%E8%8B%B1%E8%B6%85-%E5%8C%97%E5%80%AB%E6%95%A6%E6%89%93%E5%90%A1-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A21-1%E9%80%BC%E5%92%8C%E7%86%B1%E5%88%BA",
-    "timestamp": "2026-12-06T18:59:02.976Z",
     "strategy": ".content-card__main"
   }
 ];
