@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T10:20:54.692Z
+// Last updated: 2026-12-07T10:45:21.929Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "HOKA聯乘冰島66°North推漸變鞋面Tor Ultra Lo！附香港發售情報",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206679745878560768360981.jpeg/r9vNo2UDHyjQ84TprY_om6yN6aWPI5e7eZQPWXmUD1k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60419117/hoka%E8%81%AF%E4%B9%98%E5%86%B0%E5%B3%B666-north%E6%8E%A8%E6%BC%B8%E8%AE%8A%E9%9E%8B%E9%9D%A2tor-ultra-lo-%E9%99%84%E9%A6%99%E6%B8%AF%E7%99%BC%E5%94%AE%E6%83%85%E5%A0%B1",
+    "timestamp": "2026-12-07T10:45:21.929Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "副總理張國清兼任上海市委書記　接替落馬陳吉寧",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260924/1179749972980011008452937.jpeg/en60tMzVOG7DTOYJSfsvkYydpY1ki132pX-83KV_vNw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60393226/50%E6%AD%B2%E6%9E%97%E5%BF%83%E5%A6%825%E5%A4%A7%E7%98%A6%E8%BA%AB%E7%A7%98%E8%A8%A3-%E9%AB%98%E8%9B%8B%E7%99%BD211%E9%A4%90%E7%9B%A4-%E6%99%AE%E6%8B%89%E6%8F%90%E4%BF%AE%E8%BA%AB-%E4%BF%9D%E6%8C%81%E5%B0%91%E5%A5%B3%E6%84%9F",
     "timestamp": "2026-12-07T03:40:10.046Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "江西萍鄉煙花爆竹廠發生爆炸　傷亡情況不明",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206568609682296832493012.jpeg/cubDkgORLGxytahTh3YheTmW1W5BM1eEb1aO4G9WjuA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60418916/%E6%B1%9F%E8%A5%BF%E8%90%8D%E9%84%89%E7%85%99%E8%8A%B1%E7%88%86%E7%AB%B9%E5%BB%A0%E7%99%BC%E7%94%9F%E7%88%86%E7%82%B8-%E5%82%B7%E4%BA%A1%E6%83%85%E6%B3%81%E4%B8%8D%E6%98%8E",
-    "timestamp": "2026-12-07T03:24:57.273Z",
     "strategy": ".content-card__main"
   }
 ];
