@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T13:33:04.800Z
+// Last updated: 2026-12-07T13:45:11.402Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳馬拉松遇極端高溫高濕天氣　51人送醫　有跑手患熱射病入ICU",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206723066869059584250698.png/S_MX1Zi_Y6e6utymyyo1yUguD8mFujIYrXBIcq1wSHI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419202/%E6%B7%B1%E5%9C%B3%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%81%87%E6%A5%B5%E7%AB%AF%E9%AB%98%E6%BA%AB%E9%AB%98%E6%BF%95%E5%A4%A9%E6%B0%A3-51%E4%BA%BA%E9%80%81%E9%86%AB-%E6%9C%89%E8%B7%91%E6%89%8B%E6%82%A3%E7%86%B1%E5%B0%84%E7%97%85%E5%85%A5icu",
+    "timestamp": "2026-12-07T13:45:11.402Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "晚上睡不著？研究揭元兇竟是「月球引力」　高峰期讓人晚睡30分鐘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261129/1203716268402675712790416.jpeg/tQqnS-gKtShYQuNNSN9EYCtTvl-Bi_nmI310miN9dJo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416146/%E8%A5%BF%E7%81%A3%E6%B2%B3%E4%BC%91%E7%8F%AD%E8%AD%A6%E7%96%91%E9%86%89%E9%85%92%E6%90%B6%E7%9A%84%E5%A3%AB%E6%92%9E%E6%B2%B9%E7%AB%99-%E6%B6%89%E5%8D%B1%E9%A7%95%E5%8F%8A%E6%99%AE%E9%80%9A%E8%A5%B2%E6%93%8A5%E7%BD%AA%E8%A2%AB%E6%8D%95%E5%81%9C%E8%81%B7",
     "timestamp": "2026-12-07T07:02:45.314Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北海道馬路驚現10KG巨型章魚！網笑：在大阪早被師奶撿回家加菜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206608535077523456423578.jpeg/sTZcH3wtt1fbJcI3yLUhdqDMZup990YuwfOAtcHzgLU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60418983/%E5%8C%97%E6%B5%B7%E9%81%93%E9%A6%AC%E8%B7%AF%E9%A9%9A%E7%8F%BE10kg%E5%B7%A8%E5%9E%8B%E7%AB%A0%E9%AD%9A-%E7%B6%B2%E7%AC%91-%E5%9C%A8%E5%A4%A7%E9%98%AA%E6%97%A9%E8%A2%AB%E5%B8%AB%E5%A5%B6%E6%92%BF%E5%9B%9E%E5%AE%B6%E5%8A%A0%E8%8F%9C",
-    "timestamp": "2026-12-07T06:29:52.410Z",
     "strategy": ".content-card__main"
   }
 ];
