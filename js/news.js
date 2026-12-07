@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T17:19:34.047Z
+// Last updated: 2026-12-07T17:30:18.198Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "法國回應學生示威　增設6萬高等教育名額　擴大學生補助等",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206775781968056320218507.jpeg/LT3UoDKJ7NyWbZnCO0PMsTqmfbb32PM3i4EknouBJJ4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419230/%E6%B3%95%E5%9C%8B%E5%9B%9E%E6%87%89%E5%AD%B8%E7%94%9F%E7%A4%BA%E5%A8%81-%E5%A2%9E%E8%A8%AD6%E8%90%AC%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A1%8D-%E6%93%B4%E5%A4%A7%E5%AD%B8%E7%94%9F%E8%A3%9C%E5%8A%A9%E7%AD%89",
+    "timestamp": "2026-12-07T17:30:18.198Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油尖警區首11個月抄牌近15萬張　昨再打擊違泊發823告票拖6車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261120/1200392120427614208142598.jpeg/dIZIWwFb2ngYZswnN-r5oynjcXO8xH-8UfnsDlH57A4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419193/tesla%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D%E6%80%A5%E7%80%89%E9%80%BE9-%E5%AE%A3%E5%B8%83%E7%B5%82%E6%AD%A2%E6%94%B6%E8%B3%BCspacex%E8%AB%87%E5%88%A4",
     "timestamp": "2026-12-07T11:59:18.165Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西貢公路私家車越雙白線　逆線險撞保母車　58歲司機涉危駕被帶署",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206170350077874176483179.jpeg/9MM_Vhw7GymGAqpPnK0jXpH4ron9ClKw_gxIav4MSGo",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419179/%E8%A5%BF%E8%B2%A2%E5%85%AC%E8%B7%AF%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%B6%8A%E9%9B%99%E7%99%BD%E7%B7%9A-%E9%80%86%E7%B7%9A%E9%9A%AA%E6%92%9E%E4%BF%9D%E6%AF%8D%E8%BB%8A-58%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E5%B8%B6%E7%BD%B2",
-    "timestamp": "2026-12-07T11:45:27.463Z",
     "strategy": ".content-card__main"
   }
 ];
