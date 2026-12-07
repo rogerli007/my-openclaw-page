@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T17:45:41.445Z
+// Last updated: 2026-12-07T18:23:00.857Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澤連斯基訪英晤威廉王子等　貝安德確認下月交付一批遠程導彈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206788164358770688786091.jpeg/BU3iQTWI4BNjMEeMUnSVf1-WdRFsfCCX7rClye6wpck?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419234/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%A8%AA%E8%8B%B1%E6%99%A4%E5%A8%81%E5%BB%89%E7%8E%8B%E5%AD%90%E7%AD%89-%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%A2%BA%E8%AA%8D%E4%B8%8B%E6%9C%88%E4%BA%A4%E4%BB%98%E4%B8%80%E6%89%B9%E9%81%A0%E7%A8%8B%E5%B0%8E%E5%BD%88",
+    "timestamp": "2026-12-07T18:23:00.857Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "法國回應學生示威　增設6萬高等教育名額　擴大學生補助等",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206707220834684928107268.jpeg/F_xyHwemRA8rtEXnt59_ZkXxmJtlcTyooL6rjaC-q40?v=w1920",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419198/%E5%82%B3%E6%B5%99%E6%B1%9F%E4%B8%80%E5%A5%B3%E5%AD%90%E6%87%B8%E6%8E%9B%E5%B0%8F%E7%B1%B3su7%E8%BB%8A%E5%A4%96%E9%81%AD%E6%8B%96%E8%A1%8C-%E4%B8%80%E8%B7%AF%E6%B7%92%E5%8E%B2%E5%B0%96%E5%8F%AB%E8%A4%B2%E9%83%BD%E7%94%A9-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-07T12:40:49.429Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "莊思敏自爆遭前夫借題發揮逼離婚　打多幾通老公電話竟成導火線",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206604320900911104580637.jpeg/ivN3c-kXC5cOEFmj1-x1dLY27AvMFuJHgdbtJYHW7SU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418933/%E8%8E%8A%E6%80%9D%E6%95%8F%E8%87%AA%E7%88%86%E9%81%AD%E5%89%8D%E5%A4%AB%E5%80%9F%E9%A1%8C%E7%99%BC%E6%8F%AE%E9%80%BC%E9%9B%A2%E5%A9%9A-%E6%89%93%E5%A4%9A%E5%B9%BE%E9%80%9A%E8%80%81%E5%85%AC%E9%9B%BB%E8%A9%B1%E7%AB%9F%E6%88%90%E5%B0%8E%E7%81%AB%E7%B7%9A",
-    "timestamp": "2026-12-07T12:25:09.168Z",
     "strategy": ".content-card__main"
   }
 ];
