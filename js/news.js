@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T07:02:45.314Z
+// Last updated: 2026-12-07T07:38:43.291Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "乒乓混合團體世界盃｜國乒大勝日本實現四連霸　王楚欽重拾信心",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206614192778383360923605.jpeg/aKgEzxaVwAyQsND8uJ8WSYvcsIbwYf94CHhGKAh4Rig?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418929/%E4%B9%92%E4%B9%93%E6%B7%B7%E5%90%88%E5%9C%98%E9%AB%94%E4%B8%96%E7%95%8C%E7%9B%83-%E5%9C%8B%E4%B9%92%E5%A4%A7%E5%8B%9D%E6%97%A5%E6%9C%AC%E5%AF%A6%E7%8F%BE%E5%9B%9B%E9%80%A3%E9%9C%B8-%E7%8E%8B%E6%A5%9A%E6%AC%BD%E9%87%8D%E6%8B%BE%E4%BF%A1%E5%BF%83",
+    "timestamp": "2026-12-07T07:38:43.291Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西灣河休班警疑醉酒搶的士撞油站　涉危駕及普通襲擊5罪被捕停職",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205572744863813632803527.jpeg/Sutv5qLLMsKb43qrqgNv2YJeyscV7Ur-uFoCybhaAsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60418295/%E6%B8%AF%E8%82%A12027%E4%B8%8A%E5%8D%8A%E5%B9%B4%E7%9B%AE%E6%A8%9926000%E9%BB%9E-%E4%BC%8D%E7%A6%AE%E8%B3%A2",
     "timestamp": "2026-12-06T23:59:01.921Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "富婆韓馬利移居中山生活簡樸勁貼地　猛料胞妹罕露面曾奪友誼小姐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206347204529229824759802.png/FiJ5e3qJurIIDE1kVrg2xGyPSRydssQWHcmjEh3JoxI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418805/%E5%AF%8C%E5%A9%86%E9%9F%93%E9%A6%AC%E5%88%A9%E7%A7%BB%E5%B1%85%E4%B8%AD%E5%B1%B1%E7%94%9F%E6%B4%BB%E7%B0%A1%E6%A8%B8%E5%8B%81%E8%B2%BC%E5%9C%B0-%E7%8C%9B%E6%96%99%E8%83%9E%E5%A6%B9%E7%BD%95%E9%9C%B2%E9%9D%A2%E6%9B%BE%E5%A5%AA%E5%8F%8B%E8%AA%BC%E5%B0%8F%E5%A7%90",
-    "timestamp": "2026-12-06T23:44:56.081Z",
     "strategy": ".content-card__main"
   }
 ];
