@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T11:45:27.463Z
+// Last updated: 2026-12-07T11:59:18.165Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Tesla美股盤前急瀉逾9%　宣布終止收購SpaceX談判",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261120/1200392120427614208142598.jpeg/dIZIWwFb2ngYZswnN-r5oynjcXO8xH-8UfnsDlH57A4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419193/tesla%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D%E6%80%A5%E7%80%89%E9%80%BE9-%E5%AE%A3%E5%B8%83%E7%B5%82%E6%AD%A2%E6%94%B6%E8%B3%BCspacex%E8%AB%87%E5%88%A4",
+    "timestamp": "2026-12-07T11:59:18.165Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西貢公路私家車越雙白線　逆線險撞保母車　58歲司機涉危駕被帶署",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206577276460732416130769.jpeg/1psaUWNEIzXOqJgMheD_tBs18WZ8iRaSEWlQaBFpUGg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60417776/%E5%A4%AE%E8%A6%96%E6%8C%87%E5%B9%B3%E5%83%B9%E7%B6%B2%E8%B3%BC%E8%A1%AB%E6%9A%97%E8%97%8F%E4%B8%80%E7%B4%9A%E8%87%B4%E7%99%8C%E7%89%A9%E4%B8%A6%E8%B6%85%E6%A8%9927%E5%80%8D-%E8%81%9E%E5%8C%96%E5%AD%B8%E5%88%BA%E9%BC%BB%E6%B0%A3%E5%91%B3%E5%8D%B3%E4%B8%9F",
     "timestamp": "2026-12-07T04:49:40.543Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜新特蘭一球險勝紐卡素　曼聯今月鬥三護級隊成搶分關鍵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206585460676104192127865.jpeg/sTOPL2bLmfLKe0Yc2Y2GVhLNsVJUmWMGwVhpyMFYacg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418868/%E8%8B%B1%E8%B6%85-%E6%96%B0%E7%89%B9%E8%98%AD%E4%B8%80%E7%90%83%E9%9A%AA%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0-%E6%9B%BC%E8%81%AF%E4%BB%8A%E6%9C%88%E9%AC%A5%E4%B8%89%E8%AD%B7%E7%B4%9A%E9%9A%8A%E6%88%90%E6%90%B6%E5%88%86%E9%97%9C%E9%8D%B5",
-    "timestamp": "2026-12-07T04:35:14.973Z",
     "strategy": ".content-card__main"
   }
 ];
