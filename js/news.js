@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T13:58:58.532Z
+// Last updated: 2026-12-07T14:33:07.223Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "河套創科園區12億批出五組創科用地　招商局、華潤及富途等中標",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733673706033152245031.png/u3t8fna3MNAqTZ-2ibJbRLk0FVSSerB2u5mkn7uZpJ8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419213/%E6%B2%B3%E5%A5%97%E5%89%B5%E7%A7%91%E5%9C%92%E5%8D%8012%E5%84%84%E6%89%B9%E5%87%BA%E4%BA%94%E7%B5%84%E5%89%B5%E7%A7%91%E7%94%A8%E5%9C%B0-%E6%8B%9B%E5%95%86%E5%B1%80-%E8%8F%AF%E6%BD%A4%E5%8F%8A%E5%AF%8C%E9%80%94%E7%AD%89%E4%B8%AD%E6%A8%99",
+    "timestamp": "2026-12-07T14:33:07.223Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港大校委會本科生代表懸空一年　11校董發公開信要求校方交代進展",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261111/1197206170968788992213596.jpeg/R3CRtc4VrHB8Hyntnh4WtqXVX5ur5ZU8yifFOsonxTo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415644/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E6%A1%88%E6%83%85%E6%9B%B2%E6%8A%98%E5%A6%82%E9%9B%BB%E5%BD%B1-%E6%B3%95%E5%AE%98-%E6%B8%9B%E9%A3%AF%E6%99%82-%E4%BB%A4%E6%A1%88%E4%BB%B6%E5%A6%82%E6%9C%9F%E5%AF%A9%E7%B5%90",
     "timestamp": "2026-12-07T07:59:05.040Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "乒乓混合團體世界盃｜國乒大勝日本實現四連霸　王楚欽重拾信心",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206614192778383360923605.jpeg/aKgEzxaVwAyQsND8uJ8WSYvcsIbwYf94CHhGKAh4Rig?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60418929/%E4%B9%92%E4%B9%93%E6%B7%B7%E5%90%88%E5%9C%98%E9%AB%94%E4%B8%96%E7%95%8C%E7%9B%83-%E5%9C%8B%E4%B9%92%E5%A4%A7%E5%8B%9D%E6%97%A5%E6%9C%AC%E5%AF%A6%E7%8F%BE%E5%9B%9B%E9%80%A3%E9%9C%B8-%E7%8E%8B%E6%A5%9A%E6%AC%BD%E9%87%8D%E6%8B%BE%E4%BF%A1%E5%BF%83",
-    "timestamp": "2026-12-07T07:38:43.291Z",
     "strategy": ".content-card__main"
   }
 ];
