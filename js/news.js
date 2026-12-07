@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T19:19:12.579Z
+// Last updated: 2026-12-07T19:54:12.870Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "將軍澳健明邨垃圾箱起火　消防撲熄揭有可疑　警列縱火調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206069670310842368375842.jpeg/Rsanj_f2epqp_AqL18W9E_gxslPoVMi8huKbprzim6Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419241/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%81%A5%E6%98%8E%E9%82%A8%E5%9E%83%E5%9C%BE%E7%AE%B1%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E6%92%B2%E7%86%84%E6%8F%AD%E6%9C%89%E5%8F%AF%E7%96%91-%E8%AD%A6%E5%88%97%E7%B8%B1%E7%81%AB%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-07T19:54:12.870Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申記住劉鎮偉叮囑：每次訪問都要講出不一樣的自己",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260910/1174724115324473344397810.jpeg/GOqLqrhacc_Y9ZZHA7l4Q2xiVgJ3n_Inwn_92-d__ds?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419199/%E6%B8%AF%E5%A4%A7%E6%A0%A1%E5%A7%94%E6%9C%83%E6%9C%AC%E7%A7%91%E7%94%9F%E4%BB%A3%E8%A1%A8%E6%87%B8%E7%A9%BA%E4%B8%80%E5%B9%B4-11%E6%A0%A1%E8%91%A3%E7%99%BC%E5%85%AC%E9%96%8B%E4%BF%A1%E8%A6%81%E6%B1%82%E6%A0%A1%E6%96%B9%E4%BA%A4%E4%BB%A3%E9%80%B2%E5%B1%95",
     "timestamp": "2026-12-07T13:58:58.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳馬拉松遇極端高溫高濕天氣　51人送醫　有跑手患熱射病入ICU",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206723066869059584250698.png/S_MX1Zi_Y6e6utymyyo1yUguD8mFujIYrXBIcq1wSHI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419202/%E6%B7%B1%E5%9C%B3%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%81%87%E6%A5%B5%E7%AB%AF%E9%AB%98%E6%BA%AB%E9%AB%98%E6%BF%95%E5%A4%A9%E6%B0%A3-51%E4%BA%BA%E9%80%81%E9%86%AB-%E6%9C%89%E8%B7%91%E6%89%8B%E6%82%A3%E7%86%B1%E5%B0%84%E7%97%85%E5%85%A5icu",
-    "timestamp": "2026-12-07T13:45:11.402Z",
     "strategy": ".content-card__main"
   }
 ];
