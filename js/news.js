@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T16:21:25.473Z
+// Last updated: 2026-12-07T16:32:29.415Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
+    "timestamp": "2026-12-07T16:32:29.415Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "IB 2030課程改革　學生從解決社區問題學習　靠背誦難面對AI挑戰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206679745878560768360981.jpeg/r9vNo2UDHyjQ84TprY_om6yN6aWPI5e7eZQPWXmUD1k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60419117/hoka%E8%81%AF%E4%B9%98%E5%86%B0%E5%B3%B666-north%E6%8E%A8%E6%BC%B8%E8%AE%8A%E9%9E%8B%E9%9D%A2tor-ultra-lo-%E9%99%84%E9%A6%99%E6%B8%AF%E7%99%BC%E5%94%AE%E6%83%85%E5%A0%B1",
     "timestamp": "2026-12-07T10:45:21.929Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "副總理張國清兼任上海市委書記　接替落馬陳吉寧",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206672729323868160106274.jpeg/skpovSNy6r567_ZLg4h4IbfNnPhGe_w8VsIINFbCCDQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419157/%E5%89%AF%E7%B8%BD%E7%90%86%E5%BC%B5%E5%9C%8B%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E6%9B%B8%E8%A8%98-%E6%8E%A5%E6%9B%BF%E8%90%BD%E9%A6%AC%E9%99%B3%E5%90%89%E5%AF%A7",
-    "timestamp": "2026-12-07T10:20:54.692Z",
     "strategy": ".content-card__main"
   }
 ];
