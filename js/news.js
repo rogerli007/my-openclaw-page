@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T07:59:05.040Z
+// Last updated: 2026-12-07T08:25:49.248Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "再有區議員疑派錯月曆　紅字標示所有周六被解讀假期｜政壇諸事町",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206637500735426560158490.png/QwL-idmodcVtka2GFUau2lhwSnns22PWVl_CjlZfwo4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60419077/%E5%86%8D%E6%9C%89%E5%8D%80%E8%AD%B0%E5%93%A1%E7%96%91%E6%B4%BE%E9%8C%AF%E6%9C%88%E6%9B%86-%E7%B4%85%E5%AD%97%E6%A8%99%E7%A4%BA%E6%89%80%E6%9C%89%E5%91%A8%E5%85%AD%E8%A2%AB%E8%A7%A3%E8%AE%80%E5%81%87%E6%9C%9F-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
+    "timestamp": "2026-12-07T08:25:49.248Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔡天鳳案｜案情曲折如電影　法官「減飯時」令案件如期審結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206532297151483904809531.jpeg/UrhaX23L2KIhqa0KhGU8dloY7tIhpR0EBGmolQRpqJU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418855/%E5%A4%AA%E5%AD%90%E9%9D%9E%E8%8F%AF%E8%A3%94%E7%94%B7%E8%A1%97%E9%A0%AD%E9%81%AD3%E7%94%B7%E8%A5%B2%E6%93%8A-%E6%AD%B9%E5%BE%92%E4%B9%98%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%80%83-%E8%AD%A6%E5%88%97%E5%82%B7%E4%BA%BA%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-07T01:01:28.347Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "水瓶座男性格13大特質 | 喜歡一個人的舉動+好感暗示有這些",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230807/765229902424182784627019.jpeg/TQ_LKf0pEu6qBOFO-2iq9h13WRMRriG688Z82PPGfNg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60417919/%E6%B0%B4%E7%93%B6%E5%BA%A7%E7%94%B7%E6%80%A7%E6%A0%BC13%E5%A4%A7%E7%89%B9%E8%B3%AA-%E5%96%9C%E6%AD%A1%E4%B8%80%E5%80%8B%E4%BA%BA%E7%9A%84%E8%88%89%E5%8B%95-%E5%A5%BD%E6%84%9F%E6%9A%97%E7%A4%BA%E6%9C%89%E9%80%99%E4%BA%9B",
-    "timestamp": "2026-12-07T00:38:34.317Z",
     "strategy": ".content-card__main"
   }
 ];
