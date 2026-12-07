@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T14:59:19.034Z
+// Last updated: 2026-12-07T15:20:44.215Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "73歲阿B鍾鎮濤高調官宣中山置業　紅地氈步入場榮升「明星業主」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206689745371926528135098.jpeg/AcJ3g1Brkx7pTDPC6vVHjjIoSXvjppf4cKaoLXCmqC0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419176/73%E6%AD%B2%E9%98%BFb%E9%8D%BE%E9%8E%AE%E6%BF%A4%E9%AB%98%E8%AA%BF%E5%AE%98%E5%AE%A3%E4%B8%AD%E5%B1%B1%E7%BD%AE%E6%A5%AD-%E7%B4%85%E5%9C%B0%E6%B0%88%E6%AD%A5%E5%85%A5%E5%A0%B4%E6%A6%AE%E5%8D%87-%E6%98%8E%E6%98%9F%E6%A5%AD%E4%B8%BB",
+    "timestamp": "2026-12-07T15:20:44.215Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "克羅地亞首都機場遇炸彈威脅　一度暫停運作數小時",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206599064011935744678150.jpeg/7N9wvgMCK0vsuz9xIkUytTZzrodQ8ivJHnEb0idxG9I?v=w1920",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419110/%E6%96%B0%E8%92%B2%E5%B4%97%E5%B7%B4%E5%A3%AB%E7%9B%B8%E6%92%9E30%E5%82%B7-%E4%B9%9D%E5%B7%B4-%E6%9A%AB%E5%81%9C%E5%85%A9%E8%BB%8A%E9%95%B7%E9%A7%95%E9%A7%9B%E8%81%B7%E5%8B%99-%E9%85%8D%E5%90%88%E8%AD%A6%E6%96%B9%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-07T08:58:59.738Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新科議員｢王妃｣自爆小學遭一群人誘拍裸照教師也有份　被威脅外流",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206624833564053504870614.jpeg/unaTRqtF8JMrv13H0ZBmyw6nfas3zu3G6fvOL-n7zi8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60419001/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B%E8%87%AA%E7%88%86%E9%81%AD%E8%AA%98%E6%8B%8D%E8%A3%B8%E7%85%A7-%E6%95%99%E5%B8%AB%E4%B9%9F%E6%9C%89%E4%BB%BD",
-    "timestamp": "2026-12-07T08:48:06.097Z",
     "strategy": ".content-card__main"
   }
 ];
