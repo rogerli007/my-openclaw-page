@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T22:59:08.638Z
+// Last updated: 2026-12-07T23:19:36.714Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廣東街頭突下「鈔票雨」　疑夫妻吵架高空擲錢　2男拾近萬交警方",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206630163870126080396524.png/XYvZ1_0wxz62ntHFxXvCcmJYS72mbT_j8ONuFvDjbhY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418866/%E5%BB%A3%E6%9D%B1%E8%A1%97%E9%A0%AD%E7%AA%81%E4%B8%8B-%E9%88%94%E7%A5%A8%E9%9B%A8-%E7%96%91%E5%A4%AB%E5%A6%BB%E5%90%B5%E6%9E%B6%E9%AB%98%E7%A9%BA%E6%93%B2%E9%8C%A2-2%E7%94%B7%E6%8B%BE%E8%BF%91%E8%90%AC%E4%BA%A4%E8%AD%A6%E6%96%B9",
+    "timestamp": "2026-12-07T23:19:36.714Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "將軍澳道吊臂車墮20米深山坡　秀茂坪道往將軍澳隧道方向全線封閉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
     "timestamp": "2026-12-07T16:59:22.640Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紹伊古抵京　將出席中俄戰略安全磋商等會議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260202/1094875533801426944681459.jpeg/BXRIva2Hyu9tL9OOHhkAxAPUAVQAD8l7v5SWqb-Ulqk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419228/%E7%B4%B9%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%B8%AD%E4%BF%84%E6%88%B0%E7%95%A5%E5%AE%89%E5%85%A8%E7%A3%8B%E5%95%86%E7%AD%89%E6%9C%83%E8%AD%B0",
-    "timestamp": "2026-12-07T16:45:41.861Z",
     "strategy": ".content-card__main"
   }
 ];
