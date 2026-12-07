@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-06T23:59:01.921Z
+// Last updated: 2026-12-07T00:38:34.317Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "水瓶座男性格13大特質 | 喜歡一個人的舉動+好感暗示有這些",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230807/765229902424182784627019.jpeg/TQ_LKf0pEu6qBOFO-2iq9h13WRMRriG688Z82PPGfNg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60417919/%E6%B0%B4%E7%93%B6%E5%BA%A7%E7%94%B7%E6%80%A7%E6%A0%BC13%E5%A4%A7%E7%89%B9%E8%B3%AA-%E5%96%9C%E6%AD%A1%E4%B8%80%E5%80%8B%E4%BA%BA%E7%9A%84%E8%88%89%E5%8B%95-%E5%A5%BD%E6%84%9F%E6%9A%97%E7%A4%BA%E6%9C%89%E9%80%99%E4%BA%9B",
+    "timestamp": "2026-12-07T00:38:34.317Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港股2027上半年目標26000點｜伍禮賢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206420498112581632127839.jpeg/R8png7C2Ctdixci1iBlvSJWpngXBsIqJn9sKvJ_bCrw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418835/%E6%B1%9F%E8%8F%AF%E5%A4%A7%E4%BB%94%E9%99%B3%E8%80%80%E6%B7%99%E7%B5%90%E5%A9%9A%E5%A8%B6%E4%B8%AD%E5%AD%B8%E5%90%8C%E5%AD%B8-%E6%8B%92%E7%99%BC%E6%98%8E%E6%98%9F%E5%A4%A2%E5%81%9A%E5%85%AC%E7%AB%8B%E9%86%AB%E9%99%A2%E8%AD%B7%E5%A3%AB",
     "timestamp": "2026-12-06T17:45:04.119Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙特地標費薩利亞塔遭無人機攻擊　胡塞武裝承認責任",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206414466573406208275681.png/RFrjHESu7V7jNZm5r_l0BASwv0-pB01C7FI_mexSP5k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418839/%E6%B2%99%E7%89%B9%E5%9C%B0%E6%A8%99%E8%B2%BB%E8%96%A9%E5%88%A9%E4%BA%9E%E5%A1%94%E9%81%AD%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%94%BB%E6%93%8A-%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E6%89%BF%E8%AA%8D%E8%B2%AC%E4%BB%BB",
-    "timestamp": "2026-12-06T17:29:29.512Z",
     "strategy": ".content-card__main"
   }
 ];
