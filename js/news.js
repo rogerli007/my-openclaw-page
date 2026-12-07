@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T18:59:16.770Z
+// Last updated: 2026-12-07T19:19:12.579Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申記住劉鎮偉叮囑：每次訪問都要講出不一樣的自己",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581361725837312125463.jpeg/MIMdUfMd2dd6HHqgm1yuVzeFy7SSfggxwdiR9MHYkfQ",
+    "url": "https://www.hk01.com/01TV/60418340/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A8%98%E4%BD%8F%E5%8A%89%E9%8E%AE%E5%81%89%E5%8F%AE%E5%9B%91-%E6%AF%8F%E6%AC%A1%E8%A8%AA%E5%95%8F%E9%83%BD%E8%A6%81%E8%AC%9B%E5%87%BA%E4%B8%8D%E4%B8%80%E6%A8%A3%E7%9A%84%E8%87%AA%E5%B7%B1",
+    "timestamp": "2026-12-07T19:19:12.579Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澤連斯基訪英晤威廉王子等　貝安德確認下月交付一批遠程導彈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206723066869059584250698.png/S_MX1Zi_Y6e6utymyyo1yUguD8mFujIYrXBIcq1wSHI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419202/%E6%B7%B1%E5%9C%B3%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%81%87%E6%A5%B5%E7%AB%AF%E9%AB%98%E6%BA%AB%E9%AB%98%E6%BF%95%E5%A4%A9%E6%B0%A3-51%E4%BA%BA%E9%80%81%E9%86%AB-%E6%9C%89%E8%B7%91%E6%89%8B%E6%82%A3%E7%86%B1%E5%B0%84%E7%97%85%E5%85%A5icu",
     "timestamp": "2026-12-07T13:45:11.402Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "晚上睡不著？研究揭元兇竟是「月球引力」　高峰期讓人晚睡30分鐘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206628620794073088095126.png/4gb1bwv-3BHPr-cR6_cFmYEiiAWwjUKB6APfNOgD3zQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419039/%E6%99%9A%E4%B8%8A%E7%9D%A1%E4%B8%8D%E8%91%97-%E7%A0%94%E7%A9%B6%E6%8F%AD%E5%85%83%E5%85%87%E7%AB%9F%E6%98%AF-%E6%9C%88%E7%90%83%E5%BC%95%E5%8A%9B-%E9%AB%98%E5%B3%B0%E6%9C%9F%E8%AE%93%E4%BA%BA%E6%99%9A%E7%9D%A130%E5%88%86%E9%90%98",
-    "timestamp": "2026-12-07T13:33:04.800Z",
     "strategy": ".content-card__main"
   }
 ];
