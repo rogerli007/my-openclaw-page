@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T01:59:25.749Z
+// Last updated: 2026-12-07T02:58:54.535Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "NordVPN 78% off限時優惠碼！解鎖ChatGPT海外功能與日本搶飛攻略",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204775959706734592953614.jpeg/DP79zSgfiar7MJ64DkH3Em9urr-OnK3iFkWAoxZFgKM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416999/nordvpn-78-off%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E7%A2%BC-%E8%A7%A3%E9%8E%96chatgpt%E6%B5%B7%E5%A4%96%E5%8A%9F%E8%83%BD%E8%88%87%E6%97%A5%E6%9C%AC%E6%90%B6%E9%A3%9B%E6%94%BB%E7%95%A5",
+    "timestamp": "2026-12-07T02:58:54.535Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "狂搖猛扯兼尿片塞嘴阻喊　深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
     "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
     "timestamp": "2026-12-06T19:29:33.272Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205577338016763904812940.jpeg/OtsbhHRDMH4i6PsYL-_xegzRRmhRVGvI7YxiNu2MYjY",
-    "url": "https://www.hk01.com/01TV/60418326/%E6%96%B9%E5%8A%9B%E7%94%B3%E6%89%BF%E5%8F%97%E5%A4%9A%E6%96%B9%E5%A3%93%E5%8A%9B-%E6%9B%BE%E9%81%AD%E5%B0%8D%E9%9D%A2%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%8F%AB-%E9%A3%9F%E5%B1%8E-%E5%92%AC%E7%89%99%E6%92%90%E4%BD%8F",
-    "timestamp": "2026-12-06T19:18:02.886Z",
     "strategy": ".content-card__main"
   }
 ];
