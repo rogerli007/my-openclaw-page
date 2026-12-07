@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T05:36:09.953Z
+// Last updated: 2026-12-07T05:47:44.591Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "泰國壽司郎吞拿魚壽司疑現活蟲 嚴重恐引發胃穿孔敗血症",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206601020369539072410635.jpeg/pCsDNtwTquMl06W4CKbdxIIwbwRGgMLYHGIyaBxiMmg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418810/%E6%B3%B0%E5%9C%8B%E5%A3%BD%E5%8F%B8%E9%83%8E%E5%90%9E%E6%8B%BF%E9%AD%9A%E5%A3%BD%E5%8F%B8%E7%96%91%E7%8F%BE%E6%B4%BB%E8%9F%B2-%E5%9A%B4%E9%87%8D%E6%81%90%E5%BC%95%E7%99%BC%E8%83%83%E7%A9%BF%E5%AD%94%E6%95%97%E8%A1%80%E7%97%87",
+    "timestamp": "2026-12-07T05:47:44.591Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "財政預算案2027｜陳茂波：已展開籌備　料本年度綜合帳目錄盈餘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206492546692288512430592.jpeg/tuzLiswUOuhD8wW7MuGN4ebpHhn2XLCYE_uGiRP7hok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418848/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%9B%BB%E5%96%AE%E8%BB%8A%E8%BC%95%E8%B2%A8%E8%BB%8A%E7%9B%B8%E6%92%9E-46%E6%AD%B2%E9%90%B5%E9%A8%8E%E5%A3%AB%E9%80%A3%E4%BA%BA%E5%B8%B6%E8%BB%8A%E5%80%92%E5%9C%B0-%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
     "timestamp": "2026-12-06T22:45:04.865Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "十大屋苑周末10宗成交　創14周新高　買家年底加快入市",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250217/968225726950019072340968.jpeg/56vWwe7I1md5_U0GGUspuH7Iy7N54roBjPy1oLr8taA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60418821/%E5%8D%81%E5%A4%A7%E5%B1%8B%E8%8B%91%E5%91%A8%E6%9C%AB10%E5%AE%97%E6%88%90%E4%BA%A4-%E5%89%B514%E5%91%A8%E6%96%B0%E9%AB%98-%E8%B2%B7%E5%AE%B6%E5%B9%B4%E5%BA%95%E5%8A%A0%E5%BF%AB%E5%85%A5%E5%B8%82",
-    "timestamp": "2026-12-06T22:18:57.912Z",
     "strategy": ".content-card__main"
   }
 ];
