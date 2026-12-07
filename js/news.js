@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T09:38:41.940Z
+// Last updated: 2026-12-07T09:58:53.886Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "團結香港基金倡發展三類可再生能源　善用北都閒置土地建太陽能場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206647958716551168021763.jpeg/RpmhWvF9O-jlT8yKTW_UzMP5qn2tSI-RSIR3q22Ed6s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419061/%E5%9C%98%E7%B5%90%E9%A6%99%E6%B8%AF%E5%9F%BA%E9%87%91%E5%80%A1%E7%99%BC%E5%B1%95%E4%B8%89%E9%A1%9E%E5%8F%AF%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90-%E5%96%84%E7%94%A8%E5%8C%97%E9%83%BD%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E5%BB%BA%E5%A4%AA%E9%99%BD%E8%83%BD%E5%A0%B4",
+    "timestamp": "2026-12-07T09:58:53.886Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "垃圾桶執到寶！美31歲男欠下巨債靠拾荒「年賺14萬美元」逆轉人生",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204775959706734592953614.jpeg/DP79zSgfiar7MJ64DkH3Em9urr-OnK3iFkWAoxZFgKM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60416999/nordvpn-78-off%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E7%A2%BC-%E8%A7%A3%E9%8E%96chatgpt%E6%B5%B7%E5%A4%96%E5%8A%9F%E8%83%BD%E8%88%87%E6%97%A5%E6%9C%AC%E6%90%B6%E9%A3%9B%E6%94%BB%E7%95%A5",
     "timestamp": "2026-12-07T02:58:54.535Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "狂搖猛扯兼尿片塞嘴阻喊　深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206354039541862400865034.jpeg/-YKDUF0ymAKdKkghxICX_lxqqSWnev1y2riO-dq4jvk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60418813/%E7%8B%82%E6%90%96%E7%8C%9B%E6%89%AF%E5%85%BC%E5%B0%BF%E7%89%87%E5%A1%9E%E5%98%B4%E9%98%BB%E5%96%8A-%E6%B7%B1%E5%9C%B3%E9%AB%98%E8%96%AA%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E6%97%A5%E6%97%A5%E6%96%BD%E6%9A%B4%E8%87%B4%E5%AC%B0%E5%85%92%E8%85%A6%E5%87%BA%E8%A1%80",
-    "timestamp": "2026-12-07T01:59:25.749Z",
     "strategy": ".content-card__main"
   }
 ];
