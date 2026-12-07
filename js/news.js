@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T00:38:34.317Z
+// Last updated: 2026-12-07T01:01:28.347Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "太子非華裔男街頭遭3男襲擊　歹徒乘私家車逃　警列傷人調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206532297151483904809531.jpeg/UrhaX23L2KIhqa0KhGU8dloY7tIhpR0EBGmolQRpqJU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418855/%E5%A4%AA%E5%AD%90%E9%9D%9E%E8%8F%AF%E8%A3%94%E7%94%B7%E8%A1%97%E9%A0%AD%E9%81%AD3%E7%94%B7%E8%A5%B2%E6%93%8A-%E6%AD%B9%E5%BE%92%E4%B9%98%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%80%83-%E8%AD%A6%E5%88%97%E5%82%B7%E4%BA%BA%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-07T01:01:28.347Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "水瓶座男性格13大特質 | 喜歡一個人的舉動+好感暗示有這些",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260104/1084461309090598912076518.jpeg/vcf05kj4CsYxmeM3cKZhnRKP32zKb2wUz108o89dPKM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418840/%E7%BE%8E%E5%8F%83%E8%AD%B0%E9%99%A2%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98-%E4%B8%8D%E6%96%BC2028%E5%B9%B4%E5%B0%8B%E6%B1%82%E9%80%A3%E4%BB%BB-%E6%98%AF%E4%BA%A4%E6%A3%92%E9%81%A9%E7%95%B6%E6%99%82%E6%A9%9F",
     "timestamp": "2026-12-06T18:31:51.526Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "江華大仔陳耀淙結婚娶中學同學  拒發明星夢做公立醫院護士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206420498112581632127839.jpeg/R8png7C2Ctdixci1iBlvSJWpngXBsIqJn9sKvJ_bCrw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418835/%E6%B1%9F%E8%8F%AF%E5%A4%A7%E4%BB%94%E9%99%B3%E8%80%80%E6%B7%99%E7%B5%90%E5%A9%9A%E5%A8%B6%E4%B8%AD%E5%AD%B8%E5%90%8C%E5%AD%B8-%E6%8B%92%E7%99%BC%E6%98%8E%E6%98%9F%E5%A4%A2%E5%81%9A%E5%85%AC%E7%AB%8B%E9%86%AB%E9%99%A2%E8%AD%B7%E5%A3%AB",
-    "timestamp": "2026-12-06T17:45:04.119Z",
     "strategy": ".content-card__main"
   }
 ];
