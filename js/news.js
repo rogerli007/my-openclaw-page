@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T17:30:18.198Z
+// Last updated: 2026-12-07T17:45:41.445Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "法國回應學生示威　增設6萬高等教育名額　擴大學生補助等",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206775781968056320218507.jpeg/LT3UoDKJ7NyWbZnCO0PMsTqmfbb32PM3i4EknouBJJ4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419230/%E6%B3%95%E5%9C%8B%E5%9B%9E%E6%87%89%E5%AD%B8%E7%94%9F%E7%A4%BA%E5%A8%81-%E5%A2%9E%E8%A8%AD6%E8%90%AC%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A1%8D-%E6%93%B4%E5%A4%A7%E5%AD%B8%E7%94%9F%E8%A3%9C%E5%8A%A9%E7%AD%89",
+    "timestamp": "2026-12-07T17:45:41.445Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "法國回應學生示威　增設6萬高等教育名額　擴大學生補助等",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206604320900911104580637.jpeg/ivN3c-kXC5cOEFmj1-x1dLY27AvMFuJHgdbtJYHW7SU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60418933/%E8%8E%8A%E6%80%9D%E6%95%8F%E8%87%AA%E7%88%86%E9%81%AD%E5%89%8D%E5%A4%AB%E5%80%9F%E9%A1%8C%E7%99%BC%E6%8F%AE%E9%80%BC%E9%9B%A2%E5%A9%9A-%E6%89%93%E5%A4%9A%E5%B9%BE%E9%80%9A%E8%80%81%E5%85%AC%E9%9B%BB%E8%A9%B1%E7%AB%9F%E6%88%90%E5%B0%8E%E7%81%AB%E7%B7%9A",
     "timestamp": "2026-12-07T12:25:09.168Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Tesla美股盤前急瀉逾9%　宣布終止收購SpaceX談判",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261120/1200392120427614208142598.jpeg/dIZIWwFb2ngYZswnN-r5oynjcXO8xH-8UfnsDlH57A4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419193/tesla%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D%E6%80%A5%E7%80%89%E9%80%BE9-%E5%AE%A3%E5%B8%83%E7%B5%82%E6%AD%A2%E6%94%B6%E8%B3%BCspacex%E8%AB%87%E5%88%A4",
-    "timestamp": "2026-12-07T11:59:18.165Z",
     "strategy": ".content-card__main"
   }
 ];
