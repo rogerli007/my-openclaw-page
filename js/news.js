@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T21:30:12.036Z
+// Last updated: 2026-12-07T21:45:24.672Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
+    "timestamp": "2026-12-07T21:45:24.672Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206743954549116928450987.jpeg/g-GIV1g-WbuMjjacx_WloO1HRhnKbsHq1Z3NydWdzck?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419214/%E6%A5%8A%E5%8D%83%E5%AC%85%E8%AB%87%E9%99%B3%E6%85%A7%E7%90%B3-%E9%A0%92%E7%8D%8E%E7%A6%AE%E8%AB%96-%E7%BF%BBhit-%E4%BB%A5-gta-%E7%82%BA%E5%96%BB-%E9%83%BD%E4%BF%82%E4%B8%80%E5%A0%B4%E9%81%8A%E6%88%B2",
     "timestamp": "2026-12-07T15:45:54.128Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "73歲阿B鍾鎮濤高調官宣中山置業　紅地氈步入場榮升「明星業主」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206689745371926528135098.jpeg/AcJ3g1Brkx7pTDPC6vVHjjIoSXvjppf4cKaoLXCmqC0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419176/73%E6%AD%B2%E9%98%BFb%E9%8D%BE%E9%8E%AE%E6%BF%A4%E9%AB%98%E8%AA%BF%E5%AE%98%E5%AE%A3%E4%B8%AD%E5%B1%B1%E7%BD%AE%E6%A5%AD-%E7%B4%85%E5%9C%B0%E6%B0%88%E6%AD%A5%E5%85%A5%E5%A0%B4%E6%A6%AE%E5%8D%87-%E6%98%8E%E6%98%9F%E6%A5%AD%E4%B8%BB",
-    "timestamp": "2026-12-07T15:20:44.215Z",
     "strategy": ".content-card__main"
   }
 ];
