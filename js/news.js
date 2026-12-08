@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T01:32:30.502Z
+// Last updated: 2026-12-08T01:48:20.303Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "普林斯頓華人博士被ICE羈押兩周後獲釋　救她的竟不是名校履歷？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206663227564363776163820.jpeg/wevjEuN1TuzCim53jn-rjuyht1ffW1fnYPrOiGD6zog?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419109/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A0%93%E8%8F%AF%E4%BA%BA%E5%8D%9A%E5%A3%AB%E8%A2%ABice%E7%BE%88%E6%8A%BC%E5%85%A9%E5%91%A8%E5%BE%8C%E7%8D%B2%E9%87%8B-%E6%95%91%E5%A5%B9%E7%9A%84%E7%AB%9F%E4%B8%8D%E6%98%AF%E5%90%8D%E6%A0%A1%E5%B1%A5%E6%AD%B7",
+    "timestamp": "2026-12-08T01:48:20.303Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新疆婚禮伴郎伴娘行紅毯似康城影展　超模氣場吸千萬人圍觀｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206788164358770688786091.jpeg/BU3iQTWI4BNjMEeMUnSVf1-WdRFsfCCX7rClye6wpck?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419234/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%A8%AA%E8%8B%B1%E6%99%A4%E5%A8%81%E5%BB%89%E7%8E%8B%E5%AD%90%E7%AD%89-%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%A2%BA%E8%AA%8D%E4%B8%8B%E6%9C%88%E4%BA%A4%E4%BB%98%E4%B8%80%E6%89%B9%E9%81%A0%E7%A8%8B%E5%B0%8E%E5%BD%88",
     "timestamp": "2026-12-07T18:59:16.770Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澤連斯基訪英晤威廉王子等　貝安德確認下月交付一批遠程導彈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206788164358770688786091.jpeg/BU3iQTWI4BNjMEeMUnSVf1-WdRFsfCCX7rClye6wpck?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419234/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%A8%AA%E8%8B%B1%E6%99%A4%E5%A8%81%E5%BB%89%E7%8E%8B%E5%AD%90%E7%AD%89-%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%A2%BA%E8%AA%8D%E4%B8%8B%E6%9C%88%E4%BA%A4%E4%BB%98%E4%B8%80%E6%89%B9%E9%81%A0%E7%A8%8B%E5%B0%8E%E5%BD%88",
-    "timestamp": "2026-12-07T18:42:09.270Z",
     "strategy": ".content-card__main"
   }
 ];
