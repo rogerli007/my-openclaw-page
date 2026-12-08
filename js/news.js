@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T03:35:15.467Z
+// Last updated: 2026-12-08T03:46:04.609Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "破邊洲擬收費｜環團：旅客收費應較本地人高　倡全年實施助保育",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20210918/515885929466957824271495.jpeg/HbbfRfmEml5aks_eUTH0G5wnuoS0ihRk-El7nPhJe5w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419290/%E7%A0%B4%E9%82%8A%E6%B4%B2%E6%93%AC%E6%94%B6%E8%B2%BB-%E7%92%B0%E5%9C%98-%E6%97%85%E5%AE%A2%E6%94%B6%E8%B2%BB%E6%87%89%E8%BC%83%E6%9C%AC%E5%9C%B0%E4%BA%BA%E9%AB%98-%E5%80%A1%E5%85%A8%E5%B9%B4%E5%AF%A6%E6%96%BD%E5%8A%A9%E4%BF%9D%E8%82%B2",
+    "timestamp": "2026-12-08T03:46:04.609Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新世界明年推北都、將軍澳共4000伙　K11 MUSEA銷售升40%創新高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
     "timestamp": "2026-12-07T21:45:24.672Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
-    "timestamp": "2026-12-07T21:30:12.036Z",
     "strategy": ".content-card__main"
   }
 ];
