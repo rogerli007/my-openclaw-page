@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T12:25:26.845Z
+// Last updated: 2026-12-08T12:40:56.088Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冷鋒｜Heattech保暖發熱內衣推薦2026：UNIQLO、BALENO回購率高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207043445697286144085436.jpeg/btlGzc4xleRzN68AQXdyqLvnyGYfLsaxAvOCEwLzghM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60419472/%E5%86%B7%E9%8B%92-heattech%E4%BF%9D%E6%9A%96%E7%99%BC%E7%86%B1%E5%85%A7%E8%A1%A3%E6%8E%A8%E8%96%A62026-uniqlo-baleno%E5%9B%9E%E8%B3%BC%E7%8E%87%E9%AB%98",
+    "timestamp": "2026-12-08T12:40:56.088Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北京加油站｢神還原｣GTA6場景爆紅　民眾凌晨4點排隊打卡驚動城管",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260429/1126170526038364160716950.jpeg/iuZSZZhSTdBdIlx-CT3HeKncmGeqvf0dkwdBoJMHQaA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60419376/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E7%AB%8B%E6%B3%95%E6%9C%83-%E8%B2%A1%E6%94%BF%E5%8F%B8%E5%8F%B8%E9%95%B7%E6%98%8E%E5%B9%B42-24%E7%99%BC%E8%A1%A8%E6%96%B0%E4%B8%80%E4%BB%BD%E9%A0%90%E7%AE%97%E6%A1%88",
     "timestamp": "2026-12-08T05:59:07.347Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案｜鄺球廣州公司用蔡天鳳電話鄺港智電郵　茶餐廳無紀錄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206962801990438912291457.jpeg/nnCx_EZNAnt6xEIesTRK4VtTv4gGcNspEVPp8RFT6fE",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419363/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E7%90%83%E5%BB%A3%E5%B7%9E%E5%85%AC%E5%8F%B8%E7%94%A8%E8%94%A1%E5%A4%A9%E9%B3%B3%E9%9B%BB%E8%A9%B1%E9%84%BA%E6%B8%AF%E6%99%BA%E9%9B%BB%E9%83%B5-%E8%8C%B6%E9%A4%90%E5%BB%B3%E7%84%A1%E7%B4%80%E9%8C%84",
-    "timestamp": "2026-12-08T05:45:50.253Z",
     "strategy": ".content-card__main"
   }
 ];
