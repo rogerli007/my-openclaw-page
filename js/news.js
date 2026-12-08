@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T03:46:04.609Z
+// Last updated: 2026-12-08T03:59:09.784Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩折機票！內地民航換季大劈價　深圳飛多地單程低於¥250",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935036289355776908537.jpeg/h9Y6nEvMPK74-bIaDfl9XVy8s5MTcbPTgZDEk4GQxJM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8C%97%E4%B8%8A%E5%BB%A3%E6%9D%B1/60419300/%E5%85%A9%E6%8A%98%E6%A9%9F%E7%A5%A8-%E5%85%A7%E5%9C%B0%E6%B0%91%E8%88%AA%E6%8F%9B%E5%AD%A3%E5%A4%A7%E5%8A%88%E5%83%B9-%E6%B7%B1%E5%9C%B3%E9%A3%9B%E5%A4%9A%E5%9C%B0%E5%96%AE%E7%A8%8B%E4%BD%8E%E6%96%BC-250",
+    "timestamp": "2026-12-08T03:59:09.784Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "破邊洲擬收費｜環團：旅客收費應較本地人高　倡全年實施助保育",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206846439062376448651973.jpeg/v-AgfmX5D7ObnhAvJDZ5igndYFqWRO9rDrOzmg6zs5o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419237/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%9C%89%E5%B9%BE%E9%99%A3%E9%A9%9F%E9%9B%A8%E6%B2%BF%E5%B2%B8%E6%9C%89%E9%9C%A7-%E6%9C%80%E9%AB%9827%E5%BA%A6-%E6%98%8E%E6%97%A5%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E",
     "timestamp": "2026-12-07T21:59:05.533Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
-    "timestamp": "2026-12-07T21:45:24.672Z",
     "strategy": ".content-card__main"
   }
 ];
