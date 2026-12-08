@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T11:59:00.495Z
+// Last updated: 2026-12-08T12:25:26.845Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北京加油站｢神還原｣GTA6場景爆紅　民眾凌晨4點排隊打卡驚動城管",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207066391803334656964082.png/G1bsP6iT8CuJ1zMV9k9SlyDhys8HDC_Br-xGGK_sRhg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419620/%E5%8C%97%E4%BA%AC%E5%8A%A0%E6%B2%B9%E7%AB%99-%E7%A5%9E%E9%82%84%E5%8E%9F-gta6%E5%A0%B4%E6%99%AF%E7%88%86%E7%B4%85-%E6%B0%91%E7%9C%BE%E5%87%8C%E6%99%A84%E9%BB%9E%E6%8E%92%E9%9A%8A%E6%89%93%E5%8D%A1%E9%A9%9A%E5%8B%95%E5%9F%8E%E7%AE%A1",
+    "timestamp": "2026-12-08T12:25:26.845Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "錦綉花園失水｜專家確認水管老化要更換　水務署：拖延工程或截水",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206962801990438912291457.jpeg/nnCx_EZNAnt6xEIesTRK4VtTv4gGcNspEVPp8RFT6fE",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419363/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E7%90%83%E5%BB%A3%E5%B7%9E%E5%85%AC%E5%8F%B8%E7%94%A8%E8%94%A1%E5%A4%A9%E9%B3%B3%E9%9B%BB%E8%A9%B1%E9%84%BA%E6%B8%AF%E6%99%BA%E9%9B%BB%E9%83%B5-%E8%8C%B6%E9%A4%90%E5%BB%B3%E7%84%A1%E7%B4%80%E9%8C%84",
     "timestamp": "2026-12-08T05:45:50.253Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金球獎2027入圍名單｜路蘭《奧德賽》奪9提名領跑　全度妍爭影后",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206936440848519168425731.png/bgogrpBs5-kOkjrX5zAqhxmTb6eji4wnoT3nX6E9518?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419317/%E9%87%91%E7%90%83%E7%8D%8E2027%E5%85%A5%E5%9C%8D%E5%90%8D%E5%96%AE-%E8%B7%AF%E8%98%AD-%E5%A5%A7%E5%BE%B7%E8%B3%BD-%E5%A5%AA9%E6%8F%90%E5%90%8D%E9%A0%98%E8%B7%91-%E5%85%A8%E5%BA%A6%E5%A6%8D%E7%88%AD%E5%BD%B1%E5%90%8E",
-    "timestamp": "2026-12-08T05:20:54.919Z",
     "strategy": ".content-card__main"
   }
 ];
