@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T22:59:11.801Z
+// Last updated: 2026-12-08T23:19:28.008Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "逆倫謀財！日女為奪產多次下毒圖殺害70歲父　致父腎衰竭終落網",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206950497185959936492617.png/AnG-G4QrM0aC7rSVjtM3JVbddnrq_SoZMzlcBzM5XAc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419308/%E9%80%86%E5%80%AB%E8%AC%80%E8%B2%A1-%E6%97%A5%E5%A5%B3%E7%82%BA%E5%A5%AA%E7%94%A2%E5%A4%9A%E6%AC%A1%E4%B8%8B%E6%AF%92%E5%9C%96%E6%AE%BA%E5%AE%B370%E6%AD%B2%E7%88%B6-%E8%87%B4%E7%88%B6%E8%85%8E%E8%A1%B0%E7%AB%AD%E7%B5%82%E8%90%BD%E7%B6%B2",
+    "timestamp": "2026-12-08T23:19:28.008Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "走出爺孫戀被騙陰霾！李龍基自誇皮膚滑溜　淨身出戶情史全曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207109370203344896814062.jpeg/vNt6FnrI-EPYWtTNhol9kURPaXLVCFAXYV-l0ERfpdA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419670/%E5%AE%8F%E7%A6%8F%E8%8B%91%E6%A5%AD%E4%B8%BB%E5%A4%A7%E6%9C%83-%E6%94%BF%E5%BA%9C%E6%B4%BE%E5%93%A1%E5%87%BA%E5%B8%AD%E6%8A%95%E7%A5%A8-%E6%B0%91%E6%94%BF%E7%A2%BA%E8%AA%8D%E9%81%B8%E7%A5%A8%E5%AE%89%E6%8E%92%E7%AC%A6%E6%B3%95%E4%BE%8B%E8%A6%81%E6%B1%82",
     "timestamp": "2026-12-08T17:29:57.305Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "曼城罪成958頁報告出爐 隨時被罰「降上降」 班主脫罪或成逃生門",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207140749670354944765321.jpeg/DXJhyg9rh8-O3jFK05kP9mrvW_bSJXsehlWmGYZVphk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419650/%E6%9B%BC%E5%9F%8E%E7%BD%AA%E6%88%90958%E9%A0%81%E5%A0%B1%E5%91%8A%E5%87%BA%E7%88%90-%E9%9A%A8%E6%99%82%E8%A2%AB%E7%BD%B0-%E9%99%8D%E4%B8%8A%E9%99%8D-%E7%8F%AD%E4%B8%BB%E8%84%AB%E7%BD%AA%E6%88%96%E6%88%90%E9%80%83%E7%94%9F%E9%96%80",
-    "timestamp": "2026-12-08T17:19:15.462Z",
     "strategy": ".content-card__main"
   }
 ];
