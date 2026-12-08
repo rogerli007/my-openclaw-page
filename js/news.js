@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T07:20:52.691Z
+// Last updated: 2026-12-08T07:31:42.870Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "滙豐稱客戶英國遭盜提款　與網絡攻擊及筲箕灣ATM加裝讀卡器無關",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162334748282982400389417.jpeg/FNDr_XqfDpfTnac4Mbqrdv5RgvAqwcfjWKx1klisdZI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419441/%E6%BB%99%E8%B1%90%E7%A8%B1%E5%AE%A2%E6%88%B6%E8%8B%B1%E5%9C%8B%E9%81%AD%E7%9B%9C%E6%8F%90%E6%AC%BE-%E8%88%87%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E5%8F%8A%E7%AD%B2%E7%AE%95%E7%81%A3atm%E5%8A%A0%E8%A3%9D%E8%AE%80%E5%8D%A1%E5%99%A8%E7%84%A1%E9%97%9C",
+    "timestamp": "2026-12-08T07:31:42.870Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "運動錶罕見鉑金材質！朗格ODYSSEUS鉑金950款首配鉑金扣橡膠帶",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206663227564363776163820.jpeg/wevjEuN1TuzCim53jn-rjuyht1ffW1fnYPrOiGD6zog?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419109/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A0%93%E8%8F%AF%E4%BA%BA%E5%8D%9A%E5%A3%AB%E8%A2%ABice%E7%BE%88%E6%8A%BC%E5%85%A9%E5%91%A8%E5%BE%8C%E7%8D%B2%E9%87%8B-%E6%95%91%E5%A5%B9%E7%9A%84%E7%AB%9F%E4%B8%8D%E6%98%AF%E5%90%8D%E6%A0%A1%E5%B1%A5%E6%AD%B7",
     "timestamp": "2026-12-08T01:48:20.303Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新疆婚禮伴郎伴娘行紅毯似康城影展　超模氣場吸千萬人圍觀｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733357845581824893206.jpeg/XcHBp_VulFyXADSf5b9EYDl4vPm4HgpAiUT88IlE_PA",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419212/%E6%96%B0%E7%96%86%E5%A9%9A%E7%A6%AE%E4%BC%B4%E9%83%8E%E4%BC%B4%E5%A8%98%E8%A1%8C%E7%B4%85%E6%AF%AF%E4%BC%BC%E5%BA%B7%E5%9F%8E%E5%BD%B1%E5%B1%95-%E8%B6%85%E6%A8%A1%E6%B0%A3%E5%A0%B4%E5%90%B8%E5%8D%83%E8%90%AC%E4%BA%BA%E5%9C%8D%E8%A7%80-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-08T01:32:30.502Z",
     "strategy": ".content-card__main"
   }
 ];
