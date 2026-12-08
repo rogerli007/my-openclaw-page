@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T05:20:54.919Z
+// Last updated: 2026-12-08T05:45:50.253Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜鄺球廣州公司用蔡天鳳電話鄺港智電郵　茶餐廳無紀錄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206962801990438912291457.jpeg/nnCx_EZNAnt6xEIesTRK4VtTv4gGcNspEVPp8RFT6fE",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419363/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E7%90%83%E5%BB%A3%E5%B7%9E%E5%85%AC%E5%8F%B8%E7%94%A8%E8%94%A1%E5%A4%A9%E9%B3%B3%E9%9B%BB%E8%A9%B1%E9%84%BA%E6%B8%AF%E6%99%BA%E9%9B%BB%E9%83%B5-%E8%8C%B6%E9%A4%90%E5%BB%B3%E7%84%A1%E7%B4%80%E9%8C%84",
+    "timestamp": "2026-12-08T05:45:50.253Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金球獎2027入圍名單｜路蘭《奧德賽》奪9提名領跑　全度妍爭影后",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206789221914775552325769.jpeg/zHxokcEbOggZ9svDF6iuKT4NkiHq2N1SwdsMA8HbDAM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419236/%E8%AC%9D%E6%9D%B1%E9%96%94%E6%96%B0%E5%A5%B3%E5%8F%8B%E6%9B%9D%E5%85%89-%E8%88%87%E9%95%B7%E9%AB%AE%E7%BE%8E%E5%A5%B3%E4%B8%A6%E8%82%A9%E6%92%90%E5%82%98%E6%83%85%E4%BE%B6%E8%A3%9D%E4%BD%8E%E8%AA%BF%E6%94%BE%E9%96%83",
     "timestamp": "2026-12-07T23:59:07.417Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西方道德光環褪色　跨國企業被迫走向供應鏈「雙軌制」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/2066536/org/b21b80957235fc57528960cba2bbca08.jpg/0Wigyvi_RRNjwMm1w3PJPfTKpIjEbP0L519w8-dfcPM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60419201/%E8%A5%BF%E6%96%B9%E9%81%93%E5%BE%B7%E5%85%89%E7%92%B0%E8%A4%AA%E8%89%B2-%E8%B7%A8%E5%9C%8B%E4%BC%81%E6%A5%AD%E8%A2%AB%E8%BF%AB%E8%B5%B0%E5%90%91%E4%BE%9B%E6%87%89%E9%8F%88-%E9%9B%99%E8%BB%8C%E5%88%B6",
-    "timestamp": "2026-12-07T23:45:24.830Z",
     "strategy": ".content-card__main"
   }
 ];
