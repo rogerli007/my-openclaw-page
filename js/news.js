@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T12:59:06.420Z
+// Last updated: 2026-12-08T13:20:44.904Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "古洞北安老院爆疥瘡群組　7名院友感染　衞生防護中心：密切監察",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207072869687758848482560.jpeg/n6BaQ_1ZCcdMcIq9EwroWLf2_8sCiA--hmAcOoZgHDo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419631/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%AE%89%E8%80%81%E9%99%A2%E7%88%86%E7%96%A5%E7%98%A1%E7%BE%A4%E7%B5%84-7%E5%90%8D%E9%99%A2%E5%8F%8B%E6%84%9F%E6%9F%93-%E8%A1%9E%E7%94%9F%E9%98%B2%E8%AD%B7%E4%B8%AD%E5%BF%83-%E5%AF%86%E5%88%87%E7%9B%A3%E5%AF%9F",
+    "timestamp": "2026-12-08T13:20:44.904Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "疑曾咬死2人　印度12歲猛虎逃出動物園闖公路　全區急封路停課",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985916963360768571623.png/QAVAikgQU3OZew9Z1uiorfFz_uKDDYcnGfj8gRn4_IE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419426/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E5%85%AC%E8%B7%AF%E4%B9%9D%E5%B7%B4%E8%88%87%E8%B2%A8%E8%BB%8A%E7%9B%B8%E6%92%9E%E5%BE%8C-%E5%89%B7%E4%B8%8A%E7%9F%B3%E5%A3%86-%E8%87%B3%E5%B0%919%E4%BA%BA%E5%8F%97%E5%82%B7",
     "timestamp": "2026-12-08T07:02:20.813Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美孚炒栗子車仔檔獲讚有人情味　街坊憶病後買蛋獲暖心送多幾粒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206976546913390592538192.jpeg/N9nPpp7ejk8gn-SPu9nHPGUb1AE9rNaPrc218q3NtfI?v=w1920r16_9",
-    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60419393/%E7%BE%8E%E5%AD%9A%E7%82%92%E6%A0%97%E5%AD%90%E8%BB%8A%E4%BB%94%E6%AA%94%E7%8D%B2%E8%AE%9A%E6%9C%89%E4%BA%BA%E6%83%85%E5%91%B3-%E8%A1%97%E5%9D%8A%E6%86%B6%E7%97%85%E5%BE%8C%E8%B2%B7%E8%9B%8B%E7%8D%B2%E6%9A%96%E5%BF%83%E9%80%81%E5%A4%9A%E5%B9%BE%E7%B2%92",
-    "timestamp": "2026-12-08T06:27:26.512Z",
     "strategy": ".content-card__main"
   }
 ];
