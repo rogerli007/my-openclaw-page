@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T06:27:26.512Z
+// Last updated: 2026-12-08T07:02:20.813Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "將軍澳隧道公路九巴與貨車相撞後　剷上石壆　至少9人受傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985916963360768571623.png/QAVAikgQU3OZew9Z1uiorfFz_uKDDYcnGfj8gRn4_IE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419426/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E5%85%AC%E8%B7%AF%E4%B9%9D%E5%B7%B4%E8%88%87%E8%B2%A8%E8%BB%8A%E7%9B%B8%E6%92%9E%E5%BE%8C-%E5%89%B7%E4%B8%8A%E7%9F%B3%E5%A3%86-%E8%87%B3%E5%B0%919%E4%BA%BA%E5%8F%97%E5%82%B7",
+    "timestamp": "2026-12-08T07:02:20.813Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美孚炒栗子車仔檔獲讚有人情味　街坊憶病後買蛋獲暖心送多幾粒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733357845581824893206.jpeg/XcHBp_VulFyXADSf5b9EYDl4vPm4HgpAiUT88IlE_PA",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419212/%E6%96%B0%E7%96%86%E5%A9%9A%E7%A6%AE%E4%BC%B4%E9%83%8E%E4%BC%B4%E5%A8%98%E8%A1%8C%E7%B4%85%E6%AF%AF%E4%BC%BC%E5%BA%B7%E5%9F%8E%E5%BD%B1%E5%B1%95-%E8%B6%85%E6%A8%A1%E6%B0%A3%E5%A0%B4%E5%90%B8%E5%8D%83%E8%90%AC%E4%BA%BA%E5%9C%8D%E8%A7%80-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-08T01:21:40.056Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "65歲梁安琪孖名廚三姐歎爆膏大閘蟹　貴氣逼人凍齡外貌零老態",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206727357683994624218943.jpeg/fpp9FxcVH4cd2NEV3mWWRY58xtgSJ_IyMC675zAuu-c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419209/65%E6%AD%B2%E6%A2%81%E5%AE%89%E7%90%AA%E5%AD%96%E5%90%8D%E5%BB%9A%E4%B8%89%E5%A7%90%E6%AD%8E%E7%88%86%E8%86%8F%E5%A4%A7%E9%96%98%E8%9F%B9-%E8%B2%B4%E6%B0%A3%E9%80%BC%E4%BA%BA%E5%87%8D%E9%BD%A1%E5%A4%96%E8%B2%8C%E9%9B%B6%E8%80%81%E6%85%8B",
-    "timestamp": "2026-12-08T00:57:22.415Z",
     "strategy": ".content-card__main"
   }
 ];
