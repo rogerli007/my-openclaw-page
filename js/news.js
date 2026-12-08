@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T04:21:57.798Z
+// Last updated: 2026-12-08T04:33:36.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "小米發佈會12.10登場：小米18標準版看齊Pro級規格！最快年底抵港",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935819709845504874591.jpeg/yN4uom40QObBn-vB6BYWg69_VMNcO9jrZY3bdWWN23U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60419292/%E5%B0%8F%E7%B1%B3%E7%99%BC%E4%BD%88%E6%9C%8312-10%E7%99%BB%E5%A0%B4-%E5%B0%8F%E7%B1%B318%E6%A8%99%E6%BA%96%E7%89%88%E7%9C%8B%E9%BD%8Apro%E7%B4%9A%E8%A6%8F%E6%A0%BC-%E6%9C%80%E5%BF%AB%E5%B9%B4%E5%BA%95%E6%8A%B5%E6%B8%AF",
+    "timestamp": "2026-12-08T04:33:36.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩1個月中2次三獎贏$12萬！幸運兒揭投注前做2事：好人有好報",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733270272708608751432.jpeg/SjavR6EClaIxHxZNicMc7WNad94BZ4qJcc9_TnHPf04?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419120/%E7%8E%8B%E5%96%9C%E6%8F%AD-%E7%83%88%E7%81%AB%E9%9B%84%E5%BF%83ii-%E9%BB%91%E5%B9%95-%E8%BD%9F%E4%B8%80%E7%B4%B0%E7%AF%80%E5%85%A8%E9%8C%AF%E5%AE%B3%E6%85%98%E5%BC%B5%E5%8F%AF%E9%A0%A4-%E5%A0%B4%E6%88%B2x%E6%95%A3%E6%99%92",
     "timestamp": "2026-12-07T22:45:33.852Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "常盤貴子訪港悼張國榮　憶哥哥教應付狗仔隊　最愛食小籠包｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206803228889452544253186.jpeg/Af12IvRY3bfoahL1MdSnR7c6xE2UIhFfgyYNUIMmDVA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419239/%E5%B8%B8%E7%9B%A4%E8%B2%B4%E5%AD%90%E8%A8%AA%E6%B8%AF%E6%82%BC%E5%BC%B5%E5%9C%8B%E6%A6%AE-%E6%86%B6%E5%93%A5%E5%93%A5%E6%95%99%E6%87%89%E4%BB%98%E7%8B%97%E4%BB%94%E9%9A%8A-%E6%9C%80%E6%84%9B%E9%A3%9F%E5%B0%8F%E7%B1%A0%E5%8C%85-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-07T22:19:35.798Z",
     "strategy": ".content-card__main"
   }
 ];
