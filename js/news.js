@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T04:44:58.308Z
+// Last updated: 2026-12-08T04:59:03.805Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣過山車｜冷鋒周三殺到　周四周五市區最低16度　一區低見12度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836447981146112193246.jpeg/H-wWtdEZBD3ZU88qXY226EILGDS7pUXCi14EJ65eBCc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419359/%E5%A4%A9%E6%B0%A3%E9%81%8E%E5%B1%B1%E8%BB%8A-%E5%86%B7%E9%8B%92%E5%91%A8%E4%B8%89%E6%AE%BA%E5%88%B0-%E5%91%A8%E5%9B%9B%E5%91%A8%E4%BA%94%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E16%E5%BA%A6-%E4%B8%80%E5%8D%80%E4%BD%8E%E8%A6%8B12%E5%BA%A6",
+    "timestamp": "2026-12-08T04:59:03.805Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日38歲無業男把74歲父「壓進浴缸溺斃」　自首稱怕護理費拖垮生計",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206630163870126080396524.png/XYvZ1_0wxz62ntHFxXvCcmJYS72mbT_j8ONuFvDjbhY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418866/%E5%BB%A3%E6%9D%B1%E8%A1%97%E9%A0%AD%E7%AA%81%E4%B8%8B-%E9%88%94%E7%A5%A8%E9%9B%A8-%E7%96%91%E5%A4%AB%E5%A6%BB%E5%90%B5%E6%9E%B6%E9%AB%98%E7%A9%BA%E6%93%B2%E9%8C%A2-2%E7%94%B7%E6%8B%BE%E8%BF%91%E8%90%AC%E4%BA%A4%E8%AD%A6%E6%96%B9",
     "timestamp": "2026-12-07T23:19:36.714Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "將軍澳道吊臂車墮20米深山坡　秀茂坪道往將軍澳隧道方向全線封閉",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206857853369847808428719.jpeg/gMHsiX1aRnTwqUa9jArA4qMDFA1FIPHZJ4uJwieLicI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419244/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%81%93%E5%90%8A%E8%87%82%E8%BB%8A%E5%A2%AE20%E7%B1%B3%E6%B7%B1%E5%B1%B1%E5%9D%A1-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%81%93%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E6%96%B9%E5%90%91%E5%85%A8%E7%B7%9A%E5%B0%81%E9%96%89",
-    "timestamp": "2026-12-07T22:59:08.638Z",
     "strategy": ".content-card__main"
   }
 ];
