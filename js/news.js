@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T12:40:56.088Z
+// Last updated: 2026-12-08T12:59:06.420Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "疑曾咬死2人　印度12歲猛虎逃出動物園闖公路　全區急封路停課",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207035514268422144425016.png/qsQiUkJ34GNZtqudDsMu5qSpp6IUxKLEDsP8kQ7D_JE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419616/%E7%96%91%E6%9B%BE%E5%92%AC%E6%AD%BB2%E4%BA%BA-%E5%8D%B0%E5%BA%A612%E6%AD%B2%E7%8C%9B%E8%99%8E%E9%80%83%E5%87%BA%E5%8B%95%E7%89%A9%E5%9C%92%E9%97%96%E5%85%AC%E8%B7%AF-%E5%85%A8%E5%8D%80%E6%80%A5%E5%B0%81%E8%B7%AF%E5%81%9C%E8%AA%B2",
+    "timestamp": "2026-12-08T12:59:06.420Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冷鋒｜Heattech保暖發熱內衣推薦2026：UNIQLO、BALENO回購率高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206976546913390592538192.jpeg/N9nPpp7ejk8gn-SPu9nHPGUb1AE9rNaPrc218q3NtfI?v=w1920r16_9",
     "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60419393/%E7%BE%8E%E5%AD%9A%E7%82%92%E6%A0%97%E5%AD%90%E8%BB%8A%E4%BB%94%E6%AA%94%E7%8D%B2%E8%AE%9A%E6%9C%89%E4%BA%BA%E6%83%85%E5%91%B3-%E8%A1%97%E5%9D%8A%E6%86%B6%E7%97%85%E5%BE%8C%E8%B2%B7%E8%9B%8B%E7%8D%B2%E6%9A%96%E5%BF%83%E9%80%81%E5%A4%9A%E5%B9%BE%E7%B2%92",
     "timestamp": "2026-12-08T06:27:26.512Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "財政預算案2027｜立法會：財政司司長明年2.24發表新一份預算案",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260429/1126170526038364160716950.jpeg/iuZSZZhSTdBdIlx-CT3HeKncmGeqvf0dkwdBoJMHQaA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60419376/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E7%AB%8B%E6%B3%95%E6%9C%83-%E8%B2%A1%E6%94%BF%E5%8F%B8%E5%8F%B8%E9%95%B7%E6%98%8E%E5%B9%B42-24%E7%99%BC%E8%A1%A8%E6%96%B0%E4%B8%80%E4%BB%BD%E9%A0%90%E7%AE%97%E6%A1%88",
-    "timestamp": "2026-12-08T05:59:07.347Z",
     "strategy": ".content-card__main"
   }
 ];
