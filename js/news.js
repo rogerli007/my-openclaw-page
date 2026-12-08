@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T04:33:36.913Z
+// Last updated: 2026-12-08T04:44:58.308Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日38歲無業男把74歲父「壓進浴缸溺斃」　自首稱怕護理費拖垮生計",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206950554605981696074691.png/oGjC30NDuDQqJj5a0m4AsSW-zznAZt5yKPLCvCjywrw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419334/%E6%97%A538%E6%AD%B2%E7%84%A1%E6%A5%AD%E7%94%B7%E6%8A%8A74%E6%AD%B2%E7%88%B6-%E5%A3%93%E9%80%B2%E6%B5%B4%E7%BC%B8%E6%BA%BA%E6%96%83-%E8%87%AA%E9%A6%96%E7%A8%B1%E6%80%95%E8%AD%B7%E7%90%86%E8%B2%BB%E6%8B%96%E5%9E%AE%E7%94%9F%E8%A8%88",
+    "timestamp": "2026-12-08T04:44:58.308Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "小米發佈會12.10登場：小米18標準版看齊Pro級規格！最快年底抵港",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206857853369847808428719.jpeg/gMHsiX1aRnTwqUa9jArA4qMDFA1FIPHZJ4uJwieLicI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419244/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%81%93%E5%90%8A%E8%87%82%E8%BB%8A%E5%A2%AE20%E7%B1%B3%E6%B7%B1%E5%B1%B1%E5%9D%A1-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%81%93%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E6%96%B9%E5%90%91%E5%85%A8%E7%B7%9A%E5%B0%81%E9%96%89",
     "timestamp": "2026-12-07T22:59:08.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王喜揭《烈火雄心II》黑幕　轟一細節全錯害慘張可頤：場戲X散晒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206733270272708608751432.jpeg/SjavR6EClaIxHxZNicMc7WNad94BZ4qJcc9_TnHPf04?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419120/%E7%8E%8B%E5%96%9C%E6%8F%AD-%E7%83%88%E7%81%AB%E9%9B%84%E5%BF%83ii-%E9%BB%91%E5%B9%95-%E8%BD%9F%E4%B8%80%E7%B4%B0%E7%AF%80%E5%85%A8%E9%8C%AF%E5%AE%B3%E6%85%98%E5%BC%B5%E5%8F%AF%E9%A0%A4-%E5%A0%B4%E6%88%B2x%E6%95%A3%E6%99%92",
-    "timestamp": "2026-12-07T22:45:33.852Z",
     "strategy": ".content-card__main"
   }
 ];
