@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T22:29:48.149Z
+// Last updated: 2026-12-08T22:45:29.479Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "走出爺孫戀被騙陰霾！李龍基自誇皮膚滑溜　淨身出戶情史全曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207026410435121152697582.jpeg/phCfiwzw4xzY896P0vkqNbt5fHsjvQgJKMuliijLpYo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419487/%E8%B5%B0%E5%87%BA%E7%88%BA%E5%AD%AB%E6%88%80%E8%A2%AB%E9%A8%99%E9%99%B0%E9%9C%BE-%E6%9D%8E%E9%BE%8D%E5%9F%BA%E8%87%AA%E8%AA%87%E7%9A%AE%E8%86%9A%E6%BB%91%E6%BA%9C-%E6%B7%A8%E8%BA%AB%E5%87%BA%E6%88%B6%E6%83%85%E5%8F%B2%E5%85%A8%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-08T22:45:29.479Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大話怕計數　掌握數據量力以為｜汪敦敬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251212/1076248043847684096170952.jpeg/13P5SRK_VQclMWhMoD3Qygw459TZP7X1GvtCihr7Qoo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419665/%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8-%E6%8A%97%E8%AD%B0%E6%97%A5%E6%9C%AC%E6%93%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%B0%8E%E5%BD%88%E7%B3%BB%E7%B5%B1-%E5%80%98%E8%90%BD%E5%AF%A6%E5%BF%85%E5%B0%87%E5%8F%8D%E5%88%B6",
     "timestamp": "2026-12-08T16:45:10.627Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美民主黨進步派大將AOC宣布角逐聯邦參議員　擬接替舒默退休空缺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207126287869546496918450.jpeg/cHx6hm-VqWjF4z6_9HMB3HWWWRyE9lMY_I-6-_yPuvs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419667/%E7%BE%8E%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%80%B2%E6%AD%A5%E6%B4%BE%E5%A4%A7%E5%B0%87aoc%E5%AE%A3%E5%B8%83%E8%A7%92%E9%80%90%E8%81%AF%E9%82%A6%E5%8F%83%E8%AD%B0%E5%93%A1-%E6%93%AC%E6%8E%A5%E6%9B%BF%E8%88%92%E9%BB%98%E9%80%80%E4%BC%91%E7%A9%BA%E7%BC%BA",
-    "timestamp": "2026-12-08T16:33:26.348Z",
     "strategy": ".content-card__main"
   }
 ];
