@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T07:31:42.870Z
+// Last updated: 2026-12-08T07:45:10.048Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "JUPAS 2027｜浸大兩課程合併成JS2010　學友社指對邊緣學生有影響",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206623546668093440389420.jpeg/bDgE5pg7XLvNP3y26SnEUxpTKqEwPioCOF72uR1e9rk?v=w1920r16_9",
+    "url": "https://www.hk01.com/DSE%E5%B0%88%E5%8D%80/60419392/jupas-2027-%E6%B5%B8%E5%A4%A7%E5%85%A9%E8%AA%B2%E7%A8%8B%E5%90%88%E4%BD%B5%E6%88%90js2010-%E5%AD%B8%E5%8F%8B%E7%A4%BE%E6%8C%87%E5%B0%8D%E9%82%8A%E7%B7%A3%E5%AD%B8%E7%94%9F%E6%9C%89%E5%BD%B1%E9%9F%BF",
+    "timestamp": "2026-12-08T07:45:10.048Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "滙豐稱客戶英國遭盜提款　與網絡攻擊及筲箕灣ATM加裝讀卡器無關",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250628/1015728422212603904427981.jpeg/xe1N8vqEJ5dQsLPZorWyvo9IYSNKXK7tz2JYvM9iWLw",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419246/%E6%9C%89%E7%89%87-%E8%91%B5%E6%B6%8C%E9%81%8B%E5%8B%95%E5%A0%B4%E5%A4%B1%E8%83%8C%E5%9B%8A-%E9%86%92%E7%9B%AE%E9%80%94%E4%BA%BA%E8%A6%8B%E7%94%B7%E5%A5%B3%E5%95%86%E5%A0%B4%E5%85%A7%E6%91%B7%E8%A2%8B-%E7%99%BC%E7%89%87%E5%B0%8B%E7%89%A9%E4%B8%BB",
     "timestamp": "2026-12-08T01:59:12.033Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "普林斯頓華人博士被ICE羈押兩周後獲釋　救她的竟不是名校履歷？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206663227564363776163820.jpeg/wevjEuN1TuzCim53jn-rjuyht1ffW1fnYPrOiGD6zog?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419109/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A0%93%E8%8F%AF%E4%BA%BA%E5%8D%9A%E5%A3%AB%E8%A2%ABice%E7%BE%88%E6%8A%BC%E5%85%A9%E5%91%A8%E5%BE%8C%E7%8D%B2%E9%87%8B-%E6%95%91%E5%A5%B9%E7%9A%84%E7%AB%9F%E4%B8%8D%E6%98%AF%E5%90%8D%E6%A0%A1%E5%B1%A5%E6%AD%B7",
-    "timestamp": "2026-12-08T01:48:20.303Z",
     "strategy": ".content-card__main"
   }
 ];
