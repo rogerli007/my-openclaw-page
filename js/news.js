@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T10:59:10.092Z
+// Last updated: 2026-12-08T11:19:29.960Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洗澡同時洗眼鏡超錯　隨時鍍膜全毀　眼鏡清潔5禁忌｜附正確洗法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207048331616849920893562.jpeg/L9goQMNjU4269L3idB-eeveoAsfJrSkkTTlCmE05Qpg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60419543/%E6%B4%97%E6%BE%A1%E5%90%8C%E6%99%82%E6%B4%97%E7%9C%BC%E9%8F%A1%E8%B6%85%E9%8C%AF-%E9%9A%A8%E6%99%82%E9%8D%8D%E8%86%9C%E5%85%A8%E6%AF%80-%E7%9C%BC%E9%8F%A1%E6%B8%85%E6%BD%945%E7%A6%81%E5%BF%8C-%E9%99%84%E6%AD%A3%E7%A2%BA%E6%B4%97%E6%B3%95",
+    "timestamp": "2026-12-08T11:19:29.960Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜浙江城管勸離佔道攤販未果竟下跪　網民：支持正常執法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836447981146112193246.jpeg/H-wWtdEZBD3ZU88qXY226EILGDS7pUXCi14EJ65eBCc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419359/%E5%A4%A9%E6%B0%A3%E9%81%8E%E5%B1%B1%E8%BB%8A-%E5%86%B7%E9%8B%92%E5%91%A8%E4%B8%89%E6%AE%BA%E5%88%B0-%E5%91%A8%E5%9B%9B%E5%91%A8%E4%BA%94%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E16%E5%BA%A6-%E4%B8%80%E5%8D%80%E4%BD%8E%E8%A6%8B12%E5%BA%A6",
     "timestamp": "2026-12-08T04:59:03.805Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日38歲無業男把74歲父「壓進浴缸溺斃」　自首稱怕護理費拖垮生計",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206950554605981696074691.png/oGjC30NDuDQqJj5a0m4AsSW-zznAZt5yKPLCvCjywrw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419334/%E6%97%A538%E6%AD%B2%E7%84%A1%E6%A5%AD%E7%94%B7%E6%8A%8A74%E6%AD%B2%E7%88%B6-%E5%A3%93%E9%80%B2%E6%B5%B4%E7%BC%B8%E6%BA%BA%E6%96%83-%E8%87%AA%E9%A6%96%E7%A8%B1%E6%80%95%E8%AD%B7%E7%90%86%E8%B2%BB%E6%8B%96%E5%9E%AE%E7%94%9F%E8%A8%88",
-    "timestamp": "2026-12-08T04:44:58.308Z",
     "strategy": ".content-card__main"
   }
 ];
