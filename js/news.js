@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T09:45:29.917Z
+// Last updated: 2026-12-08T09:59:09.500Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國泰航空12.16起下調燃油附加費　歐美長途減$171　日韓短途減$82",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250608/1008428323699167232534980.jpeg/8s0qTtSVconLGoDP-HpV_AD9H60JUREIEDj1LBA49Sw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419579/%E5%9C%8B%E6%B3%B0%E8%88%AA%E7%A9%BA12-16%E8%B5%B7%E4%B8%8B%E8%AA%BF%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB-%E6%AD%90%E7%BE%8E%E9%95%B7%E9%80%94%E6%B8%9B-171-%E6%97%A5%E9%9F%93%E7%9F%AD%E9%80%94%E6%B8%9B-82",
+    "timestamp": "2026-12-08T09:59:09.500Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "麻枝准離世｜日本作家患咽喉癌終年52歲　為最後創作放棄積極治療",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935036289355776908537.jpeg/h9Y6nEvMPK74-bIaDfl9XVy8s5MTcbPTgZDEk4GQxJM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8C%97%E4%B8%8A%E5%BB%A3%E6%9D%B1/60419300/%E5%85%A9%E6%8A%98%E6%A9%9F%E7%A5%A8-%E5%85%A7%E5%9C%B0%E6%B0%91%E8%88%AA%E6%8F%9B%E5%AD%A3%E5%A4%A7%E5%8A%88%E5%83%B9-%E6%B7%B1%E5%9C%B3%E9%A3%9B%E5%A4%9A%E5%9C%B0%E5%96%AE%E7%A8%8B%E4%BD%8E%E6%96%BC-250",
     "timestamp": "2026-12-08T03:59:09.784Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "破邊洲擬收費｜環團：旅客收費應較本地人高　倡全年實施助保育",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20210918/515885929466957824271495.jpeg/HbbfRfmEml5aks_eUTH0G5wnuoS0ihRk-El7nPhJe5w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419290/%E7%A0%B4%E9%82%8A%E6%B4%B2%E6%93%AC%E6%94%B6%E8%B2%BB-%E7%92%B0%E5%9C%98-%E6%97%85%E5%AE%A2%E6%94%B6%E8%B2%BB%E6%87%89%E8%BC%83%E6%9C%AC%E5%9C%B0%E4%BA%BA%E9%AB%98-%E5%80%A1%E5%85%A8%E5%B9%B4%E5%AF%A6%E6%96%BD%E5%8A%A9%E4%BF%9D%E8%82%B2",
-    "timestamp": "2026-12-08T03:46:04.609Z",
     "strategy": ".content-card__main"
   }
 ];
