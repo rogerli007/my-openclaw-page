@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T21:59:08.448Z
+// Last updated: 2026-12-08T22:18:59.011Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大話怕計數　掌握數據量力以為｜汪敦敬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207050032277098496286930.jpeg/0V-CaZW6Vv8aBteFgh0WD29WKpqjVWRJhuYNMIbmDTA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419602/%E5%A4%A7%E8%A9%B1%E6%80%95%E8%A8%88%E6%95%B8-%E6%8E%8C%E6%8F%A1%E6%95%B8%E6%93%9A%E9%87%8F%E5%8A%9B%E4%BB%A5%E7%82%BA-%E6%B1%AA%E6%95%A6%E6%95%AC",
+    "timestamp": "2026-12-08T22:18:59.011Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台提示：珠江口有強雷雨區發展　或未來數小時影響本港",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207126287869546496918450.jpeg/cHx6hm-VqWjF4z6_9HMB3HWWWRyE9lMY_I-6-_yPuvs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419667/%E7%BE%8E%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%80%B2%E6%AD%A5%E6%B4%BE%E5%A4%A7%E5%B0%87aoc%E5%AE%A3%E5%B8%83%E8%A7%92%E9%80%90%E8%81%AF%E9%82%A6%E5%8F%83%E8%AD%B0%E5%93%A1-%E6%93%AC%E6%8E%A5%E6%9B%BF%E8%88%92%E9%BB%98%E9%80%80%E4%BC%91%E7%A9%BA%E7%BC%BA",
     "timestamp": "2026-12-08T16:21:46.322Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "細思極恐的招聘廣告及照片　高薪請居家看護但只需「看」不用照護",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205564716164845568132794.jpeg/PIAF_sBQCMVxWsGDC7OV9LchH8XxQpBeKB_P7Sgfz-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418278/%E7%B4%B0%E6%80%9D%E6%A5%B5%E6%81%90%E7%9A%84%E6%8B%9B%E8%81%98%E5%BB%A3%E5%91%8A%E5%8F%8A%E7%85%A7%E7%89%87-%E9%AB%98%E8%96%AA%E8%AB%8B%E5%B1%85%E5%AE%B6%E7%9C%8B%E8%AD%B7%E4%BD%86%E5%8F%AA%E9%9C%80-%E7%9C%8B-%E4%B8%8D%E7%94%A8%E7%85%A7%E8%AD%B7",
-    "timestamp": "2026-12-08T15:45:31.294Z",
     "strategy": ".content-card__main"
   }
 ];
