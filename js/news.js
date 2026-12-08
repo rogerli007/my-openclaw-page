@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T18:22:56.826Z
+// Last updated: 2026-12-08T18:36:10.363Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新蒲崗菲傭涉偷逾$13萬財物兼失聯　女主人報案　警追查下落",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207153581862424576601297.jpeg/SiuBXLR6qNIF47K0CZ3DIpfUJfFjd-lI5uj4Utzo-FI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419675/%E6%96%B0%E8%92%B2%E5%B4%97%E8%8F%B2%E5%82%AD%E6%B6%89%E5%81%B7%E9%80%BE-13%E8%90%AC%E8%B2%A1%E7%89%A9%E5%85%BC%E5%A4%B1%E8%81%AF-%E5%A5%B3%E4%B8%BB%E4%BA%BA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E8%BF%BD%E6%9F%A5%E4%B8%8B%E8%90%BD",
+    "timestamp": "2026-12-08T18:36:10.363Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新蒲崗菲傭涉偷逾$13萬財物兼失聯　女主人報案　警追查下落",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230207/699582981748166656154697.jpeg/zO9Ak58bBS0skk92LWXovAM9PrOohu8OFiMHohYjB6I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419623/%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%A4%B1%E6%B0%B4-%E5%B0%88%E5%AE%B6%E7%A2%BA%E8%AA%8D%E6%B0%B4%E7%AE%A1%E8%80%81%E5%8C%96%E8%A6%81%E6%9B%B4%E6%8F%9B-%E6%B0%B4%E5%8B%99%E7%BD%B2-%E6%8B%96%E5%BB%B6%E5%B7%A5%E7%A8%8B%E6%88%96%E6%88%AA%E6%B0%B4",
     "timestamp": "2026-12-08T11:59:00.495Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "洗澡同時洗眼鏡超錯　隨時鍍膜全毀　眼鏡清潔5禁忌｜附正確洗法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207048331616849920893562.jpeg/L9goQMNjU4269L3idB-eeveoAsfJrSkkTTlCmE05Qpg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60419543/%E6%B4%97%E6%BE%A1%E5%90%8C%E6%99%82%E6%B4%97%E7%9C%BC%E9%8F%A1%E8%B6%85%E9%8C%AF-%E9%9A%A8%E6%99%82%E9%8D%8D%E8%86%9C%E5%85%A8%E6%AF%80-%E7%9C%BC%E9%8F%A1%E6%B8%85%E6%BD%945%E7%A6%81%E5%BF%8C-%E9%99%84%E6%AD%A3%E7%A2%BA%E6%B4%97%E6%B3%95",
-    "timestamp": "2026-12-08T11:19:29.960Z",
     "strategy": ".content-card__main"
   }
 ];
