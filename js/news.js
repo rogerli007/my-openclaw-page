@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T14:59:05.656Z
+// Last updated: 2026-12-08T15:20:25.480Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "玫瑰戰爭｜陳展鵬眼紅下跪自認「廢柴」　被綁架次數獲封男版宣萱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207108109177196544043951.jpeg/ZgFbPVVx4Sj5MkufEI2lP38kyvld5Ny0CGkW8ghpFvI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419658/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E9%99%B3%E5%B1%95%E9%B5%AC%E7%9C%BC%E7%B4%85%E4%B8%8B%E8%B7%AA%E8%87%AA%E8%AA%8D-%E5%BB%A2%E6%9F%B4-%E8%A2%AB%E7%B6%81%E6%9E%B6%E6%AC%A1%E6%95%B8%E7%8D%B2%E5%B0%81%E7%94%B7%E7%89%88%E5%AE%A3%E8%90%B1",
+    "timestamp": "2026-12-08T15:20:25.480Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿森一族｜相隔20年重返大銀幕　抽水《復仇者》惡搞經典一幕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985200223916032635792.jpeg/5brgOmh5sL9BE720RBqi-vJWfwO3TSrHcA9fsHAPX7A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419423/%E9%8D%BE%E5%9F%B9%E7%94%9F%E9%80%81%E8%8A%B1%E7%89%8C%E8%B3%80%E9%96%8B%E5%BC%B5-grade10%E9%8A%85%E9%91%BC%E7%81%A3%E4%B8%89%E5%B1%A4%E6%97%97%E8%89%A6%E5%8D%A1%E5%BA%97-%E8%A8%AD24%E5%B0%8F%E6%99%82vip%E5%8D%80",
     "timestamp": "2026-12-08T08:23:33.619Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "法國富豪波洛萊涉貪出庭　遇白髮男上前握手卻挨巴掌｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206982168585179136587634.jpeg/IBIlQ21gzaC6R0g8gnJveBGMhon7nbmvuk4nLrpOJy4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419396/%E6%B3%95%E5%9C%8B%E5%AF%8C%E8%B1%AA%E6%B3%A2%E6%B4%9B%E8%90%8A%E6%B6%89%E8%B2%AA%E5%87%BA%E5%BA%AD-%E9%81%87%E7%99%BD%E9%AB%AE%E7%94%B7%E4%B8%8A%E5%89%8D%E6%8F%A1%E6%89%8B%E5%8D%BB%E6%8C%A8%E5%B7%B4%E6%8E%8C-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-08T07:59:01.645Z",
     "strategy": ".content-card__main"
   }
 ];
