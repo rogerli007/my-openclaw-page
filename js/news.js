@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T16:21:46.322Z
+// Last updated: 2026-12-08T16:33:26.348Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美民主黨進步派大將AOC宣布角逐聯邦參議員　擬接替舒默退休空缺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207126287869546496918450.jpeg/cHx6hm-VqWjF4z6_9HMB3HWWWRyE9lMY_I-6-_yPuvs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419667/%E7%BE%8E%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%80%B2%E6%AD%A5%E6%B4%BE%E5%A4%A7%E5%B0%87aoc%E5%AE%A3%E5%B8%83%E8%A7%92%E9%80%90%E8%81%AF%E9%82%A6%E5%8F%83%E8%AD%B0%E5%93%A1-%E6%93%AC%E6%8E%A5%E6%9B%BF%E8%88%92%E9%BB%98%E9%80%80%E4%BC%91%E7%A9%BA%E7%BC%BA",
+    "timestamp": "2026-12-08T16:33:26.348Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美民主黨進步派大將AOC宣布角逐聯邦參議員　擬接替舒默退休空缺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206984878873120768549820.png/3NXa-FGmd5vquWC4yB445-wUJXeBwhbwG8LLBhvCywY",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419264/%E9%87%91%E5%AE%87%E5%BD%AC%E4%B8%8A-salon-drip-%E8%87%AA%E7%88%86%E6%80%95%E6%88%90%E7%84%A6%E9%BB%9E-%E7%AC%91%E8%AA%8D%E6%9C%9B%E6%9D%8E%E5%85%89%E6%B4%99%E8%88%87d-o-%E5%8D%80%E5%88%A5%E5%A4%A7",
     "timestamp": "2026-12-08T09:21:38.161Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "貴州中國天眼違規收費帶客入核心區拍照　15人被問責酒店停業",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207010568561496064549671.jpeg/sadQehcJDcgvSOsHW1VIxbknXa_SFFC-ou-YPKLvmDw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419481/%E8%B2%B4%E5%B7%9E%E4%B8%AD%E5%9C%8B%E5%A4%A9%E7%9C%BC%E9%81%95%E8%A6%8F%E6%94%B6%E8%B2%BB%E5%B8%B6%E5%AE%A2%E5%85%A5%E6%A0%B8%E5%BF%83%E5%8D%80%E6%8B%8D%E7%85%A7-15%E4%BA%BA%E8%A2%AB%E5%95%8F%E8%B2%AC%E9%85%92%E5%BA%97%E5%81%9C%E6%A5%AD",
-    "timestamp": "2026-12-08T08:59:19.571Z",
     "strategy": ".content-card__main"
   }
 ];
