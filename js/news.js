@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T14:20:52.409Z
+// Last updated: 2026-12-08T14:59:05.656Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阿森一族｜相隔20年重返大銀幕　抽水《復仇者》惡搞經典一幕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207079587196964864603791.jpeg/qRHjlByIHBO8s4f3zD_9l5j4b11EYrsqsYRKHrGESh4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419638/%E9%98%BF%E6%A3%AE%E4%B8%80%E6%97%8F-%E7%9B%B8%E9%9A%9420%E5%B9%B4%E9%87%8D%E8%BF%94%E5%A4%A7%E9%8A%80%E5%B9%95-%E6%8A%BD%E6%B0%B4-%E5%BE%A9%E4%BB%87%E8%80%85-%E6%83%A1%E6%90%9E%E7%B6%93%E5%85%B8%E4%B8%80%E5%B9%95",
+    "timestamp": "2026-12-08T14:59:05.656Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "YouTube香港2026年度十大榜單出爐　MC張天賦霸氣衛冕MV冠軍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206982168585179136587634.jpeg/IBIlQ21gzaC6R0g8gnJveBGMhon7nbmvuk4nLrpOJy4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419396/%E6%B3%95%E5%9C%8B%E5%AF%8C%E8%B1%AA%E6%B3%A2%E6%B4%9B%E8%90%8A%E6%B6%89%E8%B2%AA%E5%87%BA%E5%BA%AD-%E9%81%87%E7%99%BD%E9%AB%AE%E7%94%B7%E4%B8%8A%E5%89%8D%E6%8F%A1%E6%89%8B%E5%8D%BB%E6%8C%A8%E5%B7%B4%E6%8E%8C-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-08T07:59:01.645Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "JUPAS 2027｜浸大兩課程合併成JS2010　學友社指對邊緣學生有影響",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206623546668093440389420.jpeg/bDgE5pg7XLvNP3y26SnEUxpTKqEwPioCOF72uR1e9rk?v=w1920r16_9",
-    "url": "https://www.hk01.com/DSE%E5%B0%88%E5%8D%80/60419392/jupas-2027-%E6%B5%B8%E5%A4%A7%E5%85%A9%E8%AA%B2%E7%A8%8B%E5%90%88%E4%BD%B5%E6%88%90js2010-%E5%AD%B8%E5%8F%8B%E7%A4%BE%E6%8C%87%E5%B0%8D%E9%82%8A%E7%B7%A3%E5%AD%B8%E7%94%9F%E6%9C%89%E5%BD%B1%E9%9F%BF",
-    "timestamp": "2026-12-08T07:45:10.048Z",
     "strategy": ".content-card__main"
   }
 ];
