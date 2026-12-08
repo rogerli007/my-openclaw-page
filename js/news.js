@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T18:36:10.363Z
+// Last updated: 2026-12-08T18:59:08.721Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄：德國擬向烏克蘭提供俄境目標情報　將被視為敵對行為",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20241119/935539208066437120604829.jpeg/S2BhoehU-w_ksweEcmSyRBCskUt0COpa24oLcNuKC3A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419676/%E4%BF%84-%E5%BE%B7%E5%9C%8B%E6%93%AC%E5%90%91%E7%83%8F%E5%85%8B%E8%98%AD%E6%8F%90%E4%BE%9B%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99%E6%83%85%E5%A0%B1-%E5%B0%87%E8%A2%AB%E8%A6%96%E7%82%BA%E6%95%B5%E5%B0%8D%E8%A1%8C%E7%82%BA",
+    "timestamp": "2026-12-08T18:59:08.721Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新蒲崗菲傭涉偷逾$13萬財物兼失聯　女主人報案　警追查下落",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207066391803334656964082.png/G1bsP6iT8CuJ1zMV9k9SlyDhys8HDC_Br-xGGK_sRhg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419620/%E5%8C%97%E4%BA%AC%E5%8A%A0%E6%B2%B9%E7%AB%99-%E7%A5%9E%E9%82%84%E5%8E%9F-gta6%E5%A0%B4%E6%99%AF%E7%88%86%E7%B4%85-%E6%B0%91%E7%9C%BE%E5%87%8C%E6%99%A84%E9%BB%9E%E6%8E%92%E9%9A%8A%E6%89%93%E5%8D%A1%E9%A9%9A%E5%8B%95%E5%9F%8E%E7%AE%A1",
     "timestamp": "2026-12-08T12:25:26.845Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "錦綉花園失水｜專家確認水管老化要更換　水務署：拖延工程或截水",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230207/699582981748166656154697.jpeg/zO9Ak58bBS0skk92LWXovAM9PrOohu8OFiMHohYjB6I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419623/%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%A4%B1%E6%B0%B4-%E5%B0%88%E5%AE%B6%E7%A2%BA%E8%AA%8D%E6%B0%B4%E7%AE%A1%E8%80%81%E5%8C%96%E8%A6%81%E6%9B%B4%E6%8F%9B-%E6%B0%B4%E5%8B%99%E7%BD%B2-%E6%8B%96%E5%BB%B6%E5%B7%A5%E7%A8%8B%E6%88%96%E6%88%AA%E6%B0%B4",
-    "timestamp": "2026-12-08T11:59:00.495Z",
     "strategy": ".content-card__main"
   }
 ];
