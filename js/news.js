@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T07:59:01.645Z
+// Last updated: 2026-12-08T08:23:33.619Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾培生送花牌賀開張！Grade10銅鑼灣三層旗艦卡店　設24小時VIP區",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985200223916032635792.jpeg/5brgOmh5sL9BE720RBqi-vJWfwO3TSrHcA9fsHAPX7A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419423/%E9%8D%BE%E5%9F%B9%E7%94%9F%E9%80%81%E8%8A%B1%E7%89%8C%E8%B3%80%E9%96%8B%E5%BC%B5-grade10%E9%8A%85%E9%91%BC%E7%81%A3%E4%B8%89%E5%B1%A4%E6%97%97%E8%89%A6%E5%8D%A1%E5%BA%97-%E8%A8%AD24%E5%B0%8F%E6%99%82vip%E5%8D%80",
+    "timestamp": "2026-12-08T08:23:33.619Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "法國富豪波洛萊涉貪出庭　遇白髮男上前握手卻挨巴掌｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206916119101706240037926.png/BUPYIsM9x3ZunnlfbQ1kdAE9oWMTDL0njWHNK41hzSs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419278/%E8%80%81%E5%A9%86%E5%A9%86%E6%8B%92%E5%A4%A9%E5%83%B9%E6%8B%86%E9%81%B7%E5%AE%88%E7%99%BE%E5%B9%B4%E8%80%81%E5%AE%85%E6%8A%97%E8%A1%A1%E9%96%8B%E7%99%BC%E5%95%86-%E8%87%A8%E7%B5%82%E5%8D%BB%E7%84%A1%E5%84%9F%E9%80%81%E7%B5%A6%E5%9C%B0%E7%9B%A4%E4%B8%BB%E7%AE%A1",
     "timestamp": "2026-12-08T02:38:32.706Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華人移民廚師命案紐約開庭　涉案青少年面臨謀殺罪及過失殺人罪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205770179879899136356729.jpeg/vZNzl8Jqeg1STUNhihMe02fjM-y1hXeyZYh48GWIePA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419269/%E8%8F%AF%E4%BA%BA%E7%A7%BB%E6%B0%91%E5%BB%9A%E5%B8%AB%E5%91%BD%E6%A1%88%E7%B4%90%E7%B4%84%E9%96%8B%E5%BA%AD-%E6%B6%89%E6%A1%88%E9%9D%92%E5%B0%91%E5%B9%B4%E9%9D%A2%E8%87%A8%E8%AC%80%E6%AE%BA%E7%BD%AA%E5%8F%8A%E9%81%8E%E5%A4%B1%E6%AE%BA%E4%BA%BA%E7%BD%AA",
-    "timestamp": "2026-12-08T02:25:15.060Z",
     "strategy": ".content-card__main"
   }
 ];
