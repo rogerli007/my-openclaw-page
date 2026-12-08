@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T18:59:08.721Z
+// Last updated: 2026-12-08T19:18:28.908Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申分享吸金高峰期：28、29歲劇接戲拍不停 但錢買不到快樂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205584555822551040450376.jpeg/3C8z_w8SqI7rgZGlhrklICuPHsrUO5lH14A8udeAPLk",
+    "url": "https://www.hk01.com/01TV/60418346/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%88%86%E4%BA%AB%E5%90%B8%E9%87%91%E9%AB%98%E5%B3%B0%E6%9C%9F-28-29%E6%AD%B2%E5%8A%87%E6%8E%A5%E6%88%B2%E6%8B%8D%E4%B8%8D%E5%81%9C-%E4%BD%86%E9%8C%A2%E8%B2%B7%E4%B8%8D%E5%88%B0%E5%BF%AB%E6%A8%82",
+    "timestamp": "2026-12-08T19:18:28.908Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄：德國擬向烏克蘭提供俄境目標情報　將被視為敵對行為",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207043445697286144085436.jpeg/btlGzc4xleRzN68AQXdyqLvnyGYfLsaxAvOCEwLzghM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60419472/%E5%86%B7%E9%8B%92-heattech%E4%BF%9D%E6%9A%96%E7%99%BC%E7%86%B1%E5%85%A7%E8%A1%A3%E6%8E%A8%E8%96%A62026-uniqlo-baleno%E5%9B%9E%E8%B3%BC%E7%8E%87%E9%AB%98",
     "timestamp": "2026-12-08T12:40:56.088Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北京加油站｢神還原｣GTA6場景爆紅　民眾凌晨4點排隊打卡驚動城管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207066391803334656964082.png/G1bsP6iT8CuJ1zMV9k9SlyDhys8HDC_Br-xGGK_sRhg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419620/%E5%8C%97%E4%BA%AC%E5%8A%A0%E6%B2%B9%E7%AB%99-%E7%A5%9E%E9%82%84%E5%8E%9F-gta6%E5%A0%B4%E6%99%AF%E7%88%86%E7%B4%85-%E6%B0%91%E7%9C%BE%E5%87%8C%E6%99%A84%E9%BB%9E%E6%8E%92%E9%9A%8A%E6%89%93%E5%8D%A1%E9%A9%9A%E5%8B%95%E5%9F%8E%E7%AE%A1",
-    "timestamp": "2026-12-08T12:25:26.845Z",
     "strategy": ".content-card__main"
   }
 ];
