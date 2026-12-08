@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T03:21:19.010Z
+// Last updated: 2026-12-08T03:35:15.467Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新世界明年推北都、將軍澳共4000伙　K11 MUSEA銷售升40%創新高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206932037458464768149653.png/DgSy7AAt71F8Q5krIRGYaLcN8Wj9m5MlAVsOMwFbDjM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419310/%E6%96%B0%E4%B8%96%E7%95%8C%E6%98%8E%E5%B9%B4%E6%8E%A8%E5%8C%97%E9%83%BD-%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%85%B14000%E4%BC%99-k11-musea%E9%8A%B7%E5%94%AE%E5%8D%8740-%E5%89%B5%E6%96%B0%E9%AB%98",
+    "timestamp": "2026-12-08T03:35:15.467Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美心MX快餐優惠｜長者全日8折/早餐$26/腩叉蛋飯+飲品$39/燒味6折",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
     "timestamp": "2026-12-07T21:30:12.036Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Banksy倫敦街頭新作　向逝世影星米高堅致敬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
-    "timestamp": "2026-12-07T20:59:01.879Z",
     "strategy": ".content-card__main"
   }
 ];
