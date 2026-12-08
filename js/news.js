@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T09:59:09.500Z
+// Last updated: 2026-12-08T10:20:51.098Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約華人廚師遭圍毆亡｜谷愛凌未發聲曬獎惹爭議　遭怒轟虛偽至極",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207024948661456896483576.jpeg/o0ixKt6xhegOE6Ya4xNMVcCG5sJihBLRrem68q3puvI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419512/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%AD%E5%9C%8D%E6%AF%86%E4%BA%A1-%E8%B0%B7%E6%84%9B%E5%87%8C%E6%9C%AA%E7%99%BC%E8%81%B2%E6%9B%AC%E7%8D%8E%E6%83%B9%E7%88%AD%E8%AD%B0-%E9%81%AD%E6%80%92%E8%BD%9F%E8%99%9B%E5%81%BD%E8%87%B3%E6%A5%B5",
+    "timestamp": "2026-12-08T10:20:51.098Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國泰航空12.16起下調燃油附加費　歐美長途減$171　日韓短途減$82",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206938652215611392675921.jpeg/0tmt20Iq1_AskG33L-3Lwvb8RRgH0-oZC0KtDgtCrQ4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419250/%E5%85%AD%E5%90%88%E5%BD%A91%E5%80%8B%E6%9C%88%E4%B8%AD2%E6%AC%A1%E4%B8%89%E7%8D%8E%E8%B4%8F-12%E8%90%AC-%E5%B9%B8%E9%81%8B%E5%85%92%E6%8F%AD%E6%8A%95%E6%B3%A8%E5%89%8D%E5%81%9A2%E4%BA%8B-%E5%A5%BD%E4%BA%BA%E6%9C%89%E5%A5%BD%E5%A0%B1",
     "timestamp": "2026-12-08T04:21:57.798Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩折機票！內地民航換季大劈價　深圳飛多地單程低於¥250",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935036289355776908537.jpeg/h9Y6nEvMPK74-bIaDfl9XVy8s5MTcbPTgZDEk4GQxJM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8C%97%E4%B8%8A%E5%BB%A3%E6%9D%B1/60419300/%E5%85%A9%E6%8A%98%E6%A9%9F%E7%A5%A8-%E5%85%A7%E5%9C%B0%E6%B0%91%E8%88%AA%E6%8F%9B%E5%AD%A3%E5%A4%A7%E5%8A%88%E5%83%B9-%E6%B7%B1%E5%9C%B3%E9%A3%9B%E5%A4%9A%E5%9C%B0%E5%96%AE%E7%A8%8B%E4%BD%8E%E6%96%BC-250",
-    "timestamp": "2026-12-08T03:59:09.784Z",
     "strategy": ".content-card__main"
   }
 ];
