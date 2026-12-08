@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T03:59:09.784Z
+// Last updated: 2026-12-08T04:21:57.798Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩1個月中2次三獎贏$12萬！幸運兒揭投注前做2事：好人有好報",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206938652215611392675921.jpeg/0tmt20Iq1_AskG33L-3Lwvb8RRgH0-oZC0KtDgtCrQ4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419250/%E5%85%AD%E5%90%88%E5%BD%A91%E5%80%8B%E6%9C%88%E4%B8%AD2%E6%AC%A1%E4%B8%89%E7%8D%8E%E8%B4%8F-12%E8%90%AC-%E5%B9%B8%E9%81%8B%E5%85%92%E6%8F%AD%E6%8A%95%E6%B3%A8%E5%89%8D%E5%81%9A2%E4%BA%8B-%E5%A5%BD%E4%BA%BA%E6%9C%89%E5%A5%BD%E5%A0%B1",
+    "timestamp": "2026-12-08T04:21:57.798Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩折機票！內地民航換季大劈價　深圳飛多地單程低於¥250",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206803228889452544253186.jpeg/Af12IvRY3bfoahL1MdSnR7c6xE2UIhFfgyYNUIMmDVA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419239/%E5%B8%B8%E7%9B%A4%E8%B2%B4%E5%AD%90%E8%A8%AA%E6%B8%AF%E6%82%BC%E5%BC%B5%E5%9C%8B%E6%A6%AE-%E6%86%B6%E5%93%A5%E5%93%A5%E6%95%99%E6%87%89%E4%BB%98%E7%8B%97%E4%BB%94%E9%9A%8A-%E6%9C%80%E6%84%9B%E9%A3%9F%E5%B0%8F%E7%B1%A0%E5%8C%85-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-07T22:19:35.798Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今有幾陣驟雨沿岸有霧　最高27度　明日冷鋒橫過",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206846439062376448651973.jpeg/v-AgfmX5D7ObnhAvJDZ5igndYFqWRO9rDrOzmg6zs5o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419237/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%9C%89%E5%B9%BE%E9%99%A3%E9%A9%9F%E9%9B%A8%E6%B2%BF%E5%B2%B8%E6%9C%89%E9%9C%A7-%E6%9C%80%E9%AB%9827%E5%BA%A6-%E6%98%8E%E6%97%A5%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E",
-    "timestamp": "2026-12-07T21:59:05.533Z",
     "strategy": ".content-card__main"
   }
 ];
