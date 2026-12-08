@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T10:45:38.029Z
+// Last updated: 2026-12-08T10:59:10.092Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜浙江城管勸離佔道攤販未果竟下跪　網民：支持正常執法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207045342344777728289701.jpeg/nY1sS-wzu6EIrbEKl-di_7nNQq0yET_AZo4PqWaOD6k",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419550/%E6%9C%89%E7%89%87-%E6%B5%99%E6%B1%9F%E5%9F%8E%E7%AE%A1%E5%8B%B8%E9%9B%A2%E4%BD%94%E9%81%93%E6%94%A4%E8%B2%A9%E6%9C%AA%E6%9E%9C%E7%AB%9F%E4%B8%8B%E8%B7%AA-%E7%B6%B2%E6%B0%91-%E6%94%AF%E6%8C%81%E6%AD%A3%E5%B8%B8%E5%9F%B7%E6%B3%95",
+    "timestamp": "2026-12-08T10:59:10.092Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "悦品酒店自助餐優惠5大｜聖誕包加一$100起！買1送1+歎龍蝦+和牛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206950554605981696074691.png/oGjC30NDuDQqJj5a0m4AsSW-zznAZt5yKPLCvCjywrw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419334/%E6%97%A538%E6%AD%B2%E7%84%A1%E6%A5%AD%E7%94%B7%E6%8A%8A74%E6%AD%B2%E7%88%B6-%E5%A3%93%E9%80%B2%E6%B5%B4%E7%BC%B8%E6%BA%BA%E6%96%83-%E8%87%AA%E9%A6%96%E7%A8%B1%E6%80%95%E8%AD%B7%E7%90%86%E8%B2%BB%E6%8B%96%E5%9E%AE%E7%94%9F%E8%A8%88",
     "timestamp": "2026-12-08T04:44:58.308Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "小米發佈會12.10登場：小米18標準版看齊Pro級規格！最快年底抵港",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935819709845504874591.jpeg/yN4uom40QObBn-vB6BYWg69_VMNcO9jrZY3bdWWN23U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60419292/%E5%B0%8F%E7%B1%B3%E7%99%BC%E4%BD%88%E6%9C%8312-10%E7%99%BB%E5%A0%B4-%E5%B0%8F%E7%B1%B318%E6%A8%99%E6%BA%96%E7%89%88%E7%9C%8B%E9%BD%8Apro%E7%B4%9A%E8%A6%8F%E6%A0%BC-%E6%9C%80%E5%BF%AB%E5%B9%B4%E5%BA%95%E6%8A%B5%E6%B8%AF",
-    "timestamp": "2026-12-08T04:33:36.913Z",
     "strategy": ".content-card__main"
   }
 ];
