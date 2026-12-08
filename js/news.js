@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T19:58:57.170Z
+// Last updated: 2026-12-08T20:20:30.940Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "法國將增建8座新一代核反應堆　整體興建計劃擴至14座",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207182737203662848183924.jpeg/4C5uJafKeMoSqKqlrKFXVZfgGXNaPkVh5GTHnORkx5w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419680/%E6%B3%95%E5%9C%8B%E5%B0%87%E5%A2%9E%E5%BB%BA8%E5%BA%A7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%A0%B8%E5%8F%8D%E6%87%89%E5%A0%86-%E6%95%B4%E9%AB%94%E8%88%88%E5%BB%BA%E8%A8%88%E5%8A%83%E6%93%B4%E8%87%B314%E5%BA%A7",
+    "timestamp": "2026-12-08T20:20:30.940Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "灣仔酒店淪淫窟　跨部門拘10男女　檢證物包括$30萬現金和避孕套",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207085189767892992621098.png/KaTzH_mcyOkPzHlK1aTcrWqSuTiSsfhUnDRvSpw0b0o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419643/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%87%E8%A5%B2%E4%BA%A1-%E5%91%A8%E6%9D%B0%E5%80%AB%E7%99%BC%E8%81%B2%E7%B1%B2-%E5%88%A5%E5%86%8D%E5%82%B7%E5%AE%B3%E5%9C%A8%E7%95%B0%E9%84%89%E5%8A%AA%E5%8A%9B%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BA%BA",
     "timestamp": "2026-12-08T13:45:28.408Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古洞北安老院爆疥瘡群組　7名院友感染　衞生防護中心：密切監察",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207072869687758848482560.jpeg/n6BaQ_1ZCcdMcIq9EwroWLf2_8sCiA--hmAcOoZgHDo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419631/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%AE%89%E8%80%81%E9%99%A2%E7%88%86%E7%96%A5%E7%98%A1%E7%BE%A4%E7%B5%84-7%E5%90%8D%E9%99%A2%E5%8F%8B%E6%84%9F%E6%9F%93-%E8%A1%9E%E7%94%9F%E9%98%B2%E8%AD%B7%E4%B8%AD%E5%BF%83-%E5%AF%86%E5%88%87%E7%9B%A3%E5%AF%9F",
-    "timestamp": "2026-12-08T13:20:44.904Z",
     "strategy": ".content-card__main"
   }
 ];
