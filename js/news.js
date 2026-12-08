@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-07T23:59:07.417Z
+// Last updated: 2026-12-08T00:36:20.179Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "65歲梁安琪孖名廚三姐歎爆膏大閘蟹　貴氣逼人凍齡外貌零老態",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206727357683994624218943.jpeg/fpp9FxcVH4cd2NEV3mWWRY58xtgSJ_IyMC675zAuu-c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419209/65%E6%AD%B2%E6%A2%81%E5%AE%89%E7%90%AA%E5%AD%96%E5%90%8D%E5%BB%9A%E4%B8%89%E5%A7%90%E6%AD%8E%E7%88%86%E8%86%8F%E5%A4%A7%E9%96%98%E8%9F%B9-%E8%B2%B4%E6%B0%A3%E9%80%BC%E4%BA%BA%E5%87%8D%E9%BD%A1%E5%A4%96%E8%B2%8C%E9%9B%B6%E8%80%81%E6%85%8B",
+    "timestamp": "2026-12-08T00:36:20.179Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "謝東閔新女友曝光？與長髮美女並肩撐傘情侶裝低調放閃",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206775781968056320218507.jpeg/LT3UoDKJ7NyWbZnCO0PMsTqmfbb32PM3i4EknouBJJ4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419230/%E6%B3%95%E5%9C%8B%E5%9B%9E%E6%87%89%E5%AD%B8%E7%94%9F%E7%A4%BA%E5%A8%81-%E5%A2%9E%E8%A8%AD6%E8%90%AC%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A1%8D-%E6%93%B4%E5%A4%A7%E5%AD%B8%E7%94%9F%E8%A3%9C%E5%8A%A9%E7%AD%89",
     "timestamp": "2026-12-07T17:45:41.445Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "法國回應學生示威　增設6萬高等教育名額　擴大學生補助等",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206775781968056320218507.jpeg/LT3UoDKJ7NyWbZnCO0PMsTqmfbb32PM3i4EknouBJJ4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419230/%E6%B3%95%E5%9C%8B%E5%9B%9E%E6%87%89%E5%AD%B8%E7%94%9F%E7%A4%BA%E5%A8%81-%E5%A2%9E%E8%A8%AD6%E8%90%AC%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A1%8D-%E6%93%B4%E5%A4%A7%E5%AD%B8%E7%94%9F%E8%A3%9C%E5%8A%A9%E7%AD%89",
-    "timestamp": "2026-12-07T17:30:18.198Z",
     "strategy": ".content-card__main"
   }
 ];
