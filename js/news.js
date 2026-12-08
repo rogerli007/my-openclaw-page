@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T22:45:29.479Z
+// Last updated: 2026-12-08T22:59:11.801Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "走出爺孫戀被騙陰霾！李龍基自誇皮膚滑溜　淨身出戶情史全曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207026410435121152697582.jpeg/phCfiwzw4xzY896P0vkqNbt5fHsjvQgJKMuliijLpYo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419487/%E8%B5%B0%E5%87%BA%E7%88%BA%E5%AD%AB%E6%88%80%E8%A2%AB%E9%A8%99%E9%99%B0%E9%9C%BE-%E6%9D%8E%E9%BE%8D%E5%9F%BA%E8%87%AA%E8%AA%87%E7%9A%AE%E8%86%9A%E6%BB%91%E6%BA%9C-%E6%B7%A8%E8%BA%AB%E5%87%BA%E6%88%B6%E6%83%85%E5%8F%B2%E5%85%A8%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-08T22:59:11.801Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "走出爺孫戀被騙陰霾！李龍基自誇皮膚滑溜　淨身出戶情史全曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207140749670354944765321.jpeg/DXJhyg9rh8-O3jFK05kP9mrvW_bSJXsehlWmGYZVphk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419650/%E6%9B%BC%E5%9F%8E%E7%BD%AA%E6%88%90958%E9%A0%81%E5%A0%B1%E5%91%8A%E5%87%BA%E7%88%90-%E9%9A%A8%E6%99%82%E8%A2%AB%E7%BD%B0-%E9%99%8D%E4%B8%8A%E9%99%8D-%E7%8F%AD%E4%B8%BB%E8%84%AB%E7%BD%AA%E6%88%96%E6%88%90%E9%80%83%E7%94%9F%E9%96%80",
     "timestamp": "2026-12-08T17:19:15.462Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄外交部：抗議日本擬在北海道部署導彈系統　倘落實必將反制",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251212/1076248043847684096170952.jpeg/13P5SRK_VQclMWhMoD3Qygw459TZP7X1GvtCihr7Qoo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419665/%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8-%E6%8A%97%E8%AD%B0%E6%97%A5%E6%9C%AC%E6%93%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%B0%8E%E5%BD%88%E7%B3%BB%E7%B5%B1-%E5%80%98%E8%90%BD%E5%AF%A6%E5%BF%85%E5%B0%87%E5%8F%8D%E5%88%B6",
-    "timestamp": "2026-12-08T16:45:10.627Z",
     "strategy": ".content-card__main"
   }
 ];
