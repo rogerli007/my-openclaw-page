@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T08:59:19.571Z
+// Last updated: 2026-12-08T09:21:38.161Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金宇彬上《Salon Drip》自爆怕成焦點！笑認望李光洙與D.O.區別大",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206984878873120768549820.png/3NXa-FGmd5vquWC4yB445-wUJXeBwhbwG8LLBhvCywY",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419264/%E9%87%91%E5%AE%87%E5%BD%AC%E4%B8%8A-salon-drip-%E8%87%AA%E7%88%86%E6%80%95%E6%88%90%E7%84%A6%E9%BB%9E-%E7%AC%91%E8%AA%8D%E6%9C%9B%E6%9D%8E%E5%85%89%E6%B4%99%E8%88%87d-o-%E5%8D%80%E5%88%A5%E5%A4%A7",
+    "timestamp": "2026-12-08T09:21:38.161Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "貴州中國天眼違規收費帶客入核心區拍照　15人被問責酒店停業",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206932037458464768149653.png/DgSy7AAt71F8Q5krIRGYaLcN8Wj9m5MlAVsOMwFbDjM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419310/%E6%96%B0%E4%B8%96%E7%95%8C%E6%98%8E%E5%B9%B4%E6%8E%A8%E5%8C%97%E9%83%BD-%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%85%B14000%E4%BC%99-k11-musea%E9%8A%B7%E5%94%AE%E5%8D%8740-%E5%89%B5%E6%96%B0%E9%AB%98",
     "timestamp": "2026-12-08T03:35:15.467Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美心MX快餐優惠｜長者全日8折/早餐$26/腩叉蛋飯+飲品$39/燒味6折",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205468191342465024537841.jpeg/dqCC_no6QXKV6IUEWKkvtuXrsGfJWqBSLuiEKC7ohCg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60419291/%E7%BE%8E%E5%BF%83mx%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-%E9%95%B7%E8%80%85%E5%85%A8%E6%97%A58%E6%8A%98-%E6%97%A9%E9%A4%90-26-%E8%85%A9%E5%8F%89%E8%9B%8B%E9%A3%AF-%E9%A3%B2%E5%93%81-39-%E7%87%92%E5%91%B36%E6%8A%98",
-    "timestamp": "2026-12-08T03:21:19.010Z",
     "strategy": ".content-card__main"
   }
 ];
