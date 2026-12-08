@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T02:25:15.060Z
+// Last updated: 2026-12-08T02:38:32.706Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "老婆婆拒天價拆遷守百年老宅抗衡開發商　臨終卻無償送給地盤主管",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206916119101706240037926.png/BUPYIsM9x3ZunnlfbQ1kdAE9oWMTDL0njWHNK41hzSs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419278/%E8%80%81%E5%A9%86%E5%A9%86%E6%8B%92%E5%A4%A9%E5%83%B9%E6%8B%86%E9%81%B7%E5%AE%88%E7%99%BE%E5%B9%B4%E8%80%81%E5%AE%85%E6%8A%97%E8%A1%A1%E9%96%8B%E7%99%BC%E5%95%86-%E8%87%A8%E7%B5%82%E5%8D%BB%E7%84%A1%E5%84%9F%E9%80%81%E7%B5%A6%E5%9C%B0%E7%9B%A4%E4%B8%BB%E7%AE%A1",
+    "timestamp": "2026-12-08T02:38:32.706Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華人移民廚師命案紐約開庭　涉案青少年面臨謀殺罪及過失殺人罪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581301134921728961530.jpeg/ccbQrDsuSeYEbfyklduDJr1rzywHoR8Uc01k1nNNZNY",
     "url": "https://www.hk01.com/01TV/60418341/%E6%96%B9%E5%8A%9B%E7%94%B3%E9%A6%96%E6%AC%A1%E6%93%94%E6%AD%A3%E7%94%B7%E4%B8%BB%E8%A7%92-%E5%85%A9%E9%83%A8%E9%9B%BB%E5%BD%B1%E5%90%8C%E6%97%A5%E4%B8%8A%E6%98%A0%E7%9A%84%E5%A5%87%E5%A6%99%E7%B6%93%E6%AD%B7",
     "timestamp": "2026-12-07T20:19:43.049Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "將軍澳健明邨垃圾箱起火　消防撲熄揭有可疑　警列縱火調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261206/1206069670310842368375842.jpeg/Rsanj_f2epqp_AqL18W9E_gxslPoVMi8huKbprzim6Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419241/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%81%A5%E6%98%8E%E9%82%A8%E5%9E%83%E5%9C%BE%E7%AE%B1%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E6%92%B2%E7%86%84%E6%8F%AD%E6%9C%89%E5%8F%AF%E7%96%91-%E8%AD%A6%E5%88%97%E7%B8%B1%E7%81%AB%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-07T19:54:12.870Z",
     "strategy": ".content-card__main"
   }
 ];
