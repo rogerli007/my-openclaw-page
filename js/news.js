@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T21:45:38.621Z
+// Last updated: 2026-12-08T21:59:08.448Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台提示：珠江口有強雷雨區發展　或未來數小時影響本港",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205760052573507584697148.jpeg/VMQPqg9_clcFRa5YKNDmq-XDKJ4cVwb3ujPUk4Az1JM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419671/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E7%8F%A0%E6%B1%9F%E5%8F%A3%E6%9C%89%E5%BC%B7%E9%9B%B7%E9%9B%A8%E5%8D%80%E7%99%BC%E5%B1%95-%E6%88%96%E6%9C%AA%E4%BE%86%E6%95%B8%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
+    "timestamp": "2026-12-08T21:59:08.448Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台提示：珠江口有強雷雨區發展　或未來數小時影響本港",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205564716164845568132794.jpeg/PIAF_sBQCMVxWsGDC7OV9LchH8XxQpBeKB_P7Sgfz-0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418278/%E7%B4%B0%E6%80%9D%E6%A5%B5%E6%81%90%E7%9A%84%E6%8B%9B%E8%81%98%E5%BB%A3%E5%91%8A%E5%8F%8A%E7%85%A7%E7%89%87-%E9%AB%98%E8%96%AA%E8%AB%8B%E5%B1%85%E5%AE%B6%E7%9C%8B%E8%AD%B7%E4%BD%86%E5%8F%AA%E9%9C%80-%E7%9C%8B-%E4%B8%8D%E7%94%A8%E7%85%A7%E8%AD%B7",
     "timestamp": "2026-12-08T15:45:31.294Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "玫瑰戰爭｜陳展鵬眼紅下跪自認「廢柴」　被綁架次數獲封男版宣萱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207108109177196544043951.jpeg/ZgFbPVVx4Sj5MkufEI2lP38kyvld5Ny0CGkW8ghpFvI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419658/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E9%99%B3%E5%B1%95%E9%B5%AC%E7%9C%BC%E7%B4%85%E4%B8%8B%E8%B7%AA%E8%87%AA%E8%AA%8D-%E5%BB%A2%E6%9F%B4-%E8%A2%AB%E7%B6%81%E6%9E%B6%E6%AC%A1%E6%95%B8%E7%8D%B2%E5%B0%81%E7%94%B7%E7%89%88%E5%AE%A3%E8%90%B1",
-    "timestamp": "2026-12-08T15:20:25.480Z",
     "strategy": ".content-card__main"
   }
 ];
