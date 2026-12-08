@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T10:20:51.098Z
+// Last updated: 2026-12-08T10:45:38.029Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "悦品酒店自助餐優惠5大｜聖誕包加一$100起！買1送1+歎龍蝦+和牛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207042489244979200037896.jpeg/l53excZ9Df6qvvfNcKdOWmMDWg6hIsJoIdXhyyHV4cs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60419343/%E6%82%A6%E5%93%81%E9%85%92%E5%BA%97%E8%87%AA%E5%8A%A9%E9%A4%90%E5%84%AA%E6%83%A05%E5%A4%A7-%E8%81%96%E8%AA%95%E5%8C%85%E5%8A%A0%E4%B8%80-100%E8%B5%B7-%E8%B2%B71%E9%80%811-%E6%AD%8E%E9%BE%8D%E8%9D%A6-%E5%92%8C%E7%89%9B",
+    "timestamp": "2026-12-08T10:45:38.029Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐約華人廚師遭圍毆亡｜谷愛凌未發聲曬獎惹爭議　遭怒轟虛偽至極",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935819709845504874591.jpeg/yN4uom40QObBn-vB6BYWg69_VMNcO9jrZY3bdWWN23U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60419292/%E5%B0%8F%E7%B1%B3%E7%99%BC%E4%BD%88%E6%9C%8312-10%E7%99%BB%E5%A0%B4-%E5%B0%8F%E7%B1%B318%E6%A8%99%E6%BA%96%E7%89%88%E7%9C%8B%E9%BD%8Apro%E7%B4%9A%E8%A6%8F%E6%A0%BC-%E6%9C%80%E5%BF%AB%E5%B9%B4%E5%BA%95%E6%8A%B5%E6%B8%AF",
     "timestamp": "2026-12-08T04:33:36.913Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩1個月中2次三獎贏$12萬！幸運兒揭投注前做2事：好人有好報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206938652215611392675921.jpeg/0tmt20Iq1_AskG33L-3Lwvb8RRgH0-oZC0KtDgtCrQ4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419250/%E5%85%AD%E5%90%88%E5%BD%A91%E5%80%8B%E6%9C%88%E4%B8%AD2%E6%AC%A1%E4%B8%89%E7%8D%8E%E8%B4%8F-12%E8%90%AC-%E5%B9%B8%E9%81%8B%E5%85%92%E6%8F%AD%E6%8A%95%E6%B3%A8%E5%89%8D%E5%81%9A2%E4%BA%8B-%E5%A5%BD%E4%BA%BA%E6%9C%89%E5%A5%BD%E5%A0%B1",
-    "timestamp": "2026-12-08T04:21:57.798Z",
     "strategy": ".content-card__main"
   }
 ];
