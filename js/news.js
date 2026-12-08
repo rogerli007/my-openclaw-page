@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T11:19:29.960Z
+// Last updated: 2026-12-08T11:59:00.495Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "錦綉花園失水｜專家確認水管老化要更換　水務署：拖延工程或截水",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230207/699582981748166656154697.jpeg/zO9Ak58bBS0skk92LWXovAM9PrOohu8OFiMHohYjB6I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419623/%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%A4%B1%E6%B0%B4-%E5%B0%88%E5%AE%B6%E7%A2%BA%E8%AA%8D%E6%B0%B4%E7%AE%A1%E8%80%81%E5%8C%96%E8%A6%81%E6%9B%B4%E6%8F%9B-%E6%B0%B4%E5%8B%99%E7%BD%B2-%E6%8B%96%E5%BB%B6%E5%B7%A5%E7%A8%8B%E6%88%96%E6%88%AA%E6%B0%B4",
+    "timestamp": "2026-12-08T11:59:00.495Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "洗澡同時洗眼鏡超錯　隨時鍍膜全毀　眼鏡清潔5禁忌｜附正確洗法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206936440848519168425731.png/bgogrpBs5-kOkjrX5zAqhxmTb6eji4wnoT3nX6E9518?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419317/%E9%87%91%E7%90%83%E7%8D%8E2027%E5%85%A5%E5%9C%8D%E5%90%8D%E5%96%AE-%E8%B7%AF%E8%98%AD-%E5%A5%A7%E5%BE%B7%E8%B3%BD-%E5%A5%AA9%E6%8F%90%E5%90%8D%E9%A0%98%E8%B7%91-%E5%85%A8%E5%BA%A6%E5%A6%8D%E7%88%AD%E5%BD%B1%E5%90%8E",
     "timestamp": "2026-12-08T05:20:54.919Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣過山車｜冷鋒周三殺到　周四周五市區最低16度　一區低見12度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836447981146112193246.jpeg/H-wWtdEZBD3ZU88qXY226EILGDS7pUXCi14EJ65eBCc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419359/%E5%A4%A9%E6%B0%A3%E9%81%8E%E5%B1%B1%E8%BB%8A-%E5%86%B7%E9%8B%92%E5%91%A8%E4%B8%89%E6%AE%BA%E5%88%B0-%E5%91%A8%E5%9B%9B%E5%91%A8%E4%BA%94%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E16%E5%BA%A6-%E4%B8%80%E5%8D%80%E4%BD%8E%E8%A6%8B12%E5%BA%A6",
-    "timestamp": "2026-12-08T04:59:03.805Z",
     "strategy": ".content-card__main"
   }
 ];
