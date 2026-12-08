@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T08:23:33.619Z
+// Last updated: 2026-12-08T08:47:23.623Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國女在日本橫濱遭陌生男尾隨並毆打至嚴重顱腦損傷　送院搶救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207012561115942912138429.jpeg/gLK15EkNaWWRaGJ9_0mElO1cF_EtHuOQav8AoWr_AKE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419506/%E4%B8%AD%E5%9C%8B%E5%A5%B3%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A9%AB%E6%BF%B1%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E5%B0%BE%E9%9A%A8%E4%B8%A6%E6%AF%86%E6%89%93%E8%87%B3%E5%9A%B4%E9%87%8D%E9%A1%B1%E8%85%A6%E6%90%8D%E5%82%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
+    "timestamp": "2026-12-08T08:47:23.623Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鍾培生送花牌賀開張！Grade10銅鑼灣三層旗艦卡店　設24小時VIP區",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206919397315186688615398.png/0Mp5o8DozcTRVxLHDrHdO_9lc8jlJZrCOAAW5TgAFuU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8C%97%E4%B8%8A%E5%BB%A3%E6%9D%B1/60419284/%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%8C%E6%AC%BE-%E6%B7%B1%E5%9C%B3apec%E5%9C%8B%E5%AE%B4%E5%90%8C%E6%AC%BE%E8%8F%9C%E5%96%AE%E6%AF%8F%E4%BD%8D1999-%E5%A4%A7%E5%BB%9A%E5%BE%A9%E5%88%BB6%E9%81%93%E5%90%8D%E8%8F%9C",
     "timestamp": "2026-12-08T02:59:20.226Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "老婆婆拒天價拆遷守百年老宅抗衡開發商　臨終卻無償送給地盤主管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206916119101706240037926.png/BUPYIsM9x3ZunnlfbQ1kdAE9oWMTDL0njWHNK41hzSs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419278/%E8%80%81%E5%A9%86%E5%A9%86%E6%8B%92%E5%A4%A9%E5%83%B9%E6%8B%86%E9%81%B7%E5%AE%88%E7%99%BE%E5%B9%B4%E8%80%81%E5%AE%85%E6%8A%97%E8%A1%A1%E9%96%8B%E7%99%BC%E5%95%86-%E8%87%A8%E7%B5%82%E5%8D%BB%E7%84%A1%E5%84%9F%E9%80%81%E7%B5%A6%E5%9C%B0%E7%9B%A4%E4%B8%BB%E7%AE%A1",
-    "timestamp": "2026-12-08T02:38:32.706Z",
     "strategy": ".content-card__main"
   }
 ];
