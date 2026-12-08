@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T17:59:02.726Z
+// Last updated: 2026-12-08T18:22:56.826Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新蒲崗菲傭涉偷逾$13萬財物兼失聯　女主人報案　警追查下落",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207153581862424576601297.jpeg/SiuBXLR6qNIF47K0CZ3DIpfUJfFjd-lI5uj4Utzo-FI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419675/%E6%96%B0%E8%92%B2%E5%B4%97%E8%8F%B2%E5%82%AD%E6%B6%89%E5%81%B7%E9%80%BE-13%E8%90%AC%E8%B2%A1%E7%89%A9%E5%85%BC%E5%A4%B1%E8%81%AF-%E5%A5%B3%E4%B8%BB%E4%BA%BA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E8%BF%BD%E6%9F%A5%E4%B8%8B%E8%90%BD",
+    "timestamp": "2026-12-08T18:22:56.826Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華人廚師紐約遇襲亡　法官出言安慰疑犯惹議　逾8萬人聯署促撤換",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207048331616849920893562.jpeg/L9goQMNjU4269L3idB-eeveoAsfJrSkkTTlCmE05Qpg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60419543/%E6%B4%97%E6%BE%A1%E5%90%8C%E6%99%82%E6%B4%97%E7%9C%BC%E9%8F%A1%E8%B6%85%E9%8C%AF-%E9%9A%A8%E6%99%82%E9%8D%8D%E8%86%9C%E5%85%A8%E6%AF%80-%E7%9C%BC%E9%8F%A1%E6%B8%85%E6%BD%945%E7%A6%81%E5%BF%8C-%E9%99%84%E6%AD%A3%E7%A2%BA%E6%B4%97%E6%B3%95",
     "timestamp": "2026-12-08T11:19:29.960Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜浙江城管勸離佔道攤販未果竟下跪　網民：支持正常執法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207045342344777728289701.jpeg/nY1sS-wzu6EIrbEKl-di_7nNQq0yET_AZo4PqWaOD6k",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419550/%E6%9C%89%E7%89%87-%E6%B5%99%E6%B1%9F%E5%9F%8E%E7%AE%A1%E5%8B%B8%E9%9B%A2%E4%BD%94%E9%81%93%E6%94%A4%E8%B2%A9%E6%9C%AA%E6%9E%9C%E7%AB%9F%E4%B8%8B%E8%B7%AA-%E7%B6%B2%E6%B0%91-%E6%94%AF%E6%8C%81%E6%AD%A3%E5%B8%B8%E5%9F%B7%E6%B3%95",
-    "timestamp": "2026-12-08T10:59:10.092Z",
     "strategy": ".content-card__main"
   }
 ];
