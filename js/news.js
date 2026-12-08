@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T23:19:28.008Z
+// Last updated: 2026-12-08T23:58:58.543Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華潤置地擬「100股供15股」　供股價折讓逾25%、集資最多233億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220803/631549562779078656308247.jpeg/Huo5x2kft0KGk6VtLFWN6zLcJt2C8u47lwXpHZcF6R0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419692/%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E6%93%AC-100%E8%82%A1%E4%BE%9B15%E8%82%A1-%E4%BE%9B%E8%82%A1%E5%83%B9%E6%8A%98%E8%AE%93%E9%80%BE25-%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A233%E5%84%84",
+    "timestamp": "2026-12-08T23:58:58.543Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "逆倫謀財！日女為奪產多次下毒圖殺害70歲父　致父腎衰竭終落網",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207136243885019136603592.jpeg/wkbnIzKsEe4ZGo2tFWLhVgrv0nqvOke5JUqeOiVKnjo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419668/%E7%8E%8B%E6%AF%85-%E4%B8%AD%E4%BF%84%E8%92%99%E8%A6%81%E5%8A%A0%E5%BC%B7%E7%99%BC%E5%B1%95%E6%88%B0%E7%95%A5%E5%B0%8D%E6%8E%A5-%E8%AD%A6%E6%83%95%E6%97%A5%E6%9C%AC%E9%96%8B%E6%AD%B7%E5%8F%B2%E5%80%92%E8%BB%8A",
     "timestamp": "2026-12-08T17:45:35.790Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宏福苑業主大會｜政府派員出席投票　民政確認選票安排符法例要求",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207109370203344896814062.jpeg/vNt6FnrI-EPYWtTNhol9kURPaXLVCFAXYV-l0ERfpdA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419670/%E5%AE%8F%E7%A6%8F%E8%8B%91%E6%A5%AD%E4%B8%BB%E5%A4%A7%E6%9C%83-%E6%94%BF%E5%BA%9C%E6%B4%BE%E5%93%A1%E5%87%BA%E5%B8%AD%E6%8A%95%E7%A5%A8-%E6%B0%91%E6%94%BF%E7%A2%BA%E8%AA%8D%E9%81%B8%E7%A5%A8%E5%AE%89%E6%8E%92%E7%AC%A6%E6%B3%95%E4%BE%8B%E8%A6%81%E6%B1%82",
-    "timestamp": "2026-12-08T17:29:57.305Z",
     "strategy": ".content-card__main"
   }
 ];
