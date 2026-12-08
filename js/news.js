@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T01:48:20.303Z
+// Last updated: 2026-12-08T01:59:12.033Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片│葵涌運動場失背囊　醒目途人見男女商場內摷袋　發片尋物主",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250628/1015728422212603904427981.jpeg/xe1N8vqEJ5dQsLPZorWyvo9IYSNKXK7tz2JYvM9iWLw",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419246/%E6%9C%89%E7%89%87-%E8%91%B5%E6%B6%8C%E9%81%8B%E5%8B%95%E5%A0%B4%E5%A4%B1%E8%83%8C%E5%9B%8A-%E9%86%92%E7%9B%AE%E9%80%94%E4%BA%BA%E8%A6%8B%E7%94%B7%E5%A5%B3%E5%95%86%E5%A0%B4%E5%85%A7%E6%91%B7%E8%A2%8B-%E7%99%BC%E7%89%87%E5%B0%8B%E7%89%A9%E4%B8%BB",
+    "timestamp": "2026-12-08T01:59:12.033Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "普林斯頓華人博士被ICE羈押兩周後獲釋　救她的竟不是名校履歷？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581361725837312125463.jpeg/MIMdUfMd2dd6HHqgm1yuVzeFy7SSfggxwdiR9MHYkfQ",
     "url": "https://www.hk01.com/01TV/60418340/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A8%98%E4%BD%8F%E5%8A%89%E9%8E%AE%E5%81%89%E5%8F%AE%E5%9B%91-%E6%AF%8F%E6%AC%A1%E8%A8%AA%E5%95%8F%E9%83%BD%E8%A6%81%E8%AC%9B%E5%87%BA%E4%B8%8D%E4%B8%80%E6%A8%A3%E7%9A%84%E8%87%AA%E5%B7%B1",
     "timestamp": "2026-12-07T19:19:12.579Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澤連斯基訪英晤威廉王子等　貝安德確認下月交付一批遠程導彈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206788164358770688786091.jpeg/BU3iQTWI4BNjMEeMUnSVf1-WdRFsfCCX7rClye6wpck?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419234/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%A8%AA%E8%8B%B1%E6%99%A4%E5%A8%81%E5%BB%89%E7%8E%8B%E5%AD%90%E7%AD%89-%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%A2%BA%E8%AA%8D%E4%B8%8B%E6%9C%88%E4%BA%A4%E4%BB%98%E4%B8%80%E6%89%B9%E9%81%A0%E7%A8%8B%E5%B0%8E%E5%BD%88",
-    "timestamp": "2026-12-07T18:59:16.770Z",
     "strategy": ".content-card__main"
   }
 ];
