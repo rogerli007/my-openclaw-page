@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T19:18:28.908Z
+// Last updated: 2026-12-08T19:29:34.010Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美司法部起訴中企CEO：涉助Megaspeed走私25億美元英偉達晶片赴華",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207172115585830912268519.jpeg/NdeijgZRgbHK1EBWwncMJaANsVIi0v9hoAIfKKACHyg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419678/%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E8%B5%B7%E8%A8%B4%E4%B8%AD%E4%BC%81ceo-%E6%B6%89%E5%8A%A9megaspeed%E8%B5%B0%E7%A7%8125%E5%84%84%E7%BE%8E%E5%85%83%E8%8B%B1%E5%81%89%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B4%E8%8F%AF",
+    "timestamp": "2026-12-08T19:29:34.010Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申分享吸金高峰期：28、29歲劇接戲拍不停 但錢買不到快樂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207035514268422144425016.png/qsQiUkJ34GNZtqudDsMu5qSpp6IUxKLEDsP8kQ7D_JE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419616/%E7%96%91%E6%9B%BE%E5%92%AC%E6%AD%BB2%E4%BA%BA-%E5%8D%B0%E5%BA%A612%E6%AD%B2%E7%8C%9B%E8%99%8E%E9%80%83%E5%87%BA%E5%8B%95%E7%89%A9%E5%9C%92%E9%97%96%E5%85%AC%E8%B7%AF-%E5%85%A8%E5%8D%80%E6%80%A5%E5%B0%81%E8%B7%AF%E5%81%9C%E8%AA%B2",
     "timestamp": "2026-12-08T12:59:06.420Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冷鋒｜Heattech保暖發熱內衣推薦2026：UNIQLO、BALENO回購率高",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207043445697286144085436.jpeg/btlGzc4xleRzN68AQXdyqLvnyGYfLsaxAvOCEwLzghM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60419472/%E5%86%B7%E9%8B%92-heattech%E4%BF%9D%E6%9A%96%E7%99%BC%E7%86%B1%E5%85%A7%E8%A1%A3%E6%8E%A8%E8%96%A62026-uniqlo-baleno%E5%9B%9E%E8%B3%BC%E7%8E%87%E9%AB%98",
-    "timestamp": "2026-12-08T12:40:56.088Z",
     "strategy": ".content-card__main"
   }
 ];
