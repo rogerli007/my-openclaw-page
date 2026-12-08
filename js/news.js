@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T15:45:31.294Z
+// Last updated: 2026-12-08T16:21:46.322Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美民主黨進步派大將AOC宣布角逐聯邦參議員　擬接替舒默退休空缺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207126287869546496918450.jpeg/cHx6hm-VqWjF4z6_9HMB3HWWWRyE9lMY_I-6-_yPuvs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419667/%E7%BE%8E%E6%B0%91%E4%B8%BB%E9%BB%A8%E9%80%B2%E6%AD%A5%E6%B4%BE%E5%A4%A7%E5%B0%87aoc%E5%AE%A3%E5%B8%83%E8%A7%92%E9%80%90%E8%81%AF%E9%82%A6%E5%8F%83%E8%AD%B0%E5%93%A1-%E6%93%AC%E6%8E%A5%E6%9B%BF%E8%88%92%E9%BB%98%E9%80%80%E4%BC%91%E7%A9%BA%E7%BC%BA",
+    "timestamp": "2026-12-08T16:21:46.322Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "細思極恐的招聘廣告及照片　高薪請居家看護但只需「看」不用照護",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207010568561496064549671.jpeg/sadQehcJDcgvSOsHW1VIxbknXa_SFFC-ou-YPKLvmDw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419481/%E8%B2%B4%E5%B7%9E%E4%B8%AD%E5%9C%8B%E5%A4%A9%E7%9C%BC%E9%81%95%E8%A6%8F%E6%94%B6%E8%B2%BB%E5%B8%B6%E5%AE%A2%E5%85%A5%E6%A0%B8%E5%BF%83%E5%8D%80%E6%8B%8D%E7%85%A7-15%E4%BA%BA%E8%A2%AB%E5%95%8F%E8%B2%AC%E9%85%92%E5%BA%97%E5%81%9C%E6%A5%AD",
     "timestamp": "2026-12-08T08:59:19.571Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國女在日本橫濱遭陌生男尾隨並毆打至嚴重顱腦損傷　送院搶救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207012561115942912138429.jpeg/gLK15EkNaWWRaGJ9_0mElO1cF_EtHuOQav8AoWr_AKE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419506/%E4%B8%AD%E5%9C%8B%E5%A5%B3%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A9%AB%E6%BF%B1%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E5%B0%BE%E9%9A%A8%E4%B8%A6%E6%AF%86%E6%89%93%E8%87%B3%E5%9A%B4%E9%87%8D%E9%A1%B1%E8%85%A6%E6%90%8D%E5%82%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
-    "timestamp": "2026-12-08T08:47:23.623Z",
     "strategy": ".content-card__main"
   }
 ];
