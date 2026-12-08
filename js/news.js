@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T16:45:10.627Z
+// Last updated: 2026-12-08T17:19:15.462Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曼城罪成958頁報告出爐 隨時被罰「降上降」 班主脫罪或成逃生門",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207140749670354944765321.jpeg/DXJhyg9rh8-O3jFK05kP9mrvW_bSJXsehlWmGYZVphk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419650/%E6%9B%BC%E5%9F%8E%E7%BD%AA%E6%88%90958%E9%A0%81%E5%A0%B1%E5%91%8A%E5%87%BA%E7%88%90-%E9%9A%A8%E6%99%82%E8%A2%AB%E7%BD%B0-%E9%99%8D%E4%B8%8A%E9%99%8D-%E7%8F%AD%E4%B8%BB%E8%84%AB%E7%BD%AA%E6%88%96%E6%88%90%E9%80%83%E7%94%9F%E9%96%80",
+    "timestamp": "2026-12-08T17:19:15.462Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄外交部：抗議日本擬在北海道部署導彈系統　倘落實必將反制",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250608/1008428323699167232534980.jpeg/8s0qTtSVconLGoDP-HpV_AD9H60JUREIEDj1LBA49Sw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419579/%E5%9C%8B%E6%B3%B0%E8%88%AA%E7%A9%BA12-16%E8%B5%B7%E4%B8%8B%E8%AA%BF%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB-%E6%AD%90%E7%BE%8E%E9%95%B7%E9%80%94%E6%B8%9B-171-%E6%97%A5%E9%9F%93%E7%9F%AD%E9%80%94%E6%B8%9B-82",
     "timestamp": "2026-12-08T09:59:09.500Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "麻枝准離世｜日本作家患咽喉癌終年52歲　為最後創作放棄積極治療",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207017644083908608148263.jpeg/1R93sxamEzE_KOsdqBrYVnN5Opgur1WfskZDsLJGQ7A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419520/%E9%BA%BB%E6%9E%9D%E5%87%86%E9%9B%A2%E4%B8%96-%E6%97%A5%E6%9C%AC%E4%BD%9C%E5%AE%B6%E6%82%A3%E5%92%BD%E5%96%89%E7%99%8C%E7%B5%82%E5%B9%B452%E6%AD%B2-%E7%82%BA%E6%9C%80%E5%BE%8C%E5%89%B5%E4%BD%9C%E6%94%BE%E6%A3%84%E7%A9%8D%E6%A5%B5%E6%B2%BB%E7%99%82",
-    "timestamp": "2026-12-08T09:45:29.917Z",
     "strategy": ".content-card__main"
   }
 ];
