@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T07:45:10.048Z
+// Last updated: 2026-12-08T07:59:01.645Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "法國富豪波洛萊涉貪出庭　遇白髮男上前握手卻挨巴掌｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206982168585179136587634.jpeg/IBIlQ21gzaC6R0g8gnJveBGMhon7nbmvuk4nLrpOJy4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419396/%E6%B3%95%E5%9C%8B%E5%AF%8C%E8%B1%AA%E6%B3%A2%E6%B4%9B%E8%90%8A%E6%B6%89%E8%B2%AA%E5%87%BA%E5%BA%AD-%E9%81%87%E7%99%BD%E9%AB%AE%E7%94%B7%E4%B8%8A%E5%89%8D%E6%8F%A1%E6%89%8B%E5%8D%BB%E6%8C%A8%E5%B7%B4%E6%8E%8C-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-08T07:59:01.645Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "JUPAS 2027｜浸大兩課程合併成JS2010　學友社指對邊緣學生有影響",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205770179879899136356729.jpeg/vZNzl8Jqeg1STUNhihMe02fjM-y1hXeyZYh48GWIePA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419269/%E8%8F%AF%E4%BA%BA%E7%A7%BB%E6%B0%91%E5%BB%9A%E5%B8%AB%E5%91%BD%E6%A1%88%E7%B4%90%E7%B4%84%E9%96%8B%E5%BA%AD-%E6%B6%89%E6%A1%88%E9%9D%92%E5%B0%91%E5%B9%B4%E9%9D%A2%E8%87%A8%E8%AC%80%E6%AE%BA%E7%BD%AA%E5%8F%8A%E9%81%8E%E5%A4%B1%E6%AE%BA%E4%BA%BA%E7%BD%AA",
     "timestamp": "2026-12-08T02:25:15.060Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片│葵涌運動場失背囊　醒目途人見男女商場內摷袋　發片尋物主",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250628/1015728422212603904427981.jpeg/xe1N8vqEJ5dQsLPZorWyvo9IYSNKXK7tz2JYvM9iWLw",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419246/%E6%9C%89%E7%89%87-%E8%91%B5%E6%B6%8C%E9%81%8B%E5%8B%95%E5%A0%B4%E5%A4%B1%E8%83%8C%E5%9B%8A-%E9%86%92%E7%9B%AE%E9%80%94%E4%BA%BA%E8%A6%8B%E7%94%B7%E5%A5%B3%E5%95%86%E5%A0%B4%E5%85%A7%E6%91%B7%E8%A2%8B-%E7%99%BC%E7%89%87%E5%B0%8B%E7%89%A9%E4%B8%BB",
-    "timestamp": "2026-12-08T01:59:12.033Z",
     "strategy": ".content-card__main"
   }
 ];
