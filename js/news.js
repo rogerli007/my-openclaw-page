@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T13:45:28.408Z
+// Last updated: 2026-12-08T13:59:09.979Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門虎坑路中年漢家中暈倒亡　家人揭發惜太遲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207090478038650880723914.jpeg/2QDo5ZDb1uPYhNkAIabiEFXHDCxPOBc2DO3H9Qztx_U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419645/%E5%B1%AF%E9%96%80%E8%99%8E%E5%9D%91%E8%B7%AF%E4%B8%AD%E5%B9%B4%E6%BC%A2%E5%AE%B6%E4%B8%AD%E6%9A%88%E5%80%92%E4%BA%A1-%E5%AE%B6%E4%BA%BA%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
+    "timestamp": "2026-12-08T13:59:09.979Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華人廚師遇襲亡　周杰倫發聲籲：別再傷害在異鄉努力生活的人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162334748282982400389417.jpeg/FNDr_XqfDpfTnac4Mbqrdv5RgvAqwcfjWKx1klisdZI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419441/%E6%BB%99%E8%B1%90%E7%A8%B1%E5%AE%A2%E6%88%B6%E8%8B%B1%E5%9C%8B%E9%81%AD%E7%9B%9C%E6%8F%90%E6%AC%BE-%E8%88%87%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E5%8F%8A%E7%AD%B2%E7%AE%95%E7%81%A3atm%E5%8A%A0%E8%A3%9D%E8%AE%80%E5%8D%A1%E5%99%A8%E7%84%A1%E9%97%9C",
     "timestamp": "2026-12-08T07:31:42.870Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "運動錶罕見鉑金材質！朗格ODYSSEUS鉑金950款首配鉑金扣橡膠帶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206926700969988096760283.png/TKmvRFkx8RYamcGZTANquPYcAzAxlIHEI6wLeyOsC3s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60419293/%E9%81%8B%E5%8B%95%E9%8C%B6%E7%BD%95%E8%A6%8B%E9%89%91%E9%87%91%E6%9D%90%E8%B3%AA-%E6%9C%97%E6%A0%BCodysseus%E9%89%91%E9%87%91950%E6%AC%BE%E9%A6%96%E9%85%8D%E9%89%91%E9%87%91%E6%89%A3%E6%A9%A1%E8%86%A0%E5%B8%B6",
-    "timestamp": "2026-12-08T07:20:52.691Z",
     "strategy": ".content-card__main"
   }
 ];
