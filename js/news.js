@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T08:47:23.623Z
+// Last updated: 2026-12-08T08:59:19.571Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貴州中國天眼違規收費帶客入核心區拍照　15人被問責酒店停業",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207010568561496064549671.jpeg/sadQehcJDcgvSOsHW1VIxbknXa_SFFC-ou-YPKLvmDw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419481/%E8%B2%B4%E5%B7%9E%E4%B8%AD%E5%9C%8B%E5%A4%A9%E7%9C%BC%E9%81%95%E8%A6%8F%E6%94%B6%E8%B2%BB%E5%B8%B6%E5%AE%A2%E5%85%A5%E6%A0%B8%E5%BF%83%E5%8D%80%E6%8B%8D%E7%85%A7-15%E4%BA%BA%E8%A2%AB%E5%95%8F%E8%B2%AC%E9%85%92%E5%BA%97%E5%81%9C%E6%A5%AD",
+    "timestamp": "2026-12-08T08:59:19.571Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國女在日本橫濱遭陌生男尾隨並毆打至嚴重顱腦損傷　送院搶救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205468191342465024537841.jpeg/dqCC_no6QXKV6IUEWKkvtuXrsGfJWqBSLuiEKC7ohCg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60419291/%E7%BE%8E%E5%BF%83mx%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-%E9%95%B7%E8%80%85%E5%85%A8%E6%97%A58%E6%8A%98-%E6%97%A9%E9%A4%90-26-%E8%85%A9%E5%8F%89%E8%9B%8B%E9%A3%AF-%E9%A3%B2%E5%93%81-39-%E7%87%92%E5%91%B36%E6%8A%98",
     "timestamp": "2026-12-08T03:21:19.010Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普同款！深圳APEC國宴同款菜單每位1999　大廚復刻6道名菜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206919397315186688615398.png/0Mp5o8DozcTRVxLHDrHdO_9lc8jlJZrCOAAW5TgAFuU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8C%97%E4%B8%8A%E5%BB%A3%E6%9D%B1/60419284/%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%8C%E6%AC%BE-%E6%B7%B1%E5%9C%B3apec%E5%9C%8B%E5%AE%B4%E5%90%8C%E6%AC%BE%E8%8F%9C%E5%96%AE%E6%AF%8F%E4%BD%8D1999-%E5%A4%A7%E5%BB%9A%E5%BE%A9%E5%88%BB6%E9%81%93%E5%90%8D%E8%8F%9C",
-    "timestamp": "2026-12-08T02:59:20.226Z",
     "strategy": ".content-card__main"
   }
 ];
