@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T20:45:16.385Z
+// Last updated: 2026-12-08T20:59:02.385Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何文田兩人街頭碰撞　16歲男手傷送院　警追緝撞人老婦",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207193127329206272456280.jpeg/e5S5g8nkmAQoK7bx6oHFOErycAXg1bip3e7cW-fu3Fs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419683/%E4%BD%95%E6%96%87%E7%94%B0%E5%85%A9%E4%BA%BA%E8%A1%97%E9%A0%AD%E7%A2%B0%E6%92%9E-16%E6%AD%B2%E7%94%B7%E6%89%8B%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E8%BF%BD%E7%B7%9D%E6%92%9E%E4%BA%BA%E8%80%81%E5%A9%A6",
+    "timestamp": "2026-12-08T20:59:02.385Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角鬧市小老鼠出沒　爬渠蓋徘徊　兩女途人一微笑一驚訝｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207020444759101440964218.jpeg/eWcAWFdhp8f1wPqQuHgmohZNve_uKu8UgAQtNYAELTU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60419525/youtube%E9%A6%99%E6%B8%AF2026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E6%A6%9C%E5%96%AE%E5%87%BA%E7%88%90-mc%E5%BC%B5%E5%A4%A9%E8%B3%A6%E9%9C%B8%E6%B0%A3%E8%A1%9B%E5%86%95mv%E5%86%A0%E8%BB%8D",
     "timestamp": "2026-12-08T14:20:52.409Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門虎坑路中年漢家中暈倒亡　家人揭發惜太遲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207090478038650880723914.jpeg/2QDo5ZDb1uPYhNkAIabiEFXHDCxPOBc2DO3H9Qztx_U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419645/%E5%B1%AF%E9%96%80%E8%99%8E%E5%9D%91%E8%B7%AF%E4%B8%AD%E5%B9%B4%E6%BC%A2%E5%AE%B6%E4%B8%AD%E6%9A%88%E5%80%92%E4%BA%A1-%E5%AE%B6%E4%BA%BA%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
-    "timestamp": "2026-12-08T13:59:09.979Z",
     "strategy": ".content-card__main"
   }
 ];
