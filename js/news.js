@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T19:29:34.010Z
+// Last updated: 2026-12-08T19:58:57.170Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "灣仔酒店淪淫窟　跨部門拘10男女　檢證物包括$30萬現金和避孕套",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207173129432993792754326.jpeg/uCYfATtankZ4stIVx521FSTKZgMETLKhvf3-Pr39_j4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419679/%E7%81%A3%E4%BB%94%E9%85%92%E5%BA%97%E6%B7%AA%E6%B7%AB%E7%AA%9F-%E8%B7%A8%E9%83%A8%E9%96%80%E6%8B%9810%E7%94%B7%E5%A5%B3-%E6%AA%A2%E8%AD%89%E7%89%A9%E5%8C%85%E6%8B%AC-30%E8%90%AC%E7%8F%BE%E9%87%91%E5%92%8C%E9%81%BF%E5%AD%95%E5%A5%97",
+    "timestamp": "2026-12-08T19:58:57.170Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美司法部起訴中企CEO：涉助Megaspeed走私25億美元英偉達晶片赴華",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207072869687758848482560.jpeg/n6BaQ_1ZCcdMcIq9EwroWLf2_8sCiA--hmAcOoZgHDo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419631/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%AE%89%E8%80%81%E9%99%A2%E7%88%86%E7%96%A5%E7%98%A1%E7%BE%A4%E7%B5%84-7%E5%90%8D%E9%99%A2%E5%8F%8B%E6%84%9F%E6%9F%93-%E8%A1%9E%E7%94%9F%E9%98%B2%E8%AD%B7%E4%B8%AD%E5%BF%83-%E5%AF%86%E5%88%87%E7%9B%A3%E5%AF%9F",
     "timestamp": "2026-12-08T13:20:44.904Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "疑曾咬死2人　印度12歲猛虎逃出動物園闖公路　全區急封路停課",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207035514268422144425016.png/qsQiUkJ34GNZtqudDsMu5qSpp6IUxKLEDsP8kQ7D_JE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419616/%E7%96%91%E6%9B%BE%E5%92%AC%E6%AD%BB2%E4%BA%BA-%E5%8D%B0%E5%BA%A612%E6%AD%B2%E7%8C%9B%E8%99%8E%E9%80%83%E5%87%BA%E5%8B%95%E7%89%A9%E5%9C%92%E9%97%96%E5%85%AC%E8%B7%AF-%E5%85%A8%E5%8D%80%E6%80%A5%E5%B0%81%E8%B7%AF%E5%81%9C%E8%AA%B2",
-    "timestamp": "2026-12-08T12:59:06.420Z",
     "strategy": ".content-card__main"
   }
 ];
