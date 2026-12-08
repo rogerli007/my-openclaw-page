@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T16:33:26.348Z
+// Last updated: 2026-12-08T16:45:10.627Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄外交部：抗議日本擬在北海道部署導彈系統　倘落實必將反制",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251212/1076248043847684096170952.jpeg/13P5SRK_VQclMWhMoD3Qygw459TZP7X1GvtCihr7Qoo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419665/%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8-%E6%8A%97%E8%AD%B0%E6%97%A5%E6%9C%AC%E6%93%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%B0%8E%E5%BD%88%E7%B3%BB%E7%B5%B1-%E5%80%98%E8%90%BD%E5%AF%A6%E5%BF%85%E5%B0%87%E5%8F%8D%E5%88%B6",
+    "timestamp": "2026-12-08T16:45:10.627Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美民主黨進步派大將AOC宣布角逐聯邦參議員　擬接替舒默退休空缺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207017644083908608148263.jpeg/1R93sxamEzE_KOsdqBrYVnN5Opgur1WfskZDsLJGQ7A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419520/%E9%BA%BB%E6%9E%9D%E5%87%86%E9%9B%A2%E4%B8%96-%E6%97%A5%E6%9C%AC%E4%BD%9C%E5%AE%B6%E6%82%A3%E5%92%BD%E5%96%89%E7%99%8C%E7%B5%82%E5%B9%B452%E6%AD%B2-%E7%82%BA%E6%9C%80%E5%BE%8C%E5%89%B5%E4%BD%9C%E6%94%BE%E6%A3%84%E7%A9%8D%E6%A5%B5%E6%B2%BB%E7%99%82",
     "timestamp": "2026-12-08T09:45:29.917Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金宇彬上《Salon Drip》自爆怕成焦點！笑認望李光洙與D.O.區別大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206984878873120768549820.png/3NXa-FGmd5vquWC4yB445-wUJXeBwhbwG8LLBhvCywY",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419264/%E9%87%91%E5%AE%87%E5%BD%AC%E4%B8%8A-salon-drip-%E8%87%AA%E7%88%86%E6%80%95%E6%88%90%E7%84%A6%E9%BB%9E-%E7%AC%91%E8%AA%8D%E6%9C%9B%E6%9D%8E%E5%85%89%E6%B4%99%E8%88%87d-o-%E5%8D%80%E5%88%A5%E5%A4%A7",
-    "timestamp": "2026-12-08T09:21:38.161Z",
     "strategy": ".content-card__main"
   }
 ];
