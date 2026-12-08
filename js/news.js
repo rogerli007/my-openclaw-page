@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T02:38:32.706Z
+// Last updated: 2026-12-08T02:59:20.226Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普同款！深圳APEC國宴同款菜單每位1999　大廚復刻6道名菜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206919397315186688615398.png/0Mp5o8DozcTRVxLHDrHdO_9lc8jlJZrCOAAW5TgAFuU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8C%97%E4%B8%8A%E5%BB%A3%E6%9D%B1/60419284/%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%8C%E6%AC%BE-%E6%B7%B1%E5%9C%B3apec%E5%9C%8B%E5%AE%B4%E5%90%8C%E6%AC%BE%E8%8F%9C%E5%96%AE%E6%AF%8F%E4%BD%8D1999-%E5%A4%A7%E5%BB%9A%E5%BE%A9%E5%88%BB6%E9%81%93%E5%90%8D%E8%8F%9C",
+    "timestamp": "2026-12-08T02:59:20.226Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "老婆婆拒天價拆遷守百年老宅抗衡開發商　臨終卻無償送給地盤主管",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581301134921728961530.jpeg/ccbQrDsuSeYEbfyklduDJr1rzywHoR8Uc01k1nNNZNY",
     "url": "https://www.hk01.com/01TV/60418341/%E6%96%B9%E5%8A%9B%E7%94%B3%E9%A6%96%E6%AC%A1%E6%93%94%E6%AD%A3%E7%94%B7%E4%B8%BB%E8%A7%92-%E5%85%A9%E9%83%A8%E9%9B%BB%E5%BD%B1%E5%90%8C%E6%97%A5%E4%B8%8A%E6%98%A0%E7%9A%84%E5%A5%87%E5%A6%99%E7%B6%93%E6%AD%B7",
     "timestamp": "2026-12-07T20:45:39.767Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申首次擔正男主角：兩部電影同日上映的奇妙經歷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581301134921728961530.jpeg/ccbQrDsuSeYEbfyklduDJr1rzywHoR8Uc01k1nNNZNY",
-    "url": "https://www.hk01.com/01TV/60418341/%E6%96%B9%E5%8A%9B%E7%94%B3%E9%A6%96%E6%AC%A1%E6%93%94%E6%AD%A3%E7%94%B7%E4%B8%BB%E8%A7%92-%E5%85%A9%E9%83%A8%E9%9B%BB%E5%BD%B1%E5%90%8C%E6%97%A5%E4%B8%8A%E6%98%A0%E7%9A%84%E5%A5%87%E5%A6%99%E7%B6%93%E6%AD%B7",
-    "timestamp": "2026-12-07T20:19:43.049Z",
     "strategy": ".content-card__main"
   }
 ];
