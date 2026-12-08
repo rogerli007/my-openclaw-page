@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T17:19:15.462Z
+// Last updated: 2026-12-08T17:29:57.305Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宏福苑業主大會｜政府派員出席投票　民政確認選票安排符法例要求",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207109370203344896814062.jpeg/vNt6FnrI-EPYWtTNhol9kURPaXLVCFAXYV-l0ERfpdA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419670/%E5%AE%8F%E7%A6%8F%E8%8B%91%E6%A5%AD%E4%B8%BB%E5%A4%A7%E6%9C%83-%E6%94%BF%E5%BA%9C%E6%B4%BE%E5%93%A1%E5%87%BA%E5%B8%AD%E6%8A%95%E7%A5%A8-%E6%B0%91%E6%94%BF%E7%A2%BA%E8%AA%8D%E9%81%B8%E7%A5%A8%E5%AE%89%E6%8E%92%E7%AC%A6%E6%B3%95%E4%BE%8B%E8%A6%81%E6%B1%82",
+    "timestamp": "2026-12-08T17:29:57.305Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曼城罪成958頁報告出爐 隨時被罰「降上降」 班主脫罪或成逃生門",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207024948661456896483576.jpeg/o0ixKt6xhegOE6Ya4xNMVcCG5sJihBLRrem68q3puvI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419512/%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%AD%E5%9C%8D%E6%AF%86%E4%BA%A1-%E8%B0%B7%E6%84%9B%E5%87%8C%E6%9C%AA%E7%99%BC%E8%81%B2%E6%9B%AC%E7%8D%8E%E6%83%B9%E7%88%AD%E8%AD%B0-%E9%81%AD%E6%80%92%E8%BD%9F%E8%99%9B%E5%81%BD%E8%87%B3%E6%A5%B5",
     "timestamp": "2026-12-08T10:20:51.098Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國泰航空12.16起下調燃油附加費　歐美長途減$171　日韓短途減$82",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250608/1008428323699167232534980.jpeg/8s0qTtSVconLGoDP-HpV_AD9H60JUREIEDj1LBA49Sw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419579/%E5%9C%8B%E6%B3%B0%E8%88%AA%E7%A9%BA12-16%E8%B5%B7%E4%B8%8B%E8%AA%BF%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB-%E6%AD%90%E7%BE%8E%E9%95%B7%E9%80%94%E6%B8%9B-171-%E6%97%A5%E9%9F%93%E7%9F%AD%E9%80%94%E6%B8%9B-82",
-    "timestamp": "2026-12-08T09:59:09.500Z",
     "strategy": ".content-card__main"
   }
 ];
