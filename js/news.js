@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T05:59:07.347Z
+// Last updated: 2026-12-08T06:27:26.512Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美孚炒栗子車仔檔獲讚有人情味　街坊憶病後買蛋獲暖心送多幾粒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206976546913390592538192.jpeg/N9nPpp7ejk8gn-SPu9nHPGUb1AE9rNaPrc218q3NtfI?v=w1920r16_9",
+    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60419393/%E7%BE%8E%E5%AD%9A%E7%82%92%E6%A0%97%E5%AD%90%E8%BB%8A%E4%BB%94%E6%AA%94%E7%8D%B2%E8%AE%9A%E6%9C%89%E4%BA%BA%E6%83%85%E5%91%B3-%E8%A1%97%E5%9D%8A%E6%86%B6%E7%97%85%E5%BE%8C%E8%B2%B7%E8%9B%8B%E7%8D%B2%E6%9A%96%E5%BF%83%E9%80%81%E5%A4%9A%E5%B9%BE%E7%B2%92",
+    "timestamp": "2026-12-08T06:27:26.512Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "財政預算案2027｜立法會：財政司司長明年2.24發表新一份預算案",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206727357683994624218943.jpeg/fpp9FxcVH4cd2NEV3mWWRY58xtgSJ_IyMC675zAuu-c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419209/65%E6%AD%B2%E6%A2%81%E5%AE%89%E7%90%AA%E5%AD%96%E5%90%8D%E5%BB%9A%E4%B8%89%E5%A7%90%E6%AD%8E%E7%88%86%E8%86%8F%E5%A4%A7%E9%96%98%E8%9F%B9-%E8%B2%B4%E6%B0%A3%E9%80%BC%E4%BA%BA%E5%87%8D%E9%BD%A1%E5%A4%96%E8%B2%8C%E9%9B%B6%E8%80%81%E6%85%8B",
     "timestamp": "2026-12-08T00:57:22.415Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "65歲梁安琪孖名廚三姐歎爆膏大閘蟹　貴氣逼人凍齡外貌零老態",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206727357683994624218943.jpeg/fpp9FxcVH4cd2NEV3mWWRY58xtgSJ_IyMC675zAuu-c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419209/65%E6%AD%B2%E6%A2%81%E5%AE%89%E7%90%AA%E5%AD%96%E5%90%8D%E5%BB%9A%E4%B8%89%E5%A7%90%E6%AD%8E%E7%88%86%E8%86%8F%E5%A4%A7%E9%96%98%E8%9F%B9-%E8%B2%B4%E6%B0%A3%E9%80%BC%E4%BA%BA%E5%87%8D%E9%BD%A1%E5%A4%96%E8%B2%8C%E9%9B%B6%E8%80%81%E6%85%8B",
-    "timestamp": "2026-12-08T00:36:20.179Z",
     "strategy": ".content-card__main"
   }
 ];
