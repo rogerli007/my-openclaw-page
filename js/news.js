@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T13:20:44.904Z
+// Last updated: 2026-12-08T13:45:28.408Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華人廚師遇襲亡　周杰倫發聲籲：別再傷害在異鄉努力生活的人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207085189767892992621098.png/KaTzH_mcyOkPzHlK1aTcrWqSuTiSsfhUnDRvSpw0b0o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419643/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E9%81%87%E8%A5%B2%E4%BA%A1-%E5%91%A8%E6%9D%B0%E5%80%AB%E7%99%BC%E8%81%B2%E7%B1%B2-%E5%88%A5%E5%86%8D%E5%82%B7%E5%AE%B3%E5%9C%A8%E7%95%B0%E9%84%89%E5%8A%AA%E5%8A%9B%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BA%BA",
+    "timestamp": "2026-12-08T13:45:28.408Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "古洞北安老院爆疥瘡群組　7名院友感染　衞生防護中心：密切監察",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206926700969988096760283.png/TKmvRFkx8RYamcGZTANquPYcAzAxlIHEI6wLeyOsC3s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60419293/%E9%81%8B%E5%8B%95%E9%8C%B6%E7%BD%95%E8%A6%8B%E9%89%91%E9%87%91%E6%9D%90%E8%B3%AA-%E6%9C%97%E6%A0%BCodysseus%E9%89%91%E9%87%91950%E6%AC%BE%E9%A6%96%E9%85%8D%E9%89%91%E9%87%91%E6%89%A3%E6%A9%A1%E8%86%A0%E5%B8%B6",
     "timestamp": "2026-12-08T07:20:52.691Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "將軍澳隧道公路九巴與貨車相撞後　剷上石壆　至少9人受傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985916963360768571623.png/QAVAikgQU3OZew9Z1uiorfFz_uKDDYcnGfj8gRn4_IE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419426/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E5%85%AC%E8%B7%AF%E4%B9%9D%E5%B7%B4%E8%88%87%E8%B2%A8%E8%BB%8A%E7%9B%B8%E6%92%9E%E5%BE%8C-%E5%89%B7%E4%B8%8A%E7%9F%B3%E5%A3%86-%E8%87%B3%E5%B0%919%E4%BA%BA%E5%8F%97%E5%82%B7",
-    "timestamp": "2026-12-08T07:02:20.813Z",
     "strategy": ".content-card__main"
   }
 ];
