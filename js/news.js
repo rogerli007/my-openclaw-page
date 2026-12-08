@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T02:59:20.226Z
+// Last updated: 2026-12-08T03:21:19.010Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美心MX快餐優惠｜長者全日8折/早餐$26/腩叉蛋飯+飲品$39/燒味6折",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205468191342465024537841.jpeg/dqCC_no6QXKV6IUEWKkvtuXrsGfJWqBSLuiEKC7ohCg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60419291/%E7%BE%8E%E5%BF%83mx%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-%E9%95%B7%E8%80%85%E5%85%A8%E6%97%A58%E6%8A%98-%E6%97%A9%E9%A4%90-26-%E8%85%A9%E5%8F%89%E8%9B%8B%E9%A3%AF-%E9%A3%B2%E5%93%81-39-%E7%87%92%E5%91%B36%E6%8A%98",
+    "timestamp": "2026-12-08T03:21:19.010Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普同款！深圳APEC國宴同款菜單每位1999　大廚復刻6道名菜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206823665597943808413795.jpeg/HBPqADhUCM7wqjIjkh9vl2V3MuFtxasDZ_GsjmfxrI4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419242/banksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C-%E5%90%91%E9%80%9D%E4%B8%96%E5%BD%B1%E6%98%9F%E7%B1%B3%E9%AB%98%E5%A0%85%E8%87%B4%E6%95%AC",
     "timestamp": "2026-12-07T20:59:01.879Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申首次擔正男主角：兩部電影同日上映的奇妙經歷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205581301134921728961530.jpeg/ccbQrDsuSeYEbfyklduDJr1rzywHoR8Uc01k1nNNZNY",
-    "url": "https://www.hk01.com/01TV/60418341/%E6%96%B9%E5%8A%9B%E7%94%B3%E9%A6%96%E6%AC%A1%E6%93%94%E6%AD%A3%E7%94%B7%E4%B8%BB%E8%A7%92-%E5%85%A9%E9%83%A8%E9%9B%BB%E5%BD%B1%E5%90%8C%E6%97%A5%E4%B8%8A%E6%98%A0%E7%9A%84%E5%A5%87%E5%A6%99%E7%B6%93%E6%AD%B7",
-    "timestamp": "2026-12-07T20:45:39.767Z",
     "strategy": ".content-card__main"
   }
 ];
