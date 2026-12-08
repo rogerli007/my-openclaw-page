@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T17:45:35.790Z
+// Last updated: 2026-12-08T17:59:02.726Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華人廚師紐約遇襲亡　法官出言安慰疑犯惹議　逾8萬人聯署促撤換",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207150343981371392017349.jpeg/0b1Vl_zrD0STFl1lX39YAlasoiMTkvnua_Z-4Wv2fuE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419669/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E6%B3%95%E5%AE%98%E5%87%BA%E8%A8%80%E5%AE%89%E6%85%B0%E7%96%91%E7%8A%AF%E6%83%B9%E8%AD%B0-%E9%80%BE8%E8%90%AC%E4%BA%BA%E8%81%AF%E7%BD%B2%E4%BF%83%E6%92%A4%E6%8F%9B",
+    "timestamp": "2026-12-08T17:59:02.726Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王毅：中俄蒙要加強發展戰略對接　警惕日本開歷史倒車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207045342344777728289701.jpeg/nY1sS-wzu6EIrbEKl-di_7nNQq0yET_AZo4PqWaOD6k",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419550/%E6%9C%89%E7%89%87-%E6%B5%99%E6%B1%9F%E5%9F%8E%E7%AE%A1%E5%8B%B8%E9%9B%A2%E4%BD%94%E9%81%93%E6%94%A4%E8%B2%A9%E6%9C%AA%E6%9E%9C%E7%AB%9F%E4%B8%8B%E8%B7%AA-%E7%B6%B2%E6%B0%91-%E6%94%AF%E6%8C%81%E6%AD%A3%E5%B8%B8%E5%9F%B7%E6%B3%95",
     "timestamp": "2026-12-08T10:59:10.092Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "悦品酒店自助餐優惠5大｜聖誕包加一$100起！買1送1+歎龍蝦+和牛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207042489244979200037896.jpeg/l53excZ9Df6qvvfNcKdOWmMDWg6hIsJoIdXhyyHV4cs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60419343/%E6%82%A6%E5%93%81%E9%85%92%E5%BA%97%E8%87%AA%E5%8A%A9%E9%A4%90%E5%84%AA%E6%83%A05%E5%A4%A7-%E8%81%96%E8%AA%95%E5%8C%85%E5%8A%A0%E4%B8%80-100%E8%B5%B7-%E8%B2%B71%E9%80%811-%E6%AD%8E%E9%BE%8D%E8%9D%A6-%E5%92%8C%E7%89%9B",
-    "timestamp": "2026-12-08T10:45:38.029Z",
     "strategy": ".content-card__main"
   }
 ];
