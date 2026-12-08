@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T21:19:12.525Z
+// Last updated: 2026-12-08T21:45:38.621Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台提示：珠江口有強雷雨區發展　或未來數小時影響本港",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205760052573507584697148.jpeg/VMQPqg9_clcFRa5YKNDmq-XDKJ4cVwb3ujPUk4Az1JM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419671/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E7%8F%A0%E6%B1%9F%E5%8F%A3%E6%9C%89%E5%BC%B7%E9%9B%B7%E9%9B%A8%E5%8D%80%E7%99%BC%E5%B1%95-%E6%88%96%E6%9C%AA%E4%BE%86%E6%95%B8%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
+    "timestamp": "2026-12-08T21:45:38.621Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何文田兩人街頭碰撞　16歲男手傷送院　警追緝撞人老婦",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207108109177196544043951.jpeg/ZgFbPVVx4Sj5MkufEI2lP38kyvld5Ny0CGkW8ghpFvI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419658/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E9%99%B3%E5%B1%95%E9%B5%AC%E7%9C%BC%E7%B4%85%E4%B8%8B%E8%B7%AA%E8%87%AA%E8%AA%8D-%E5%BB%A2%E6%9F%B4-%E8%A2%AB%E7%B6%81%E6%9E%B6%E6%AC%A1%E6%95%B8%E7%8D%B2%E5%B0%81%E7%94%B7%E7%89%88%E5%AE%A3%E8%90%B1",
     "timestamp": "2026-12-08T15:20:25.480Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿森一族｜相隔20年重返大銀幕　抽水《復仇者》惡搞經典一幕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207079587196964864603791.jpeg/qRHjlByIHBO8s4f3zD_9l5j4b11EYrsqsYRKHrGESh4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419638/%E9%98%BF%E6%A3%AE%E4%B8%80%E6%97%8F-%E7%9B%B8%E9%9A%9420%E5%B9%B4%E9%87%8D%E8%BF%94%E5%A4%A7%E9%8A%80%E5%B9%95-%E6%8A%BD%E6%B0%B4-%E5%BE%A9%E4%BB%87%E8%80%85-%E6%83%A1%E6%90%9E%E7%B6%93%E5%85%B8%E4%B8%80%E5%B9%95",
-    "timestamp": "2026-12-08T14:59:05.656Z",
     "strategy": ".content-card__main"
   }
 ];
