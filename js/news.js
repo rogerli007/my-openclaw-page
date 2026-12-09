@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T20:47:05.268Z
+// Last updated: 2026-12-09T20:59:33.566Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-09T20:59:33.566Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜美媒：17歲疑犯曾2年6度涉暴力案　涵傷人搶劫非法持槍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260415/1121106236872331264456207.jpeg/OoQwnTXg-3WwVbCgU0_qPQ7e_X_8v285WHPZmlhz2Zo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419957/lululemon%E8%B7%8C%E8%BF%913-q3%E5%8F%AF%E6%AF%94%E9%8A%B7%E5%94%AE%E9%A1%8D%E5%A4%A7%E9%99%8D13-%E5%85%BC%E5%89%8A%E7%87%9F%E6%94%B6%E6%8C%87%E5%BC%95-%E7%BE%8E%E8%82%A1%E7%95%B0%E5%8B%95",
     "timestamp": "2026-12-09T14:49:46.090Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜河南列車野蠻女強佔座位怒吼：你算什麼東西？我養128個人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207387557600432128591436.jpeg/Oc23hmZXNHAdroD8Is5F_bf813ru350a6AOykOgDspA",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60420002/%E6%9C%89%E7%89%87-%E6%B2%B3%E5%8D%97%E5%88%97%E8%BB%8A%E9%87%8E%E8%A0%BB%E5%A5%B3%E5%BC%B7%E4%BD%94%E5%BA%A7%E4%BD%8D%E6%80%92%E5%90%BC-%E4%BD%A0%E7%AE%97%E4%BB%80%E9%BA%BC%E6%9D%B1%E8%A5%BF-%E6%88%91%E9%A4%8A128%E5%80%8B%E4%BA%BA",
-    "timestamp": "2026-12-09T14:37:03.340Z",
     "strategy": ".content-card__main"
   }
 ];
