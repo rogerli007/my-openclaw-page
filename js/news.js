@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T16:38:53.649Z
+// Last updated: 2026-12-09T16:51:09.414Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國際調解院《東道國協議》簽署儀式在港舉行　華春瑩鄭若驊出席",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
+    "timestamp": "2026-12-09T16:51:09.414Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國際調解院《東道國協議》簽署儀式在港舉行　華春瑩鄭若驊出席",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207307947013574656784216.jpeg/9klCdPQPHMHNQbiKCADCEJUkWgeDf2V_9Ro6dfUaOnU",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419804/%E9%A6%AC%E6%9C%83%E7%A4%BE%E5%8D%80%E8%A8%88%E5%8A%83%E9%80%A3%E7%B9%AB%E7%A4%BE%E5%8D%80-%E6%98%9F%E7%B4%9A%E7%B6%B2%E7%90%83%E6%95%99%E7%B7%B4%E5%88%86%E4%BA%AB%E5%95%9F%E7%99%BC%E6%96%B0%E4%B8%80%E4%BB%A3",
     "timestamp": "2026-12-09T10:22:46.296Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Anthropic封禁Claude解密　AI威脅加密防線　官方提前升級新標準",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260708/1151611373810094080296370.jpeg/Rc711KSrExGIkS5WCbNmhD5RyE18asa0OQOnIDkDpyA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420026/anthropic%E5%B0%81%E7%A6%81claude%E8%A7%A3%E5%AF%86-ai%E5%A8%81%E8%84%85%E5%8A%A0%E5%AF%86%E9%98%B2%E7%B7%9A-%E5%AE%98%E6%96%B9%E6%8F%90%E5%89%8D%E5%8D%87%E7%B4%9A%E6%96%B0%E6%A8%99%E6%BA%96",
-    "timestamp": "2026-12-09T10:01:49.175Z",
     "strategy": ".content-card__main"
   }
 ];
