@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T16:51:09.414Z
+// Last updated: 2026-12-09T17:31:12.018Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角男子夜總會暈倒　昏迷送院搶救不治　警到場調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207499893027901440467352.jpeg/5Usr4-W6in1MACZXFtxmDziR3IO8C9MmleXlmZXl5Zk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420147/%E6%97%BA%E8%A7%92%E7%94%B7%E5%AD%90%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB-%E8%AD%A6%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-09T17:31:12.018Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國際調解院《東道國協議》簽署儀式在港舉行　華春瑩鄭若驊出席",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207399898010357760405382.jpeg/3AK_B2mFwFw6Y3A8EXSMmAkmAE0dUbtcRG8w7ERvMOw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420006/%E6%9B%BE%E8%A2%AB%E7%A8%B1-%E8%B3%A3%E5%B0%8E%E5%BD%88%E5%B0%8F%E5%A7%90%E5%A7%90-%E9%A3%9B%E8%A1%8C%E5%93%A1%E7%8E%8B%E5%A4%A2%E8%BF%AA%E5%86%8D%E7%8F%BE%E8%BA%AB%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BB%8B%E7%B4%B9%E8%89%A6%E8%BC%89%E6%A9%9F",
     "timestamp": "2026-12-09T10:36:51.169Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬會社區計劃連繫社區　星級網球教練分享啟發新一代",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207307947013574656784216.jpeg/9klCdPQPHMHNQbiKCADCEJUkWgeDf2V_9Ro6dfUaOnU",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419804/%E9%A6%AC%E6%9C%83%E7%A4%BE%E5%8D%80%E8%A8%88%E5%8A%83%E9%80%A3%E7%B9%AB%E7%A4%BE%E5%8D%80-%E6%98%9F%E7%B4%9A%E7%B6%B2%E7%90%83%E6%95%99%E7%B7%B4%E5%88%86%E4%BA%AB%E5%95%9F%E7%99%BC%E6%96%B0%E4%B8%80%E4%BB%A3",
-    "timestamp": "2026-12-09T10:22:46.296Z",
     "strategy": ".content-card__main"
   }
 ];
