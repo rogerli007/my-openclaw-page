@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T15:48:15.751Z
+// Last updated: 2026-12-09T15:59:32.590Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "94歲胡楓奪終身成就獎　獲逾百好友「羅漢請觀音」設宴11席",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207476452816064512492175.jpeg/IJyIiznYMOYctLq9q38e_wlHOPhKn4l3B3FOCAdxTgg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420139/94%E6%AD%B2%E8%83%A1%E6%A5%93%E5%A5%AA%E7%B5%82%E8%BA%AB%E6%88%90%E5%B0%B1%E7%8D%8E-%E7%8D%B2%E9%80%BE%E7%99%BE%E5%A5%BD%E5%8F%8B-%E7%BE%85%E6%BC%A2%E8%AB%8B%E8%A7%80%E9%9F%B3-%E8%A8%AD%E5%AE%B411%E5%B8%AD",
+    "timestamp": "2026-12-09T15:59:32.590Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "啦啦隊暖心為流浪動物之家拍月曆　女神跪地誘貓狗望鏡頭場面爆笑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260706/1150857479861571584871592.png/06gmkySrfsRBRS7Qn7P7e5fpmlg2N4NMf2foE39n6BM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420014/%E8%B2%AA%E6%B1%A1%E8%B6%8522%E5%84%84%E4%B8%8A%E8%A8%B4%E8%A2%AB%E9%A7%81%E5%9B%9E-%E5%8D%97%E4%BA%AC%E7%B6%93%E9%96%8B%E5%8D%80%E5%89%8D%E5%AE%98%E5%93%A1%E6%A5%8A%E6%9C%89%E6%9E%97%E8%A2%AB%E5%9F%B7%E8%A1%8C%E6%AD%BB%E5%88%91",
     "timestamp": "2026-12-09T09:18:42.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓正會見倫敦金融城市長　稱中英加強合作惠及世界",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207362261899808768986751.png/50QgC-GpCAFvT0kW4xpFXijQNdEfaxpNLKB_jSygf40?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419970/%E9%9F%93%E6%AD%A3%E6%9C%83%E8%A6%8B%E5%80%AB%E6%95%A6%E9%87%91%E8%9E%8D%E5%9F%8E%E5%B8%82%E9%95%B7-%E7%A8%B1%E4%B8%AD%E8%8B%B1%E5%8A%A0%E5%BC%B7%E5%90%88%E4%BD%9C%E6%83%A0%E5%8F%8A%E4%B8%96%E7%95%8C",
-    "timestamp": "2026-12-09T08:50:29.330Z",
     "strategy": ".content-card__main"
   }
 ];
