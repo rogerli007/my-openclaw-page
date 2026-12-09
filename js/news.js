@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T02:24:25.112Z
+// Last updated: 2026-12-09T02:37:49.655Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "電影《見春天》定12.31公映！陳飛宇攜手王影璐揭開12年虐心苦戀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207025296927100928968132.png/vtTMnY6IKSTXM5OpffkciS3gQPRxzDNuKfiQKyn4kCs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419465/%E9%9B%BB%E5%BD%B1-%E8%A6%8B%E6%98%A5%E5%A4%A9-%E5%AE%9A12-31%E5%85%AC%E6%98%A0-%E9%99%B3%E9%A3%9B%E5%AE%87%E6%94%9C%E6%89%8B%E7%8E%8B%E5%BD%B1%E7%92%90%E6%8F%AD%E9%96%8B12%E5%B9%B4%E8%99%90%E5%BF%83%E8%8B%A6%E6%88%80",
+    "timestamp": "2026-12-09T02:37:49.655Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華裔男星黃谷悦為紐約華人廚師發聲　痛斥非裔遭親手創辦節目炒魷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207172115585830912268519.jpeg/NdeijgZRgbHK1EBWwncMJaANsVIi0v9hoAIfKKACHyg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419678/%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E8%B5%B7%E8%A8%B4%E4%B8%AD%E4%BC%81ceo-%E6%B6%89%E5%8A%A9megaspeed%E8%B5%B0%E7%A7%8125%E5%84%84%E7%BE%8E%E5%85%83%E8%8B%B1%E5%81%89%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B4%E8%8F%AF",
     "timestamp": "2026-12-08T19:29:34.010Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申分享吸金高峰期：28、29歲劇接戲拍不停 但錢買不到快樂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205584555822551040450376.jpeg/3C8z_w8SqI7rgZGlhrklICuPHsrUO5lH14A8udeAPLk",
-    "url": "https://www.hk01.com/01TV/60418346/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%88%86%E4%BA%AB%E5%90%B8%E9%87%91%E9%AB%98%E5%B3%B0%E6%9C%9F-28-29%E6%AD%B2%E5%8A%87%E6%8E%A5%E6%88%B2%E6%8B%8D%E4%B8%8D%E5%81%9C-%E4%BD%86%E9%8C%A2%E8%B2%B7%E4%B8%8D%E5%88%B0%E5%BF%AB%E6%A8%82",
-    "timestamp": "2026-12-08T19:18:28.908Z",
     "strategy": ".content-card__main"
   }
 ];
