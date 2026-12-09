@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T01:59:29.197Z
+// Last updated: 2026-12-09T02:24:25.112Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華裔男星黃谷悦為紐約華人廚師發聲　痛斥非裔遭親手創辦節目炒魷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207274859642490880832049.png/EQoDjGwElN-yZLvjiBcFNoaCmTCwCcWN2Pwc89j8HPM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419709/%E8%8F%AF%E8%A3%94%E7%94%B7%E6%98%9F%E9%BB%83%E8%B0%B7%E6%82%A6%E7%82%BA%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%99%BC%E8%81%B2-%E7%97%9B%E6%96%A5%E9%9D%9E%E8%A3%94%E9%81%AD%E8%A6%AA%E6%89%8B%E5%89%B5%E8%BE%A6%E7%AF%80%E7%9B%AE%E7%82%92%E9%AD%B7",
+    "timestamp": "2026-12-09T02:24:25.112Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華潤置地急瀉逾13%　擬「100股供15股」集資最多233億",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205584555822551040450376.jpeg/3C8z_w8SqI7rgZGlhrklICuPHsrUO5lH14A8udeAPLk",
     "url": "https://www.hk01.com/01TV/60418346/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%88%86%E4%BA%AB%E5%90%B8%E9%87%91%E9%AB%98%E5%B3%B0%E6%9C%9F-28-29%E6%AD%B2%E5%8A%87%E6%8E%A5%E6%88%B2%E6%8B%8D%E4%B8%8D%E5%81%9C-%E4%BD%86%E9%8C%A2%E8%B2%B7%E4%B8%8D%E5%88%B0%E5%BF%AB%E6%A8%82",
     "timestamp": "2026-12-08T19:18:28.908Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄：德國擬向烏克蘭提供俄境目標情報　將被視為敵對行為",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241119/935539208066437120604829.jpeg/S2BhoehU-w_ksweEcmSyRBCskUt0COpa24oLcNuKC3A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419676/%E4%BF%84-%E5%BE%B7%E5%9C%8B%E6%93%AC%E5%90%91%E7%83%8F%E5%85%8B%E8%98%AD%E6%8F%90%E4%BE%9B%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99%E6%83%85%E5%A0%B1-%E5%B0%87%E8%A2%AB%E8%A6%96%E7%82%BA%E6%95%B5%E5%B0%8D%E8%A1%8C%E7%82%BA",
-    "timestamp": "2026-12-08T18:59:08.721Z",
     "strategy": ".content-card__main"
   }
 ];
