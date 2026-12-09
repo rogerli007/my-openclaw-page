@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T04:40:43.579Z
+// Last updated: 2026-12-09T05:01:11.620Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華人廚師紐約遇襲亡｜歐陽萬成首發聲：這讓我感到無比痛心與難受",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207316840984875008097281.png/4oU9FENJqrLVyL9fJ4gEHI6FCQkMLh379NMFtPTTBbQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419824/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E6%AD%90%E9%99%BD%E8%90%AC%E6%88%90%E9%A6%96%E7%99%BC%E8%81%B2-%E9%80%99%E8%AE%93%E6%88%91%E6%84%9F%E5%88%B0%E7%84%A1%E6%AF%94%E7%97%9B%E5%BF%83%E8%88%87%E9%9B%A3%E5%8F%97",
+    "timestamp": "2026-12-09T05:01:11.620Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "五月天阿信小巨蛋個唱意外　吉他手阿蘭AC墮2米舞台「骨盆骨裂」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205760052573507584697148.jpeg/VMQPqg9_clcFRa5YKNDmq-XDKJ4cVwb3ujPUk4Az1JM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419671/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E7%8F%A0%E6%B1%9F%E5%8F%A3%E6%9C%89%E5%BC%B7%E9%9B%B7%E9%9B%A8%E5%8D%80%E7%99%BC%E5%B1%95-%E6%88%96%E6%9C%AA%E4%BE%86%E6%95%B8%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
     "timestamp": "2026-12-08T21:45:38.621Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何文田兩人街頭碰撞　16歲男手傷送院　警追緝撞人老婦",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207193127329206272456280.jpeg/e5S5g8nkmAQoK7bx6oHFOErycAXg1bip3e7cW-fu3Fs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419683/%E4%BD%95%E6%96%87%E7%94%B0%E5%85%A9%E4%BA%BA%E8%A1%97%E9%A0%AD%E7%A2%B0%E6%92%9E-16%E6%AD%B2%E7%94%B7%E6%89%8B%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E8%BF%BD%E7%B7%9D%E6%92%9E%E4%BA%BA%E8%80%81%E5%A9%A6",
-    "timestamp": "2026-12-08T21:19:12.525Z",
     "strategy": ".content-card__main"
   }
 ];
