@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T11:59:00.060Z
+// Last updated: 2026-12-09T12:28:02.623Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角朗豪坊一鼎免費邊爐數百人排隊爆混亂　職員遭圍堵急派翌日籌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207413424959524864351862.jpeg/2hq2ohROdHP3aiyjXJSNJmjc2vqoyQI-r-76s6_u-rM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420106/%E6%97%BA%E8%A7%92%E6%9C%97%E8%B1%AA%E5%9D%8A%E4%B8%80%E9%BC%8E%E5%85%8D%E8%B2%BB%E9%82%8A%E7%88%90%E6%95%B8%E7%99%BE%E4%BA%BA%E6%8E%92%E9%9A%8A%E7%88%86%E6%B7%B7%E4%BA%82-%E8%81%B7%E5%93%A1%E9%81%AD%E5%9C%8D%E5%A0%B5%E6%80%A5%E6%B4%BE%E7%BF%8C%E6%97%A5%E7%B1%8C",
+    "timestamp": "2026-12-09T12:28:02.623Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "94歲陳日君樞機晉牧三十年　與87歲湯漢樞機現身慶典｜政壇諸事町",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207301789930491904765412.jpeg/haJ2_5QtzQz7ctRxy5xzBUsqVCRJFNsjjaciTI2nIkw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419779/%E5%85%A8%E5%9C%8B%E6%9C%80%E5%A4%A7%E5%9E%83%E5%9C%BE%E5%A1%AB%E5%9F%8B%E5%A0%B4%E5%A4%A7%E8%AE%8A%E8%BA%AB-%E6%B7%B1%E5%9C%B3%E7%BE%85%E6%B9%96%E6%96%A512%E5%84%84%E6%93%AC%E5%BB%BA3%E5%80%8B%E5%85%AC%E5%9C%928%E6%A2%9D%E9%81%93%E8%B7%AF",
     "timestamp": "2026-12-09T05:37:17.836Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華人廚師紐約遇襲亡｜歐陽萬成首發聲：這讓我感到無比痛心與難受",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207316840984875008097281.png/4oU9FENJqrLVyL9fJ4gEHI6FCQkMLh379NMFtPTTBbQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419824/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E6%AD%90%E9%99%BD%E8%90%AC%E6%88%90%E9%A6%96%E7%99%BC%E8%81%B2-%E9%80%99%E8%AE%93%E6%88%91%E6%84%9F%E5%88%B0%E7%84%A1%E6%AF%94%E7%97%9B%E5%BF%83%E8%88%87%E9%9B%A3%E5%8F%97",
-    "timestamp": "2026-12-09T05:01:11.620Z",
     "strategy": ".content-card__main"
   }
 ];
