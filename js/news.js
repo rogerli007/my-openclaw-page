@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T09:18:42.737Z
+// Last updated: 2026-12-09T09:39:37.588Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華紅館個唱在即劉宅舊片翻Hit　戴Cap帽方式幾十年前已成標誌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207344240057651200547132.jpeg/JXZDjxRZH2-7l8ac2wez7I3__eO2GxxubM1Ln2zNS58?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419873/%E5%8A%89%E5%BE%B7%E8%8F%AF%E7%B4%85%E9%A4%A8%E5%80%8B%E5%94%B1%E5%9C%A8%E5%8D%B3%E5%8A%89%E5%AE%85%E8%88%8A%E7%89%87%E7%BF%BBhit-%E6%88%B4cap%E5%B8%BD%E6%96%B9%E5%BC%8F%E5%B9%BE%E5%8D%81%E5%B9%B4%E5%89%8D%E5%B7%B2%E6%88%90%E6%A8%99%E8%AA%8C",
+    "timestamp": "2026-12-09T09:39:37.588Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "貪污超22億上訴被駁回　南京經開區前官員楊有林被執行死刑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220803/631549562779078656308247.jpeg/Huo5x2kft0KGk6VtLFWN6zLcJt2C8u47lwXpHZcF6R0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419692/%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E6%80%A5%E7%80%89%E9%80%BE13-%E6%93%AC-100%E8%82%A1%E4%BE%9B15%E8%82%A1-%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A233%E5%84%84",
     "timestamp": "2026-12-09T01:59:29.197Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《新聊齋》12.16登陸Disney+！換皮五人頭預告掀中式恐怖尺度熱議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207022713806262272346952.png/srDeJNpxtaftcC0IHJj7b7AeDsSZ3lrzmqPtZ5qj7Wc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419436/%E6%96%B0%E8%81%8A%E9%BD%8B-12-16%E7%99%BB%E9%99%B8disney-%E6%8F%9B%E7%9A%AE%E4%BA%94%E4%BA%BA%E9%A0%AD%E9%A0%90%E5%91%8A%E6%8E%80%E4%B8%AD%E5%BC%8F%E6%81%90%E6%80%96%E5%B0%BA%E5%BA%A6%E7%86%B1%E8%AD%B0",
-    "timestamp": "2026-12-09T01:47:35.810Z",
     "strategy": ".content-card__main"
   }
 ];
