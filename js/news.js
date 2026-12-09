@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T02:49:51.222Z
+// Last updated: 2026-12-09T03:42:28.168Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「那個」灣仔店預告不再續約！　稱新租客月租16萬「確實不容易」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207286607741194240194328.jpeg/FLAhmPB8nzM4_QMZDKqYnvFUiT0SVDByeXYvqHl2L6g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419754/%E9%82%A3%E5%80%8B-%E7%81%A3%E4%BB%94%E5%BA%97%E9%A0%90%E5%91%8A%E4%B8%8D%E5%86%8D%E7%BA%8C%E7%B4%84-%E7%A8%B1%E6%96%B0%E7%A7%9F%E5%AE%A2%E6%9C%88%E7%A7%9F16%E8%90%AC-%E7%A2%BA%E5%AF%A6%E4%B8%8D%E5%AE%B9%E6%98%93",
+    "timestamp": "2026-12-09T03:42:28.168Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈伯洋被曝LINE群組派臥底監控言論　國台辦：無賴雙標的偽君子",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207182737203662848183924.jpeg/4C5uJafKeMoSqKqlrKFXVZfgGXNaPkVh5GTHnORkx5w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419680/%E6%B3%95%E5%9C%8B%E5%B0%87%E5%A2%9E%E5%BB%BA8%E5%BA%A7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%A0%B8%E5%8F%8D%E6%87%89%E5%A0%86-%E6%95%B4%E9%AB%94%E8%88%88%E5%BB%BA%E8%A8%88%E5%8A%83%E6%93%B4%E8%87%B314%E5%BA%A7",
     "timestamp": "2026-12-08T20:20:30.940Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "灣仔酒店淪淫窟　跨部門拘10男女　檢證物包括$30萬現金和避孕套",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207173129432993792754326.jpeg/uCYfATtankZ4stIVx521FSTKZgMETLKhvf3-Pr39_j4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419679/%E7%81%A3%E4%BB%94%E9%85%92%E5%BA%97%E6%B7%AA%E6%B7%AB%E7%AA%9F-%E8%B7%A8%E9%83%A8%E9%96%80%E6%8B%9810%E7%94%B7%E5%A5%B3-%E6%AA%A2%E8%AD%89%E7%89%A9%E5%8C%85%E6%8B%AC-30%E8%90%AC%E7%8F%BE%E9%87%91%E5%92%8C%E9%81%BF%E5%AD%95%E5%A5%97",
-    "timestamp": "2026-12-08T19:58:57.170Z",
     "strategy": ".content-card__main"
   }
 ];
