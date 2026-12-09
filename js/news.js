@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T18:37:40.502Z
+// Last updated: 2026-12-09T18:59:04.863Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
+    "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
+    "timestamp": "2026-12-09T18:59:04.863Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207422381321097216214730.jpeg/N_s-PCnx3G1Yd4rI5Q_c6a5HjcIvoSf2dF8mLXRfJi0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420108/94%E6%AD%B2%E9%99%B3%E6%97%A5%E5%90%9B%E6%A8%9E%E6%A9%9F%E6%99%89%E7%89%A7%E4%B8%89%E5%8D%81%E5%B9%B4-%E8%88%8787%E6%AD%B2%E6%B9%AF%E6%BC%A2%E6%A8%9E%E6%A9%9F%E7%8F%BE%E8%BA%AB%E6%85%B6%E5%85%B8-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
     "timestamp": "2026-12-09T11:59:00.060Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紙紮工訛稱被劫浪費42小時警力　求情稱農曆年收入減少　判緩刑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/5517357/org/f24ebd77dbcdcd7c0e18a3a3995aa4c0.jpg/4b2LKHjk10ZsmzSRd0q0FRCKQJdhqogJ47uYUuO7mFI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420107/%E7%B4%99%E7%B4%AE%E5%B7%A5%E8%A8%9B%E7%A8%B1%E8%A2%AB%E5%8A%AB%E6%B5%AA%E8%B2%BB42%E5%B0%8F%E6%99%82%E8%AD%A6%E5%8A%9B-%E6%B1%82%E6%83%85%E7%A8%B1%E8%BE%B2%E6%9B%86%E5%B9%B4%E6%94%B6%E5%85%A5%E6%B8%9B%E5%B0%91-%E5%88%A4%E7%B7%A9%E5%88%91",
-    "timestamp": "2026-12-09T11:46:22.233Z",
     "strategy": ".content-card__main"
   }
 ];
