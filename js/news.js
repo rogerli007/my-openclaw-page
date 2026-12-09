@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T10:36:51.169Z
+// Last updated: 2026-12-09T10:48:59.938Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫婦疑因破產涉圖一同燒炭　被控協助教唆或促致自殺　將轉高院審",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/5517357/org/f24ebd77dbcdcd7c0e18a3a3995aa4c0.jpg/4b2LKHjk10ZsmzSRd0q0FRCKQJdhqogJ47uYUuO7mFI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420080/%E5%A4%AB%E5%A9%A6%E7%96%91%E5%9B%A0%E7%A0%B4%E7%94%A2%E6%B6%89%E5%9C%96%E4%B8%80%E5%90%8C%E7%87%92%E7%82%AD-%E8%A2%AB%E6%8E%A7%E5%8D%94%E5%8A%A9%E6%95%99%E5%94%86%E6%88%96%E4%BF%83%E8%87%B4%E8%87%AA%E6%AE%BA-%E5%B0%87%E8%BD%89%E9%AB%98%E9%99%A2%E5%AF%A9",
+    "timestamp": "2026-12-09T10:48:59.938Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曾被稱｢賣導彈小姐姐｣　飛行員王夢迪再現身珠海航展介紹艦載機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207286607741194240194328.jpeg/FLAhmPB8nzM4_QMZDKqYnvFUiT0SVDByeXYvqHl2L6g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419754/%E9%82%A3%E5%80%8B-%E7%81%A3%E4%BB%94%E5%BA%97%E9%A0%90%E5%91%8A%E4%B8%8D%E5%86%8D%E7%BA%8C%E7%B4%84-%E7%A8%B1%E6%96%B0%E7%A7%9F%E5%AE%A2%E6%9C%88%E7%A7%9F16%E8%90%AC-%E7%A2%BA%E5%AF%A6%E4%B8%8D%E5%AE%B9%E6%98%93",
     "timestamp": "2026-12-09T03:42:28.168Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈伯洋被曝LINE群組派臥底監控言論　國台辦：無賴雙標的偽君子",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241030/928264901070163968025139.png/Tr1CQzWiXC7gJZv_Y1Eu3glA4o4id_FPYMstv2DLLb8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419745/%E6%B2%88%E4%BC%AF%E6%B4%8B%E8%A2%AB%E6%9B%9Dline%E7%BE%A4%E7%B5%84%E6%B4%BE%E8%87%A5%E5%BA%95%E7%9B%A3%E6%8E%A7%E8%A8%80%E8%AB%96-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E7%84%A1%E8%B3%B4%E9%9B%99%E6%A8%99%E7%9A%84%E5%81%BD%E5%90%9B%E5%AD%90",
-    "timestamp": "2026-12-09T02:49:51.222Z",
     "strategy": ".content-card__main"
   }
 ];
