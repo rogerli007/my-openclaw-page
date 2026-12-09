@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T04:24:12.210Z
+// Last updated: 2026-12-09T04:40:43.579Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "五月天阿信小巨蛋個唱意外　吉他手阿蘭AC墮2米舞台「骨盆骨裂」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207312769741754368502419.jpeg/ldrOTQtLxYLSMa5CQwt2F9zyQIyXPmsZdJx1oHScdaA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419812/%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E5%B0%8F%E5%B7%A8%E8%9B%8B%E5%80%8B%E5%94%B1%E6%84%8F%E5%A4%96-%E5%90%89%E4%BB%96%E6%89%8B%E9%98%BF%E8%98%ADac%E5%A2%AE2%E7%B1%B3%E8%88%9E%E5%8F%B0-%E9%AA%A8%E7%9B%86%E9%AA%A8%E8%A3%82",
+    "timestamp": "2026-12-09T04:40:43.579Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜阿仙奴與迪格蘭賴斯續長約　大幅加薪看齊沙卡並列全隊最高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207193127329206272456280.jpeg/e5S5g8nkmAQoK7bx6oHFOErycAXg1bip3e7cW-fu3Fs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419683/%E4%BD%95%E6%96%87%E7%94%B0%E5%85%A9%E4%BA%BA%E8%A1%97%E9%A0%AD%E7%A2%B0%E6%92%9E-16%E6%AD%B2%E7%94%B7%E6%89%8B%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E8%BF%BD%E7%B7%9D%E6%92%9E%E4%BA%BA%E8%80%81%E5%A9%A6",
     "timestamp": "2026-12-08T21:19:12.525Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何文田兩人街頭碰撞　16歲男手傷送院　警追緝撞人老婦",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207193127329206272456280.jpeg/e5S5g8nkmAQoK7bx6oHFOErycAXg1bip3e7cW-fu3Fs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419683/%E4%BD%95%E6%96%87%E7%94%B0%E5%85%A9%E4%BA%BA%E8%A1%97%E9%A0%AD%E7%A2%B0%E6%92%9E-16%E6%AD%B2%E7%94%B7%E6%89%8B%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E8%BF%BD%E7%B7%9D%E6%92%9E%E4%BA%BA%E8%80%81%E5%A9%A6",
-    "timestamp": "2026-12-08T20:59:02.385Z",
     "strategy": ".content-card__main"
   }
 ];
