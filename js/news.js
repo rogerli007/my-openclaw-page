@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T19:19:07.233Z
+// Last updated: 2026-12-09T19:46:31.535Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加兩次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A0%E5%85%A9%E6%AC%A1",
+    "timestamp": "2026-12-09T19:46:31.535Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加0.5厘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207433195759341568281467.jpeg/7IXS9qyPE9S223yaVU_5ssZ6KiFQjhsMsCcMiLAnDIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420112/%E8%88%AA%E7%A9%BAit%E7%B3%BB%E7%B5%B1%E7%87%9F%E9%81%8B%E5%95%86amadeus%E7%B3%BB%E7%B5%B1%E6%95%85%E9%9A%9C-%E6%97%A5%E9%9F%93%E7%AD%89%E5%A4%9A%E5%9C%8B%E8%88%AA%E5%8F%B8%E9%81%8B%E8%A1%8C%E5%8F%97%E5%BD%B1%E9%9F%BF",
     "timestamp": "2026-12-09T12:53:20.796Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角朗豪坊一鼎免費邊爐數百人排隊爆混亂　職員遭圍堵急派翌日籌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207413424959524864351862.jpeg/2hq2ohROdHP3aiyjXJSNJmjc2vqoyQI-r-76s6_u-rM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420106/%E6%97%BA%E8%A7%92%E6%9C%97%E8%B1%AA%E5%9D%8A%E4%B8%80%E9%BC%8E%E5%85%8D%E8%B2%BB%E9%82%8A%E7%88%90%E6%95%B8%E7%99%BE%E4%BA%BA%E6%8E%92%E9%9A%8A%E7%88%86%E6%B7%B7%E4%BA%82-%E8%81%B7%E5%93%A1%E9%81%AD%E5%9C%8D%E5%A0%B5%E6%80%A5%E6%B4%BE%E7%BF%8C%E6%97%A5%E7%B1%8C",
-    "timestamp": "2026-12-09T12:28:02.623Z",
     "strategy": ".content-card__main"
   }
 ];
