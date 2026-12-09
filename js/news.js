@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T17:46:06.612Z
+// Last updated: 2026-12-09T17:59:05.247Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英漢涉監視外交部人員被起訴　英稱伊朗指示　召見大使交涉",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207508574951968768719803.jpeg/jYO8AgThov1YnVcE3-9NVzQY2MV0pqpjZUUnIWVFJyE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420149/%E8%8B%B1%E6%BC%A2%E6%B6%89%E7%9B%A3%E8%A6%96%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BA%BA%E5%93%A1%E8%A2%AB%E8%B5%B7%E8%A8%B4-%E8%8B%B1%E7%A8%B1%E4%BC%8A%E6%9C%97%E6%8C%87%E7%A4%BA-%E5%8F%AC%E8%A6%8B%E5%A4%A7%E4%BD%BF%E4%BA%A4%E6%B6%89",
+    "timestamp": "2026-12-09T17:59:05.247Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英漢涉監視外交部人員被起訴　英稱伊朗指示　召見大使交涉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207380713809121280149263.jpeg/hey8Iv4-G888-XUERHKm3FIf4Aj_p9S-YMWmyGDFpsg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420011/%E6%9C%AC%E6%B8%AF%E5%AD%B8%E7%AB%A5%E5%BF%AB%E6%A8%82%E6%8C%87%E6%95%B8%E5%89%B5%E8%BF%91%E5%B9%B4%E6%96%B0%E9%AB%98-%E6%83%9F%E5%AD%B8%E6%A5%AD%E5%A3%93%E5%8A%9B-%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E5%9D%87%E4%B8%8A%E5%8D%87",
     "timestamp": "2026-12-09T10:59:42.371Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夫婦疑因破產涉圖一同燒炭　被控協助教唆或促致自殺　將轉高院審",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/5517357/org/f24ebd77dbcdcd7c0e18a3a3995aa4c0.jpg/4b2LKHjk10ZsmzSRd0q0FRCKQJdhqogJ47uYUuO7mFI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420080/%E5%A4%AB%E5%A9%A6%E7%96%91%E5%9B%A0%E7%A0%B4%E7%94%A2%E6%B6%89%E5%9C%96%E4%B8%80%E5%90%8C%E7%87%92%E7%82%AD-%E8%A2%AB%E6%8E%A7%E5%8D%94%E5%8A%A9%E6%95%99%E5%94%86%E6%88%96%E4%BF%83%E8%87%B4%E8%87%AA%E6%AE%BA-%E5%B0%87%E8%BD%89%E9%AB%98%E9%99%A2%E5%AF%A9",
-    "timestamp": "2026-12-09T10:48:59.938Z",
     "strategy": ".content-card__main"
   }
 ];
