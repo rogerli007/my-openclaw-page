@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T20:21:06.009Z
+// Last updated: 2026-12-09T20:32:48.923Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加兩次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A0%E5%85%A9%E6%AC%A1",
+    "timestamp": "2026-12-09T20:32:48.923Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加兩次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207450104114450432812673.jpeg/tHSmU4sKdpE8nlggqfOVfPY0E4eWULEFp2utNqdrrTY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420126/%E8%91%89%E5%BF%B5%E7%90%9B%E9%96%8B%E6%8B%8D-%E5%88%86%E6%89%8B%E5%88%A4%E5%AE%98-%E5%B0%8D%E6%92%BC%E6%88%80%E7%B6%9C%E6%9A%97%E5%AF%B8-%E8%88%87%E5%85%B6%E6%90%B5%E5%A5%B3%E7%A5%9E%E6%9B%B4%E6%87%89%E9%80%81%E8%B5%B0%E7%98%9F%E7%A5%9E",
     "timestamp": "2026-12-09T14:22:53.131Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美孚新邨老翁墮樓倒臥平台　當場不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207447130688458752965738.jpeg/fjvCfp_hlheB6gsfQh5HBqI1XojqXnpTFLCozhSwqM4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420122/%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8%E8%80%81%E7%BF%81%E5%A2%AE%E6%A8%93%E5%80%92%E8%87%A5%E5%B9%B3%E5%8F%B0-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-09T13:49:03.323Z",
     "strategy": ".content-card__main"
   }
 ];
