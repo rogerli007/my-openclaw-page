@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T07:38:44.278Z
+// Last updated: 2026-12-09T07:51:26.794Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "漫威打造真無限手套！還原電影細節鑲180卡拉罕見寶石 拍出4850萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207352698387566592907386.png/2Zcx9HuXI3bWzC5isqUU6qioPJQ13_OdW2dudVtnbnU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60419924/%E6%BC%AB%E5%A8%81%E6%89%93%E9%80%A0%E7%9C%9F%E7%84%A1%E9%99%90%E6%89%8B%E5%A5%97-%E9%82%84%E5%8E%9F%E9%9B%BB%E5%BD%B1%E7%B4%B0%E7%AF%80%E9%91%B2180%E5%8D%A1%E6%8B%89%E7%BD%95%E8%A6%8B%E5%AF%B6%E7%9F%B3-%E6%8B%8D%E5%87%BA4850%E8%90%AC",
+    "timestamp": "2026-12-09T07:51:26.794Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "真航空｜桃園飛釜山187人航班爆駕駛艙衝突　機長涉狠掐副機師頸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220803/631549562779078656308247.jpeg/Huo5x2kft0KGk6VtLFWN6zLcJt2C8u47lwXpHZcF6R0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419692/%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E6%93%AC-100%E8%82%A1%E4%BE%9B15%E8%82%A1-%E4%BE%9B%E8%82%A1%E5%83%B9%E6%8A%98%E8%AE%93%E9%80%BE25-%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A233%E5%84%84",
     "timestamp": "2026-12-08T23:58:58.543Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "逆倫謀財！日女為奪產多次下毒圖殺害70歲父　致父腎衰竭終落網",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206950497185959936492617.png/AnG-G4QrM0aC7rSVjtM3JVbddnrq_SoZMzlcBzM5XAc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419308/%E9%80%86%E5%80%AB%E8%AC%80%E8%B2%A1-%E6%97%A5%E5%A5%B3%E7%82%BA%E5%A5%AA%E7%94%A2%E5%A4%9A%E6%AC%A1%E4%B8%8B%E6%AF%92%E5%9C%96%E6%AE%BA%E5%AE%B370%E6%AD%B2%E7%88%B6-%E8%87%B4%E7%88%B6%E8%85%8E%E8%A1%B0%E7%AB%AD%E7%B5%82%E8%90%BD%E7%B6%B2",
-    "timestamp": "2026-12-08T23:19:28.008Z",
     "strategy": ".content-card__main"
   }
 ];
