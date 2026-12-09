@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T00:36:25.811Z
+// Last updated: 2026-12-09T01:21:09.883Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澳門男嫌妻「切菜太長」　狂斬55刀殺妻　終審駁回上訴判監15年半",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985333363707904823657.png/Hp8kXTWOMJd_QTaaivtCUeHvVKFEAggk804OrvNODq4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419277/%E6%BE%B3%E9%96%80%E7%94%B7%E5%AB%8C%E5%A6%BB-%E5%88%87%E8%8F%9C%E5%A4%AA%E9%95%B7-%E7%8B%82%E6%96%AC55%E5%88%80%E6%AE%BA%E5%A6%BB-%E7%B5%82%E5%AF%A9%E9%A7%81%E5%9B%9E%E4%B8%8A%E8%A8%B4%E5%88%A4%E7%9B%A315%E5%B9%B4%E5%8D%8A",
+    "timestamp": "2026-12-09T01:21:09.883Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "前BEAST成員張賢勝炒股輸全副身家！改吃麥當勞省錢：真的沒救了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207153581862424576601297.jpeg/SiuBXLR6qNIF47K0CZ3DIpfUJfFjd-lI5uj4Utzo-FI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419675/%E6%96%B0%E8%92%B2%E5%B4%97%E8%8F%B2%E5%82%AD%E6%B6%89%E5%81%B7%E9%80%BE-13%E8%90%AC%E8%B2%A1%E7%89%A9%E5%85%BC%E5%A4%B1%E8%81%AF-%E5%A5%B3%E4%B8%BB%E4%BA%BA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E8%BF%BD%E6%9F%A5%E4%B8%8B%E8%90%BD",
     "timestamp": "2026-12-08T18:22:56.826Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華人廚師紐約遇襲亡　法官出言安慰疑犯惹議　逾8萬人聯署促撤換",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207150343981371392017349.jpeg/0b1Vl_zrD0STFl1lX39YAlasoiMTkvnua_Z-4Wv2fuE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419669/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E6%B3%95%E5%AE%98%E5%87%BA%E8%A8%80%E5%AE%89%E6%85%B0%E7%96%91%E7%8A%AF%E6%83%B9%E8%AD%B0-%E9%80%BE8%E8%90%AC%E4%BA%BA%E8%81%AF%E7%BD%B2%E4%BF%83%E6%92%A4%E6%8F%9B",
-    "timestamp": "2026-12-08T17:59:02.726Z",
     "strategy": ".content-card__main"
   }
 ];
