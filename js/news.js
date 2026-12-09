@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T10:22:46.296Z
+// Last updated: 2026-12-09T10:36:51.169Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曾被稱｢賣導彈小姐姐｣　飛行員王夢迪再現身珠海航展介紹艦載機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207399898010357760405382.jpeg/3AK_B2mFwFw6Y3A8EXSMmAkmAE0dUbtcRG8w7ERvMOw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420006/%E6%9B%BE%E8%A2%AB%E7%A8%B1-%E8%B3%A3%E5%B0%8E%E5%BD%88%E5%B0%8F%E5%A7%90%E5%A7%90-%E9%A3%9B%E8%A1%8C%E5%93%A1%E7%8E%8B%E5%A4%A2%E8%BF%AA%E5%86%8D%E7%8F%BE%E8%BA%AB%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BB%8B%E7%B4%B9%E8%89%A6%E8%BC%89%E6%A9%9F",
+    "timestamp": "2026-12-09T10:36:51.169Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬會社區計劃連繫社區　星級網球教練分享啟發新一代",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20241030/928264901070163968025139.png/Tr1CQzWiXC7gJZv_Y1Eu3glA4o4id_FPYMstv2DLLb8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419745/%E6%B2%88%E4%BC%AF%E6%B4%8B%E8%A2%AB%E6%9B%9Dline%E7%BE%A4%E7%B5%84%E6%B4%BE%E8%87%A5%E5%BA%95%E7%9B%A3%E6%8E%A7%E8%A8%80%E8%AB%96-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E7%84%A1%E8%B3%B4%E9%9B%99%E6%A8%99%E7%9A%84%E5%81%BD%E5%90%9B%E5%AD%90",
     "timestamp": "2026-12-09T02:49:51.222Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "電影《見春天》定12.31公映！陳飛宇攜手王影璐揭開12年虐心苦戀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207025296927100928968132.png/vtTMnY6IKSTXM5OpffkciS3gQPRxzDNuKfiQKyn4kCs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419465/%E9%9B%BB%E5%BD%B1-%E8%A6%8B%E6%98%A5%E5%A4%A9-%E5%AE%9A12-31%E5%85%AC%E6%98%A0-%E9%99%B3%E9%A3%9B%E5%AE%87%E6%94%9C%E6%89%8B%E7%8E%8B%E5%BD%B1%E7%92%90%E6%8F%AD%E9%96%8B12%E5%B9%B4%E8%99%90%E5%BF%83%E8%8B%A6%E6%88%80",
-    "timestamp": "2026-12-09T02:37:49.655Z",
     "strategy": ".content-card__main"
   }
 ];
