@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T15:22:03.648Z
+// Last updated: 2026-12-09T15:48:15.751Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "啦啦隊暖心為流浪動物之家拍月曆　女神跪地誘貓狗望鏡頭場面爆笑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207354652463468544743259.jpeg/O6eVdNWCsNbZAsmAZKVKGpFI0MyJfg9qzZiX1M2Yl9Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418083/%E5%95%A6%E5%95%A6%E9%9A%8A%E6%9A%96%E5%BF%83%E7%82%BA%E6%B5%81%E6%B5%AA%E5%8B%95%E7%89%A9%E4%B9%8B%E5%AE%B6%E6%8B%8D%E6%9C%88%E6%9B%86-%E5%A5%B3%E7%A5%9E%E8%B7%AA%E5%9C%B0%E8%AA%98%E8%B2%93%E7%8B%97%E6%9C%9B%E9%8F%A1%E9%A0%AD%E5%A0%B4%E9%9D%A2%E7%88%86%E7%AC%91",
+    "timestamp": "2026-12-09T15:48:15.751Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "賽馬旅遊吸高端客　澳洲80人團訪港看夜馬　消費不設限：開心便買",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207362261899808768986751.png/50QgC-GpCAFvT0kW4xpFXijQNdEfaxpNLKB_jSygf40?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419970/%E9%9F%93%E6%AD%A3%E6%9C%83%E8%A6%8B%E5%80%AB%E6%95%A6%E9%87%91%E8%9E%8D%E5%9F%8E%E5%B8%82%E9%95%B7-%E7%A8%B1%E4%B8%AD%E8%8B%B1%E5%8A%A0%E5%BC%B7%E5%90%88%E4%BD%9C%E6%83%A0%E5%8F%8A%E4%B8%96%E7%95%8C",
     "timestamp": "2026-12-09T08:50:29.330Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "田曦薇告黑粉開庭　不止賠錢　罕見要求「手寫信+露臉拍片道歉」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207304269275860992712049.png/nK7DdFcZovlqe-mV3tDzxml_fqOSdHK9Po5cID6OXCA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419802/%E7%94%B0%E6%9B%A6%E8%96%87%E5%91%8A%E9%BB%91%E7%B2%89%E9%96%8B%E5%BA%AD-%E4%B8%8D%E6%AD%A2%E8%B3%A0%E9%8C%A2-%E7%BD%95%E8%A6%8B%E8%A6%81%E6%B1%82-%E6%89%8B%E5%AF%AB%E4%BF%A1-%E9%9C%B2%E8%87%89%E6%8B%8D%E7%89%87%E9%81%93%E6%AD%89",
-    "timestamp": "2026-12-09T08:26:00.913Z",
     "strategy": ".content-card__main"
   }
 ];
