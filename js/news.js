@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T23:20:15.097Z
+// Last updated: 2026-12-09T23:46:07.852Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬天賴床｜越睡越疲倦？睡眠專家揭2大元兇　被窩做3動作清醒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206582280974241792723589.jpeg/5gm82jmawcfz40M717yMixYOc9Tt7axAmX6MQ5l-jEM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60417658/%E5%86%AC%E5%A4%A9%E8%B3%B4%E5%BA%8A-%E8%B6%8A%E7%9D%A1%E8%B6%8A%E7%96%B2%E5%80%A6-%E7%9D%A1%E7%9C%A0%E5%B0%88%E5%AE%B6%E6%8F%AD2%E5%A4%A7%E5%85%83%E5%85%87-%E8%A2%AB%E7%AA%A9%E5%81%9A3%E5%8B%95%E4%BD%9C%E6%B8%85%E9%86%92",
+    "timestamp": "2026-12-09T23:46:07.852Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "岑麗香回應為養仔供樓復出搏殺　笑稱聖誕音樂會需大家為她祈禱",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207508574951968768719803.jpeg/jYO8AgThov1YnVcE3-9NVzQY2MV0pqpjZUUnIWVFJyE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420149/%E8%8B%B1%E6%BC%A2%E6%B6%89%E7%9B%A3%E8%A6%96%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BA%BA%E5%93%A1%E8%A2%AB%E8%B5%B7%E8%A8%B4-%E8%8B%B1%E7%A8%B1%E4%BC%8A%E6%9C%97%E6%8C%87%E7%A4%BA-%E5%8F%AC%E8%A6%8B%E5%A4%A7%E4%BD%BF%E4%BA%A4%E6%B6%89",
     "timestamp": "2026-12-09T17:46:06.612Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角男子夜總會暈倒　昏迷送院搶救不治　警到場調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207499893027901440467352.jpeg/5Usr4-W6in1MACZXFtxmDziR3IO8C9MmleXlmZXl5Zk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420147/%E6%97%BA%E8%A7%92%E7%94%B7%E5%AD%90%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB-%E8%AD%A6%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-09T17:31:12.018Z",
     "strategy": ".content-card__main"
   }
 ];
