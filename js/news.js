@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T05:01:11.620Z
+// Last updated: 2026-12-09T05:37:17.836Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "全國最大垃圾填埋場大變身！深圳羅湖斥12億擬建3個公園8條道路",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207301789930491904765412.jpeg/haJ2_5QtzQz7ctRxy5xzBUsqVCRJFNsjjaciTI2nIkw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419779/%E5%85%A8%E5%9C%8B%E6%9C%80%E5%A4%A7%E5%9E%83%E5%9C%BE%E5%A1%AB%E5%9F%8B%E5%A0%B4%E5%A4%A7%E8%AE%8A%E8%BA%AB-%E6%B7%B1%E5%9C%B3%E7%BE%85%E6%B9%96%E6%96%A512%E5%84%84%E6%93%AC%E5%BB%BA3%E5%80%8B%E5%85%AC%E5%9C%928%E6%A2%9D%E9%81%93%E8%B7%AF",
+    "timestamp": "2026-12-09T05:37:17.836Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華人廚師紐約遇襲亡｜歐陽萬成首發聲：這讓我感到無比痛心與難受",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205760052573507584697148.jpeg/VMQPqg9_clcFRa5YKNDmq-XDKJ4cVwb3ujPUk4Az1JM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419671/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E7%8F%A0%E6%B1%9F%E5%8F%A3%E6%9C%89%E5%BC%B7%E9%9B%B7%E9%9B%A8%E5%8D%80%E7%99%BC%E5%B1%95-%E6%88%96%E6%9C%AA%E4%BE%86%E6%95%B8%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
     "timestamp": "2026-12-08T21:59:08.448Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台提示：珠江口有強雷雨區發展　或未來數小時影響本港",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205760052573507584697148.jpeg/VMQPqg9_clcFRa5YKNDmq-XDKJ4cVwb3ujPUk4Az1JM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419671/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E7%8F%A0%E6%B1%9F%E5%8F%A3%E6%9C%89%E5%BC%B7%E9%9B%B7%E9%9B%A8%E5%8D%80%E7%99%BC%E5%B1%95-%E6%88%96%E6%9C%AA%E4%BE%86%E6%95%B8%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
-    "timestamp": "2026-12-08T21:45:38.621Z",
     "strategy": ".content-card__main"
   }
 ];
