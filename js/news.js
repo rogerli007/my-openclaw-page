@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T11:46:22.233Z
+// Last updated: 2026-12-09T11:59:00.060Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "94歲陳日君樞機晉牧三十年　與87歲湯漢樞機現身慶典｜政壇諸事町",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207422381321097216214730.jpeg/N_s-PCnx3G1Yd4rI5Q_c6a5HjcIvoSf2dF8mLXRfJi0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420108/94%E6%AD%B2%E9%99%B3%E6%97%A5%E5%90%9B%E6%A8%9E%E6%A9%9F%E6%99%89%E7%89%A7%E4%B8%89%E5%8D%81%E5%B9%B4-%E8%88%8787%E6%AD%B2%E6%B9%AF%E6%BC%A2%E6%A8%9E%E6%A9%9F%E7%8F%BE%E8%BA%AB%E6%85%B6%E5%85%B8-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
+    "timestamp": "2026-12-09T11:59:00.060Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紙紮工訛稱被劫浪費42小時警力　求情稱農曆年收入減少　判緩刑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207316840984875008097281.png/4oU9FENJqrLVyL9fJ4gEHI6FCQkMLh379NMFtPTTBbQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419824/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E6%AD%90%E9%99%BD%E8%90%AC%E6%88%90%E9%A6%96%E7%99%BC%E8%81%B2-%E9%80%99%E8%AE%93%E6%88%91%E6%84%9F%E5%88%B0%E7%84%A1%E6%AF%94%E7%97%9B%E5%BF%83%E8%88%87%E9%9B%A3%E5%8F%97",
     "timestamp": "2026-12-09T05:01:11.620Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "五月天阿信小巨蛋個唱意外　吉他手阿蘭AC墮2米舞台「骨盆骨裂」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207312769741754368502419.jpeg/ldrOTQtLxYLSMa5CQwt2F9zyQIyXPmsZdJx1oHScdaA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419812/%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E5%B0%8F%E5%B7%A8%E8%9B%8B%E5%80%8B%E5%94%B1%E6%84%8F%E5%A4%96-%E5%90%89%E4%BB%96%E6%89%8B%E9%98%BF%E8%98%ADac%E5%A2%AE2%E7%B1%B3%E8%88%9E%E5%8F%B0-%E9%AA%A8%E7%9B%86%E9%AA%A8%E8%A3%82",
-    "timestamp": "2026-12-09T04:40:43.579Z",
     "strategy": ".content-card__main"
   }
 ];
