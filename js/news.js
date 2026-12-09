@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T11:34:17.056Z
+// Last updated: 2026-12-09T11:46:22.233Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紙紮工訛稱被劫浪費42小時警力　求情稱農曆年收入減少　判緩刑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/5517357/org/f24ebd77dbcdcd7c0e18a3a3995aa4c0.jpg/4b2LKHjk10ZsmzSRd0q0FRCKQJdhqogJ47uYUuO7mFI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420107/%E7%B4%99%E7%B4%AE%E5%B7%A5%E8%A8%9B%E7%A8%B1%E8%A2%AB%E5%8A%AB%E6%B5%AA%E8%B2%BB42%E5%B0%8F%E6%99%82%E8%AD%A6%E5%8A%9B-%E6%B1%82%E6%83%85%E7%A8%B1%E8%BE%B2%E6%9B%86%E5%B9%B4%E6%94%B6%E5%85%A5%E6%B8%9B%E5%B0%91-%E5%88%A4%E7%B7%A9%E5%88%91",
+    "timestamp": "2026-12-09T11:46:22.233Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葉蒨文曾展望遊韓親密攬腰放閃　感情再昇華自爆首爾見男方親友",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207312769741754368502419.jpeg/ldrOTQtLxYLSMa5CQwt2F9zyQIyXPmsZdJx1oHScdaA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419812/%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E5%B0%8F%E5%B7%A8%E8%9B%8B%E5%80%8B%E5%94%B1%E6%84%8F%E5%A4%96-%E5%90%89%E4%BB%96%E6%89%8B%E9%98%BF%E8%98%ADac%E5%A2%AE2%E7%B1%B3%E8%88%9E%E5%8F%B0-%E9%AA%A8%E7%9B%86%E9%AA%A8%E8%A3%82",
     "timestamp": "2026-12-09T04:40:43.579Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜阿仙奴與迪格蘭賴斯續長約　大幅加薪看齊沙卡並列全隊最高",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207285605612916736056149.jpeg/3a9i5u_JCe1XE0WyehR-I9vLlxxzYp3LH2dHuB9nR7g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419736/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E8%88%87%E8%BF%AA%E6%A0%BC%E8%98%AD%E8%B3%B4%E6%96%AF%E7%BA%8C%E9%95%B7%E7%B4%84-%E5%A4%A7%E5%B9%85%E5%8A%A0%E8%96%AA%E7%9C%8B%E9%BD%8A%E6%B2%99%E5%8D%A1%E4%B8%A6%E5%88%97%E5%85%A8%E9%9A%8A%E6%9C%80%E9%AB%98",
-    "timestamp": "2026-12-09T04:24:12.210Z",
     "strategy": ".content-card__main"
   }
 ];
