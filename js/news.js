@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T21:46:02.563Z
+// Last updated: 2026-12-09T21:59:26.566Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-09T21:59:26.566Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207476452816064512492175.jpeg/IJyIiznYMOYctLq9q38e_wlHOPhKn4l3B3FOCAdxTgg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420139/94%E6%AD%B2%E8%83%A1%E6%A5%93%E5%A5%AA%E7%B5%82%E8%BA%AB%E6%88%90%E5%B0%B1%E7%8D%8E-%E7%8D%B2%E9%80%BE%E7%99%BE%E5%A5%BD%E5%8F%8B-%E7%BE%85%E6%BC%A2%E8%AB%8B%E8%A7%80%E9%9F%B3-%E8%A8%AD%E5%AE%B411%E5%B8%AD",
     "timestamp": "2026-12-09T15:59:32.590Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "啦啦隊暖心為流浪動物之家拍月曆　女神跪地誘貓狗望鏡頭場面爆笑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207354652463468544743259.jpeg/O6eVdNWCsNbZAsmAZKVKGpFI0MyJfg9qzZiX1M2Yl9Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418083/%E5%95%A6%E5%95%A6%E9%9A%8A%E6%9A%96%E5%BF%83%E7%82%BA%E6%B5%81%E6%B5%AA%E5%8B%95%E7%89%A9%E4%B9%8B%E5%AE%B6%E6%8B%8D%E6%9C%88%E6%9B%86-%E5%A5%B3%E7%A5%9E%E8%B7%AA%E5%9C%B0%E8%AA%98%E8%B2%93%E7%8B%97%E6%9C%9B%E9%8F%A1%E9%A0%AD%E5%A0%B4%E9%9D%A2%E7%88%86%E7%AC%91",
-    "timestamp": "2026-12-09T15:48:15.751Z",
     "strategy": ".content-card__main"
   }
 ];
