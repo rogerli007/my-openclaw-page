@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T09:39:37.588Z
+// Last updated: 2026-12-09T10:01:49.175Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Anthropic封禁Claude解密　AI威脅加密防線　官方提前升級新標準",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260708/1151611373810094080296370.jpeg/Rc711KSrExGIkS5WCbNmhD5RyE18asa0OQOnIDkDpyA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420026/anthropic%E5%B0%81%E7%A6%81claude%E8%A7%A3%E5%AF%86-ai%E5%A8%81%E8%84%85%E5%8A%A0%E5%AF%86%E9%98%B2%E7%B7%9A-%E5%AE%98%E6%96%B9%E6%8F%90%E5%89%8D%E5%8D%87%E7%B4%9A%E6%96%B0%E6%A8%99%E6%BA%96",
+    "timestamp": "2026-12-09T10:01:49.175Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華紅館個唱在即劉宅舊片翻Hit　戴Cap帽方式幾十年前已成標誌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207274859642490880832049.png/EQoDjGwElN-yZLvjiBcFNoaCmTCwCcWN2Pwc89j8HPM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419709/%E8%8F%AF%E8%A3%94%E7%94%B7%E6%98%9F%E9%BB%83%E8%B0%B7%E6%82%A6%E7%82%BA%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%99%BC%E8%81%B2-%E7%97%9B%E6%96%A5%E9%9D%9E%E8%A3%94%E9%81%AD%E8%A6%AA%E6%89%8B%E5%89%B5%E8%BE%A6%E7%AF%80%E7%9B%AE%E7%82%92%E9%AD%B7",
     "timestamp": "2026-12-09T02:24:25.112Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華潤置地急瀉逾13%　擬「100股供15股」集資最多233億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220803/631549562779078656308247.jpeg/Huo5x2kft0KGk6VtLFWN6zLcJt2C8u47lwXpHZcF6R0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419692/%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E6%80%A5%E7%80%89%E9%80%BE13-%E6%93%AC-100%E8%82%A1%E4%BE%9B15%E8%82%A1-%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A233%E5%84%84",
-    "timestamp": "2026-12-09T01:59:29.197Z",
     "strategy": ".content-card__main"
   }
 ];
