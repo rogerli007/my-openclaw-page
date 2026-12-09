@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T22:31:14.532Z
+// Last updated: 2026-12-09T22:46:21.020Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曾志偉嘆TVB總經理辛酸分身乏術　卸光環回歸明星足球隊：輕鬆了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207370471209701376409132.jpeg/aYFxdiHDHcuMk-maBY2VHrgoYVas25VsvG3Xmbxt15k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419952/%E6%9B%BE%E5%BF%97%E5%81%89%E5%98%86tvb%E7%B8%BD%E7%B6%93%E7%90%86%E8%BE%9B%E9%85%B8%E5%88%86%E8%BA%AB%E4%B9%8F%E8%A1%93-%E5%8D%B8%E5%85%89%E7%92%B0%E5%9B%9E%E6%AD%B8%E6%98%8E%E6%98%9F%E8%B6%B3%E7%90%83%E9%9A%8A-%E8%BC%95%E9%AC%86%E4%BA%86",
+    "timestamp": "2026-12-09T22:46:21.020Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "歐聯｜阿仙奴2：4敗於皇家馬德里　利物浦1：2不敵波圖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
     "timestamp": "2026-12-09T16:51:09.414Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國際調解院《東道國協議》簽署儀式在港舉行　華春瑩鄭若驊出席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
-    "timestamp": "2026-12-09T16:38:53.649Z",
     "strategy": ".content-card__main"
   }
 ];
