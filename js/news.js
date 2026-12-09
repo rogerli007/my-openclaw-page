@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T08:50:29.330Z
+// Last updated: 2026-12-09T09:18:42.737Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貪污超22億上訴被駁回　南京經開區前官員楊有林被執行死刑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260706/1150857479861571584871592.png/06gmkySrfsRBRS7Qn7P7e5fpmlg2N4NMf2foE39n6BM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420014/%E8%B2%AA%E6%B1%A1%E8%B6%8522%E5%84%84%E4%B8%8A%E8%A8%B4%E8%A2%AB%E9%A7%81%E5%9B%9E-%E5%8D%97%E4%BA%AC%E7%B6%93%E9%96%8B%E5%8D%80%E5%89%8D%E5%AE%98%E5%93%A1%E6%A5%8A%E6%9C%89%E6%9E%97%E8%A2%AB%E5%9F%B7%E8%A1%8C%E6%AD%BB%E5%88%91",
+    "timestamp": "2026-12-09T09:18:42.737Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓正會見倫敦金融城市長　稱中英加強合作惠及世界",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207022713806262272346952.png/srDeJNpxtaftcC0IHJj7b7AeDsSZ3lrzmqPtZ5qj7Wc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419436/%E6%96%B0%E8%81%8A%E9%BD%8B-12-16%E7%99%BB%E9%99%B8disney-%E6%8F%9B%E7%9A%AE%E4%BA%94%E4%BA%BA%E9%A0%AD%E9%A0%90%E5%91%8A%E6%8E%80%E4%B8%AD%E5%BC%8F%E6%81%90%E6%80%96%E5%B0%BA%E5%BA%A6%E7%86%B1%E8%AD%B0",
     "timestamp": "2026-12-09T01:47:35.810Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澳門男嫌妻「切菜太長」　狂斬55刀殺妻　終審駁回上訴判監15年半",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985333363707904823657.png/Hp8kXTWOMJd_QTaaivtCUeHvVKFEAggk804OrvNODq4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419277/%E6%BE%B3%E9%96%80%E7%94%B7%E5%AB%8C%E5%A6%BB-%E5%88%87%E8%8F%9C%E5%A4%AA%E9%95%B7-%E7%8B%82%E6%96%AC55%E5%88%80%E6%AE%BA%E5%A6%BB-%E7%B5%82%E5%AF%A9%E9%A7%81%E5%9B%9E%E4%B8%8A%E8%A8%B4%E5%88%A4%E7%9B%A315%E5%B9%B4%E5%8D%8A",
-    "timestamp": "2026-12-09T01:21:09.883Z",
     "strategy": ".content-card__main"
   }
 ];
