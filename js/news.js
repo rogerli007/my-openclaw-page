@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T18:59:04.863Z
+// Last updated: 2026-12-09T19:19:07.233Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加0.5厘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A00-5%E5%8E%98",
+    "timestamp": "2026-12-09T19:19:07.233Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207413424959524864351862.jpeg/2hq2ohROdHP3aiyjXJSNJmjc2vqoyQI-r-76s6_u-rM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420106/%E6%97%BA%E8%A7%92%E6%9C%97%E8%B1%AA%E5%9D%8A%E4%B8%80%E9%BC%8E%E5%85%8D%E8%B2%BB%E9%82%8A%E7%88%90%E6%95%B8%E7%99%BE%E4%BA%BA%E6%8E%92%E9%9A%8A%E7%88%86%E6%B7%B7%E4%BA%82-%E8%81%B7%E5%93%A1%E9%81%AD%E5%9C%8D%E5%A0%B5%E6%80%A5%E6%B4%BE%E7%BF%8C%E6%97%A5%E7%B1%8C",
     "timestamp": "2026-12-09T12:28:02.623Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "94歲陳日君樞機晉牧三十年　與87歲湯漢樞機現身慶典｜政壇諸事町",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207422381321097216214730.jpeg/N_s-PCnx3G1Yd4rI5Q_c6a5HjcIvoSf2dF8mLXRfJi0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420108/94%E6%AD%B2%E9%99%B3%E6%97%A5%E5%90%9B%E6%A8%9E%E6%A9%9F%E6%99%89%E7%89%A7%E4%B8%89%E5%8D%81%E5%B9%B4-%E8%88%8787%E6%AD%B2%E6%B9%AF%E6%BC%A2%E6%A8%9E%E6%A9%9F%E7%8F%BE%E8%BA%AB%E6%85%B6%E5%85%B8-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
-    "timestamp": "2026-12-09T11:59:00.060Z",
     "strategy": ".content-card__main"
   }
 ];
