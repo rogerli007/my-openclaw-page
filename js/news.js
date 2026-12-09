@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T03:42:28.168Z
+// Last updated: 2026-12-09T04:01:38.680Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "麻枝准咽喉癌逝世終年51歲 | 一文回顧CLANNAD及AB催淚神作生涯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207298960872443904873601.jpeg/IuqEzL7vcx-1GiDnNs2fgi8JX8H1l0NohBaZ9IQWmfQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60419749/%E9%BA%BB%E6%9E%9D%E5%87%86%E5%92%BD%E5%96%89%E7%99%8C%E9%80%9D%E4%B8%96%E7%B5%82%E5%B9%B451%E6%AD%B2-%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%A7clannad%E5%8F%8Aab%E5%82%AC%E6%B7%9A%E7%A5%9E%E4%BD%9C%E7%94%9F%E6%B6%AF",
+    "timestamp": "2026-12-09T04:01:38.680Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「那個」灣仔店預告不再續約！　稱新租客月租16萬「確實不容易」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207188669421588480682543.jpeg/15Q1JdfKd7aZQItNMZBPQL1QY6pTEtXRANItwQDSLcE",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419682/%E6%97%BA%E8%A7%92%E9%AC%A7%E5%B8%82%E5%B0%8F%E8%80%81%E9%BC%A0%E5%87%BA%E6%B2%92-%E7%88%AC%E6%B8%A0%E8%93%8B%E5%BE%98%E5%BE%8A-%E5%85%A9%E5%A5%B3%E9%80%94%E4%BA%BA%E4%B8%80%E5%BE%AE%E7%AC%91%E4%B8%80%E9%A9%9A%E8%A8%9D-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-08T20:45:16.385Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "法國將增建8座新一代核反應堆　整體興建計劃擴至14座",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207182737203662848183924.jpeg/4C5uJafKeMoSqKqlrKFXVZfgGXNaPkVh5GTHnORkx5w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419680/%E6%B3%95%E5%9C%8B%E5%B0%87%E5%A2%9E%E5%BB%BA8%E5%BA%A7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%A0%B8%E5%8F%8D%E6%87%89%E5%A0%86-%E6%95%B4%E9%AB%94%E8%88%88%E5%BB%BA%E8%A8%88%E5%8A%83%E6%93%B4%E8%87%B314%E5%BA%A7",
-    "timestamp": "2026-12-08T20:20:30.940Z",
     "strategy": ".content-card__main"
   }
 ];
