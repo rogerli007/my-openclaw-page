@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T07:23:21.676Z
+// Last updated: 2026-12-09T07:38:44.278Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "真航空｜桃園飛釜山187人航班爆駕駛艙衝突　機長涉狠掐副機師頸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207346968687284224631294.jpeg/ytr8QVcjJvJXdUq4ywwNNg6blAMyaJ6VD1iQXQ9YkF0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419900/%E7%9C%9F%E8%88%AA%E7%A9%BA-%E6%A1%83%E5%9C%92%E9%A3%9B%E9%87%9C%E5%B1%B1187%E4%BA%BA%E8%88%AA%E7%8F%AD%E7%88%86%E9%A7%95%E9%A7%9B%E8%89%99%E8%A1%9D%E7%AA%81-%E6%A9%9F%E9%95%B7%E6%B6%89%E7%8B%A0%E6%8E%90%E5%89%AF%E6%A9%9F%E5%B8%AB%E9%A0%B8",
+    "timestamp": "2026-12-09T07:38:44.278Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華人紐約遇襲亡｜陳冠希零表態　被翻舊帳轟為愛女美國學校求捐款",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206950497185959936492617.png/AnG-G4QrM0aC7rSVjtM3JVbddnrq_SoZMzlcBzM5XAc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419308/%E9%80%86%E5%80%AB%E8%AC%80%E8%B2%A1-%E6%97%A5%E5%A5%B3%E7%82%BA%E5%A5%AA%E7%94%A2%E5%A4%9A%E6%AC%A1%E4%B8%8B%E6%AF%92%E5%9C%96%E6%AE%BA%E5%AE%B370%E6%AD%B2%E7%88%B6-%E8%87%B4%E7%88%B6%E8%85%8E%E8%A1%B0%E7%AB%AD%E7%B5%82%E8%90%BD%E7%B6%B2",
     "timestamp": "2026-12-08T23:19:28.008Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "走出爺孫戀被騙陰霾！李龍基自誇皮膚滑溜　淨身出戶情史全曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207026410435121152697582.jpeg/phCfiwzw4xzY896P0vkqNbt5fHsjvQgJKMuliijLpYo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419487/%E8%B5%B0%E5%87%BA%E7%88%BA%E5%AD%AB%E6%88%80%E8%A2%AB%E9%A8%99%E9%99%B0%E9%9C%BE-%E6%9D%8E%E9%BE%8D%E5%9F%BA%E8%87%AA%E8%AA%87%E7%9A%AE%E8%86%9A%E6%BB%91%E6%BA%9C-%E6%B7%A8%E8%BA%AB%E5%87%BA%E6%88%B6%E6%83%85%E5%8F%B2%E5%85%A8%E6%9B%9D%E5%85%89",
-    "timestamp": "2026-12-08T22:59:11.801Z",
     "strategy": ".content-card__main"
   }
 ];
