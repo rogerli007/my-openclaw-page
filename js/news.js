@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T10:48:59.938Z
+// Last updated: 2026-12-09T10:59:42.371Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "本港學童快樂指數創近年新高　惟學業壓力、活動壓力均上升",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207380713809121280149263.jpeg/hey8Iv4-G888-XUERHKm3FIf4Aj_p9S-YMWmyGDFpsg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420011/%E6%9C%AC%E6%B8%AF%E5%AD%B8%E7%AB%A5%E5%BF%AB%E6%A8%82%E6%8C%87%E6%95%B8%E5%89%B5%E8%BF%91%E5%B9%B4%E6%96%B0%E9%AB%98-%E6%83%9F%E5%AD%B8%E6%A5%AD%E5%A3%93%E5%8A%9B-%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E5%9D%87%E4%B8%8A%E5%8D%87",
+    "timestamp": "2026-12-09T10:59:42.371Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夫婦疑因破產涉圖一同燒炭　被控協助教唆或促致自殺　將轉高院審",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207298960872443904873601.jpeg/IuqEzL7vcx-1GiDnNs2fgi8JX8H1l0NohBaZ9IQWmfQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60419749/%E9%BA%BB%E6%9E%9D%E5%87%86%E5%92%BD%E5%96%89%E7%99%8C%E9%80%9D%E4%B8%96%E7%B5%82%E5%B9%B451%E6%AD%B2-%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%A7clannad%E5%8F%8Aab%E5%82%AC%E6%B7%9A%E7%A5%9E%E4%BD%9C%E7%94%9F%E6%B6%AF",
     "timestamp": "2026-12-09T04:01:38.680Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「那個」灣仔店預告不再續約！　稱新租客月租16萬「確實不容易」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207286607741194240194328.jpeg/FLAhmPB8nzM4_QMZDKqYnvFUiT0SVDByeXYvqHl2L6g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419754/%E9%82%A3%E5%80%8B-%E7%81%A3%E4%BB%94%E5%BA%97%E9%A0%90%E5%91%8A%E4%B8%8D%E5%86%8D%E7%BA%8C%E7%B4%84-%E7%A8%B1%E6%96%B0%E7%A7%9F%E5%AE%A2%E6%9C%88%E7%A7%9F16%E8%90%AC-%E7%A2%BA%E5%AF%A6%E4%B8%8D%E5%AE%B9%E6%98%93",
-    "timestamp": "2026-12-09T03:42:28.168Z",
     "strategy": ".content-card__main"
   }
 ];
