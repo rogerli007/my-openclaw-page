@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-08T23:58:58.543Z
+// Last updated: 2026-12-09T00:36:25.811Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "前BEAST成員張賢勝炒股輸全副身家！改吃麥當勞省錢：真的沒救了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207035488850939904427160.png/EiR51so70QYCcMhtdRtfBOv0ArzL4OOFiguytYoLsrU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419437/%E5%89%8Dbeast%E6%88%90%E5%93%A1%E5%BC%B5%E8%B3%A2%E5%8B%9D%E7%82%92%E8%82%A1%E8%BC%B8%E5%85%A8%E5%89%AF%E8%BA%AB%E5%AE%B6-%E6%94%B9%E5%90%83%E9%BA%A5%E7%95%B6%E5%8B%9E%E7%9C%81%E9%8C%A2-%E7%9C%9F%E7%9A%84%E6%B2%92%E6%95%91%E4%BA%86",
+    "timestamp": "2026-12-09T00:36:25.811Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華潤置地擬「100股供15股」　供股價折讓逾25%、集資最多233億",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207150343981371392017349.jpeg/0b1Vl_zrD0STFl1lX39YAlasoiMTkvnua_Z-4Wv2fuE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419669/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E6%B3%95%E5%AE%98%E5%87%BA%E8%A8%80%E5%AE%89%E6%85%B0%E7%96%91%E7%8A%AF%E6%83%B9%E8%AD%B0-%E9%80%BE8%E8%90%AC%E4%BA%BA%E8%81%AF%E7%BD%B2%E4%BF%83%E6%92%A4%E6%8F%9B",
     "timestamp": "2026-12-08T17:59:02.726Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王毅：中俄蒙要加強發展戰略對接　警惕日本開歷史倒車",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207136243885019136603592.jpeg/wkbnIzKsEe4ZGo2tFWLhVgrv0nqvOke5JUqeOiVKnjo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419668/%E7%8E%8B%E6%AF%85-%E4%B8%AD%E4%BF%84%E8%92%99%E8%A6%81%E5%8A%A0%E5%BC%B7%E7%99%BC%E5%B1%95%E6%88%B0%E7%95%A5%E5%B0%8D%E6%8E%A5-%E8%AD%A6%E6%83%95%E6%97%A5%E6%9C%AC%E9%96%8B%E6%AD%B7%E5%8F%B2%E5%80%92%E8%BB%8A",
-    "timestamp": "2026-12-08T17:45:35.790Z",
     "strategy": ".content-card__main"
   }
 ];
