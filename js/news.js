@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T22:20:37.960Z
+// Last updated: 2026-12-09T22:31:14.532Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "歐聯｜阿仙奴2：4敗於皇家馬德里　利物浦1：2不敵波圖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207571218556129280960458.jpeg/vMfGh67f6q4948wih6bTvpC3qAeqk11oKPh49Cj4ePQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60420161/%E6%AD%90%E8%81%AF-%E9%98%BF%E4%BB%99%E5%A5%B42-4%E6%95%97%E6%96%BC%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C-%E5%88%A9%E7%89%A9%E6%B5%A61-2%E4%B8%8D%E6%95%B5%E6%B3%A2%E5%9C%96",
+    "timestamp": "2026-12-09T22:31:14.532Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "謝瑞麟孫女揭19歲未婚懷孕極徬徨　男友消失一小時：以為佢想走佬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
     "timestamp": "2026-12-09T16:38:53.649Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國際調解院《東道國協議》簽署儀式在港舉行　華春瑩鄭若驊出席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
-    "timestamp": "2026-12-09T16:23:30.871Z",
     "strategy": ".content-card__main"
   }
 ];
