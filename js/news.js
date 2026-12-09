@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T02:37:49.655Z
+// Last updated: 2026-12-09T02:49:51.222Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈伯洋被曝LINE群組派臥底監控言論　國台辦：無賴雙標的偽君子",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20241030/928264901070163968025139.png/Tr1CQzWiXC7gJZv_Y1Eu3glA4o4id_FPYMstv2DLLb8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419745/%E6%B2%88%E4%BC%AF%E6%B4%8B%E8%A2%AB%E6%9B%9Dline%E7%BE%A4%E7%B5%84%E6%B4%BE%E8%87%A5%E5%BA%95%E7%9B%A3%E6%8E%A7%E8%A8%80%E8%AB%96-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E7%84%A1%E8%B3%B4%E9%9B%99%E6%A8%99%E7%9A%84%E5%81%BD%E5%90%9B%E5%AD%90",
+    "timestamp": "2026-12-09T02:49:51.222Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "電影《見春天》定12.31公映！陳飛宇攜手王影璐揭開12年虐心苦戀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207173129432993792754326.jpeg/uCYfATtankZ4stIVx521FSTKZgMETLKhvf3-Pr39_j4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419679/%E7%81%A3%E4%BB%94%E9%85%92%E5%BA%97%E6%B7%AA%E6%B7%AB%E7%AA%9F-%E8%B7%A8%E9%83%A8%E9%96%80%E6%8B%9810%E7%94%B7%E5%A5%B3-%E6%AA%A2%E8%AD%89%E7%89%A9%E5%8C%85%E6%8B%AC-30%E8%90%AC%E7%8F%BE%E9%87%91%E5%92%8C%E9%81%BF%E5%AD%95%E5%A5%97",
     "timestamp": "2026-12-08T19:58:57.170Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美司法部起訴中企CEO：涉助Megaspeed走私25億美元英偉達晶片赴華",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207172115585830912268519.jpeg/NdeijgZRgbHK1EBWwncMJaANsVIi0v9hoAIfKKACHyg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419678/%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E8%B5%B7%E8%A8%B4%E4%B8%AD%E4%BC%81ceo-%E6%B6%89%E5%8A%A9megaspeed%E8%B5%B0%E7%A7%8125%E5%84%84%E7%BE%8E%E5%85%83%E8%8B%B1%E5%81%89%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B4%E8%8F%AF",
-    "timestamp": "2026-12-08T19:29:34.010Z",
     "strategy": ".content-card__main"
   }
 ];
