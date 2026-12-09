@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T12:53:20.796Z
+// Last updated: 2026-12-09T13:36:52.764Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澳洲首開社交媒體禁令罰單　TikTok未交合規文件遭罰187萬元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250917/1044999522369015808528349.jpeg/CRsca07pU0QLmioJGn_pB_lnAiMRtA0LVzCnp1cwp6c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420115/%E6%BE%B3%E6%B4%B2%E9%A6%96%E9%96%8B%E7%A4%BE%E4%BA%A4%E5%AA%92%E9%AB%94%E7%A6%81%E4%BB%A4%E7%BD%B0%E5%96%AE-tiktok%E6%9C%AA%E4%BA%A4%E5%90%88%E8%A6%8F%E6%96%87%E4%BB%B6%E9%81%AD%E7%BD%B0187%E8%90%AC%E5%85%83",
+    "timestamp": "2026-12-09T13:36:52.764Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "航空IT系統營運商Amadeus系統故障　日韓等多國航司運行受影響",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207331545119985664152867.jpeg/ZDCwrpwHBMT508hcN9f7nX05c3V5hSQG1pdXYtaXV2I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419870/%E6%A9%9F%E5%A0%B4%E6%95%85%E9%9A%9C-%E6%A9%9F%E7%AE%A1%E5%B1%80-%E6%B6%89%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98%E7%B3%BB%E7%B5%B1%E4%BE%9B%E6%87%89%E5%95%86%E6%95%85%E9%9A%9C-%E7%B3%BB%E7%B5%B1%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9",
     "timestamp": "2026-12-09T06:30:46.076Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本航空：羽田機場等多個機場值機系統故障",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20231203/807861251739750400617908.jpeg/KHmn2O6Vn83Qun4EwTeHKaRG3p4vIN7EzwKNdM8CjXQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419860/%E6%97%A5%E6%9C%AC%E8%88%AA%E7%A9%BA-%E7%BE%BD%E7%94%B0%E6%A9%9F%E5%A0%B4%E7%AD%89%E5%A4%9A%E5%80%8B%E6%A9%9F%E5%A0%B4%E5%80%BC%E6%A9%9F%E7%B3%BB%E7%B5%B1%E6%95%85%E9%9A%9C",
-    "timestamp": "2026-12-09T06:00:20.197Z",
     "strategy": ".content-card__main"
   }
 ];
