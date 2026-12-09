@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T10:59:42.371Z
+// Last updated: 2026-12-09T11:34:17.056Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葉蒨文曾展望遊韓親密攬腰放閃　感情再昇華自爆首爾見男方親友",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207351440247361536809463.jpeg/QsXTbqrz-2DmmM3qWSTylowUZY1wf-oRLuIYWC7iGFg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419861/%E8%91%89%E8%92%A8%E6%96%87%E6%9B%BE%E5%B1%95%E6%9C%9B%E9%81%8A%E9%9F%93%E8%A6%AA%E5%AF%86%E6%94%AC%E8%85%B0%E6%94%BE%E9%96%83-%E6%84%9F%E6%83%85%E5%86%8D%E6%98%87%E8%8F%AF%E8%87%AA%E7%88%86%E9%A6%96%E7%88%BE%E8%A6%8B%E7%94%B7%E6%96%B9%E8%A6%AA%E5%8F%8B",
+    "timestamp": "2026-12-09T11:34:17.056Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "本港學童快樂指數創近年新高　惟學業壓力、活動壓力均上升",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207285605612916736056149.jpeg/3a9i5u_JCe1XE0WyehR-I9vLlxxzYp3LH2dHuB9nR7g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419736/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E8%88%87%E8%BF%AA%E6%A0%BC%E8%98%AD%E8%B3%B4%E6%96%AF%E7%BA%8C%E9%95%B7%E7%B4%84-%E5%A4%A7%E5%B9%85%E5%8A%A0%E8%96%AA%E7%9C%8B%E9%BD%8A%E6%B2%99%E5%8D%A1%E4%B8%A6%E5%88%97%E5%85%A8%E9%9A%8A%E6%9C%80%E9%AB%98",
     "timestamp": "2026-12-09T04:24:12.210Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "麻枝准咽喉癌逝世終年51歲 | 一文回顧CLANNAD及AB催淚神作生涯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207298960872443904873601.jpeg/IuqEzL7vcx-1GiDnNs2fgi8JX8H1l0NohBaZ9IQWmfQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60419749/%E9%BA%BB%E6%9E%9D%E5%87%86%E5%92%BD%E5%96%89%E7%99%8C%E9%80%9D%E4%B8%96%E7%B5%82%E5%B9%B451%E6%AD%B2-%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%A7clannad%E5%8F%8Aab%E5%82%AC%E6%B7%9A%E7%A5%9E%E4%BD%9C%E7%94%9F%E6%B6%AF",
-    "timestamp": "2026-12-09T04:01:38.680Z",
     "strategy": ".content-card__main"
   }
 ];
