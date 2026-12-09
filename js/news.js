@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T18:23:05.873Z
+// Last updated: 2026-12-09T18:37:40.502Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
+    "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
+    "timestamp": "2026-12-09T18:37:40.502Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/5517357/org/f24ebd77dbcdcd7c0e18a3a3995aa4c0.jpg/4b2LKHjk10ZsmzSRd0q0FRCKQJdhqogJ47uYUuO7mFI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420107/%E7%B4%99%E7%B4%AE%E5%B7%A5%E8%A8%9B%E7%A8%B1%E8%A2%AB%E5%8A%AB%E6%B5%AA%E8%B2%BB42%E5%B0%8F%E6%99%82%E8%AD%A6%E5%8A%9B-%E6%B1%82%E6%83%85%E7%A8%B1%E8%BE%B2%E6%9B%86%E5%B9%B4%E6%94%B6%E5%85%A5%E6%B8%9B%E5%B0%91-%E5%88%A4%E7%B7%A9%E5%88%91",
     "timestamp": "2026-12-09T11:46:22.233Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葉蒨文曾展望遊韓親密攬腰放閃　感情再昇華自爆首爾見男方親友",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207351440247361536809463.jpeg/QsXTbqrz-2DmmM3qWSTylowUZY1wf-oRLuIYWC7iGFg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419861/%E8%91%89%E8%92%A8%E6%96%87%E6%9B%BE%E5%B1%95%E6%9C%9B%E9%81%8A%E9%9F%93%E8%A6%AA%E5%AF%86%E6%94%AC%E8%85%B0%E6%94%BE%E9%96%83-%E6%84%9F%E6%83%85%E5%86%8D%E6%98%87%E8%8F%AF%E8%87%AA%E7%88%86%E9%A6%96%E7%88%BE%E8%A6%8B%E7%94%B7%E6%96%B9%E8%A6%AA%E5%8F%8B",
-    "timestamp": "2026-12-09T11:34:17.056Z",
     "strategy": ".content-card__main"
   }
 ];
