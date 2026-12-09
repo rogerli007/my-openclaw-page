@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T14:22:53.131Z
+// Last updated: 2026-12-09T14:37:03.340Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜河南列車野蠻女強佔座位怒吼：你算什麼東西？我養128個人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207387557600432128591436.jpeg/Oc23hmZXNHAdroD8Is5F_bf813ru350a6AOykOgDspA",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60420002/%E6%9C%89%E7%89%87-%E6%B2%B3%E5%8D%97%E5%88%97%E8%BB%8A%E9%87%8E%E8%A0%BB%E5%A5%B3%E5%BC%B7%E4%BD%94%E5%BA%A7%E4%BD%8D%E6%80%92%E5%90%BC-%E4%BD%A0%E7%AE%97%E4%BB%80%E9%BA%BC%E6%9D%B1%E8%A5%BF-%E6%88%91%E9%A4%8A128%E5%80%8B%E4%BA%BA",
+    "timestamp": "2026-12-09T14:37:03.340Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葉念琛開拍《分手判官》對撼戀綜暗寸：與其搵女神更應送走瘟神",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207346968687284224631294.jpeg/ytr8QVcjJvJXdUq4ywwNNg6blAMyaJ6VD1iQXQ9YkF0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419900/%E7%9C%9F%E8%88%AA%E7%A9%BA-%E6%A1%83%E5%9C%92%E9%A3%9B%E9%87%9C%E5%B1%B1187%E4%BA%BA%E8%88%AA%E7%8F%AD%E7%88%86%E9%A7%95%E9%A7%9B%E8%89%99%E8%A1%9D%E7%AA%81-%E6%A9%9F%E9%95%B7%E6%B6%89%E7%8B%A0%E6%8E%90%E5%89%AF%E6%A9%9F%E5%B8%AB%E9%A0%B8",
     "timestamp": "2026-12-09T07:38:44.278Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華人紐約遇襲亡｜陳冠希零表態　被翻舊帳轟為愛女美國學校求捐款",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207349149855387648578423.jpeg/SHsgj7yGtT_nPdRevWbfR3AyMC74Ifb_nvVoyp71aMo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419840/%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E9%99%B3%E5%86%A0%E5%B8%8C%E9%9B%B6%E8%A1%A8%E6%85%8B-%E8%A2%AB%E6%96%A5%E6%9B%BE%E7%82%BA%E6%84%9B%E5%A5%B3%E7%BE%8E%E5%9C%8B%E5%AD%B8%E6%A0%A1%E6%B1%82%E6%8D%90%E6%AC%BE",
-    "timestamp": "2026-12-09T07:23:21.676Z",
     "strategy": ".content-card__main"
   }
 ];
