@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T07:51:26.794Z
+// Last updated: 2026-12-09T08:26:00.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "田曦薇告黑粉開庭　不止賠錢　罕見要求「手寫信+露臉拍片道歉」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207304269275860992712049.png/nK7DdFcZovlqe-mV3tDzxml_fqOSdHK9Po5cID6OXCA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419802/%E7%94%B0%E6%9B%A6%E8%96%87%E5%91%8A%E9%BB%91%E7%B2%89%E9%96%8B%E5%BA%AD-%E4%B8%8D%E6%AD%A2%E8%B3%A0%E9%8C%A2-%E7%BD%95%E8%A6%8B%E8%A6%81%E6%B1%82-%E6%89%8B%E5%AF%AB%E4%BF%A1-%E9%9C%B2%E8%87%89%E6%8B%8D%E7%89%87%E9%81%93%E6%AD%89",
+    "timestamp": "2026-12-09T08:26:00.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "漫威打造真無限手套！還原電影細節鑲180卡拉罕見寶石 拍出4850萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207035488850939904427160.png/EiR51so70QYCcMhtdRtfBOv0ArzL4OOFiguytYoLsrU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419437/%E5%89%8Dbeast%E6%88%90%E5%93%A1%E5%BC%B5%E8%B3%A2%E5%8B%9D%E7%82%92%E8%82%A1%E8%BC%B8%E5%85%A8%E5%89%AF%E8%BA%AB%E5%AE%B6-%E6%94%B9%E5%90%83%E9%BA%A5%E7%95%B6%E5%8B%9E%E7%9C%81%E9%8C%A2-%E7%9C%9F%E7%9A%84%E6%B2%92%E6%95%91%E4%BA%86",
     "timestamp": "2026-12-09T00:36:25.811Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華潤置地擬「100股供15股」　供股價折讓逾25%、集資最多233億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220803/631549562779078656308247.jpeg/Huo5x2kft0KGk6VtLFWN6zLcJt2C8u47lwXpHZcF6R0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419692/%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E6%93%AC-100%E8%82%A1%E4%BE%9B15%E8%82%A1-%E4%BE%9B%E8%82%A1%E5%83%B9%E6%8A%98%E8%AE%93%E9%80%BE25-%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A233%E5%84%84",
-    "timestamp": "2026-12-08T23:58:58.543Z",
     "strategy": ".content-card__main"
   }
 ];
