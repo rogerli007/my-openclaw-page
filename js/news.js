@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T14:49:46.090Z
+// Last updated: 2026-12-09T15:22:03.648Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "賽馬旅遊吸高端客　澳洲80人團訪港看夜馬　消費不設限：開心便買",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207466009942953984329547.jpeg/cE0WXr2lHx-iGrWasfThwFFK0oWquhGsfopgnFuKYJw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420134/%E8%B3%BD%E9%A6%AC%E6%97%85%E9%81%8A%E5%90%B8%E9%AB%98%E7%AB%AF%E5%AE%A2-%E6%BE%B3%E6%B4%B280%E4%BA%BA%E5%9C%98%E8%A8%AA%E6%B8%AF%E7%9C%8B%E5%A4%9C%E9%A6%AC-%E6%B6%88%E8%B2%BB%E4%B8%8D%E8%A8%AD%E9%99%90-%E9%96%8B%E5%BF%83%E4%BE%BF%E8%B2%B7",
+    "timestamp": "2026-12-09T15:22:03.648Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Lululemon跌近3%　Q3可比銷售額大降13%　兼削營收指引｜美股異動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207304269275860992712049.png/nK7DdFcZovlqe-mV3tDzxml_fqOSdHK9Po5cID6OXCA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419802/%E7%94%B0%E6%9B%A6%E8%96%87%E5%91%8A%E9%BB%91%E7%B2%89%E9%96%8B%E5%BA%AD-%E4%B8%8D%E6%AD%A2%E8%B3%A0%E9%8C%A2-%E7%BD%95%E8%A6%8B%E8%A6%81%E6%B1%82-%E6%89%8B%E5%AF%AB%E4%BF%A1-%E9%9C%B2%E8%87%89%E6%8B%8D%E7%89%87%E9%81%93%E6%AD%89",
     "timestamp": "2026-12-09T08:26:00.913Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "漫威打造真無限手套！還原電影細節鑲180卡拉罕見寶石 拍出4850萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207352698387566592907386.png/2Zcx9HuXI3bWzC5isqUU6qioPJQ13_OdW2dudVtnbnU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60419924/%E6%BC%AB%E5%A8%81%E6%89%93%E9%80%A0%E7%9C%9F%E7%84%A1%E9%99%90%E6%89%8B%E5%A5%97-%E9%82%84%E5%8E%9F%E9%9B%BB%E5%BD%B1%E7%B4%B0%E7%AF%80%E9%91%B2180%E5%8D%A1%E6%8B%89%E7%BD%95%E8%A6%8B%E5%AF%B6%E7%9F%B3-%E6%8B%8D%E5%87%BA4850%E8%90%AC",
-    "timestamp": "2026-12-09T07:51:26.794Z",
     "strategy": ".content-card__main"
   }
 ];
