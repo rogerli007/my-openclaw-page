@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T04:01:38.680Z
+// Last updated: 2026-12-09T04:24:12.210Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜阿仙奴與迪格蘭賴斯續長約　大幅加薪看齊沙卡並列全隊最高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207285605612916736056149.jpeg/3a9i5u_JCe1XE0WyehR-I9vLlxxzYp3LH2dHuB9nR7g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419736/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E8%88%87%E8%BF%AA%E6%A0%BC%E8%98%AD%E8%B3%B4%E6%96%AF%E7%BA%8C%E9%95%B7%E7%B4%84-%E5%A4%A7%E5%B9%85%E5%8A%A0%E8%96%AA%E7%9C%8B%E9%BD%8A%E6%B2%99%E5%8D%A1%E4%B8%A6%E5%88%97%E5%85%A8%E9%9A%8A%E6%9C%80%E9%AB%98",
+    "timestamp": "2026-12-09T04:24:12.210Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "麻枝准咽喉癌逝世終年51歲 | 一文回顧CLANNAD及AB催淚神作生涯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207193127329206272456280.jpeg/e5S5g8nkmAQoK7bx6oHFOErycAXg1bip3e7cW-fu3Fs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419683/%E4%BD%95%E6%96%87%E7%94%B0%E5%85%A9%E4%BA%BA%E8%A1%97%E9%A0%AD%E7%A2%B0%E6%92%9E-16%E6%AD%B2%E7%94%B7%E6%89%8B%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E8%BF%BD%E7%B7%9D%E6%92%9E%E4%BA%BA%E8%80%81%E5%A9%A6",
     "timestamp": "2026-12-08T20:59:02.385Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角鬧市小老鼠出沒　爬渠蓋徘徊　兩女途人一微笑一驚訝｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207188669421588480682543.jpeg/15Q1JdfKd7aZQItNMZBPQL1QY6pTEtXRANItwQDSLcE",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419682/%E6%97%BA%E8%A7%92%E9%AC%A7%E5%B8%82%E5%B0%8F%E8%80%81%E9%BC%A0%E5%87%BA%E6%B2%92-%E7%88%AC%E6%B8%A0%E8%93%8B%E5%BE%98%E5%BE%8A-%E5%85%A9%E5%A5%B3%E9%80%94%E4%BA%BA%E4%B8%80%E5%BE%AE%E7%AC%91%E4%B8%80%E9%A9%9A%E8%A8%9D-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-08T20:45:16.385Z",
     "strategy": ".content-card__main"
   }
 ];
