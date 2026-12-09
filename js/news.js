@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T06:30:46.076Z
+// Last updated: 2026-12-09T06:59:33.542Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "從黃仁勳到梁傑財　華人的命運只能是被「圍獵」嗎？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207294023627182080623910.jpeg/gGaJHeQj-Lc4kBw9x6SoAhP5porZNXoCanBehmpwXoY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60419771/%E5%BE%9E%E9%BB%83%E4%BB%81%E5%8B%B3%E5%88%B0%E6%A2%81%E5%82%91%E8%B2%A1-%E8%8F%AF%E4%BA%BA%E7%9A%84%E5%91%BD%E9%81%8B%E5%8F%AA%E8%83%BD%E6%98%AF%E8%A2%AB-%E5%9C%8D%E7%8D%B5-%E5%97%8E",
+    "timestamp": "2026-12-09T06:59:33.542Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "機場故障｜機管局：涉航空公司登記系統供應商故障　系統陸續恢復",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207026410435121152697582.jpeg/phCfiwzw4xzY896P0vkqNbt5fHsjvQgJKMuliijLpYo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419487/%E8%B5%B0%E5%87%BA%E7%88%BA%E5%AD%AB%E6%88%80%E8%A2%AB%E9%A8%99%E9%99%B0%E9%9C%BE-%E6%9D%8E%E9%BE%8D%E5%9F%BA%E8%87%AA%E8%AA%87%E7%9A%AE%E8%86%9A%E6%BB%91%E6%BA%9C-%E6%B7%A8%E8%BA%AB%E5%87%BA%E6%88%B6%E6%83%85%E5%8F%B2%E5%85%A8%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-08T22:45:29.479Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大話怕計數　掌握數據量力以為｜汪敦敬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207050032277098496286930.jpeg/0V-CaZW6Vv8aBteFgh0WD29WKpqjVWRJhuYNMIbmDTA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419602/%E5%A4%A7%E8%A9%B1%E6%80%95%E8%A8%88%E6%95%B8-%E6%8E%8C%E6%8F%A1%E6%95%B8%E6%93%9A%E9%87%8F%E5%8A%9B%E4%BB%A5%E7%82%BA-%E6%B1%AA%E6%95%A6%E6%95%AC",
-    "timestamp": "2026-12-08T22:29:48.149Z",
     "strategy": ".content-card__main"
   }
 ];
