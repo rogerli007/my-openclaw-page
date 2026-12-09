@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T08:26:00.913Z
+// Last updated: 2026-12-09T08:50:29.330Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓正會見倫敦金融城市長　稱中英加強合作惠及世界",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207362261899808768986751.png/50QgC-GpCAFvT0kW4xpFXijQNdEfaxpNLKB_jSygf40?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419970/%E9%9F%93%E6%AD%A3%E6%9C%83%E8%A6%8B%E5%80%AB%E6%95%A6%E9%87%91%E8%9E%8D%E5%9F%8E%E5%B8%82%E9%95%B7-%E7%A8%B1%E4%B8%AD%E8%8B%B1%E5%8A%A0%E5%BC%B7%E5%90%88%E4%BD%9C%E6%83%A0%E5%8F%8A%E4%B8%96%E7%95%8C",
+    "timestamp": "2026-12-09T08:50:29.330Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "田曦薇告黑粉開庭　不止賠錢　罕見要求「手寫信+露臉拍片道歉」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206985333363707904823657.png/Hp8kXTWOMJd_QTaaivtCUeHvVKFEAggk804OrvNODq4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419277/%E6%BE%B3%E9%96%80%E7%94%B7%E5%AB%8C%E5%A6%BB-%E5%88%87%E8%8F%9C%E5%A4%AA%E9%95%B7-%E7%8B%82%E6%96%AC55%E5%88%80%E6%AE%BA%E5%A6%BB-%E7%B5%82%E5%AF%A9%E9%A7%81%E5%9B%9E%E4%B8%8A%E8%A8%B4%E5%88%A4%E7%9B%A315%E5%B9%B4%E5%8D%8A",
     "timestamp": "2026-12-09T01:21:09.883Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "前BEAST成員張賢勝炒股輸全副身家！改吃麥當勞省錢：真的沒救了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207035488850939904427160.png/EiR51so70QYCcMhtdRtfBOv0ArzL4OOFiguytYoLsrU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419437/%E5%89%8Dbeast%E6%88%90%E5%93%A1%E5%BC%B5%E8%B3%A2%E5%8B%9D%E7%82%92%E8%82%A1%E8%BC%B8%E5%85%A8%E5%89%AF%E8%BA%AB%E5%AE%B6-%E6%94%B9%E5%90%83%E9%BA%A5%E7%95%B6%E5%8B%9E%E7%9C%81%E9%8C%A2-%E7%9C%9F%E7%9A%84%E6%B2%92%E6%95%91%E4%BA%86",
-    "timestamp": "2026-12-09T00:36:25.811Z",
     "strategy": ".content-card__main"
   }
 ];
