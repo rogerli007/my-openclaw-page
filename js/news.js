@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T22:46:21.020Z
+// Last updated: 2026-12-09T23:20:15.097Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "岑麗香回應為養仔供樓復出搏殺　笑稱聖誕音樂會需大家為她祈禱",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207514970657394688418523.jpeg/P7XkYHGhwErNNDwf9RsD_I78GYYiIAMjg9e4-YPXuPk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420151/%E5%B2%91%E9%BA%97%E9%A6%99%E5%9B%9E%E6%87%89%E7%82%BA%E9%A4%8A%E4%BB%94%E4%BE%9B%E6%A8%93%E5%BE%A9%E5%87%BA%E6%90%8F%E6%AE%BA-%E7%AC%91%E7%A8%B1%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83%E9%9C%80%E5%A4%A7%E5%AE%B6%E7%82%BA%E5%A5%B9%E7%A5%88%E7%A6%B1",
+    "timestamp": "2026-12-09T23:20:15.097Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曾志偉嘆TVB總經理辛酸分身乏術　卸光環回歸明星足球隊：輕鬆了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207499893027901440467352.jpeg/5Usr4-W6in1MACZXFtxmDziR3IO8C9MmleXlmZXl5Zk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420147/%E6%97%BA%E8%A7%92%E7%94%B7%E5%AD%90%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB-%E8%AD%A6%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-09T17:31:12.018Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國際調解院《東道國協議》簽署儀式在港舉行　華春瑩鄭若驊出席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
-    "timestamp": "2026-12-09T16:51:09.414Z",
     "strategy": ".content-card__main"
   }
 ];
