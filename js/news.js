@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T23:46:07.852Z
+// Last updated: 2026-12-09T23:59:24.322Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "玫瑰戰爭劇情｜陳豪被割頸虐殺真相曝光　馬國明竟成謀殺代罪羔羊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207516129098993664524891.jpeg/he8xPuPNb-cuvUmQKeO-abOqtXzBw-VcDnwC3w58At8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420153/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD%E5%8A%87%E6%83%85-%E9%99%B3%E8%B1%AA%E8%A2%AB%E5%89%B2%E9%A0%B8%E8%99%90%E6%AE%BA%E7%9C%9F%E7%9B%B8%E6%9B%9D%E5%85%89-%E9%A6%AC%E5%9C%8B%E6%98%8E%E7%AB%9F%E6%88%90%E8%AC%80%E6%AE%BA%E4%BB%A3%E7%BD%AA%E7%BE%94%E7%BE%8A",
+    "timestamp": "2026-12-09T23:59:24.322Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬天賴床｜越睡越疲倦？睡眠專家揭2大元兇　被窩做3動作清醒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207508574951968768719803.jpeg/jYO8AgThov1YnVcE3-9NVzQY2MV0pqpjZUUnIWVFJyE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420149/%E8%8B%B1%E6%BC%A2%E6%B6%89%E7%9B%A3%E8%A6%96%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BA%BA%E5%93%A1%E8%A2%AB%E8%B5%B7%E8%A8%B4-%E8%8B%B1%E7%A8%B1%E4%BC%8A%E6%9C%97%E6%8C%87%E7%A4%BA-%E5%8F%AC%E8%A6%8B%E5%A4%A7%E4%BD%BF%E4%BA%A4%E6%B6%89",
     "timestamp": "2026-12-09T17:59:05.247Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英漢涉監視外交部人員被起訴　英稱伊朗指示　召見大使交涉",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207508574951968768719803.jpeg/jYO8AgThov1YnVcE3-9NVzQY2MV0pqpjZUUnIWVFJyE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420149/%E8%8B%B1%E6%BC%A2%E6%B6%89%E7%9B%A3%E8%A6%96%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BA%BA%E5%93%A1%E8%A2%AB%E8%B5%B7%E8%A8%B4-%E8%8B%B1%E7%A8%B1%E4%BC%8A%E6%9C%97%E6%8C%87%E7%A4%BA-%E5%8F%AC%E8%A6%8B%E5%A4%A7%E4%BD%BF%E4%BA%A4%E6%B6%89",
-    "timestamp": "2026-12-09T17:46:06.612Z",
     "strategy": ".content-card__main"
   }
 ];
