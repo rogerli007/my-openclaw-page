@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T10:01:49.175Z
+// Last updated: 2026-12-09T10:22:46.296Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬會社區計劃連繫社區　星級網球教練分享啟發新一代",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207307947013574656784216.jpeg/9klCdPQPHMHNQbiKCADCEJUkWgeDf2V_9Ro6dfUaOnU",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60419804/%E9%A6%AC%E6%9C%83%E7%A4%BE%E5%8D%80%E8%A8%88%E5%8A%83%E9%80%A3%E7%B9%AB%E7%A4%BE%E5%8D%80-%E6%98%9F%E7%B4%9A%E7%B6%B2%E7%90%83%E6%95%99%E7%B7%B4%E5%88%86%E4%BA%AB%E5%95%9F%E7%99%BC%E6%96%B0%E4%B8%80%E4%BB%A3",
+    "timestamp": "2026-12-09T10:22:46.296Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Anthropic封禁Claude解密　AI威脅加密防線　官方提前升級新標準",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207025296927100928968132.png/vtTMnY6IKSTXM5OpffkciS3gQPRxzDNuKfiQKyn4kCs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419465/%E9%9B%BB%E5%BD%B1-%E8%A6%8B%E6%98%A5%E5%A4%A9-%E5%AE%9A12-31%E5%85%AC%E6%98%A0-%E9%99%B3%E9%A3%9B%E5%AE%87%E6%94%9C%E6%89%8B%E7%8E%8B%E5%BD%B1%E7%92%90%E6%8F%AD%E9%96%8B12%E5%B9%B4%E8%99%90%E5%BF%83%E8%8B%A6%E6%88%80",
     "timestamp": "2026-12-09T02:37:49.655Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華裔男星黃谷悦為紐約華人廚師發聲　痛斥非裔遭親手創辦節目炒魷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207274859642490880832049.png/EQoDjGwElN-yZLvjiBcFNoaCmTCwCcWN2Pwc89j8HPM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419709/%E8%8F%AF%E8%A3%94%E7%94%B7%E6%98%9F%E9%BB%83%E8%B0%B7%E6%82%A6%E7%82%BA%E7%B4%90%E7%B4%84%E8%8F%AF%E4%BA%BA%E5%BB%9A%E5%B8%AB%E7%99%BC%E8%81%B2-%E7%97%9B%E6%96%A5%E9%9D%9E%E8%A3%94%E9%81%AD%E8%A6%AA%E6%89%8B%E5%89%B5%E8%BE%A6%E7%AF%80%E7%9B%AE%E7%82%92%E9%AD%B7",
-    "timestamp": "2026-12-09T02:24:25.112Z",
     "strategy": ".content-card__main"
   }
 ];
