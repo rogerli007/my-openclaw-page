@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T01:21:09.883Z
+// Last updated: 2026-12-09T01:47:35.810Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《新聊齋》12.16登陸Disney+！換皮五人頭預告掀中式恐怖尺度熱議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207022713806262272346952.png/srDeJNpxtaftcC0IHJj7b7AeDsSZ3lrzmqPtZ5qj7Wc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419436/%E6%96%B0%E8%81%8A%E9%BD%8B-12-16%E7%99%BB%E9%99%B8disney-%E6%8F%9B%E7%9A%AE%E4%BA%94%E4%BA%BA%E9%A0%AD%E9%A0%90%E5%91%8A%E6%8E%80%E4%B8%AD%E5%BC%8F%E6%81%90%E6%80%96%E5%B0%BA%E5%BA%A6%E7%86%B1%E8%AD%B0",
+    "timestamp": "2026-12-09T01:47:35.810Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澳門男嫌妻「切菜太長」　狂斬55刀殺妻　終審駁回上訴判監15年半",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207153581862424576601297.jpeg/SiuBXLR6qNIF47K0CZ3DIpfUJfFjd-lI5uj4Utzo-FI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419675/%E6%96%B0%E8%92%B2%E5%B4%97%E8%8F%B2%E5%82%AD%E6%B6%89%E5%81%B7%E9%80%BE-13%E8%90%AC%E8%B2%A1%E7%89%A9%E5%85%BC%E5%A4%B1%E8%81%AF-%E5%A5%B3%E4%B8%BB%E4%BA%BA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E8%BF%BD%E6%9F%A5%E4%B8%8B%E8%90%BD",
     "timestamp": "2026-12-08T18:36:10.363Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新蒲崗菲傭涉偷逾$13萬財物兼失聯　女主人報案　警追查下落",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207153581862424576601297.jpeg/SiuBXLR6qNIF47K0CZ3DIpfUJfFjd-lI5uj4Utzo-FI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419675/%E6%96%B0%E8%92%B2%E5%B4%97%E8%8F%B2%E5%82%AD%E6%B6%89%E5%81%B7%E9%80%BE-13%E8%90%AC%E8%B2%A1%E7%89%A9%E5%85%BC%E5%A4%B1%E8%81%AF-%E5%A5%B3%E4%B8%BB%E4%BA%BA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E8%BF%BD%E6%9F%A5%E4%B8%8B%E8%90%BD",
-    "timestamp": "2026-12-08T18:22:56.826Z",
     "strategy": ".content-card__main"
   }
 ];
