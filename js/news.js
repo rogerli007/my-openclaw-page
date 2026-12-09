@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T05:37:17.836Z
+// Last updated: 2026-12-09T06:00:20.197Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本航空：羽田機場等多個機場值機系統故障",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231203/807861251739750400617908.jpeg/KHmn2O6Vn83Qun4EwTeHKaRG3p4vIN7EzwKNdM8CjXQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419860/%E6%97%A5%E6%9C%AC%E8%88%AA%E7%A9%BA-%E7%BE%BD%E7%94%B0%E6%A9%9F%E5%A0%B4%E7%AD%89%E5%A4%9A%E5%80%8B%E6%A9%9F%E5%A0%B4%E5%80%BC%E6%A9%9F%E7%B3%BB%E7%B5%B1%E6%95%85%E9%9A%9C",
+    "timestamp": "2026-12-09T06:00:20.197Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "全國最大垃圾填埋場大變身！深圳羅湖斥12億擬建3個公園8條道路",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207050032277098496286930.jpeg/0V-CaZW6Vv8aBteFgh0WD29WKpqjVWRJhuYNMIbmDTA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60419602/%E5%A4%A7%E8%A9%B1%E6%80%95%E8%A8%88%E6%95%B8-%E6%8E%8C%E6%8F%A1%E6%95%B8%E6%93%9A%E9%87%8F%E5%8A%9B%E4%BB%A5%E7%82%BA-%E6%B1%AA%E6%95%A6%E6%95%AC",
     "timestamp": "2026-12-08T22:18:59.011Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台提示：珠江口有強雷雨區發展　或未來數小時影響本港",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261205/1205760052573507584697148.jpeg/VMQPqg9_clcFRa5YKNDmq-XDKJ4cVwb3ujPUk4Az1JM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60419671/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E7%8F%A0%E6%B1%9F%E5%8F%A3%E6%9C%89%E5%BC%B7%E9%9B%B7%E9%9B%A8%E5%8D%80%E7%99%BC%E5%B1%95-%E6%88%96%E6%9C%AA%E4%BE%86%E6%95%B8%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
-    "timestamp": "2026-12-08T21:59:08.448Z",
     "strategy": ".content-card__main"
   }
 ];
