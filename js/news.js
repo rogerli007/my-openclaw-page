@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T21:59:26.566Z
+// Last updated: 2026-12-09T22:20:37.960Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "謝瑞麟孫女揭19歲未婚懷孕極徬徨　男友消失一小時：以為佢想走佬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207417338027053056459382.jpeg/Hw9JI-XharJ7sSoGznf-hTKwLTKQjJ_MdNbAKnTWwCo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420059/%E8%AC%9D%E7%91%9E%E9%BA%9F%E5%AD%AB%E5%A5%B3%E6%8F%AD19%E6%AD%B2%E6%9C%AA%E5%A9%9A%E6%87%B7%E5%AD%95%E6%A5%B5%E5%BE%AC%E5%BE%A8-%E7%94%B7%E5%8F%8B%E6%B6%88%E5%A4%B1%E4%B8%80%E5%B0%8F%E6%99%82-%E4%BB%A5%E7%82%BA%E4%BD%A2%E6%83%B3%E8%B5%B0%E4%BD%AC",
+    "timestamp": "2026-12-09T22:20:37.960Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207486015095181312240851.png/ch-sjliXw2y3m4KcrxW5BWn0dvG12TJU0t0oYtLdKGI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60420143/%E5%9C%8B%E9%9A%9B%E8%AA%BF%E8%A7%A3%E9%99%A2-%E6%9D%B1%E9%81%93%E5%9C%8B%E5%8D%94%E8%AD%B0-%E7%B0%BD%E7%BD%B2%E5%84%80%E5%BC%8F%E5%9C%A8%E6%B8%AF%E8%88%89%E8%A1%8C-%E8%8F%AF%E6%98%A5%E7%91%A9%E9%84%AD%E8%8B%A5%E9%A9%8A%E5%87%BA%E5%B8%AD",
     "timestamp": "2026-12-09T16:23:30.871Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "94歲胡楓奪終身成就獎　獲逾百好友「羅漢請觀音」設宴11席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207476452816064512492175.jpeg/IJyIiznYMOYctLq9q38e_wlHOPhKn4l3B3FOCAdxTgg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420139/94%E6%AD%B2%E8%83%A1%E6%A5%93%E5%A5%AA%E7%B5%82%E8%BA%AB%E6%88%90%E5%B0%B1%E7%8D%8E-%E7%8D%B2%E9%80%BE%E7%99%BE%E5%A5%BD%E5%8F%8B-%E7%BE%85%E6%BC%A2%E8%AB%8B%E8%A7%80%E9%9F%B3-%E8%A8%AD%E5%AE%B411%E5%B8%AD",
-    "timestamp": "2026-12-09T15:59:32.590Z",
     "strategy": ".content-card__main"
   }
 ];
