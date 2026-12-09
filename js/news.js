@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T20:32:48.923Z
+// Last updated: 2026-12-09T20:47:05.268Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜美媒：17歲疑犯曾2年6度涉暴力案　涵傷人搶劫非法持槍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207555340632068096859671.jpeg/9djFjxTvlzcfDcenhtqs5uVL9nWJs9o9z-C0nM_gtJw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420159/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%AA%92-17%E6%AD%B2%E7%96%91%E7%8A%AF%E6%9B%BE2%E5%B9%B46%E5%BA%A6%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%B6%B5%E5%82%B7%E4%BA%BA%E6%90%B6%E5%8A%AB%E9%9D%9E%E6%B3%95%E6%8C%81%E6%A7%8D",
+    "timestamp": "2026-12-09T20:47:05.268Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加兩次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207387557600432128591436.jpeg/Oc23hmZXNHAdroD8Is5F_bf813ru350a6AOykOgDspA",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60420002/%E6%9C%89%E7%89%87-%E6%B2%B3%E5%8D%97%E5%88%97%E8%BB%8A%E9%87%8E%E8%A0%BB%E5%A5%B3%E5%BC%B7%E4%BD%94%E5%BA%A7%E4%BD%8D%E6%80%92%E5%90%BC-%E4%BD%A0%E7%AE%97%E4%BB%80%E9%BA%BC%E6%9D%B1%E8%A5%BF-%E6%88%91%E9%A4%8A128%E5%80%8B%E4%BA%BA",
     "timestamp": "2026-12-09T14:37:03.340Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葉念琛開拍《分手判官》對撼戀綜暗寸：與其搵女神更應送走瘟神",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207450104114450432812673.jpeg/tHSmU4sKdpE8nlggqfOVfPY0E4eWULEFp2utNqdrrTY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420126/%E8%91%89%E5%BF%B5%E7%90%9B%E9%96%8B%E6%8B%8D-%E5%88%86%E6%89%8B%E5%88%A4%E5%AE%98-%E5%B0%8D%E6%92%BC%E6%88%80%E7%B6%9C%E6%9A%97%E5%AF%B8-%E8%88%87%E5%85%B6%E6%90%B5%E5%A5%B3%E7%A5%9E%E6%9B%B4%E6%87%89%E9%80%81%E8%B5%B0%E7%98%9F%E7%A5%9E",
-    "timestamp": "2026-12-09T14:22:53.131Z",
     "strategy": ".content-card__main"
   }
 ];
