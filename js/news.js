@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T12:28:02.623Z
+// Last updated: 2026-12-09T12:53:20.796Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "航空IT系統營運商Amadeus系統故障　日韓等多國航司運行受影響",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207433195759341568281467.jpeg/7IXS9qyPE9S223yaVU_5ssZ6KiFQjhsMsCcMiLAnDIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420112/%E8%88%AA%E7%A9%BAit%E7%B3%BB%E7%B5%B1%E7%87%9F%E9%81%8B%E5%95%86amadeus%E7%B3%BB%E7%B5%B1%E6%95%85%E9%9A%9C-%E6%97%A5%E9%9F%93%E7%AD%89%E5%A4%9A%E5%9C%8B%E8%88%AA%E5%8F%B8%E9%81%8B%E8%A1%8C%E5%8F%97%E5%BD%B1%E9%9F%BF",
+    "timestamp": "2026-12-09T12:53:20.796Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角朗豪坊一鼎免費邊爐數百人排隊爆混亂　職員遭圍堵急派翌日籌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231203/807861251739750400617908.jpeg/KHmn2O6Vn83Qun4EwTeHKaRG3p4vIN7EzwKNdM8CjXQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419860/%E6%97%A5%E6%9C%AC%E8%88%AA%E7%A9%BA-%E7%BE%BD%E7%94%B0%E6%A9%9F%E5%A0%B4%E7%AD%89%E5%A4%9A%E5%80%8B%E6%A9%9F%E5%A0%B4%E5%80%BC%E6%A9%9F%E7%B3%BB%E7%B5%B1%E6%95%85%E9%9A%9C",
     "timestamp": "2026-12-09T06:00:20.197Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "全國最大垃圾填埋場大變身！深圳羅湖斥12億擬建3個公園8條道路",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207301789930491904765412.jpeg/haJ2_5QtzQz7ctRxy5xzBUsqVCRJFNsjjaciTI2nIkw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60419779/%E5%85%A8%E5%9C%8B%E6%9C%80%E5%A4%A7%E5%9E%83%E5%9C%BE%E5%A1%AB%E5%9F%8B%E5%A0%B4%E5%A4%A7%E8%AE%8A%E8%BA%AB-%E6%B7%B1%E5%9C%B3%E7%BE%85%E6%B9%96%E6%96%A512%E5%84%84%E6%93%AC%E5%BB%BA3%E5%80%8B%E5%85%AC%E5%9C%928%E6%A2%9D%E9%81%93%E8%B7%AF",
-    "timestamp": "2026-12-09T05:37:17.836Z",
     "strategy": ".content-card__main"
   }
 ];
