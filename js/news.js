@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-09T01:47:35.810Z
+// Last updated: 2026-12-09T01:59:29.197Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華潤置地急瀉逾13%　擬「100股供15股」集資最多233億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220803/631549562779078656308247.jpeg/Huo5x2kft0KGk6VtLFWN6zLcJt2C8u47lwXpHZcF6R0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419692/%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E6%80%A5%E7%80%89%E9%80%BE13-%E6%93%AC-100%E8%82%A1%E4%BE%9B15%E8%82%A1-%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A233%E5%84%84",
+    "timestamp": "2026-12-09T01:59:29.197Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《新聊齋》12.16登陸Disney+！換皮五人頭預告掀中式恐怖尺度熱議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20241119/935539208066437120604829.jpeg/S2BhoehU-w_ksweEcmSyRBCskUt0COpa24oLcNuKC3A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419676/%E4%BF%84-%E5%BE%B7%E5%9C%8B%E6%93%AC%E5%90%91%E7%83%8F%E5%85%8B%E8%98%AD%E6%8F%90%E4%BE%9B%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99%E6%83%85%E5%A0%B1-%E5%B0%87%E8%A2%AB%E8%A6%96%E7%82%BA%E6%95%B5%E5%B0%8D%E8%A1%8C%E7%82%BA",
     "timestamp": "2026-12-08T18:59:08.721Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新蒲崗菲傭涉偷逾$13萬財物兼失聯　女主人報案　警追查下落",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207153581862424576601297.jpeg/SiuBXLR6qNIF47K0CZ3DIpfUJfFjd-lI5uj4Utzo-FI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419675/%E6%96%B0%E8%92%B2%E5%B4%97%E8%8F%B2%E5%82%AD%E6%B6%89%E5%81%B7%E9%80%BE-13%E8%90%AC%E8%B2%A1%E7%89%A9%E5%85%BC%E5%A4%B1%E8%81%AF-%E5%A5%B3%E4%B8%BB%E4%BA%BA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E8%BF%BD%E6%9F%A5%E4%B8%8B%E8%90%BD",
-    "timestamp": "2026-12-08T18:36:10.363Z",
     "strategy": ".content-card__main"
   }
 ];
