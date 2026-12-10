@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T01:30:05.117Z
+// Last updated: 2026-12-10T02:04:53.877Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "復仇者5｜一文睇清末日博士身世　羅拔唐尼回歸拆解3大隱藏伏線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207364069489643520856941.jpeg/7TZronA1V-qLKpksiIkyTyNUS9SCyyz4uLhVLbi4VS0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419939/%E5%BE%A9%E4%BB%87%E8%80%855-%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E8%BA%AB%E4%B8%96-%E7%BE%85%E6%8B%94%E5%94%90%E5%B0%BC%E5%9B%9E%E6%AD%B8%E6%8B%86%E8%A7%A33%E5%A4%A7%E9%9A%B1%E8%97%8F%E4%BC%8F%E7%B7%9A",
+    "timestamp": "2026-12-10T02:04:53.877Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中大圖書館網頁伺服器遭攻擊　稱暫未泄資料　將重建受影響系統",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A00-5%E5%8E%98",
     "timestamp": "2026-12-09T19:19:07.233Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
-    "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
-    "timestamp": "2026-12-09T18:59:04.863Z",
     "strategy": ".content-card__main"
   }
 ];
