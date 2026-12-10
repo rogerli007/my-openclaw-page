@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T13:50:19.503Z
+// Last updated: 2026-12-10T14:37:43.875Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "最新天氣｜天文台：本港西南面有雨區靠近　未來一兩小時影響本港",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230507/731892473365794816978014.jpeg/zp26j2mlVP1-N0u87bNF2RvfPNILZWDZYQI7lkcCO5Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420590/%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%AC%E6%B8%AF%E8%A5%BF%E5%8D%97%E9%9D%A2%E6%9C%89%E9%9B%A8%E5%8D%80%E9%9D%A0%E8%BF%91-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
+    "timestamp": "2026-12-10T14:37:43.875Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財紐約遇襲亡｜黑白大廚Edward Lee悼念：無比傷心｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207695271408963584149527.jpeg/B52irrAU0G9mxTM6aBBFwhk8b2hCw9_lW3AyO1twMjs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60420372/%E6%B0%91%E8%AA%BF-%E7%BE%8E%E5%9C%8B46-%E6%B0%91%E7%9C%BE%E5%8F%8D%E6%84%9F%E9%BB%83%E4%BB%81%E5%8B%B3-52-%E6%86%82ai%E5%8D%B1%E5%AE%B3%E5%85%A8%E4%BA%BA%E9%A1%9E",
     "timestamp": "2026-12-10T06:59:58.885Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "27歲男交收逾$17萬鑽飾遇賊買家　銀器首飾店籲行家小心誤接賊贓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207673785990254592582176.jpeg/k2c7PzjrLTj81fa3IHEgyTFj_OLJhNXmYiScK2IknCs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420284/27%E6%AD%B2%E7%94%B7%E4%BA%A4%E6%94%B6%E9%80%BE-17%E8%90%AC%E9%91%BD%E9%A3%BE%E9%81%87%E8%B3%8A%E8%B2%B7%E5%AE%B6-%E9%8A%80%E5%99%A8%E9%A6%96%E9%A3%BE%E5%BA%97%E7%B1%B2%E8%A1%8C%E5%AE%B6%E5%B0%8F%E5%BF%83%E8%AA%A4%E6%8E%A5%E8%B3%8A%E8%B4%93",
-    "timestamp": "2026-12-10T06:31:05.619Z",
     "strategy": ".content-card__main"
   }
 ];
