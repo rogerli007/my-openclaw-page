@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T11:34:14.634Z
+// Last updated: 2026-12-10T11:59:32.819Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財紐約遇襲亡｜外國人在中國很安全　中國人在外國被虐殺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207764786293510144580462.jpeg/eZt3K6XCLNiwxt42l1cPf3vlJWoTgSLj6dNOsenTTrE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420487/%E6%A2%81%E5%82%91%E8%B2%A1%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E5%A4%96%E5%9C%8B%E4%BA%BA%E5%9C%A8%E4%B8%AD%E5%9C%8B%E5%BE%88%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%9C%A8%E5%A4%96%E5%9C%8B%E8%A2%AB%E8%99%90%E6%AE%BA",
+    "timestamp": "2026-12-10T11:59:32.819Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財慘案給華人上了一堂課：一盤散沙是沒有未來的",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207362849974784000392701.jpeg/J4YYIAOegPdS4fG6TG9JG-Zr3r7nhanV5x9DwOcfQ8A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419942/%E9%81%8A%E6%B3%B0%E6%B3%A8%E6%84%8F-%E9%A3%9F%E8%88%B9%E9%BA%B5%E6%81%90%E6%9F%93%E8%80%B3%E8%81%BE%E7%86%B1-%E5%8F%AF%E8%87%B4%E6%B0%B8%E4%B9%85%E5%A4%B1%E8%81%B0-%E6%B3%B0%E5%9C%8B%E8%A1%9E%E7%94%9F%E9%83%A8%E6%8F%AD%E5%85%A9%E5%B9%B475%E6%AD%BB",
     "timestamp": "2026-12-10T03:52:41.349Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿伯大鬧九巴辱罵：抵你一世揸巴士　車長5字神回KO獲讚:好有智慧",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207042202337808384017692.jpeg/NVZkh8mNUt9-3sjz6OPuA5Hz0paoi7RbUICL_VCAi_0",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419564/%E9%98%BF%E4%BC%AF%E5%A4%A7%E9%AC%A7%E4%B9%9D%E5%B7%B4%E8%BE%B1%E7%BD%B5-%E6%8A%B5%E4%BD%A0%E4%B8%80%E4%B8%96%E6%8F%B8%E5%B7%B4%E5%A3%AB-%E8%BB%8A%E9%95%B75%E5%AD%97%E7%A5%9E%E5%9B%9Eko%E7%8D%B2%E8%AE%9A-%E5%A5%BD%E6%9C%89%E6%99%BA%E6%85%A7",
-    "timestamp": "2026-12-10T03:25:36.816Z",
     "strategy": ".content-card__main"
   }
 ];
