@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T13:06:04.528Z
+// Last updated: 2026-12-10T13:24:20.980Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期12.10頭獎1900萬即時攪珠｜中獎號碼+派彩獎金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420142/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-10%E9%A0%AD%E7%8D%8E1900%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
+    "timestamp": "2026-12-10T13:24:20.980Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海洋公園50周年推IP經濟　纜車站旁變春田花花幼稚園　打卡點一覽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207658683610173440876014.jpeg/gN06R4jeBwFchRPR2FRd9kfPYqXnYlgXKY9K-imPSvo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420218/%E7%BE%8E11%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%8D%A8%E8%87%AA%E8%BF%94%E5%AD%B8%E8%88%87%E7%BE%8E%E6%B4%B2%E7%8D%85%E6%93%A6%E8%BA%AB%E8%80%8C%E9%81%8E-%E7%89%A0%E8%BA%B2%E7%81%8C%E6%9C%A8%E5%8F%A2%E7%B7%8A%E7%9B%AF%E5%85%A8%E7%A8%8B-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-10T05:38:40.416Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何文田朗賢峯連沽3伙　四房大宅4785萬沽、呎價3.34萬「雙破頂」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207681416414892032893106.png/ZViDpvZyQav42qn0ihF6KHtK-xLXWU_bMbn4rDG5-Kw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60420308/%E4%BD%95%E6%96%87%E7%94%B0%E6%9C%97%E8%B3%A2%E5%B3%AF%E9%80%A3%E6%B2%BD3%E4%BC%99-%E5%9B%9B%E6%88%BF%E5%A4%A7%E5%AE%854785%E8%90%AC%E6%B2%BD-%E5%91%8E%E5%83%B93-34%E8%90%AC-%E9%9B%99%E7%A0%B4%E9%A0%82",
-    "timestamp": "2026-12-10T05:23:27.359Z",
     "strategy": ".content-card__main"
   }
 ];
