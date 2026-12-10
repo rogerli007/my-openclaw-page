@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T08:26:09.022Z
+// Last updated: 2026-12-10T08:51:59.230Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「雷神」基斯咸士禾夫傳婚變　左手婚戒消失不見　夫妻1年未同框",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207724962236862464764152.png/CFTTewqXxqHhCPCAkQy8HuKm-X7jplP8UGMa7VBjGu0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420365/%E9%9B%B7%E7%A5%9E-%E5%9F%BA%E6%96%AF%E5%92%B8%E5%A3%AB%E7%A6%BE%E5%A4%AB%E5%82%B3%E5%A9%9A%E8%AE%8A-%E5%B7%A6%E6%89%8B%E5%A9%9A%E6%88%92%E6%B6%88%E5%A4%B1%E4%B8%8D%E8%A6%8B-%E5%A4%AB%E5%A6%BB1%E5%B9%B4%E6%9C%AA%E5%90%8C%E6%A1%86",
+    "timestamp": "2026-12-10T08:51:59.230Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日媒：高市早苗冀延續安倍對俄溝通　普京反覆問「究竟什麼目的」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200757568956272640345827.jpeg/Cvt8ZEuJGtkSSAXHcyLkd6YUUdVDGmKfiPdB8Ij3QfA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60420001/%E7%BE%8E%E5%9C%8B%E4%BA%BA%E4%B8%8D%E9%A1%98%E7%82%BA%E5%8F%B0%E7%81%A3%E9%96%8B%E6%88%B0-%E6%8C%BA%E5%8F%B0-%E9%82%84%E5%89%A9%E5%A4%9A%E5%B0%91%E7%A8%AE%E6%84%8F%E6%80%9D",
     "timestamp": "2026-12-10T01:08:03.280Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "01觀點｜海洋公園走到生死路口了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207610213113270272710856.jpeg/1igjdxy_kcA9tVuh2TTTcAZ2T9F2i7K3jI8xcIyPMXA?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E8%A7%80%E9%BB%9E/60419845/01%E8%A7%80%E9%BB%9E-%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%B5%B0%E5%88%B0%E7%94%9F%E6%AD%BB%E8%B7%AF%E5%8F%A3%E4%BA%86",
-    "timestamp": "2026-12-10T00:39:27.069Z",
     "strategy": ".content-card__main"
   }
 ];
