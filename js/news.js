@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T16:35:30.447Z
+// Last updated: 2026-12-10T16:47:56.405Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
+    "timestamp": "2026-12-10T16:47:56.405Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207716462316228608203174.jpeg/IRC8y86p538vL0MU_yIcmmVn0t_WvJY-GXlsRBl5bEQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60420358/%E6%AD%90%E8%81%AF-%E5%88%A9%E7%89%A9%E6%B5%A6%E9%81%AD%E6%B3%A2%E5%9C%96%E6%9C%AB%E6%AE%B5%E9%80%A3%E5%85%A5%E5%85%A9%E7%90%83%E5%8F%8D%E5%8B%9D-%E5%85%A9%E4%B8%BB%E5%B8%A5%E4%B8%8B%E5%8D%8A%E5%A0%B4%E8%AA%BF%E5%8B%95%E6%88%90%E5%88%86%E9%87%8E",
     "timestamp": "2026-12-10T09:39:02.208Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「雷神」基斯咸士禾夫傳婚變　左手婚戒消失不見　夫妻1年未同框",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207724962236862464764152.png/CFTTewqXxqHhCPCAkQy8HuKm-X7jplP8UGMa7VBjGu0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420365/%E9%9B%B7%E7%A5%9E-%E5%9F%BA%E6%96%AF%E5%92%B8%E5%A3%AB%E7%A6%BE%E5%A4%AB%E5%82%B3%E5%A9%9A%E8%AE%8A-%E5%B7%A6%E6%89%8B%E5%A9%9A%E6%88%92%E6%B6%88%E5%A4%B1%E4%B8%8D%E8%A6%8B-%E5%A4%AB%E5%A6%BB1%E5%B9%B4%E6%9C%AA%E5%90%8C%E6%A1%86",
-    "timestamp": "2026-12-10T08:51:59.230Z",
     "strategy": ".content-card__main"
   }
 ];
