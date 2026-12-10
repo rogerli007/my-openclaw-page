@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T11:59:32.819Z
+// Last updated: 2026-12-10T12:28:37.331Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "170萬護照遭竊取　新加坡樟宜機場雲端失陷　官方急通報",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199325286055809024758321.jpeg/eVaXbsQYAhkmFJpJnx84W85dyhmC0ZzPoP4QvaD-EL0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420566/170%E8%90%AC%E8%AD%B7%E7%85%A7%E9%81%AD%E7%AB%8A%E5%8F%96-%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%A8%9F%E5%AE%9C%E6%A9%9F%E5%A0%B4%E9%9B%B2%E7%AB%AF%E5%A4%B1%E9%99%B7-%E5%AE%98%E6%96%B9%E6%80%A5%E9%80%9A%E5%A0%B1",
+    "timestamp": "2026-12-10T12:28:37.331Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財紐約遇襲亡｜外國人在中國很安全　中國人在外國被虐殺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207656640908627968821769.jpeg/z2kTHRFPt5sQX6xaIoH2Yr26UHHqP7rDNjajpzY2o6c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420258/%E9%AD%AF%E6%AF%94%E5%A5%A7%E6%89%B9%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E5%BF%98%E6%81%A9%E8%B2%A0%E7%BE%A9-%E7%A8%B1%E8%8B%A5%E7%84%A1%E7%BE%8E%E5%9C%8B%E6%94%AF%E6%8C%81%E7%83%8F%E5%85%8B%E8%98%AD%E9%9B%A3%E7%B6%AD%E6%8C%81%E4%B8%BB%E6%AC%8A",
     "timestamp": "2026-12-10T04:24:11.831Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊泰注意｜食船麵恐染耳聾熱 可致永久失聰 泰國衞生部揭兩年75死",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207362849974784000392701.jpeg/J4YYIAOegPdS4fG6TG9JG-Zr3r7nhanV5x9DwOcfQ8A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419942/%E9%81%8A%E6%B3%B0%E6%B3%A8%E6%84%8F-%E9%A3%9F%E8%88%B9%E9%BA%B5%E6%81%90%E6%9F%93%E8%80%B3%E8%81%BE%E7%86%B1-%E5%8F%AF%E8%87%B4%E6%B0%B8%E4%B9%85%E5%A4%B1%E8%81%B0-%E6%B3%B0%E5%9C%8B%E8%A1%9E%E7%94%9F%E9%83%A8%E6%8F%AD%E5%85%A9%E5%B9%B475%E6%AD%BB",
-    "timestamp": "2026-12-10T03:52:41.349Z",
     "strategy": ".content-card__main"
   }
 ];
