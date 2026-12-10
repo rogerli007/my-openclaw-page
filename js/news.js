@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T07:39:50.634Z
+// Last updated: 2026-12-10T07:52:02.320Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尼帕病毒｜印度特倫甘納邦5死　近700人隔離",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260126/1092406250387279872045732.jpeg/zptyXpwFKDx0QNfLlxYOTuCkacHpKXaHe1em5ntXpuY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420411/%E5%B0%BC%E5%B8%95%E7%97%85%E6%AF%92-%E5%8D%B0%E5%BA%A6%E7%89%B9%E5%80%AB%E7%94%98%E7%B4%8D%E9%82%A65%E6%AD%BB-%E8%BF%91700%E4%BA%BA%E9%9A%94%E9%9B%A2",
+    "timestamp": "2026-12-10T07:52:02.320Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "肌少症飲食｜吃太清淡易腳軟！長者3款黃金早餐組合必備優質蛋白",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207516129098993664524891.jpeg/he8xPuPNb-cuvUmQKeO-abOqtXzBw-VcDnwC3w58At8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420153/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD%E5%8A%87%E6%83%85-%E9%99%B3%E8%B1%AA%E8%A2%AB%E5%89%B2%E9%A0%B8%E8%99%90%E6%AE%BA%E7%9C%9F%E7%9B%B8%E6%9B%9D%E5%85%89-%E9%A6%AC%E5%9C%8B%E6%98%8E%E7%AB%9F%E6%88%90%E8%AC%80%E6%AE%BA%E4%BB%A3%E7%BD%AA%E7%BE%94%E7%BE%8A",
     "timestamp": "2026-12-09T23:59:24.322Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬天賴床｜越睡越疲倦？睡眠專家揭2大元兇　被窩做3動作清醒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206582280974241792723589.jpeg/5gm82jmawcfz40M717yMixYOc9Tt7axAmX6MQ5l-jEM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60417658/%E5%86%AC%E5%A4%A9%E8%B3%B4%E5%BA%8A-%E8%B6%8A%E7%9D%A1%E8%B6%8A%E7%96%B2%E5%80%A6-%E7%9D%A1%E7%9C%A0%E5%B0%88%E5%AE%B6%E6%8F%AD2%E5%A4%A7%E5%85%83%E5%85%87-%E8%A2%AB%E7%AA%A9%E5%81%9A3%E5%8B%95%E4%BD%9C%E6%B8%85%E9%86%92",
-    "timestamp": "2026-12-09T23:46:07.852Z",
     "strategy": ".content-card__main"
   }
 ];
