@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T05:38:40.416Z
+// Last updated: 2026-12-10T05:51:35.502Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國加息｜仲量聯行：港銀加息幅度温和　料對樓市影響輕微",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177284244448350208179856.jpeg/6Qo-xgeqqU42UKTdQIdTozyGSXEhYcOSfAC-iXwAvok?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60420338/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E4%BB%B2%E9%87%8F%E8%81%AF%E8%A1%8C-%E6%B8%AF%E9%8A%80%E5%8A%A0%E6%81%AF%E5%B9%85%E5%BA%A6%E6%B8%A9%E5%92%8C-%E6%96%99%E5%B0%8D%E6%A8%93%E5%B8%82%E5%BD%B1%E9%9F%BF%E8%BC%95%E5%BE%AE",
+    "timestamp": "2026-12-10T05:51:35.502Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美11歲女童獨自返學與美洲獅擦身而過　牠躲灌木叢緊盯全程｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207417338027053056459382.jpeg/Hw9JI-XharJ7sSoGznf-hTKwLTKQjJ_MdNbAKnTWwCo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420059/%E8%AC%9D%E7%91%9E%E9%BA%9F%E5%AD%AB%E5%A5%B3%E6%8F%AD19%E6%AD%B2%E6%9C%AA%E5%A9%9A%E6%87%B7%E5%AD%95%E6%A5%B5%E5%BE%AC%E5%BE%A8-%E7%94%B7%E5%8F%8B%E6%B6%88%E5%A4%B1%E4%B8%80%E5%B0%8F%E6%99%82-%E4%BB%A5%E7%82%BA%E4%BD%A2%E6%83%B3%E8%B5%B0%E4%BD%AC",
     "timestamp": "2026-12-09T22:20:37.960Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-09T21:59:26.566Z",
     "strategy": ".content-card__main"
   }
 ];
