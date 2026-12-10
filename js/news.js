@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T07:23:58.171Z
+// Last updated: 2026-12-10T07:39:50.634Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "肌少症飲食｜吃太清淡易腳軟！長者3款黃金早餐組合必備優質蛋白",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207715493914349568304197.png/HAou-CahlHCyAL1KL9qdh939jV3emSb4IBZClSAWQpU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60414670/%E8%82%8C%E5%B0%91%E7%97%87%E9%A3%B2%E9%A3%9F-%E5%90%83%E5%A4%AA%E6%B8%85%E6%B7%A1%E6%98%93%E8%85%B3%E8%BB%9F-%E9%95%B7%E8%80%853%E6%AC%BE%E9%BB%83%E9%87%91%E6%97%A9%E9%A4%90%E7%B5%84%E5%90%88%E5%BF%85%E5%82%99%E5%84%AA%E8%B3%AA%E8%9B%8B%E7%99%BD",
+    "timestamp": "2026-12-10T07:39:50.634Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國加息｜經絡曹德明料港元拆息短期反覆向上　1個月或挑戰4厘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206582280974241792723589.jpeg/5gm82jmawcfz40M717yMixYOc9Tt7axAmX6MQ5l-jEM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60417658/%E5%86%AC%E5%A4%A9%E8%B3%B4%E5%BA%8A-%E8%B6%8A%E7%9D%A1%E8%B6%8A%E7%96%B2%E5%80%A6-%E7%9D%A1%E7%9C%A0%E5%B0%88%E5%AE%B6%E6%8F%AD2%E5%A4%A7%E5%85%83%E5%85%87-%E8%A2%AB%E7%AA%A9%E5%81%9A3%E5%8B%95%E4%BD%9C%E6%B8%85%E9%86%92",
     "timestamp": "2026-12-09T23:46:07.852Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "岑麗香回應為養仔供樓復出搏殺　笑稱聖誕音樂會需大家為她祈禱",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207514970657394688418523.jpeg/P7XkYHGhwErNNDwf9RsD_I78GYYiIAMjg9e4-YPXuPk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420151/%E5%B2%91%E9%BA%97%E9%A6%99%E5%9B%9E%E6%87%89%E7%82%BA%E9%A4%8A%E4%BB%94%E4%BE%9B%E6%A8%93%E5%BE%A9%E5%87%BA%E6%90%8F%E6%AE%BA-%E7%AC%91%E7%A8%B1%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83%E9%9C%80%E5%A4%A7%E5%AE%B6%E7%82%BA%E5%A5%B9%E7%A5%88%E7%A6%B1",
-    "timestamp": "2026-12-09T23:20:15.097Z",
     "strategy": ".content-card__main"
   }
 ];
