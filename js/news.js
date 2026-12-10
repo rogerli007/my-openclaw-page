@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T15:46:24.228Z
+// Last updated: 2026-12-10T16:22:35.283Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "觀塘「麥當勞叔叔之家」　兩歲男童暈倒送院搶救　留醫逾兩日不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206572828913045504961504.jpeg/TGVR2ownLZAUiFjCm3daL_q4tqQGp95aM-pkxDPqZMQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420608/%E8%A7%80%E5%A1%98-%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%8F%94%E5%8F%94%E4%B9%8B%E5%AE%B6-%E5%85%A9%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%9A%88%E5%80%92%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E7%95%99%E9%86%AB%E9%80%BE%E5%85%A9%E6%97%A5%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-10T16:22:35.283Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冷衫縮水如何復原？4招改善毛衣變形及異味　洗後切忌掛衣架晾乾",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1203046364599029760036125.jpeg/yl-25FBsAj_PwXu5t92Ntpn1CeI0QUSJmtI7EJrSOxA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420423/%E6%97%A5%E5%AA%92-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%86%80%E5%BB%B6%E7%BA%8C%E5%AE%89%E5%80%8D%E5%B0%8D%E4%BF%84%E6%BA%9D%E9%80%9A-%E6%99%AE%E4%BA%AC%E5%8F%8D%E8%A6%86%E5%95%8F-%E7%A9%B6%E7%AB%9F%E4%BB%80%E9%BA%BC%E7%9B%AE%E7%9A%84",
     "timestamp": "2026-12-10T08:26:09.022Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼帕病毒｜印度特倫甘納邦5死　近700人隔離",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260126/1092406250387279872045732.jpeg/zptyXpwFKDx0QNfLlxYOTuCkacHpKXaHe1em5ntXpuY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420411/%E5%B0%BC%E5%B8%95%E7%97%85%E6%AF%92-%E5%8D%B0%E5%BA%A6%E7%89%B9%E5%80%AB%E7%94%98%E7%B4%8D%E9%82%A65%E6%AD%BB-%E8%BF%91700%E4%BA%BA%E9%9A%94%E9%9B%A2",
-    "timestamp": "2026-12-10T07:52:02.320Z",
     "strategy": ".content-card__main"
   }
 ];
