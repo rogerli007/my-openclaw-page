@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T16:22:35.283Z
+// Last updated: 2026-12-10T16:35:30.447Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207842594445332480957124.jpeg/L89CnHVGXorWW0YMCVXtqke1qRXv9523EGp7PhBqez4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
+    "timestamp": "2026-12-10T16:35:30.447Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "觀塘「麥當勞叔叔之家」　兩歲男童暈倒送院搶救　留醫逾兩日不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207724962236862464764152.png/CFTTewqXxqHhCPCAkQy8HuKm-X7jplP8UGMa7VBjGu0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420365/%E9%9B%B7%E7%A5%9E-%E5%9F%BA%E6%96%AF%E5%92%B8%E5%A3%AB%E7%A6%BE%E5%A4%AB%E5%82%B3%E5%A9%9A%E8%AE%8A-%E5%B7%A6%E6%89%8B%E5%A9%9A%E6%88%92%E6%B6%88%E5%A4%B1%E4%B8%8D%E8%A6%8B-%E5%A4%AB%E5%A6%BB1%E5%B9%B4%E6%9C%AA%E5%90%8C%E6%A1%86",
     "timestamp": "2026-12-10T08:51:59.230Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日媒：高市早苗冀延續安倍對俄溝通　普京反覆問「究竟什麼目的」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1203046364599029760036125.jpeg/yl-25FBsAj_PwXu5t92Ntpn1CeI0QUSJmtI7EJrSOxA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420423/%E6%97%A5%E5%AA%92-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%86%80%E5%BB%B6%E7%BA%8C%E5%AE%89%E5%80%8D%E5%B0%8D%E4%BF%84%E6%BA%9D%E9%80%9A-%E6%99%AE%E4%BA%AC%E5%8F%8D%E8%A6%86%E5%95%8F-%E7%A9%B6%E7%AB%9F%E4%BB%80%E9%BA%BC%E7%9B%AE%E7%9A%84",
-    "timestamp": "2026-12-10T08:26:09.022Z",
     "strategy": ".content-card__main"
   }
 ];
