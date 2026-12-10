@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T13:38:09.829Z
+// Last updated: 2026-12-10T13:50:19.503Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財紐約遇襲亡｜黑白大廚Edward Lee悼念：無比傷心｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207810745207623680138042.jpeg/CP1X6_qE5TOCxfYFzMR9WkfMFxG6NCHLSXgQGUl4EBk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420582/%E6%A2%81%E5%82%91%E8%B2%A1%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E9%BB%91%E7%99%BD%E5%A4%A7%E5%BB%9Aedward-lee%E6%82%BC%E5%BF%B5-%E7%84%A1%E6%AF%94%E5%82%B7%E5%BF%83-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-10T13:50:19.503Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "楊紫瓊盼與星爺偉仔合作　痛心紐約亞裔廚師遇襲：每人都有安全權",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207673785990254592582176.jpeg/k2c7PzjrLTj81fa3IHEgyTFj_OLJhNXmYiScK2IknCs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420284/27%E6%AD%B2%E7%94%B7%E4%BA%A4%E6%94%B6%E9%80%BE-17%E8%90%AC%E9%91%BD%E9%A3%BE%E9%81%87%E8%B3%8A%E8%B2%B7%E5%AE%B6-%E9%8A%80%E5%99%A8%E9%A6%96%E9%A3%BE%E5%BA%97%E7%B1%B2%E8%A1%8C%E5%AE%B6%E5%B0%8F%E5%BF%83%E8%AA%A4%E6%8E%A5%E8%B3%8A%E8%B4%93",
     "timestamp": "2026-12-10T06:31:05.619Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國加息｜仲量聯行：港銀加息幅度温和　料對樓市影響輕微",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177284244448350208179856.jpeg/6Qo-xgeqqU42UKTdQIdTozyGSXEhYcOSfAC-iXwAvok?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60420338/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E4%BB%B2%E9%87%8F%E8%81%AF%E8%A1%8C-%E6%B8%AF%E9%8A%80%E5%8A%A0%E6%81%AF%E5%B9%85%E5%BA%A6%E6%B8%A9%E5%92%8C-%E6%96%99%E5%B0%8D%E6%A8%93%E5%B8%82%E5%BD%B1%E9%9F%BF%E8%BC%95%E5%BE%AE",
-    "timestamp": "2026-12-10T05:51:35.502Z",
     "strategy": ".content-card__main"
   }
 ];
