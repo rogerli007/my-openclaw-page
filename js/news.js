@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T12:28:37.331Z
+// Last updated: 2026-12-10T12:55:03.107Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華裔廚師地鐵遇襲亡　紐約市長為遲回應致歉",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207773956942073856265843.jpeg/CZYyLiaKacKmHIyTWht4EUc4BkFZyZrOdsaD2XbGg9k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420539/%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E5%9C%B0%E9%90%B5%E9%81%87%E8%A5%B2%E4%BA%A1-%E7%B4%90%E7%B4%84%E5%B8%82%E9%95%B7%E7%82%BA%E9%81%B2%E5%9B%9E%E6%87%89%E8%87%B4%E6%AD%89",
+    "timestamp": "2026-12-10T12:55:03.107Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "170萬護照遭竊取　新加坡樟宜機場雲端失陷　官方急通報",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207663226796380160129364.jpeg/4TSRJH2rZ6UC4O4xSIOREWG9e3sJIly-4MbPm-DGz5s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60420220/%E6%96%B0%E5%86%A0%E8%AE%8A%E7%95%B0%E6%A0%AApj-2-1%E6%AE%BA%E5%85%A5%E5%8F%B0%E7%81%A3-%E4%B8%96%E8%A1%9E%E7%99%BC%E5%B8%83%E6%9C%80%E6%96%B0%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0",
     "timestamp": "2026-12-10T04:41:10.770Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "魯比奧批澤連斯基「忘恩負義」　稱若無美國支持烏克蘭難維持主權",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207656640908627968821769.jpeg/z2kTHRFPt5sQX6xaIoH2Yr26UHHqP7rDNjajpzY2o6c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420258/%E9%AD%AF%E6%AF%94%E5%A5%A7%E6%89%B9%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E5%BF%98%E6%81%A9%E8%B2%A0%E7%BE%A9-%E7%A8%B1%E8%8B%A5%E7%84%A1%E7%BE%8E%E5%9C%8B%E6%94%AF%E6%8C%81%E7%83%8F%E5%85%8B%E8%98%AD%E9%9B%A3%E7%B6%AD%E6%8C%81%E4%B8%BB%E6%AC%8A",
-    "timestamp": "2026-12-10T04:24:11.831Z",
     "strategy": ".content-card__main"
   }
 ];
