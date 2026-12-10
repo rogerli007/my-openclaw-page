@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T02:04:53.877Z
+// Last updated: 2026-12-10T02:28:00.445Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "余偉文︰渣打網銀死機不涉客戶金錢損失　滙豐戶口盜款非網絡攻擊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250807/1030099809861636096819507.jpeg/4A3Au6KACU6BcQppW--JycJqO045N6EnenAASnpwAEo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420200/%E4%BD%99%E5%81%89%E6%96%87-%E6%B8%A3%E6%89%93%E7%B6%B2%E9%8A%80%E6%AD%BB%E6%A9%9F%E4%B8%8D%E6%B6%89%E5%AE%A2%E6%88%B6%E9%87%91%E9%8C%A2%E6%90%8D%E5%A4%B1-%E6%BB%99%E8%B1%90%E6%88%B6%E5%8F%A3%E7%9B%9C%E6%AC%BE%E9%9D%9E%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A",
+    "timestamp": "2026-12-10T02:28:00.445Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "復仇者5｜一文睇清末日博士身世　羅拔唐尼回歸拆解3大隱藏伏線",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A0%E5%85%A9%E6%AC%A1",
     "timestamp": "2026-12-09T19:46:31.535Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加0.5厘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A00-5%E5%8E%98",
-    "timestamp": "2026-12-09T19:19:07.233Z",
     "strategy": ".content-card__main"
   }
 ];
