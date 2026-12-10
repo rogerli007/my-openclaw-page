@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T19:45:55.042Z
+// Last updated: 2026-12-10T19:59:25.578Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
+    "timestamp": "2026-12-10T19:59:25.578Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尖沙咀男扮訂6部手機值$3.6萬　提供虛假付款證明　職員報案拉人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207810187021258752392501.jpeg/CO8sHwXhGiojLjs4Zad8uVmHwC0T0KGpcrCdEXKwnRE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420581/%E6%A5%8A%E7%B4%AB%E7%93%8A%E7%9B%BC%E8%88%87%E6%98%9F%E7%88%BA%E5%81%89%E4%BB%94%E5%90%88%E4%BD%9C-%E7%97%9B%E5%BF%83%E7%B4%90%E7%B4%84%E4%BA%9E%E8%A3%94%E5%BB%9A%E5%B8%AB%E9%81%87%E8%A5%B2-%E6%AF%8F%E4%BA%BA%E9%83%BD%E6%9C%89%E5%AE%89%E5%85%A8%E6%AC%8A",
     "timestamp": "2026-12-10T13:38:09.829Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩結果｜今期12.10頭獎1900萬即時攪珠｜中獎號碼+派彩獎金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420142/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-10%E9%A0%AD%E7%8D%8E1900%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
-    "timestamp": "2026-12-10T13:24:20.980Z",
     "strategy": ".content-card__main"
   }
 ];
