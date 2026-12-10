@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T12:55:03.107Z
+// Last updated: 2026-12-10T13:06:04.528Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海洋公園50周年推IP經濟　纜車站旁變春田花花幼稚園　打卡點一覽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207798608712175616348257.jpeg/Z61HHIy3chIaI7tsVUhpBXHEzP13AzwMwo64vuSOuL4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420567/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4%E6%8E%A8ip%E7%B6%93%E6%BF%9F-%E7%BA%9C%E8%BB%8A%E7%AB%99%E6%97%81%E8%AE%8A%E6%98%A5%E7%94%B0%E8%8A%B1%E8%8A%B1%E5%B9%BC%E7%A8%9A%E5%9C%92-%E6%89%93%E5%8D%A1%E9%BB%9E%E4%B8%80%E8%A6%BD",
+    "timestamp": "2026-12-10T13:06:04.528Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華裔廚師地鐵遇襲亡　紐約市長為遲回應致歉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207681416414892032893106.png/ZViDpvZyQav42qn0ihF6KHtK-xLXWU_bMbn4rDG5-Kw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60420308/%E4%BD%95%E6%96%87%E7%94%B0%E6%9C%97%E8%B3%A2%E5%B3%AF%E9%80%A3%E6%B2%BD3%E4%BC%99-%E5%9B%9B%E6%88%BF%E5%A4%A7%E5%AE%854785%E8%90%AC%E6%B2%BD-%E5%91%8E%E5%83%B93-34%E8%90%AC-%E9%9B%99%E7%A0%B4%E9%A0%82",
     "timestamp": "2026-12-10T05:23:27.359Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新冠變異株PJ.2.1殺入台灣！世衞發布最新風險評估",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207663226796380160129364.jpeg/4TSRJH2rZ6UC4O4xSIOREWG9e3sJIly-4MbPm-DGz5s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60420220/%E6%96%B0%E5%86%A0%E8%AE%8A%E7%95%B0%E6%A0%AApj-2-1%E6%AE%BA%E5%85%A5%E5%8F%B0%E7%81%A3-%E4%B8%96%E8%A1%9E%E7%99%BC%E5%B8%83%E6%9C%80%E6%96%B0%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0",
-    "timestamp": "2026-12-10T04:41:10.770Z",
     "strategy": ".content-card__main"
   }
 ];
