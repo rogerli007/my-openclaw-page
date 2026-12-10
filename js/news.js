@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T21:59:49.412Z
+// Last updated: 2026-12-10T22:20:51.172Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今最低約17度　初時雨勢有時較大　局部地區有雷暴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207938647031287808419027.jpeg/SQ4XOnl_ZHs8A1VLDxqpwt5Npea0YvRiBVbIBAVWyAQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420619/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%9C%80%E4%BD%8E%E7%B4%8417%E5%BA%A6-%E5%88%9D%E6%99%82%E9%9B%A8%E5%8B%A2%E6%9C%89%E6%99%82%E8%BC%83%E5%A4%A7-%E5%B1%80%E9%83%A8%E5%9C%B0%E5%8D%80%E6%9C%89%E9%9B%B7%E6%9A%B4",
+    "timestamp": "2026-12-10T22:20:51.172Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
     "timestamp": "2026-12-10T16:59:34.884Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
-    "timestamp": "2026-12-10T16:47:56.405Z",
     "strategy": ".content-card__main"
   }
 ];
