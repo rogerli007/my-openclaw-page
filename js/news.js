@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T14:37:43.875Z
+// Last updated: 2026-12-10T14:49:55.755Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "最新天氣｜天文台：本港西南面有雨區靠近　未來一兩小時影響本港",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230507/731892473365794816978014.jpeg/zp26j2mlVP1-N0u87bNF2RvfPNILZWDZYQI7lkcCO5Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420590/%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%AC%E6%B8%AF%E8%A5%BF%E5%8D%97%E9%9D%A2%E6%9C%89%E9%9B%A8%E5%8D%80%E9%9D%A0%E8%BF%91-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
+    "timestamp": "2026-12-10T14:49:55.755Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "最新天氣｜天文台：本港西南面有雨區靠近　未來一兩小時影響本港",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/cis/5dd3dfe2c0c9dc116d9be6fb.jpg/6sbjjuX7BpBdtvMVYUiuHg82rYTKLOHJWedbJ1nnWyc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420402/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%B6%93%E7%B5%A1%E6%9B%B9%E5%BE%B7%E6%98%8E%E6%96%99%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E7%9F%AD%E6%9C%9F%E5%8F%8D%E8%A6%86%E5%90%91%E4%B8%8A-1%E5%80%8B%E6%9C%88%E6%88%96%E6%8C%91%E6%88%B04%E5%8E%98",
     "timestamp": "2026-12-10T07:23:58.171Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "民調：美國46%民眾反感黃仁勳　52%憂AI危害全人類",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207695271408963584149527.jpeg/B52irrAU0G9mxTM6aBBFwhk8b2hCw9_lW3AyO1twMjs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60420372/%E6%B0%91%E8%AA%BF-%E7%BE%8E%E5%9C%8B46-%E6%B0%91%E7%9C%BE%E5%8F%8D%E6%84%9F%E9%BB%83%E4%BB%81%E5%8B%B3-52-%E6%86%82ai%E5%8D%B1%E5%AE%B3%E5%85%A8%E4%BA%BA%E9%A1%9E",
-    "timestamp": "2026-12-10T06:59:58.885Z",
     "strategy": ".content-card__main"
   }
 ];
