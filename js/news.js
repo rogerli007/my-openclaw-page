@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T03:25:36.816Z
+// Last updated: 2026-12-10T03:52:41.349Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊泰注意｜食船麵恐染耳聾熱 可致永久失聰 泰國衞生部揭兩年75死",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207362849974784000392701.jpeg/J4YYIAOegPdS4fG6TG9JG-Zr3r7nhanV5x9DwOcfQ8A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419942/%E9%81%8A%E6%B3%B0%E6%B3%A8%E6%84%8F-%E9%A3%9F%E8%88%B9%E9%BA%B5%E6%81%90%E6%9F%93%E8%80%B3%E8%81%BE%E7%86%B1-%E5%8F%AF%E8%87%B4%E6%B0%B8%E4%B9%85%E5%A4%B1%E8%81%B0-%E6%B3%B0%E5%9C%8B%E8%A1%9E%E7%94%9F%E9%83%A8%E6%8F%AD%E5%85%A9%E5%B9%B475%E6%AD%BB",
+    "timestamp": "2026-12-10T03:52:41.349Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿伯大鬧九巴辱罵：抵你一世揸巴士　車長5字神回KO獲讚:好有智慧",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207555340632068096859671.jpeg/9djFjxTvlzcfDcenhtqs5uVL9nWJs9o9z-C0nM_gtJw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420159/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%AA%92-17%E6%AD%B2%E7%96%91%E7%8A%AF%E6%9B%BE2%E5%B9%B46%E5%BA%A6%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%B6%B5%E5%82%B7%E4%BA%BA%E6%90%B6%E5%8A%AB%E9%9D%9E%E6%B3%95%E6%8C%81%E6%A7%8D",
     "timestamp": "2026-12-09T20:47:05.268Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加兩次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A0%E5%85%A9%E6%AC%A1",
-    "timestamp": "2026-12-09T20:32:48.923Z",
     "strategy": ".content-card__main"
   }
 ];
