@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T18:40:48.070Z
+// Last updated: 2026-12-10T19:00:14.486Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周潤發4字鼓勵古天樂支持香港電影　現階段多演配角：好少做主角",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
+    "timestamp": "2026-12-10T19:00:14.486Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周潤發拋4字鼓勵古天樂支持香港電影 現階段多演配角：好少做主角",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199325286055809024758321.jpeg/eVaXbsQYAhkmFJpJnx84W85dyhmC0ZzPoP4QvaD-EL0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420566/170%E8%90%AC%E8%AD%B7%E7%85%A7%E9%81%AD%E7%AB%8A%E5%8F%96-%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%A8%9F%E5%AE%9C%E6%A9%9F%E5%A0%B4%E9%9B%B2%E7%AB%AF%E5%A4%B1%E9%99%B7-%E5%AE%98%E6%96%B9%E6%80%A5%E9%80%9A%E5%A0%B1",
     "timestamp": "2026-12-10T12:28:37.331Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財紐約遇襲亡｜外國人在中國很安全　中國人在外國被虐殺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207764786293510144580462.jpeg/eZt3K6XCLNiwxt42l1cPf3vlJWoTgSLj6dNOsenTTrE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420487/%E6%A2%81%E5%82%91%E8%B2%A1%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E5%A4%96%E5%9C%8B%E4%BA%BA%E5%9C%A8%E4%B8%AD%E5%9C%8B%E5%BE%88%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%9C%A8%E5%A4%96%E5%9C%8B%E8%A2%AB%E8%99%90%E6%AE%BA",
-    "timestamp": "2026-12-10T11:59:32.819Z",
     "strategy": ".content-card__main"
   }
 ];
