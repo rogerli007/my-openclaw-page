@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T07:52:02.320Z
+// Last updated: 2026-12-10T08:26:09.022Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日媒：高市早苗冀延續安倍對俄溝通　普京反覆問「究竟什麼目的」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1203046364599029760036125.jpeg/yl-25FBsAj_PwXu5t92Ntpn1CeI0QUSJmtI7EJrSOxA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420423/%E6%97%A5%E5%AA%92-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%86%80%E5%BB%B6%E7%BA%8C%E5%AE%89%E5%80%8D%E5%B0%8D%E4%BF%84%E6%BA%9D%E9%80%9A-%E6%99%AE%E4%BA%AC%E5%8F%8D%E8%A6%86%E5%95%8F-%E7%A9%B6%E7%AB%9F%E4%BB%80%E9%BA%BC%E7%9B%AE%E7%9A%84",
+    "timestamp": "2026-12-10T08:26:09.022Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尼帕病毒｜印度特倫甘納邦5死　近700人隔離",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207610213113270272710856.jpeg/1igjdxy_kcA9tVuh2TTTcAZ2T9F2i7K3jI8xcIyPMXA?v=w1920r16_9",
     "url": "https://www.hk01.com/01%E8%A7%80%E9%BB%9E/60419845/01%E8%A7%80%E9%BB%9E-%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%B5%B0%E5%88%B0%E7%94%9F%E6%AD%BB%E8%B7%AF%E5%8F%A3%E4%BA%86",
     "timestamp": "2026-12-10T00:39:27.069Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "玫瑰戰爭劇情｜陳豪被割頸虐殺真相曝光　馬國明竟成謀殺代罪羔羊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207516129098993664524891.jpeg/he8xPuPNb-cuvUmQKeO-abOqtXzBw-VcDnwC3w58At8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420153/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD%E5%8A%87%E6%83%85-%E9%99%B3%E8%B1%AA%E8%A2%AB%E5%89%B2%E9%A0%B8%E8%99%90%E6%AE%BA%E7%9C%9F%E7%9B%B8%E6%9B%9D%E5%85%89-%E9%A6%AC%E5%9C%8B%E6%98%8E%E7%AB%9F%E6%88%90%E8%AC%80%E6%AE%BA%E4%BB%A3%E7%BD%AA%E7%BE%94%E7%BE%8A",
-    "timestamp": "2026-12-09T23:59:24.322Z",
     "strategy": ".content-card__main"
   }
 ];
