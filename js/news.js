@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T11:21:42.149Z
+// Last updated: 2026-12-10T11:34:14.634Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財慘案給華人上了一堂課：一盤散沙是沒有未來的",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207756754327179264065147.jpeg/etkdkZGdEH-wC7hLdX0z08nBkxJ3stm4LeGL5C3hi-Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60420357/%E6%A2%81%E5%82%91%E8%B2%A1%E6%85%98%E6%A1%88%E7%B5%A6%E8%8F%AF%E4%BA%BA%E4%B8%8A%E4%BA%86%E4%B8%80%E5%A0%82%E8%AA%B2-%E4%B8%80%E7%9B%A4%E6%95%A3%E6%B2%99%E6%98%AF%E6%B2%92%E6%9C%89%E6%9C%AA%E4%BE%86%E7%9A%84",
+    "timestamp": "2026-12-10T11:34:14.634Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海關尖沙咀藥房放蛇試購雙飛人藥水 　店員賣影射產品扮正貨被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207042202337808384017692.jpeg/NVZkh8mNUt9-3sjz6OPuA5Hz0paoi7RbUICL_VCAi_0",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419564/%E9%98%BF%E4%BC%AF%E5%A4%A7%E9%AC%A7%E4%B9%9D%E5%B7%B4%E8%BE%B1%E7%BD%B5-%E6%8A%B5%E4%BD%A0%E4%B8%80%E4%B8%96%E6%8F%B8%E5%B7%B4%E5%A3%AB-%E8%BB%8A%E9%95%B75%E5%AD%97%E7%A5%9E%E5%9B%9Eko%E7%8D%B2%E8%AE%9A-%E5%A5%BD%E6%9C%89%E6%99%BA%E6%85%A7",
     "timestamp": "2026-12-10T03:25:36.816Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海洋公園虧損持續、保育資助完結　龐建貽稱繼續與政府努力磋商",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207636118384676864750916.jpeg/Xf2VN8mVV0agKDbAkngn6xVR9I7-DJfFjNoDuYzaA7k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420195/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%99%A7%E6%90%8D%E6%8C%81%E7%BA%8C-%E4%BF%9D%E8%82%B2%E8%B3%87%E5%8A%A9%E5%AE%8C%E7%B5%90-%E9%BE%90%E5%BB%BA%E8%B2%BD%E7%A8%B1%E7%B9%BC%E7%BA%8C%E8%88%87%E6%94%BF%E5%BA%9C%E5%8A%AA%E5%8A%9B%E7%A3%8B%E5%95%86",
-    "timestamp": "2026-12-10T03:01:06.505Z",
     "strategy": ".content-card__main"
   }
 ];
