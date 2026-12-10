@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T14:49:55.755Z
+// Last updated: 2026-12-10T15:33:16.989Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "復仇者聯盟5｜基斯伊雲斯上海掃貨　袋中即棄內褲尺碼意外曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207710737993043968560382.png/aYL5OXOg4noqd7uihweu0QOlt6jmzHF6bnQxD250MQ8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60420394/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%9F%BA%E6%96%AF%E4%BC%8A%E9%9B%B2%E6%96%AF%E4%B8%8A%E6%B5%B7%E6%8E%83%E8%B2%A8-%E8%A2%8B%E4%B8%AD%E5%8D%B3%E6%A3%84%E5%85%A7%E8%A4%B2%E5%B0%BA%E7%A2%BC%E6%84%8F%E5%A4%96%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-10T15:33:16.989Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "最新天氣｜天文台：本港西南面有雨區靠近　未來一兩小時影響本港",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207715493914349568304197.png/HAou-CahlHCyAL1KL9qdh939jV3emSb4IBZClSAWQpU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60414670/%E8%82%8C%E5%B0%91%E7%97%87%E9%A3%B2%E9%A3%9F-%E5%90%83%E5%A4%AA%E6%B8%85%E6%B7%A1%E6%98%93%E8%85%B3%E8%BB%9F-%E9%95%B7%E8%80%853%E6%AC%BE%E9%BB%83%E9%87%91%E6%97%A9%E9%A4%90%E7%B5%84%E5%90%88%E5%BF%85%E5%82%99%E5%84%AA%E8%B3%AA%E8%9B%8B%E7%99%BD",
     "timestamp": "2026-12-10T07:39:50.634Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國加息｜經絡曹德明料港元拆息短期反覆向上　1個月或挑戰4厘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/cis/5dd3dfe2c0c9dc116d9be6fb.jpg/6sbjjuX7BpBdtvMVYUiuHg82rYTKLOHJWedbJ1nnWyc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420402/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%B6%93%E7%B5%A1%E6%9B%B9%E5%BE%B7%E6%98%8E%E6%96%99%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E7%9F%AD%E6%9C%9F%E5%8F%8D%E8%A6%86%E5%90%91%E4%B8%8A-1%E5%80%8B%E6%9C%88%E6%88%96%E6%8C%91%E6%88%B04%E5%8E%98",
-    "timestamp": "2026-12-10T07:23:58.171Z",
     "strategy": ".content-card__main"
   }
 ];
