@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T20:31:44.606Z
+// Last updated: 2026-12-10T20:46:00.974Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
+    "timestamp": "2026-12-10T20:46:00.974Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230507/731892473365794816978014.jpeg/zp26j2mlVP1-N0u87bNF2RvfPNILZWDZYQI7lkcCO5Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420590/%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%AC%E6%B8%AF%E8%A5%BF%E5%8D%97%E9%9D%A2%E6%9C%89%E9%9B%A8%E5%8D%80%E9%9D%A0%E8%BF%91-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
     "timestamp": "2026-12-10T14:49:55.755Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "最新天氣｜天文台：本港西南面有雨區靠近　未來一兩小時影響本港",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230507/731892473365794816978014.jpeg/zp26j2mlVP1-N0u87bNF2RvfPNILZWDZYQI7lkcCO5Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420590/%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%AC%E6%B8%AF%E8%A5%BF%E5%8D%97%E9%9D%A2%E6%9C%89%E9%9B%A8%E5%8D%80%E9%9D%A0%E8%BF%91-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
-    "timestamp": "2026-12-10T14:37:43.875Z",
     "strategy": ".content-card__main"
   }
 ];
