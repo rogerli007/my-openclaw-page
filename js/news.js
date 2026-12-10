@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T17:47:24.853Z
+// Last updated: 2026-12-10T18:23:37.312Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨部門元朗打擊非法賣淫　20名內地女被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207880450010255360670958.jpeg/0mOu7iC08s6EndgUFAg9Poyb2iagHaYapMwjwqTMI8I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420620/%E8%B7%A8%E9%83%A8%E9%96%80%E5%85%83%E6%9C%97%E6%89%93%E6%93%8A%E9%9D%9E%E6%B3%95%E8%B3%A3%E6%B7%AB-20%E5%90%8D%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-10T18:23:37.312Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207756754327179264065147.jpeg/etkdkZGdEH-wC7hLdX0z08nBkxJ3stm4LeGL5C3hi-Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60420357/%E6%A2%81%E5%82%91%E8%B2%A1%E6%85%98%E6%A1%88%E7%B5%A6%E8%8F%AF%E4%BA%BA%E4%B8%8A%E4%BA%86%E4%B8%80%E5%A0%82%E8%AA%B2-%E4%B8%80%E7%9B%A4%E6%95%A3%E6%B2%99%E6%98%AF%E6%B2%92%E6%9C%89%E6%9C%AA%E4%BE%86%E7%9A%84",
     "timestamp": "2026-12-10T11:34:14.634Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海關尖沙咀藥房放蛇試購雙飛人藥水 　店員賣影射產品扮正貨被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207769594773639168408136.jpeg/ZTS86v7ka6AOlSKMii_4AId9I5O8zylrsmUJ6bJlCek?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420534/%E6%B5%B7%E9%97%9C%E5%B0%96%E6%B2%99%E5%92%80%E8%97%A5%E6%88%BF%E6%94%BE%E8%9B%87%E8%A9%A6%E8%B3%BC%E9%9B%99%E9%A3%9B%E4%BA%BA%E8%97%A5%E6%B0%B4-%E5%BA%97%E5%93%A1%E8%B3%A3%E5%BD%B1%E5%B0%84%E7%94%A2%E5%93%81%E6%89%AE%E6%AD%A3%E8%B2%A8%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-10T11:21:42.149Z",
     "strategy": ".content-card__main"
   }
 ];
