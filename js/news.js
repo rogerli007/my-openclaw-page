@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T13:24:20.980Z
+// Last updated: 2026-12-10T13:38:09.829Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "楊紫瓊盼與星爺偉仔合作　痛心紐約亞裔廚師遇襲：每人都有安全權",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207810187021258752392501.jpeg/CO8sHwXhGiojLjs4Zad8uVmHwC0T0KGpcrCdEXKwnRE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420581/%E6%A5%8A%E7%B4%AB%E7%93%8A%E7%9B%BC%E8%88%87%E6%98%9F%E7%88%BA%E5%81%89%E4%BB%94%E5%90%88%E4%BD%9C-%E7%97%9B%E5%BF%83%E7%B4%90%E7%B4%84%E4%BA%9E%E8%A3%94%E5%BB%9A%E5%B8%AB%E9%81%87%E8%A5%B2-%E6%AF%8F%E4%BA%BA%E9%83%BD%E6%9C%89%E5%AE%89%E5%85%A8%E6%AC%8A",
+    "timestamp": "2026-12-10T13:38:09.829Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期12.10頭獎1900萬即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177284244448350208179856.jpeg/6Qo-xgeqqU42UKTdQIdTozyGSXEhYcOSfAC-iXwAvok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60420338/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E4%BB%B2%E9%87%8F%E8%81%AF%E8%A1%8C-%E6%B8%AF%E9%8A%80%E5%8A%A0%E6%81%AF%E5%B9%85%E5%BA%A6%E6%B8%A9%E5%92%8C-%E6%96%99%E5%B0%8D%E6%A8%93%E5%B8%82%E5%BD%B1%E9%9F%BF%E8%BC%95%E5%BE%AE",
     "timestamp": "2026-12-10T05:51:35.502Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美11歲女童獨自返學與美洲獅擦身而過　牠躲灌木叢緊盯全程｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207658683610173440876014.jpeg/gN06R4jeBwFchRPR2FRd9kfPYqXnYlgXKY9K-imPSvo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420218/%E7%BE%8E11%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%8D%A8%E8%87%AA%E8%BF%94%E5%AD%B8%E8%88%87%E7%BE%8E%E6%B4%B2%E7%8D%85%E6%93%A6%E8%BA%AB%E8%80%8C%E9%81%8E-%E7%89%A0%E8%BA%B2%E7%81%8C%E6%9C%A8%E5%8F%A2%E7%B7%8A%E7%9B%AF%E5%85%A8%E7%A8%8B-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-10T05:38:40.416Z",
     "strategy": ".content-card__main"
   }
 ];
