@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T09:51:43.805Z
+// Last updated: 2026-12-10T10:48:51.612Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "著名舞蹈家王仁曼離世　羅淑佩致哀　讚揚畢生奉獻芭蕾舞教育",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207766734551912448925847.jpeg/U5-xa2G1XL6CenQA8WLNBb8RQtnLQjFidwMgPHcDIDw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420537/%E8%91%97%E5%90%8D%E8%88%9E%E8%B9%88%E5%AE%B6%E7%8E%8B%E4%BB%81%E6%9B%BC%E9%9B%A2%E4%B8%96-%E7%BE%85%E6%B7%91%E4%BD%A9%E8%87%B4%E5%93%80-%E8%AE%9A%E6%8F%9A%E7%95%A2%E7%94%9F%E5%A5%89%E7%8D%BB%E8%8A%AD%E8%95%BE%E8%88%9E%E6%95%99%E8%82%B2",
+    "timestamp": "2026-12-10T10:48:51.612Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "LV尖沙咀Visionary Journeys展覽｜11大展廳焦點+預約教學全攻略",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250807/1030099809861636096819507.jpeg/4A3Au6KACU6BcQppW--JycJqO045N6EnenAASnpwAEo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420200/%E4%BD%99%E5%81%89%E6%96%87-%E6%B8%A3%E6%89%93%E7%B6%B2%E9%8A%80%E6%AD%BB%E6%A9%9F%E4%B8%8D%E6%B6%89%E5%AE%A2%E6%88%B6%E9%87%91%E9%8C%A2%E6%90%8D%E5%A4%B1-%E6%BB%99%E8%B1%90%E6%88%B6%E5%8F%A3%E7%9B%9C%E6%AC%BE%E9%9D%9E%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A",
     "timestamp": "2026-12-10T02:28:00.445Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "復仇者5｜一文睇清末日博士身世　羅拔唐尼回歸拆解3大隱藏伏線",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207364069489643520856941.jpeg/7TZronA1V-qLKpksiIkyTyNUS9SCyyz4uLhVLbi4VS0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419939/%E5%BE%A9%E4%BB%87%E8%80%855-%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E8%BA%AB%E4%B8%96-%E7%BE%85%E6%8B%94%E5%94%90%E5%B0%BC%E5%9B%9E%E6%AD%B8%E6%8B%86%E8%A7%A33%E5%A4%A7%E9%9A%B1%E8%97%8F%E4%BC%8F%E7%B7%9A",
-    "timestamp": "2026-12-10T02:04:53.877Z",
     "strategy": ".content-card__main"
   }
 ];
