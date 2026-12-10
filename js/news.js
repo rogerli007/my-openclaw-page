@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T20:46:00.974Z
+// Last updated: 2026-12-10T20:59:41.834Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "艾森科特特宣誓就任以色列總理　取代內塔尼亞胡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261027/1191703512996646912765942.jpeg/Jv53mbdwuUciiRs17pSQIPhrmLRg0yGqb3-gI29_oCM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420630/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E7%89%B9%E5%AE%A3%E8%AA%93%E5%B0%B1%E4%BB%BB%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD%E7%90%86-%E5%8F%96%E4%BB%A3%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1",
+    "timestamp": "2026-12-10T20:59:41.834Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207710737993043968560382.png/aYL5OXOg4noqd7uihweu0QOlt6jmzHF6bnQxD250MQ8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60420394/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%9F%BA%E6%96%AF%E4%BC%8A%E9%9B%B2%E6%96%AF%E4%B8%8A%E6%B5%B7%E6%8E%83%E8%B2%A8-%E8%A2%8B%E4%B8%AD%E5%8D%B3%E6%A3%84%E5%85%A7%E8%A4%B2%E5%B0%BA%E7%A2%BC%E6%84%8F%E5%A4%96%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-10T15:33:16.989Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "最新天氣｜天文台：本港西南面有雨區靠近　未來一兩小時影響本港",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230507/731892473365794816978014.jpeg/zp26j2mlVP1-N0u87bNF2RvfPNILZWDZYQI7lkcCO5Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420590/%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%AC%E6%B8%AF%E8%A5%BF%E5%8D%97%E9%9D%A2%E6%9C%89%E9%9B%A8%E5%8D%80%E9%9D%A0%E8%BF%91-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
-    "timestamp": "2026-12-10T14:49:55.755Z",
     "strategy": ".content-card__main"
   }
 ];
