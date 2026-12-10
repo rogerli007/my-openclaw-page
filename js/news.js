@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T22:59:47.992Z
+// Last updated: 2026-12-10T23:20:56.757Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角莎莎46歲女偷兩盒值逾$1600面霜　3店員窮追數百米制服",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207764480386142208974835.jpeg/aV0PxTW1X5Q3lBs_K6wn33BeuNQEqIh_1othztaLYc4",
+    "url": "https://www.hk01.com/01TV/60420530/%E6%97%BA%E8%A7%92%E8%8E%8E%E8%8E%8E46%E6%AD%B2%E5%A5%B3%E5%81%B7%E5%85%A9%E7%9B%92%E5%80%BC%E9%80%BE-1600%E9%9D%A2%E9%9C%9C-3%E5%BA%97%E5%93%A1%E7%AA%AE%E8%BF%BD%E6%95%B8%E7%99%BE%E7%B1%B3%E5%88%B6%E6%9C%8D",
+    "timestamp": "2026-12-10T23:20:56.757Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美孚新邨二期大廈搭棚架　單位傳出爆炸聲玻璃窗飛脫　兩人受傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
     "timestamp": "2026-12-10T17:47:24.853Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
-    "timestamp": "2026-12-10T17:33:02.752Z",
     "strategy": ".content-card__main"
   }
 ];
