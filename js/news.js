@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T06:31:05.619Z
+// Last updated: 2026-12-10T06:59:58.885Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "民調：美國46%民眾反感黃仁勳　52%憂AI危害全人類",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207695271408963584149527.jpeg/B52irrAU0G9mxTM6aBBFwhk8b2hCw9_lW3AyO1twMjs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60420372/%E6%B0%91%E8%AA%BF-%E7%BE%8E%E5%9C%8B46-%E6%B0%91%E7%9C%BE%E5%8F%8D%E6%84%9F%E9%BB%83%E4%BB%81%E5%8B%B3-52-%E6%86%82ai%E5%8D%B1%E5%AE%B3%E5%85%A8%E4%BA%BA%E9%A1%9E",
+    "timestamp": "2026-12-10T06:59:58.885Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "27歲男交收逾$17萬鑽飾遇賊買家　銀器首飾店籲行家小心誤接賊贓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207370471209701376409132.jpeg/aYFxdiHDHcuMk-maBY2VHrgoYVas25VsvG3Xmbxt15k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419952/%E6%9B%BE%E5%BF%97%E5%81%89%E5%98%86tvb%E7%B8%BD%E7%B6%93%E7%90%86%E8%BE%9B%E9%85%B8%E5%88%86%E8%BA%AB%E4%B9%8F%E8%A1%93-%E5%8D%B8%E5%85%89%E7%92%B0%E5%9B%9E%E6%AD%B8%E6%98%8E%E6%98%9F%E8%B6%B3%E7%90%83%E9%9A%8A-%E8%BC%95%E9%AC%86%E4%BA%86",
     "timestamp": "2026-12-09T22:46:21.020Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "歐聯｜阿仙奴2：4敗於皇家馬德里　利物浦1：2不敵波圖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207571218556129280960458.jpeg/vMfGh67f6q4948wih6bTvpC3qAeqk11oKPh49Cj4ePQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60420161/%E6%AD%90%E8%81%AF-%E9%98%BF%E4%BB%99%E5%A5%B42-4%E6%95%97%E6%96%BC%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C-%E5%88%A9%E7%89%A9%E6%B5%A61-2%E4%B8%8D%E6%95%B5%E6%B3%A2%E5%9C%96",
-    "timestamp": "2026-12-09T22:31:14.532Z",
     "strategy": ".content-card__main"
   }
 ];
