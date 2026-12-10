@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T01:08:03.280Z
+// Last updated: 2026-12-10T01:30:05.117Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中大圖書館網頁伺服器遭攻擊　稱暫未泄資料　將重建受影響系統",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207623419743440896583924.jpeg/I4JJbm4MQ0fx3DndToMrP6RGsw0OeUlVS3h9RUt4fUU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420172/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%B6%B2%E9%A0%81%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%81%AD%E6%94%BB%E6%93%8A-%E7%A8%B1%E6%9A%AB%E6%9C%AA%E6%B3%84%E8%B3%87%E6%96%99-%E5%B0%87%E9%87%8D%E5%BB%BA%E5%8F%97%E5%BD%B1%E9%9F%BF%E7%B3%BB%E7%B5%B1",
+    "timestamp": "2026-12-10T01:30:05.117Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國人不願為台灣開戰　「挺台」還剩多少種意思？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
     "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
     "timestamp": "2026-12-09T18:59:04.863Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
-    "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
-    "timestamp": "2026-12-09T18:37:40.502Z",
     "strategy": ".content-card__main"
   }
 ];
