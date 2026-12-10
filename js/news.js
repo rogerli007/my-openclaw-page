@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T08:51:59.230Z
+// Last updated: 2026-12-10T09:39:02.208Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "歐聯｜利物浦遭波圖末段連入兩球反勝　兩主帥下半場調動成分野",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207716462316228608203174.jpeg/IRC8y86p538vL0MU_yIcmmVn0t_WvJY-GXlsRBl5bEQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60420358/%E6%AD%90%E8%81%AF-%E5%88%A9%E7%89%A9%E6%B5%A6%E9%81%AD%E6%B3%A2%E5%9C%96%E6%9C%AB%E6%AE%B5%E9%80%A3%E5%85%A5%E5%85%A9%E7%90%83%E5%8F%8D%E5%8B%9D-%E5%85%A9%E4%B8%BB%E5%B8%A5%E4%B8%8B%E5%8D%8A%E5%A0%B4%E8%AA%BF%E5%8B%95%E6%88%90%E5%88%86%E9%87%8E",
+    "timestamp": "2026-12-10T09:39:02.208Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「雷神」基斯咸士禾夫傳婚變　左手婚戒消失不見　夫妻1年未同框",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207623419743440896583924.jpeg/I4JJbm4MQ0fx3DndToMrP6RGsw0OeUlVS3h9RUt4fUU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420172/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%B6%B2%E9%A0%81%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%81%AD%E6%94%BB%E6%93%8A-%E7%A8%B1%E6%9A%AB%E6%9C%AA%E6%B3%84%E8%B3%87%E6%96%99-%E5%B0%87%E9%87%8D%E5%BB%BA%E5%8F%97%E5%BD%B1%E9%9F%BF%E7%B3%BB%E7%B5%B1",
     "timestamp": "2026-12-10T01:30:05.117Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國人不願為台灣開戰　「挺台」還剩多少種意思？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200757568956272640345827.jpeg/Cvt8ZEuJGtkSSAXHcyLkd6YUUdVDGmKfiPdB8Ij3QfA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60420001/%E7%BE%8E%E5%9C%8B%E4%BA%BA%E4%B8%8D%E9%A1%98%E7%82%BA%E5%8F%B0%E7%81%A3%E9%96%8B%E6%88%B0-%E6%8C%BA%E5%8F%B0-%E9%82%84%E5%89%A9%E5%A4%9A%E5%B0%91%E7%A8%AE%E6%84%8F%E6%80%9D",
-    "timestamp": "2026-12-10T01:08:03.280Z",
     "strategy": ".content-card__main"
   }
 ];
