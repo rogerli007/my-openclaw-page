@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T09:39:02.208Z
+// Last updated: 2026-12-10T09:51:43.805Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "LV尖沙咀Visionary Journeys展覽｜11大展廳焦點+預約教學全攻略",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207749542720573440381526.jpeg/o9lWxa6yewEH25u0feysnpLcHN_A85Q8rBYgX6wWIF8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60420403/lv%E5%B0%96%E6%B2%99%E5%92%80visionary-journeys%E5%B1%95%E8%A6%BD-11%E5%A4%A7%E5%B1%95%E5%BB%B3%E7%84%A6%E9%BB%9E-%E9%A0%90%E7%B4%84%E6%95%99%E5%AD%B8%E5%85%A8%E6%94%BB%E7%95%A5",
+    "timestamp": "2026-12-10T09:51:43.805Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "歐聯｜利物浦遭波圖末段連入兩球反勝　兩主帥下半場調動成分野",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207364069489643520856941.jpeg/7TZronA1V-qLKpksiIkyTyNUS9SCyyz4uLhVLbi4VS0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60419939/%E5%BE%A9%E4%BB%87%E8%80%855-%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E8%BA%AB%E4%B8%96-%E7%BE%85%E6%8B%94%E5%94%90%E5%B0%BC%E5%9B%9E%E6%AD%B8%E6%8B%86%E8%A7%A33%E5%A4%A7%E9%9A%B1%E8%97%8F%E4%BC%8F%E7%B7%9A",
     "timestamp": "2026-12-10T02:04:53.877Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中大圖書館網頁伺服器遭攻擊　稱暫未泄資料　將重建受影響系統",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207623419743440896583924.jpeg/I4JJbm4MQ0fx3DndToMrP6RGsw0OeUlVS3h9RUt4fUU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420172/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%B6%B2%E9%A0%81%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%81%AD%E6%94%BB%E6%93%8A-%E7%A8%B1%E6%9A%AB%E6%9C%AA%E6%B3%84%E8%B3%87%E6%96%99-%E5%B0%87%E9%87%8D%E5%BB%BA%E5%8F%97%E5%BD%B1%E9%9F%BF%E7%B3%BB%E7%B5%B1",
-    "timestamp": "2026-12-10T01:30:05.117Z",
     "strategy": ".content-card__main"
   }
 ];
