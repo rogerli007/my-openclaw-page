@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T17:20:34.774Z
+// Last updated: 2026-12-10T17:33:02.752Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
+    "timestamp": "2026-12-10T17:33:02.752Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207762143156375552197034.jpeg/tbZfJUS7tgZWuHHU027sdThBN3ezaaGSy7WrKsu1qyo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420378/%E5%8C%97%E5%A4%A7%E6%BB%99%E8%B1%90%E5%8A%8D%E6%A9%8B%E5%98%89%E6%B2%BB%E5%89%B5%E6%96%B0%E5%89%B5%E6%A5%AD%E5%A4%A7%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E6%B8%AF%E5%85%A9%E5%85%AC%E5%8F%B8%E5%A5%AA%E4%BA%8C%E7%AD%89%E7%8D%8E%E5%8F%8A%E4%B8%89%E7%AD%89%E7%8D%8E",
     "timestamp": "2026-12-10T10:59:45.194Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "著名舞蹈家王仁曼離世　羅淑佩致哀　讚揚畢生奉獻芭蕾舞教育",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207766734551912448925847.jpeg/U5-xa2G1XL6CenQA8WLNBb8RQtnLQjFidwMgPHcDIDw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420537/%E8%91%97%E5%90%8D%E8%88%9E%E8%B9%88%E5%AE%B6%E7%8E%8B%E4%BB%81%E6%9B%BC%E9%9B%A2%E4%B8%96-%E7%BE%85%E6%B7%91%E4%BD%A9%E8%87%B4%E5%93%80-%E8%AE%9A%E6%8F%9A%E7%95%A2%E7%94%9F%E5%A5%89%E7%8D%BB%E8%8A%AD%E8%95%BE%E8%88%9E%E6%95%99%E8%82%B2",
-    "timestamp": "2026-12-10T10:48:51.612Z",
     "strategy": ".content-card__main"
   }
 ];
