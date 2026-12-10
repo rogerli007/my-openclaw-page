@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T04:24:11.831Z
+// Last updated: 2026-12-10T04:41:10.770Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新冠變異株PJ.2.1殺入台灣！世衞發布最新風險評估",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207663226796380160129364.jpeg/4TSRJH2rZ6UC4O4xSIOREWG9e3sJIly-4MbPm-DGz5s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60420220/%E6%96%B0%E5%86%A0%E8%AE%8A%E7%95%B0%E6%A0%AApj-2-1%E6%AE%BA%E5%85%A5%E5%8F%B0%E7%81%A3-%E4%B8%96%E8%A1%9E%E7%99%BC%E5%B8%83%E6%9C%80%E6%96%B0%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0",
+    "timestamp": "2026-12-10T04:41:10.770Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "魯比奧批澤連斯基「忘恩負義」　稱若無美國支持烏克蘭難維持主權",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-09T21:31:23.889Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-09T20:59:33.566Z",
     "strategy": ".content-card__main"
   }
 ];
