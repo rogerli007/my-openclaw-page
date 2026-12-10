@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T03:52:41.349Z
+// Last updated: 2026-12-10T04:24:11.831Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "魯比奧批澤連斯基「忘恩負義」　稱若無美國支持烏克蘭難維持主權",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207656640908627968821769.jpeg/z2kTHRFPt5sQX6xaIoH2Yr26UHHqP7rDNjajpzY2o6c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420258/%E9%AD%AF%E6%AF%94%E5%A5%A7%E6%89%B9%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E5%BF%98%E6%81%A9%E8%B2%A0%E7%BE%A9-%E7%A8%B1%E8%8B%A5%E7%84%A1%E7%BE%8E%E5%9C%8B%E6%94%AF%E6%8C%81%E7%83%8F%E5%85%8B%E8%98%AD%E9%9B%A3%E7%B6%AD%E6%8C%81%E4%B8%BB%E6%AC%8A",
+    "timestamp": "2026-12-10T04:24:11.831Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊泰注意｜食船麵恐染耳聾熱 可致永久失聰 泰國衞生部揭兩年75死",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-09T20:59:33.566Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜美媒：17歲疑犯曾2年6度涉暴力案　涵傷人搶劫非法持槍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207555340632068096859671.jpeg/9djFjxTvlzcfDcenhtqs5uVL9nWJs9o9z-C0nM_gtJw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420159/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%AA%92-17%E6%AD%B2%E7%96%91%E7%8A%AF%E6%9B%BE2%E5%B9%B46%E5%BA%A6%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%B6%B5%E5%82%B7%E4%BA%BA%E6%90%B6%E5%8A%AB%E9%9D%9E%E6%B3%95%E6%8C%81%E6%A7%8D",
-    "timestamp": "2026-12-09T20:47:05.268Z",
     "strategy": ".content-card__main"
   }
 ];
