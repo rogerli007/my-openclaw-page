@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T10:48:51.612Z
+// Last updated: 2026-12-10T10:59:45.194Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北大滙豐劍橋嘉治創新創業大賽總決賽　港兩公司奪二等獎及三等獎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207762143156375552197034.jpeg/tbZfJUS7tgZWuHHU027sdThBN3ezaaGSy7WrKsu1qyo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420378/%E5%8C%97%E5%A4%A7%E6%BB%99%E8%B1%90%E5%8A%8D%E6%A9%8B%E5%98%89%E6%B2%BB%E5%89%B5%E6%96%B0%E5%89%B5%E6%A5%AD%E5%A4%A7%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E6%B8%AF%E5%85%A9%E5%85%AC%E5%8F%B8%E5%A5%AA%E4%BA%8C%E7%AD%89%E7%8D%8E%E5%8F%8A%E4%B8%89%E7%AD%89%E7%8D%8E",
+    "timestamp": "2026-12-10T10:59:45.194Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "著名舞蹈家王仁曼離世　羅淑佩致哀　讚揚畢生奉獻芭蕾舞教育",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207645782560215040430628.jpeg/5LgxVzu10WFL7fuPeFiCGM8OvGNhO4YHJVbW5iVW1uY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420228/%E5%85%AB%E9%84%89%E6%9D%91%E5%B1%8B%E6%88%90%E6%AF%92%E5%93%81%E5%80%89-%E6%8F%AD%E7%A9%BA%E9%81%8B%E5%86%B0%E9%AE%AE%E8%82%89%E8%AE%8A%E5%86%B0%E6%AF%92%E5%80%BC-370%E8%90%AC-%E6%8B%98%E7%AA%81%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%94%B7",
     "timestamp": "2026-12-10T02:49:55.800Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "余偉文︰渣打網銀死機不涉客戶金錢損失　滙豐戶口盜款非網絡攻擊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250807/1030099809861636096819507.jpeg/4A3Au6KACU6BcQppW--JycJqO045N6EnenAASnpwAEo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420200/%E4%BD%99%E5%81%89%E6%96%87-%E6%B8%A3%E6%89%93%E7%B6%B2%E9%8A%80%E6%AD%BB%E6%A9%9F%E4%B8%8D%E6%B6%89%E5%AE%A2%E6%88%B6%E9%87%91%E9%8C%A2%E6%90%8D%E5%A4%B1-%E6%BB%99%E8%B1%90%E6%88%B6%E5%8F%A3%E7%9B%9C%E6%AC%BE%E9%9D%9E%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A",
-    "timestamp": "2026-12-10T02:28:00.445Z",
     "strategy": ".content-card__main"
   }
 ];
