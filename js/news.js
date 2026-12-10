@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T20:59:41.834Z
+// Last updated: 2026-12-10T21:20:28.619Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-10T21:20:28.619Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "艾森科特特宣誓就任以色列總理　取代內塔尼亞胡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207841281498157056398640.jpeg/KOERTsK5UU359DM3vc0joveDeuLhhfWnn6vJSZ-ryUk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60419221/%E5%86%B7%E8%A1%AB%E7%B8%AE%E6%B0%B4%E5%A6%82%E4%BD%95%E5%BE%A9%E5%8E%9F-4%E6%8B%9B%E6%94%B9%E5%96%84%E6%AF%9B%E8%A1%A3%E8%AE%8A%E5%BD%A2%E5%8F%8A%E7%95%B0%E5%91%B3-%E6%B4%97%E5%BE%8C%E5%88%87%E5%BF%8C%E6%8E%9B%E8%A1%A3%E6%9E%B6%E6%99%BE%E4%B9%BE",
     "timestamp": "2026-12-10T15:46:24.228Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "復仇者聯盟5｜基斯伊雲斯上海掃貨　袋中即棄內褲尺碼意外曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207710737993043968560382.png/aYL5OXOg4noqd7uihweu0QOlt6jmzHF6bnQxD250MQ8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60420394/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%9F%BA%E6%96%AF%E4%BC%8A%E9%9B%B2%E6%96%AF%E4%B8%8A%E6%B5%B7%E6%8E%83%E8%B2%A8-%E8%A2%8B%E4%B8%AD%E5%8D%B3%E6%A3%84%E5%85%A7%E8%A4%B2%E5%B0%BA%E7%A2%BC%E6%84%8F%E5%A4%96%E6%9B%9D%E5%85%89",
-    "timestamp": "2026-12-10T15:33:16.989Z",
     "strategy": ".content-card__main"
   }
 ];
