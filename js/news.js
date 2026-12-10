@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T19:20:04.935Z
+// Last updated: 2026-12-10T19:31:18.648Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周潤發4字鼓勵古天樂支持香港電影　現階段多演配角：好少做主角",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
+    "timestamp": "2026-12-10T19:31:18.648Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周潤發4字鼓勵古天樂支持香港電影　現階段多演配角：好少做主角",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207798608712175616348257.jpeg/Z61HHIy3chIaI7tsVUhpBXHEzP13AzwMwo64vuSOuL4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420567/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4%E6%8E%A8ip%E7%B6%93%E6%BF%9F-%E7%BA%9C%E8%BB%8A%E7%AB%99%E6%97%81%E8%AE%8A%E6%98%A5%E7%94%B0%E8%8A%B1%E8%8A%B1%E5%B9%BC%E7%A8%9A%E5%9C%92-%E6%89%93%E5%8D%A1%E9%BB%9E%E4%B8%80%E8%A6%BD",
     "timestamp": "2026-12-10T13:06:04.528Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "華裔廚師地鐵遇襲亡　紐約市長為遲回應致歉",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207773956942073856265843.jpeg/CZYyLiaKacKmHIyTWht4EUc4BkFZyZrOdsaD2XbGg9k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420539/%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E5%9C%B0%E9%90%B5%E9%81%87%E8%A5%B2%E4%BA%A1-%E7%B4%90%E7%B4%84%E5%B8%82%E9%95%B7%E7%82%BA%E9%81%B2%E5%9B%9E%E6%87%89%E8%87%B4%E6%AD%89",
-    "timestamp": "2026-12-10T12:55:03.107Z",
     "strategy": ".content-card__main"
   }
 ];
