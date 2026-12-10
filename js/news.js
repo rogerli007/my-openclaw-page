@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T05:23:27.359Z
+// Last updated: 2026-12-10T05:38:40.416Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美11歲女童獨自返學與美洲獅擦身而過　牠躲灌木叢緊盯全程｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207658683610173440876014.jpeg/gN06R4jeBwFchRPR2FRd9kfPYqXnYlgXKY9K-imPSvo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420218/%E7%BE%8E11%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%8D%A8%E8%87%AA%E8%BF%94%E5%AD%B8%E8%88%87%E7%BE%8E%E6%B4%B2%E7%8D%85%E6%93%A6%E8%BA%AB%E8%80%8C%E9%81%8E-%E7%89%A0%E8%BA%B2%E7%81%8C%E6%9C%A8%E5%8F%A2%E7%B7%8A%E7%9B%AF%E5%85%A8%E7%A8%8B-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-10T05:38:40.416Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何文田朗賢峯連沽3伙　四房大宅4785萬沽、呎價3.34萬「雙破頂」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-09T21:59:26.566Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-09T21:46:02.563Z",
     "strategy": ".content-card__main"
   }
 ];
