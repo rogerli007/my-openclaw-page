@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T10:59:45.194Z
+// Last updated: 2026-12-10T11:21:42.149Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海關尖沙咀藥房放蛇試購雙飛人藥水 　店員賣影射產品扮正貨被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207769594773639168408136.jpeg/ZTS86v7ka6AOlSKMii_4AId9I5O8zylrsmUJ6bJlCek?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420534/%E6%B5%B7%E9%97%9C%E5%B0%96%E6%B2%99%E5%92%80%E8%97%A5%E6%88%BF%E6%94%BE%E8%9B%87%E8%A9%A6%E8%B3%BC%E9%9B%99%E9%A3%9B%E4%BA%BA%E8%97%A5%E6%B0%B4-%E5%BA%97%E5%93%A1%E8%B3%A3%E5%BD%B1%E5%B0%84%E7%94%A2%E5%93%81%E6%89%AE%E6%AD%A3%E8%B2%A8%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-10T11:21:42.149Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北大滙豐劍橋嘉治創新創業大賽總決賽　港兩公司奪二等獎及三等獎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207636118384676864750916.jpeg/Xf2VN8mVV0agKDbAkngn6xVR9I7-DJfFjNoDuYzaA7k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420195/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%99%A7%E6%90%8D%E6%8C%81%E7%BA%8C-%E4%BF%9D%E8%82%B2%E8%B3%87%E5%8A%A9%E5%AE%8C%E7%B5%90-%E9%BE%90%E5%BB%BA%E8%B2%BD%E7%A8%B1%E7%B9%BC%E7%BA%8C%E8%88%87%E6%94%BF%E5%BA%9C%E5%8A%AA%E5%8A%9B%E7%A3%8B%E5%95%86",
     "timestamp": "2026-12-10T03:01:06.505Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "八鄉村屋成毒品倉　揭空運冰鮮肉變冰毒值$370萬　拘突尼西亞男",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207645782560215040430628.jpeg/5LgxVzu10WFL7fuPeFiCGM8OvGNhO4YHJVbW5iVW1uY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420228/%E5%85%AB%E9%84%89%E6%9D%91%E5%B1%8B%E6%88%90%E6%AF%92%E5%93%81%E5%80%89-%E6%8F%AD%E7%A9%BA%E9%81%8B%E5%86%B0%E9%AE%AE%E8%82%89%E8%AE%8A%E5%86%B0%E6%AF%92%E5%80%BC-370%E8%90%AC-%E6%8B%98%E7%AA%81%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%94%B7",
-    "timestamp": "2026-12-10T02:49:55.800Z",
     "strategy": ".content-card__main"
   }
 ];
