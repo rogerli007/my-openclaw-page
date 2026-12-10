@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T06:59:58.885Z
+// Last updated: 2026-12-10T07:23:58.171Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國加息｜經絡曹德明料港元拆息短期反覆向上　1個月或挑戰4厘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/cis/5dd3dfe2c0c9dc116d9be6fb.jpg/6sbjjuX7BpBdtvMVYUiuHg82rYTKLOHJWedbJ1nnWyc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420402/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%B6%93%E7%B5%A1%E6%9B%B9%E5%BE%B7%E6%98%8E%E6%96%99%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E7%9F%AD%E6%9C%9F%E5%8F%8D%E8%A6%86%E5%90%91%E4%B8%8A-1%E5%80%8B%E6%9C%88%E6%88%96%E6%8C%91%E6%88%B04%E5%8E%98",
+    "timestamp": "2026-12-10T07:23:58.171Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "民調：美國46%民眾反感黃仁勳　52%憂AI危害全人類",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207514970657394688418523.jpeg/P7XkYHGhwErNNDwf9RsD_I78GYYiIAMjg9e4-YPXuPk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420151/%E5%B2%91%E9%BA%97%E9%A6%99%E5%9B%9E%E6%87%89%E7%82%BA%E9%A4%8A%E4%BB%94%E4%BE%9B%E6%A8%93%E5%BE%A9%E5%87%BA%E6%90%8F%E6%AE%BA-%E7%AC%91%E7%A8%B1%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83%E9%9C%80%E5%A4%A7%E5%AE%B6%E7%82%BA%E5%A5%B9%E7%A5%88%E7%A6%B1",
     "timestamp": "2026-12-09T23:20:15.097Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "曾志偉嘆TVB總經理辛酸分身乏術　卸光環回歸明星足球隊：輕鬆了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207370471209701376409132.jpeg/aYFxdiHDHcuMk-maBY2VHrgoYVas25VsvG3Xmbxt15k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419952/%E6%9B%BE%E5%BF%97%E5%81%89%E5%98%86tvb%E7%B8%BD%E7%B6%93%E7%90%86%E8%BE%9B%E9%85%B8%E5%88%86%E8%BA%AB%E4%B9%8F%E8%A1%93-%E5%8D%B8%E5%85%89%E7%92%B0%E5%9B%9E%E6%AD%B8%E6%98%8E%E6%98%9F%E8%B6%B3%E7%90%83%E9%9A%8A-%E8%BC%95%E9%AC%86%E4%BA%86",
-    "timestamp": "2026-12-09T22:46:21.020Z",
     "strategy": ".content-card__main"
   }
 ];
