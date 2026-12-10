@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T03:01:06.505Z
+// Last updated: 2026-12-10T03:25:36.816Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阿伯大鬧九巴辱罵：抵你一世揸巴士　車長5字神回KO獲讚:好有智慧",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207042202337808384017692.jpeg/NVZkh8mNUt9-3sjz6OPuA5Hz0paoi7RbUICL_VCAi_0",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419564/%E9%98%BF%E4%BC%AF%E5%A4%A7%E9%AC%A7%E4%B9%9D%E5%B7%B4%E8%BE%B1%E7%BD%B5-%E6%8A%B5%E4%BD%A0%E4%B8%80%E4%B8%96%E6%8F%B8%E5%B7%B4%E5%A3%AB-%E8%BB%8A%E9%95%B75%E5%AD%97%E7%A5%9E%E5%9B%9Eko%E7%8D%B2%E8%AE%9A-%E5%A5%BD%E6%9C%89%E6%99%BA%E6%85%A7",
+    "timestamp": "2026-12-10T03:25:36.816Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海洋公園虧損持續、保育資助完結　龐建貽稱繼續與政府努力磋商",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A0%E5%85%A9%E6%AC%A1",
     "timestamp": "2026-12-09T20:32:48.923Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國加息｜美聯儲加息0.25厘符合預期　點陣圖料明年再加兩次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3302512/org/08929f4c259b6e40adb0637230084607.JPG/QpzJcKAX4DfJNkWqiCHAwk-N9-AlkR2azEqDm8xKg5s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60419756/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E6%81%AF-%E7%BE%8E%E8%81%AF%E5%84%B2%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E9%BB%9E%E9%99%A3%E5%9C%96%E6%96%99%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8A%A0%E5%85%A9%E6%AC%A1",
-    "timestamp": "2026-12-09T20:21:06.009Z",
     "strategy": ".content-card__main"
   }
 ];
