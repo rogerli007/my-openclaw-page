@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T00:39:27.069Z
+// Last updated: 2026-12-10T01:08:03.280Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國人不願為台灣開戰　「挺台」還剩多少種意思？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200757568956272640345827.jpeg/Cvt8ZEuJGtkSSAXHcyLkd6YUUdVDGmKfiPdB8Ij3QfA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60420001/%E7%BE%8E%E5%9C%8B%E4%BA%BA%E4%B8%8D%E9%A1%98%E7%82%BA%E5%8F%B0%E7%81%A3%E9%96%8B%E6%88%B0-%E6%8C%BA%E5%8F%B0-%E9%82%84%E5%89%A9%E5%A4%9A%E5%B0%91%E7%A8%AE%E6%84%8F%E6%80%9D",
+    "timestamp": "2026-12-10T01:08:03.280Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "01觀點｜海洋公園走到生死路口了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
     "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
     "timestamp": "2026-12-09T18:37:40.502Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "方力申被太太葉萱真誠吸引：僅交往一週就帶她見家長",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205586386330062848857063.jpeg/szFBQ8KV1Pko90ZCEot5zG0Mwz45P0IhqPIXDqjyFw4",
-    "url": "https://www.hk01.com/01TV/60418352/%E6%96%B9%E5%8A%9B%E7%94%B3%E8%A2%AB%E5%A4%AA%E5%A4%AA%E8%91%89%E8%90%B1%E7%9C%9F%E8%AA%A0%E5%90%B8%E5%BC%95-%E5%83%85%E4%BA%A4%E5%BE%80%E4%B8%80%E9%80%B1%E5%B0%B1%E5%B8%B6%E5%A5%B9%E8%A6%8B%E5%AE%B6%E9%95%B7",
-    "timestamp": "2026-12-09T18:23:05.873Z",
     "strategy": ".content-card__main"
   }
 ];
