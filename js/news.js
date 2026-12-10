@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T23:20:56.757Z
+// Last updated: 2026-12-10T23:45:29.522Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "火場追兇懶人包｜許凱劉奕鐵攜手破8大火場奇案　盤點5大必看亮點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207722150140579840485092.png/Rmkh85sfP0KnN035fmcrt4XEn4Hrvt_iJfVTRSX1U0U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60420371/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87%E6%87%B6%E4%BA%BA%E5%8C%85-%E8%A8%B1%E5%87%B1%E5%8A%89%E5%A5%95%E9%90%B5%E6%94%9C%E6%89%8B%E7%A0%B48%E5%A4%A7%E7%81%AB%E5%A0%B4%E5%A5%87%E6%A1%88-%E7%9B%A4%E9%BB%9E5%E5%A4%A7%E5%BF%85%E7%9C%8B%E4%BA%AE%E9%BB%9E",
+    "timestamp": "2026-12-10T23:45:29.522Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角莎莎46歲女偷兩盒值逾$1600面霜　3店員窮追數百米制服",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207880450010255360670958.jpeg/0mOu7iC08s6EndgUFAg9Poyb2iagHaYapMwjwqTMI8I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420620/%E8%B7%A8%E9%83%A8%E9%96%80%E5%85%83%E6%9C%97%E6%89%93%E6%93%8A%E9%9D%9E%E6%B3%95%E8%B3%A3%E6%B7%AB-20%E5%90%8D%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-10T18:23:37.312Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
-    "timestamp": "2026-12-10T17:47:24.853Z",
     "strategy": ".content-card__main"
   }
 ];
