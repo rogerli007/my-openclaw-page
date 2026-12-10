@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T05:51:35.502Z
+// Last updated: 2026-12-10T06:31:05.619Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "27歲男交收逾$17萬鑽飾遇賊買家　銀器首飾店籲行家小心誤接賊贓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207673785990254592582176.jpeg/k2c7PzjrLTj81fa3IHEgyTFj_OLJhNXmYiScK2IknCs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420284/27%E6%AD%B2%E7%94%B7%E4%BA%A4%E6%94%B6%E9%80%BE-17%E8%90%AC%E9%91%BD%E9%A3%BE%E9%81%87%E8%B3%8A%E8%B2%B7%E5%AE%B6-%E9%8A%80%E5%99%A8%E9%A6%96%E9%A3%BE%E5%BA%97%E7%B1%B2%E8%A1%8C%E5%AE%B6%E5%B0%8F%E5%BF%83%E8%AA%A4%E6%8E%A5%E8%B3%8A%E8%B4%93",
+    "timestamp": "2026-12-10T06:31:05.619Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國加息｜仲量聯行：港銀加息幅度温和　料對樓市影響輕微",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207571218556129280960458.jpeg/vMfGh67f6q4948wih6bTvpC3qAeqk11oKPh49Cj4ePQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60420161/%E6%AD%90%E8%81%AF-%E9%98%BF%E4%BB%99%E5%A5%B42-4%E6%95%97%E6%96%BC%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C-%E5%88%A9%E7%89%A9%E6%B5%A61-2%E4%B8%8D%E6%95%B5%E6%B3%A2%E5%9C%96",
     "timestamp": "2026-12-09T22:31:14.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "謝瑞麟孫女揭19歲未婚懷孕極徬徨　男友消失一小時：以為佢想走佬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207417338027053056459382.jpeg/Hw9JI-XharJ7sSoGznf-hTKwLTKQjJ_MdNbAKnTWwCo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420059/%E8%AC%9D%E7%91%9E%E9%BA%9F%E5%AD%AB%E5%A5%B3%E6%8F%AD19%E6%AD%B2%E6%9C%AA%E5%A9%9A%E6%87%B7%E5%AD%95%E6%A5%B5%E5%BE%AC%E5%BE%A8-%E7%94%B7%E5%8F%8B%E6%B6%88%E5%A4%B1%E4%B8%80%E5%B0%8F%E6%99%82-%E4%BB%A5%E7%82%BA%E4%BD%A2%E6%83%B3%E8%B5%B0%E4%BD%AC",
-    "timestamp": "2026-12-09T22:20:37.960Z",
     "strategy": ".content-card__main"
   }
 ];
