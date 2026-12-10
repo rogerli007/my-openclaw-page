@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T04:41:10.770Z
+// Last updated: 2026-12-10T05:23:27.359Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何文田朗賢峯連沽3伙　四房大宅4785萬沽、呎價3.34萬「雙破頂」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207681416414892032893106.png/ZViDpvZyQav42qn0ihF6KHtK-xLXWU_bMbn4rDG5-Kw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60420308/%E4%BD%95%E6%96%87%E7%94%B0%E6%9C%97%E8%B3%A2%E5%B3%AF%E9%80%A3%E6%B2%BD3%E4%BC%99-%E5%9B%9B%E6%88%BF%E5%A4%A7%E5%AE%854785%E8%90%AC%E6%B2%BD-%E5%91%8E%E5%83%B93-34%E8%90%AC-%E9%9B%99%E7%A0%B4%E9%A0%82",
+    "timestamp": "2026-12-10T05:23:27.359Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新冠變異株PJ.2.1殺入台灣！世衞發布最新風險評估",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-09T21:46:02.563Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城私家車和的士相撞　私家車男乘客一度昏迷　回復清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207550638712426496652479.jpeg/JhTDxkKwMvpAxSxVkikuMjwzpfJTQjgleBxkiEIcZIg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420158/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%92%8C%E7%9A%84%E5%A3%AB%E7%9B%B8%E6%92%9E-%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-09T21:31:23.889Z",
     "strategy": ".content-card__main"
   }
 ];
