@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T21:31:32.200Z
+// Last updated: 2026-12-10T21:46:02.637Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-10T21:46:02.637Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207842594445332480957124.jpeg/L89CnHVGXorWW0YMCVXtqke1qRXv9523EGp7PhBqez4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
     "timestamp": "2026-12-10T16:35:30.447Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "觀塘「麥當勞叔叔之家」　兩歲男童暈倒送院搶救　留醫逾兩日不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206572828913045504961504.jpeg/TGVR2ownLZAUiFjCm3daL_q4tqQGp95aM-pkxDPqZMQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420608/%E8%A7%80%E5%A1%98-%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%8F%94%E5%8F%94%E4%B9%8B%E5%AE%B6-%E5%85%A9%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%9A%88%E5%80%92%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E7%95%99%E9%86%AB%E9%80%BE%E5%85%A9%E6%97%A5%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-10T16:22:35.283Z",
     "strategy": ".content-card__main"
   }
 ];
