@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T20:20:33.107Z
+// Last updated: 2026-12-10T20:31:44.606Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
+    "timestamp": "2026-12-10T20:31:44.606Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230507/731892473365794816978014.jpeg/zp26j2mlVP1-N0u87bNF2RvfPNILZWDZYQI7lkcCO5Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420590/%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%AC%E6%B8%AF%E8%A5%BF%E5%8D%97%E9%9D%A2%E6%9C%89%E9%9B%A8%E5%8D%80%E9%9D%A0%E8%BF%91-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E5%B0%8F%E6%99%82%E5%BD%B1%E9%9F%BF%E6%9C%AC%E6%B8%AF",
     "timestamp": "2026-12-10T14:37:43.875Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財紐約遇襲亡｜黑白大廚Edward Lee悼念：無比傷心｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207810745207623680138042.jpeg/CP1X6_qE5TOCxfYFzMR9WkfMFxG6NCHLSXgQGUl4EBk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420582/%E6%A2%81%E5%82%91%E8%B2%A1%E7%B4%90%E7%B4%84%E9%81%87%E8%A5%B2%E4%BA%A1-%E9%BB%91%E7%99%BD%E5%A4%A7%E5%BB%9Aedward-lee%E6%82%BC%E5%BF%B5-%E7%84%A1%E6%AF%94%E5%82%B7%E5%BF%83-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-10T13:50:19.503Z",
     "strategy": ".content-card__main"
   }
 ];
