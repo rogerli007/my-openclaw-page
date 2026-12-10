@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T16:47:56.405Z
+// Last updated: 2026-12-10T16:59:34.884Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207857527547498496764512.jpeg/rrielcgMfJz8MkOW3HwlT1tG2enf28O2ix6_Posevz4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60420606/%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8C%8712%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E5%8B%BF%E9%A3%B2-ginger-shot-%E9%99%84%E6%BA%AB%E5%92%8C%E9%A9%85%E5%AF%92%E6%B7%A1%E8%96%91%E6%B0%B4%E8%A3%BD%E6%B3%95",
+    "timestamp": "2026-12-10T16:59:34.884Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "營養師指12歲以下兒童勿飲 Ginger Shot 附溫和驅寒淡薑水製法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207749542720573440381526.jpeg/o9lWxa6yewEH25u0feysnpLcHN_A85Q8rBYgX6wWIF8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60420403/lv%E5%B0%96%E6%B2%99%E5%92%80visionary-journeys%E5%B1%95%E8%A6%BD-11%E5%A4%A7%E5%B1%95%E5%BB%B3%E7%84%A6%E9%BB%9E-%E9%A0%90%E7%B4%84%E6%95%99%E5%AD%B8%E5%85%A8%E6%94%BB%E7%95%A5",
     "timestamp": "2026-12-10T09:51:43.805Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "歐聯｜利物浦遭波圖末段連入兩球反勝　兩主帥下半場調動成分野",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207716462316228608203174.jpeg/IRC8y86p538vL0MU_yIcmmVn0t_WvJY-GXlsRBl5bEQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60420358/%E6%AD%90%E8%81%AF-%E5%88%A9%E7%89%A9%E6%B5%A6%E9%81%AD%E6%B3%A2%E5%9C%96%E6%9C%AB%E6%AE%B5%E9%80%A3%E5%85%A5%E5%85%A9%E7%90%83%E5%8F%8D%E5%8B%9D-%E5%85%A9%E4%B8%BB%E5%B8%A5%E4%B8%8B%E5%8D%8A%E5%A0%B4%E8%AA%BF%E5%8B%95%E6%88%90%E5%88%86%E9%87%8E",
-    "timestamp": "2026-12-10T09:39:02.208Z",
     "strategy": ".content-card__main"
   }
 ];
