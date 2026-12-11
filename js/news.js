@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T04:24:26.316Z
+// Last updated: 2026-12-11T04:39:58.379Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "肝硬化│脫髮、體臭、尿色深如茶？營養師揭肝臟開始變硬的6大警號",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187450688557289472723985.jpeg/2-XjqzmRX4XmypO5pAfEceOBF7yD9SLZTx2J-E8difg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395271/%E8%82%9D%E7%A1%AC%E5%8C%96-%E8%84%AB%E9%AB%AE-%E9%AB%94%E8%87%AD-%E5%B0%BF%E8%89%B2%E6%B7%B1%E5%A6%82%E8%8C%B6-%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8F%AD%E8%82%9D%E8%87%9F%E9%96%8B%E5%A7%8B%E8%AE%8A%E7%A1%AC%E7%9A%846%E5%A4%A7%E8%AD%A6%E8%99%9F",
+    "timestamp": "2026-12-11T04:39:58.379Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長者中醫免費睇8間｜中醫醫院/仁愛堂/東華　針灸推拿$0診金包藥",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-10T21:31:32.200Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-10T21:20:28.619Z",
     "strategy": ".content-card__main"
   }
 ];
