@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T19:45:42.678Z
+// Last updated: 2026-12-11T19:59:38.780Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
+    "timestamp": "2026-12-11T19:59:38.780Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094902945058816497635.jpeg/FwIUuyhIAtO2nVlBjrTNCIwJHl5HkTrDt4fMyLeHzMg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420907/%E9%8D%BE%E5%98%89%E6%AC%A3%E6%9B%BE%E5%90%8C%E6%99%82%E8%B8%A9%E4%B8%89%E5%8A%87%E5%85%A8%E8%BA%AB%E7%94%9F%E8%9B%87-%E9%9C%B8%E6%B0%A3%E5%9B%9E%E6%87%89%E6%AC%A0%E4%B8%80%E5%80%8B%E8%A6%96%E5%90%8E-%E5%93%AA%E8%A3%A1%E6%9C%89%E6%AC%A0%E7%9A%84",
     "timestamp": "2026-12-11T14:23:00.112Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財遇襲亡｜生前為別人煮飯　出事月台擺燒味飯掛滿鮮花悼念",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208173588645941248038217.jpeg/t8MSHIdYQtzRbX1__IfgEHMVb4I1SZn5occU_qHHFP4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421013/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E8%A5%B2%E4%BA%A1-%E7%94%9F%E5%89%8D%E7%82%BA%E5%88%A5%E4%BA%BA%E7%85%AE%E9%A3%AF-%E5%87%BA%E4%BA%8B%E6%9C%88%E5%8F%B0%E6%93%BA%E7%87%92%E5%91%B3%E9%A3%AF%E6%8E%9B%E6%BB%BF%E9%AE%AE%E8%8A%B1%E6%82%BC%E5%BF%B5",
-    "timestamp": "2026-12-11T13:59:36.139Z",
     "strategy": ".content-card__main"
   }
 ];
