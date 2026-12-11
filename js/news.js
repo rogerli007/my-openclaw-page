@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T10:35:12.149Z
+// Last updated: 2026-12-11T10:47:33.811Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "把伊布鑲在牙齒上？韓國工藝師手造寵物小精靈牙飾 致敬色違機制",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208084124963704832201978.jpeg/-35R0O28BhQufaSUCSR-hGkZLL5i0YBiRE54AEROeAA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60420571/%E6%8A%8A%E4%BC%8A%E5%B8%83%E9%91%B2%E5%9C%A8%E7%89%99%E9%BD%92%E4%B8%8A-%E9%9F%93%E5%9C%8B%E5%B7%A5%E8%97%9D%E5%B8%AB%E6%89%8B%E9%80%A0%E5%AF%B5%E7%89%A9%E5%B0%8F%E7%B2%BE%E9%9D%88%E7%89%99%E9%A3%BE-%E8%87%B4%E6%95%AC%E8%89%B2%E9%81%95%E6%A9%9F%E5%88%B6",
+    "timestamp": "2026-12-11T10:47:33.811Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "演藝學院遭冒職員訛稱需廣播器材邀投標　院方收供應商查詢已報警",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208022674735894528609784.png/8bDrh46NfxsqudB43dtbk3hsOgBDm0x4ZztAymc7QMo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60420491/%E9%95%B7%E8%80%85%E6%B4%A5%E8%B2%BC24%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%99%BD%E5%85%A7%E9%9A%9C%E6%89%8B%E8%A1%93%E5%85%8D%E8%B2%BB-%E9%9B%BB%E8%B2%BB4%E6%8A%98-50%E8%A3%9C%E7%89%99-%E9%99%84%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95",
     "timestamp": "2026-12-11T03:42:31.740Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "01獨家揭東涌西站石屎支柱未到頂　廉署拘總承建商項目總監等14人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261107/1195576151746023424290176.jpeg/6CP9k6Eg3OqVuTeS66pABsazrlRtZ6h3oWH9ZqFh_WY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420704/01%E7%8D%A8%E5%AE%B6%E6%8F%AD%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E7%9F%B3%E5%B1%8E%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82-%E5%BB%89%E7%BD%B2%E6%8B%98%E7%B8%BD%E6%89%BF%E5%BB%BA%E5%95%86%E9%A0%85%E7%9B%AE%E7%B8%BD%E7%9B%A3%E7%AD%8914%E4%BA%BA",
-    "timestamp": "2026-12-11T03:25:08.734Z",
     "strategy": ".content-card__main"
   }
 ];
