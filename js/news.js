@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T22:59:09.593Z
+// Last updated: 2026-12-11T23:31:53.645Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "平日久坐週末運動｜死亡風險降32% 　2類人切忌突然劇烈爆汗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207368724173033472713068.jpeg/-ZLwuc4D8jLHLYxNdqLotZ_3dDbCPoF67TtQy-07UMs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418507/%E5%B9%B3%E6%97%A5%E4%B9%85%E5%9D%90%E9%80%B1%E6%9C%AB%E9%81%8B%E5%8B%95-%E6%AD%BB%E4%BA%A1%E9%A2%A8%E9%9A%AA%E9%99%8D32-2%E9%A1%9E%E4%BA%BA%E5%88%87%E5%BF%8C%E7%AA%81%E7%84%B6%E5%8A%87%E7%83%88%E7%88%86%E6%B1%97",
+    "timestamp": "2026-12-11T23:31:53.645Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "基輔汽車爆炸4死包括烏軍將領　烏克蘭指俄方涉事：疑犯出逃國外",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208226850967392256278436.jpeg/gGP1NBgyxcxub0MtEWgd8NjmLM1LKQBrFB9ezBQfXsw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421038/%E8%AD%A6%E5%A4%AA%E5%AD%90%E6%90%97%E9%9D%9E%E6%B3%95%E7%99%BE%E5%AE%B6%E6%A8%82%E8%B3%AD%E5%A0%B4-%E6%AA%A2%E9%80%BE-23%E8%90%AC%E7%B1%8C%E7%A2%BC%E5%92%8C%E7%8F%BE%E9%87%91-6%E4%BA%BA%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-11T17:31:52.108Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警太子搗非法百家樂賭場　檢逾$23萬籌碼和現金　6人被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208226850967392256278436.jpeg/gGP1NBgyxcxub0MtEWgd8NjmLM1LKQBrFB9ezBQfXsw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421038/%E8%AD%A6%E5%A4%AA%E5%AD%90%E6%90%97%E9%9D%9E%E6%B3%95%E7%99%BE%E5%AE%B6%E6%A8%82%E8%B3%AD%E5%A0%B4-%E6%AA%A2%E9%80%BE-23%E8%90%AC%E7%B1%8C%E7%A2%BC%E5%92%8C%E7%8F%BE%E9%87%91-6%E4%BA%BA%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-11T17:20:35.079Z",
     "strategy": ".content-card__main"
   }
 ];
