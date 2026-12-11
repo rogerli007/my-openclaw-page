@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T19:30:56.697Z
+// Last updated: 2026-12-11T19:45:42.678Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
+    "timestamp": "2026-12-11T19:45:42.678Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
     "summary": "",
@@ -155,14 +163,6 @@ const hk01News = [
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421013/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E8%A5%B2%E4%BA%A1-%E7%94%9F%E5%89%8D%E7%82%BA%E5%88%A5%E4%BA%BA%E7%85%AE%E9%A3%AF-%E5%87%BA%E4%BA%8B%E6%9C%88%E5%8F%B0%E6%93%BA%E7%87%92%E5%91%B3%E9%A3%AF%E6%8E%9B%E6%BB%BF%E9%AE%AE%E8%8A%B1%E6%82%BC%E5%BF%B5",
     "timestamp": "2026-12-11T13:59:36.139Z",
     "strategy": ".content-card__main"
-  },
-  {
-    "headline": "無法獲取最新新聞",
-    "summary": "點擊查睇詳情",
-    "image": "https://via.placeholder.com/600x300?text=HK01",
-    "url": "https://www.hk01.com/latest",
-    "timestamp": "2026-12-11T13:48:24.608Z",
-    "strategy": "fallback"
   }
 ];
 
