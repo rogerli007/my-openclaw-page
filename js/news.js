@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T07:23:15.749Z
+// Last updated: 2026-12-11T07:50:08.317Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東涌西站支柱未到頂塞發泡膠　專家：匪夷所思　拆支撐架可致倒塌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208077455990984704812367.jpeg/ueBElH-ndIuG9q8CrqNSCgj5gQRd4-TiAS7IyQEuyMk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420805/%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82%E5%A1%9E%E7%99%BC%E6%B3%A1%E8%86%A0-%E5%B0%88%E5%AE%B6-%E5%8C%AA%E5%A4%B7%E6%89%80%E6%80%9D-%E6%8B%86%E6%94%AF%E6%92%90%E6%9E%B6%E5%8F%AF%E8%87%B4%E5%80%92%E5%A1%8C",
+    "timestamp": "2026-12-11T07:50:08.317Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "邊食飯邊瘦　碳水循環飲食法啟動燃脂　拆解科學原理　附一週食譜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207722150140579840485092.png/Rmkh85sfP0KnN035fmcrt4XEn4Hrvt_iJfVTRSX1U0U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60420371/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87%E6%87%B6%E4%BA%BA%E5%8C%85-%E8%A8%B1%E5%87%B1%E5%8A%89%E5%A5%95%E9%90%B5%E6%94%9C%E6%89%8B%E7%A0%B48%E5%A4%A7%E7%81%AB%E5%A0%B4%E5%A5%87%E6%A1%88-%E7%9B%A4%E9%BB%9E5%E5%A4%A7%E5%BF%85%E7%9C%8B%E4%BA%AE%E9%BB%9E",
     "timestamp": "2026-12-10T23:59:14.038Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "火場追兇懶人包｜許凱劉奕鐵攜手破8大火場奇案　盤點5大必看亮點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207722150140579840485092.png/Rmkh85sfP0KnN035fmcrt4XEn4Hrvt_iJfVTRSX1U0U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60420371/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87%E6%87%B6%E4%BA%BA%E5%8C%85-%E8%A8%B1%E5%87%B1%E5%8A%89%E5%A5%95%E9%90%B5%E6%94%9C%E6%89%8B%E7%A0%B48%E5%A4%A7%E7%81%AB%E5%A0%B4%E5%A5%87%E6%A1%88-%E7%9B%A4%E9%BB%9E5%E5%A4%A7%E5%BF%85%E7%9C%8B%E4%BA%AE%E9%BB%9E",
-    "timestamp": "2026-12-10T23:45:29.522Z",
     "strategy": ".content-card__main"
   }
 ];
