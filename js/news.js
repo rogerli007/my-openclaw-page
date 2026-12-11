@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T10:47:33.811Z
+// Last updated: 2026-12-11T10:59:26.258Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕燈飾2026｜全港10大必去！尖沙咀/灣仔/中環　1個位設市集",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208131992948838400318095.jpeg/I_IX_7VFM_qyVbP-ff0oSQait5r5lhUYlQNQ5ZUDUOU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420832/%E8%81%96%E8%AA%95%E7%87%88%E9%A3%BE2026-%E5%85%A8%E6%B8%AF10%E5%A4%A7%E5%BF%85%E5%8E%BB-%E5%B0%96%E6%B2%99%E5%92%80-%E7%81%A3%E4%BB%94-%E4%B8%AD%E7%92%B0-1%E5%80%8B%E4%BD%8D%E8%A8%AD%E5%B8%82%E9%9B%86",
+    "timestamp": "2026-12-11T10:59:26.258Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "把伊布鑲在牙齒上？韓國工藝師手造寵物小精靈牙飾 致敬色違機制",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207027744550948864825396.jpeg/h5suqYEoOTTBuzCmz4nKkQF851JVGsbo5Ulqe-VJans?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419556/%E6%9D%8E%E7%BE%8E%E6%85%A7%E7%99%BE%E5%84%84%E9%97%8A%E5%A4%AA%E9%9B%B6%E6%9E%B6%E5%AD%90-%E4%BA%8B%E9%9A%94%E4%B8%80%E5%B9%B4%E9%87%8D%E6%93%8D%E6%95%85%E6%A5%AD%E5%AD%B8%E6%A0%A1%E6%93%BA%E6%AA%94%E8%B3%A3%E9%9B%9E%E8%9B%8B%E4%BB%94",
     "timestamp": "2026-12-11T04:01:42.780Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長者津貼24大推介｜白內障手術免費/電費4折/$50補牙｜附申請方法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208022674735894528609784.png/8bDrh46NfxsqudB43dtbk3hsOgBDm0x4ZztAymc7QMo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60420491/%E9%95%B7%E8%80%85%E6%B4%A5%E8%B2%BC24%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%99%BD%E5%85%A7%E9%9A%9C%E6%89%8B%E8%A1%93%E5%85%8D%E8%B2%BB-%E9%9B%BB%E8%B2%BB4%E6%8A%98-50%E8%A3%9C%E7%89%99-%E9%99%84%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95",
-    "timestamp": "2026-12-11T03:42:31.740Z",
     "strategy": ".content-card__main"
   }
 ];
