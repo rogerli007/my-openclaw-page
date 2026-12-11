@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T16:23:17.781Z
+// Last updated: 2026-12-11T16:38:37.819Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "丐幫襲大埔｜陳克勤去信鄧炳強　保安局：行乞者納入境監察名單",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260422/1123593280206934016492168.jpeg/XN3TktQWm2imOzDBgA0DDj9j9KDzHeQUlDfxB7E38Qc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421036/%E4%B8%90%E5%B9%AB%E8%A5%B2%E5%A4%A7%E5%9F%94-%E9%99%B3%E5%85%8B%E5%8B%A4%E5%8E%BB%E4%BF%A1%E9%84%A7%E7%82%B3%E5%BC%B7-%E4%BF%9D%E5%AE%89%E5%B1%80-%E8%A1%8C%E4%B9%9E%E8%80%85%E7%B4%8D%E5%85%A5%E5%A2%83%E7%9B%A3%E5%AF%9F%E5%90%8D%E5%96%AE",
+    "timestamp": "2026-12-11T16:38:37.819Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命｜沙頭角的士男司機車內燒炭　送院不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208084124963704832201978.jpeg/-35R0O28BhQufaSUCSR-hGkZLL5i0YBiRE54AEROeAA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60420571/%E6%8A%8A%E4%BC%8A%E5%B8%83%E9%91%B2%E5%9C%A8%E7%89%99%E9%BD%92%E4%B8%8A-%E9%9F%93%E5%9C%8B%E5%B7%A5%E8%97%9D%E5%B8%AB%E6%89%8B%E9%80%A0%E5%AF%B5%E7%89%A9%E5%B0%8F%E7%B2%BE%E9%9D%88%E7%89%99%E9%A3%BE-%E8%87%B4%E6%95%AC%E8%89%B2%E9%81%95%E6%A9%9F%E5%88%B6",
     "timestamp": "2026-12-11T10:47:33.811Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "演藝學院遭冒職員訛稱需廣播器材邀投標　院方收供應商查詢已報警",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220525/606132917898317824124603.jpeg/cSS_6vY5uyN2RzvsHjpZXyb-tZB9P4jgSovrnkqL654?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420947/%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2%E9%81%AD%E5%86%92%E8%81%B7%E5%93%A1%E8%A8%9B%E7%A8%B1%E9%9C%80%E5%BB%A3%E6%92%AD%E5%99%A8%E6%9D%90%E9%82%80%E6%8A%95%E6%A8%99-%E9%99%A2%E6%96%B9%E6%94%B6%E4%BE%9B%E6%87%89%E5%95%86%E6%9F%A5%E8%A9%A2%E5%B7%B2%E5%A0%B1%E8%AD%A6",
-    "timestamp": "2026-12-11T10:35:12.149Z",
     "strategy": ".content-card__main"
   }
 ];
