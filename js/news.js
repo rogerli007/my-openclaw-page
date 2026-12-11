@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T16:38:37.819Z
+// Last updated: 2026-12-11T16:51:28.394Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港芭蕾舞團港版《胡桃夾子》上演　融入搶包山、天星小輪等元素",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208200013620973568150367.png/F7oWB8wXb9d0xOoqk3oq9jMBRIFBvrQ4R70vQke9L0I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421030/%E9%A6%99%E6%B8%AF%E8%8A%AD%E8%95%BE%E8%88%9E%E5%9C%98%E6%B8%AF%E7%89%88-%E8%83%A1%E6%A1%83%E5%A4%BE%E5%AD%90-%E4%B8%8A%E6%BC%94-%E8%9E%8D%E5%85%A5%E6%90%B6%E5%8C%85%E5%B1%B1-%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA%E7%AD%89%E5%85%83%E7%B4%A0",
+    "timestamp": "2026-12-11T16:51:28.394Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "丐幫襲大埔｜陳克勤去信鄧炳強　保安局：行乞者納入境監察名單",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208131992948838400318095.jpeg/I_IX_7VFM_qyVbP-ff0oSQait5r5lhUYlQNQ5ZUDUOU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420832/%E8%81%96%E8%AA%95%E7%87%88%E9%A3%BE2026-%E5%85%A8%E6%B8%AF10%E5%A4%A7%E5%BF%85%E5%8E%BB-%E5%B0%96%E6%B2%99%E5%92%80-%E7%81%A3%E4%BB%94-%E4%B8%AD%E7%92%B0-1%E5%80%8B%E4%BD%8D%E8%A8%AD%E5%B8%82%E9%9B%86",
     "timestamp": "2026-12-11T10:59:26.258Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "把伊布鑲在牙齒上？韓國工藝師手造寵物小精靈牙飾 致敬色違機制",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208084124963704832201978.jpeg/-35R0O28BhQufaSUCSR-hGkZLL5i0YBiRE54AEROeAA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60420571/%E6%8A%8A%E4%BC%8A%E5%B8%83%E9%91%B2%E5%9C%A8%E7%89%99%E9%BD%92%E4%B8%8A-%E9%9F%93%E5%9C%8B%E5%B7%A5%E8%97%9D%E5%B8%AB%E6%89%8B%E9%80%A0%E5%AF%B5%E7%89%A9%E5%B0%8F%E7%B2%BE%E9%9D%88%E7%89%99%E9%A3%BE-%E8%87%B4%E6%95%AC%E8%89%B2%E9%81%95%E6%A9%9F%E5%88%B6",
-    "timestamp": "2026-12-11T10:47:33.811Z",
     "strategy": ".content-card__main"
   }
 ];
