@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T14:37:59.050Z
+// Last updated: 2026-12-11T14:49:58.549Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "工展會周六開鑼　白花油時隔20多年再次參展　1蚊鮑魚等優惠一覽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208151474828218368451920.jpeg/bcrZvGncuDoh1dP9oqAKCjOnsiMk_pyeMEB1wTBAdcE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420992/%E5%B7%A5%E5%B1%95%E6%9C%83%E5%91%A8%E5%85%AD%E9%96%8B%E9%91%BC-%E7%99%BD%E8%8A%B1%E6%B2%B9%E6%99%82%E9%9A%9420%E5%A4%9A%E5%B9%B4%E5%86%8D%E6%AC%A1%E5%8F%83%E5%B1%95-1%E8%9A%8A%E9%AE%91%E9%AD%9A%E7%AD%89%E5%84%AA%E6%83%A0%E4%B8%80%E8%A6%BD",
+    "timestamp": "2026-12-11T14:49:58.549Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警是個大佬｜楊茜堯談老公羅子溢新劇多親密戲　激動頭暈需人攙扶",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261113/1197927538966401024754261.jpeg/MdTVpxKi0iZmNdBj4Y2Es110bknvJUVVe4mtwnuJrcI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420866/%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E5%A3%9E%F0%A8%8B%A2-%E6%96%B0%E5%A4%A7%E6%A8%93%E5%8D%87%E9%99%8D%E6%A9%9F%E5%B7%B2%E8%AA%BF%E6%9F%A5%E9%A9%97%E6%94%B6-%E6%98%8E%E5%B9%B41%E6%9C%88%E8%B5%B7%E5%95%9F%E7%94%A8%E8%87%A8%E5%BA%8A%E6%9C%8D%E5%8B%99",
     "timestamp": "2026-12-11T08:50:19.903Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "林盛斌於張美妮婚宴醉酒失儀  Bob 再爆內幕：飲到九點三去咗太空",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208091364479209472395618.jpeg/u07lY-Zbq4g7mrhHZxkhFPrmv8kAWNnawZqUs8GalLM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420853/%E6%9E%97%E7%9B%9B%E6%96%8C%E6%96%BC%E5%BC%B5%E7%BE%8E%E5%A6%AE%E5%A9%9A%E5%AE%B4%E9%86%89%E9%85%92%E5%A4%B1%E5%84%80-bob-%E5%86%8D%E7%88%86%E5%85%A7%E5%B9%95-%E9%A3%B2%E5%88%B0%E4%B9%9D%E9%BB%9E%E4%B8%89%E5%8E%BB%E5%92%97%E5%A4%AA%E7%A9%BA",
-    "timestamp": "2026-12-11T08:25:37.973Z",
     "strategy": ".content-card__main"
   }
 ];
