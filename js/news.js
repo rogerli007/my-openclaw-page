@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T22:45:09.848Z
+// Last updated: 2026-12-11T22:59:09.593Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "基輔汽車爆炸4死包括烏軍將領　烏克蘭指俄方涉事：疑犯出逃國外",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208303732907839488497513.jpeg/rm6DoqFhg8xLV69yyHcLEPGgdMHkuuGl2-9Ws9vvVrM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421049/%E5%9F%BA%E8%BC%94%E6%B1%BD%E8%BB%8A%E7%88%86%E7%82%B84%E6%AD%BB%E5%8C%85%E6%8B%AC%E7%83%8F%E8%BB%8D%E5%B0%87%E9%A0%98-%E7%83%8F%E5%85%8B%E8%98%AD%E6%8C%87%E4%BF%84%E6%96%B9%E6%B6%89%E4%BA%8B-%E7%96%91%E7%8A%AF%E5%87%BA%E9%80%83%E5%9C%8B%E5%A4%96",
+    "timestamp": "2026-12-11T22:59:09.593Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "基輔汽車爆炸4死包括烏軍將領　烏克蘭指俄方涉事：疑犯出逃國外",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208226850967392256278436.jpeg/gGP1NBgyxcxub0MtEWgd8NjmLM1LKQBrFB9ezBQfXsw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421038/%E8%AD%A6%E5%A4%AA%E5%AD%90%E6%90%97%E9%9D%9E%E6%B3%95%E7%99%BE%E5%AE%B6%E6%A8%82%E8%B3%AD%E5%A0%B4-%E6%AA%A2%E9%80%BE-23%E8%90%AC%E7%B1%8C%E7%A2%BC%E5%92%8C%E7%8F%BE%E9%87%91-6%E4%BA%BA%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-11T17:20:35.079Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港芭蕾舞團港版《胡桃夾子》上演　融入搶包山、天星小輪等元素",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208200013620973568150367.png/F7oWB8wXb9d0xOoqk3oq9jMBRIFBvrQ4R70vQke9L0I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421030/%E9%A6%99%E6%B8%AF%E8%8A%AD%E8%95%BE%E8%88%9E%E5%9C%98%E6%B8%AF%E7%89%88-%E8%83%A1%E6%A1%83%E5%A4%BE%E5%AD%90-%E4%B8%8A%E6%BC%94-%E8%9E%8D%E5%85%A5%E6%90%B6%E5%8C%85%E5%B1%B1-%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA%E7%AD%89%E5%85%83%E7%B4%A0",
-    "timestamp": "2026-12-11T16:51:28.394Z",
     "strategy": ".content-card__main"
   }
 ];
