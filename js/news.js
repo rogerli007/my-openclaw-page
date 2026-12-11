@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T09:38:21.331Z
+// Last updated: 2026-12-11T09:50:17.114Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "25歲男開戶口助電騙集團洗近$700萬黑錢　警申請加刑終判囚36個月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204952190582525952147980.jpeg/nB72ezF8tTXrYa4WG9XPIAArg_wOPHhiUnCkwVJwpME?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420924/25%E6%AD%B2%E7%94%B7%E9%96%8B%E6%88%B6%E5%8F%A3%E5%8A%A9%E9%9B%BB%E9%A8%99%E9%9B%86%E5%9C%98%E6%B4%97%E8%BF%91-700%E8%90%AC%E9%BB%91%E9%8C%A2-%E8%AD%A6%E7%94%B3%E8%AB%8B%E5%8A%A0%E5%88%91%E7%B5%82%E5%88%A4%E5%9B%9A36%E5%80%8B%E6%9C%88",
+    "timestamp": "2026-12-11T09:50:17.114Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財｜胡錫進讚特朗普罵施襲者畜生　盼美國人「看見華裔悲憤」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231208/809844591934050304271438.jpeg/UPWUb5GZrx4i8-4HpjTUtEgTV9Ey5T4HHkLMSR5CzEk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420666/%E7%BE%8E%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%80%BC%E7%89%B9%E6%9C%97%E6%99%AE%E5%81%9C%E6%88%B0-4%E5%85%B1%E5%92%8C%E9%BB%A8%E4%BA%BA%E5%80%92%E6%88%88%E9%80%9A%E9%81%8E%E4%BC%8A%E6%9C%97%E6%92%A4%E8%BB%8D%E6%B1%BA%E8%AD%B0",
     "timestamp": "2026-12-11T02:27:30.330Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美孚火警｜疑涉及石油氣氣體洩漏　女戶主首當其衝二級燒傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207993454416629760872190.jpeg/G1n5euR73DxTTqfjxwaoYMu9IGnLGHSCqoagi6qGoIs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420657/%E7%BE%8E%E5%AD%9A%E7%81%AB%E8%AD%A6-%E7%96%91%E6%B6%89%E5%8F%8A%E7%9F%B3%E6%B2%B9%E6%B0%A3%E6%B0%A3%E9%AB%94%E6%B4%A9%E6%BC%8F-%E5%A5%B3%E6%88%B6%E4%B8%BB%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D%E4%BA%8C%E7%B4%9A%E7%87%92%E5%82%B7",
-    "timestamp": "2026-12-11T02:02:43.894Z",
     "strategy": ".content-card__main"
   }
 ];
