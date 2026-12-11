@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T09:50:17.114Z
+// Last updated: 2026-12-11T10:22:07.011Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "演藝學院遭冒職員訛稱需廣播器材邀投標　院方收供應商查詢已報警",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220525/606132917898317824124603.jpeg/cSS_6vY5uyN2RzvsHjpZXyb-tZB9P4jgSovrnkqL654?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420947/%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2%E9%81%AD%E5%86%92%E8%81%B7%E5%93%A1%E8%A8%9B%E7%A8%B1%E9%9C%80%E5%BB%A3%E6%92%AD%E5%99%A8%E6%9D%90%E9%82%80%E6%8A%95%E6%A8%99-%E9%99%A2%E6%96%B9%E6%94%B6%E4%BE%9B%E6%87%89%E5%95%86%E6%9F%A5%E8%A9%A2%E5%B7%B2%E5%A0%B1%E8%AD%A6",
+    "timestamp": "2026-12-11T10:22:07.011Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "25歲男開戶口助電騙集團洗近$700萬黑錢　警申請加刑終判囚36個月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208006258133569536192076.jpeg/Irspn0-aWExneAQgFL9XAUWLvSFGW2FZgyybmIMsm5g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420680/%E6%96%B0%E4%B8%96%E7%95%8C%E6%9B%BE%E7%80%89%E9%80%BE15-%E4%BE%9B%E8%82%A1%E9%80%9A%E5%87%BD%E5%86%8D%E5%BB%B6%E8%87%B3%E4%BB%8A%E6%97%A5%E5%AF%84%E7%99%BC-k11-musea%E9%8A%B7%E5%94%AE%E9%A3%86%E5%9B%9B%E6%88%90",
     "timestamp": "2026-12-11T02:51:55.851Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美眾議院逼特朗普停戰　4共和黨人倒戈通過伊朗撤軍決議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20231208/809844591934050304271438.jpeg/UPWUb5GZrx4i8-4HpjTUtEgTV9Ey5T4HHkLMSR5CzEk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420666/%E7%BE%8E%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%80%BC%E7%89%B9%E6%9C%97%E6%99%AE%E5%81%9C%E6%88%B0-4%E5%85%B1%E5%92%8C%E9%BB%A8%E4%BA%BA%E5%80%92%E6%88%88%E9%80%9A%E9%81%8E%E4%BC%8A%E6%9C%97%E6%92%A4%E8%BB%8D%E6%B1%BA%E8%AD%B0",
-    "timestamp": "2026-12-11T02:27:30.330Z",
     "strategy": ".content-card__main"
   }
 ];
