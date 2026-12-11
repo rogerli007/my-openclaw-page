@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T13:59:36.139Z
+// Last updated: 2026-12-11T14:23:00.112Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾嘉欣曾同時踩三劇全身生蛇　霸氣回應欠一個視后：哪裡有欠的",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094902945058816497635.jpeg/FwIUuyhIAtO2nVlBjrTNCIwJHl5HkTrDt4fMyLeHzMg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420907/%E9%8D%BE%E5%98%89%E6%AC%A3%E6%9B%BE%E5%90%8C%E6%99%82%E8%B8%A9%E4%B8%89%E5%8A%87%E5%85%A8%E8%BA%AB%E7%94%9F%E8%9B%87-%E9%9C%B8%E6%B0%A3%E5%9B%9E%E6%87%89%E6%AC%A0%E4%B8%80%E5%80%8B%E8%A6%96%E5%90%8E-%E5%93%AA%E8%A3%A1%E6%9C%89%E6%AC%A0%E7%9A%84",
+    "timestamp": "2026-12-11T14:23:00.112Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財遇襲亡｜生前為別人煮飯　出事月台擺燒味飯掛滿鮮花悼念",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208077455990984704812367.jpeg/ueBElH-ndIuG9q8CrqNSCgj5gQRd4-TiAS7IyQEuyMk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420805/%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82%E5%A1%9E%E7%99%BC%E6%B3%A1%E8%86%A0-%E5%B0%88%E5%AE%B6-%E5%8C%AA%E5%A4%B7%E6%89%80%E6%80%9D-%E6%8B%86%E6%94%AF%E6%92%90%E6%9E%B6%E5%8F%AF%E8%87%B4%E5%80%92%E5%A1%8C",
     "timestamp": "2026-12-11T07:50:08.317Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "邊食飯邊瘦　碳水循環飲食法啟動燃脂　拆解科學原理　附一週食譜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208040684984995840782346.jpeg/elolvHWqD5vwDKHWSDVmBigxJX0VjfLocekOnHHpDpw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60413200/%E9%82%8A%E9%A3%9F%E9%A3%AF%E9%82%8A%E7%98%A6-%E7%A2%B3%E6%B0%B4%E5%BE%AA%E7%92%B0%E9%A3%B2%E9%A3%9F%E6%B3%95%E5%95%9F%E5%8B%95%E7%87%83%E8%84%82-%E6%8B%86%E8%A7%A3%E7%A7%91%E5%AD%B8%E5%8E%9F%E7%90%86-%E9%99%84%E4%B8%80%E9%80%B1%E9%A3%9F%E8%AD%9C",
-    "timestamp": "2026-12-11T07:23:15.749Z",
     "strategy": ".content-card__main"
   }
 ];
