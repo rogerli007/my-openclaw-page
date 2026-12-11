@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T00:39:55.955Z
+// Last updated: 2026-12-11T01:06:58.122Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "【今日當年】最美周芷若周海媚病逝　滿洲鑲白旗「真格格」後裔",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207851819116531712057394.jpeg/GFYyri5lINR1u5bEfcbA-ZyZdWCNr1Byd0BCnndAQp4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420549/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-%E6%9C%80%E7%BE%8E%E5%91%A8%E8%8A%B7%E8%8B%A5%E5%91%A8%E6%B5%B7%E5%AA%9A%E7%97%85%E9%80%9D-%E6%BB%BF%E6%B4%B2%E9%91%B2%E7%99%BD%E6%97%97-%E7%9C%9F%E6%A0%BC%E6%A0%BC-%E5%BE%8C%E8%A3%94",
+    "timestamp": "2026-12-11T01:06:58.122Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "城大商院150萬獎學金招DSE、IB狀元　資助赴哥大兩年學費生活費",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
     "timestamp": "2026-12-10T19:20:04.935Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周潤發4字鼓勵古天樂支持香港電影　現階段多演配角：好少做主角",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
-    "timestamp": "2026-12-10T19:00:14.486Z",
     "strategy": ".content-card__main"
   }
 ];
