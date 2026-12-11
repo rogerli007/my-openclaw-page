@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T02:51:55.851Z
+// Last updated: 2026-12-11T03:25:08.734Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "01獨家揭東涌西站石屎支柱未到頂　廉署拘總承建商項目總監等14人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261107/1195576151746023424290176.jpeg/6CP9k6Eg3OqVuTeS66pABsazrlRtZ6h3oWH9ZqFh_WY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420704/01%E7%8D%A8%E5%AE%B6%E6%8F%AD%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E7%9F%B3%E5%B1%8E%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82-%E5%BB%89%E7%BD%B2%E6%8B%98%E7%B8%BD%E6%89%BF%E5%BB%BA%E5%95%86%E9%A0%85%E7%9B%AE%E7%B8%BD%E7%9B%A3%E7%AD%8914%E4%BA%BA",
+    "timestamp": "2026-12-11T03:25:08.734Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新世界曾瀉逾15%　供股通函再延至今日寄發　K11 MUSEA銷售飆四成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
     "timestamp": "2026-12-10T20:31:44.606Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
-    "timestamp": "2026-12-10T20:20:33.107Z",
     "strategy": ".content-card__main"
   }
 ];
