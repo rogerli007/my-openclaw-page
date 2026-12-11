@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T09:23:17.999Z
+// Last updated: 2026-12-11T09:38:21.331Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財｜胡錫進讚特朗普罵施襲者畜生　盼美國人「看見華裔悲憤」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207658684868464640216085.jpeg/7xL-rd1uFCh_4XZnwpkyYw662ejv5WIQcyG5unMhubo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420909/%E6%A2%81%E5%82%91%E8%B2%A1-%E8%83%A1%E9%8C%AB%E9%80%B2%E8%AE%9A%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%B5%E6%96%BD%E8%A5%B2%E8%80%85%E7%95%9C%E7%94%9F-%E7%9B%BC%E7%BE%8E%E5%9C%8B%E4%BA%BA-%E7%9C%8B%E8%A6%8B%E8%8F%AF%E8%A3%94%E6%82%B2%E6%86%A4",
+    "timestamp": "2026-12-11T09:38:21.331Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WAIC 專場探討網絡安全　專家促以 AI 抗 AI 並強化應變",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207993454416629760872190.jpeg/G1n5euR73DxTTqfjxwaoYMu9IGnLGHSCqoagi6qGoIs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420657/%E7%BE%8E%E5%AD%9A%E7%81%AB%E8%AD%A6-%E7%96%91%E6%B6%89%E5%8F%8A%E7%9F%B3%E6%B2%B9%E6%B0%A3%E6%B0%A3%E9%AB%94%E6%B4%A9%E6%BC%8F-%E5%A5%B3%E6%88%B6%E4%B8%BB%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D%E4%BA%8C%E7%B4%9A%E7%87%92%E5%82%B7",
     "timestamp": "2026-12-11T02:02:43.894Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城亞皆老街4車連環相撞釀兩傷　往旺角方向行車天橋擠塞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207987293478981632681502.jpeg/XOju6hlHHZT6CO-9lUFJoaGwlGYGGHpVN1HbzzdR288?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420648/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E4%BA%9E%E7%9A%86%E8%80%81%E8%A1%974%E8%BB%8A%E9%80%A3%E7%92%B0%E7%9B%B8%E6%92%9E%E9%87%80%E5%85%A9%E5%82%B7-%E5%BE%80%E6%97%BA%E8%A7%92%E6%96%B9%E5%90%91%E8%A1%8C%E8%BB%8A%E5%A4%A9%E6%A9%8B%E6%93%A0%E5%A1%9E",
-    "timestamp": "2026-12-11T01:28:56.432Z",
     "strategy": ".content-card__main"
   }
 ];
