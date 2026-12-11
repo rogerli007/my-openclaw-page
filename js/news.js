@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T17:59:36.794Z
+// Last updated: 2026-12-11T18:24:32.747Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廁紙向外掛定貼牆掛？澳洲學者指貼牆掛易沾大腸桿菌反成播毒溫床",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208238816926633984084592.jpeg/FlS0OKnTP7luXHk81Vu8Y_GRhgxr5bANZJMChmSTAoY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421040/%E5%BB%81%E7%B4%99%E5%90%91%E5%A4%96%E6%8E%9B%E5%AE%9A%E8%B2%BC%E7%89%86%E6%8E%9B-%E6%BE%B3%E6%B4%B2%E5%AD%B8%E8%80%85%E6%8C%87%E8%B2%BC%E7%89%86%E6%8E%9B%E6%98%93%E6%B2%BE%E5%A4%A7%E8%85%B8%E6%A1%BF%E8%8F%8C%E5%8F%8D%E6%88%90%E6%92%AD%E6%AF%92%E6%BA%AB%E5%BA%8A",
+    "timestamp": "2026-12-11T18:24:32.747Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新皇崗口岸對出　3的士串燒相撞　4人受傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208096962742587392521067.jpeg/MAYEf-Jeob3iGcjs93UdbhEw910Cd3i1p6rLWY2qy1k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420851/%E8%91%B5%E5%BB%A3%E6%AF%9B%E5%86%B7%E5%BA%97%E9%84%A7%E5%A9%86%E5%A9%86-%E9%A1%A7%E5%AE%A2%E4%B8%8D%E7%B5%95%E9%80%81%E6%9A%96-%E7%9B%BC%E6%97%A5%E5%BE%8C%E8%AB%8B%E6%95%99%E6%89%8B%E8%97%9D-%E8%B2%BB%E4%BA%8B%E7%95%80%E8%B2%A0%E6%93%94%E4%BD%A2",
     "timestamp": "2026-12-11T12:27:00.092Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Panchi君死前患「小袋蟲病」：由寄生蟲引起　人類也有感染風險",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208144641749159936094685.jpeg/_GKfWCVswM7ziu3cZaeyWs_E5JOQHN1z1WNTDtVjUw4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420977/panchi%E5%90%9B%E6%AD%BB%E5%89%8D%E6%82%A3-%E5%B0%8F%E8%A2%8B%E8%9F%B2%E7%97%85-%E7%94%B1%E5%AF%84%E7%94%9F%E8%9F%B2%E5%BC%95%E8%B5%B7-%E4%BA%BA%E9%A1%9E%E4%B9%9F%E6%9C%89%E6%84%9F%E6%9F%93%E9%A2%A8%E9%9A%AA",
-    "timestamp": "2026-12-11T11:59:10.933Z",
     "strategy": ".content-card__main"
   }
 ];
