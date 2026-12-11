@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T07:50:08.317Z
+// Last updated: 2026-12-11T08:25:37.973Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "林盛斌於張美妮婚宴醉酒失儀  Bob 再爆內幕：飲到九點三去咗太空",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208091364479209472395618.jpeg/u07lY-Zbq4g7mrhHZxkhFPrmv8kAWNnawZqUs8GalLM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420853/%E6%9E%97%E7%9B%9B%E6%96%8C%E6%96%BC%E5%BC%B5%E7%BE%8E%E5%A6%AE%E5%A9%9A%E5%AE%B4%E9%86%89%E9%85%92%E5%A4%B1%E5%84%80-bob-%E5%86%8D%E7%88%86%E5%85%A7%E5%B9%95-%E9%A3%B2%E5%88%B0%E4%B9%9D%E9%BB%9E%E4%B8%89%E5%8E%BB%E5%92%97%E5%A4%AA%E7%A9%BA",
+    "timestamp": "2026-12-11T08:25:37.973Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東涌西站支柱未到頂塞發泡膠　專家：匪夷所思　拆支撐架可致倒塌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207952281966743552602479.jpeg/n08RS0jq0O8Jk0Ci_gu07iOybUByPewOVe7wDVXu8A0?v=w1920r16_9",
     "url": "https://www.hk01.com/DSE%E5%B0%88%E5%8D%80/60420635/%E5%9F%8E%E5%A4%A7%E5%95%86%E9%99%A2150%E8%90%AC%E7%8D%8E%E5%AD%B8%E9%87%91%E6%8B%9Bdse-ib%E7%8B%80%E5%85%83-%E8%B3%87%E5%8A%A9%E8%B5%B4%E5%93%A5%E5%A4%A7%E5%85%A9%E5%B9%B4%E5%AD%B8%E8%B2%BB%E7%94%9F%E6%B4%BB%E8%B2%BB",
     "timestamp": "2026-12-11T00:39:55.955Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "火場追兇懶人包｜許凱劉奕鐵攜手破8大火場奇案　盤點5大必看亮點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207722150140579840485092.png/Rmkh85sfP0KnN035fmcrt4XEn4Hrvt_iJfVTRSX1U0U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60420371/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87%E6%87%B6%E4%BA%BA%E5%8C%85-%E8%A8%B1%E5%87%B1%E5%8A%89%E5%A5%95%E9%90%B5%E6%94%9C%E6%89%8B%E7%A0%B48%E5%A4%A7%E7%81%AB%E5%A0%B4%E5%A5%87%E6%A1%88-%E7%9B%A4%E9%BB%9E5%E5%A4%A7%E5%BF%85%E7%9C%8B%E4%BA%AE%E9%BB%9E",
-    "timestamp": "2026-12-10T23:59:14.038Z",
     "strategy": ".content-card__main"
   }
 ];
