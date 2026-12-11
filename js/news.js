@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T17:31:52.108Z
+// Last updated: 2026-12-11T17:59:36.794Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新皇崗口岸對出　3的士串燒相撞　4人受傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208235194109136896590786.jpeg/0vMDcYvHF1wN7iY18EtvbBEpn5EwZdAj6QIpqOkCKag?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421042/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%B0%8D%E5%87%BA-3%E7%9A%84%E5%A3%AB%E4%B8%B2%E7%87%92%E7%9B%B8%E6%92%9E-4%E4%BA%BA%E5%8F%97%E5%82%B7",
+    "timestamp": "2026-12-11T17:59:36.794Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警太子搗非法百家樂賭場　檢逾$23萬籌碼和現金　6人被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208144641749159936094685.jpeg/_GKfWCVswM7ziu3cZaeyWs_E5JOQHN1z1WNTDtVjUw4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420977/panchi%E5%90%9B%E6%AD%BB%E5%89%8D%E6%82%A3-%E5%B0%8F%E8%A2%8B%E8%9F%B2%E7%97%85-%E7%94%B1%E5%AF%84%E7%94%9F%E8%9F%B2%E5%BC%95%E8%B5%B7-%E4%BA%BA%E9%A1%9E%E4%B9%9F%E6%9C%89%E6%84%9F%E6%9F%93%E9%A2%A8%E9%9A%AA",
     "timestamp": "2026-12-11T11:59:10.933Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油麻地診所遭淋紅油被指減價戰引起　西醫工會︰個別猜測嚴重誤導",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207276288230821888532106.jpeg/O876QyB3DC75bnhXHi3I5oPf1fCj8v0wNsU9HzbFPR8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420918/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E8%A8%BA%E6%89%80%E9%81%AD%E6%B7%8B%E7%B4%85%E6%B2%B9%E8%A2%AB%E6%8C%87%E6%B8%9B%E5%83%B9%E6%88%B0%E5%BC%95%E8%B5%B7-%E8%A5%BF%E9%86%AB%E5%B7%A5%E6%9C%83-%E5%80%8B%E5%88%A5%E7%8C%9C%E6%B8%AC%E5%9A%B4%E9%87%8D%E8%AA%A4%E5%B0%8E",
-    "timestamp": "2026-12-11T11:46:18.804Z",
     "strategy": ".content-card__main"
   }
 ];
