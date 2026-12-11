@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T06:59:06.027Z
+// Last updated: 2026-12-11T07:23:15.749Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "邊食飯邊瘦　碳水循環飲食法啟動燃脂　拆解科學原理　附一週食譜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208040684984995840782346.jpeg/elolvHWqD5vwDKHWSDVmBigxJX0VjfLocekOnHHpDpw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60413200/%E9%82%8A%E9%A3%9F%E9%A3%AF%E9%82%8A%E7%98%A6-%E7%A2%B3%E6%B0%B4%E5%BE%AA%E7%92%B0%E9%A3%B2%E9%A3%9F%E6%B3%95%E5%95%9F%E5%8B%95%E7%87%83%E8%84%82-%E6%8B%86%E8%A7%A3%E7%A7%91%E5%AD%B8%E5%8E%9F%E7%90%86-%E9%99%84%E4%B8%80%E9%80%B1%E9%A3%9F%E8%AD%9C",
+    "timestamp": "2026-12-11T07:23:15.749Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財屍骨未寒　奧斯卡發「美好一天」紐約地鐵歌舞片惹眾怒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207722150140579840485092.png/Rmkh85sfP0KnN035fmcrt4XEn4Hrvt_iJfVTRSX1U0U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60420371/%E7%81%AB%E5%A0%B4%E8%BF%BD%E5%85%87%E6%87%B6%E4%BA%BA%E5%8C%85-%E8%A8%B1%E5%87%B1%E5%8A%89%E5%A5%95%E9%90%B5%E6%94%9C%E6%89%8B%E7%A0%B48%E5%A4%A7%E7%81%AB%E5%A0%B4%E5%A5%87%E6%A1%88-%E7%9B%A4%E9%BB%9E5%E5%A4%A7%E5%BF%85%E7%9C%8B%E4%BA%AE%E9%BB%9E",
     "timestamp": "2026-12-10T23:45:29.522Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角莎莎46歲女偷兩盒值逾$1600面霜　3店員窮追數百米制服",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207764480386142208974835.jpeg/aV0PxTW1X5Q3lBs_K6wn33BeuNQEqIh_1othztaLYc4",
-    "url": "https://www.hk01.com/01TV/60420530/%E6%97%BA%E8%A7%92%E8%8E%8E%E8%8E%8E46%E6%AD%B2%E5%A5%B3%E5%81%B7%E5%85%A9%E7%9B%92%E5%80%BC%E9%80%BE-1600%E9%9D%A2%E9%9C%9C-3%E5%BA%97%E5%93%A1%E7%AA%AE%E8%BF%BD%E6%95%B8%E7%99%BE%E7%B1%B3%E5%88%B6%E6%9C%8D",
-    "timestamp": "2026-12-10T23:20:56.757Z",
     "strategy": ".content-card__main"
   }
 ];
