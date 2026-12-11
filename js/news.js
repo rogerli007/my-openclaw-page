@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T20:33:58.656Z
+// Last updated: 2026-12-11T20:46:07.777Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "行人路擺多袋垃圾變老鼠飯堂　兩鼠出沒覓食　狂奔竄往店舖｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208276375635496960472386.jpeg/HiYAPsZT6O3sgnqz7u5TVn1Rq-fE0nIaKgvAXCoLwFw",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421047/%E8%A1%8C%E4%BA%BA%E8%B7%AF%E6%93%BA%E5%A4%9A%E8%A2%8B%E5%9E%83%E5%9C%BE%E8%AE%8A%E8%80%81%E9%BC%A0%E9%A3%AF%E5%A0%82-%E5%85%A9%E9%BC%A0%E5%87%BA%E6%B2%92%E8%A6%93%E9%A3%9F-%E7%8B%82%E5%A5%94%E7%AB%84%E5%BE%80%E5%BA%97%E8%88%96-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-11T20:46:07.777Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208185147799638016923140.jpeg/M9NazdZj79FBKFYjxKO_lKz5HuW_BBzM60BNQutATUI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421023/%E6%B5%AA%E7%90%B4%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%B3%BD%E4%BA%8B%E6%99%9A%E5%AE%B4-%E5%8D%93%E6%B0%B8%E8%88%88-%E6%8E%A8%E5%8B%95%E8%B3%BD%E9%A6%AC%E6%97%85%E9%81%8A-%E4%B8%8A%E5%80%8B%E9%A6%AC%E5%AD%A3%E5%90%B840%E8%90%AC%E5%AE%A2",
     "timestamp": "2026-12-11T15:22:03.004Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "工展會周六開鑼　白花油時隔20多年再次參展　1蚊鮑魚等優惠一覽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208151474828218368451920.jpeg/bcrZvGncuDoh1dP9oqAKCjOnsiMk_pyeMEB1wTBAdcE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420992/%E5%B7%A5%E5%B1%95%E6%9C%83%E5%91%A8%E5%85%AD%E9%96%8B%E9%91%BC-%E7%99%BD%E8%8A%B1%E6%B2%B9%E6%99%82%E9%9A%9420%E5%A4%9A%E5%B9%B4%E5%86%8D%E6%AC%A1%E5%8F%83%E5%B1%95-1%E8%9A%8A%E9%AE%91%E9%AD%9A%E7%AD%89%E5%84%AA%E6%83%A0%E4%B8%80%E8%A6%BD",
-    "timestamp": "2026-12-11T14:49:58.549Z",
     "strategy": ".content-card__main"
   }
 ];
