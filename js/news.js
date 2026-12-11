@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-10T23:59:14.038Z
+// Last updated: 2026-12-11T00:39:55.955Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "城大商院150萬獎學金招DSE、IB狀元　資助赴哥大兩年學費生活費",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207952281966743552602479.jpeg/n08RS0jq0O8Jk0Ci_gu07iOybUByPewOVe7wDVXu8A0?v=w1920r16_9",
+    "url": "https://www.hk01.com/DSE%E5%B0%88%E5%8D%80/60420635/%E5%9F%8E%E5%A4%A7%E5%95%86%E9%99%A2150%E8%90%AC%E7%8D%8E%E5%AD%B8%E9%87%91%E6%8B%9Bdse-ib%E7%8B%80%E5%85%83-%E8%B3%87%E5%8A%A9%E8%B5%B4%E5%93%A5%E5%A4%A7%E5%85%A9%E5%B9%B4%E5%AD%B8%E8%B2%BB%E7%94%9F%E6%B4%BB%E8%B2%BB",
+    "timestamp": "2026-12-11T00:39:55.955Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "火場追兇懶人包｜許凱劉奕鐵攜手破8大火場奇案　盤點5大必看亮點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
     "timestamp": "2026-12-10T19:00:14.486Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周潤發拋4字鼓勵古天樂支持香港電影 現階段多演配角：好少做主角",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC%E6%8B%8B4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
-    "timestamp": "2026-12-10T18:40:48.070Z",
     "strategy": ".content-card__main"
   }
 ];
