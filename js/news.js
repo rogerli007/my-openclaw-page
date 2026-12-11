@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T21:45:07.840Z
+// Last updated: 2026-12-11T21:59:24.773Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜元朗男子橫過馬路遭綠的撞倒　飛撲車頭冚　腳傷清醒送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208284151329853440761530.jpeg/RafhMmNW9L28zuVK_sog5ytNWwaRgzd-kJ0hPZCdIT0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421048/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E7%94%B7%E5%AD%90%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%B6%A0%E7%9A%84%E6%92%9E%E5%80%92-%E9%A3%9B%E6%92%B2%E8%BB%8A%E9%A0%AD%E5%86%9A-%E8%85%B3%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-11T21:59:24.773Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車Cam｜元朗男子橫過馬路遭綠的撞倒　飛撲車頭冚　腳傷清醒送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208212281402331136310689.jpeg/FqJAVtuEEwwSwbt2EfJ1JXq55Z12kE6pLxDRQRUQ0UE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421034/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E9%A0%AD%E8%A7%92%E7%9A%84%E5%A3%AB%E7%94%B7%E5%8F%B8%E6%A9%9F%E8%BB%8A%E5%85%A7%E7%87%92%E7%82%AD-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-11T16:23:17.781Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深水埗運動場男子猝死｜廁格倒斃近3日　職員屢未發現　警方揭發",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/4438816/org/794c2db904d5e4d936c565be1b90e7ca.jpg/gb9j7QciD4lGrhxIb6S3Q4Ig_pLdBGoAwdzfkMHc35A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421029/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E5%BB%81%E6%A0%BC%E5%80%92%E6%96%83%E8%BF%913%E6%97%A5-%E8%81%B7%E5%93%A1%E5%B1%A2%E6%9C%AA%E7%99%BC%E7%8F%BE-%E8%AD%A6%E6%96%B9%E6%8F%AD%E7%99%BC",
-    "timestamp": "2026-12-11T15:59:06.922Z",
     "strategy": ".content-card__main"
   }
 ];
