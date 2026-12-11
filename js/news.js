@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T11:59:10.933Z
+// Last updated: 2026-12-11T12:27:00.092Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵廣毛冷店鄧婆婆｜顧客不絕送暖　盼日後請教手藝：費事畀負擔佢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208096962742587392521067.jpeg/MAYEf-Jeob3iGcjs93UdbhEw910Cd3i1p6rLWY2qy1k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420851/%E8%91%B5%E5%BB%A3%E6%AF%9B%E5%86%B7%E5%BA%97%E9%84%A7%E5%A9%86%E5%A9%86-%E9%A1%A7%E5%AE%A2%E4%B8%8D%E7%B5%95%E9%80%81%E6%9A%96-%E7%9B%BC%E6%97%A5%E5%BE%8C%E8%AB%8B%E6%95%99%E6%89%8B%E8%97%9D-%E8%B2%BB%E4%BA%8B%E7%95%80%E8%B2%A0%E6%93%94%E4%BD%A2",
+    "timestamp": "2026-12-11T12:27:00.092Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Panchi君死前患「小袋蟲病」：由寄生蟲引起　人類也有感染風險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208046346729164800849751.jpeg/mv68hB49ztmUvxsiY-mNGWSCnSP7WgAB-mtegPprXoA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420675/%E6%A9%99%E7%B4%85%E8%89%B2%E5%A4%A9%E7%A9%BA-%E9%A6%99%E6%B8%AF5%E5%A4%A7%E7%95%B0%E8%B1%A1-%E9%9B%99%E5%A4%AA%E9%99%BD-%E7%B4%85%E8%89%B2%E6%9C%88%E4%BA%AE-%E7%B6%B2%E6%B0%91-%E4%B8%96%E7%95%8C%E6%9C%AB%E6%97%A5",
     "timestamp": "2026-12-11T05:17:35.866Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "NewJeans變二人組回歸出碟！《紐時》爆Minji與Hanni屢求合體遭拒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208027094127218688401876.png/I7m4zkSMcrkup23Uw6xU4X7qsVrlxFBmVko_0lZKP9I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420671/newjeans%E8%AE%8A%E4%BA%8C%E4%BA%BA%E7%B5%84%E5%9B%9E%E6%AD%B8%E5%87%BA%E7%A2%9F-%E7%B4%90%E6%99%82-%E7%88%86minji%E8%88%87hanni%E5%B1%A2%E6%B1%82%E5%90%88%E9%AB%94%E9%81%AD%E6%8B%92",
-    "timestamp": "2026-12-11T04:52:22.938Z",
     "strategy": ".content-card__main"
   }
 ];
