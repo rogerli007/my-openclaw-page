@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T23:31:53.645Z
+// Last updated: 2026-12-11T23:45:20.281Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國密爾沃基市清真寺爆槍擊案1死1傷　槍手遭持槍民眾擊斃｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208323896055435264719584.jpeg/hHGbeT3Vyt5qRxLacYNmpcGZQHtuNBx3x1EkR8dRJEc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421051/%E7%BE%8E%E5%9C%8B%E5%AF%86%E7%88%BE%E6%B2%83%E5%9F%BA%E5%B8%82%E6%B8%85%E7%9C%9F%E5%AF%BA%E7%88%86%E6%A7%8D%E6%93%8A%E6%A1%881%E6%AD%BB1%E5%82%B7-%E6%A7%8D%E6%89%8B%E9%81%AD%E6%8C%81%E6%A7%8D%E6%B0%91%E7%9C%BE%E6%93%8A%E6%96%83-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-11T23:45:20.281Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "平日久坐週末運動｜死亡風險降32% 　2類人切忌突然劇烈爆汗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208235194109136896590786.jpeg/0vMDcYvHF1wN7iY18EtvbBEpn5EwZdAj6QIpqOkCKag?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421042/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%B0%8D%E5%87%BA-3%E7%9A%84%E5%A3%AB%E4%B8%B2%E7%87%92%E7%9B%B8%E6%92%9E-4%E4%BA%BA%E5%8F%97%E5%82%B7",
     "timestamp": "2026-12-11T17:59:36.794Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警太子搗非法百家樂賭場　檢逾$23萬籌碼和現金　6人被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208226850967392256278436.jpeg/gGP1NBgyxcxub0MtEWgd8NjmLM1LKQBrFB9ezBQfXsw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421038/%E8%AD%A6%E5%A4%AA%E5%AD%90%E6%90%97%E9%9D%9E%E6%B3%95%E7%99%BE%E5%AE%B6%E6%A8%82%E8%B3%AD%E5%A0%B4-%E6%AA%A2%E9%80%BE-23%E8%90%AC%E7%B1%8C%E7%A2%BC%E5%92%8C%E7%8F%BE%E9%87%91-6%E4%BA%BA%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-11T17:31:52.108Z",
     "strategy": ".content-card__main"
   }
 ];
