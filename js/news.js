@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T14:23:00.112Z
+// Last updated: 2026-12-11T14:37:59.050Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警是個大佬｜楊茜堯談老公羅子溢新劇多親密戲　激動頭暈需人攙扶",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208171335092539392719832.jpeg/zHXV0h95Z7S6FdxTLdkhUAnaXFxf5MJKUFyykGpcspA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421010/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC-%E6%A5%8A%E8%8C%9C%E5%A0%AF%E8%AB%87%E8%80%81%E5%85%AC%E7%BE%85%E5%AD%90%E6%BA%A2%E6%96%B0%E5%8A%87%E5%A4%9A%E8%A6%AA%E5%AF%86%E6%88%B2-%E6%BF%80%E5%8B%95%E9%A0%AD%E6%9A%88%E9%9C%80%E4%BA%BA%E6%94%99%E6%89%B6",
+    "timestamp": "2026-12-11T14:37:59.050Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鍾嘉欣曾同時踩三劇全身生蛇　霸氣回應欠一個視后：哪裡有欠的",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208091364479209472395618.jpeg/u07lY-Zbq4g7mrhHZxkhFPrmv8kAWNnawZqUs8GalLM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420853/%E6%9E%97%E7%9B%9B%E6%96%8C%E6%96%BC%E5%BC%B5%E7%BE%8E%E5%A6%AE%E5%A9%9A%E5%AE%B4%E9%86%89%E9%85%92%E5%A4%B1%E5%84%80-bob-%E5%86%8D%E7%88%86%E5%85%A7%E5%B9%95-%E9%A3%B2%E5%88%B0%E4%B9%9D%E9%BB%9E%E4%B8%89%E5%8E%BB%E5%92%97%E5%A4%AA%E7%A9%BA",
     "timestamp": "2026-12-11T08:25:37.973Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東涌西站支柱未到頂塞發泡膠　專家：匪夷所思　拆支撐架可致倒塌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208077455990984704812367.jpeg/ueBElH-ndIuG9q8CrqNSCgj5gQRd4-TiAS7IyQEuyMk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420805/%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82%E5%A1%9E%E7%99%BC%E6%B3%A1%E8%86%A0-%E5%B0%88%E5%AE%B6-%E5%8C%AA%E5%A4%B7%E6%89%80%E6%80%9D-%E6%8B%86%E6%94%AF%E6%92%90%E6%9E%B6%E5%8F%AF%E8%87%B4%E5%80%92%E5%A1%8C",
-    "timestamp": "2026-12-11T07:50:08.317Z",
     "strategy": ".content-card__main"
   }
 ];
