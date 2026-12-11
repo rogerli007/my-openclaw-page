@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T15:35:10.679Z
+// Last updated: 2026-12-11T15:47:39.668Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗運動場男子猝死｜廁格倒斃近3日　職員屢未發現　警方揭發",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/4438816/org/794c2db904d5e4d936c565be1b90e7ca.jpg/gb9j7QciD4lGrhxIb6S3Q4Ig_pLdBGoAwdzfkMHc35A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421029/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E5%BB%81%E6%A0%BC%E5%80%92%E6%96%83%E8%BF%913%E6%97%A5-%E8%81%B7%E5%93%A1%E5%B1%A2%E6%9C%AA%E7%99%BC%E7%8F%BE-%E8%AD%A6%E6%96%B9%E6%8F%AD%E7%99%BC",
+    "timestamp": "2026-12-11T15:47:39.668Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "浪琴香港國際賽事晚宴　卓永興：推動賽馬旅遊　上個馬季吸40萬客",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204952190582525952147980.jpeg/nB72ezF8tTXrYa4WG9XPIAArg_wOPHhiUnCkwVJwpME?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420924/25%E6%AD%B2%E7%94%B7%E9%96%8B%E6%88%B6%E5%8F%A3%E5%8A%A9%E9%9B%BB%E9%A8%99%E9%9B%86%E5%9C%98%E6%B4%97%E8%BF%91-700%E8%90%AC%E9%BB%91%E9%8C%A2-%E8%AD%A6%E7%94%B3%E8%AB%8B%E5%8A%A0%E5%88%91%E7%B5%82%E5%88%A4%E5%9B%9A36%E5%80%8B%E6%9C%88",
     "timestamp": "2026-12-11T09:50:17.114Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財｜胡錫進讚特朗普罵施襲者畜生　盼美國人「看見華裔悲憤」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207658684868464640216085.jpeg/7xL-rd1uFCh_4XZnwpkyYw662ejv5WIQcyG5unMhubo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60420909/%E6%A2%81%E5%82%91%E8%B2%A1-%E8%83%A1%E9%8C%AB%E9%80%B2%E8%AE%9A%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%B5%E6%96%BD%E8%A5%B2%E8%80%85%E7%95%9C%E7%94%9F-%E7%9B%BC%E7%BE%8E%E5%9C%8B%E4%BA%BA-%E7%9C%8B%E8%A6%8B%E8%8F%AF%E8%A3%94%E6%82%B2%E6%86%A4",
-    "timestamp": "2026-12-11T09:38:21.331Z",
     "strategy": ".content-card__main"
   }
 ];
