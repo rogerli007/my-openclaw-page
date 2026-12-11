@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T08:50:19.903Z
+// Last updated: 2026-12-11T09:23:17.999Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WAIC 專場探討網絡安全　專家促以 AI 抗 AI 並強化應變",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208057284484141056596820.jpeg/qmLQD0tiNcBcoVflAxcF98zG8SZ6fNXI-rCd5PqwneQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60420711/waic-%E5%B0%88%E5%A0%B4%E6%8E%A2%E8%A8%8E%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8-%E5%B0%88%E5%AE%B6%E4%BF%83%E4%BB%A5-ai-%E6%8A%97-ai-%E4%B8%A6%E5%BC%B7%E5%8C%96%E6%87%89%E8%AE%8A",
+    "timestamp": "2026-12-11T09:23:17.999Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "瑪麗醫院壞𨋢｜新大樓升降機已調查驗收　明年1月起啟用臨床服務",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207987293478981632681502.jpeg/XOju6hlHHZT6CO-9lUFJoaGwlGYGGHpVN1HbzzdR288?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420648/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E4%BA%9E%E7%9A%86%E8%80%81%E8%A1%974%E8%BB%8A%E9%80%A3%E7%92%B0%E7%9B%B8%E6%92%9E%E9%87%80%E5%85%A9%E5%82%B7-%E5%BE%80%E6%97%BA%E8%A7%92%E6%96%B9%E5%90%91%E8%A1%8C%E8%BB%8A%E5%A4%A9%E6%A9%8B%E6%93%A0%E5%A1%9E",
     "timestamp": "2026-12-11T01:28:56.432Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "【今日當年】最美周芷若周海媚病逝　滿洲鑲白旗「真格格」後裔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207851819116531712057394.jpeg/GFYyri5lINR1u5bEfcbA-ZyZdWCNr1Byd0BCnndAQp4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420549/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-%E6%9C%80%E7%BE%8E%E5%91%A8%E8%8A%B7%E8%8B%A5%E5%91%A8%E6%B5%B7%E5%AA%9A%E7%97%85%E9%80%9D-%E6%BB%BF%E6%B4%B2%E9%91%B2%E7%99%BD%E6%97%97-%E7%9C%9F%E6%A0%BC%E6%A0%BC-%E5%BE%8C%E8%A3%94",
-    "timestamp": "2026-12-11T01:06:58.122Z",
     "strategy": ".content-card__main"
   }
 ];
