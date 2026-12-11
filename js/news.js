@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T14:49:58.549Z
+// Last updated: 2026-12-11T15:22:03.004Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "浪琴香港國際賽事晚宴　卓永興：推動賽馬旅遊　上個馬季吸40萬客",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208185147799638016923140.jpeg/M9NazdZj79FBKFYjxKO_lKz5HuW_BBzM60BNQutATUI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421023/%E6%B5%AA%E7%90%B4%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%B3%BD%E4%BA%8B%E6%99%9A%E5%AE%B4-%E5%8D%93%E6%B0%B8%E8%88%88-%E6%8E%A8%E5%8B%95%E8%B3%BD%E9%A6%AC%E6%97%85%E9%81%8A-%E4%B8%8A%E5%80%8B%E9%A6%AC%E5%AD%A3%E5%90%B840%E8%90%AC%E5%AE%A2",
+    "timestamp": "2026-12-11T15:22:03.004Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "工展會周六開鑼　白花油時隔20多年再次參展　1蚊鮑魚等優惠一覽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208057284484141056596820.jpeg/qmLQD0tiNcBcoVflAxcF98zG8SZ6fNXI-rCd5PqwneQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60420711/waic-%E5%B0%88%E5%A0%B4%E6%8E%A2%E8%A8%8E%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8-%E5%B0%88%E5%AE%B6%E4%BF%83%E4%BB%A5-ai-%E6%8A%97-ai-%E4%B8%A6%E5%BC%B7%E5%8C%96%E6%87%89%E8%AE%8A",
     "timestamp": "2026-12-11T09:23:17.999Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "瑪麗醫院壞𨋢｜新大樓升降機已調查驗收　明年1月起啟用臨床服務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261113/1197927538966401024754261.jpeg/MdTVpxKi0iZmNdBj4Y2Es110bknvJUVVe4mtwnuJrcI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420866/%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E5%A3%9E%F0%A8%8B%A2-%E6%96%B0%E5%A4%A7%E6%A8%93%E5%8D%87%E9%99%8D%E6%A9%9F%E5%B7%B2%E8%AA%BF%E6%9F%A5%E9%A9%97%E6%94%B6-%E6%98%8E%E5%B9%B41%E6%9C%88%E8%B5%B7%E5%95%9F%E7%94%A8%E8%87%A8%E5%BA%8A%E6%9C%8D%E5%8B%99",
-    "timestamp": "2026-12-11T08:50:19.903Z",
     "strategy": ".content-card__main"
   }
 ];
