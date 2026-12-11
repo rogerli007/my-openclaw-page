@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T06:31:00.741Z
+// Last updated: 2026-12-11T06:59:06.027Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財屍骨未寒　奧斯卡發「美好一天」紐約地鐵歌舞片惹眾怒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207998428924088320146235.jpeg/vibQzvf9u8xVbGVKj0a77Z-KDplCbAO05SMMkeUjDJE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420791/%E6%A2%81%E5%82%91%E8%B2%A1%E5%B1%8D%E9%AA%A8%E6%9C%AA%E5%AF%92-%E5%A5%A7%E6%96%AF%E5%8D%A1%E7%99%BC-%E7%BE%8E%E5%A5%BD%E4%B8%80%E5%A4%A9-%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E6%AD%8C%E8%88%9E%E7%89%87%E6%83%B9%E7%9C%BE%E6%80%92",
+    "timestamp": "2026-12-11T06:59:06.027Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東涌西站支柱未到頂　廉署揭承辦商發泡膠填窿　正查有否金錢轇轕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207764480386142208974835.jpeg/aV0PxTW1X5Q3lBs_K6wn33BeuNQEqIh_1othztaLYc4",
     "url": "https://www.hk01.com/01TV/60420530/%E6%97%BA%E8%A7%92%E8%8E%8E%E8%8E%8E46%E6%AD%B2%E5%A5%B3%E5%81%B7%E5%85%A9%E7%9B%92%E5%80%BC%E9%80%BE-1600%E9%9D%A2%E9%9C%9C-3%E5%BA%97%E5%93%A1%E7%AA%AE%E8%BF%BD%E6%95%B8%E7%99%BE%E7%B1%B3%E5%88%B6%E6%9C%8D",
     "timestamp": "2026-12-10T23:20:56.757Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美孚新邨二期大廈搭棚架　單位傳出爆炸聲玻璃窗飛脫　兩人受傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207946966357512192680952.jpeg/SOlXmg9MOo31fPatJEsgU8H79TkcVejvvhG7aIQRu2g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420634/%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8%E4%BA%8C%E6%9C%9F%E5%A4%A7%E5%BB%88%E6%90%AD%E6%A3%9A%E6%9E%B6-%E5%96%AE%E4%BD%8D%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2%E7%8E%BB%E7%92%83%E7%AA%97%E9%A3%9B%E8%84%AB-%E5%85%A9%E4%BA%BA%E5%8F%97%E5%82%B7",
-    "timestamp": "2026-12-10T22:59:47.992Z",
     "strategy": ".content-card__main"
   }
 ];
