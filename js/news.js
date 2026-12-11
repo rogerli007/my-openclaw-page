@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T11:46:18.804Z
+// Last updated: 2026-12-11T11:59:10.933Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Panchi君死前患「小袋蟲病」：由寄生蟲引起　人類也有感染風險",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208144641749159936094685.jpeg/_GKfWCVswM7ziu3cZaeyWs_E5JOQHN1z1WNTDtVjUw4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420977/panchi%E5%90%9B%E6%AD%BB%E5%89%8D%E6%82%A3-%E5%B0%8F%E8%A2%8B%E8%9F%B2%E7%97%85-%E7%94%B1%E5%AF%84%E7%94%9F%E8%9F%B2%E5%BC%95%E8%B5%B7-%E4%BA%BA%E9%A1%9E%E4%B9%9F%E6%9C%89%E6%84%9F%E6%9F%93%E9%A2%A8%E9%9A%AA",
+    "timestamp": "2026-12-11T11:59:10.933Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油麻地診所遭淋紅油被指減價戰引起　西醫工會︰個別猜測嚴重誤導",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208027094127218688401876.png/I7m4zkSMcrkup23Uw6xU4X7qsVrlxFBmVko_0lZKP9I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420671/newjeans%E8%AE%8A%E4%BA%8C%E4%BA%BA%E7%B5%84%E5%9B%9E%E6%AD%B8%E5%87%BA%E7%A2%9F-%E7%B4%90%E6%99%82-%E7%88%86minji%E8%88%87hanni%E5%B1%A2%E6%B1%82%E5%90%88%E9%AB%94%E9%81%AD%E6%8B%92",
     "timestamp": "2026-12-11T04:52:22.938Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "肝硬化│脫髮、體臭、尿色深如茶？營養師揭肝臟開始變硬的6大警號",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187450688557289472723985.jpeg/2-XjqzmRX4XmypO5pAfEceOBF7yD9SLZTx2J-E8difg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395271/%E8%82%9D%E7%A1%AC%E5%8C%96-%E8%84%AB%E9%AB%AE-%E9%AB%94%E8%87%AD-%E5%B0%BF%E8%89%B2%E6%B7%B1%E5%A6%82%E8%8C%B6-%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8F%AD%E8%82%9D%E8%87%9F%E9%96%8B%E5%A7%8B%E8%AE%8A%E7%A1%AC%E7%9A%846%E5%A4%A7%E8%AD%A6%E8%99%9F",
-    "timestamp": "2026-12-11T04:39:58.379Z",
     "strategy": ".content-card__main"
   }
 ];
