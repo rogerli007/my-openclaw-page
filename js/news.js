@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T01:06:58.122Z
+// Last updated: 2026-12-11T01:28:56.432Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城亞皆老街4車連環相撞釀兩傷　往旺角方向行車天橋擠塞",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207987293478981632681502.jpeg/XOju6hlHHZT6CO-9lUFJoaGwlGYGGHpVN1HbzzdR288?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420648/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E4%BA%9E%E7%9A%86%E8%80%81%E8%A1%974%E8%BB%8A%E9%80%A3%E7%92%B0%E7%9B%B8%E6%92%9E%E9%87%80%E5%85%A9%E5%82%B7-%E5%BE%80%E6%97%BA%E8%A7%92%E6%96%B9%E5%90%91%E8%A1%8C%E8%BB%8A%E5%A4%A9%E6%A9%8B%E6%93%A0%E5%A1%9E",
+    "timestamp": "2026-12-11T01:28:56.432Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【今日當年】最美周芷若周海媚病逝　滿洲鑲白旗「真格格」後裔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
     "timestamp": "2026-12-10T19:31:18.648Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周潤發4字鼓勵古天樂支持香港電影　現階段多演配角：好少做主角",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
-    "timestamp": "2026-12-10T19:20:04.935Z",
     "strategy": ".content-card__main"
   }
 ];
