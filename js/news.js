@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T20:59:00.679Z
+// Last updated: 2026-12-11T21:30:51.447Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜元朗男子橫過馬路遭綠的撞倒　飛撲車頭冚　腳傷清醒送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208284151329853440761530.jpeg/RafhMmNW9L28zuVK_sog5ytNWwaRgzd-kJ0hPZCdIT0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421048/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E7%94%B7%E5%AD%90%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%B6%A0%E7%9A%84%E6%92%9E%E5%80%92-%E9%A3%9B%E6%92%B2%E8%BB%8A%E9%A0%AD%E5%86%9A-%E8%85%B3%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-11T21:30:51.447Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜特朗普：疑犯僅12歲卻深夜在街遊蕩　父母有在管嗎？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/4438816/org/794c2db904d5e4d936c565be1b90e7ca.jpg/gb9j7QciD4lGrhxIb6S3Q4Ig_pLdBGoAwdzfkMHc35A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421029/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E5%BB%81%E6%A0%BC%E5%80%92%E6%96%83%E8%BF%913%E6%97%A5-%E8%81%B7%E5%93%A1%E5%B1%A2%E6%9C%AA%E7%99%BC%E7%8F%BE-%E8%AD%A6%E6%96%B9%E6%8F%AD%E7%99%BC",
     "timestamp": "2026-12-11T15:47:39.668Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "浪琴香港國際賽事晚宴　卓永興：推動賽馬旅遊　上個馬季吸40萬客",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208185147799638016923140.jpeg/M9NazdZj79FBKFYjxKO_lKz5HuW_BBzM60BNQutATUI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421023/%E6%B5%AA%E7%90%B4%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%B3%BD%E4%BA%8B%E6%99%9A%E5%AE%B4-%E5%8D%93%E6%B0%B8%E8%88%88-%E6%8E%A8%E5%8B%95%E8%B3%BD%E9%A6%AC%E6%97%85%E9%81%8A-%E4%B8%8A%E5%80%8B%E9%A6%AC%E5%AD%A3%E5%90%B840%E8%90%AC%E5%AE%A2",
-    "timestamp": "2026-12-11T15:35:10.679Z",
     "strategy": ".content-card__main"
   }
 ];
