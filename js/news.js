@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T03:25:08.734Z
+// Last updated: 2026-12-11T03:42:31.740Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長者津貼24大推介｜白內障手術免費/電費4折/$50補牙｜附申請方法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208022674735894528609784.png/8bDrh46NfxsqudB43dtbk3hsOgBDm0x4ZztAymc7QMo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60420491/%E9%95%B7%E8%80%85%E6%B4%A5%E8%B2%BC24%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%99%BD%E5%85%A7%E9%9A%9C%E6%89%8B%E8%A1%93%E5%85%8D%E8%B2%BB-%E9%9B%BB%E8%B2%BB4%E6%8A%98-50%E8%A3%9C%E7%89%99-%E9%99%84%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95",
+    "timestamp": "2026-12-11T03:42:31.740Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "01獨家揭東涌西站石屎支柱未到頂　廉署拘總承建商項目總監等14人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
     "timestamp": "2026-12-10T20:46:00.974Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
-    "timestamp": "2026-12-10T20:31:44.606Z",
     "strategy": ".content-card__main"
   }
 ];
