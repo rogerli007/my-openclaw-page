@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T23:45:20.281Z
+// Last updated: 2026-12-11T23:58:59.127Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門兩私家車相撞毀交通燈及路牌　一車四輪朝天　司機受傷送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208325400124461056842693.jpeg/7lRUyGBcAhdExOKOvwmdq9I6fhmZL7twGV5c0BleXNA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421052/%E5%B1%AF%E9%96%80%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E6%AF%80%E4%BA%A4%E9%80%9A%E7%87%88%E5%8F%8A%E8%B7%AF%E7%89%8C-%E4%B8%80%E8%BB%8A%E5%9B%9B%E8%BC%AA%E6%9C%9D%E5%A4%A9-%E5%8F%B8%E6%A9%9F%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-11T23:58:59.127Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國密爾沃基市清真寺爆槍擊案1死1傷　槍手遭持槍民眾擊斃｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208238816926633984084592.jpeg/FlS0OKnTP7luXHk81Vu8Y_GRhgxr5bANZJMChmSTAoY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421040/%E5%BB%81%E7%B4%99%E5%90%91%E5%A4%96%E6%8E%9B%E5%AE%9A%E8%B2%BC%E7%89%86%E6%8E%9B-%E6%BE%B3%E6%B4%B2%E5%AD%B8%E8%80%85%E6%8C%87%E8%B2%BC%E7%89%86%E6%8E%9B%E6%98%93%E6%B2%BE%E5%A4%A7%E8%85%B8%E6%A1%BF%E8%8F%8C%E5%8F%8D%E6%88%90%E6%92%AD%E6%AF%92%E6%BA%AB%E5%BA%8A",
     "timestamp": "2026-12-11T18:24:32.747Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新皇崗口岸對出　3的士串燒相撞　4人受傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208235194109136896590786.jpeg/0vMDcYvHF1wN7iY18EtvbBEpn5EwZdAj6QIpqOkCKag?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421042/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%B0%8D%E5%87%BA-3%E7%9A%84%E5%A3%AB%E4%B8%B2%E7%87%92%E7%9B%B8%E6%92%9E-4%E4%BA%BA%E5%8F%97%E5%82%B7",
-    "timestamp": "2026-12-11T17:59:36.794Z",
     "strategy": ".content-card__main"
   }
 ];
