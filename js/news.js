@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T08:25:37.973Z
+// Last updated: 2026-12-11T08:50:19.903Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "瑪麗醫院壞𨋢｜新大樓升降機已調查驗收　明年1月起啟用臨床服務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261113/1197927538966401024754261.jpeg/MdTVpxKi0iZmNdBj4Y2Es110bknvJUVVe4mtwnuJrcI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420866/%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E5%A3%9E%F0%A8%8B%A2-%E6%96%B0%E5%A4%A7%E6%A8%93%E5%8D%87%E9%99%8D%E6%A9%9F%E5%B7%B2%E8%AA%BF%E6%9F%A5%E9%A9%97%E6%94%B6-%E6%98%8E%E5%B9%B41%E6%9C%88%E8%B5%B7%E5%95%9F%E7%94%A8%E8%87%A8%E5%BA%8A%E6%9C%8D%E5%8B%99",
+    "timestamp": "2026-12-11T08:50:19.903Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "林盛斌於張美妮婚宴醉酒失儀  Bob 再爆內幕：飲到九點三去咗太空",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207851819116531712057394.jpeg/GFYyri5lINR1u5bEfcbA-ZyZdWCNr1Byd0BCnndAQp4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420549/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-%E6%9C%80%E7%BE%8E%E5%91%A8%E8%8A%B7%E8%8B%A5%E5%91%A8%E6%B5%B7%E5%AA%9A%E7%97%85%E9%80%9D-%E6%BB%BF%E6%B4%B2%E9%91%B2%E7%99%BD%E6%97%97-%E7%9C%9F%E6%A0%BC%E6%A0%BC-%E5%BE%8C%E8%A3%94",
     "timestamp": "2026-12-11T01:06:58.122Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "城大商院150萬獎學金招DSE、IB狀元　資助赴哥大兩年學費生活費",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207952281966743552602479.jpeg/n08RS0jq0O8Jk0Ci_gu07iOybUByPewOVe7wDVXu8A0?v=w1920r16_9",
-    "url": "https://www.hk01.com/DSE%E5%B0%88%E5%8D%80/60420635/%E5%9F%8E%E5%A4%A7%E5%95%86%E9%99%A2150%E8%90%AC%E7%8D%8E%E5%AD%B8%E9%87%91%E6%8B%9Bdse-ib%E7%8B%80%E5%85%83-%E8%B3%87%E5%8A%A9%E8%B5%B4%E5%93%A5%E5%A4%A7%E5%85%A9%E5%B9%B4%E5%AD%B8%E8%B2%BB%E7%94%9F%E6%B4%BB%E8%B2%BB",
-    "timestamp": "2026-12-11T00:39:55.955Z",
     "strategy": ".content-card__main"
   }
 ];
