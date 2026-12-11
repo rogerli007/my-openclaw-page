@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T01:28:56.432Z
+// Last updated: 2026-12-11T02:02:43.894Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美孚火警｜疑涉及石油氣氣體洩漏　女戶主首當其衝二級燒傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207993454416629760872190.jpeg/G1n5euR73DxTTqfjxwaoYMu9IGnLGHSCqoagi6qGoIs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420657/%E7%BE%8E%E5%AD%9A%E7%81%AB%E8%AD%A6-%E7%96%91%E6%B6%89%E5%8F%8A%E7%9F%B3%E6%B2%B9%E6%B0%A3%E6%B0%A3%E9%AB%94%E6%B4%A9%E6%BC%8F-%E5%A5%B3%E6%88%B6%E4%B8%BB%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D%E4%BA%8C%E7%B4%9A%E7%87%92%E5%82%B7",
+    "timestamp": "2026-12-11T02:02:43.894Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城亞皆老街4車連環相撞釀兩傷　往旺角方向行車天橋擠塞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207891989220036608915278.jpeg/ncvNNESYQp7a2OocZs8XLbzyd-JuX1zpzyNw6c8jcOk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420626/%E5%B0%96%E6%B2%99%E5%92%80%E7%94%B7%E6%89%AE%E8%A8%826%E9%83%A8%E6%89%8B%E6%A9%9F%E5%80%BC-3-6%E8%90%AC-%E6%8F%90%E4%BE%9B%E8%99%9B%E5%81%87%E4%BB%98%E6%AC%BE%E8%AD%89%E6%98%8E-%E8%81%B7%E5%93%A1%E5%A0%B1%E6%A1%88%E6%8B%89%E4%BA%BA",
     "timestamp": "2026-12-10T19:45:55.042Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周潤發4字鼓勵古天樂支持香港電影　現階段多演配角：好少做主角",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207882410763489280539014.jpeg/lbdwqRON28SLWIOYZdvjqAZ2GlsKJwFmh-QSO73kEjs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420614/%E5%91%A8%E6%BD%A4%E7%99%BC4%E5%AD%97%E9%BC%93%E5%8B%B5%E5%8F%A4%E5%A4%A9%E6%A8%82%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E5%A4%9A%E6%BC%94%E9%85%8D%E8%A7%92-%E5%A5%BD%E5%B0%91%E5%81%9A%E4%B8%BB%E8%A7%92",
-    "timestamp": "2026-12-10T19:31:18.648Z",
     "strategy": ".content-card__main"
   }
 ];
