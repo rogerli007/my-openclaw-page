@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T02:02:43.894Z
+// Last updated: 2026-12-11T02:27:30.330Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美眾議院逼特朗普停戰　4共和黨人倒戈通過伊朗撤軍決議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231208/809844591934050304271438.jpeg/UPWUb5GZrx4i8-4HpjTUtEgTV9Ey5T4HHkLMSR5CzEk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420666/%E7%BE%8E%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%80%BC%E7%89%B9%E6%9C%97%E6%99%AE%E5%81%9C%E6%88%B0-4%E5%85%B1%E5%92%8C%E9%BB%A8%E4%BA%BA%E5%80%92%E6%88%88%E9%80%9A%E9%81%8E%E4%BC%8A%E6%9C%97%E6%92%A4%E8%BB%8D%E6%B1%BA%E8%AD%B0",
+    "timestamp": "2026-12-11T02:27:30.330Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美孚火警｜疑涉及石油氣氣體洩漏　女戶主首當其衝二級燒傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
     "timestamp": "2026-12-10T19:59:25.578Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尖沙咀男扮訂6部手機值$3.6萬　提供虛假付款證明　職員報案拉人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207891989220036608915278.jpeg/ncvNNESYQp7a2OocZs8XLbzyd-JuX1zpzyNw6c8jcOk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420626/%E5%B0%96%E6%B2%99%E5%92%80%E7%94%B7%E6%89%AE%E8%A8%826%E9%83%A8%E6%89%8B%E6%A9%9F%E5%80%BC-3-6%E8%90%AC-%E6%8F%90%E4%BE%9B%E8%99%9B%E5%81%87%E4%BB%98%E6%AC%BE%E8%AD%89%E6%98%8E-%E8%81%B7%E5%93%A1%E5%A0%B1%E6%A1%88%E6%8B%89%E4%BA%BA",
-    "timestamp": "2026-12-10T19:45:55.042Z",
     "strategy": ".content-card__main"
   }
 ];
