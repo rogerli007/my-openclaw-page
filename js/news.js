@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T18:24:32.747Z
+// Last updated: 2026-12-11T18:40:23.956Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廁紙向外掛定貼牆掛？澳洲學者指貼牆掛易沾大腸桿菌反成播毒溫床",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208238816926633984084592.jpeg/FlS0OKnTP7luXHk81Vu8Y_GRhgxr5bANZJMChmSTAoY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421040/%E5%BB%81%E7%B4%99%E5%90%91%E5%A4%96%E6%8E%9B%E5%AE%9A%E8%B2%BC%E7%89%86%E6%8E%9B-%E6%BE%B3%E6%B4%B2%E5%AD%B8%E8%80%85%E6%8C%87%E8%B2%BC%E7%89%86%E6%8E%9B%E6%98%93%E6%B2%BE%E5%A4%A7%E8%85%B8%E6%A1%BF%E8%8F%8C%E5%8F%8D%E6%88%90%E6%92%AD%E6%AF%92%E6%BA%AB%E5%BA%8A",
+    "timestamp": "2026-12-11T18:40:23.956Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廁紙向外掛定貼牆掛？澳洲學者指貼牆掛易沾大腸桿菌反成播毒溫床",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208084877526700032059143.jpeg/8SYZbQ9kqCqxpvckiAbIQwEYRD0no9ob-OqNZfjqjWU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60420839/%E4%B8%AD%E9%86%AB%E8%A8%BA%E6%89%80%E6%8E%A8%E8%96%A6-%E8%82%8C%E6%BA%90%E4%B8%AD%E9%86%AB%E8%BA%AB%E9%AB%94%E8%AA%BF%E7%90%86-%E7%BE%8E%E9%A1%8F%E9%87%9D%E5%85%BC%E5%82%99-%E4%B8%AD%E8%A5%BF%E5%90%88%E7%92%A7-%E5%8F%A3%E7%A2%91%E6%A5%B5%E4%BD%B3",
     "timestamp": "2026-12-11T12:53:33.348Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵廣毛冷店鄧婆婆｜顧客不絕送暖　盼日後請教手藝：費事畀負擔佢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208096962742587392521067.jpeg/MAYEf-Jeob3iGcjs93UdbhEw910Cd3i1p6rLWY2qy1k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420851/%E8%91%B5%E5%BB%A3%E6%AF%9B%E5%86%B7%E5%BA%97%E9%84%A7%E5%A9%86%E5%A9%86-%E9%A1%A7%E5%AE%A2%E4%B8%8D%E7%B5%95%E9%80%81%E6%9A%96-%E7%9B%BC%E6%97%A5%E5%BE%8C%E8%AB%8B%E6%95%99%E6%89%8B%E8%97%9D-%E8%B2%BB%E4%BA%8B%E7%95%80%E8%B2%A0%E6%93%94%E4%BD%A2",
-    "timestamp": "2026-12-11T12:27:00.092Z",
     "strategy": ".content-card__main"
   }
 ];
