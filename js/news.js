@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T04:52:22.938Z
+// Last updated: 2026-12-11T05:17:35.866Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "橙紅色天空｜香港5大異象　雙太陽＋紅色月亮　網民：世界末日？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208046346729164800849751.jpeg/mv68hB49ztmUvxsiY-mNGWSCnSP7WgAB-mtegPprXoA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420675/%E6%A9%99%E7%B4%85%E8%89%B2%E5%A4%A9%E7%A9%BA-%E9%A6%99%E6%B8%AF5%E5%A4%A7%E7%95%B0%E8%B1%A1-%E9%9B%99%E5%A4%AA%E9%99%BD-%E7%B4%85%E8%89%B2%E6%9C%88%E4%BA%AE-%E7%B6%B2%E6%B0%91-%E4%B8%96%E7%95%8C%E6%9C%AB%E6%97%A5",
+    "timestamp": "2026-12-11T05:17:35.866Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "NewJeans變二人組回歸出碟！《紐時》爆Minji與Hanni屢求合體遭拒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-10T21:59:49.412Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-10T21:46:02.637Z",
     "strategy": ".content-card__main"
   }
 ];
