@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T13:22:10.018Z
+// Last updated: 2026-12-11T13:48:24.608Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "無法獲取最新新聞",
+    "summary": "點擊查睇詳情",
+    "image": "https://via.placeholder.com/600x300?text=HK01",
+    "url": "https://www.hk01.com/latest",
+    "timestamp": "2026-12-11T13:48:24.608Z",
+    "strategy": "fallback"
+  },
   {
     "headline": "內塔尼亞胡下台　特朗普稱「時機已到」　邀艾森科特訪白宮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207998428924088320146235.jpeg/vibQzvf9u8xVbGVKj0a77Z-KDplCbAO05SMMkeUjDJE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420791/%E6%A2%81%E5%82%91%E8%B2%A1%E5%B1%8D%E9%AA%A8%E6%9C%AA%E5%AF%92-%E5%A5%A7%E6%96%AF%E5%8D%A1%E7%99%BC-%E7%BE%8E%E5%A5%BD%E4%B8%80%E5%A4%A9-%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E6%AD%8C%E8%88%9E%E7%89%87%E6%83%B9%E7%9C%BE%E6%80%92",
     "timestamp": "2026-12-11T06:59:06.027Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東涌西站支柱未到頂　廉署揭承辦商發泡膠填窿　正查有否金錢轇轕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208044664251224064327951.jpeg/GwIFEexN23uY5A72TxlIWn1pIVej2yU0bI2OoWyNjqE?v=w1920",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420752/%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82-%E5%BB%89%E7%BD%B2%E6%8F%AD%E6%89%BF%E8%BE%A6%E5%95%86%E7%99%BC%E6%B3%A1%E8%86%A0%E5%A1%AB%E7%AA%BF-%E6%AD%A3%E6%9F%A5%E6%9C%89%E5%90%A6%E9%87%91%E9%8C%A2%E8%BD%87%E8%BD%95",
-    "timestamp": "2026-12-11T06:31:00.741Z",
     "strategy": ".content-card__main"
   }
 ];
