@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T05:17:35.866Z
+// Last updated: 2026-12-11T05:38:07.562Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "安老院老翁半夜昏迷氣管有半固體異物　未知異物何來　裁死因存疑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260630/1148576905839251456538067.jpeg/q3HdpApX8BOao2nZxGoRMtmQmEWHOWaWA6ysYiasrGI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420768/%E5%AE%89%E8%80%81%E9%99%A2%E8%80%81%E7%BF%81%E5%8D%8A%E5%A4%9C%E6%98%8F%E8%BF%B7%E6%B0%A3%E7%AE%A1%E6%9C%89%E5%8D%8A%E5%9B%BA%E9%AB%94%E7%95%B0%E7%89%A9-%E6%9C%AA%E7%9F%A5%E7%95%B0%E7%89%A9%E4%BD%95%E4%BE%86-%E8%A3%81%E6%AD%BB%E5%9B%A0%E5%AD%98%E7%96%91",
+    "timestamp": "2026-12-11T05:38:07.562Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "橙紅色天空｜香港5大異象　雙太陽＋紅色月亮　網民：世界末日？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207938647031287808419027.jpeg/SQ4XOnl_ZHs8A1VLDxqpwt5Npea0YvRiBVbIBAVWyAQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420619/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%9C%80%E4%BD%8E%E7%B4%8417%E5%BA%A6-%E5%88%9D%E6%99%82%E9%9B%A8%E5%8B%A2%E6%9C%89%E6%99%82%E8%BC%83%E5%A4%A7-%E5%B1%80%E9%83%A8%E5%9C%B0%E5%8D%80%E6%9C%89%E9%9B%B7%E6%9A%B4",
     "timestamp": "2026-12-10T22:20:51.172Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西灣河鹹水管疑遭誤鑿爆裂　水柱7米高　單位窗口被噴濕透｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-10T21:59:49.412Z",
     "strategy": ".content-card__main"
   }
 ];
