@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T18:52:03.071Z
+// Last updated: 2026-12-11T19:19:58.780Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208259672184721408329805.jpeg/dWlDDT6j_Yx7zdpihvQVyUqmOKqVXrZ7FhTwjBYU8Iw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
+    "timestamp": "2026-12-11T19:19:58.780Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "雙12｜超市大戰優惠懶人包　HKTVmall門市自取85折、佳寶全場8折",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207311854796279808086143.jpeg/afjM0UwxAHGHhV0A7X_VmpdDs0rMbmYQuIZka7iGZGs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420998/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E4%B8%8B%E5%8F%B0-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1-%E6%99%82%E6%A9%9F%E5%B7%B2%E5%88%B0-%E9%82%80%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E8%A8%AA%E7%99%BD%E5%AE%AE",
     "timestamp": "2026-12-11T13:22:10.018Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "疑老翁假乞討誘飲3包西梅汁　網紅跟拍嘲腹瀉失禁　官方下架禁言",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208061154828488704184905.png/IJKpdX0G4IwBVHbVMKpPG5nFz7yK0QegEDW4-hA1uPo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420662/%E7%96%91%E8%80%81%E7%BF%81%E5%81%87%E4%B9%9E%E8%A8%8E%E8%AA%98%E9%A3%B23%E5%8C%85%E8%A5%BF%E6%A2%85%E6%B1%81-%E7%B6%B2%E7%B4%85%E8%B7%9F%E6%8B%8D%E5%98%B2%E8%85%B9%E7%80%89%E5%A4%B1%E7%A6%81-%E5%AE%98%E6%96%B9%E4%B8%8B%E6%9E%B6%E7%A6%81%E8%A8%80",
-    "timestamp": "2026-12-11T13:04:18.455Z",
     "strategy": ".content-card__main"
   }
 ];
