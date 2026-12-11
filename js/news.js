@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T02:27:30.330Z
+// Last updated: 2026-12-11T02:51:55.851Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新世界曾瀉逾15%　供股通函再延至今日寄發　K11 MUSEA銷售飆四成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208006258133569536192076.jpeg/Irspn0-aWExneAQgFL9XAUWLvSFGW2FZgyybmIMsm5g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420680/%E6%96%B0%E4%B8%96%E7%95%8C%E6%9B%BE%E7%80%89%E9%80%BE15-%E4%BE%9B%E8%82%A1%E9%80%9A%E5%87%BD%E5%86%8D%E5%BB%B6%E8%87%B3%E4%BB%8A%E6%97%A5%E5%AF%84%E7%99%BC-k11-musea%E9%8A%B7%E5%94%AE%E9%A3%86%E5%9B%9B%E6%88%90",
+    "timestamp": "2026-12-11T02:51:55.851Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美眾議院逼特朗普停戰　4共和黨人倒戈通過伊朗撤軍決議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
     "timestamp": "2026-12-10T20:20:33.107Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳抵眾院再度閉門作證　特朗普稱對黃支持非無限度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420624/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B5%E7%9C%BE%E9%99%A2%E5%86%8D%E5%BA%A6%E9%96%89%E9%96%80%E4%BD%9C%E8%AD%89-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%8D%E9%BB%83%E6%94%AF%E6%8C%81%E9%9D%9E%E7%84%A1%E9%99%90%E5%BA%A6",
-    "timestamp": "2026-12-10T19:59:25.578Z",
     "strategy": ".content-card__main"
   }
 ];
