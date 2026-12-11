@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T15:59:06.922Z
+// Last updated: 2026-12-11T16:23:17.781Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命｜沙頭角的士男司機車內燒炭　送院不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208212281402331136310689.jpeg/FqJAVtuEEwwSwbt2EfJ1JXq55Z12kE6pLxDRQRUQ0UE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421034/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E9%A0%AD%E8%A7%92%E7%9A%84%E5%A3%AB%E7%94%B7%E5%8F%B8%E6%A9%9F%E8%BB%8A%E5%85%A7%E7%87%92%E7%82%AD-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-11T16:23:17.781Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深水埗運動場男子猝死｜廁格倒斃近3日　職員屢未發現　警方揭發",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220525/606132917898317824124603.jpeg/cSS_6vY5uyN2RzvsHjpZXyb-tZB9P4jgSovrnkqL654?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420947/%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2%E9%81%AD%E5%86%92%E8%81%B7%E5%93%A1%E8%A8%9B%E7%A8%B1%E9%9C%80%E5%BB%A3%E6%92%AD%E5%99%A8%E6%9D%90%E9%82%80%E6%8A%95%E6%A8%99-%E9%99%A2%E6%96%B9%E6%94%B6%E4%BE%9B%E6%87%89%E5%95%86%E6%9F%A5%E8%A9%A2%E5%B7%B2%E5%A0%B1%E8%AD%A6",
     "timestamp": "2026-12-11T10:35:12.149Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "演藝學院遭冒職員訛稱需廣播器材邀投標　院方收供應商查詢已報警",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220525/606132917898317824124603.jpeg/cSS_6vY5uyN2RzvsHjpZXyb-tZB9P4jgSovrnkqL654?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420947/%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2%E9%81%AD%E5%86%92%E8%81%B7%E5%93%A1%E8%A8%9B%E7%A8%B1%E9%9C%80%E5%BB%A3%E6%92%AD%E5%99%A8%E6%9D%90%E9%82%80%E6%8A%95%E6%A8%99-%E9%99%A2%E6%96%B9%E6%94%B6%E4%BE%9B%E6%87%89%E5%95%86%E6%9F%A5%E8%A9%A2%E5%B7%B2%E5%A0%B1%E8%AD%A6",
-    "timestamp": "2026-12-11T10:22:07.011Z",
     "strategy": ".content-card__main"
   }
 ];
