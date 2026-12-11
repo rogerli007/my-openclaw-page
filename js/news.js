@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T05:38:07.562Z
+// Last updated: 2026-12-11T05:50:53.629Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜順利巴士站車長疑遭掌國爆衝突　男乘客兩度叉頸施襲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208051492607496192391854.jpeg/M7OtdJgaIe5_hWmaE9I6sk-nFGnQy2g2gt5YFILeWBQ",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420750/%E6%9C%89%E7%89%87-%E9%A0%86%E5%88%A9%E5%B7%B4%E5%A3%AB%E7%AB%99%E8%BB%8A%E9%95%B7%E7%96%91%E9%81%AD%E6%8E%8C%E5%9C%8B%E7%88%86%E8%A1%9D%E7%AA%81-%E7%94%B7%E4%B9%98%E5%AE%A2%E5%85%A9%E5%BA%A6%E5%8F%89%E9%A0%B8%E6%96%BD%E8%A5%B2",
+    "timestamp": "2026-12-11T05:50:53.629Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "安老院老翁半夜昏迷氣管有半固體異物　未知異物何來　裁死因存疑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207946966357512192680952.jpeg/SOlXmg9MOo31fPatJEsgU8H79TkcVejvvhG7aIQRu2g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420634/%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8%E4%BA%8C%E6%9C%9F%E5%96%AE%E4%BD%8D%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E7%8E%BB%E7%92%83%E7%AA%97%E9%A3%9B%E8%84%AB-%E5%85%A9%E4%BA%BA%E5%8F%97%E5%82%B730%E4%BA%BA%E7%96%8F%E6%95%A3",
     "timestamp": "2026-12-10T22:46:06.364Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今最低約17度　初時雨勢有時較大　局部地區有雷暴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207938647031287808419027.jpeg/SQ4XOnl_ZHs8A1VLDxqpwt5Npea0YvRiBVbIBAVWyAQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60420619/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%9C%80%E4%BD%8E%E7%B4%8417%E5%BA%A6-%E5%88%9D%E6%99%82%E9%9B%A8%E5%8B%A2%E6%9C%89%E6%99%82%E8%BC%83%E5%A4%A7-%E5%B1%80%E9%83%A8%E5%9C%B0%E5%8D%80%E6%9C%89%E9%9B%B7%E6%9A%B4",
-    "timestamp": "2026-12-10T22:20:51.172Z",
     "strategy": ".content-card__main"
   }
 ];
