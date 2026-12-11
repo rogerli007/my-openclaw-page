@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T13:48:24.608Z
+// Last updated: 2026-12-11T13:59:36.139Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財遇襲亡｜生前為別人煮飯　出事月台擺燒味飯掛滿鮮花悼念",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208173588645941248038217.jpeg/t8MSHIdYQtzRbX1__IfgEHMVb4I1SZn5occU_qHHFP4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421013/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E8%A5%B2%E4%BA%A1-%E7%94%9F%E5%89%8D%E7%82%BA%E5%88%A5%E4%BA%BA%E7%85%AE%E9%A3%AF-%E5%87%BA%E4%BA%8B%E6%9C%88%E5%8F%B0%E6%93%BA%E7%87%92%E5%91%B3%E9%A3%AF%E6%8E%9B%E6%BB%BF%E9%AE%AE%E8%8A%B1%E6%82%BC%E5%BF%B5",
+    "timestamp": "2026-12-11T13:59:36.139Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "無法獲取最新新聞",
     "summary": "點擊查睇詳情",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208040684984995840782346.jpeg/elolvHWqD5vwDKHWSDVmBigxJX0VjfLocekOnHHpDpw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60413200/%E9%82%8A%E9%A3%9F%E9%A3%AF%E9%82%8A%E7%98%A6-%E7%A2%B3%E6%B0%B4%E5%BE%AA%E7%92%B0%E9%A3%B2%E9%A3%9F%E6%B3%95%E5%95%9F%E5%8B%95%E7%87%83%E8%84%82-%E6%8B%86%E8%A7%A3%E7%A7%91%E5%AD%B8%E5%8E%9F%E7%90%86-%E9%99%84%E4%B8%80%E9%80%B1%E9%A3%9F%E8%AD%9C",
     "timestamp": "2026-12-11T07:23:15.749Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財屍骨未寒　奧斯卡發「美好一天」紐約地鐵歌舞片惹眾怒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207998428924088320146235.jpeg/vibQzvf9u8xVbGVKj0a77Z-KDplCbAO05SMMkeUjDJE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420791/%E6%A2%81%E5%82%91%E8%B2%A1%E5%B1%8D%E9%AA%A8%E6%9C%AA%E5%AF%92-%E5%A5%A7%E6%96%AF%E5%8D%A1%E7%99%BC-%E7%BE%8E%E5%A5%BD%E4%B8%80%E5%A4%A9-%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E6%AD%8C%E8%88%9E%E7%89%87%E6%83%B9%E7%9C%BE%E6%80%92",
-    "timestamp": "2026-12-11T06:59:06.027Z",
     "strategy": ".content-card__main"
   }
 ];
