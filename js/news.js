@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T11:33:15.170Z
+// Last updated: 2026-12-11T11:46:18.804Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油麻地診所遭淋紅油被指減價戰引起　西醫工會︰個別猜測嚴重誤導",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207276288230821888532106.jpeg/O876QyB3DC75bnhXHi3I5oPf1fCj8v0wNsU9HzbFPR8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420918/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E8%A8%BA%E6%89%80%E9%81%AD%E6%B7%8B%E7%B4%85%E6%B2%B9%E8%A2%AB%E6%8C%87%E6%B8%9B%E5%83%B9%E6%88%B0%E5%BC%95%E8%B5%B7-%E8%A5%BF%E9%86%AB%E5%B7%A5%E6%9C%83-%E5%80%8B%E5%88%A5%E7%8C%9C%E6%B8%AC%E5%9A%B4%E9%87%8D%E8%AA%A4%E5%B0%8E",
+    "timestamp": "2026-12-11T11:46:18.804Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "什麼味道能勾起童年回憶？網點名3大氣味　鈔票「錢味」竟未上榜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187450688557289472723985.jpeg/2-XjqzmRX4XmypO5pAfEceOBF7yD9SLZTx2J-E8difg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395271/%E8%82%9D%E7%A1%AC%E5%8C%96-%E8%84%AB%E9%AB%AE-%E9%AB%94%E8%87%AD-%E5%B0%BF%E8%89%B2%E6%B7%B1%E5%A6%82%E8%8C%B6-%E7%87%9F%E9%A4%8A%E5%B8%AB%E6%8F%AD%E8%82%9D%E8%87%9F%E9%96%8B%E5%A7%8B%E8%AE%8A%E7%A1%AC%E7%9A%846%E5%A4%A7%E8%AD%A6%E8%99%9F",
     "timestamp": "2026-12-11T04:39:58.379Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長者中醫免費睇8間｜中醫醫院/仁愛堂/東華　針灸推拿$0診金包藥",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208033505242517504817963.png/vY2YkV95tJfAcodyjfDaSdYVGaWn_Jj_44Shv-OEob8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60420714/%E9%95%B7%E8%80%85%E4%B8%AD%E9%86%AB%E5%85%8D%E8%B2%BB%E7%9D%878%E9%96%93-%E4%B8%AD%E9%86%AB%E9%86%AB%E9%99%A2-%E4%BB%81%E6%84%9B%E5%A0%82-%E6%9D%B1%E8%8F%AF-%E9%87%9D%E7%81%B8%E6%8E%A8%E6%8B%BF-0%E8%A8%BA%E9%87%91%E5%8C%85%E8%97%A5",
-    "timestamp": "2026-12-11T04:24:26.316Z",
     "strategy": ".content-card__main"
   }
 ];
