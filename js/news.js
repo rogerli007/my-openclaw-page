@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T15:47:39.668Z
+// Last updated: 2026-12-11T15:59:06.922Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗運動場男子猝死｜廁格倒斃近3日　職員屢未發現　警方揭發",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/4438816/org/794c2db904d5e4d936c565be1b90e7ca.jpg/gb9j7QciD4lGrhxIb6S3Q4Ig_pLdBGoAwdzfkMHc35A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421029/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E5%BB%81%E6%A0%BC%E5%80%92%E6%96%83%E8%BF%913%E6%97%A5-%E8%81%B7%E5%93%A1%E5%B1%A2%E6%9C%AA%E7%99%BC%E7%8F%BE-%E8%AD%A6%E6%96%B9%E6%8F%AD%E7%99%BC",
+    "timestamp": "2026-12-11T15:59:06.922Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深水埗運動場男子猝死｜廁格倒斃近3日　職員屢未發現　警方揭發",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220525/606132917898317824124603.jpeg/cSS_6vY5uyN2RzvsHjpZXyb-tZB9P4jgSovrnkqL654?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420947/%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2%E9%81%AD%E5%86%92%E8%81%B7%E5%93%A1%E8%A8%9B%E7%A8%B1%E9%9C%80%E5%BB%A3%E6%92%AD%E5%99%A8%E6%9D%90%E9%82%80%E6%8A%95%E6%A8%99-%E9%99%A2%E6%96%B9%E6%94%B6%E4%BE%9B%E6%87%89%E5%95%86%E6%9F%A5%E8%A9%A2%E5%B7%B2%E5%A0%B1%E8%AD%A6",
     "timestamp": "2026-12-11T10:22:07.011Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "25歲男開戶口助電騙集團洗近$700萬黑錢　警申請加刑終判囚36個月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204952190582525952147980.jpeg/nB72ezF8tTXrYa4WG9XPIAArg_wOPHhiUnCkwVJwpME?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420924/25%E6%AD%B2%E7%94%B7%E9%96%8B%E6%88%B6%E5%8F%A3%E5%8A%A9%E9%9B%BB%E9%A8%99%E9%9B%86%E5%9C%98%E6%B4%97%E8%BF%91-700%E8%90%AC%E9%BB%91%E9%8C%A2-%E8%AD%A6%E7%94%B3%E8%AB%8B%E5%8A%A0%E5%88%91%E7%B5%82%E5%88%A4%E5%9B%9A36%E5%80%8B%E6%9C%88",
-    "timestamp": "2026-12-11T09:50:17.114Z",
     "strategy": ".content-card__main"
   }
 ];
