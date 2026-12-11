@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T04:01:42.780Z
+// Last updated: 2026-12-11T04:24:26.316Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長者中醫免費睇8間｜中醫醫院/仁愛堂/東華　針灸推拿$0診金包藥",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208033505242517504817963.png/vY2YkV95tJfAcodyjfDaSdYVGaWn_Jj_44Shv-OEob8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60420714/%E9%95%B7%E8%80%85%E4%B8%AD%E9%86%AB%E5%85%8D%E8%B2%BB%E7%9D%878%E9%96%93-%E4%B8%AD%E9%86%AB%E9%86%AB%E9%99%A2-%E4%BB%81%E6%84%9B%E5%A0%82-%E6%9D%B1%E8%8F%AF-%E9%87%9D%E7%81%B8%E6%8E%A8%E6%8B%BF-0%E8%A8%BA%E9%87%91%E5%8C%85%E8%97%A5",
+    "timestamp": "2026-12-11T04:24:26.316Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李美慧百億闊太零架子　事隔一年重操故業學校擺檔賣雞蛋仔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207925008744058880735692.jpeg/wnNzT7fSM8vZToubm300hEowwF9Ktauy9Wn8O_Vp_Ds",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420633/%E8%A5%BF%E7%81%A3%E6%B2%B3%E9%B9%B9%E6%B0%B4%E7%AE%A1%E7%96%91%E9%81%AD%E8%AA%A4%E9%91%BF%E7%88%86%E8%A3%82-%E6%B0%B4%E6%9F%B17%E7%B1%B3%E9%AB%98-%E5%96%AE%E4%BD%8D%E7%AA%97%E5%8F%A3%E8%A2%AB%E5%99%B4%E6%BF%95%E9%80%8F-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-10T21:20:28.619Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "艾森科特特宣誓就任以色列總理　取代內塔尼亞胡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261027/1191703512996646912765942.jpeg/Jv53mbdwuUciiRs17pSQIPhrmLRg0yGqb3-gI29_oCM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420630/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E7%89%B9%E5%AE%A3%E8%AA%93%E5%B0%B1%E4%BB%BB%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD%E7%90%86-%E5%8F%96%E4%BB%A3%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1",
-    "timestamp": "2026-12-10T20:59:41.834Z",
     "strategy": ".content-card__main"
   }
 ];
