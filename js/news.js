@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T13:04:18.455Z
+// Last updated: 2026-12-11T13:22:10.018Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內塔尼亞胡下台　特朗普稱「時機已到」　邀艾森科特訪白宮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207311854796279808086143.jpeg/afjM0UwxAHGHhV0A7X_VmpdDs0rMbmYQuIZka7iGZGs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420998/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E4%B8%8B%E5%8F%B0-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1-%E6%99%82%E6%A9%9F%E5%B7%B2%E5%88%B0-%E9%82%80%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E8%A8%AA%E7%99%BD%E5%AE%AE",
+    "timestamp": "2026-12-11T13:22:10.018Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "疑老翁假乞討誘飲3包西梅汁　網紅跟拍嘲腹瀉失禁　官方下架禁言",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208044664251224064327951.jpeg/GwIFEexN23uY5A72TxlIWn1pIVej2yU0bI2OoWyNjqE?v=w1920",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420752/%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E6%94%AF%E6%9F%B1%E6%9C%AA%E5%88%B0%E9%A0%82-%E5%BB%89%E7%BD%B2%E6%8F%AD%E6%89%BF%E8%BE%A6%E5%95%86%E7%99%BC%E6%B3%A1%E8%86%A0%E5%A1%AB%E7%AA%BF-%E6%AD%A3%E6%9F%A5%E6%9C%89%E5%90%A6%E9%87%91%E9%8C%A2%E8%BD%87%E8%BD%95",
     "timestamp": "2026-12-11T06:31:00.741Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜順利巴士站車長疑遭掌國爆衝突　男乘客兩度叉頸施襲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208051492607496192391854.jpeg/M7OtdJgaIe5_hWmaE9I6sk-nFGnQy2g2gt5YFILeWBQ",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60420750/%E6%9C%89%E7%89%87-%E9%A0%86%E5%88%A9%E5%B7%B4%E5%A3%AB%E7%AB%99%E8%BB%8A%E9%95%B7%E7%96%91%E9%81%AD%E6%8E%8C%E5%9C%8B%E7%88%86%E8%A1%9D%E7%AA%81-%E7%94%B7%E4%B9%98%E5%AE%A2%E5%85%A9%E5%BA%A6%E5%8F%89%E9%A0%B8%E6%96%BD%E8%A5%B2",
-    "timestamp": "2026-12-11T05:50:53.629Z",
     "strategy": ".content-card__main"
   }
 ];
