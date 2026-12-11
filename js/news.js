@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T12:27:00.092Z
+// Last updated: 2026-12-11T12:53:33.348Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中醫診所推薦｜肌源中醫身體調理、美顏針兼備 中西合璧 口碑極佳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208084877526700032059143.jpeg/8SYZbQ9kqCqxpvckiAbIQwEYRD0no9ob-OqNZfjqjWU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60420839/%E4%B8%AD%E9%86%AB%E8%A8%BA%E6%89%80%E6%8E%A8%E8%96%A6-%E8%82%8C%E6%BA%90%E4%B8%AD%E9%86%AB%E8%BA%AB%E9%AB%94%E8%AA%BF%E7%90%86-%E7%BE%8E%E9%A1%8F%E9%87%9D%E5%85%BC%E5%82%99-%E4%B8%AD%E8%A5%BF%E5%90%88%E7%92%A7-%E5%8F%A3%E7%A2%91%E6%A5%B5%E4%BD%B3",
+    "timestamp": "2026-12-11T12:53:33.348Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵廣毛冷店鄧婆婆｜顧客不絕送暖　盼日後請教手藝：費事畀負擔佢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260630/1148576905839251456538067.jpeg/q3HdpApX8BOao2nZxGoRMtmQmEWHOWaWA6ysYiasrGI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420768/%E5%AE%89%E8%80%81%E9%99%A2%E8%80%81%E7%BF%81%E5%8D%8A%E5%A4%9C%E6%98%8F%E8%BF%B7%E6%B0%A3%E7%AE%A1%E6%9C%89%E5%8D%8A%E5%9B%BA%E9%AB%94%E7%95%B0%E7%89%A9-%E6%9C%AA%E7%9F%A5%E7%95%B0%E7%89%A9%E4%BD%95%E4%BE%86-%E8%A3%81%E6%AD%BB%E5%9B%A0%E5%AD%98%E7%96%91",
     "timestamp": "2026-12-11T05:38:07.562Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "橙紅色天空｜香港5大異象　雙太陽＋紅色月亮　網民：世界末日？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208046346729164800849751.jpeg/mv68hB49ztmUvxsiY-mNGWSCnSP7WgAB-mtegPprXoA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420675/%E6%A9%99%E7%B4%85%E8%89%B2%E5%A4%A9%E7%A9%BA-%E9%A6%99%E6%B8%AF5%E5%A4%A7%E7%95%B0%E8%B1%A1-%E9%9B%99%E5%A4%AA%E9%99%BD-%E7%B4%85%E8%89%B2%E6%9C%88%E4%BA%AE-%E7%B6%B2%E6%B0%91-%E4%B8%96%E7%95%8C%E6%9C%AB%E6%97%A5",
-    "timestamp": "2026-12-11T05:17:35.866Z",
     "strategy": ".content-card__main"
   }
 ];
