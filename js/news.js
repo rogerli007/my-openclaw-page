@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T10:59:26.258Z
+// Last updated: 2026-12-11T11:33:15.170Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "什麼味道能勾起童年回憶？網點名3大氣味　鈔票「錢味」竟未上榜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207724750369984512329864.jpeg/j8vDCO3u8XkdPh3SsdK6Lux_tXsq6jhutA-SqLQPkqg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420418/%E4%BB%80%E9%BA%BC%E5%91%B3%E9%81%93%E8%83%BD%E5%8B%BE%E8%B5%B7%E7%AB%A5%E5%B9%B4%E5%9B%9E%E6%86%B6-%E7%B6%B2%E9%BB%9E%E5%90%8D3%E5%A4%A7%E6%B0%A3%E5%91%B3-%E9%88%94%E7%A5%A8-%E9%8C%A2%E5%91%B3-%E7%AB%9F%E6%9C%AA%E4%B8%8A%E6%A6%9C",
+    "timestamp": "2026-12-11T11:33:15.170Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕燈飾2026｜全港10大必去！尖沙咀/灣仔/中環　1個位設市集",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208033505242517504817963.png/vY2YkV95tJfAcodyjfDaSdYVGaWn_Jj_44Shv-OEob8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60420714/%E9%95%B7%E8%80%85%E4%B8%AD%E9%86%AB%E5%85%8D%E8%B2%BB%E7%9D%878%E9%96%93-%E4%B8%AD%E9%86%AB%E9%86%AB%E9%99%A2-%E4%BB%81%E6%84%9B%E5%A0%82-%E6%9D%B1%E8%8F%AF-%E9%87%9D%E7%81%B8%E6%8E%A8%E6%8B%BF-0%E8%A8%BA%E9%87%91%E5%8C%85%E8%97%A5",
     "timestamp": "2026-12-11T04:24:26.316Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李美慧百億闊太零架子　事隔一年重操故業學校擺檔賣雞蛋仔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207027744550948864825396.jpeg/h5suqYEoOTTBuzCmz4nKkQF851JVGsbo5Ulqe-VJans?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419556/%E6%9D%8E%E7%BE%8E%E6%85%A7%E7%99%BE%E5%84%84%E9%97%8A%E5%A4%AA%E9%9B%B6%E6%9E%B6%E5%AD%90-%E4%BA%8B%E9%9A%94%E4%B8%80%E5%B9%B4%E9%87%8D%E6%93%8D%E6%95%85%E6%A5%AD%E5%AD%B8%E6%A0%A1%E6%93%BA%E6%AA%94%E8%B3%A3%E9%9B%9E%E8%9B%8B%E4%BB%94",
-    "timestamp": "2026-12-11T04:01:42.780Z",
     "strategy": ".content-card__main"
   }
 ];
