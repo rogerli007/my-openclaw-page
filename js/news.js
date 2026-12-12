@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T14:31:29.270Z
+// Last updated: 2026-12-12T14:45:43.448Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "霍啟山娜然世紀婚禮．多圖｜逾800人出席　不丹王子沙特王室現身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208542868608651264431596.jpeg/mFuMYS64tCUA8OwJaad_9KuWvaeWIWP-sVxMG7FcTBs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421230/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E5%A4%9A%E5%9C%96-%E9%80%BE800%E4%BA%BA%E5%87%BA%E5%B8%AD-%E4%B8%8D%E4%B8%B9%E7%8E%8B%E5%AD%90%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AE%A4%E7%8F%BE%E8%BA%AB",
+    "timestamp": "2026-12-12T14:45:43.448Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "與李嘉欣世紀同場！甘比被工作人員攔截被迫讓路　場面尷尬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208391010086817792648792.jpeg/kcniCKuAdJUf0Wv3a5NvRoqbviK3u6AD5bImAuWyJgI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421088/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E9%A6%96%E6%9B%9D16%E5%88%86%E9%90%98%E7%89%87%E6%AE%B5-dj-donald-dr-doom%E6%8A%8A%E8%81%B2%E5%94%94%E5%90%8C%E5%92%97",
     "timestamp": "2026-12-12T07:21:50.338Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寧波廠房火災致3死33傷　家屬採DNA尋失聯親人　重傷者氣切搶救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208429602083442688634105.jpeg/8YWUfFSrxhtTFI33SLNYuMYZwu7xfuCdQ2f7UUNn-1E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421116/%E5%AF%A7%E6%B3%A2%E5%BB%A0%E6%88%BF%E7%81%AB%E7%81%BD%E8%87%B43%E6%AD%BB33%E5%82%B7-%E5%AE%B6%E5%B1%AC%E6%8E%A1dna%E5%B0%8B%E5%A4%B1%E8%81%AF%E8%A6%AA%E4%BA%BA-%E9%87%8D%E5%82%B7%E8%80%85%E6%B0%A3%E5%88%87%E6%90%B6%E6%95%91",
-    "timestamp": "2026-12-12T06:55:38.186Z",
     "strategy": ".content-card__main"
   }
 ];
