@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T08:51:40.184Z
+// Last updated: 2026-12-12T09:21:54.638Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "涉走私共逾2萬支另類吸煙產品　兩男遭控煙酒辦拘控　各判囚3個月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261002/1182695425145049088093874.jpeg/B5ZbK3sQSxnSnLkwOVWrQjnxUUesSR8FOiCXDjoglw4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421168/%E6%B6%89%E8%B5%B0%E7%A7%81%E5%85%B1%E9%80%BE2%E8%90%AC%E6%94%AF%E5%8F%A6%E9%A1%9E%E5%90%B8%E7%85%99%E7%94%A2%E5%93%81-%E5%85%A9%E7%94%B7%E9%81%AD%E6%8E%A7%E7%85%99%E9%85%92%E8%BE%A6%E6%8B%98%E6%8E%A7-%E5%90%84%E5%88%A4%E5%9B%9A3%E5%80%8B%E6%9C%88",
+    "timestamp": "2026-12-12T09:21:54.638Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "清理後座垃圾中招　廣州網約車司機被針頭刺傷　急服愛滋阻斷藥",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207018859400269824157490.png/8iWJ_KgSEgE-56fIZrSWg7titxXsZCo7awNnkGsDZ5A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419538/%E4%BC%81%E6%A5%AD%E8%AB%8B%E4%BA%BA%E7%9C%8B%E9%87%8D%E4%BB%80%E9%BA%BC-%E6%97%A5%E5%AA%92%E6%8F%AD%E5%85%AC%E5%8F%B8%E6%8B%9B%E8%81%988%E5%A4%A7%E7%90%86%E6%83%B3%E7%89%B9%E8%B3%AA-%E5%B0%88%E6%A5%AD%E6%8A%80%E8%83%BD%E5%83%85%E6%8E%92%E7%AC%AC6",
     "timestamp": "2026-12-12T01:51:29.951Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "公關災難！日三文治店宣傳片驚見捏便利店蛋治　不戴手套備餐捱轟",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205479688730841088368025.jpeg/OUXcIhIR5fOPyuTydnc3Nt8PdKUCVwoZSHW6qEh1uqg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416724/%E5%85%AC%E9%97%9C%E7%81%BD%E9%9B%A3-%E6%97%A5%E4%B8%89%E6%96%87%E6%B2%BB%E5%BA%97%E5%AE%A3%E5%82%B3%E7%89%87%E9%A9%9A%E8%A6%8B%E6%8D%8F%E4%BE%BF%E5%88%A9%E5%BA%97%E8%9B%8B%E6%B2%BB-%E4%B8%8D%E6%88%B4%E6%89%8B%E5%A5%97%E5%82%99%E9%A4%90%E6%8D%B1%E8%BD%9F",
-    "timestamp": "2026-12-12T01:27:40.298Z",
     "strategy": ".content-card__main"
   }
 ];
