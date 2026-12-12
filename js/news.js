@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T07:59:23.220Z
+// Last updated: 2026-12-12T08:24:40.861Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "花劍世界盃｜港隊男花上海站三將無緣8強　張家朗傷癒次圈止步",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208455201359400960752364.jpeg/Mo0vLRXwn9pozDug71AXnujkRx466bBnGoxgShqMYEo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421122/%E8%8A%B1%E5%8A%8D%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E7%94%B7%E8%8A%B1%E4%B8%8A%E6%B5%B7%E7%AB%99%E4%B8%89%E5%B0%87%E7%84%A1%E7%B7%A38%E5%BC%B7-%E5%BC%B5%E5%AE%B6%E6%9C%97%E5%82%B7%E7%99%92%E6%AC%A1%E5%9C%88%E6%AD%A2%E6%AD%A5",
+    "timestamp": "2026-12-12T08:24:40.861Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命｜葵涌石蔭邨仁石樓76歲翁梯間自縊　昏迷送院搶救不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208335118184222720148750.jpeg/PSc6om7_fpQQ9OlLgTtnXaC_1SAsbSjgsQQc-bEEHPk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421055/%E9%83%AD%E7%82%B3%E8%81%AF%E5%85%92%E5%AD%90%E9%83%AD%E5%9F%BA%E6%B3%93-%E7%8D%B2%E5%A7%94%E4%BB%BB%E7%82%BA%E6%95%B8%E7%A2%BC%E9%80%9A%E9%9D%9E%E5%9F%B7%E8%91%A3",
     "timestamp": "2026-12-12T00:40:27.577Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門兩私家車相撞毀交通燈及路牌　一車四輪朝天　司機受傷送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208325400124461056842693.jpeg/7lRUyGBcAhdExOKOvwmdq9I6fhmZL7twGV5c0BleXNA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421052/%E5%B1%AF%E9%96%80%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E6%AF%80%E4%BA%A4%E9%80%9A%E7%87%88%E5%8F%8A%E8%B7%AF%E7%89%8C-%E4%B8%80%E8%BB%8A%E5%9B%9B%E8%BC%AA%E6%9C%9D%E5%A4%A9-%E5%8F%B8%E6%A9%9F%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-11T23:58:59.127Z",
     "strategy": ".content-card__main"
   }
 ];
