@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T00:40:27.577Z
+// Last updated: 2026-12-12T01:27:40.298Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "公關災難！日三文治店宣傳片驚見捏便利店蛋治　不戴手套備餐捱轟",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205479688730841088368025.jpeg/OUXcIhIR5fOPyuTydnc3Nt8PdKUCVwoZSHW6qEh1uqg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416724/%E5%85%AC%E9%97%9C%E7%81%BD%E9%9B%A3-%E6%97%A5%E4%B8%89%E6%96%87%E6%B2%BB%E5%BA%97%E5%AE%A3%E5%82%B3%E7%89%87%E9%A9%9A%E8%A6%8B%E6%8D%8F%E4%BE%BF%E5%88%A9%E5%BA%97%E8%9B%8B%E6%B2%BB-%E4%B8%8D%E6%88%B4%E6%89%8B%E5%A5%97%E5%82%99%E9%A4%90%E6%8D%B1%E8%BD%9F",
+    "timestamp": "2026-12-12T01:27:40.298Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭炳聯兒子郭基泓　獲委任為數碼通非執董",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208251449838931968894713.jpeg/_sGMiOBBhthTRfA8crUKuGM8aeSKoDmJXQtuUF0LblA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420593/%E9%9B%9912-%E8%B6%85%E5%B8%82%E5%A4%A7%E6%88%B0%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-hktvmall%E9%96%80%E5%B8%82%E8%87%AA%E5%8F%9685%E6%8A%98-%E4%BD%B3%E5%AF%B6%E5%85%A8%E5%A0%B48%E6%8A%98",
     "timestamp": "2026-12-11T18:52:03.071Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廁紙向外掛定貼牆掛？澳洲學者指貼牆掛易沾大腸桿菌反成播毒溫床",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208238816926633984084592.jpeg/FlS0OKnTP7luXHk81Vu8Y_GRhgxr5bANZJMChmSTAoY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421040/%E5%BB%81%E7%B4%99%E5%90%91%E5%A4%96%E6%8E%9B%E5%AE%9A%E8%B2%BC%E7%89%86%E6%8E%9B-%E6%BE%B3%E6%B4%B2%E5%AD%B8%E8%80%85%E6%8C%87%E8%B2%BC%E7%89%86%E6%8E%9B%E6%98%93%E6%B2%BE%E5%A4%A7%E8%85%B8%E6%A1%BF%E8%8F%8C%E5%8F%8D%E6%88%90%E6%92%AD%E6%AF%92%E6%BA%AB%E5%BA%8A",
-    "timestamp": "2026-12-11T18:40:23.956Z",
     "strategy": ".content-card__main"
   }
 ];
