@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T05:35:07.004Z
+// Last updated: 2026-12-12T05:59:07.402Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗運動場男子猝死｜母揭死者跑馬拉松曾休克　嘆覆診卻不吃藥",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208412277443661824635178.jpeg/9vldXYk-rt-iG7RPoQn6UQUyAs0Rvs75nolYEZ6JWBE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421104/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E6%AF%8D%E6%8F%AD%E6%AD%BB%E8%80%85%E8%B7%91%E9%A6%AC%E6%8B%89%E6%9D%BE%E6%9B%BE%E4%BC%91%E5%85%8B-%E5%98%86%E8%A6%86%E8%A8%BA%E5%8D%BB%E4%B8%8D%E5%90%83%E8%97%A5",
+    "timestamp": "2026-12-12T05:59:07.402Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "地鐵乘客眼鏡被車門夾住　「貼門苦撐3分鐘」終取回淡定瀟灑離去",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208284151329853440761530.jpeg/RafhMmNW9L28zuVK_sog5ytNWwaRgzd-kJ0hPZCdIT0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421048/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E7%94%B7%E5%AD%90%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%B6%A0%E7%9A%84%E6%92%9E%E5%80%92-%E9%A3%9B%E6%92%B2%E8%BB%8A%E9%A0%AD%E5%86%9A-%E8%85%B3%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-11T21:59:24.773Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜元朗男子橫過馬路遭綠的撞倒　飛撲車頭冚　腳傷清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208284151329853440761530.jpeg/RafhMmNW9L28zuVK_sog5ytNWwaRgzd-kJ0hPZCdIT0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421048/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E7%94%B7%E5%AD%90%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%B6%A0%E7%9A%84%E6%92%9E%E5%80%92-%E9%A3%9B%E6%92%B2%E8%BB%8A%E9%A0%AD%E5%86%9A-%E8%85%B3%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-11T21:45:07.840Z",
     "strategy": ".content-card__main"
   }
 ];
