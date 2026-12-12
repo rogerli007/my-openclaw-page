@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T11:45:45.863Z
+// Last updated: 2026-12-12T11:59:08.235Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劍擊青少年世界盃｜何承灃再奪青年世盃獎牌　雄安站殺入四強",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208507580872134656635480.jpeg/4Ywvum6FwMcJKu5ZoRtOXBVz2cuSP-6GWo3iRVqN4kU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421210/%E5%8A%8D%E6%93%8A%E9%9D%92%E5%B0%91%E5%B9%B4%E4%B8%96%E7%95%8C%E7%9B%83-%E4%BD%95%E6%89%BF%E7%81%83%E5%86%8D%E5%A5%AA%E9%9D%92%E5%B9%B4%E4%B8%96%E7%9B%83%E7%8D%8E%E7%89%8C-%E9%9B%84%E5%AE%89%E7%AB%99%E6%AE%BA%E5%85%A5%E5%9B%9B%E5%BC%B7",
+    "timestamp": "2026-12-12T11:59:08.235Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "霍啟山娜然世紀婚禮｜李澤楷帶外籍新女伴到賀　高挑纖瘦星味十足",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208397338633048064271583.jpeg/5rsB89C8Wcb7veDPmiI3rijnHxDLAUFitMX707TF-9M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421098/%E6%84%9B%E9%9A%8A%E6%9B%BC%E8%81%AF%E6%8E%92%E8%8B%B1%E8%B6%85%E5%B0%BE%E4%BA%8C-40%E5%B9%B4%E5%BF%A0%E7%B2%89%E7%BE%85%E6%B7%91%E4%BD%A9%E5%82%B7%E5%BF%83%E6%86%82%E9%99%8D%E7%8F%AD-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
     "timestamp": "2026-12-12T04:50:53.524Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "主人買網球玩具給狗狗　到貨發現和毛孩一樣大　網：能從小玩到大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208123813359783936342108.jpeg/6fzGFukERa8tZfKBEoAwjua-hcPSHTQpTtp46k7aeOo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%AF%B5%E7%89%A9/60419312/%E4%B8%BB%E4%BA%BA%E8%B2%B7%E7%B6%B2%E7%90%83%E7%8E%A9%E5%85%B7%E7%B5%A6%E7%8B%97%E7%8B%97-%E5%88%B0%E8%B2%A8%E7%99%BC%E7%8F%BE%E5%92%8C%E6%AF%9B%E5%AD%A9%E4%B8%80%E6%A8%A3%E5%A4%A7-%E7%B6%B2-%E8%83%BD%E5%BE%9E%E5%B0%8F%E7%8E%A9%E5%88%B0%E5%A4%A7",
-    "timestamp": "2026-12-12T04:22:47.155Z",
     "strategy": ".content-card__main"
   }
 ];
