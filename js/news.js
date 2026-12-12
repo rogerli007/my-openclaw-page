@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T11:30:28.036Z
+// Last updated: 2026-12-12T11:45:45.863Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "霍啟山娜然世紀婚禮｜李澤楷帶外籍新女伴到賀　高挑纖瘦星味十足",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208506221389156352541809.jpeg/O7GCUL2i77k-JY0kk5g7xXq9t80nAqjELnOu8S5zrvE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421208/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E6%9D%8E%E6%BE%A4%E6%A5%B7%E5%B8%B6%E5%A4%96%E7%B1%8D%E6%96%B0%E5%A5%B3%E4%BC%B4%E5%88%B0%E8%B3%80-%E9%AB%98%E6%8C%91%E7%BA%96%E7%98%A6%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B3",
+    "timestamp": "2026-12-12T11:45:45.863Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WTT香港總決賽｜邱黨負王楚欽無緣四強　直板橫打躋前列成少數",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208123813359783936342108.jpeg/6fzGFukERa8tZfKBEoAwjua-hcPSHTQpTtp46k7aeOo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%AF%B5%E7%89%A9/60419312/%E4%B8%BB%E4%BA%BA%E8%B2%B7%E7%B6%B2%E7%90%83%E7%8E%A9%E5%85%B7%E7%B5%A6%E7%8B%97%E7%8B%97-%E5%88%B0%E8%B2%A8%E7%99%BC%E7%8F%BE%E5%92%8C%E6%AF%9B%E5%AD%A9%E4%B8%80%E6%A8%A3%E5%A4%A7-%E7%B6%B2-%E8%83%BD%E5%BE%9E%E5%B0%8F%E7%8E%A9%E5%88%B0%E5%A4%A7",
     "timestamp": "2026-12-12T04:22:47.155Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海洋公園｜主題樂園抑或保育教育？　公帑資助先問政策定位",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260815/1165349010827907072034987.jpeg/2kNmbZDYA2BDlWNk9GKqOQrWia4k-16Pc0iE01ZIhNM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421076/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92-%E4%B8%BB%E9%A1%8C%E6%A8%82%E5%9C%92%E6%8A%91%E6%88%96%E4%BF%9D%E8%82%B2%E6%95%99%E8%82%B2-%E5%85%AC%E5%B8%91%E8%B3%87%E5%8A%A9%E5%85%88%E5%95%8F%E6%94%BF%E7%AD%96%E5%AE%9A%E4%BD%8D",
-    "timestamp": "2026-12-12T04:02:10.895Z",
     "strategy": ".content-card__main"
   }
 ];
