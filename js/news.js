@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T15:19:48.189Z
+// Last updated: 2026-12-12T15:30:57.500Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳奕迅錄音騷｜首場重唱首張大碟金曲　揭《安守本份》30年前秘密",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208563436976345088043619.jpeg/zmGcP5PQNbC9BEy0sRjv_25mg6hhmJBsaLscEGi7HBA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421244/%E9%99%B3%E5%A5%95%E8%BF%85%E9%8C%84%E9%9F%B3%E9%A8%B7-%E9%A6%96%E5%A0%B4%E9%87%8D%E5%94%B1%E9%A6%96%E5%BC%B5%E5%A4%A7%E7%A2%9F%E9%87%91%E6%9B%B2-%E6%8F%AD-%E5%AE%89%E5%AE%88%E6%9C%AC%E4%BB%BD-30%E5%B9%B4%E5%89%8D%E7%A7%98%E5%AF%86",
+    "timestamp": "2026-12-12T15:30:57.500Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "塞爾維亞取消總統選舉競選活動　武契奇：爆炸事故事有蹊蹺須查明",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162325913816272896603795.jpeg/VEI8tCcc7BJu27SnCE8RiXrwZYXSGm1MTP8Lakz_C2o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421145/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E8%91%B5%E6%B6%8C%E7%9F%B3%E8%94%AD%E9%82%A8%E4%BB%81%E7%9F%B3%E6%A8%9376%E6%AD%B2%E7%BF%81%E6%A2%AF%E9%96%93%E8%87%AA%E7%B8%8A-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-12T07:59:23.220Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新蒲崗大排檔埋單$9000！小紅書男：無錢回鄉過年　網民：正常價",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260212/1098646735611236352659421.jpeg/PzZlWM8X5ZIx5FJCjfKCgwKxVFeEjwZr4VkC8eFZAvE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60411975/%E6%96%B0%E8%92%B2%E5%B4%97%E5%A4%A7%E6%8E%92%E6%AA%94%E5%9F%8B%E5%96%AE-9000-%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%94%B7-%E7%84%A1%E9%8C%A2%E5%9B%9E%E9%84%89%E9%81%8E%E5%B9%B4-%E7%B6%B2%E6%B0%91-%E6%AD%A3%E5%B8%B8%E5%83%B9",
-    "timestamp": "2026-12-12T07:46:41.431Z",
     "strategy": ".content-card__main"
   }
 ];
