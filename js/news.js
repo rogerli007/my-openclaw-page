@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T14:59:12.161Z
+// Last updated: 2026-12-12T15:19:48.189Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞取消總統選舉競選活動　武契奇：爆炸事故事有蹊蹺須查明",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208454518258667520195672.jpeg/8GyjkbxBB-fZohOC7a95iNOmuLIKDEQJMCwc_TAsHP0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421236/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E5%8F%96%E6%B6%88%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89%E7%AB%B6%E9%81%B8%E6%B4%BB%E5%8B%95-%E6%AD%A6%E5%A5%91%E5%A5%87-%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E4%BA%8B%E6%9C%89%E8%B9%8A%E8%B9%BA%E9%A0%88%E6%9F%A5%E6%98%8E",
+    "timestamp": "2026-12-12T15:19:48.189Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳浩民橫店狂吻陳嘉桓致抑鬱　舊訪翻Hit稱：但做咗就做咗冇辦法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260212/1098646735611236352659421.jpeg/PzZlWM8X5ZIx5FJCjfKCgwKxVFeEjwZr4VkC8eFZAvE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60411975/%E6%96%B0%E8%92%B2%E5%B4%97%E5%A4%A7%E6%8E%92%E6%AA%94%E5%9F%8B%E5%96%AE-9000-%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%94%B7-%E7%84%A1%E9%8C%A2%E5%9B%9E%E9%84%89%E9%81%8E%E5%B9%B4-%E7%B6%B2%E6%B0%91-%E6%AD%A3%E5%B8%B8%E5%83%B9",
     "timestamp": "2026-12-12T07:46:41.431Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "復仇者聯盟5｜首曝16分鐘片段　DJ Donald︰Dr. Doom把聲唔同咗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208391010086817792648792.jpeg/kcniCKuAdJUf0Wv3a5NvRoqbviK3u6AD5bImAuWyJgI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421088/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E9%A6%96%E6%9B%9D16%E5%88%86%E9%90%98%E7%89%87%E6%AE%B5-dj-donald-dr-doom%E6%8A%8A%E8%81%B2%E5%94%94%E5%90%8C%E5%92%97",
-    "timestamp": "2026-12-12T07:34:14.374Z",
     "strategy": ".content-card__main"
   }
 ];
