@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T23:19:30.582Z
+// Last updated: 2026-12-12T23:30:04.650Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「我們都是梁傑財」口號響徹美國街頭　多地集會促伸張正義｜圖輯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208677183346708480952486.jpeg/7HmX4hoWGf4Zoy-g-OyoAReQEzo3JOZST102009dNtM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421273/%E6%88%91%E5%80%91%E9%83%BD%E6%98%AF%E6%A2%81%E5%82%91%E8%B2%A1-%E5%8F%A3%E8%99%9F%E9%9F%BF%E5%BE%B9%E7%BE%8E%E5%9C%8B%E8%A1%97%E9%A0%AD-%E5%A4%9A%E5%9C%B0%E9%9B%86%E6%9C%83%E4%BF%83%E4%BC%B8%E5%BC%B5%E6%AD%A3%E7%BE%A9-%E5%9C%96%E8%BC%AF",
+    "timestamp": "2026-12-12T23:30:04.650Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "恐怖工業意外●有片│沖壓機突下墜　男工雙手被壓扁變形　痛苦求救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208578090893053952684523.jpeg/t3SYqE-eRha12Cmvo9tgtp4Wla0creUwkAkwVpAJMFY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421253/%E5%B0%96%E6%B2%99%E5%92%80%E7%9A%84%E5%A3%AB%E4%B8%8A%E6%A9%8B%E7%96%91%E5%A4%A9%E9%9B%A8%E8%B7%AF%E6%BB%91-%E8%B7%A3%E8%83%8E%E8%87%AA%E7%82%92%E7%BF%BB%E5%81%B4-%E5%8F%B8%E6%A9%9F%E8%85%B3%E7%97%9B%E6%8B%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-12T16:35:15.735Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霍啟山娜然世紀婚禮｜郭晶晶低調現身　徐子淇何超瓊謝玲玲到賀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208569811995463680283075.jpeg/UOP545UIKDxY2ANYx5w_t1LMppFBDKDoriK1ya4itck?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421251/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E9%83%AD%E6%99%B6%E6%99%B6%E4%BD%8E%E8%AA%BF%E7%8F%BE%E8%BA%AB-%E5%BE%90%E5%AD%90%E6%B7%87%E4%BD%95%E8%B6%85%E7%93%8A%E8%AC%9D%E7%8E%B2%E7%8E%B2%E5%88%B0%E8%B3%80",
-    "timestamp": "2026-12-12T15:59:37.917Z",
     "strategy": ".content-card__main"
   }
 ];
