@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T22:20:09.811Z
+// Last updated: 2026-12-12T22:31:01.060Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "父嫌餐店難吃獲退全款　25歲特殊兒折返為己買單　1句話暖哭檔主",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208108086925987840791823.png/at5_sTgklAKtcDty0_a14vGJcwKuO06bcnv1bHJ79Ww?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420829/%E7%88%B6%E5%AB%8C%E9%A4%90%E5%BA%97%E9%9B%A3%E5%90%83%E7%8D%B2%E9%80%80%E5%85%A8%E6%AC%BE-25%E6%AD%B2%E7%89%B9%E6%AE%8A%E5%85%92%E6%8A%98%E8%BF%94%E7%82%BA%E5%B7%B1%E8%B2%B7%E5%96%AE-1%E5%8F%A5%E8%A9%B1%E6%9A%96%E5%93%AD%E6%AA%94%E4%B8%BB",
+    "timestamp": "2026-12-12T22:31:01.060Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "父嫌餐店難吃獲退全款　25歲特殊兒折返為己買單　1句話暖哭檔主",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208454518258667520195672.jpeg/8GyjkbxBB-fZohOC7a95iNOmuLIKDEQJMCwc_TAsHP0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421236/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E5%8F%96%E6%B6%88%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89%E7%AB%B6%E9%81%B8%E6%B4%BB%E5%8B%95-%E6%AD%A6%E5%A5%91%E5%A5%87-%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E4%BA%8B%E6%9C%89%E8%B9%8A%E8%B9%BA%E9%A0%88%E6%9F%A5%E6%98%8E",
     "timestamp": "2026-12-12T15:19:48.189Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳浩民橫店狂吻陳嘉桓致抑鬱　舊訪翻Hit稱：但做咗就做咗冇辦法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208540434700177408785613.jpeg/pXSKHjOzmcEWvzzP-rbTrLV79anaFoah4wFCi-MBQos?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421226/%E9%99%B3%E6%B5%A9%E6%B0%91%E6%A9%AB%E5%BA%97%E7%8B%82%E5%90%BB%E9%99%B3%E5%98%89%E6%A1%93%E8%87%B4%E6%8A%91%E9%AC%B1-%E8%88%8A%E8%A8%AA%E7%BF%BBhit%E7%A8%B1-%E4%BD%86%E5%81%9A%E5%92%97%E5%B0%B1%E5%81%9A%E5%92%97%E5%86%87%E8%BE%A6%E6%B3%95",
-    "timestamp": "2026-12-12T14:59:12.161Z",
     "strategy": ".content-card__main"
   }
 ];
