@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T08:24:40.861Z
+// Last updated: 2026-12-12T08:51:40.184Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "清理後座垃圾中招　廣州網約車司機被針頭刺傷　急服愛滋阻斷藥",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208460764168327168435196.jpeg/WqGpXd8Z3S7lZJjMhzRWheTmUYoX7F8y_vbq2f726tk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421164/%E6%B8%85%E7%90%86%E5%BE%8C%E5%BA%A7%E5%9E%83%E5%9C%BE%E4%B8%AD%E6%8B%9B-%E5%BB%A3%E5%B7%9E%E7%B6%B2%E7%B4%84%E8%BB%8A%E5%8F%B8%E6%A9%9F%E8%A2%AB%E9%87%9D%E9%A0%AD%E5%88%BA%E5%82%B7-%E6%80%A5%E6%9C%8D%E6%84%9B%E6%BB%8B%E9%98%BB%E6%96%B7%E8%97%A5",
+    "timestamp": "2026-12-12T08:51:40.184Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "花劍世界盃｜港隊男花上海站三將無緣8強　張家朗傷癒次圈止步",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205479688730841088368025.jpeg/OUXcIhIR5fOPyuTydnc3Nt8PdKUCVwoZSHW6qEh1uqg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60416724/%E5%85%AC%E9%97%9C%E7%81%BD%E9%9B%A3-%E6%97%A5%E4%B8%89%E6%96%87%E6%B2%BB%E5%BA%97%E5%AE%A3%E5%82%B3%E7%89%87%E9%A9%9A%E8%A6%8B%E6%8D%8F%E4%BE%BF%E5%88%A9%E5%BA%97%E8%9B%8B%E6%B2%BB-%E4%B8%8D%E6%88%B4%E6%89%8B%E5%A5%97%E5%82%99%E9%A4%90%E6%8D%B1%E8%BD%9F",
     "timestamp": "2026-12-12T01:27:40.298Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭炳聯兒子郭基泓　獲委任為數碼通非執董",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208335118184222720148750.jpeg/PSc6om7_fpQQ9OlLgTtnXaC_1SAsbSjgsQQc-bEEHPk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421055/%E9%83%AD%E7%82%B3%E8%81%AF%E5%85%92%E5%AD%90%E9%83%AD%E5%9F%BA%E6%B3%93-%E7%8D%B2%E5%A7%94%E4%BB%BB%E7%82%BA%E6%95%B8%E7%A2%BC%E9%80%9A%E9%9D%9E%E5%9F%B7%E8%91%A3",
-    "timestamp": "2026-12-12T00:40:27.577Z",
     "strategy": ".content-card__main"
   }
 ];
