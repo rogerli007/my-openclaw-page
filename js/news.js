@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T01:51:29.951Z
+// Last updated: 2026-12-12T02:26:10.817Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曼達尼：梁傑財家人已抵達紐約　兒子與姐姐被指今將出席悼念活動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208359659040149504938657.jpeg/N-KqZG_6ca0vezXO0OCDMbjaQOsWbbjj3FTwWtxU8Fo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421066/%E6%9B%BC%E9%81%94%E5%B0%BC-%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E4%BA%BA%E5%B7%B2%E6%8A%B5%E9%81%94%E7%B4%90%E7%B4%84-%E5%85%92%E5%AD%90%E8%88%87%E5%A7%90%E5%A7%90%E8%A2%AB%E6%8C%87%E4%BB%8A%E5%B0%87%E5%87%BA%E5%B8%AD%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8B%95",
+    "timestamp": "2026-12-12T02:26:10.817Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "企業請人看重什麼？日媒揭公司招聘8大理想特質　專業技能僅排第6",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
     "timestamp": "2026-12-11T19:30:56.697Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208259672184721408329805.jpeg/dWlDDT6j_Yx7zdpihvQVyUqmOKqVXrZ7FhTwjBYU8Iw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
-    "timestamp": "2026-12-11T19:19:58.780Z",
     "strategy": ".content-card__main"
   }
 ];
