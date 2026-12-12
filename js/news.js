@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-11T23:58:59.127Z
+// Last updated: 2026-12-12T00:40:27.577Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭炳聯兒子郭基泓　獲委任為數碼通非執董",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208335118184222720148750.jpeg/PSc6om7_fpQQ9OlLgTtnXaC_1SAsbSjgsQQc-bEEHPk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421055/%E9%83%AD%E7%82%B3%E8%81%AF%E5%85%92%E5%AD%90%E9%83%AD%E5%9F%BA%E6%B3%93-%E7%8D%B2%E5%A7%94%E4%BB%BB%E7%82%BA%E6%95%B8%E7%A2%BC%E9%80%9A%E9%9D%9E%E5%9F%B7%E8%91%A3",
+    "timestamp": "2026-12-12T00:40:27.577Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門兩私家車相撞毀交通燈及路牌　一車四輪朝天　司機受傷送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208238816926633984084592.jpeg/FlS0OKnTP7luXHk81Vu8Y_GRhgxr5bANZJMChmSTAoY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421040/%E5%BB%81%E7%B4%99%E5%90%91%E5%A4%96%E6%8E%9B%E5%AE%9A%E8%B2%BC%E7%89%86%E6%8E%9B-%E6%BE%B3%E6%B4%B2%E5%AD%B8%E8%80%85%E6%8C%87%E8%B2%BC%E7%89%86%E6%8E%9B%E6%98%93%E6%B2%BE%E5%A4%A7%E8%85%B8%E6%A1%BF%E8%8F%8C%E5%8F%8D%E6%88%90%E6%92%AD%E6%AF%92%E6%BA%AB%E5%BA%8A",
     "timestamp": "2026-12-11T18:40:23.956Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廁紙向外掛定貼牆掛？澳洲學者指貼牆掛易沾大腸桿菌反成播毒溫床",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208238816926633984084592.jpeg/FlS0OKnTP7luXHk81Vu8Y_GRhgxr5bANZJMChmSTAoY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421040/%E5%BB%81%E7%B4%99%E5%90%91%E5%A4%96%E6%8E%9B%E5%AE%9A%E8%B2%BC%E7%89%86%E6%8E%9B-%E6%BE%B3%E6%B4%B2%E5%AD%B8%E8%80%85%E6%8C%87%E8%B2%BC%E7%89%86%E6%8E%9B%E6%98%93%E6%B2%BE%E5%A4%A7%E8%85%B8%E6%A1%BF%E8%8F%8C%E5%8F%8D%E6%88%90%E6%92%AD%E6%AF%92%E6%BA%AB%E5%BA%8A",
-    "timestamp": "2026-12-11T18:24:32.747Z",
     "strategy": ".content-card__main"
   }
 ];
