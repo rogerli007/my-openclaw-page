@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T19:45:37.866Z
+// Last updated: 2026-12-12T20:31:37.518Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪初赴新加坡感「淒涼」：跟最怕的二姐 感覺像被放逐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094221257412608742865.jpeg/3I3m1-uAyHajRMgCGCyMKB3gc6yZsyfnZZvPd2Wbz3c",
+    "url": "https://www.hk01.com/01TV/60420862/%E6%9C%B1%E5%92%AA%E5%92%AA%E5%88%9D%E8%B5%B4%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%84%9F-%E6%B7%92%E6%B6%BC-%E8%B7%9F%E6%9C%80%E6%80%95%E7%9A%84%E4%BA%8C%E5%A7%90-%E6%84%9F%E8%A6%BA%E5%83%8F%E8%A2%AB%E6%94%BE%E9%80%90",
+    "timestamp": "2026-12-12T20:31:37.518Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普稱梁傑財家人已抵美國　重申涉事13歲疑犯應受更嚴厲懲罰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208520978737401856591068.jpeg/tz-_Ta1Nm40-JEiC48EY6GqWjnMJmMY2fDRgL3w0YC8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421214/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%88%86%E7%82%B8%E5%8D%87%E8%87%B37%E6%AD%BB%E9%80%BE%E5%8D%83%E5%82%B7-%E5%8F%97%E5%82%B7%E5%B1%85%E6%B0%91-%E5%83%8F%E9%9B%BB%E5%BD%B1%E8%88%AC%E7%8F%BE%E9%96%83%E5%85%89%E7%AA%97%E6%88%B6%E9%9C%87%E8%84%AB",
     "timestamp": "2026-12-12T12:42:48.707Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劍擊青少年世界盃｜何承灃再奪青年世盃獎牌　雄安站殺入四強",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208507580872134656635480.jpeg/4Ywvum6FwMcJKu5ZoRtOXBVz2cuSP-6GWo3iRVqN4kU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421210/%E5%8A%8D%E6%93%8A%E9%9D%92%E5%B0%91%E5%B9%B4%E4%B8%96%E7%95%8C%E7%9B%83-%E4%BD%95%E6%89%BF%E7%81%83%E5%86%8D%E5%A5%AA%E9%9D%92%E5%B9%B4%E4%B8%96%E7%9B%83%E7%8D%8E%E7%89%8C-%E9%9B%84%E5%AE%89%E7%AB%99%E6%AE%BA%E5%85%A5%E5%9B%9B%E5%BC%B7",
-    "timestamp": "2026-12-12T11:59:08.235Z",
     "strategy": ".content-card__main"
   }
 ];
