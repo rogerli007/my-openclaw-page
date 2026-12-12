@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T01:27:40.298Z
+// Last updated: 2026-12-12T01:51:29.951Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "企業請人看重什麼？日媒揭公司招聘8大理想特質　專業技能僅排第6",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207018859400269824157490.png/8iWJ_KgSEgE-56fIZrSWg7titxXsZCo7awNnkGsDZ5A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60419538/%E4%BC%81%E6%A5%AD%E8%AB%8B%E4%BA%BA%E7%9C%8B%E9%87%8D%E4%BB%80%E9%BA%BC-%E6%97%A5%E5%AA%92%E6%8F%AD%E5%85%AC%E5%8F%B8%E6%8B%9B%E8%81%988%E5%A4%A7%E7%90%86%E6%83%B3%E7%89%B9%E8%B3%AA-%E5%B0%88%E6%A5%AD%E6%8A%80%E8%83%BD%E5%83%85%E6%8E%92%E7%AC%AC6",
+    "timestamp": "2026-12-12T01:51:29.951Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "公關災難！日三文治店宣傳片驚見捏便利店蛋治　不戴手套備餐捱轟",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208259672184721408329805.jpeg/dWlDDT6j_Yx7zdpihvQVyUqmOKqVXrZ7FhTwjBYU8Iw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
     "timestamp": "2026-12-11T19:19:58.780Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "雙12｜超市大戰優惠懶人包　HKTVmall門市自取85折、佳寶全場8折",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208251449838931968894713.jpeg/_sGMiOBBhthTRfA8crUKuGM8aeSKoDmJXQtuUF0LblA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420593/%E9%9B%9912-%E8%B6%85%E5%B8%82%E5%A4%A7%E6%88%B0%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-hktvmall%E9%96%80%E5%B8%82%E8%87%AA%E5%8F%9685%E6%8A%98-%E4%BD%B3%E5%AF%B6%E5%85%A8%E5%A0%B48%E6%8A%98",
-    "timestamp": "2026-12-11T18:52:03.071Z",
     "strategy": ".content-card__main"
   }
 ];
