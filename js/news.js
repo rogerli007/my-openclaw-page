@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T16:59:17.466Z
+// Last updated: 2026-12-12T17:19:29.329Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪揭馬來西亞大家庭背景：排行第六被叫「大雞六」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094098834067456547063.jpeg/F4VnyIUta5XYG8j16OVWuxCKKIgY-sQFs64JGbOuCRk",
+    "url": "https://www.hk01.com/01TV/60420859/%E6%9C%B1%E5%92%AA%E5%92%AA%E6%8F%AD%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%A4%A7%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF-%E6%8E%92%E8%A1%8C%E7%AC%AC%E5%85%AD%E8%A2%AB%E5%8F%AB-%E5%A4%A7%E9%9B%9E%E5%85%AD",
+    "timestamp": "2026-12-12T17:19:29.329Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尖沙咀的士上橋疑天雨路滑　跣胎自炒翻側　司機腳痛拒送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260506/1128730570877046784270693.jpeg/Vy2Tl8spYX3w-nlMo-E0m_kBklC_PF9R0efz4dHn8-E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420501/%E4%B8%AD%E5%9C%8B%E4%B8%AD%E8%BB%8A-%E8%A8%82%E5%96%AE%E6%94%AF%E6%8C%81%E5%BE%A9%E7%94%A6-%E8%82%A1%E6%81%AF%E5%A2%9E%E6%B7%BB%E6%8C%81%E8%B2%A8%E5%BA%95%E6%B0%A3-%E5%BD%AD%E5%81%89%E6%96%B0",
     "timestamp": "2026-12-12T09:59:23.320Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陝西職校爆宿舍集體霸凌　女生遭扯髮掌摑拍片　事發已久警才立案",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208439790337265664748352.png/5fRwvvUWOFXn7l49vXBYQOPY9BHykyCLm9E9QJvRPUA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421067/%E9%99%9D%E8%A5%BF%E8%81%B7%E6%A0%A1%E7%88%86%E5%AE%BF%E8%88%8D%E9%9B%86%E9%AB%94%E9%9C%B8%E5%87%8C-%E5%A5%B3%E7%94%9F%E9%81%AD%E6%89%AF%E9%AB%AE%E6%8E%8C%E6%91%91%E6%8B%8D%E7%89%87-%E4%BA%8B%E7%99%BC%E5%B7%B2%E4%B9%85%E8%AD%A6%E6%89%8D%E7%AB%8B%E6%A1%88",
-    "timestamp": "2026-12-12T09:46:24.933Z",
     "strategy": ".content-card__main"
   }
 ];
