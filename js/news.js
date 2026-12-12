@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T20:46:07.509Z
+// Last updated: 2026-12-12T20:59:23.180Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "古洞六旬漢涉仿製槍械被捕　隔兩周偕妻再被捕　涉藏武及刑毀車輛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208638748070252544562148.jpeg/Qxqe_EARDRa0KbArHgdLIGkGb7Tymxk6uDDYD7gw2A8",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421266/%E5%8F%A4%E6%B4%9E%E5%85%AD%E6%97%AC%E6%BC%A2%E6%B6%89%E4%BB%BF%E8%A3%BD%E6%A7%8D%E6%A2%B0%E8%A2%AB%E6%8D%95-%E9%9A%94%E5%85%A9%E5%91%A8%E5%81%95%E5%A6%BB%E5%86%8D%E8%A2%AB%E6%8D%95-%E6%B6%89%E8%97%8F%E6%AD%A6%E5%8F%8A%E5%88%91%E6%AF%80%E8%BB%8A%E8%BC%9B",
+    "timestamp": "2026-12-12T20:59:23.180Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "古洞六旬漢涉仿製槍械被捕　隔兩周偕妻再被捕　涉藏武及刑毀車輛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208511758625411072457601.jpeg/Q62LgIM3NkuVXClgT4OnRxpMtw6PTgycccQe8HHEHvA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420816/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%88%90ai%E6%83%A1%E6%90%9E%E8%90%AC%E8%83%BDkey-%E7%88%86%E7%AC%91%E7%9F%AD%E7%89%87%E9%80%A3deepseek%E5%8F%8Aopenai-ceo%E4%B9%9F%E7%99%BB%E5%A0%B4",
     "timestamp": "2026-12-12T13:45:40.531Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紅磡紅樂道橋底雜物陷火海　消防開喉救熄　一女疑吸濃煙不適",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208528568397598720925714.jpeg/J9Y4IjuXsjH_569u9A3MUtsd87VzwJbFUjw7QVI8O0E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421225/%E7%B4%85%E7%A3%A1%E7%B4%85%E6%A8%82%E9%81%93%E6%A9%8B%E5%BA%95%E9%9B%9C%E7%89%A9%E9%99%B7%E7%81%AB%E6%B5%B7-%E6%B6%88%E9%98%B2%E9%96%8B%E5%96%89%E6%95%91%E7%86%84-%E4%B8%80%E5%A5%B3%E7%96%91%E5%90%B8%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9",
-    "timestamp": "2026-12-12T13:31:13.033Z",
     "strategy": ".content-card__main"
   }
 ];
