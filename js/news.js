@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T14:20:22.879Z
+// Last updated: 2026-12-12T14:31:29.270Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "與李嘉欣世紀同場！甘比被工作人員攔截被迫讓路　場面尷尬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208548275557240832958460.jpeg/-Up68e7K2x7IX1tBLmn0lQNIdC7ctRb0bEkHzGxJB8w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421234/%E8%88%87%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%96%E7%B4%80%E5%90%8C%E5%A0%B4-%E7%94%98%E6%AF%94%E8%A2%AB%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1%E6%94%94%E6%88%AA%E8%A2%AB%E8%BF%AB%E8%AE%93%E8%B7%AF-%E5%A0%B4%E9%9D%A2%E5%B0%B7%E5%B0%AC",
+    "timestamp": "2026-12-12T14:31:29.270Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財葬禮12月18日舉行　11歲兒子抵紐約仍不知父死訊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208429602083442688634105.jpeg/8YWUfFSrxhtTFI33SLNYuMYZwu7xfuCdQ2f7UUNn-1E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421116/%E5%AF%A7%E6%B3%A2%E5%BB%A0%E6%88%BF%E7%81%AB%E7%81%BD%E8%87%B43%E6%AD%BB33%E5%82%B7-%E5%AE%B6%E5%B1%AC%E6%8E%A1dna%E5%B0%8B%E5%A4%B1%E8%81%AF%E8%A6%AA%E4%BA%BA-%E9%87%8D%E5%82%B7%E8%80%85%E6%B0%A3%E5%88%87%E6%90%B6%E6%95%91",
     "timestamp": "2026-12-12T06:55:38.186Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夢響年代｜宋慧喬孔劉首集激吻後慘遭毒打　審訊室滿臉血污極虐心",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208389735928565760827690.png/yUPkjmG4kPSYz1Ud7VBgbwF2jqEQ8fzSzfy2Es38thI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421075/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3-%E5%AE%8B%E6%85%A7%E5%96%AC%E5%AD%94%E5%8A%89%E9%A6%96%E9%9B%86%E6%BF%80%E5%90%BB%E5%BE%8C%E6%85%98%E9%81%AD%E6%AF%92%E6%89%93-%E5%AF%A9%E8%A8%8A%E5%AE%A4%E6%BB%BF%E8%87%89%E8%A1%80%E6%B1%A1%E6%A5%B5%E8%99%90%E5%BF%83",
-    "timestamp": "2026-12-12T06:28:45.349Z",
     "strategy": ".content-card__main"
   }
 ];
