@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T21:31:08.770Z
+// Last updated: 2026-12-12T21:45:45.735Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西貢南山新村村屋被賊人撬窗爆竊　掠$10萬財物　包括勞力士名錶",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208657011340742656567891.jpeg/CD_Mv5ptKxq20zGyyfq1WdJ9U8rw9OFfDLN4NTazeDU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421269/%E8%A5%BF%E8%B2%A2%E5%8D%97%E5%B1%B1%E6%96%B0%E6%9D%91%E6%9D%91%E5%B1%8B%E8%A2%AB%E8%B3%8A%E4%BA%BA%E6%92%AC%E7%AA%97%E7%88%86%E7%AB%8A-%E6%8E%A0-10%E8%90%AC%E8%B2%A1%E7%89%A9-%E5%8C%85%E6%8B%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%90%8D%E9%8C%B6",
+    "timestamp": "2026-12-12T21:45:45.735Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門寶田邨單位火燒床　消防撲熄救出一貓　當場不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208542868608651264431596.jpeg/mFuMYS64tCUA8OwJaad_9KuWvaeWIWP-sVxMG7FcTBs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421230/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E5%A4%9A%E5%9C%96-%E9%80%BE800%E4%BA%BA%E5%87%BA%E5%B8%AD-%E4%B8%8D%E4%B8%B9%E7%8E%8B%E5%AD%90%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AE%A4%E7%8F%BE%E8%BA%AB",
     "timestamp": "2026-12-12T14:45:43.448Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "與李嘉欣世紀同場！甘比被工作人員攔截被迫讓路　場面尷尬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208548275557240832958460.jpeg/-Up68e7K2x7IX1tBLmn0lQNIdC7ctRb0bEkHzGxJB8w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421234/%E8%88%87%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%96%E7%B4%80%E5%90%8C%E5%A0%B4-%E7%94%98%E6%AF%94%E8%A2%AB%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1%E6%94%94%E6%88%AA%E8%A2%AB%E8%BF%AB%E8%AE%93%E8%B7%AF-%E5%A0%B4%E9%9D%A2%E5%B0%B7%E5%B0%AC",
-    "timestamp": "2026-12-12T14:31:29.270Z",
     "strategy": ".content-card__main"
   }
 ];
