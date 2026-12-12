@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T22:59:17.691Z
+// Last updated: 2026-12-12T23:19:30.582Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "恐怖工業意外●有片│沖壓機突下墜　男工雙手被壓扁變形　痛苦求救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207758084135456768045378.jpeg/S1TeIqYU1zkhJXFKbe2D4BEDERHLxFU5joHFdY6BxXU",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420470/%E6%81%90%E6%80%96%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96-%E6%9C%89%E7%89%87-%E6%B2%96%E5%A3%93%E6%A9%9F%E7%AA%81%E4%B8%8B%E5%A2%9C-%E7%94%B7%E5%B7%A5%E9%9B%99%E6%89%8B%E8%A2%AB%E5%A3%93%E6%89%81%E8%AE%8A%E5%BD%A2-%E7%97%9B%E8%8B%A6%E6%B1%82%E6%95%91",
+    "timestamp": "2026-12-12T23:19:30.582Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜利物浦與列斯聯互交白卷　曼城3 ：3迫和車路士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208569811995463680283075.jpeg/UOP545UIKDxY2ANYx5w_t1LMppFBDKDoriK1ya4itck?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421251/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E9%83%AD%E6%99%B6%E6%99%B6%E4%BD%8E%E8%AA%BF%E7%8F%BE%E8%BA%AB-%E5%BE%90%E5%AD%90%E6%B7%87%E4%BD%95%E8%B6%85%E7%93%8A%E8%AC%9D%E7%8E%B2%E7%8E%B2%E5%88%B0%E8%B3%80",
     "timestamp": "2026-12-12T15:59:37.917Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Signal 2｜時空重置金憓秀李帝勳變陌路人　獨趙震雄留記憶超催淚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208460714348384256793162.png/8HI2a3qJ_7qqNg2c0cS55q84FEGW4lrAR7zLbke8y24?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421141/signal-2-%E6%99%82%E7%A9%BA%E9%87%8D%E7%BD%AE%E9%87%91%E6%86%93%E7%A7%80%E6%9D%8E%E5%B8%9D%E5%8B%B3%E8%AE%8A%E9%99%8C%E8%B7%AF%E4%BA%BA-%E7%8D%A8%E8%B6%99%E9%9C%87%E9%9B%84%E7%95%99%E8%A8%98%E6%86%B6%E8%B6%85%E5%82%AC%E6%B7%9A",
-    "timestamp": "2026-12-12T15:45:38.552Z",
     "strategy": ".content-card__main"
   }
 ];
