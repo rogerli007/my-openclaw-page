@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T04:50:53.524Z
+// Last updated: 2026-12-12T05:21:58.717Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "親戚申公屋查出內地有房產　小紅書男：怎麼搞？　網民斥瞞報違法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206641411793883136904872.jpeg/dE47WtiZ8xfmjnbPrykWHwOtnV4D6UrBhCX6CYQl-gk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418860/%E8%A6%AA%E6%88%9A%E7%94%B3%E5%85%AC%E5%B1%8B%E6%9F%A5%E5%87%BA%E5%85%A7%E5%9C%B0%E6%9C%89%E6%88%BF%E7%94%A2-%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%94%B7-%E6%80%8E%E9%BA%BC%E6%90%9E-%E7%B6%B2%E6%B0%91%E6%96%A5%E7%9E%9E%E5%A0%B1%E9%81%95%E6%B3%95",
+    "timestamp": "2026-12-12T05:21:58.717Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "愛隊曼聯排英超尾二 　40年忠粉羅淑佩傷心憂降班｜政壇諸事町",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208284151329853440761530.jpeg/RafhMmNW9L28zuVK_sog5ytNWwaRgzd-kJ0hPZCdIT0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421048/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E7%94%B7%E5%AD%90%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%B6%A0%E7%9A%84%E6%92%9E%E5%80%92-%E9%A3%9B%E6%92%B2%E8%BB%8A%E9%A0%AD%E5%86%9A-%E8%85%B3%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-11T21:30:51.447Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜特朗普：疑犯僅12歲卻深夜在街遊蕩　父母有在管嗎？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208259207862685696765420.jpeg/b7qYBxQuy887X3W6HjVa46eZ_vxyZ8VxSgqgLEoKoCw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421045/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%89%B9%E6%9C%97%E6%99%AE-%E7%96%91%E7%8A%AF%E5%83%8512%E6%AD%B2%E5%8D%BB%E6%B7%B1%E5%A4%9C%E5%9C%A8%E8%A1%97%E9%81%8A%E8%95%A9-%E7%88%B6%E6%AF%8D%E6%9C%89%E5%9C%A8%E7%AE%A1%E5%97%8E",
-    "timestamp": "2026-12-11T20:59:00.679Z",
     "strategy": ".content-card__main"
   }
 ];
