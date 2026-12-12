@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T13:31:13.033Z
+// Last updated: 2026-12-12T13:45:40.531Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳成AI惡搞萬能Key　爆笑短片連DeepSeek及OpenAI CEO也登場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208511758625411072457601.jpeg/Q62LgIM3NkuVXClgT4OnRxpMtw6PTgycccQe8HHEHvA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420816/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%88%90ai%E6%83%A1%E6%90%9E%E8%90%AC%E8%83%BDkey-%E7%88%86%E7%AC%91%E7%9F%AD%E7%89%87%E9%80%A3deepseek%E5%8F%8Aopenai-ceo%E4%B9%9F%E7%99%BB%E5%A0%B4",
+    "timestamp": "2026-12-12T13:45:40.531Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紅磡紅樂道橋底雜物陷火海　消防開喉救熄　一女疑吸濃煙不適",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208412277443661824635178.jpeg/9vldXYk-rt-iG7RPoQn6UQUyAs0Rvs75nolYEZ6JWBE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421104/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E6%AF%8D%E6%8F%AD%E6%AD%BB%E8%80%85%E8%B7%91%E9%A6%AC%E6%8B%89%E6%9D%BE%E6%9B%BE%E4%BC%91%E5%85%8B-%E5%98%86%E8%A6%86%E8%A8%BA%E5%8D%BB%E4%B8%8D%E5%90%83%E8%97%A5",
     "timestamp": "2026-12-12T05:59:07.402Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "地鐵乘客眼鏡被車門夾住　「貼門苦撐3分鐘」終取回淡定瀟灑離去",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207757153847218176375128.jpeg/dHLROTrHcsawqusaR6nx7hgHAfzg_RQ_syUzS7MlM0s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420484/%E5%9C%B0%E9%90%B5%E4%B9%98%E5%AE%A2%E7%9C%BC%E9%8F%A1%E8%A2%AB%E8%BB%8A%E9%96%80%E5%A4%BE%E4%BD%8F-%E8%B2%BC%E9%96%80%E8%8B%A6%E6%92%903%E5%88%86%E9%90%98-%E7%B5%82%E5%8F%96%E5%9B%9E%E6%B7%A1%E5%AE%9A%E7%80%9F%E7%81%91%E9%9B%A2%E5%8E%BB",
-    "timestamp": "2026-12-12T05:35:07.004Z",
     "strategy": ".content-card__main"
   }
 ];
