@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T22:31:01.060Z
+// Last updated: 2026-12-12T22:45:21.423Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜利物浦與列斯聯互交白卷　曼城3 ：3迫和車路士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208667444667748352760251.jpeg/TcVENEioJ8yePRzQKNfTDJCoTh0aCmfDX-lEWV_pRFk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421271/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E8%88%87%E5%88%97%E6%96%AF%E8%81%AF%E4%BA%92%E4%BA%A4%E7%99%BD%E5%8D%B7-%E6%9B%BC%E5%9F%8E3-3%E8%BF%AB%E5%92%8C%E8%BB%8A%E8%B7%AF%E5%A3%AB",
+    "timestamp": "2026-12-12T22:45:21.423Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "父嫌餐店難吃獲退全款　25歲特殊兒折返為己買單　1句話暖哭檔主",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208563436976345088043619.jpeg/zmGcP5PQNbC9BEy0sRjv_25mg6hhmJBsaLscEGi7HBA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421244/%E9%99%B3%E5%A5%95%E8%BF%85%E9%8C%84%E9%9F%B3%E9%A8%B7-%E9%A6%96%E5%A0%B4%E9%87%8D%E5%94%B1%E9%A6%96%E5%BC%B5%E5%A4%A7%E7%A2%9F%E9%87%91%E6%9B%B2-%E6%8F%AD-%E5%AE%89%E5%AE%88%E6%9C%AC%E4%BB%BD-30%E5%B9%B4%E5%89%8D%E7%A7%98%E5%AF%86",
     "timestamp": "2026-12-12T15:30:57.500Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "塞爾維亞取消總統選舉競選活動　武契奇：爆炸事故事有蹊蹺須查明",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208454518258667520195672.jpeg/8GyjkbxBB-fZohOC7a95iNOmuLIKDEQJMCwc_TAsHP0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421236/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E5%8F%96%E6%B6%88%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89%E7%AB%B6%E9%81%B8%E6%B4%BB%E5%8B%95-%E6%AD%A6%E5%A5%91%E5%A5%87-%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E4%BA%8B%E6%9C%89%E8%B9%8A%E8%B9%BA%E9%A0%88%E6%9F%A5%E6%98%8E",
-    "timestamp": "2026-12-12T15:19:48.189Z",
     "strategy": ".content-card__main"
   }
 ];
