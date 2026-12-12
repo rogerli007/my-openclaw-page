@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T15:45:38.552Z
+// Last updated: 2026-12-12T15:59:37.917Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "霍啟山娜然世紀婚禮｜郭晶晶低調現身　徐子淇何超瓊謝玲玲到賀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208569811995463680283075.jpeg/UOP545UIKDxY2ANYx5w_t1LMppFBDKDoriK1ya4itck?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421251/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E9%83%AD%E6%99%B6%E6%99%B6%E4%BD%8E%E8%AA%BF%E7%8F%BE%E8%BA%AB-%E5%BE%90%E5%AD%90%E6%B7%87%E4%BD%95%E8%B6%85%E7%93%8A%E8%AC%9D%E7%8E%B2%E7%8E%B2%E5%88%B0%E8%B3%80",
+    "timestamp": "2026-12-12T15:59:37.917Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Signal 2｜時空重置金憓秀李帝勳變陌路人　獨趙震雄留記憶超催淚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208460764168327168435196.jpeg/WqGpXd8Z3S7lZJjMhzRWheTmUYoX7F8y_vbq2f726tk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421164/%E6%B8%85%E7%90%86%E5%BE%8C%E5%BA%A7%E5%9E%83%E5%9C%BE%E4%B8%AD%E6%8B%9B-%E5%BB%A3%E5%B7%9E%E7%B6%B2%E7%B4%84%E8%BB%8A%E5%8F%B8%E6%A9%9F%E8%A2%AB%E9%87%9D%E9%A0%AD%E5%88%BA%E5%82%B7-%E6%80%A5%E6%9C%8D%E6%84%9B%E6%BB%8B%E9%98%BB%E6%96%B7%E8%97%A5",
     "timestamp": "2026-12-12T08:51:40.184Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "花劍世界盃｜港隊男花上海站三將無緣8強　張家朗傷癒次圈止步",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208455201359400960752364.jpeg/Mo0vLRXwn9pozDug71AXnujkRx466bBnGoxgShqMYEo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421122/%E8%8A%B1%E5%8A%8D%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E7%94%B7%E8%8A%B1%E4%B8%8A%E6%B5%B7%E7%AB%99%E4%B8%89%E5%B0%87%E7%84%A1%E7%B7%A38%E5%BC%B7-%E5%BC%B5%E5%AE%B6%E6%9C%97%E5%82%B7%E7%99%92%E6%AC%A1%E5%9C%88%E6%AD%A2%E6%AD%A5",
-    "timestamp": "2026-12-12T08:24:40.861Z",
     "strategy": ".content-card__main"
   }
 ];
