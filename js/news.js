@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T10:20:05.059Z
+// Last updated: 2026-12-12T10:45:29.915Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本樂天證券資料外泄　向271萬客補償2000円捱轟　網民：說笑嗎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208491346441015296647820.jpeg/YYIO-jSMm0XtjRVQMLD8KYnB3MZFkUWv7X1E2O19RNg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421189/%E6%97%A5%E6%9C%AC%E6%A8%82%E5%A4%A9%E8%AD%89%E5%88%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E5%90%91271%E8%90%AC%E5%AE%A2%E8%A3%9C%E5%84%9F2000%E5%86%86%E6%8D%B1%E8%BD%9F-%E7%B6%B2%E6%B0%91-%E8%AA%AA%E7%AC%91%E5%97%8E",
+    "timestamp": "2026-12-12T10:45:29.915Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "霍啟山娜然世紀婚禮｜大美人」李嘉欣偕夫許晉亨十指緊扣到賀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208379182346670080596247.jpeg/YVDmnWFjiv9v5hbAKKugJ1JrR3noJ7fqolWiYKJVomA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421081/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E7%96%91%E7%8A%AF%E5%B1%95%E9%96%8B%E5%BA%AD%E8%A8%8A-%E6%A5%B5%E5%8F%B3%E7%BF%BC%E4%BA%BA%E5%A3%AB%E9%A8%8E%E5%8A%AB%E6%8A%97%E8%AD%B0-%E4%BA%9E%E8%A3%94-%E8%81%B2%E9%9F%B3%E8%A2%AB%E8%93%8B%E9%81%8E",
     "timestamp": "2026-12-12T03:40:30.334Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美商務部長12.17作供　美媒：傳將先進晶片出口中國責任歸咎財長",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250415/988791577839144960925038.jpeg/SrN8un2R8LKGDyekat3KmnYx5Hkn_aAmqNOg0ajToNE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421085/%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8%E9%95%B712-17%E4%BD%9C%E4%BE%9B-%E7%BE%8E%E5%AA%92-%E5%82%B3%E5%B0%87%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9C%8B%E8%B2%AC%E4%BB%BB%E6%AD%B8%E5%92%8E%E8%B2%A1%E9%95%B7",
-    "timestamp": "2026-12-12T03:24:19.584Z",
     "strategy": ".content-card__main"
   }
 ];
