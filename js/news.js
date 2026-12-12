@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T15:30:57.500Z
+// Last updated: 2026-12-12T15:45:38.552Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Signal 2｜時空重置金憓秀李帝勳變陌路人　獨趙震雄留記憶超催淚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208460714348384256793162.png/8HI2a3qJ_7qqNg2c0cS55q84FEGW4lrAR7zLbke8y24?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421141/signal-2-%E6%99%82%E7%A9%BA%E9%87%8D%E7%BD%AE%E9%87%91%E6%86%93%E7%A7%80%E6%9D%8E%E5%B8%9D%E5%8B%B3%E8%AE%8A%E9%99%8C%E8%B7%AF%E4%BA%BA-%E7%8D%A8%E8%B6%99%E9%9C%87%E9%9B%84%E7%95%99%E8%A8%98%E6%86%B6%E8%B6%85%E5%82%AC%E6%B7%9A",
+    "timestamp": "2026-12-12T15:45:38.552Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳奕迅錄音騷｜首場重唱首張大碟金曲　揭《安守本份》30年前秘密",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208455201359400960752364.jpeg/Mo0vLRXwn9pozDug71AXnujkRx466bBnGoxgShqMYEo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421122/%E8%8A%B1%E5%8A%8D%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E7%94%B7%E8%8A%B1%E4%B8%8A%E6%B5%B7%E7%AB%99%E4%B8%89%E5%B0%87%E7%84%A1%E7%B7%A38%E5%BC%B7-%E5%BC%B5%E5%AE%B6%E6%9C%97%E5%82%B7%E7%99%92%E6%AC%A1%E5%9C%88%E6%AD%A2%E6%AD%A5",
     "timestamp": "2026-12-12T08:24:40.861Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命｜葵涌石蔭邨仁石樓76歲翁梯間自縊　昏迷送院搶救不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162325913816272896603795.jpeg/VEI8tCcc7BJu27SnCE8RiXrwZYXSGm1MTP8Lakz_C2o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421145/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E8%91%B5%E6%B6%8C%E7%9F%B3%E8%94%AD%E9%82%A8%E4%BB%81%E7%9F%B3%E6%A8%9376%E6%AD%B2%E7%BF%81%E6%A2%AF%E9%96%93%E8%87%AA%E7%B8%8A-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-12T07:59:23.220Z",
     "strategy": ".content-card__main"
   }
 ];
