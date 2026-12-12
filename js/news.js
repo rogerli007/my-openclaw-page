@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T07:46:41.431Z
+// Last updated: 2026-12-12T07:59:23.220Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命｜葵涌石蔭邨仁石樓76歲翁梯間自縊　昏迷送院搶救不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162325913816272896603795.jpeg/VEI8tCcc7BJu27SnCE8RiXrwZYXSGm1MTP8Lakz_C2o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421145/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E8%91%B5%E6%B6%8C%E7%9F%B3%E8%94%AD%E9%82%A8%E4%BB%81%E7%9F%B3%E6%A8%9376%E6%AD%B2%E7%BF%81%E6%A2%AF%E9%96%93%E8%87%AA%E7%B8%8A-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-12T07:59:23.220Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新蒲崗大排檔埋單$9000！小紅書男：無錢回鄉過年　網民：正常價",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208325400124461056842693.jpeg/7lRUyGBcAhdExOKOvwmdq9I6fhmZL7twGV5c0BleXNA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421052/%E5%B1%AF%E9%96%80%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E6%AF%80%E4%BA%A4%E9%80%9A%E7%87%88%E5%8F%8A%E8%B7%AF%E7%89%8C-%E4%B8%80%E8%BB%8A%E5%9B%9B%E8%BC%AA%E6%9C%9D%E5%A4%A9-%E5%8F%B8%E6%A9%9F%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-11T23:58:59.127Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國密爾沃基市清真寺爆槍擊案1死1傷　槍手遭持槍民眾擊斃｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208323896055435264719584.jpeg/hHGbeT3Vyt5qRxLacYNmpcGZQHtuNBx3x1EkR8dRJEc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421051/%E7%BE%8E%E5%9C%8B%E5%AF%86%E7%88%BE%E6%B2%83%E5%9F%BA%E5%B8%82%E6%B8%85%E7%9C%9F%E5%AF%BA%E7%88%86%E6%A7%8D%E6%93%8A%E6%A1%881%E6%AD%BB1%E5%82%B7-%E6%A7%8D%E6%89%8B%E9%81%AD%E6%8C%81%E6%A7%8D%E6%B0%91%E7%9C%BE%E6%93%8A%E6%96%83-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-11T23:45:20.281Z",
     "strategy": ".content-card__main"
   }
 ];
