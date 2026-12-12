@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T17:45:41.107Z
+// Last updated: 2026-12-12T18:38:14.592Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞軍工廠爆炸增至1772傷　大批市民排隊捐血　全國哀悼3天",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208607689697923072975620.jpeg/dmQSBOFdGqcOiCYf8t7CcIqZnrulK8sp1iJBwtYiQcI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421262/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B31772%E5%82%B7-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E6%8E%92%E9%9A%8A%E6%8D%90%E8%A1%80-%E5%85%A8%E5%9C%8B%E5%93%80%E6%82%BC3%E5%A4%A9",
+    "timestamp": "2026-12-12T18:38:14.592Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "路透：黃樂2025年辭任Megaspeed職務後　仍深度參與公司業務數月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208491346441015296647820.jpeg/YYIO-jSMm0XtjRVQMLD8KYnB3MZFkUWv7X1E2O19RNg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421189/%E6%97%A5%E6%9C%AC%E6%A8%82%E5%A4%A9%E8%AD%89%E5%88%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E5%90%91271%E8%90%AC%E5%AE%A2%E8%A3%9C%E5%84%9F2000%E5%86%86%E6%8D%B1%E8%BD%9F-%E7%B6%B2%E6%B0%91-%E8%AA%AA%E7%AC%91%E5%97%8E",
     "timestamp": "2026-12-12T10:45:29.915Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霍啟山娜然世紀婚禮｜大美人」李嘉欣偕夫許晉亨十指緊扣到賀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208485382035869696985706.jpeg/ocxj0C9qi5O_viJlBL7F43zlDVRZWIJaNz1uPDc9bjw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421192/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E5%A4%A7%E7%BE%8E%E4%BA%BA-%E6%9D%8E%E5%98%89%E6%AC%A3%E5%81%95%E5%A4%AB%E8%A8%B1%E6%99%89%E4%BA%A8%E5%8D%81%E6%8C%87%E7%B7%8A%E6%89%A3%E5%88%B0%E8%B3%80",
-    "timestamp": "2026-12-12T10:20:05.059Z",
     "strategy": ".content-card__main"
   }
 ];
