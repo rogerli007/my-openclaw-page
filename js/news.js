@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T17:19:29.329Z
+// Last updated: 2026-12-12T17:45:41.107Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "路透：黃樂2025年辭任Megaspeed職務後　仍深度參與公司業務數月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204476218519326720493851.jpeg/zTcaZDMsNuCKgvWqrvqq1pAr4qluMa_x9Pr_EvT6_xI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421257/%E8%B7%AF%E9%80%8F-%E9%BB%83%E6%A8%822025%E5%B9%B4%E8%BE%AD%E4%BB%BBmegaspeed%E8%81%B7%E5%8B%99%E5%BE%8C-%E4%BB%8D%E6%B7%B1%E5%BA%A6%E5%8F%83%E8%88%87%E5%85%AC%E5%8F%B8%E6%A5%AD%E5%8B%99%E6%95%B8%E6%9C%88",
+    "timestamp": "2026-12-12T17:45:41.107Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪揭馬來西亞大家庭背景：排行第六被叫「大雞六」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208485382035869696985706.jpeg/ocxj0C9qi5O_viJlBL7F43zlDVRZWIJaNz1uPDc9bjw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421192/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E5%A4%A7%E7%BE%8E%E4%BA%BA-%E6%9D%8E%E5%98%89%E6%AC%A3%E5%81%95%E5%A4%AB%E8%A8%B1%E6%99%89%E4%BA%A8%E5%8D%81%E6%8C%87%E7%B7%8A%E6%89%A3%E5%88%B0%E8%B3%80",
     "timestamp": "2026-12-12T10:20:05.059Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國中車：訂單支持復甦　股息增添持貨底氣｜彭偉新",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260506/1128730570877046784270693.jpeg/Vy2Tl8spYX3w-nlMo-E0m_kBklC_PF9R0efz4dHn8-E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420501/%E4%B8%AD%E5%9C%8B%E4%B8%AD%E8%BB%8A-%E8%A8%82%E5%96%AE%E6%94%AF%E6%8C%81%E5%BE%A9%E7%94%A6-%E8%82%A1%E6%81%AF%E5%A2%9E%E6%B7%BB%E6%8C%81%E8%B2%A8%E5%BA%95%E6%B0%A3-%E5%BD%AD%E5%81%89%E6%96%B0",
-    "timestamp": "2026-12-12T09:59:23.320Z",
     "strategy": ".content-card__main"
   }
 ];
