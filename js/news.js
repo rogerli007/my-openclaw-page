@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T19:19:50.511Z
+// Last updated: 2026-12-12T19:45:37.866Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普稱梁傑財家人已抵美國　重申涉事13歲疑犯應受更嚴厲懲罰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207269070903185408628934.png/kbCgCp3is6hiI7XFn9Sfr9G-zz5ecVV4PebslD3m7JQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421264/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E4%BA%BA%E5%B7%B2%E6%8A%B5%E7%BE%8E%E5%9C%8B-%E9%87%8D%E7%94%B3%E6%B6%89%E4%BA%8B13%E6%AD%B2%E7%96%91%E7%8A%AF%E6%87%89%E5%8F%97%E6%9B%B4%E5%9A%B4%E5%8E%B2%E6%87%B2%E7%BD%B0",
+    "timestamp": "2026-12-12T19:45:37.866Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪自爆讀書「死好命」：小四才背ABC竟遇上取消會考",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208507580872134656635480.jpeg/4Ywvum6FwMcJKu5ZoRtOXBVz2cuSP-6GWo3iRVqN4kU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421210/%E5%8A%8D%E6%93%8A%E9%9D%92%E5%B0%91%E5%B9%B4%E4%B8%96%E7%95%8C%E7%9B%83-%E4%BD%95%E6%89%BF%E7%81%83%E5%86%8D%E5%A5%AA%E9%9D%92%E5%B9%B4%E4%B8%96%E7%9B%83%E7%8D%8E%E7%89%8C-%E9%9B%84%E5%AE%89%E7%AB%99%E6%AE%BA%E5%85%A5%E5%9B%9B%E5%BC%B7",
     "timestamp": "2026-12-12T11:59:08.235Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霍啟山娜然世紀婚禮｜李澤楷帶外籍新女伴到賀　高挑纖瘦星味十足",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208506221389156352541809.jpeg/O7GCUL2i77k-JY0kk5g7xXq9t80nAqjELnOu8S5zrvE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421208/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E6%9D%8E%E6%BE%A4%E6%A5%B7%E5%B8%B6%E5%A4%96%E7%B1%8D%E6%96%B0%E5%A5%B3%E4%BC%B4%E5%88%B0%E8%B3%80-%E9%AB%98%E6%8C%91%E7%BA%96%E7%98%A6%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B3",
-    "timestamp": "2026-12-12T11:45:45.863Z",
     "strategy": ".content-card__main"
   }
 ];
