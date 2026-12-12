@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T16:35:15.735Z
+// Last updated: 2026-12-12T16:59:17.466Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尖沙咀的士上橋疑天雨路滑　跣胎自炒翻側　司機腳痛拒送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208578090893053952684523.jpeg/t3SYqE-eRha12Cmvo9tgtp4Wla0creUwkAkwVpAJMFY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421253/%E5%B0%96%E6%B2%99%E5%92%80%E7%9A%84%E5%A3%AB%E4%B8%8A%E6%A9%8B%E7%96%91%E5%A4%A9%E9%9B%A8%E8%B7%AF%E6%BB%91-%E8%B7%A3%E8%83%8E%E8%87%AA%E7%82%92%E7%BF%BB%E5%81%B4-%E5%8F%B8%E6%A9%9F%E8%85%B3%E7%97%9B%E6%8B%92%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-12T16:59:17.466Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尖沙咀的士上橋疑天雨路滑　跣胎自炒翻側　司機腳痛拒送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208439790337265664748352.png/5fRwvvUWOFXn7l49vXBYQOPY9BHykyCLm9E9QJvRPUA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421067/%E9%99%9D%E8%A5%BF%E8%81%B7%E6%A0%A1%E7%88%86%E5%AE%BF%E8%88%8D%E9%9B%86%E9%AB%94%E9%9C%B8%E5%87%8C-%E5%A5%B3%E7%94%9F%E9%81%AD%E6%89%AF%E9%AB%AE%E6%8E%8C%E6%91%91%E6%8B%8D%E7%89%87-%E4%BA%8B%E7%99%BC%E5%B7%B2%E4%B9%85%E8%AD%A6%E6%89%8D%E7%AB%8B%E6%A1%88",
     "timestamp": "2026-12-12T09:46:24.933Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "涉走私共逾2萬支另類吸煙產品　兩男遭控煙酒辦拘控　各判囚3個月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261002/1182695425145049088093874.jpeg/B5ZbK3sQSxnSnLkwOVWrQjnxUUesSR8FOiCXDjoglw4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421168/%E6%B6%89%E8%B5%B0%E7%A7%81%E5%85%B1%E9%80%BE2%E8%90%AC%E6%94%AF%E5%8F%A6%E9%A1%9E%E5%90%B8%E7%85%99%E7%94%A2%E5%93%81-%E5%85%A9%E7%94%B7%E9%81%AD%E6%8E%A7%E7%85%99%E9%85%92%E8%BE%A6%E6%8B%98%E6%8E%A7-%E5%90%84%E5%88%A4%E5%9B%9A3%E5%80%8B%E6%9C%88",
-    "timestamp": "2026-12-12T09:21:54.638Z",
     "strategy": ".content-card__main"
   }
 ];
