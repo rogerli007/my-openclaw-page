@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T04:02:10.895Z
+// Last updated: 2026-12-12T04:22:47.155Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "主人買網球玩具給狗狗　到貨發現和毛孩一樣大　網：能從小玩到大",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208123813359783936342108.jpeg/6fzGFukERa8tZfKBEoAwjua-hcPSHTQpTtp46k7aeOo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%AF%B5%E7%89%A9/60419312/%E4%B8%BB%E4%BA%BA%E8%B2%B7%E7%B6%B2%E7%90%83%E7%8E%A9%E5%85%B7%E7%B5%A6%E7%8B%97%E7%8B%97-%E5%88%B0%E8%B2%A8%E7%99%BC%E7%8F%BE%E5%92%8C%E6%AF%9B%E5%AD%A9%E4%B8%80%E6%A8%A3%E5%A4%A7-%E7%B6%B2-%E8%83%BD%E5%BE%9E%E5%B0%8F%E7%8E%A9%E5%88%B0%E5%A4%A7",
+    "timestamp": "2026-12-12T04:22:47.155Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海洋公園｜主題樂園抑或保育教育？　公帑資助先問政策定位",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208276375635496960472386.jpeg/HiYAPsZT6O3sgnqz7u5TVn1Rq-fE0nIaKgvAXCoLwFw",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421047/%E8%A1%8C%E4%BA%BA%E8%B7%AF%E6%93%BA%E5%A4%9A%E8%A2%8B%E5%9E%83%E5%9C%BE%E8%AE%8A%E8%80%81%E9%BC%A0%E9%A3%AF%E5%A0%82-%E5%85%A9%E9%BC%A0%E5%87%BA%E6%B2%92%E8%A6%93%E9%A3%9F-%E7%8B%82%E5%A5%94%E7%AB%84%E5%BE%80%E5%BA%97%E8%88%96-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-11T20:46:07.777Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
-    "timestamp": "2026-12-11T20:33:58.656Z",
     "strategy": ".content-card__main"
   }
 ];
