@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T18:38:14.592Z
+// Last updated: 2026-12-12T18:59:35.489Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞軍工廠爆炸增至1772傷　大批市民排隊捐血　全國哀悼3天",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208607689697923072975620.jpeg/dmQSBOFdGqcOiCYf8t7CcIqZnrulK8sp1iJBwtYiQcI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421262/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B31772%E5%82%B7-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E6%8E%92%E9%9A%8A%E6%8D%90%E8%A1%80-%E5%85%A8%E5%9C%8B%E5%93%80%E6%82%BC3%E5%A4%A9",
+    "timestamp": "2026-12-12T18:59:35.489Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "塞爾維亞軍工廠爆炸增至1772傷　大批市民排隊捐血　全國哀悼3天",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208488615659704320479128.jpeg/P6JbcuZHOXygkLDQvSRyrBV69XGmMhPUifeKwon3isI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421174/wtt%E9%A6%99%E6%B8%AF%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E9%82%B1%E9%BB%A8%E8%B2%A0%E7%8E%8B%E6%A5%9A%E6%AC%BD%E7%84%A1%E7%B7%A3%E5%9B%9B%E5%BC%B7-%E7%9B%B4%E6%9D%BF%E6%A9%AB%E6%89%93%E8%BA%8B%E5%89%8D%E5%88%97%E6%88%90%E5%B0%91%E6%95%B8",
     "timestamp": "2026-12-12T11:30:28.036Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本樂天證券資料外泄　向271萬客補償2000円捱轟　網民：說笑嗎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208491346441015296647820.jpeg/YYIO-jSMm0XtjRVQMLD8KYnB3MZFkUWv7X1E2O19RNg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421189/%E6%97%A5%E6%9C%AC%E6%A8%82%E5%A4%A9%E8%AD%89%E5%88%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E5%90%91271%E8%90%AC%E5%AE%A2%E8%A3%9C%E5%84%9F2000%E5%86%86%E6%8D%B1%E8%BD%9F-%E7%B6%B2%E6%B0%91-%E8%AA%AA%E7%AC%91%E5%97%8E",
-    "timestamp": "2026-12-12T10:45:29.915Z",
     "strategy": ".content-card__main"
   }
 ];
