@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T06:55:38.186Z
+// Last updated: 2026-12-12T07:21:50.338Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "復仇者聯盟5｜首曝16分鐘片段　DJ Donald︰Dr. Doom把聲唔同咗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208391010086817792648792.jpeg/kcniCKuAdJUf0Wv3a5NvRoqbviK3u6AD5bImAuWyJgI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421088/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E9%A6%96%E6%9B%9D16%E5%88%86%E9%90%98%E7%89%87%E6%AE%B5-dj-donald-dr-doom%E6%8A%8A%E8%81%B2%E5%94%94%E5%90%8C%E5%92%97",
+    "timestamp": "2026-12-12T07:21:50.338Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寧波廠房火災致3死33傷　家屬採DNA尋失聯親人　重傷者氣切搶救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208303732907839488497513.jpeg/rm6DoqFhg8xLV69yyHcLEPGgdMHkuuGl2-9Ws9vvVrM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421049/%E5%9F%BA%E8%BC%94%E6%B1%BD%E8%BB%8A%E7%88%86%E7%82%B84%E6%AD%BB%E5%8C%85%E6%8B%AC%E7%83%8F%E8%BB%8D%E5%B0%87%E9%A0%98-%E7%83%8F%E5%85%8B%E8%98%AD%E6%8C%87%E4%BF%84%E6%96%B9%E6%B6%89%E4%BA%8B-%E7%96%91%E7%8A%AF%E5%87%BA%E9%80%83%E5%9C%8B%E5%A4%96",
     "timestamp": "2026-12-11T22:59:09.593Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "基輔汽車爆炸4死包括烏軍將領　烏克蘭指俄方涉事：疑犯出逃國外",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208303732907839488497513.jpeg/rm6DoqFhg8xLV69yyHcLEPGgdMHkuuGl2-9Ws9vvVrM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421049/%E5%9F%BA%E8%BC%94%E6%B1%BD%E8%BB%8A%E7%88%86%E7%82%B84%E6%AD%BB%E5%8C%85%E6%8B%AC%E7%83%8F%E8%BB%8D%E5%B0%87%E9%A0%98-%E7%83%8F%E5%85%8B%E8%98%AD%E6%8C%87%E4%BF%84%E6%96%B9%E6%B6%89%E4%BA%8B-%E7%96%91%E7%8A%AF%E5%87%BA%E9%80%83%E5%9C%8B%E5%A4%96",
-    "timestamp": "2026-12-11T22:45:09.848Z",
     "strategy": ".content-card__main"
   }
 ];
