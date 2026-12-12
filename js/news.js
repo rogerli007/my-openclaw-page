@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T06:28:45.349Z
+// Last updated: 2026-12-12T06:55:38.186Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寧波廠房火災致3死33傷　家屬採DNA尋失聯親人　重傷者氣切搶救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208429602083442688634105.jpeg/8YWUfFSrxhtTFI33SLNYuMYZwu7xfuCdQ2f7UUNn-1E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421116/%E5%AF%A7%E6%B3%A2%E5%BB%A0%E6%88%BF%E7%81%AB%E7%81%BD%E8%87%B43%E6%AD%BB33%E5%82%B7-%E5%AE%B6%E5%B1%AC%E6%8E%A1dna%E5%B0%8B%E5%A4%B1%E8%81%AF%E8%A6%AA%E4%BA%BA-%E9%87%8D%E5%82%B7%E8%80%85%E6%B0%A3%E5%88%87%E6%90%B6%E6%95%91",
+    "timestamp": "2026-12-12T06:55:38.186Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夢響年代｜宋慧喬孔劉首集激吻後慘遭毒打　審訊室滿臉血污極虐心",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208303732907839488497513.jpeg/rm6DoqFhg8xLV69yyHcLEPGgdMHkuuGl2-9Ws9vvVrM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421049/%E5%9F%BA%E8%BC%94%E6%B1%BD%E8%BB%8A%E7%88%86%E7%82%B84%E6%AD%BB%E5%8C%85%E6%8B%AC%E7%83%8F%E8%BB%8D%E5%B0%87%E9%A0%98-%E7%83%8F%E5%85%8B%E8%98%AD%E6%8C%87%E4%BF%84%E6%96%B9%E6%B6%89%E4%BA%8B-%E7%96%91%E7%8A%AF%E5%87%BA%E9%80%83%E5%9C%8B%E5%A4%96",
     "timestamp": "2026-12-11T22:45:09.848Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜今日多雲和有一兩陣雨　最高氣溫22度　下周日氣溫跌至14度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208296571179896832239768.jpeg/YQKy9O7P_mt3bx4vhZhP9eBXGyk8GCmfQ3rbgnl624I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421033/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%9A%E9%9B%B2%E5%92%8C%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8-%E6%9C%80%E9%AB%98%E6%B0%A3%E6%BA%AB22%E5%BA%A6-%E4%B8%8B%E5%91%A8%E6%97%A5%E6%B0%A3%E6%BA%AB%E8%B7%8C%E8%87%B314%E5%BA%A6",
-    "timestamp": "2026-12-11T22:21:05.431Z",
     "strategy": ".content-card__main"
   }
 ];
