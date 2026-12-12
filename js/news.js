@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T21:45:45.735Z
+// Last updated: 2026-12-12T22:20:09.811Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "父嫌餐店難吃獲退全款　25歲特殊兒折返為己買單　1句話暖哭檔主",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208108086925987840791823.png/at5_sTgklAKtcDty0_a14vGJcwKuO06bcnv1bHJ79Ww?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420829/%E7%88%B6%E5%AB%8C%E9%A4%90%E5%BA%97%E9%9B%A3%E5%90%83%E7%8D%B2%E9%80%80%E5%85%A8%E6%AC%BE-25%E6%AD%B2%E7%89%B9%E6%AE%8A%E5%85%92%E6%8A%98%E8%BF%94%E7%82%BA%E5%B7%B1%E8%B2%B7%E5%96%AE-1%E5%8F%A5%E8%A9%B1%E6%9A%96%E5%93%AD%E6%AA%94%E4%B8%BB",
+    "timestamp": "2026-12-12T22:20:09.811Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西貢南山新村村屋被賊人撬窗爆竊　掠$10萬財物　包括勞力士名錶",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208540434700177408785613.jpeg/pXSKHjOzmcEWvzzP-rbTrLV79anaFoah4wFCi-MBQos?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421226/%E9%99%B3%E6%B5%A9%E6%B0%91%E6%A9%AB%E5%BA%97%E7%8B%82%E5%90%BB%E9%99%B3%E5%98%89%E6%A1%93%E8%87%B4%E6%8A%91%E9%AC%B1-%E8%88%8A%E8%A8%AA%E7%BF%BBhit%E7%A8%B1-%E4%BD%86%E5%81%9A%E5%92%97%E5%B0%B1%E5%81%9A%E5%92%97%E5%86%87%E8%BE%A6%E6%B3%95",
     "timestamp": "2026-12-12T14:59:12.161Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霍啟山娜然世紀婚禮．多圖｜逾800人出席　不丹王子沙特王室現身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208542868608651264431596.jpeg/mFuMYS64tCUA8OwJaad_9KuWvaeWIWP-sVxMG7FcTBs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421230/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E5%A4%9A%E5%9C%96-%E9%80%BE800%E4%BA%BA%E5%87%BA%E5%B8%AD-%E4%B8%8D%E4%B8%B9%E7%8E%8B%E5%AD%90%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AE%A4%E7%8F%BE%E8%BA%AB",
-    "timestamp": "2026-12-12T14:45:43.448Z",
     "strategy": ".content-card__main"
   }
 ];
