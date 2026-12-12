@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T23:30:04.650Z
+// Last updated: 2026-12-12T23:45:42.329Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飯後散步胃酸倒流、頸椎勞損？專家揭3大誤區　黃金休息時間曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207336327117279232804761.jpeg/j0Fcq_5jLQjhhD_HxVR2aXcuOL_zwtPBStBmRkrQZkY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419491/%E9%A3%AF%E5%BE%8C%E6%95%A3%E6%AD%A5%E8%83%83%E9%85%B8%E5%80%92%E6%B5%81-%E9%A0%B8%E6%A4%8E%E5%8B%9E%E6%90%8D-%E5%B0%88%E5%AE%B6%E6%8F%AD3%E5%A4%A7%E8%AA%A4%E5%8D%80-%E9%BB%83%E9%87%91%E4%BC%91%E6%81%AF%E6%99%82%E9%96%93%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-12T23:45:42.329Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「我們都是梁傑財」口號響徹美國街頭　多地集會促伸張正義｜圖輯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208578090893053952684523.jpeg/t3SYqE-eRha12Cmvo9tgtp4Wla0creUwkAkwVpAJMFY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421253/%E5%B0%96%E6%B2%99%E5%92%80%E7%9A%84%E5%A3%AB%E4%B8%8A%E6%A9%8B%E7%96%91%E5%A4%A9%E9%9B%A8%E8%B7%AF%E6%BB%91-%E8%B7%A3%E8%83%8E%E8%87%AA%E7%82%92%E7%BF%BB%E5%81%B4-%E5%8F%B8%E6%A9%9F%E8%85%B3%E7%97%9B%E6%8B%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-12T16:59:17.466Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尖沙咀的士上橋疑天雨路滑　跣胎自炒翻側　司機腳痛拒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208578090893053952684523.jpeg/t3SYqE-eRha12Cmvo9tgtp4Wla0creUwkAkwVpAJMFY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421253/%E5%B0%96%E6%B2%99%E5%92%80%E7%9A%84%E5%A3%AB%E4%B8%8A%E6%A9%8B%E7%96%91%E5%A4%A9%E9%9B%A8%E8%B7%AF%E6%BB%91-%E8%B7%A3%E8%83%8E%E8%87%AA%E7%82%92%E7%BF%BB%E5%81%B4-%E5%8F%B8%E6%A9%9F%E8%85%B3%E7%97%9B%E6%8B%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-12T16:35:15.735Z",
     "strategy": ".content-card__main"
   }
 ];
