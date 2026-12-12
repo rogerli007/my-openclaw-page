@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T18:59:35.489Z
+// Last updated: 2026-12-12T19:19:50.511Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪自爆讀書「死好命」：小四才背ABC竟遇上取消會考",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094171043205120159034.jpeg/PCQYzxuzkOhOUltvgFV0iTGZeJ2upk1ZhOT-9YTk_vU",
+    "url": "https://www.hk01.com/01TV/60420861/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%87%AA%E7%88%86%E8%AE%80%E6%9B%B8-%E6%AD%BB%E5%A5%BD%E5%91%BD-%E5%B0%8F%E5%9B%9B%E6%89%8D%E8%83%8Cabc%E7%AB%9F%E9%81%87%E4%B8%8A%E5%8F%96%E6%B6%88%E6%9C%83%E8%80%83",
+    "timestamp": "2026-12-12T19:19:50.511Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "塞爾維亞軍工廠爆炸增至1772傷　大批市民排隊捐血　全國哀悼3天",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208506221389156352541809.jpeg/O7GCUL2i77k-JY0kk5g7xXq9t80nAqjELnOu8S5zrvE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421208/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E6%9D%8E%E6%BE%A4%E6%A5%B7%E5%B8%B6%E5%A4%96%E7%B1%8D%E6%96%B0%E5%A5%B3%E4%BC%B4%E5%88%B0%E8%B3%80-%E9%AB%98%E6%8C%91%E7%BA%96%E7%98%A6%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B3",
     "timestamp": "2026-12-12T11:45:45.863Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "WTT香港總決賽｜邱黨負王楚欽無緣四強　直板橫打躋前列成少數",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208488615659704320479128.jpeg/P6JbcuZHOXygkLDQvSRyrBV69XGmMhPUifeKwon3isI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421174/wtt%E9%A6%99%E6%B8%AF%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E9%82%B1%E9%BB%A8%E8%B2%A0%E7%8E%8B%E6%A5%9A%E6%AC%BD%E7%84%A1%E7%B7%A3%E5%9B%9B%E5%BC%B7-%E7%9B%B4%E6%9D%BF%E6%A9%AB%E6%89%93%E8%BA%8B%E5%89%8D%E5%88%97%E6%88%90%E5%B0%91%E6%95%B8",
-    "timestamp": "2026-12-12T11:30:28.036Z",
     "strategy": ".content-card__main"
   }
 ];
