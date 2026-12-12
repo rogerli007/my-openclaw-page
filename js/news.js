@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T22:45:21.423Z
+// Last updated: 2026-12-12T22:59:17.691Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜利物浦與列斯聯互交白卷　曼城3 ：3迫和車路士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208667444667748352760251.jpeg/TcVENEioJ8yePRzQKNfTDJCoTh0aCmfDX-lEWV_pRFk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421271/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E8%88%87%E5%88%97%E6%96%AF%E8%81%AF%E4%BA%92%E4%BA%A4%E7%99%BD%E5%8D%B7-%E6%9B%BC%E5%9F%8E3-3%E8%BF%AB%E5%92%8C%E8%BB%8A%E8%B7%AF%E5%A3%AB",
+    "timestamp": "2026-12-12T22:59:17.691Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜利物浦與列斯聯互交白卷　曼城3 ：3迫和車路士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208460714348384256793162.png/8HI2a3qJ_7qqNg2c0cS55q84FEGW4lrAR7zLbke8y24?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421141/signal-2-%E6%99%82%E7%A9%BA%E9%87%8D%E7%BD%AE%E9%87%91%E6%86%93%E7%A7%80%E6%9D%8E%E5%B8%9D%E5%8B%B3%E8%AE%8A%E9%99%8C%E8%B7%AF%E4%BA%BA-%E7%8D%A8%E8%B6%99%E9%9C%87%E9%9B%84%E7%95%99%E8%A8%98%E6%86%B6%E8%B6%85%E5%82%AC%E6%B7%9A",
     "timestamp": "2026-12-12T15:45:38.552Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳奕迅錄音騷｜首場重唱首張大碟金曲　揭《安守本份》30年前秘密",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208563436976345088043619.jpeg/zmGcP5PQNbC9BEy0sRjv_25mg6hhmJBsaLscEGi7HBA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421244/%E9%99%B3%E5%A5%95%E8%BF%85%E9%8C%84%E9%9F%B3%E9%A8%B7-%E9%A6%96%E5%A0%B4%E9%87%8D%E5%94%B1%E9%A6%96%E5%BC%B5%E5%A4%A7%E7%A2%9F%E9%87%91%E6%9B%B2-%E6%8F%AD-%E5%AE%89%E5%AE%88%E6%9C%AC%E4%BB%BD-30%E5%B9%B4%E5%89%8D%E7%A7%98%E5%AF%86",
-    "timestamp": "2026-12-12T15:30:57.500Z",
     "strategy": ".content-card__main"
   }
 ];
