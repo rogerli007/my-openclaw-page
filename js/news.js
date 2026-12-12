@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T10:45:29.915Z
+// Last updated: 2026-12-12T11:30:28.036Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WTT香港總決賽｜邱黨負王楚欽無緣四強　直板橫打躋前列成少數",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208488615659704320479128.jpeg/P6JbcuZHOXygkLDQvSRyrBV69XGmMhPUifeKwon3isI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421174/wtt%E9%A6%99%E6%B8%AF%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E9%82%B1%E9%BB%A8%E8%B2%A0%E7%8E%8B%E6%A5%9A%E6%AC%BD%E7%84%A1%E7%B7%A3%E5%9B%9B%E5%BC%B7-%E7%9B%B4%E6%9D%BF%E6%A9%AB%E6%89%93%E8%BA%8B%E5%89%8D%E5%88%97%E6%88%90%E5%B0%91%E6%95%B8",
+    "timestamp": "2026-12-12T11:30:28.036Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本樂天證券資料外泄　向271萬客補償2000円捱轟　網民：說笑嗎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260815/1165349010827907072034987.jpeg/2kNmbZDYA2BDlWNk9GKqOQrWia4k-16Pc0iE01ZIhNM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421076/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92-%E4%B8%BB%E9%A1%8C%E6%A8%82%E5%9C%92%E6%8A%91%E6%88%96%E4%BF%9D%E8%82%B2%E6%95%99%E8%82%B2-%E5%85%AC%E5%B8%91%E8%B3%87%E5%8A%A9%E5%85%88%E5%95%8F%E6%94%BF%E7%AD%96%E5%AE%9A%E4%BD%8D",
     "timestamp": "2026-12-12T04:02:10.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案疑犯展開庭訊　極右翼人士騎劫抗議　亞裔：聲音被蓋過",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208379182346670080596247.jpeg/YVDmnWFjiv9v5hbAKKugJ1JrR3noJ7fqolWiYKJVomA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421081/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E7%96%91%E7%8A%AF%E5%B1%95%E9%96%8B%E5%BA%AD%E8%A8%8A-%E6%A5%B5%E5%8F%B3%E7%BF%BC%E4%BA%BA%E5%A3%AB%E9%A8%8E%E5%8A%AB%E6%8A%97%E8%AD%B0-%E4%BA%9E%E8%A3%94-%E8%81%B2%E9%9F%B3%E8%A2%AB%E8%93%8B%E9%81%8E",
-    "timestamp": "2026-12-12T03:40:30.334Z",
     "strategy": ".content-card__main"
   }
 ];
