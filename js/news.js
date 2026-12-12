@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T21:19:33.642Z
+// Last updated: 2026-12-12T21:31:08.770Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門寶田邨單位火燒床　消防撲熄救出一貓　當場不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208650588686913536264581.jpeg/S6AW0GC6H9CycSVVSp9nPzZey4FWXBf-xCoUN_4qFDc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421268/%E5%B1%AF%E9%96%80%E5%AF%B6%E7%94%B0%E9%82%A8%E5%96%AE%E4%BD%8D%E7%81%AB%E7%87%92%E5%BA%8A-%E6%B6%88%E9%98%B2%E6%92%B2%E7%86%84%E6%95%91%E5%87%BA%E4%B8%80%E8%B2%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-12T21:31:08.770Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門寶田邨單位火燒床　消防撲熄救出一貓　當場不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208548275557240832958460.jpeg/-Up68e7K2x7IX1tBLmn0lQNIdC7ctRb0bEkHzGxJB8w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421234/%E8%88%87%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%96%E7%B4%80%E5%90%8C%E5%A0%B4-%E7%94%98%E6%AF%94%E8%A2%AB%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1%E6%94%94%E6%88%AA%E8%A2%AB%E8%BF%AB%E8%AE%93%E8%B7%AF-%E5%A0%B4%E9%9D%A2%E5%B0%B7%E5%B0%AC",
     "timestamp": "2026-12-12T14:31:29.270Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財葬禮12月18日舉行　11歲兒子抵紐約仍不知父死訊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208464738711769088713492.jpeg/5I8VGh8zusnFvKGJ3H5mdSaLRXgFnBgW7Ks43-yrON8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421228/%E6%A2%81%E5%82%91%E8%B2%A1%E8%91%AC%E7%A6%AE12%E6%9C%8818%E6%97%A5%E8%88%89%E8%A1%8C-11%E6%AD%B2%E5%85%92%E5%AD%90%E6%8A%B5%E7%B4%90%E7%B4%84%E4%BB%8D%E4%B8%8D%E7%9F%A5%E7%88%B6%E6%AD%BB%E8%A8%8A",
-    "timestamp": "2026-12-12T14:20:22.879Z",
     "strategy": ".content-card__main"
   }
 ];
