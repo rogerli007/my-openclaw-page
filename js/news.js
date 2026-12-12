@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T02:26:10.817Z
+// Last updated: 2026-12-12T02:50:37.226Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洪水橋大學城｜月底截標　蔡若蓮：部份院校有意申請多於一幅地",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250903/1040003167066001408017463.jpeg/CZBer6VrIwnhOXvuMd24ap7HyW-idqe6PdlCuj3ZQro?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421072/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E5%A4%A7%E5%AD%B8%E5%9F%8E-%E6%9C%88%E5%BA%95%E6%88%AA%E6%A8%99-%E8%94%A1%E8%8B%A5%E8%93%AE-%E9%83%A8%E4%BB%BD%E9%99%A2%E6%A0%A1%E6%9C%89%E6%84%8F%E7%94%B3%E8%AB%8B%E5%A4%9A%E6%96%BC%E4%B8%80%E5%B9%85%E5%9C%B0",
+    "timestamp": "2026-12-12T02:50:37.226Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曼達尼：梁傑財家人已抵達紐約　兒子與姐姐被指今將出席悼念活動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
     "timestamp": "2026-12-11T19:45:42.678Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
-    "timestamp": "2026-12-11T19:30:56.697Z",
     "strategy": ".content-card__main"
   }
 ];
