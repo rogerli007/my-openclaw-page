@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T11:59:08.235Z
+// Last updated: 2026-12-12T12:42:48.707Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞爆炸升至7死逾千傷　受傷居民：像電影般現閃光窗戶震脫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208520978737401856591068.jpeg/tz-_Ta1Nm40-JEiC48EY6GqWjnMJmMY2fDRgL3w0YC8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421214/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%88%86%E7%82%B8%E5%8D%87%E8%87%B37%E6%AD%BB%E9%80%BE%E5%8D%83%E5%82%B7-%E5%8F%97%E5%82%B7%E5%B1%85%E6%B0%91-%E5%83%8F%E9%9B%BB%E5%BD%B1%E8%88%AC%E7%8F%BE%E9%96%83%E5%85%89%E7%AA%97%E6%88%B6%E9%9C%87%E8%84%AB",
+    "timestamp": "2026-12-12T12:42:48.707Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劍擊青少年世界盃｜何承灃再奪青年世盃獎牌　雄安站殺入四強",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206641411793883136904872.jpeg/dE47WtiZ8xfmjnbPrykWHwOtnV4D6UrBhCX6CYQl-gk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60418860/%E8%A6%AA%E6%88%9A%E7%94%B3%E5%85%AC%E5%B1%8B%E6%9F%A5%E5%87%BA%E5%85%A7%E5%9C%B0%E6%9C%89%E6%88%BF%E7%94%A2-%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%94%B7-%E6%80%8E%E9%BA%BC%E6%90%9E-%E7%B6%B2%E6%B0%91%E6%96%A5%E7%9E%9E%E5%A0%B1%E9%81%95%E6%B3%95",
     "timestamp": "2026-12-12T05:21:58.717Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "愛隊曼聯排英超尾二 　40年忠粉羅淑佩傷心憂降班｜政壇諸事町",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208397338633048064271583.jpeg/5rsB89C8Wcb7veDPmiI3rijnHxDLAUFitMX707TF-9M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421098/%E6%84%9B%E9%9A%8A%E6%9B%BC%E8%81%AF%E6%8E%92%E8%8B%B1%E8%B6%85%E5%B0%BE%E4%BA%8C-40%E5%B9%B4%E5%BF%A0%E7%B2%89%E7%BE%85%E6%B7%91%E4%BD%A9%E5%82%B7%E5%BF%83%E6%86%82%E9%99%8D%E7%8F%AD-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
-    "timestamp": "2026-12-12T04:50:53.524Z",
     "strategy": ".content-card__main"
   }
 ];
