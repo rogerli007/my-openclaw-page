@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T04:22:47.155Z
+// Last updated: 2026-12-12T04:50:53.524Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "愛隊曼聯排英超尾二 　40年忠粉羅淑佩傷心憂降班｜政壇諸事町",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208397338633048064271583.jpeg/5rsB89C8Wcb7veDPmiI3rijnHxDLAUFitMX707TF-9M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421098/%E6%84%9B%E9%9A%8A%E6%9B%BC%E8%81%AF%E6%8E%92%E8%8B%B1%E8%B6%85%E5%B0%BE%E4%BA%8C-40%E5%B9%B4%E5%BF%A0%E7%B2%89%E7%BE%85%E6%B7%91%E4%BD%A9%E5%82%B7%E5%BF%83%E6%86%82%E9%99%8D%E7%8F%AD-%E6%94%BF%E5%A3%87%E8%AB%B8%E4%BA%8B%E7%94%BA",
+    "timestamp": "2026-12-12T04:50:53.524Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "主人買網球玩具給狗狗　到貨發現和毛孩一樣大　網：能從小玩到大",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208259207862685696765420.jpeg/b7qYBxQuy887X3W6HjVa46eZ_vxyZ8VxSgqgLEoKoCw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421045/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%89%B9%E6%9C%97%E6%99%AE-%E7%96%91%E7%8A%AF%E5%83%8512%E6%AD%B2%E5%8D%BB%E6%B7%B1%E5%A4%9C%E5%9C%A8%E8%A1%97%E9%81%8A%E8%95%A9-%E7%88%B6%E6%AF%8D%E6%9C%89%E5%9C%A8%E7%AE%A1%E5%97%8E",
     "timestamp": "2026-12-11T20:59:00.679Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "行人路擺多袋垃圾變老鼠飯堂　兩鼠出沒覓食　狂奔竄往店舖｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208276375635496960472386.jpeg/HiYAPsZT6O3sgnqz7u5TVn1Rq-fE0nIaKgvAXCoLwFw",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421047/%E8%A1%8C%E4%BA%BA%E8%B7%AF%E6%93%BA%E5%A4%9A%E8%A2%8B%E5%9E%83%E5%9C%BE%E8%AE%8A%E8%80%81%E9%BC%A0%E9%A3%AF%E5%A0%82-%E5%85%A9%E9%BC%A0%E5%87%BA%E6%B2%92%E8%A6%93%E9%A3%9F-%E7%8B%82%E5%A5%94%E7%AB%84%E5%BE%80%E5%BA%97%E8%88%96-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-11T20:46:07.777Z",
     "strategy": ".content-card__main"
   }
 ];
