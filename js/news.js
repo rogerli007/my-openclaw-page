@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T03:40:30.334Z
+// Last updated: 2026-12-12T04:02:10.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海洋公園｜主題樂園抑或保育教育？　公帑資助先問政策定位",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260815/1165349010827907072034987.jpeg/2kNmbZDYA2BDlWNk9GKqOQrWia4k-16Pc0iE01ZIhNM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421076/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92-%E4%B8%BB%E9%A1%8C%E6%A8%82%E5%9C%92%E6%8A%91%E6%88%96%E4%BF%9D%E8%82%B2%E6%95%99%E8%82%B2-%E5%85%AC%E5%B8%91%E8%B3%87%E5%8A%A9%E5%85%88%E5%95%8F%E6%94%BF%E7%AD%96%E5%AE%9A%E4%BD%8D",
+    "timestamp": "2026-12-12T04:02:10.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案疑犯展開庭訊　極右翼人士騎劫抗議　亞裔：聲音被蓋過",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
     "timestamp": "2026-12-11T20:33:58.656Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本小猴 Panchi 病逝｜回顧兩大飼養員如何從零哺育助融入猴群",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208261326418219008378510.jpeg/1qc8FjSUzqlWgo-kzc7fwwsWM8DGUHVhctKgIXLSoCE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60421043/%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%B4-panchi-%E7%97%85%E9%80%9D-%E5%9B%9E%E9%A1%A7%E5%85%A9%E5%A4%A7%E9%A3%BC%E9%A4%8A%E5%93%A1%E5%A6%82%E4%BD%95%E5%BE%9E%E9%9B%B6%E5%93%BA%E8%82%B2%E5%8A%A9%E8%9E%8D%E5%85%A5%E7%8C%B4%E7%BE%A4",
-    "timestamp": "2026-12-11T20:21:55.921Z",
     "strategy": ".content-card__main"
   }
 ];
