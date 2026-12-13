@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T16:21:54.417Z
+// Last updated: 2026-12-13T16:46:39.349Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油麻地食肆62歲男員工跌倒　昏迷不醒送院治理",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205162699055435776869245.jpeg/qSwaquEDlhqdDf3DylLmDhe4ReejGiWYKcsp2ynLKds?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421463/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E9%A3%9F%E8%82%8662%E6%AD%B2%E7%94%B7%E5%93%A1%E5%B7%A5%E8%B7%8C%E5%80%92-%E6%98%8F%E8%BF%B7%E4%B8%8D%E9%86%92%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
+    "timestamp": "2026-12-13T16:46:39.349Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "泡泡糖女孩影評｜表面純真內藏刺痛　借7歲女童揭破成人大話世界",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208800359523291136563218.png/K15LhNStERCIPrxOzt_ZXDeB_zd9dDTDcZjJ8HGYyfA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421325/%E7%94%B0%E6%9B%A6%E8%96%87%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E9%83%A8%E5%8A%87%E7%99%BB%E7%86%B1%E6%90%9C-%E7%B6%B2%E6%B0%91%E5%8A%9B%E6%92%90-%E9%80%99%E9%83%A8%E6%89%8D%E6%98%AF%E8%BD%89%E5%9E%8B%E4%BB%A3%E8%A1%A8%E4%BD%9C",
     "timestamp": "2026-12-13T10:20:21.472Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "倫敦宜家變身馬拉松賽道　120名跑手繞行34圈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20210408/456774102573780992172063.jpeg/305_sdmeQ3hc3R1HleDJLu8MZyEIrBgR2W8_jtlvP44?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421399/%E5%80%AB%E6%95%A6%E5%AE%9C%E5%AE%B6%E8%AE%8A%E8%BA%AB%E9%A6%AC%E6%8B%89%E6%9D%BE%E8%B3%BD%E9%81%93-120%E5%90%8D%E8%B7%91%E6%89%8B%E7%B9%9E%E8%A1%8C34%E5%9C%88",
-    "timestamp": "2026-12-13T09:59:21.780Z",
     "strategy": ".content-card__main"
   }
 ];
