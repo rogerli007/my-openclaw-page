@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T14:31:37.844Z
+// Last updated: 2026-12-13T14:45:43.670Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華近鏡真實狀態曝光　走廊距歌迷20cm溫柔舉動獲激讚：人太好",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208890340170272768420157.jpeg/NIN5UHdsVoFCmltiIV9vT0LvlJZtA0wSrtyKsq7cirI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421388/%E5%8A%89%E5%BE%B7%E8%8F%AF%E8%BF%91%E9%8F%A1%E7%9C%9F%E5%AF%A6%E7%8B%80%E6%85%8B%E6%9B%9D%E5%85%89-%E8%B5%B0%E5%BB%8A%E8%B7%9D%E6%AD%8C%E8%BF%B720cm%E6%BA%AB%E6%9F%94%E8%88%89%E5%8B%95%E7%8D%B2%E6%BF%80%E8%AE%9A-%E4%BA%BA%E5%A4%AA%E5%A5%BD",
+    "timestamp": "2026-12-13T14:45:43.670Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佐敦私家車男司機疑車內暈倒　警揭「吹爆波」涉酒駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208823295445569536219346.jpeg/o3AAYLARlU3_si80d7iEUmXz1xmuFrBaCxyf6Qscn-k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421365/67%E6%AD%B2%E4%BD%99%E5%AE%89%E5%AE%89%E8%B5%B4%E6%BE%B3%E8%A6%8B%E8%AD%89%E7%B4%B0%E5%A5%B3%E6%9D%8E%E6%96%87%E9%A8%AB%E5%87%BA%E5%AB%81-%E9%85%92%E7%B4%85%E9%9C%B2%E8%82%A9%E9%95%B7%E8%A3%99%E4%B8%8A%E9%99%A3%E7%8B%80%E6%85%8Bfit%E7%88%86",
     "timestamp": "2026-12-13T08:51:59.348Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "世紀婚禮｜朱玲玲邀慧妍雅集歷屆會長齊集　60歲陳法蓉巨鑽搶鏡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208805722154864640531926.png/uWExs1XbGqqNJPz4m_rN78FMwwth8wQpjdmRFY3ZkRU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421343/%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E6%9C%B1%E7%8E%B2%E7%8E%B2%E9%82%80%E6%85%A7%E5%A6%8D%E9%9B%85%E9%9B%86%E6%AD%B7%E5%B1%86%E6%9C%83%E9%95%B7%E9%BD%8A%E9%9B%86-60%E6%AD%B2%E9%99%B3%E6%B3%95%E8%93%89%E5%B7%A8%E9%91%BD%E6%90%B6%E9%8F%A1",
-    "timestamp": "2026-12-13T08:40:11.919Z",
     "strategy": ".content-card__main"
   }
 ];
