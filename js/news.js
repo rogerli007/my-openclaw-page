@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T19:59:19.906Z
+// Last updated: 2026-12-13T20:21:35.519Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曾見徐小鳳、劉鳳屏巨幅海報 朱咪咪憶油麻地華盛頓酒樓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102519562047488034196.jpeg/oyD9z8RM7OQ2gx2IzBsrsIVoaeE6XaE-rs4C3a7OAt0",
+    "url": "https://www.hk01.com/01TV/60420892/%E6%9B%BE%E8%A6%8B%E5%BE%90%E5%B0%8F%E9%B3%B3-%E5%8A%89%E9%B3%B3%E5%B1%8F%E5%B7%A8%E5%B9%85%E6%B5%B7%E5%A0%B1-%E6%9C%B1%E5%92%AA%E5%92%AA%E6%86%B6%E6%B2%B9%E9%BA%BB%E5%9C%B0%E8%8F%AF%E7%9B%9B%E9%A0%93%E9%85%92%E6%A8%93",
+    "timestamp": "2026-12-13T20:21:35.519Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208890091934584832759420.jpeg/g-njIrmOH5OJgY7sU4z8SWW2Rt9PFkSNQFsp60BbKes?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421369/%E6%A2%81%E6%9C%9D%E5%81%89%E7%A9%BA%E9%81%8B%E7%99%BE%E8%90%AC%E6%88%B0%E8%BB%8A%E8%B5%B4%E6%97%A5%E6%9B%9D%E5%85%89-%E7%AE%B1%E6%A0%B9%E9%A3%86%E5%88%B0%E5%AF%8C%E5%A3%AB%E8%B3%BD%E9%81%93%E5%BF%83%E6%83%85%E9%9D%9A%E7%88%86%E7%A4%BE%E6%81%90%E5%8D%B3%E6%B6%88",
     "timestamp": "2026-12-13T13:30:56.919Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫院照顧外母驚揭三婚妻視像裸聊　男子失控連殺妻兒外母3人判死",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208476701751775232518642.png/FBVW1VI_LxUchtrJKMQ843Dp95YUtEfbNYatOTWGrTk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421069/%E9%86%AB%E9%99%A2%E7%85%A7%E9%A1%A7%E5%A4%96%E6%AF%8D%E9%A9%9A%E6%8F%AD%E4%B8%89%E5%A9%9A%E5%A6%BB%E8%A6%96%E5%83%8F%E8%A3%B8%E8%81%8A-%E7%94%B7%E5%AD%90%E5%A4%B1%E6%8E%A7%E9%80%A3%E6%AE%BA%E5%A6%BB%E5%85%92%E5%A4%96%E6%AF%8D3%E4%BA%BA%E5%88%A4%E6%AD%BB",
-    "timestamp": "2026-12-13T13:19:53.342Z",
     "strategy": ".content-card__main"
   }
 ];
