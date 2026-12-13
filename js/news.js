@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T18:23:30.684Z
+// Last updated: 2026-12-13T18:50:39.655Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞軍工廠爆炸增至14死　關鍵國防設施提升安全措施",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208463707168837632431297.jpeg/inJSQpW2Fpav1Tck3CYrKHEZBq8srS1YjKVFC4ylRQs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421469/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B314%E6%AD%BB-%E9%97%9C%E9%8D%B5%E5%9C%8B%E9%98%B2%E8%A8%AD%E6%96%BD%E6%8F%90%E5%8D%87%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD",
+    "timestamp": "2026-12-13T18:50:39.655Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馮德萊恩與艾森科特通話　提出重塑歐盟與以色列雙邊關係",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208849416065126400436910.jpeg/RsguefF5cyLddFNnDBnCJ-oTDMoOXreJpRau7aUWru0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421414/%E8%8D%83%E7%81%A3%E5%8D%97%E8%B1%90%E7%B4%97%E5%BB%A0%E6%8A%B9%E8%8C%B6%E5%B8%82%E9%9B%86%E6%9C%80%E5%BE%8C%E4%B8%80%E6%97%A5%E8%BF%AB%E7%88%86-%E5%95%86%E6%88%B6%E8%B3%BC%E8%90%AC%E5%85%83%E6%8A%B9%E8%8C%B6%E5%8E%9F%E6%96%99%E5%85%A8%E6%95%B8%E6%B2%BD%E6%B8%85",
     "timestamp": "2026-12-13T11:45:40.227Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Panchi病逝｜張景淳轟園方收巨額善款卻未善待：像把兒子當搖錢樹",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208852717137563648045692.jpeg/hos94cHdMLOwNFYUmH-l41bwjMsrUwfxndzkN53c5Dc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421393/panchi%E7%97%85%E9%80%9D-%E5%BC%B5%E6%99%AF%E6%B7%B3%E8%BD%9F%E5%9C%92%E6%96%B9%E6%94%B6%E5%B7%A8%E9%A1%8D%E5%96%84%E6%AC%BE%E5%8D%BB%E6%9C%AA%E5%96%84%E5%BE%85-%E5%83%8F%E6%8A%8A%E5%85%92%E5%AD%90%E7%95%B6%E6%90%96%E9%8C%A2%E6%A8%B9",
-    "timestamp": "2026-12-13T11:30:47.672Z",
     "strategy": ".content-card__main"
   }
 ];
