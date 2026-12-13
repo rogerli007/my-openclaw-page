@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T10:31:46.661Z
+// Last updated: 2026-12-13T10:46:00.789Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷｜消防：用氣體探測器檢測　未發現有害氣體洩漏",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208718204659306496601295.jpeg/mq0Xf0dJGNSYyqbjb_EEWXr4ZMFvG5akxBhel-EYXpc?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421417/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%B6%88%E9%98%B2-%E7%94%A8%E6%B0%A3%E9%AB%94%E6%8E%A2%E6%B8%AC%E5%99%A8%E6%AA%A2%E6%B8%AC-%E6%9C%AA%E7%99%BC%E7%8F%BE%E6%9C%89%E5%AE%B3%E6%B0%A3%E9%AB%94%E6%B4%A9%E6%BC%8F",
+    "timestamp": "2026-12-13T10:46:00.789Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鳳德邨業主大會人數不足流會　業主促法團交代工程爛尾等爭議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208761452073062400704123.png/QVZbDDQsk3yg-lV_UAfOdvgAIa90iD_FgkoKcIJKCnA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421316/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E5%85%AC%E7%9C%BE%E8%AB%AE%E8%A9%A2%E5%B1%95%E9%96%8B-%E9%99%B3%E8%8C%82%E6%B3%A2-%E8%B2%A1%E6%94%BF%E6%94%B9%E5%96%84-%E7%90%86%E8%B2%A1%E4%BB%8D%E9%A0%88%E5%8F%96%E6%8D%A8",
     "timestamp": "2026-12-13T04:52:21.307Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜紐約時代廣場全天播悼念片促公義：我們都可能是Jacky",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208757189389324288543891.png/3wsLWywUVvo-Ln1hR47_2ni7JPc8cBTXdu7pG3bu6Rs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421313/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%B4%90%E7%B4%84%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4%E5%85%A8%E5%A4%A9%E6%92%AD%E6%82%BC%E5%BF%B5%E7%89%87%E4%BF%83%E5%85%AC%E7%BE%A9-%E6%88%91%E5%80%91%E9%83%BD%E5%8F%AF%E8%83%BD%E6%98%AFjacky",
-    "timestamp": "2026-12-13T04:39:26.499Z",
     "strategy": ".content-card__main"
   }
 ];
