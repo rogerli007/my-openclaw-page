@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T04:52:21.307Z
+// Last updated: 2026-12-13T05:21:45.384Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冷鋒周六抵華南　天文台下調預測料12.21市區低見12度　一區僅7度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836446936764416318290.jpeg/oqRxdrmlDaWVMY47D7KBIt5LiqplRfzxZInItkGJyLY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421329/%E5%86%B7%E9%8B%92%E5%91%A8%E5%85%AD%E6%8A%B5%E8%8F%AF%E5%8D%97-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC%E6%96%9912-21%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B12%E5%BA%A6-%E4%B8%80%E5%8D%80%E5%83%857%E5%BA%A6",
+    "timestamp": "2026-12-13T05:21:45.384Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "財政預算案2027｜公眾諮詢展開　陳茂波：財政改善　理財仍須取捨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208108086925987840791823.png/at5_sTgklAKtcDty0_a14vGJcwKuO06bcnv1bHJ79Ww?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420829/%E7%88%B6%E5%AB%8C%E9%A4%90%E5%BA%97%E9%9B%A3%E5%90%83%E7%8D%B2%E9%80%80%E5%85%A8%E6%AC%BE-25%E6%AD%B2%E7%89%B9%E6%AE%8A%E5%85%92%E6%8A%98%E8%BF%94%E7%82%BA%E5%B7%B1%E8%B2%B7%E5%96%AE-1%E5%8F%A5%E8%A9%B1%E6%9A%96%E5%93%AD%E6%AA%94%E4%B8%BB",
     "timestamp": "2026-12-12T22:20:09.811Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西貢南山新村村屋被賊人撬窗爆竊　掠$10萬財物　包括勞力士名錶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208657011340742656567891.jpeg/CD_Mv5ptKxq20zGyyfq1WdJ9U8rw9OFfDLN4NTazeDU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421269/%E8%A5%BF%E8%B2%A2%E5%8D%97%E5%B1%B1%E6%96%B0%E6%9D%91%E6%9D%91%E5%B1%8B%E8%A2%AB%E8%B3%8A%E4%BA%BA%E6%92%AC%E7%AA%97%E7%88%86%E7%AB%8A-%E6%8E%A0-10%E8%90%AC%E8%B2%A1%E7%89%A9-%E5%8C%85%E6%8B%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%90%8D%E9%8C%B6",
-    "timestamp": "2026-12-12T21:45:45.735Z",
     "strategy": ".content-card__main"
   }
 ];
