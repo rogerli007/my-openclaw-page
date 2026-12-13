@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T10:46:00.789Z
+// Last updated: 2026-12-13T11:19:52.616Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Panchi病逝｜張景淳轟園方收巨額善款卻未善待：像把兒子當搖錢樹",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208852717137563648045692.jpeg/hos94cHdMLOwNFYUmH-l41bwjMsrUwfxndzkN53c5Dc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421393/panchi%E7%97%85%E9%80%9D-%E5%BC%B5%E6%99%AF%E6%B7%B3%E8%BD%9F%E5%9C%92%E6%96%B9%E6%94%B6%E5%B7%A8%E9%A1%8D%E5%96%84%E6%AC%BE%E5%8D%BB%E6%9C%AA%E5%96%84%E5%BE%85-%E5%83%8F%E6%8A%8A%E5%85%92%E5%AD%90%E7%95%B6%E6%90%96%E9%8C%A2%E6%A8%B9",
+    "timestamp": "2026-12-13T11:19:52.616Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤工傷｜消防：用氣體探測器檢測　未發現有害氣體洩漏",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836446936764416318290.jpeg/oqRxdrmlDaWVMY47D7KBIt5LiqplRfzxZInItkGJyLY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421329/%E5%86%B7%E9%8B%92%E5%91%A8%E5%85%AD%E6%8A%B5%E8%8F%AF%E5%8D%97-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC%E6%96%9912-21%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B12%E5%BA%A6-%E4%B8%80%E5%8D%80%E5%83%857%E5%BA%A6",
     "timestamp": "2026-12-13T05:21:45.384Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "財政預算案2027｜公眾諮詢展開　陳茂波：財政改善　理財仍須取捨",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208761452073062400704123.png/QVZbDDQsk3yg-lV_UAfOdvgAIa90iD_FgkoKcIJKCnA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421316/%E8%B2%A1%E6%94%BF%E9%A0%90%E7%AE%97%E6%A1%882027-%E5%85%AC%E7%9C%BE%E8%AB%AE%E8%A9%A2%E5%B1%95%E9%96%8B-%E9%99%B3%E8%8C%82%E6%B3%A2-%E8%B2%A1%E6%94%BF%E6%94%B9%E5%96%84-%E7%90%86%E8%B2%A1%E4%BB%8D%E9%A0%88%E5%8F%96%E6%8D%A8",
-    "timestamp": "2026-12-13T04:52:21.307Z",
     "strategy": ".content-card__main"
   }
 ];
