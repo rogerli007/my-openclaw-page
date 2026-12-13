@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T01:14:15.645Z
+// Last updated: 2026-12-13T01:37:14.906Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尖沙咀酒吧男女疑感情糾紛　30歲漢怒擲檯燈傷18歲女　涉襲擊被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205432708528869376587360.jpeg/XTgG0qE5Bjj-R3FmlKdvUy3hUTd7ZRAF91dYG_dXWBs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421277/%E5%B0%96%E6%B2%99%E5%92%80%E9%85%92%E5%90%A7%E7%94%B7%E5%A5%B3%E7%96%91%E6%84%9F%E6%83%85%E7%B3%BE%E7%B4%9B-30%E6%AD%B2%E6%BC%A2%E6%80%92%E6%93%B2%E6%AA%AF%E7%87%88%E5%82%B718%E6%AD%B2%E5%A5%B3-%E6%B6%89%E8%A5%B2%E6%93%8A%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-13T01:37:14.906Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【今日當年】盛裝藝人徒手食炸雞　TVB被罰15萬覆核5年結果竟係咁",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208607689697923072975620.jpeg/dmQSBOFdGqcOiCYf8t7CcIqZnrulK8sp1iJBwtYiQcI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421262/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B31772%E5%82%B7-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E6%8E%92%E9%9A%8A%E6%8D%90%E8%A1%80-%E5%85%A8%E5%9C%8B%E5%93%80%E6%82%BC3%E5%A4%A9",
     "timestamp": "2026-12-12T18:59:35.489Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "塞爾維亞軍工廠爆炸增至1772傷　大批市民排隊捐血　全國哀悼3天",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208607689697923072975620.jpeg/dmQSBOFdGqcOiCYf8t7CcIqZnrulK8sp1iJBwtYiQcI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421262/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B31772%E5%82%B7-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E6%8E%92%E9%9A%8A%E6%8D%90%E8%A1%80-%E5%85%A8%E5%9C%8B%E5%93%80%E6%82%BC3%E5%A4%A9",
-    "timestamp": "2026-12-12T18:38:14.592Z",
     "strategy": ".content-card__main"
   }
 ];
