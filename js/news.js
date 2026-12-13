@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T13:45:38.526Z
+// Last updated: 2026-12-13T14:20:36.750Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20邁阿密峰會揭幕　普京視像參會　歐洲憂美對烏立場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208476423073828864296105.png/oupSqSI9pC-5C6bl3DgR0dFOc8pkkRK8Q7BjvUOwY70?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421441/g20%E9%82%81%E9%98%BF%E5%AF%86%E5%B3%B0%E6%9C%83%E6%8F%AD%E5%B9%95-%E6%99%AE%E4%BA%AC%E8%A6%96%E5%83%8F%E5%8F%83%E6%9C%83-%E6%AD%90%E6%B4%B2%E6%86%82%E7%BE%8E%E5%B0%8D%E7%83%8F%E7%AB%8B%E5%A0%B4",
+    "timestamp": "2026-12-13T14:20:36.750Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤工傷｜勞工處向承建商發停工通知書　暫停水缸內工作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208819086939656192258941.jpeg/jMgKt8RK3hLhCF2IHjTN4EIYBO480v8r9z1Sw_c9UsM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421380/%E5%8A%8D%E6%93%8A%E9%9D%92%E5%B0%91%E5%B9%B4%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E7%94%B7%E9%87%8D%E9%9B%84%E5%AE%89%E7%AB%99%E5%9C%98%E9%AB%94%E6%91%98%E9%8A%80-%E4%B8%89%E7%AB%99%E9%9D%92%E5%B9%B4%E4%B8%96%E7%9B%83%E7%8D%B2%E7%8D%8E%E7%89%8C",
     "timestamp": "2026-12-13T08:24:39.182Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "太子名寶石餐廳將結業午市排長龍　老員工做足60年：完成歷史任務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208803626303098880529806.jpeg/BDDjdignH7_NtL1kHh3cfq3-0JQp7yuWbWUcJW1lHCU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421368/%E5%A4%AA%E5%AD%90%E5%90%8D%E5%AF%B6%E7%9F%B3%E9%A4%90%E5%BB%B3%E5%B0%87%E7%B5%90%E6%A5%AD%E5%8D%88%E5%B8%82%E6%8E%92%E9%95%B7%E9%BE%8D-%E8%80%81%E5%93%A1%E5%B7%A5%E5%81%9A%E8%B6%B360%E5%B9%B4-%E5%AE%8C%E6%88%90%E6%AD%B7%E5%8F%B2%E4%BB%BB%E5%8B%99",
-    "timestamp": "2026-12-13T07:59:19.856Z",
     "strategy": ".content-card__main"
   }
 ];
