@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T20:33:48.299Z
+// Last updated: 2026-12-13T20:40:39.262Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英媒：中美元首會晤在即　兩國AI對話陷入停滯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421470/%E8%8B%B1%E5%AA%92-%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%9C%83%E6%99%A4%E5%9C%A8%E5%8D%B3-%E5%85%A9%E5%9C%8Bai%E5%B0%8D%E8%A9%B1%E9%99%B7%E5%85%A5%E5%81%9C%E6%BB%AF",
+    "timestamp": "2026-12-13T20:40:39.262Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英媒：中美元首會晤在即　兩國AI對話陷入停滯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208476423073828864296105.png/oupSqSI9pC-5C6bl3DgR0dFOc8pkkRK8Q7BjvUOwY70?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421441/g20%E9%82%81%E9%98%BF%E5%AF%86%E5%B3%B0%E6%9C%83%E6%8F%AD%E5%B9%95-%E6%99%AE%E4%BA%AC%E8%A6%96%E5%83%8F%E5%8F%83%E6%9C%83-%E6%AD%90%E6%B4%B2%E6%86%82%E7%BE%8E%E5%B0%8D%E7%83%8F%E7%AB%8B%E5%A0%B4",
     "timestamp": "2026-12-13T14:20:36.750Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長沙灣道地盤工傷｜勞工處向承建商發停工通知書　暫停水缸內工作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208752902412177408916302.jpeg/ZQdPi87ZS4MZ6mZHIid_aLAu3vb9ntOWcGMoo1VjKKM?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421434/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%8B%9E%E5%B7%A5%E8%99%95%E5%90%91%E6%89%BF%E5%BB%BA%E5%95%86%E7%99%BC%E5%81%9C%E5%B7%A5%E9%80%9A%E7%9F%A5%E6%9B%B8-%E6%9A%AB%E5%81%9C%E6%B0%B4%E7%BC%B8%E5%85%A7%E5%B7%A5%E4%BD%9C",
-    "timestamp": "2026-12-13T13:45:38.526Z",
     "strategy": ".content-card__main"
   }
 ];
