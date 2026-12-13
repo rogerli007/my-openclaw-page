@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T15:31:08.187Z
+// Last updated: 2026-12-13T15:45:50.310Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "棒球亞洲盃｜香港隊激戰菲律賓4.5小時極精彩　憾負1分奪冠差一步",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208892357567582208498162.jpeg/aKh9EnVNSap7GOLSiCF8yHX8lSGv3fWN9CkJtfQpCbU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421436/%E6%A3%92%E7%90%83%E4%BA%9E%E6%B4%B2%E7%9B%83-%E9%A6%99%E6%B8%AF%E9%9A%8A%E6%BF%80%E6%88%B0%E8%8F%B2%E5%BE%8B%E8%B3%934-5%E5%B0%8F%E6%99%82%E6%A5%B5%E7%B2%BE%E5%BD%A9-%E6%86%BE%E8%B2%A01%E5%88%86%E5%A5%AA%E5%86%A0%E5%B7%AE%E4%B8%80%E6%AD%A5",
+    "timestamp": "2026-12-13T15:45:50.310Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "羽毛球年終賽︱王祉怡挫陳雨菲再封后　安洗瑩今年第二敗長文致歉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207395673163436032947163.jpeg/yULwDF18fxP7SMFyNg4GjdQzT5cg3k8TMx9PMzMfTzM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60419906/%E6%BB%91%E9%9B%AA%E7%A9%BF%E6%90%AD%E6%93%BA%E8%84%AB%E8%87%83%E8%85%AB-%E8%A7%A3%E5%AF%86alo%E5%86%AC%E5%AD%A3%E7%B3%BB%E5%88%97-%E5%85%A7%E8%B2%BC%E5%A4%96%E9%AC%86%E7%A9%BF%E6%90%AD%E8%A1%93-%E9%A6%96%E6%8E%A8%E7%94%B7%E8%A3%9D",
     "timestamp": "2026-12-13T09:34:34.042Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夫妻肺片2丨羅天宇陳懿德同場放閃　滕麗名與老公因一件壽司定情",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208823246074417152024875.jpeg/2uiLk30tAeImmlPk3gD2odjcEl7rui5-EOWhdhDloXY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421383/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%872-%E7%BE%85%E5%A4%A9%E5%AE%87%E9%99%B3%E6%87%BF%E5%BE%B7%E5%90%8C%E5%A0%B4%E6%94%BE%E9%96%83-%E6%BB%95%E9%BA%97%E5%90%8D%E8%88%87%E8%80%81%E5%85%AC%E5%9B%A0%E4%B8%80%E4%BB%B6%E5%A3%BD%E5%8F%B8%E5%AE%9A%E6%83%85",
-    "timestamp": "2026-12-13T09:21:55.790Z",
     "strategy": ".content-card__main"
   }
 ];
