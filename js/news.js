@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T12:52:42.541Z
+// Last updated: 2026-12-13T13:19:53.342Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "醫院照顧外母驚揭三婚妻視像裸聊　男子失控連殺妻兒外母3人判死",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208476701751775232518642.png/FBVW1VI_LxUchtrJKMQ843Dp95YUtEfbNYatOTWGrTk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421069/%E9%86%AB%E9%99%A2%E7%85%A7%E9%A1%A7%E5%A4%96%E6%AF%8D%E9%A9%9A%E6%8F%AD%E4%B8%89%E5%A9%9A%E5%A6%BB%E8%A6%96%E5%83%8F%E8%A3%B8%E8%81%8A-%E7%94%B7%E5%AD%90%E5%A4%B1%E6%8E%A7%E9%80%A3%E6%AE%BA%E5%A6%BB%E5%85%92%E5%A4%96%E6%AF%8D3%E4%BA%BA%E5%88%A4%E6%AD%BB",
+    "timestamp": "2026-12-13T13:19:53.342Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜「假富豪」保釋期間疑重施故技　連2000元都唔放過要呃",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207376820819726336286501.jpeg/3CgOoXYtjcfXjS979sd1WGCRcr8aIuchWwWHs1sFh7M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415115/%E9%9F%93%E5%9C%8B%E4%BA%BA%E8%A2%AB%E5%8F%B0%E7%81%A3%E4%BE%BF%E5%88%A9%E5%BA%97%E5%93%A1%E8%AA%A4%E6%9C%83%E6%98%AF%E6%97%A5%E6%9C%AC%E4%BA%BA-%E7%B4%A2%E6%80%A7%E6%94%B9%E8%AA%AA%E6%97%A5%E8%AA%9E%E5%8D%BB%E8%90%BD%E5%BE%97%E5%B0%B7%E5%B0%AC%E4%B8%8B%E5%A0%B4",
     "timestamp": "2026-12-13T07:34:27.325Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意｜全日空部分系統遭非法存取　暫停會員及貨運服務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260330/1115248953747574784109783.jpeg/Zxz5LMIorgkUKnQcmQYXgsR-K5mJKXIUAKTQxQCk0MU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421353/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E5%85%A8%E6%97%A5%E7%A9%BA%E9%83%A8%E5%88%86%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%9D%9E%E6%B3%95%E5%AD%98%E5%8F%96-%E6%9A%AB%E5%81%9C%E6%9C%83%E5%93%A1%E5%8F%8A%E8%B2%A8%E9%81%8B%E6%9C%8D%E5%8B%99",
-    "timestamp": "2026-12-13T06:56:28.629Z",
     "strategy": ".content-card__main"
   }
 ];
