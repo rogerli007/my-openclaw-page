@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T05:47:06.701Z
+// Last updated: 2026-12-13T05:59:17.750Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷｜勞聯促全面推展4S智慧工地系統　涵中小型工程",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208778726544773120687429.png/ponkQFp73MVdgZny-psoHif2yWBzXzQH7ezgr-3s4K8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421338/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%8B%9E%E8%81%AF%E4%BF%83%E5%85%A8%E9%9D%A2%E6%8E%A8%E5%B1%954s%E6%99%BA%E6%85%A7%E5%B7%A5%E5%9C%B0%E7%B3%BB%E7%B5%B1-%E6%B6%B5%E4%B8%AD%E5%B0%8F%E5%9E%8B%E5%B7%A5%E7%A8%8B",
+    "timestamp": "2026-12-13T05:59:17.750Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財遇害｜華府4000人遊行　怒火燒向國會大廈　副州長到場聲援",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208667444667748352760251.jpeg/TcVENEioJ8yePRzQKNfTDJCoTh0aCmfDX-lEWV_pRFk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421271/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E8%88%87%E5%88%97%E6%96%AF%E8%81%AF%E4%BA%92%E4%BA%A4%E7%99%BD%E5%8D%B7-%E6%9B%BC%E5%9F%8E3-3%E8%BF%AB%E5%92%8C%E8%BB%8A%E8%B7%AF%E5%A3%AB",
     "timestamp": "2026-12-12T22:59:17.691Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜利物浦與列斯聯互交白卷　曼城3 ：3迫和車路士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208667444667748352760251.jpeg/TcVENEioJ8yePRzQKNfTDJCoTh0aCmfDX-lEWV_pRFk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421271/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E8%88%87%E5%88%97%E6%96%AF%E8%81%AF%E4%BA%92%E4%BA%A4%E7%99%BD%E5%8D%B7-%E6%9B%BC%E5%9F%8E3-3%E8%BF%AB%E5%92%8C%E8%BB%8A%E8%B7%AF%E5%A3%AB",
-    "timestamp": "2026-12-12T22:45:21.423Z",
     "strategy": ".content-card__main"
   }
 ];
