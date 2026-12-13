@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T14:45:43.670Z
+// Last updated: 2026-12-13T15:31:08.187Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "羽毛球年終賽︱王祉怡挫陳雨菲再封后　安洗瑩今年第二敗長文致歉",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208905709584912384281639.jpeg/6Hvml9SX09Wi2h91QpK9yJx29NzFBsOPr-qsva_qrL0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421444/%E7%BE%BD%E6%AF%9B%E7%90%83%E5%B9%B4%E7%B5%82%E8%B3%BD-%E7%8E%8B%E7%A5%89%E6%80%A1%E6%8C%AB%E9%99%B3%E9%9B%A8%E8%8F%B2%E5%86%8D%E5%B0%81%E5%90%8E-%E5%AE%89%E6%B4%97%E7%91%A9%E4%BB%8A%E5%B9%B4%E7%AC%AC%E4%BA%8C%E6%95%97%E9%95%B7%E6%96%87%E8%87%B4%E6%AD%89",
+    "timestamp": "2026-12-13T15:31:08.187Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華近鏡真實狀態曝光　走廊距歌迷20cm溫柔舉動獲激讚：人太好",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208823246074417152024875.jpeg/2uiLk30tAeImmlPk3gD2odjcEl7rui5-EOWhdhDloXY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421383/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%872-%E7%BE%85%E5%A4%A9%E5%AE%87%E9%99%B3%E6%87%BF%E5%BE%B7%E5%90%8C%E5%A0%B4%E6%94%BE%E9%96%83-%E6%BB%95%E9%BA%97%E5%90%8D%E8%88%87%E8%80%81%E5%85%AC%E5%9B%A0%E4%B8%80%E4%BB%B6%E5%A3%BD%E5%8F%B8%E5%AE%9A%E6%83%85",
     "timestamp": "2026-12-13T09:21:55.790Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "67歲余安安赴澳見證細女李文騫出嫁　酒紅露肩長裙上陣狀態fit爆",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208823295445569536219346.jpeg/o3AAYLARlU3_si80d7iEUmXz1xmuFrBaCxyf6Qscn-k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421365/67%E6%AD%B2%E4%BD%99%E5%AE%89%E5%AE%89%E8%B5%B4%E6%BE%B3%E8%A6%8B%E8%AD%89%E7%B4%B0%E5%A5%B3%E6%9D%8E%E6%96%87%E9%A8%AB%E5%87%BA%E5%AB%81-%E9%85%92%E7%B4%85%E9%9C%B2%E8%82%A9%E9%95%B7%E8%A3%99%E4%B8%8A%E9%99%A3%E7%8B%80%E6%85%8Bfit%E7%88%86",
-    "timestamp": "2026-12-13T08:51:59.348Z",
     "strategy": ".content-card__main"
   }
 ];
