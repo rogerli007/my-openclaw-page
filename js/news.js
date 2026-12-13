@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T22:45:34.891Z
+// Last updated: 2026-12-13T22:59:18.460Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "加拿大前總理馬丁逝世享年88歲　財長任內推動創立G20",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209033871643906048832061.jpeg/EI-PZZINhUohROLBXjcr53SzFYaI8IZb9ksYqPZLGKg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421476/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%89%8D%E7%B8%BD%E7%90%86%E9%A6%AC%E4%B8%81%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B488%E6%AD%B2-%E8%B2%A1%E9%95%B7%E4%BB%BB%E5%85%A7%E6%8E%A8%E5%8B%95%E5%89%B5%E7%AB%8Bg20",
+    "timestamp": "2026-12-13T22:59:18.460Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜榜尾大戰曼聯1:2負水晶宮  普捷天奴拒怪責希雲犯錯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204188830781935616724108.jpeg/lE4GZ8gm6D7yNT2TKltgoorySQ1xFQbP6tLpoOrS6aA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416434/heattech%E5%8F%AA%E6%9C%893%E5%B9%B4%E5%A3%BD%E5%91%BD-uniqlo-%E6%95%99%E7%9D%872%E5%A4%A7%E6%9B%B4%E6%8F%9B%E8%B7%A1%E8%B1%A1-%E9%99%843%E5%A4%A7%E9%8C%AF%E8%AA%A4%E7%9D%80%E6%B3%95",
     "timestamp": "2026-12-13T17:45:28.296Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超︱阿仙奴挫般尼茅夫榜首續領放　曼聯護級對手新特蘭又搶分",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208930423581708288730159.jpeg/BhkmtZq8cJyzUI3evFfza-wVU5Q1WbHoJcRL0yXES9M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421457/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E6%8C%AB%E8%88%AC%E5%B0%BC%E8%8C%85%E5%A4%AB%E6%A6%9C%E9%A6%96%E7%BA%8C%E9%A0%98%E6%94%BE-%E6%9B%BC%E8%81%AF%E8%AD%B7%E7%B4%9A%E5%B0%8D%E6%89%8B%E6%96%B0%E7%89%B9%E8%98%AD%E5%8F%88%E6%90%B6%E5%88%86",
-    "timestamp": "2026-12-13T17:19:56.334Z",
     "strategy": ".content-card__main"
   }
 ];
