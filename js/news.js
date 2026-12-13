@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T09:46:58.254Z
+// Last updated: 2026-12-13T09:59:21.780Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "倫敦宜家變身馬拉松賽道　120名跑手繞行34圈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20210408/456774102573780992172063.jpeg/305_sdmeQ3hc3R1HleDJLu8MZyEIrBgR2W8_jtlvP44?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421399/%E5%80%AB%E6%95%A6%E5%AE%9C%E5%AE%B6%E8%AE%8A%E8%BA%AB%E9%A6%AC%E6%8B%89%E6%9D%BE%E8%B3%BD%E9%81%93-120%E5%90%8D%E8%B7%91%E6%89%8B%E7%B9%9E%E8%A1%8C34%E5%9C%88",
+    "timestamp": "2026-12-13T09:59:21.780Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤工傷｜家屬揭死者遭欠薪3個月　公司事後音訊全無",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208743594140110848925071.jpeg/0mAvP70qgCWARLKw6tAqHMuIfLXYjVuwwvedrsL3na4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60421304/%E8%BB%8Acam-%E5%8F%B0%E5%A5%B3%E8%B5%B4%E5%96%9C%E5%AE%B4%E7%95%B6%E5%A4%A9%E7%AA%81%E8%BA%BA%E8%BB%8A%E9%81%93%E9%9B%A2%E5%A5%87%E9%81%AD12%E8%BC%9B%E8%BB%8A%E8%BC%BE%E6%96%83-%E7%AB%9F%E7%84%A1%E5%8F%B8%E6%A9%9F%E5%AF%9F%E8%A6%BA",
     "timestamp": "2026-12-13T04:02:13.640Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "南京大屠殺89周年｜李家超、曾蔭權、林鄭月娥政總悼念死難者",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208747922565500928937850.jpeg/sPyhEHjxabmW-S92No5MleUu0NLTsD9pSFwMRUhcDEU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421308/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%AE%BA89%E5%91%A8%E5%B9%B4-%E6%9D%8E%E5%AE%B6%E8%B6%85-%E6%9B%BE%E8%94%AD%E6%AC%8A-%E6%9E%97%E9%84%AD%E6%9C%88%E5%A8%A5%E6%94%BF%E7%B8%BD%E6%82%BC%E5%BF%B5%E6%AD%BB%E9%9B%A3%E8%80%85",
-    "timestamp": "2026-12-13T03:43:00.647Z",
     "strategy": ".content-card__main"
   }
 ];
