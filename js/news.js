@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T05:59:17.750Z
+// Last updated: 2026-12-13T06:28:51.349Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東奧｢最美運動員｣熊敦瀚遭呃　自揭4年接20商演卻｢一蚊都未見過｣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208785504439373824301957.png/7y7DVWzoj0IP7IVvxOL5f-vaCgb-KS8k1UuTd9VLk3c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421337/%E6%9D%B1%E5%A5%A7-%E6%9C%80%E7%BE%8E%E9%81%8B%E5%8B%95%E5%93%A1-%E7%86%8A%E6%95%A6%E7%80%9A%E9%81%AD%E5%91%83-%E8%87%AA%E6%8F%AD4%E5%B9%B4%E6%8E%A520%E5%95%86%E6%BC%94%E5%8D%BB-%E4%B8%80%E8%9A%8A%E9%83%BD%E6%9C%AA%E8%A6%8B%E9%81%8E",
+    "timestamp": "2026-12-13T06:28:51.349Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤工傷｜勞聯促全面推展4S智慧工地系統　涵中小型工程",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207758084135456768045378.jpeg/S1TeIqYU1zkhJXFKbe2D4BEDERHLxFU5joHFdY6BxXU",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420470/%E6%81%90%E6%80%96%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96-%E6%9C%89%E7%89%87-%E6%B2%96%E5%A3%93%E6%A9%9F%E7%AA%81%E4%B8%8B%E5%A2%9C-%E7%94%B7%E5%B7%A5%E9%9B%99%E6%89%8B%E8%A2%AB%E5%A3%93%E6%89%81%E8%AE%8A%E5%BD%A2-%E7%97%9B%E8%8B%A6%E6%B1%82%E6%95%91",
     "timestamp": "2026-12-12T23:19:30.582Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜利物浦與列斯聯互交白卷　曼城3 ：3迫和車路士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208667444667748352760251.jpeg/TcVENEioJ8yePRzQKNfTDJCoTh0aCmfDX-lEWV_pRFk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421271/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E8%88%87%E5%88%97%E6%96%AF%E8%81%AF%E4%BA%92%E4%BA%A4%E7%99%BD%E5%8D%B7-%E6%9B%BC%E5%9F%8E3-3%E8%BF%AB%E5%92%8C%E8%BB%8A%E8%B7%AF%E5%A3%AB",
-    "timestamp": "2026-12-12T22:59:17.691Z",
     "strategy": ".content-card__main"
   }
 ];
