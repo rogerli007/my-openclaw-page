@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T09:21:55.790Z
+// Last updated: 2026-12-13T09:34:34.042Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "滑雪穿搭擺脫臃腫！解密ALO冬季系列：內貼外鬆穿搭術、首推男裝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207395673163436032947163.jpeg/yULwDF18fxP7SMFyNg4GjdQzT5cg3k8TMx9PMzMfTzM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60419906/%E6%BB%91%E9%9B%AA%E7%A9%BF%E6%90%AD%E6%93%BA%E8%84%AB%E8%87%83%E8%85%AB-%E8%A7%A3%E5%AF%86alo%E5%86%AC%E5%AD%A3%E7%B3%BB%E5%88%97-%E5%85%A7%E8%B2%BC%E5%A4%96%E9%AC%86%E7%A9%BF%E6%90%AD%E8%A1%93-%E9%A6%96%E6%8E%A8%E7%94%B7%E8%A3%9D",
+    "timestamp": "2026-12-13T09:34:34.042Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夫妻肺片2丨羅天宇陳懿德同場放閃　滕麗名與老公因一件壽司定情",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208740973169872896239618.jpeg/OO2NUNtQhyFqUA6WbHiA9SrVWMBtxpb148vCh-PLwoc",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421301/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%9C%89%E7%89%87-%E7%9B%B4%E6%93%8A%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E5%85%A9%E5%A2%AE%E5%9D%91%E5%B7%A5%E4%BA%BA-%E5%89%AA%E9%96%8B%E8%A1%A3%E6%9C%8D%E6%80%A5%E6%95%91",
     "timestamp": "2026-12-13T03:24:37.084Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《虎膽龍威》74歲艾爾梁中風病逝　死對頭布斯韋利士近況同樣唏噓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208726495896276992831067.png/Yk-EnBQpGK8_4LqNPS2c1zptRlPGTJuxKCA3mCggN5g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421289/%E8%99%8E%E8%86%BD%E9%BE%8D%E5%A8%81-74%E6%AD%B2%E8%89%BE%E7%88%BE%E6%A2%81%E4%B8%AD%E9%A2%A8%E7%97%85%E9%80%9D-%E6%AD%BB%E5%B0%8D%E9%A0%AD%E5%B8%83%E6%96%AF%E9%9F%8B%E5%88%A9%E5%A3%AB%E8%BF%91%E6%B3%81%E5%90%8C%E6%A8%A3%E5%94%8F%E5%99%93",
-    "timestamp": "2026-12-13T02:51:46.707Z",
     "strategy": ".content-card__main"
   }
 ];
