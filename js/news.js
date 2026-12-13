@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T08:24:39.182Z
+// Last updated: 2026-12-13T08:40:11.919Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "世紀婚禮｜朱玲玲邀慧妍雅集歷屆會長齊集　60歲陳法蓉巨鑽搶鏡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208805722154864640531926.png/uWExs1XbGqqNJPz4m_rN78FMwwth8wQpjdmRFY3ZkRU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421343/%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E6%9C%B1%E7%8E%B2%E7%8E%B2%E9%82%80%E6%85%A7%E5%A6%8D%E9%9B%85%E9%9B%86%E6%AD%B7%E5%B1%86%E6%9C%83%E9%95%B7%E9%BD%8A%E9%9B%86-60%E6%AD%B2%E9%99%B3%E6%B3%95%E8%93%89%E5%B7%A8%E9%91%BD%E6%90%B6%E9%8F%A1",
+    "timestamp": "2026-12-13T08:40:11.919Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劍擊青少年世界盃｜港隊男重雄安站團體摘銀　三站青年世盃獲獎牌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205432708528869376587360.jpeg/XTgG0qE5Bjj-R3FmlKdvUy3hUTd7ZRAF91dYG_dXWBs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421277/%E5%B0%96%E6%B2%99%E5%92%80%E9%85%92%E5%90%A7%E7%94%B7%E5%A5%B3%E7%96%91%E6%84%9F%E6%83%85%E7%B3%BE%E7%B4%9B-30%E6%AD%B2%E6%BC%A2%E6%80%92%E6%93%B2%E6%AA%AF%E7%87%88%E5%82%B718%E6%AD%B2%E5%A5%B3-%E6%B6%89%E8%A5%B2%E6%93%8A%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-13T01:37:14.906Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "【今日當年】盛裝藝人徒手食炸雞　TVB被罰15萬覆核5年結果竟係咁",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208556740870672384508174.jpeg/x2DZg1XTWa5kaMGTfiC39JnhibLwHkG4f01yZVZNcmU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421130/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-%E7%9B%9B%E8%A3%9D%E8%97%9D%E4%BA%BA%E5%BE%92%E6%89%8B%E9%A3%9F%E7%82%B8%E9%9B%9E-tvb%E8%A2%AB%E7%BD%B015%E8%90%AC%E8%A6%86%E6%A0%B85%E5%B9%B4%E7%B5%90%E6%9E%9C%E7%AB%9F%E4%BF%82%E5%92%81",
-    "timestamp": "2026-12-13T01:14:15.645Z",
     "strategy": ".content-card__main"
   }
 ];
