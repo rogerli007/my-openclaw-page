@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T13:30:56.919Z
+// Last updated: 2026-12-13T13:45:38.526Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷｜勞工處向承建商發停工通知書　暫停水缸內工作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208752902412177408916302.jpeg/ZQdPi87ZS4MZ6mZHIid_aLAu3vb9ntOWcGMoo1VjKKM?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421434/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%8B%9E%E5%B7%A5%E8%99%95%E5%90%91%E6%89%BF%E5%BB%BA%E5%95%86%E7%99%BC%E5%81%9C%E5%B7%A5%E9%80%9A%E7%9F%A5%E6%9B%B8-%E6%9A%AB%E5%81%9C%E6%B0%B4%E7%BC%B8%E5%85%A7%E5%B7%A5%E4%BD%9C",
+    "timestamp": "2026-12-13T13:45:38.526Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁朝偉空運百萬戰車赴日曝光　箱根飆到富士賽道心情靚爆社恐即消",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208803626303098880529806.jpeg/BDDjdignH7_NtL1kHh3cfq3-0JQp7yuWbWUcJW1lHCU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421368/%E5%A4%AA%E5%AD%90%E5%90%8D%E5%AF%B6%E7%9F%B3%E9%A4%90%E5%BB%B3%E5%B0%87%E7%B5%90%E6%A5%AD%E5%8D%88%E5%B8%82%E6%8E%92%E9%95%B7%E9%BE%8D-%E8%80%81%E5%93%A1%E5%B7%A5%E5%81%9A%E8%B6%B360%E5%B9%B4-%E5%AE%8C%E6%88%90%E6%AD%B7%E5%8F%B2%E4%BB%BB%E5%8B%99",
     "timestamp": "2026-12-13T07:59:19.856Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "哈爾濱正規屠宰廠被曝宰瀕死豬　滿身斑疹肉瘤「黑心肉」流入多省",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208808419343994880609218.png/SQ6seHxHLwF0PBoIjfQNHSAN6qlxwh9_8kzJIPJMySA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421363/%E5%93%88%E7%88%BE%E6%BF%B1%E6%AD%A3%E8%A6%8F%E5%B1%A0%E5%AE%B0%E5%BB%A0%E8%A2%AB%E6%9B%9D%E5%AE%B0%E7%80%95%E6%AD%BB%E8%B1%AC-%E6%BB%BF%E8%BA%AB%E6%96%91%E7%96%B9%E8%82%89%E7%98%A4-%E9%BB%91%E5%BF%83%E8%82%89-%E6%B5%81%E5%85%A5%E5%A4%9A%E7%9C%81",
-    "timestamp": "2026-12-13T07:46:52.426Z",
     "strategy": ".content-card__main"
   }
 ];
