@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T22:59:18.460Z
+// Last updated: 2026-12-13T23:30:47.084Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美貿易代表：華府將繼續限制晶片出口　即使或遭北京報復",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260226/1103512542346481664145029.jpeg/aFDuuyMf61aczKwGTGnTCa7Pn4qphX4yWBwaRlgcGkY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421474/%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BB%A3%E8%A1%A8-%E8%8F%AF%E5%BA%9C%E5%B0%87%E7%B9%BC%E7%BA%8C%E9%99%90%E5%88%B6%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E5%8D%B3%E4%BD%BF%E6%88%96%E9%81%AD%E5%8C%97%E4%BA%AC%E5%A0%B1%E5%BE%A9",
+    "timestamp": "2026-12-13T23:30:47.084Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "加拿大前總理馬丁逝世享年88歲　財長任內推動創立G20",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204188830781935616724108.jpeg/lE4GZ8gm6D7yNT2TKltgoorySQ1xFQbP6tLpoOrS6aA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416434/heattech%E5%8F%AA%E6%9C%893%E5%B9%B4%E5%A3%BD%E5%91%BD-uniqlo-%E6%95%99%E7%9D%872%E5%A4%A7%E6%9B%B4%E6%8F%9B%E8%B7%A1%E8%B1%A1-%E9%99%843%E5%A4%A7%E9%8C%AF%E8%AA%A4%E7%9D%80%E6%B3%95",
     "timestamp": "2026-12-13T17:57:09.231Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Heattech只有3年壽命？ Uniqlo 教睇2大更換跡象 附3大錯誤着法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204188830781935616724108.jpeg/lE4GZ8gm6D7yNT2TKltgoorySQ1xFQbP6tLpoOrS6aA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416434/heattech%E5%8F%AA%E6%9C%893%E5%B9%B4%E5%A3%BD%E5%91%BD-uniqlo-%E6%95%99%E7%9D%872%E5%A4%A7%E6%9B%B4%E6%8F%9B%E8%B7%A1%E8%B1%A1-%E9%99%843%E5%A4%A7%E9%8C%AF%E8%AA%A4%E7%9D%80%E6%B3%95",
-    "timestamp": "2026-12-13T17:45:28.296Z",
     "strategy": ".content-card__main"
   }
 ];
