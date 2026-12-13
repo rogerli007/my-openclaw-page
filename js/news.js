@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T11:30:47.672Z
+// Last updated: 2026-12-13T11:45:40.227Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "荃灣南豐紗廠抹茶市集最後一日迫爆　商戶購萬元抹茶原料全數沽清",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208849416065126400436910.jpeg/RsguefF5cyLddFNnDBnCJ-oTDMoOXreJpRau7aUWru0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421414/%E8%8D%83%E7%81%A3%E5%8D%97%E8%B1%90%E7%B4%97%E5%BB%A0%E6%8A%B9%E8%8C%B6%E5%B8%82%E9%9B%86%E6%9C%80%E5%BE%8C%E4%B8%80%E6%97%A5%E8%BF%AB%E7%88%86-%E5%95%86%E6%88%B6%E8%B3%BC%E8%90%AC%E5%85%83%E6%8A%B9%E8%8C%B6%E5%8E%9F%E6%96%99%E5%85%A8%E6%95%B8%E6%B2%BD%E6%B8%85",
+    "timestamp": "2026-12-13T11:45:40.227Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Panchi病逝｜張景淳轟園方收巨額善款卻未善待：像把兒子當搖錢樹",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208774563911962624750681.jpeg/dVjOiAWanBYQS3-RVv3LqdGvZZbMObOneLk8e3i5PHs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421327/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3-%E8%8F%AF%E5%BA%9C4000%E4%BA%BA%E9%81%8A%E8%A1%8C-%E6%80%92%E7%81%AB%E7%87%92%E5%90%91%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88-%E5%89%AF%E5%B7%9E%E9%95%B7%E5%88%B0%E5%A0%B4%E8%81%B2%E6%8F%B4",
     "timestamp": "2026-12-13T05:47:06.701Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金宇彬《天賦》登Netflix榜首！變刻薄教頭掀「努力無用論」激辯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208578048241176576479385.png/UyUVxwCS9yDHFsMrnF2iqSsP_jjk6aowng0HdZ4NB3U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421239/%E9%87%91%E5%AE%87%E5%BD%AC-%E5%A4%A9%E8%B3%A6-%E7%99%BBnetflix%E6%A6%9C%E9%A6%96-%E8%AE%8A%E5%88%BB%E8%96%84%E6%95%99%E9%A0%AD%E6%8E%80-%E5%8A%AA%E5%8A%9B%E7%84%A1%E7%94%A8%E8%AB%96-%E6%BF%80%E8%BE%AF",
-    "timestamp": "2026-12-13T05:34:12.386Z",
     "strategy": ".content-card__main"
   }
 ];
