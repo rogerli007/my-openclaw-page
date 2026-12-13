@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T00:43:36.473Z
+// Last updated: 2026-12-13T01:14:15.645Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "【今日當年】盛裝藝人徒手食炸雞　TVB被罰15萬覆核5年結果竟係咁",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208556740870672384508174.jpeg/x2DZg1XTWa5kaMGTfiC39JnhibLwHkG4f01yZVZNcmU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421130/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-%E7%9B%9B%E8%A3%9D%E8%97%9D%E4%BA%BA%E5%BE%92%E6%89%8B%E9%A3%9F%E7%82%B8%E9%9B%9E-tvb%E8%A2%AB%E7%BD%B015%E8%90%AC%E8%A6%86%E6%A0%B85%E5%B9%B4%E7%B5%90%E6%9E%9C%E7%AB%9F%E4%BF%82%E5%92%81",
+    "timestamp": "2026-12-13T01:14:15.645Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "向海嵐同框利嘉閣CEO　廖偉強曾高調戀落選亞姐袁小曼低調二婚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208607689697923072975620.jpeg/dmQSBOFdGqcOiCYf8t7CcIqZnrulK8sp1iJBwtYiQcI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421262/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B31772%E5%82%B7-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E6%8E%92%E9%9A%8A%E6%8D%90%E8%A1%80-%E5%85%A8%E5%9C%8B%E5%93%80%E6%82%BC3%E5%A4%A9",
     "timestamp": "2026-12-12T18:38:14.592Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "路透：黃樂2025年辭任Megaspeed職務後　仍深度參與公司業務數月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204476218519326720493851.jpeg/zTcaZDMsNuCKgvWqrvqq1pAr4qluMa_x9Pr_EvT6_xI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421257/%E8%B7%AF%E9%80%8F-%E9%BB%83%E6%A8%822025%E5%B9%B4%E8%BE%AD%E4%BB%BBmegaspeed%E8%81%B7%E5%8B%99%E5%BE%8C-%E4%BB%8D%E6%B7%B1%E5%BA%A6%E5%8F%83%E8%88%87%E5%85%AC%E5%8F%B8%E6%A5%AD%E5%8B%99%E6%95%B8%E6%9C%88",
-    "timestamp": "2026-12-12T17:45:41.107Z",
     "strategy": ".content-card__main"
   }
 ];
