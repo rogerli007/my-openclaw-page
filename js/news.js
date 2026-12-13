@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T23:45:40.800Z
+// Last updated: 2026-12-13T23:58:59.592Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "JBL EasySing Mic Mini Duo實測｜AI消除原唱兼拍片收音2合1功能",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209054053980442624794210.jpeg/PEOZGBHdaPWDzySPGLToSA1jYQUylIWrfrxN9H68TfQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420600/jbl-easysing-mic-mini-duo%E5%AF%A6%E6%B8%AC-ai%E6%B6%88%E9%99%A4%E5%8E%9F%E5%94%B1%E5%85%BC%E6%8B%8D%E7%89%87%E6%94%B6%E9%9F%B32%E5%90%881%E5%8A%9F%E8%83%BD",
+    "timestamp": "2026-12-13T23:58:59.592Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港姐亞軍施宇琪低調簽紙結婚　高大俊朗劍橋學霸老公正面曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208463707168837632431297.jpeg/inJSQpW2Fpav1Tck3CYrKHEZBq8srS1YjKVFC4ylRQs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421469/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B314%E6%AD%BB-%E9%97%9C%E9%8D%B5%E5%9C%8B%E9%98%B2%E8%A8%AD%E6%96%BD%E6%8F%90%E5%8D%87%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD",
     "timestamp": "2026-12-13T18:50:39.655Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馮德萊恩與艾森科特通話　提出重塑歐盟與以色列雙邊關係",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187984207842906112572934.jpeg/Yp_xQLzkbNUxNzZam5dVfvaB1Kz5j6pjTuohoE7qIaA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421468/%E9%A6%AE%E5%BE%B7%E8%90%8A%E6%81%A9%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E9%80%9A%E8%A9%B1-%E6%8F%90%E5%87%BA%E9%87%8D%E5%A1%91%E6%AD%90%E7%9B%9F%E8%88%87%E4%BB%A5%E8%89%B2%E5%88%97%E9%9B%99%E9%82%8A%E9%97%9C%E4%BF%82",
-    "timestamp": "2026-12-13T18:23:30.684Z",
     "strategy": ".content-card__main"
   }
 ];
