@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T04:02:13.640Z
+// Last updated: 2026-12-13T04:23:37.313Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財｜全美華人集會悼念　表弟廣東話催淚致謝　以筷子呼籲團結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208751785406107648761923.png/XnfXwL_ITxC7qXX0RaaX9DIrDSACeQj27lgpiNRYKYg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421310/%E6%A2%81%E5%82%91%E8%B2%A1-%E5%85%A8%E7%BE%8E%E8%8F%AF%E4%BA%BA%E9%9B%86%E6%9C%83%E6%82%BC%E5%BF%B5-%E8%A1%A8%E5%BC%9F%E5%BB%A3%E6%9D%B1%E8%A9%B1%E5%82%AC%E6%B7%9A%E8%87%B4%E8%AC%9D-%E4%BB%A5%E7%AD%B7%E5%AD%90%E5%91%BC%E7%B1%B2%E5%9C%98%E7%B5%90",
+    "timestamp": "2026-12-13T04:23:37.313Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車cam│台女赴喜宴當天突躺車道離奇遭12輛車輾斃　竟無司機察覺？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208650588686913536264581.jpeg/S6AW0GC6H9CycSVVSp9nPzZey4FWXBf-xCoUN_4qFDc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421268/%E5%B1%AF%E9%96%80%E5%AF%B6%E7%94%B0%E9%82%A8%E5%96%AE%E4%BD%8D%E7%81%AB%E7%87%92%E5%BA%8A-%E6%B6%88%E9%98%B2%E6%92%B2%E7%86%84%E6%95%91%E5%87%BA%E4%B8%80%E8%B2%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-12T21:19:33.642Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古洞六旬漢涉仿製槍械被捕　隔兩周偕妻再被捕　涉藏武及刑毀車輛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208638748070252544562148.jpeg/Qxqe_EARDRa0KbArHgdLIGkGb7Tymxk6uDDYD7gw2A8",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421266/%E5%8F%A4%E6%B4%9E%E5%85%AD%E6%97%AC%E6%BC%A2%E6%B6%89%E4%BB%BF%E8%A3%BD%E6%A7%8D%E6%A2%B0%E8%A2%AB%E6%8D%95-%E9%9A%94%E5%85%A9%E5%91%A8%E5%81%95%E5%A6%BB%E5%86%8D%E8%A2%AB%E6%8D%95-%E6%B6%89%E8%97%8F%E6%AD%A6%E5%8F%8A%E5%88%91%E6%AF%80%E8%BB%8A%E8%BC%9B",
-    "timestamp": "2026-12-12T20:59:23.180Z",
     "strategy": ".content-card__main"
   }
 ];
