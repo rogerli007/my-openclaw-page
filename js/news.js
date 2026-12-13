@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T06:56:28.629Z
+// Last updated: 2026-12-13T07:34:27.325Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓國人被台灣便利店員誤會是日本人　索性改說日語卻落得尷尬下場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207376820819726336286501.jpeg/3CgOoXYtjcfXjS979sd1WGCRcr8aIuchWwWHs1sFh7M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415115/%E9%9F%93%E5%9C%8B%E4%BA%BA%E8%A2%AB%E5%8F%B0%E7%81%A3%E4%BE%BF%E5%88%A9%E5%BA%97%E5%93%A1%E8%AA%A4%E6%9C%83%E6%98%AF%E6%97%A5%E6%9C%AC%E4%BA%BA-%E7%B4%A2%E6%80%A7%E6%94%B9%E8%AA%AA%E6%97%A5%E8%AA%9E%E5%8D%BB%E8%90%BD%E5%BE%97%E5%B0%B7%E5%B0%AC%E4%B8%8B%E5%A0%B4",
+    "timestamp": "2026-12-13T07:34:27.325Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊日注意｜全日空部分系統遭非法存取　暫停會員及貨運服務",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207336327117279232804761.jpeg/j0Fcq_5jLQjhhD_HxVR2aXcuOL_zwtPBStBmRkrQZkY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419491/%E9%A3%AF%E5%BE%8C%E6%95%A3%E6%AD%A5%E8%83%83%E9%85%B8%E5%80%92%E6%B5%81-%E9%A0%B8%E6%A4%8E%E5%8B%9E%E6%90%8D-%E5%B0%88%E5%AE%B6%E6%8F%AD3%E5%A4%A7%E8%AA%A4%E5%8D%80-%E9%BB%83%E9%87%91%E4%BC%91%E6%81%AF%E6%99%82%E9%96%93%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-12T23:45:42.329Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「我們都是梁傑財」口號響徹美國街頭　多地集會促伸張正義｜圖輯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208677183346708480952486.jpeg/7HmX4hoWGf4Zoy-g-OyoAReQEzo3JOZST102009dNtM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421273/%E6%88%91%E5%80%91%E9%83%BD%E6%98%AF%E6%A2%81%E5%82%91%E8%B2%A1-%E5%8F%A3%E8%99%9F%E9%9F%BF%E5%BE%B9%E7%BE%8E%E5%9C%8B%E8%A1%97%E9%A0%AD-%E5%A4%9A%E5%9C%B0%E9%9B%86%E6%9C%83%E4%BF%83%E4%BC%B8%E5%BC%B5%E6%AD%A3%E7%BE%A9-%E5%9C%96%E8%BC%AF",
-    "timestamp": "2026-12-12T23:30:04.650Z",
     "strategy": ".content-card__main"
   }
 ];
