@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T17:57:09.231Z
+// Last updated: 2026-12-13T18:23:30.684Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馮德萊恩與艾森科特通話　提出重塑歐盟與以色列雙邊關係",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187984207842906112572934.jpeg/Yp_xQLzkbNUxNzZam5dVfvaB1Kz5j6pjTuohoE7qIaA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421468/%E9%A6%AE%E5%BE%B7%E8%90%8A%E6%81%A9%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E9%80%9A%E8%A9%B1-%E6%8F%90%E5%87%BA%E9%87%8D%E5%A1%91%E6%AD%90%E7%9B%9F%E8%88%87%E4%BB%A5%E8%89%B2%E5%88%97%E9%9B%99%E9%82%8A%E9%97%9C%E4%BF%82",
+    "timestamp": "2026-12-13T18:23:30.684Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Heattech只有3年壽命？ Uniqlo 教睇2大更換跡象 附3大錯誤着法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208852717137563648045692.jpeg/hos94cHdMLOwNFYUmH-l41bwjMsrUwfxndzkN53c5Dc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421393/panchi%E7%97%85%E9%80%9D-%E5%BC%B5%E6%99%AF%E6%B7%B3%E8%BD%9F%E5%9C%92%E6%96%B9%E6%94%B6%E5%B7%A8%E9%A1%8D%E5%96%84%E6%AC%BE%E5%8D%BB%E6%9C%AA%E5%96%84%E5%BE%85-%E5%83%8F%E6%8A%8A%E5%85%92%E5%AD%90%E7%95%B6%E6%90%96%E9%8C%A2%E6%A8%B9",
     "timestamp": "2026-12-13T11:30:47.672Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Panchi病逝｜張景淳轟園方收巨額善款卻未善待：像把兒子當搖錢樹",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208852717137563648045692.jpeg/hos94cHdMLOwNFYUmH-l41bwjMsrUwfxndzkN53c5Dc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421393/panchi%E7%97%85%E9%80%9D-%E5%BC%B5%E6%99%AF%E6%B7%B3%E8%BD%9F%E5%9C%92%E6%96%B9%E6%94%B6%E5%B7%A8%E9%A1%8D%E5%96%84%E6%AC%BE%E5%8D%BB%E6%9C%AA%E5%96%84%E5%BE%85-%E5%83%8F%E6%8A%8A%E5%85%92%E5%AD%90%E7%95%B6%E6%90%96%E9%8C%A2%E6%A8%B9",
-    "timestamp": "2026-12-13T11:19:52.616Z",
     "strategy": ".content-card__main"
   }
 ];
