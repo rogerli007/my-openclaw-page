@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T20:21:35.519Z
+// Last updated: 2026-12-13T20:33:48.299Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英媒：中美元首會晤在即　兩國AI對話陷入停滯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421470/%E8%8B%B1%E5%AA%92-%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%9C%83%E6%99%A4%E5%9C%A8%E5%8D%B3-%E5%85%A9%E5%9C%8Bai%E5%B0%8D%E8%A9%B1%E9%99%B7%E5%85%A5%E5%81%9C%E6%BB%AF",
+    "timestamp": "2026-12-13T20:33:48.299Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曾見徐小鳳、劉鳳屏巨幅海報 朱咪咪憶油麻地華盛頓酒樓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208752902412177408916302.jpeg/ZQdPi87ZS4MZ6mZHIid_aLAu3vb9ntOWcGMoo1VjKKM?v=w1920",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421434/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%8B%9E%E5%B7%A5%E8%99%95%E5%90%91%E6%89%BF%E5%BB%BA%E5%95%86%E7%99%BC%E5%81%9C%E5%B7%A5%E9%80%9A%E7%9F%A5%E6%9B%B8-%E6%9A%AB%E5%81%9C%E6%B0%B4%E7%BC%B8%E5%85%A7%E5%B7%A5%E4%BD%9C",
     "timestamp": "2026-12-13T13:45:38.526Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁朝偉空運百萬戰車赴日曝光　箱根飆到富士賽道心情靚爆社恐即消",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208890091934584832759420.jpeg/g-njIrmOH5OJgY7sU4z8SWW2Rt9PFkSNQFsp60BbKes?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421369/%E6%A2%81%E6%9C%9D%E5%81%89%E7%A9%BA%E9%81%8B%E7%99%BE%E8%90%AC%E6%88%B0%E8%BB%8A%E8%B5%B4%E6%97%A5%E6%9B%9D%E5%85%89-%E7%AE%B1%E6%A0%B9%E9%A3%86%E5%88%B0%E5%AF%8C%E5%A3%AB%E8%B3%BD%E9%81%93%E5%BF%83%E6%83%85%E9%9D%9A%E7%88%86%E7%A4%BE%E6%81%90%E5%8D%B3%E6%B6%88",
-    "timestamp": "2026-12-13T13:30:56.919Z",
     "strategy": ".content-card__main"
   }
 ];
