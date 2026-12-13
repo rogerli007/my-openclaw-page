@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T17:45:28.296Z
+// Last updated: 2026-12-13T17:57:09.231Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Heattech只有3年壽命？ Uniqlo 教睇2大更換跡象 附3大錯誤着法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204188830781935616724108.jpeg/lE4GZ8gm6D7yNT2TKltgoorySQ1xFQbP6tLpoOrS6aA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416434/heattech%E5%8F%AA%E6%9C%893%E5%B9%B4%E5%A3%BD%E5%91%BD-uniqlo-%E6%95%99%E7%9D%872%E5%A4%A7%E6%9B%B4%E6%8F%9B%E8%B7%A1%E8%B1%A1-%E9%99%843%E5%A4%A7%E9%8C%AF%E8%AA%A4%E7%9D%80%E6%B3%95",
+    "timestamp": "2026-12-13T17:57:09.231Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Heattech只有3年壽命？ Uniqlo 教睇2大更換跡象 附3大錯誤着法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208852717137563648045692.jpeg/hos94cHdMLOwNFYUmH-l41bwjMsrUwfxndzkN53c5Dc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421393/panchi%E7%97%85%E9%80%9D-%E5%BC%B5%E6%99%AF%E6%B7%B3%E8%BD%9F%E5%9C%92%E6%96%B9%E6%94%B6%E5%B7%A8%E9%A1%8D%E5%96%84%E6%AC%BE%E5%8D%BB%E6%9C%AA%E5%96%84%E5%BE%85-%E5%83%8F%E6%8A%8A%E5%85%92%E5%AD%90%E7%95%B6%E6%90%96%E9%8C%A2%E6%A8%B9",
     "timestamp": "2026-12-13T11:19:52.616Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長沙灣道地盤工傷｜消防：用氣體探測器檢測　未發現有害氣體洩漏",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208718204659306496601295.jpeg/mq0Xf0dJGNSYyqbjb_EEWXr4ZMFvG5akxBhel-EYXpc?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421417/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%B6%88%E9%98%B2-%E7%94%A8%E6%B0%A3%E9%AB%94%E6%8E%A2%E6%B8%AC%E5%99%A8%E6%AA%A2%E6%B8%AC-%E6%9C%AA%E7%99%BC%E7%8F%BE%E6%9C%89%E5%AE%B3%E6%B0%A3%E9%AB%94%E6%B4%A9%E6%BC%8F",
-    "timestamp": "2026-12-13T10:46:00.789Z",
     "strategy": ".content-card__main"
   }
 ];
