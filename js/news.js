@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T16:46:39.349Z
+// Last updated: 2026-12-13T17:19:56.334Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超︱阿仙奴挫般尼茅夫榜首續領放　曼聯護級對手新特蘭又搶分",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208930423581708288730159.jpeg/BhkmtZq8cJyzUI3evFfza-wVU5Q1WbHoJcRL0yXES9M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421457/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E6%8C%AB%E8%88%AC%E5%B0%BC%E8%8C%85%E5%A4%AB%E6%A6%9C%E9%A6%96%E7%BA%8C%E9%A0%98%E6%94%BE-%E6%9B%BC%E8%81%AF%E8%AD%B7%E7%B4%9A%E5%B0%8D%E6%89%8B%E6%96%B0%E7%89%B9%E8%98%AD%E5%8F%88%E6%90%B6%E5%88%86",
+    "timestamp": "2026-12-13T17:19:56.334Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油麻地食肆62歲男員工跌倒　昏迷不醒送院治理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208843293555691520042357.jpeg/demerHhfB3kFRqpMjoic2pXJyL9xG90VrGi2raxotq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421396/%E9%B3%B3%E5%BE%B7%E9%82%A8%E6%A5%AD%E4%B8%BB%E5%A4%A7%E6%9C%83%E4%BA%BA%E6%95%B8%E4%B8%8D%E8%B6%B3%E6%B5%81%E6%9C%83-%E6%A5%AD%E4%B8%BB%E4%BF%83%E6%B3%95%E5%9C%98%E4%BA%A4%E4%BB%A3%E5%B7%A5%E7%A8%8B%E7%88%9B%E5%B0%BE%E7%AD%89%E7%88%AD%E8%AD%B0",
     "timestamp": "2026-12-13T10:31:46.661Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "田曦薇最被低估的一部劇登熱搜！網民力撐：這部才是轉型代表作！",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208800359523291136563218.png/K15LhNStERCIPrxOzt_ZXDeB_zd9dDTDcZjJ8HGYyfA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421325/%E7%94%B0%E6%9B%A6%E8%96%87%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E9%83%A8%E5%8A%87%E7%99%BB%E7%86%B1%E6%90%9C-%E7%B6%B2%E6%B0%91%E5%8A%9B%E6%92%90-%E9%80%99%E9%83%A8%E6%89%8D%E6%98%AF%E8%BD%89%E5%9E%8B%E4%BB%A3%E8%A1%A8%E4%BD%9C",
-    "timestamp": "2026-12-13T10:20:21.472Z",
     "strategy": ".content-card__main"
   }
 ];
