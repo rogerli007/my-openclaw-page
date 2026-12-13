@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T03:24:37.084Z
+// Last updated: 2026-12-13T03:43:00.647Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "南京大屠殺89周年｜李家超、曾蔭權、林鄭月娥政總悼念死難者",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208747922565500928937850.jpeg/sPyhEHjxabmW-S92No5MleUu0NLTsD9pSFwMRUhcDEU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421308/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%AE%BA89%E5%91%A8%E5%B9%B4-%E6%9D%8E%E5%AE%B6%E8%B6%85-%E6%9B%BE%E8%94%AD%E6%AC%8A-%E6%9E%97%E9%84%AD%E6%9C%88%E5%A8%A5%E6%94%BF%E7%B8%BD%E6%82%BC%E5%BF%B5%E6%AD%BB%E9%9B%A3%E8%80%85",
+    "timestamp": "2026-12-13T03:43:00.647Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤工傷．有片｜直擊消防救起兩墮坑工人　剪開衣服急救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208638748070252544562148.jpeg/Qxqe_EARDRa0KbArHgdLIGkGb7Tymxk6uDDYD7gw2A8",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421266/%E5%8F%A4%E6%B4%9E%E5%85%AD%E6%97%AC%E6%BC%A2%E6%B6%89%E4%BB%BF%E8%A3%BD%E6%A7%8D%E6%A2%B0%E8%A2%AB%E6%8D%95-%E9%9A%94%E5%85%A9%E5%91%A8%E5%81%95%E5%A6%BB%E5%86%8D%E8%A2%AB%E6%8D%95-%E6%B6%89%E8%97%8F%E6%AD%A6%E5%8F%8A%E5%88%91%E6%AF%80%E8%BB%8A%E8%BC%9B",
     "timestamp": "2026-12-12T20:46:07.509Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪初赴新加坡感「淒涼」：跟最怕的二姐 感覺像被放逐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094221257412608742865.jpeg/3I3m1-uAyHajRMgCGCyMKB3gc6yZsyfnZZvPd2Wbz3c",
-    "url": "https://www.hk01.com/01TV/60420862/%E6%9C%B1%E5%92%AA%E5%92%AA%E5%88%9D%E8%B5%B4%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%84%9F-%E6%B7%92%E6%B6%BC-%E8%B7%9F%E6%9C%80%E6%80%95%E7%9A%84%E4%BA%8C%E5%A7%90-%E6%84%9F%E8%A6%BA%E5%83%8F%E8%A2%AB%E6%94%BE%E9%80%90",
-    "timestamp": "2026-12-12T20:31:37.518Z",
     "strategy": ".content-card__main"
   }
 ];
