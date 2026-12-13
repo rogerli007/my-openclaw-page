@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T11:45:40.227Z
+// Last updated: 2026-12-13T11:59:20.110Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "一周星星｜羅子溢自揭寒冬跳海追楊茜堯　大爆阿Bob真係有10億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208831896125968384345108.jpeg/d6PoNKk8iP5ykF4eHbZ2LeLegwY7vtVPWbH9blmx_W4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421389/%E4%B8%80%E5%91%A8%E6%98%9F%E6%98%9F-%E7%BE%85%E5%AD%90%E6%BA%A2%E8%87%AA%E6%8F%AD%E5%AF%92%E5%86%AC%E8%B7%B3%E6%B5%B7%E8%BF%BD%E6%A5%8A%E8%8C%9C%E5%A0%AF-%E5%A4%A7%E7%88%86%E9%98%BFbob%E7%9C%9F%E4%BF%82%E6%9C%8910%E5%84%84",
+    "timestamp": "2026-12-13T11:59:20.110Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荃灣南豐紗廠抹茶市集最後一日迫爆　商戶購萬元抹茶原料全數沽清",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208778726544773120687429.png/ponkQFp73MVdgZny-psoHif2yWBzXzQH7ezgr-3s4K8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421338/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%8B%9E%E8%81%AF%E4%BF%83%E5%85%A8%E9%9D%A2%E6%8E%A8%E5%B1%954s%E6%99%BA%E6%85%A7%E5%B7%A5%E5%9C%B0%E7%B3%BB%E7%B5%B1-%E6%B6%B5%E4%B8%AD%E5%B0%8F%E5%9E%8B%E5%B7%A5%E7%A8%8B",
     "timestamp": "2026-12-13T05:59:17.750Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財遇害｜華府4000人遊行　怒火燒向國會大廈　副州長到場聲援",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208774563911962624750681.jpeg/dVjOiAWanBYQS3-RVv3LqdGvZZbMObOneLk8e3i5PHs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421327/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3-%E8%8F%AF%E5%BA%9C4000%E4%BA%BA%E9%81%8A%E8%A1%8C-%E6%80%92%E7%81%AB%E7%87%92%E5%90%91%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88-%E5%89%AF%E5%B7%9E%E9%95%B7%E5%88%B0%E5%A0%B4%E8%81%B2%E6%8F%B4",
-    "timestamp": "2026-12-13T05:47:06.701Z",
     "strategy": ".content-card__main"
   }
 ];
