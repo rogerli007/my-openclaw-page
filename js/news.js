@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T15:59:16.201Z
+// Last updated: 2026-12-13T16:21:54.417Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "泡泡糖女孩影評｜表面純真內藏刺痛　借7歲女童揭破成人大話世界",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208814587546177536306285.png/cH36ymd2fc__2KrfjuRJWrbfc4jDVtNVIbgK4yG4CuM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421376/%E6%B3%A1%E6%B3%A1%E7%B3%96%E5%A5%B3%E5%AD%A9%E5%BD%B1%E8%A9%95-%E8%A1%A8%E9%9D%A2%E7%B4%94%E7%9C%9F%E5%85%A7%E8%97%8F%E5%88%BA%E7%97%9B-%E5%80%9F7%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%8F%AD%E7%A0%B4%E6%88%90%E4%BA%BA%E5%A4%A7%E8%A9%B1%E4%B8%96%E7%95%8C",
+    "timestamp": "2026-12-13T16:21:54.417Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WTT香港總決賽｜孫穎莎受傷病歷起伏的2026　年終奪雙冠添意義",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20210408/456774102573780992172063.jpeg/305_sdmeQ3hc3R1HleDJLu8MZyEIrBgR2W8_jtlvP44?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421399/%E5%80%AB%E6%95%A6%E5%AE%9C%E5%AE%B6%E8%AE%8A%E8%BA%AB%E9%A6%AC%E6%8B%89%E6%9D%BE%E8%B3%BD%E9%81%93-120%E5%90%8D%E8%B7%91%E6%89%8B%E7%B9%9E%E8%A1%8C34%E5%9C%88",
     "timestamp": "2026-12-13T09:59:21.780Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長沙灣道地盤工傷｜家屬揭死者遭欠薪3個月　公司事後音訊全無",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208829030543921152361297.jpeg/RgeDWqOcTSiC-iWQAp-ynjkiZPU4-FMCNMrpyiLK6co?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421382/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%AE%B6%E5%B1%AC%E6%8F%AD%E6%AD%BB%E8%80%85%E9%81%AD%E6%AC%A0%E8%96%AA3%E5%80%8B%E6%9C%88-%E5%85%AC%E5%8F%B8%E4%BA%8B%E5%BE%8C%E9%9F%B3%E8%A8%8A%E5%85%A8%E7%84%A1",
-    "timestamp": "2026-12-13T09:46:58.254Z",
     "strategy": ".content-card__main"
   }
 ];
