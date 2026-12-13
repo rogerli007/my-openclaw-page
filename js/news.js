@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T09:34:34.042Z
+// Last updated: 2026-12-13T09:46:58.254Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷｜家屬揭死者遭欠薪3個月　公司事後音訊全無",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208829030543921152361297.jpeg/RgeDWqOcTSiC-iWQAp-ynjkiZPU4-FMCNMrpyiLK6co?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421382/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%AE%B6%E5%B1%AC%E6%8F%AD%E6%AD%BB%E8%80%85%E9%81%AD%E6%AC%A0%E8%96%AA3%E5%80%8B%E6%9C%88-%E5%85%AC%E5%8F%B8%E4%BA%8B%E5%BE%8C%E9%9F%B3%E8%A8%8A%E5%85%A8%E7%84%A1",
+    "timestamp": "2026-12-13T09:46:58.254Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "滑雪穿搭擺脫臃腫！解密ALO冬季系列：內貼外鬆穿搭術、首推男裝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208747922565500928937850.jpeg/sPyhEHjxabmW-S92No5MleUu0NLTsD9pSFwMRUhcDEU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60421308/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%AE%BA89%E5%91%A8%E5%B9%B4-%E6%9D%8E%E5%AE%B6%E8%B6%85-%E6%9B%BE%E8%94%AD%E6%AC%8A-%E6%9E%97%E9%84%AD%E6%9C%88%E5%A8%A5%E6%94%BF%E7%B8%BD%E6%82%BC%E5%BF%B5%E6%AD%BB%E9%9B%A3%E8%80%85",
     "timestamp": "2026-12-13T03:43:00.647Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長沙灣道地盤工傷．有片｜直擊消防救起兩墮坑工人　剪開衣服急救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208740973169872896239618.jpeg/OO2NUNtQhyFqUA6WbHiA9SrVWMBtxpb148vCh-PLwoc",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421301/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%9C%89%E7%89%87-%E7%9B%B4%E6%93%8A%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E5%85%A9%E5%A2%AE%E5%9D%91%E5%B7%A5%E4%BA%BA-%E5%89%AA%E9%96%8B%E8%A1%A3%E6%9C%8D%E6%80%A5%E6%95%91",
-    "timestamp": "2026-12-13T03:24:37.084Z",
     "strategy": ".content-card__main"
   }
 ];
