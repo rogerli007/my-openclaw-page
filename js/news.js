@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T03:43:00.647Z
+// Last updated: 2026-12-13T04:02:13.640Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車cam│台女赴喜宴當天突躺車道離奇遭12輛車輾斃　竟無司機察覺？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208743594140110848925071.jpeg/0mAvP70qgCWARLKw6tAqHMuIfLXYjVuwwvedrsL3na4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60421304/%E8%BB%8Acam-%E5%8F%B0%E5%A5%B3%E8%B5%B4%E5%96%9C%E5%AE%B4%E7%95%B6%E5%A4%A9%E7%AA%81%E8%BA%BA%E8%BB%8A%E9%81%93%E9%9B%A2%E5%A5%87%E9%81%AD12%E8%BC%9B%E8%BB%8A%E8%BC%BE%E6%96%83-%E7%AB%9F%E7%84%A1%E5%8F%B8%E6%A9%9F%E5%AF%9F%E8%A6%BA",
+    "timestamp": "2026-12-13T04:02:13.640Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "南京大屠殺89周年｜李家超、曾蔭權、林鄭月娥政總悼念死難者",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208638748070252544562148.jpeg/Qxqe_EARDRa0KbArHgdLIGkGb7Tymxk6uDDYD7gw2A8",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421266/%E5%8F%A4%E6%B4%9E%E5%85%AD%E6%97%AC%E6%BC%A2%E6%B6%89%E4%BB%BF%E8%A3%BD%E6%A7%8D%E6%A2%B0%E8%A2%AB%E6%8D%95-%E9%9A%94%E5%85%A9%E5%91%A8%E5%81%95%E5%A6%BB%E5%86%8D%E8%A2%AB%E6%8D%95-%E6%B6%89%E8%97%8F%E6%AD%A6%E5%8F%8A%E5%88%91%E6%AF%80%E8%BB%8A%E8%BC%9B",
     "timestamp": "2026-12-12T20:59:23.180Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古洞六旬漢涉仿製槍械被捕　隔兩周偕妻再被捕　涉藏武及刑毀車輛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208638748070252544562148.jpeg/Qxqe_EARDRa0KbArHgdLIGkGb7Tymxk6uDDYD7gw2A8",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421266/%E5%8F%A4%E6%B4%9E%E5%85%AD%E6%97%AC%E6%BC%A2%E6%B6%89%E4%BB%BF%E8%A3%BD%E6%A7%8D%E6%A2%B0%E8%A2%AB%E6%8D%95-%E9%9A%94%E5%85%A9%E5%91%A8%E5%81%95%E5%A6%BB%E5%86%8D%E8%A2%AB%E6%8D%95-%E6%B6%89%E8%97%8F%E6%AD%A6%E5%8F%8A%E5%88%91%E6%AF%80%E8%BB%8A%E8%BC%9B",
-    "timestamp": "2026-12-12T20:46:07.509Z",
     "strategy": ".content-card__main"
   }
 ];
