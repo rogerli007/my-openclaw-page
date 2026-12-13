@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T14:20:36.750Z
+// Last updated: 2026-12-13T14:31:37.844Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佐敦私家車男司機疑車內暈倒　警揭「吹爆波」涉酒駕被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208910142972628992061492.png/Mf2XzR7QOgJUtsCz3DRTjCZiUx1dY7WpTNOsbUzTrG0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421445/%E4%BD%90%E6%95%A6%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E5%8F%B8%E6%A9%9F%E7%96%91%E8%BB%8A%E5%85%A7%E6%9A%88%E5%80%92-%E8%AD%A6%E6%8F%AD-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%85%92%E9%A7%95%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-13T14:31:37.844Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20邁阿密峰會揭幕　普京視像參會　歐洲憂美對烏立場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208805722154864640531926.png/uWExs1XbGqqNJPz4m_rN78FMwwth8wQpjdmRFY3ZkRU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421343/%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE-%E6%9C%B1%E7%8E%B2%E7%8E%B2%E9%82%80%E6%85%A7%E5%A6%8D%E9%9B%85%E9%9B%86%E6%AD%B7%E5%B1%86%E6%9C%83%E9%95%B7%E9%BD%8A%E9%9B%86-60%E6%AD%B2%E9%99%B3%E6%B3%95%E8%93%89%E5%B7%A8%E9%91%BD%E6%90%B6%E9%8F%A1",
     "timestamp": "2026-12-13T08:40:11.919Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劍擊青少年世界盃｜港隊男重雄安站團體摘銀　三站青年世盃獲獎牌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208819086939656192258941.jpeg/jMgKt8RK3hLhCF2IHjTN4EIYBO480v8r9z1Sw_c9UsM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421380/%E5%8A%8D%E6%93%8A%E9%9D%92%E5%B0%91%E5%B9%B4%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E7%94%B7%E9%87%8D%E9%9B%84%E5%AE%89%E7%AB%99%E5%9C%98%E9%AB%94%E6%91%98%E9%8A%80-%E4%B8%89%E7%AB%99%E9%9D%92%E5%B9%B4%E4%B8%96%E7%9B%83%E7%8D%B2%E7%8D%8E%E7%89%8C",
-    "timestamp": "2026-12-13T08:24:39.182Z",
     "strategy": ".content-card__main"
   }
 ];
