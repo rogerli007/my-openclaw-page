@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T05:34:12.386Z
+// Last updated: 2026-12-13T05:47:06.701Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財遇害｜華府4000人遊行　怒火燒向國會大廈　副州長到場聲援",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208774563911962624750681.jpeg/dVjOiAWanBYQS3-RVv3LqdGvZZbMObOneLk8e3i5PHs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421327/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3-%E8%8F%AF%E5%BA%9C4000%E4%BA%BA%E9%81%8A%E8%A1%8C-%E6%80%92%E7%81%AB%E7%87%92%E5%90%91%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88-%E5%89%AF%E5%B7%9E%E9%95%B7%E5%88%B0%E5%A0%B4%E8%81%B2%E6%8F%B4",
+    "timestamp": "2026-12-13T05:47:06.701Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金宇彬《天賦》登Netflix榜首！變刻薄教頭掀「努力無用論」激辯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208667444667748352760251.jpeg/TcVENEioJ8yePRzQKNfTDJCoTh0aCmfDX-lEWV_pRFk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421271/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E8%88%87%E5%88%97%E6%96%AF%E8%81%AF%E4%BA%92%E4%BA%A4%E7%99%BD%E5%8D%B7-%E6%9B%BC%E5%9F%8E3-3%E8%BF%AB%E5%92%8C%E8%BB%8A%E8%B7%AF%E5%A3%AB",
     "timestamp": "2026-12-12T22:45:21.423Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "父嫌餐店難吃獲退全款　25歲特殊兒折返為己買單　1句話暖哭檔主",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208108086925987840791823.png/at5_sTgklAKtcDty0_a14vGJcwKuO06bcnv1bHJ79Ww?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420829/%E7%88%B6%E5%AB%8C%E9%A4%90%E5%BA%97%E9%9B%A3%E5%90%83%E7%8D%B2%E9%80%80%E5%85%A8%E6%AC%BE-25%E6%AD%B2%E7%89%B9%E6%AE%8A%E5%85%92%E6%8A%98%E8%BF%94%E7%82%BA%E5%B7%B1%E8%B2%B7%E5%96%AE-1%E5%8F%A5%E8%A9%B1%E6%9A%96%E5%93%AD%E6%AA%94%E4%B8%BB",
-    "timestamp": "2026-12-12T22:31:01.060Z",
     "strategy": ".content-card__main"
   }
 ];
