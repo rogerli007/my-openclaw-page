@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T09:59:21.780Z
+// Last updated: 2026-12-13T10:20:21.472Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "田曦薇最被低估的一部劇登熱搜！網民力撐：這部才是轉型代表作！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208800359523291136563218.png/K15LhNStERCIPrxOzt_ZXDeB_zd9dDTDcZjJ8HGYyfA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421325/%E7%94%B0%E6%9B%A6%E8%96%87%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E9%83%A8%E5%8A%87%E7%99%BB%E7%86%B1%E6%90%9C-%E7%B6%B2%E6%B0%91%E5%8A%9B%E6%92%90-%E9%80%99%E9%83%A8%E6%89%8D%E6%98%AF%E8%BD%89%E5%9E%8B%E4%BB%A3%E8%A1%A8%E4%BD%9C",
+    "timestamp": "2026-12-13T10:20:21.472Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "倫敦宜家變身馬拉松賽道　120名跑手繞行34圈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208751785406107648761923.png/XnfXwL_ITxC7qXX0RaaX9DIrDSACeQj27lgpiNRYKYg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421310/%E6%A2%81%E5%82%91%E8%B2%A1-%E5%85%A8%E7%BE%8E%E8%8F%AF%E4%BA%BA%E9%9B%86%E6%9C%83%E6%82%BC%E5%BF%B5-%E8%A1%A8%E5%BC%9F%E5%BB%A3%E6%9D%B1%E8%A9%B1%E5%82%AC%E6%B7%9A%E8%87%B4%E8%AC%9D-%E4%BB%A5%E7%AD%B7%E5%AD%90%E5%91%BC%E7%B1%B2%E5%9C%98%E7%B5%90",
     "timestamp": "2026-12-13T04:23:37.313Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車cam│台女赴喜宴當天突躺車道離奇遭12輛車輾斃　竟無司機察覺？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208743594140110848925071.jpeg/0mAvP70qgCWARLKw6tAqHMuIfLXYjVuwwvedrsL3na4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60421304/%E8%BB%8Acam-%E5%8F%B0%E5%A5%B3%E8%B5%B4%E5%96%9C%E5%AE%B4%E7%95%B6%E5%A4%A9%E7%AA%81%E8%BA%BA%E8%BB%8A%E9%81%93%E9%9B%A2%E5%A5%87%E9%81%AD12%E8%BC%9B%E8%BB%8A%E8%BC%BE%E6%96%83-%E7%AB%9F%E7%84%A1%E5%8F%B8%E6%A9%9F%E5%AF%9F%E8%A6%BA",
-    "timestamp": "2026-12-13T04:02:13.640Z",
     "strategy": ".content-card__main"
   }
 ];
