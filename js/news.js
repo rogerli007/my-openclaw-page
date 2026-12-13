@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T15:45:50.310Z
+// Last updated: 2026-12-13T15:59:16.201Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WTT香港總決賽｜孫穎莎受傷病歷起伏的2026　年終奪雙冠添意義",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208922554094325760219740.jpeg/T19zDXB2GoFsnW5_hAmudldr7kCkl2kGOdVxyTnVcck?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421446/wtt%E9%A6%99%E6%B8%AF%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E5%AD%AB%E7%A9%8E%E8%8E%8E%E5%8F%97%E5%82%B7%E7%97%85%E6%AD%B7%E8%B5%B7%E4%BC%8F%E7%9A%842026-%E5%B9%B4%E7%B5%82%E5%A5%AA%E9%9B%99%E5%86%A0%E6%B7%BB%E6%84%8F%E7%BE%A9",
+    "timestamp": "2026-12-13T15:59:16.201Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "棒球亞洲盃｜香港隊激戰菲律賓4.5小時極精彩　憾負1分奪冠差一步",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208829030543921152361297.jpeg/RgeDWqOcTSiC-iWQAp-ynjkiZPU4-FMCNMrpyiLK6co?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421382/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%AE%B6%E5%B1%AC%E6%8F%AD%E6%AD%BB%E8%80%85%E9%81%AD%E6%AC%A0%E8%96%AA3%E5%80%8B%E6%9C%88-%E5%85%AC%E5%8F%B8%E4%BA%8B%E5%BE%8C%E9%9F%B3%E8%A8%8A%E5%85%A8%E7%84%A1",
     "timestamp": "2026-12-13T09:46:58.254Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "滑雪穿搭擺脫臃腫！解密ALO冬季系列：內貼外鬆穿搭術、首推男裝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207395673163436032947163.jpeg/yULwDF18fxP7SMFyNg4GjdQzT5cg3k8TMx9PMzMfTzM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60419906/%E6%BB%91%E9%9B%AA%E7%A9%BF%E6%90%AD%E6%93%BA%E8%84%AB%E8%87%83%E8%85%AB-%E8%A7%A3%E5%AF%86alo%E5%86%AC%E5%AD%A3%E7%B3%BB%E5%88%97-%E5%85%A7%E8%B2%BC%E5%A4%96%E9%AC%86%E7%A9%BF%E6%90%AD%E8%A1%93-%E9%A6%96%E6%8E%A8%E7%94%B7%E8%A3%9D",
-    "timestamp": "2026-12-13T09:34:34.042Z",
     "strategy": ".content-card__main"
   }
 ];
