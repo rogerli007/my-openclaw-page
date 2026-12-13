@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T22:20:22.323Z
+// Last updated: 2026-12-13T22:30:51.361Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日大致天晴　早上稍涼　日間乾燥最高23度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209026285704318976649520.jpeg/ewjDFLBN2ZhVo7PAyInRVmDF3DJnrbs7-mLbdfpi23U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421466/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E7%A8%8D%E6%B6%BC-%E6%97%A5%E9%96%93%E4%B9%BE%E7%87%A5%E6%9C%80%E9%AB%9823%E5%BA%A6",
+    "timestamp": "2026-12-13T22:30:51.361Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日大致天晴　早上稍涼　日間乾燥最高23度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205162699055435776869245.jpeg/qSwaquEDlhqdDf3DylLmDhe4ReejGiWYKcsp2ynLKds?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421463/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E9%A3%9F%E8%82%8662%E6%AD%B2%E7%94%B7%E5%93%A1%E5%B7%A5%E8%B7%8C%E5%80%92-%E6%98%8F%E8%BF%B7%E4%B8%8D%E9%86%92%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
     "timestamp": "2026-12-13T16:46:39.349Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "泡泡糖女孩影評｜表面純真內藏刺痛　借7歲女童揭破成人大話世界",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208814587546177536306285.png/cH36ymd2fc__2KrfjuRJWrbfc4jDVtNVIbgK4yG4CuM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421376/%E6%B3%A1%E6%B3%A1%E7%B3%96%E5%A5%B3%E5%AD%A9%E5%BD%B1%E8%A9%95-%E8%A1%A8%E9%9D%A2%E7%B4%94%E7%9C%9F%E5%85%A7%E8%97%8F%E5%88%BA%E7%97%9B-%E5%80%9F7%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%8F%AD%E7%A0%B4%E6%88%90%E4%BA%BA%E5%A4%A7%E8%A9%B1%E4%B8%96%E7%95%8C",
-    "timestamp": "2026-12-13T16:21:54.417Z",
     "strategy": ".content-card__main"
   }
 ];
