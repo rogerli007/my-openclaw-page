@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T22:30:51.361Z
+// Last updated: 2026-12-13T22:45:34.891Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜榜尾大戰曼聯1:2負水晶宮  普捷天奴拒怪責希雲犯錯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209030345609973760012786.jpeg/vEv0kpWIYvD0xqP5do-MIxv28qaFzS6bfUpMBn1KTAY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421477/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E5%B0%BE%E5%A4%A7%E6%88%B0%E6%9B%BC%E8%81%AF1-2%E8%B2%A0%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%99%AE%E6%8D%B7%E5%A4%A9%E5%A5%B4%E6%8B%92%E6%80%AA%E8%B2%AC%E5%B8%8C%E9%9B%B2%E7%8A%AF%E9%8C%AF",
+    "timestamp": "2026-12-13T22:45:34.891Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日大致天晴　早上稍涼　日間乾燥最高23度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208930423581708288730159.jpeg/BhkmtZq8cJyzUI3evFfza-wVU5Q1WbHoJcRL0yXES9M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421457/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E6%8C%AB%E8%88%AC%E5%B0%BC%E8%8C%85%E5%A4%AB%E6%A6%9C%E9%A6%96%E7%BA%8C%E9%A0%98%E6%94%BE-%E6%9B%BC%E8%81%AF%E8%AD%B7%E7%B4%9A%E5%B0%8D%E6%89%8B%E6%96%B0%E7%89%B9%E8%98%AD%E5%8F%88%E6%90%B6%E5%88%86",
     "timestamp": "2026-12-13T17:19:56.334Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油麻地食肆62歲男員工跌倒　昏迷不醒送院治理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205162699055435776869245.jpeg/qSwaquEDlhqdDf3DylLmDhe4ReejGiWYKcsp2ynLKds?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421463/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E9%A3%9F%E8%82%8662%E6%AD%B2%E7%94%B7%E5%93%A1%E5%B7%A5%E8%B7%8C%E5%80%92-%E6%98%8F%E8%BF%B7%E4%B8%8D%E9%86%92%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
-    "timestamp": "2026-12-13T16:46:39.349Z",
     "strategy": ".content-card__main"
   }
 ];
