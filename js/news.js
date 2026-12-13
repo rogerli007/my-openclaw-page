@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T02:02:45.336Z
+// Last updated: 2026-12-13T02:51:46.707Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《虎膽龍威》74歲艾爾梁中風病逝　死對頭布斯韋利士近況同樣唏噓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208726495896276992831067.png/Yk-EnBQpGK8_4LqNPS2c1zptRlPGTJuxKCA3mCggN5g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421289/%E8%99%8E%E8%86%BD%E9%BE%8D%E5%A8%81-74%E6%AD%B2%E8%89%BE%E7%88%BE%E6%A2%81%E4%B8%AD%E9%A2%A8%E7%97%85%E9%80%9D-%E6%AD%BB%E5%B0%8D%E9%A0%AD%E5%B8%83%E6%96%AF%E9%9F%8B%E5%88%A9%E5%A3%AB%E8%BF%91%E6%B3%81%E5%90%8C%E6%A8%A3%E5%94%8F%E5%99%93",
+    "timestamp": "2026-12-13T02:51:46.707Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤兩男工人跌落深坑　陷入昏迷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207269070903185408628934.png/kbCgCp3is6hiI7XFn9Sfr9G-zz5ecVV4PebslD3m7JQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421264/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E4%BA%BA%E5%B7%B2%E6%8A%B5%E7%BE%8E%E5%9C%8B-%E9%87%8D%E7%94%B3%E6%B6%89%E4%BA%8B13%E6%AD%B2%E7%96%91%E7%8A%AF%E6%87%89%E5%8F%97%E6%9B%B4%E5%9A%B4%E5%8E%B2%E6%87%B2%E7%BD%B0",
     "timestamp": "2026-12-12T19:45:37.866Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪自爆讀書「死好命」：小四才背ABC竟遇上取消會考",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094171043205120159034.jpeg/PCQYzxuzkOhOUltvgFV0iTGZeJ2upk1ZhOT-9YTk_vU",
-    "url": "https://www.hk01.com/01TV/60420861/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%87%AA%E7%88%86%E8%AE%80%E6%9B%B8-%E6%AD%BB%E5%A5%BD%E5%91%BD-%E5%B0%8F%E5%9B%9B%E6%89%8D%E8%83%8Cabc%E7%AB%9F%E9%81%87%E4%B8%8A%E5%8F%96%E6%B6%88%E6%9C%83%E8%80%83",
-    "timestamp": "2026-12-12T19:19:50.511Z",
     "strategy": ".content-card__main"
   }
 ];
