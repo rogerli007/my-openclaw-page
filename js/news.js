@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T19:19:16.499Z
+// Last updated: 2026-12-13T19:30:05.091Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
+    "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
+    "timestamp": "2026-12-13T19:30:05.091Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208831117617008640917432.png/e4tGNrlrHMKha7v2pgjJ5i4m2di9Wt1puK8bnrivG54?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421370/%E5%8A%A0%E6%B2%99%E5%AD%95%E5%A9%A6%E9%81%AD%E4%BB%A5%E8%BB%8D%E7%A9%BA%E8%A5%B2%E4%BA%A1-%E9%86%AB%E8%AD%B7%E5%89%96%E8%85%B9%E6%95%91%E5%AC%B0-%E5%BD%88%E7%89%87%E7%A9%BF%E5%AC%B0%E8%83%8C%E8%BF%91%E5%BF%83%E8%87%9F%E5%91%BD%E6%87%B8%E4%B8%80%E7%B7%9A",
     "timestamp": "2026-12-13T12:26:01.781Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "一周星星｜羅子溢自揭寒冬跳海追楊茜堯　大爆阿Bob真係有10億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208831896125968384345108.jpeg/d6PoNKk8iP5ykF4eHbZ2LeLegwY7vtVPWbH9blmx_W4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421389/%E4%B8%80%E5%91%A8%E6%98%9F%E6%98%9F-%E7%BE%85%E5%AD%90%E6%BA%A2%E8%87%AA%E6%8F%AD%E5%AF%92%E5%86%AC%E8%B7%B3%E6%B5%B7%E8%BF%BD%E6%A5%8A%E8%8C%9C%E5%A0%AF-%E5%A4%A7%E7%88%86%E9%98%BFbob%E7%9C%9F%E4%BF%82%E6%9C%8910%E5%84%84",
-    "timestamp": "2026-12-13T11:59:20.110Z",
     "strategy": ".content-card__main"
   }
 ];
