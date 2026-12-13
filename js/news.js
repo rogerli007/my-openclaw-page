@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T02:51:46.707Z
+// Last updated: 2026-12-13T03:24:37.084Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷．有片｜直擊消防救起兩墮坑工人　剪開衣服急救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208740973169872896239618.jpeg/OO2NUNtQhyFqUA6WbHiA9SrVWMBtxpb148vCh-PLwoc",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421301/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%9C%89%E7%89%87-%E7%9B%B4%E6%93%8A%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E5%85%A9%E5%A2%AE%E5%9D%91%E5%B7%A5%E4%BA%BA-%E5%89%AA%E9%96%8B%E8%A1%A3%E6%9C%8D%E6%80%A5%E6%95%91",
+    "timestamp": "2026-12-13T03:24:37.084Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《虎膽龍威》74歲艾爾梁中風病逝　死對頭布斯韋利士近況同樣唏噓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094221257412608742865.jpeg/3I3m1-uAyHajRMgCGCyMKB3gc6yZsyfnZZvPd2Wbz3c",
     "url": "https://www.hk01.com/01TV/60420862/%E6%9C%B1%E5%92%AA%E5%92%AA%E5%88%9D%E8%B5%B4%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%84%9F-%E6%B7%92%E6%B6%BC-%E8%B7%9F%E6%9C%80%E6%80%95%E7%9A%84%E4%BA%8C%E5%A7%90-%E6%84%9F%E8%A6%BA%E5%83%8F%E8%A2%AB%E6%94%BE%E9%80%90",
     "timestamp": "2026-12-12T20:31:37.518Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普稱梁傑財家人已抵美國　重申涉事13歲疑犯應受更嚴厲懲罰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207269070903185408628934.png/kbCgCp3is6hiI7XFn9Sfr9G-zz5ecVV4PebslD3m7JQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421264/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E4%BA%BA%E5%B7%B2%E6%8A%B5%E7%BE%8E%E5%9C%8B-%E9%87%8D%E7%94%B3%E6%B6%89%E4%BA%8B13%E6%AD%B2%E7%96%91%E7%8A%AF%E6%87%89%E5%8F%97%E6%9B%B4%E5%9A%B4%E5%8E%B2%E6%87%B2%E7%BD%B0",
-    "timestamp": "2026-12-12T19:45:37.866Z",
     "strategy": ".content-card__main"
   }
 ];
