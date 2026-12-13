@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T07:59:19.856Z
+// Last updated: 2026-12-13T08:24:39.182Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劍擊青少年世界盃｜港隊男重雄安站團體摘銀　三站青年世盃獲獎牌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208819086939656192258941.jpeg/jMgKt8RK3hLhCF2IHjTN4EIYBO480v8r9z1Sw_c9UsM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421380/%E5%8A%8D%E6%93%8A%E9%9D%92%E5%B0%91%E5%B9%B4%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E7%94%B7%E9%87%8D%E9%9B%84%E5%AE%89%E7%AB%99%E5%9C%98%E9%AB%94%E6%91%98%E9%8A%80-%E4%B8%89%E7%AB%99%E9%9D%92%E5%B9%B4%E4%B8%96%E7%9B%83%E7%8D%B2%E7%8D%8E%E7%89%8C",
+    "timestamp": "2026-12-13T08:24:39.182Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "太子名寶石餐廳將結業午市排長龍　老員工做足60年：完成歷史任務",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208556740870672384508174.jpeg/x2DZg1XTWa5kaMGTfiC39JnhibLwHkG4f01yZVZNcmU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421130/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-%E7%9B%9B%E8%A3%9D%E8%97%9D%E4%BA%BA%E5%BE%92%E6%89%8B%E9%A3%9F%E7%82%B8%E9%9B%9E-tvb%E8%A2%AB%E7%BD%B015%E8%90%AC%E8%A6%86%E6%A0%B85%E5%B9%B4%E7%B5%90%E6%9E%9C%E7%AB%9F%E4%BF%82%E5%92%81",
     "timestamp": "2026-12-13T01:14:15.645Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "向海嵐同框利嘉閣CEO　廖偉強曾高調戀落選亞姐袁小曼低調二婚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207396828148928512857342.jpeg/_nbVYTKcUWmQkVsoiM-1bVNy59t7uCU-8wIQj_MCEI8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419981/%E5%90%91%E6%B5%B7%E5%B5%90%E5%90%8C%E6%A1%86%E5%88%A9%E5%98%89%E9%96%A3ceo-%E5%BB%96%E5%81%89%E5%BC%B7%E6%9B%BE%E9%AB%98%E8%AA%BF%E6%88%80%E8%90%BD%E9%81%B8%E4%BA%9E%E5%A7%90%E8%A2%81%E5%B0%8F%E6%9B%BC%E4%BD%8E%E8%AA%BF%E4%BA%8C%E5%A9%9A",
-    "timestamp": "2026-12-13T00:43:36.473Z",
     "strategy": ".content-card__main"
   }
 ];
