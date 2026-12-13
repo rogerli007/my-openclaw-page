@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T06:28:51.349Z
+// Last updated: 2026-12-13T06:56:28.629Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊日注意｜全日空部分系統遭非法存取　暫停會員及貨運服務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260330/1115248953747574784109783.jpeg/Zxz5LMIorgkUKnQcmQYXgsR-K5mJKXIUAKTQxQCk0MU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421353/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E5%85%A8%E6%97%A5%E7%A9%BA%E9%83%A8%E5%88%86%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%9D%9E%E6%B3%95%E5%AD%98%E5%8F%96-%E6%9A%AB%E5%81%9C%E6%9C%83%E5%93%A1%E5%8F%8A%E8%B2%A8%E9%81%8B%E6%9C%8D%E5%8B%99",
+    "timestamp": "2026-12-13T06:56:28.629Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東奧｢最美運動員｣熊敦瀚遭呃　自揭4年接20商演卻｢一蚊都未見過｣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208677183346708480952486.jpeg/7HmX4hoWGf4Zoy-g-OyoAReQEzo3JOZST102009dNtM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421273/%E6%88%91%E5%80%91%E9%83%BD%E6%98%AF%E6%A2%81%E5%82%91%E8%B2%A1-%E5%8F%A3%E8%99%9F%E9%9F%BF%E5%BE%B9%E7%BE%8E%E5%9C%8B%E8%A1%97%E9%A0%AD-%E5%A4%9A%E5%9C%B0%E9%9B%86%E6%9C%83%E4%BF%83%E4%BC%B8%E5%BC%B5%E6%AD%A3%E7%BE%A9-%E5%9C%96%E8%BC%AF",
     "timestamp": "2026-12-12T23:30:04.650Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "恐怖工業意外●有片│沖壓機突下墜　男工雙手被壓扁變形　痛苦求救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207758084135456768045378.jpeg/S1TeIqYU1zkhJXFKbe2D4BEDERHLxFU5joHFdY6BxXU",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60420470/%E6%81%90%E6%80%96%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96-%E6%9C%89%E7%89%87-%E6%B2%96%E5%A3%93%E6%A9%9F%E7%AA%81%E4%B8%8B%E5%A2%9C-%E7%94%B7%E5%B7%A5%E9%9B%99%E6%89%8B%E8%A2%AB%E5%A3%93%E6%89%81%E8%AE%8A%E5%BD%A2-%E7%97%9B%E8%8B%A6%E6%B1%82%E6%95%91",
-    "timestamp": "2026-12-12T23:19:30.582Z",
     "strategy": ".content-card__main"
   }
 ];
