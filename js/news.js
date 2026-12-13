@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T08:40:11.919Z
+// Last updated: 2026-12-13T08:51:59.348Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "67歲余安安赴澳見證細女李文騫出嫁　酒紅露肩長裙上陣狀態fit爆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208823295445569536219346.jpeg/o3AAYLARlU3_si80d7iEUmXz1xmuFrBaCxyf6Qscn-k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421365/67%E6%AD%B2%E4%BD%99%E5%AE%89%E5%AE%89%E8%B5%B4%E6%BE%B3%E8%A6%8B%E8%AD%89%E7%B4%B0%E5%A5%B3%E6%9D%8E%E6%96%87%E9%A8%AB%E5%87%BA%E5%AB%81-%E9%85%92%E7%B4%85%E9%9C%B2%E8%82%A9%E9%95%B7%E8%A3%99%E4%B8%8A%E9%99%A3%E7%8B%80%E6%85%8Bfit%E7%88%86",
+    "timestamp": "2026-12-13T08:51:59.348Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "世紀婚禮｜朱玲玲邀慧妍雅集歷屆會長齊集　60歲陳法蓉巨鑽搶鏡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208717861757915136948351.jpeg/mOzzgS4_u8siu_pmITQa3BlDkLWTr6f7BdtvAQXbbwE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421275/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%85%A9%E7%94%B7%E5%B7%A5%E4%BA%BA%E8%B7%8C%E8%90%BD%E6%B7%B1%E5%9D%91-%E9%99%B7%E5%85%A5%E6%98%8F%E8%BF%B7",
     "timestamp": "2026-12-13T02:02:45.336Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尖沙咀酒吧男女疑感情糾紛　30歲漢怒擲檯燈傷18歲女　涉襲擊被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205432708528869376587360.jpeg/XTgG0qE5Bjj-R3FmlKdvUy3hUTd7ZRAF91dYG_dXWBs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421277/%E5%B0%96%E6%B2%99%E5%92%80%E9%85%92%E5%90%A7%E7%94%B7%E5%A5%B3%E7%96%91%E6%84%9F%E6%83%85%E7%B3%BE%E7%B4%9B-30%E6%AD%B2%E6%BC%A2%E6%80%92%E6%93%B2%E6%AA%AF%E7%87%88%E5%82%B718%E6%AD%B2%E5%A5%B3-%E6%B6%89%E8%A5%B2%E6%93%8A%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-13T01:37:14.906Z",
     "strategy": ".content-card__main"
   }
 ];
