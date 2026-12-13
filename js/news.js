@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T21:45:27.665Z
+// Last updated: 2026-12-13T21:58:57.240Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "甘肅清晨發生5.8級地震　震央深度10公里",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209019102920708096687214.jpeg/UoDWmKR15wM8VIatAL_a2gdCqRxngGUDqwwXa6sMF2s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421475/%E7%94%98%E8%82%85%E6%B8%85%E6%99%A8%E7%99%BC%E7%94%9F5-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%A4%AE%E6%B7%B1%E5%BA%A610%E5%85%AC%E9%87%8C",
+    "timestamp": "2026-12-13T21:58:57.240Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "甘肅清晨發生5.8級地震　震央深度10公里",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208922554094325760219740.jpeg/T19zDXB2GoFsnW5_hAmudldr7kCkl2kGOdVxyTnVcck?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421446/wtt%E9%A6%99%E6%B8%AF%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E5%AD%AB%E7%A9%8E%E8%8E%8E%E5%8F%97%E5%82%B7%E7%97%85%E6%AD%B7%E8%B5%B7%E4%BC%8F%E7%9A%842026-%E5%B9%B4%E7%B5%82%E5%A5%AA%E9%9B%99%E5%86%A0%E6%B7%BB%E6%84%8F%E7%BE%A9",
     "timestamp": "2026-12-13T15:59:16.201Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "棒球亞洲盃｜香港隊激戰菲律賓4.5小時極精彩　憾負1分奪冠差一步",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208892357567582208498162.jpeg/aKh9EnVNSap7GOLSiCF8yHX8lSGv3fWN9CkJtfQpCbU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421436/%E6%A3%92%E7%90%83%E4%BA%9E%E6%B4%B2%E7%9B%83-%E9%A6%99%E6%B8%AF%E9%9A%8A%E6%BF%80%E6%88%B0%E8%8F%B2%E5%BE%8B%E8%B3%934-5%E5%B0%8F%E6%99%82%E6%A5%B5%E7%B2%BE%E5%BD%A9-%E6%86%BE%E8%B2%A01%E5%88%86%E5%A5%AA%E5%86%A0%E5%B7%AE%E4%B8%80%E6%AD%A5",
-    "timestamp": "2026-12-13T15:45:50.310Z",
     "strategy": ".content-card__main"
   }
 ];
