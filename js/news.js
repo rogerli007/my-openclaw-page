@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-12T23:59:12.149Z
+// Last updated: 2026-12-13T00:43:36.473Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "向海嵐同框利嘉閣CEO　廖偉強曾高調戀落選亞姐袁小曼低調二婚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207396828148928512857342.jpeg/_nbVYTKcUWmQkVsoiM-1bVNy59t7uCU-8wIQj_MCEI8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419981/%E5%90%91%E6%B5%B7%E5%B5%90%E5%90%8C%E6%A1%86%E5%88%A9%E5%98%89%E9%96%A3ceo-%E5%BB%96%E5%81%89%E5%BC%B7%E6%9B%BE%E9%AB%98%E8%AA%BF%E6%88%80%E8%90%BD%E9%81%B8%E4%BA%9E%E5%A7%90%E8%A2%81%E5%B0%8F%E6%9B%BC%E4%BD%8E%E8%AA%BF%E4%BA%8C%E5%A9%9A",
+    "timestamp": "2026-12-13T00:43:36.473Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飯後散步胃酸倒流、頸椎勞損？專家揭3大誤區　黃金休息時間曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204476218519326720493851.jpeg/zTcaZDMsNuCKgvWqrvqq1pAr4qluMa_x9Pr_EvT6_xI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421257/%E8%B7%AF%E9%80%8F-%E9%BB%83%E6%A8%822025%E5%B9%B4%E8%BE%AD%E4%BB%BBmegaspeed%E8%81%B7%E5%8B%99%E5%BE%8C-%E4%BB%8D%E6%B7%B1%E5%BA%A6%E5%8F%83%E8%88%87%E5%85%AC%E5%8F%B8%E6%A5%AD%E5%8B%99%E6%95%B8%E6%9C%88",
     "timestamp": "2026-12-12T17:45:41.107Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪揭馬來西亞大家庭背景：排行第六被叫「大雞六」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094098834067456547063.jpeg/F4VnyIUta5XYG8j16OVWuxCKKIgY-sQFs64JGbOuCRk",
-    "url": "https://www.hk01.com/01TV/60420859/%E6%9C%B1%E5%92%AA%E5%92%AA%E6%8F%AD%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%A4%A7%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF-%E6%8E%92%E8%A1%8C%E7%AC%AC%E5%85%AD%E8%A2%AB%E5%8F%AB-%E5%A4%A7%E9%9B%9E%E5%85%AD",
-    "timestamp": "2026-12-12T17:19:29.329Z",
     "strategy": ".content-card__main"
   }
 ];
