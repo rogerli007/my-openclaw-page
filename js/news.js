@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T13:19:53.342Z
+// Last updated: 2026-12-13T13:30:56.919Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁朝偉空運百萬戰車赴日曝光　箱根飆到富士賽道心情靚爆社恐即消",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208890091934584832759420.jpeg/g-njIrmOH5OJgY7sU4z8SWW2Rt9PFkSNQFsp60BbKes?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421369/%E6%A2%81%E6%9C%9D%E5%81%89%E7%A9%BA%E9%81%8B%E7%99%BE%E8%90%AC%E6%88%B0%E8%BB%8A%E8%B5%B4%E6%97%A5%E6%9B%9D%E5%85%89-%E7%AE%B1%E6%A0%B9%E9%A3%86%E5%88%B0%E5%AF%8C%E5%A3%AB%E8%B3%BD%E9%81%93%E5%BF%83%E6%83%85%E9%9D%9A%E7%88%86%E7%A4%BE%E6%81%90%E5%8D%B3%E6%B6%88",
+    "timestamp": "2026-12-13T13:30:56.919Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "醫院照顧外母驚揭三婚妻視像裸聊　男子失控連殺妻兒外母3人判死",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208808419343994880609218.png/SQ6seHxHLwF0PBoIjfQNHSAN6qlxwh9_8kzJIPJMySA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421363/%E5%93%88%E7%88%BE%E6%BF%B1%E6%AD%A3%E8%A6%8F%E5%B1%A0%E5%AE%B0%E5%BB%A0%E8%A2%AB%E6%9B%9D%E5%AE%B0%E7%80%95%E6%AD%BB%E8%B1%AC-%E6%BB%BF%E8%BA%AB%E6%96%91%E7%96%B9%E8%82%89%E7%98%A4-%E9%BB%91%E5%BF%83%E8%82%89-%E6%B5%81%E5%85%A5%E5%A4%9A%E7%9C%81",
     "timestamp": "2026-12-13T07:46:52.426Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓國人被台灣便利店員誤會是日本人　索性改說日語卻落得尷尬下場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207376820819726336286501.jpeg/3CgOoXYtjcfXjS979sd1WGCRcr8aIuchWwWHs1sFh7M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60415115/%E9%9F%93%E5%9C%8B%E4%BA%BA%E8%A2%AB%E5%8F%B0%E7%81%A3%E4%BE%BF%E5%88%A9%E5%BA%97%E5%93%A1%E8%AA%A4%E6%9C%83%E6%98%AF%E6%97%A5%E6%9C%AC%E4%BA%BA-%E7%B4%A2%E6%80%A7%E6%94%B9%E8%AA%AA%E6%97%A5%E8%AA%9E%E5%8D%BB%E8%90%BD%E5%BE%97%E5%B0%B7%E5%B0%AC%E4%B8%8B%E5%A0%B4",
-    "timestamp": "2026-12-13T07:34:27.325Z",
     "strategy": ".content-card__main"
   }
 ];
