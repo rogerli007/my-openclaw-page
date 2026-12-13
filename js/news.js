@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T11:59:20.110Z
+// Last updated: 2026-12-13T12:26:01.781Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "加沙孕婦遭以軍空襲亡　醫護剖腹救嬰　彈片穿嬰背近心臟命懸一線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208831117617008640917432.png/e4tGNrlrHMKha7v2pgjJ5i4m2di9Wt1puK8bnrivG54?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421370/%E5%8A%A0%E6%B2%99%E5%AD%95%E5%A9%A6%E9%81%AD%E4%BB%A5%E8%BB%8D%E7%A9%BA%E8%A5%B2%E4%BA%A1-%E9%86%AB%E8%AD%B7%E5%89%96%E8%85%B9%E6%95%91%E5%AC%B0-%E5%BD%88%E7%89%87%E7%A9%BF%E5%AC%B0%E8%83%8C%E8%BF%91%E5%BF%83%E8%87%9F%E5%91%BD%E6%87%B8%E4%B8%80%E7%B7%9A",
+    "timestamp": "2026-12-13T12:26:01.781Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "一周星星｜羅子溢自揭寒冬跳海追楊茜堯　大爆阿Bob真係有10億",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208785504439373824301957.png/7y7DVWzoj0IP7IVvxOL5f-vaCgb-KS8k1UuTd9VLk3c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421337/%E6%9D%B1%E5%A5%A7-%E6%9C%80%E7%BE%8E%E9%81%8B%E5%8B%95%E5%93%A1-%E7%86%8A%E6%95%A6%E7%80%9A%E9%81%AD%E5%91%83-%E8%87%AA%E6%8F%AD4%E5%B9%B4%E6%8E%A520%E5%95%86%E6%BC%94%E5%8D%BB-%E4%B8%80%E8%9A%8A%E9%83%BD%E6%9C%AA%E8%A6%8B%E9%81%8E",
     "timestamp": "2026-12-13T06:28:51.349Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長沙灣道地盤工傷｜勞聯促全面推展4S智慧工地系統　涵中小型工程",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208778726544773120687429.png/ponkQFp73MVdgZny-psoHif2yWBzXzQH7ezgr-3s4K8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421338/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%8B%9E%E8%81%AF%E4%BF%83%E5%85%A8%E9%9D%A2%E6%8E%A8%E5%B1%954s%E6%99%BA%E6%85%A7%E5%B7%A5%E5%9C%B0%E7%B3%BB%E7%B5%B1-%E6%B6%B5%E4%B8%AD%E5%B0%8F%E5%9E%8B%E5%B7%A5%E7%A8%8B",
-    "timestamp": "2026-12-13T05:59:17.750Z",
     "strategy": ".content-card__main"
   }
 ];
