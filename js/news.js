@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T11:19:52.616Z
+// Last updated: 2026-12-13T11:30:47.672Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Panchi病逝｜張景淳轟園方收巨額善款卻未善待：像把兒子當搖錢樹",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208852717137563648045692.jpeg/hos94cHdMLOwNFYUmH-l41bwjMsrUwfxndzkN53c5Dc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421393/panchi%E7%97%85%E9%80%9D-%E5%BC%B5%E6%99%AF%E6%B7%B3%E8%BD%9F%E5%9C%92%E6%96%B9%E6%94%B6%E5%B7%A8%E9%A1%8D%E5%96%84%E6%AC%BE%E5%8D%BB%E6%9C%AA%E5%96%84%E5%BE%85-%E5%83%8F%E6%8A%8A%E5%85%92%E5%AD%90%E7%95%B6%E6%90%96%E9%8C%A2%E6%A8%B9",
+    "timestamp": "2026-12-13T11:30:47.672Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Panchi病逝｜張景淳轟園方收巨額善款卻未善待：像把兒子當搖錢樹",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208578048241176576479385.png/UyUVxwCS9yDHFsMrnF2iqSsP_jjk6aowng0HdZ4NB3U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421239/%E9%87%91%E5%AE%87%E5%BD%AC-%E5%A4%A9%E8%B3%A6-%E7%99%BBnetflix%E6%A6%9C%E9%A6%96-%E8%AE%8A%E5%88%BB%E8%96%84%E6%95%99%E9%A0%AD%E6%8E%80-%E5%8A%AA%E5%8A%9B%E7%84%A1%E7%94%A8%E8%AB%96-%E6%BF%80%E8%BE%AF",
     "timestamp": "2026-12-13T05:34:12.386Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冷鋒周六抵華南　天文台下調預測料12.21市區低見12度　一區僅7度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836446936764416318290.jpeg/oqRxdrmlDaWVMY47D7KBIt5LiqplRfzxZInItkGJyLY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421329/%E5%86%B7%E9%8B%92%E5%91%A8%E5%85%AD%E6%8A%B5%E8%8F%AF%E5%8D%97-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC%E6%96%9912-21%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B12%E5%BA%A6-%E4%B8%80%E5%8D%80%E5%83%857%E5%BA%A6",
-    "timestamp": "2026-12-13T05:21:45.384Z",
     "strategy": ".content-card__main"
   }
 ];
