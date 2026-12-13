@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T01:37:14.906Z
+// Last updated: 2026-12-13T02:02:45.336Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤兩男工人跌落深坑　陷入昏迷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208717861757915136948351.jpeg/mOzzgS4_u8siu_pmITQa3BlDkLWTr6f7BdtvAQXbbwE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421275/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%85%A9%E7%94%B7%E5%B7%A5%E4%BA%BA%E8%B7%8C%E8%90%BD%E6%B7%B1%E5%9D%91-%E9%99%B7%E5%85%A5%E6%98%8F%E8%BF%B7",
+    "timestamp": "2026-12-13T02:02:45.336Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尖沙咀酒吧男女疑感情糾紛　30歲漢怒擲檯燈傷18歲女　涉襲擊被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208094171043205120159034.jpeg/PCQYzxuzkOhOUltvgFV0iTGZeJ2upk1ZhOT-9YTk_vU",
     "url": "https://www.hk01.com/01TV/60420861/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%87%AA%E7%88%86%E8%AE%80%E6%9B%B8-%E6%AD%BB%E5%A5%BD%E5%91%BD-%E5%B0%8F%E5%9B%9B%E6%89%8D%E8%83%8Cabc%E7%AB%9F%E9%81%87%E4%B8%8A%E5%8F%96%E6%B6%88%E6%9C%83%E8%80%83",
     "timestamp": "2026-12-12T19:19:50.511Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "塞爾維亞軍工廠爆炸增至1772傷　大批市民排隊捐血　全國哀悼3天",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208607689697923072975620.jpeg/dmQSBOFdGqcOiCYf8t7CcIqZnrulK8sp1iJBwtYiQcI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421262/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E5%A2%9E%E8%87%B31772%E5%82%B7-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E6%8E%92%E9%9A%8A%E6%8D%90%E8%A1%80-%E5%85%A8%E5%9C%8B%E5%93%80%E6%82%BC3%E5%A4%A9",
-    "timestamp": "2026-12-12T18:59:35.489Z",
     "strategy": ".content-card__main"
   }
 ];
