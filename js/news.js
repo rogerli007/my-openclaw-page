@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T21:30:47.739Z
+// Last updated: 2026-12-13T21:45:27.665Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "甘肅清晨發生5.8級地震　震央深度10公里",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209019102920708096687214.jpeg/UoDWmKR15wM8VIatAL_a2gdCqRxngGUDqwwXa6sMF2s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421475/%E7%94%98%E8%82%85%E6%B8%85%E6%99%A8%E7%99%BC%E7%94%9F5-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%A4%AE%E6%B7%B1%E5%BA%A610%E5%85%AC%E9%87%8C",
+    "timestamp": "2026-12-13T21:45:27.665Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯作客1：2不敵榜尾水晶宮　 未能脫離降班區",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208892357567582208498162.jpeg/aKh9EnVNSap7GOLSiCF8yHX8lSGv3fWN9CkJtfQpCbU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421436/%E6%A3%92%E7%90%83%E4%BA%9E%E6%B4%B2%E7%9B%83-%E9%A6%99%E6%B8%AF%E9%9A%8A%E6%BF%80%E6%88%B0%E8%8F%B2%E5%BE%8B%E8%B3%934-5%E5%B0%8F%E6%99%82%E6%A5%B5%E7%B2%BE%E5%BD%A9-%E6%86%BE%E8%B2%A01%E5%88%86%E5%A5%AA%E5%86%A0%E5%B7%AE%E4%B8%80%E6%AD%A5",
     "timestamp": "2026-12-13T15:45:50.310Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "羽毛球年終賽︱王祉怡挫陳雨菲再封后　安洗瑩今年第二敗長文致歉",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208905709584912384281639.jpeg/6Hvml9SX09Wi2h91QpK9yJx29NzFBsOPr-qsva_qrL0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421444/%E7%BE%BD%E6%AF%9B%E7%90%83%E5%B9%B4%E7%B5%82%E8%B3%BD-%E7%8E%8B%E7%A5%89%E6%80%A1%E6%8C%AB%E9%99%B3%E9%9B%A8%E8%8F%B2%E5%86%8D%E5%B0%81%E5%90%8E-%E5%AE%89%E6%B4%97%E7%91%A9%E4%BB%8A%E5%B9%B4%E7%AC%AC%E4%BA%8C%E6%95%97%E9%95%B7%E6%96%87%E8%87%B4%E6%AD%89",
-    "timestamp": "2026-12-13T15:31:08.187Z",
     "strategy": ".content-card__main"
   }
 ];
