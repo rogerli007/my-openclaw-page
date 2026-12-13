@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T23:30:47.084Z
+// Last updated: 2026-12-13T23:45:40.800Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港姐亞軍施宇琪低調簽紙結婚　高大俊朗劍橋學霸老公正面曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208902900785352704823059.jpeg/sLbzgUI37CGVHDLSNBzkfP0LDA9FvzBLJVfhmSVX4Zk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421401/%E6%B8%AF%E5%A7%90%E4%BA%9E%E8%BB%8D%E6%96%BD%E5%AE%87%E7%90%AA%E4%BD%8E%E8%AA%BF%E7%B0%BD%E7%B4%99%E7%B5%90%E5%A9%9A-%E9%AB%98%E5%A4%A7%E4%BF%8A%E6%9C%97%E5%8A%8D%E6%A9%8B%E5%AD%B8%E9%9C%B8%E8%80%81%E5%85%AC%E6%AD%A3%E9%9D%A2%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-13T23:45:40.800Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美貿易代表：華府將繼續限制晶片出口　即使或遭北京報復",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187984207842906112572934.jpeg/Yp_xQLzkbNUxNzZam5dVfvaB1Kz5j6pjTuohoE7qIaA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421468/%E9%A6%AE%E5%BE%B7%E8%90%8A%E6%81%A9%E8%88%87%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E9%80%9A%E8%A9%B1-%E6%8F%90%E5%87%BA%E9%87%8D%E5%A1%91%E6%AD%90%E7%9B%9F%E8%88%87%E4%BB%A5%E8%89%B2%E5%88%97%E9%9B%99%E9%82%8A%E9%97%9C%E4%BF%82",
     "timestamp": "2026-12-13T18:23:30.684Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Heattech只有3年壽命？ Uniqlo 教睇2大更換跡象 附3大錯誤着法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204188830781935616724108.jpeg/lE4GZ8gm6D7yNT2TKltgoorySQ1xFQbP6tLpoOrS6aA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60416434/heattech%E5%8F%AA%E6%9C%893%E5%B9%B4%E5%A3%BD%E5%91%BD-uniqlo-%E6%95%99%E7%9D%872%E5%A4%A7%E6%9B%B4%E6%8F%9B%E8%B7%A1%E8%B1%A1-%E9%99%843%E5%A4%A7%E9%8C%AF%E8%AA%A4%E7%9D%80%E6%B3%95",
-    "timestamp": "2026-12-13T17:57:09.231Z",
     "strategy": ".content-card__main"
   }
 ];
