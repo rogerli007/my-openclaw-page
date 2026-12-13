@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T07:46:52.426Z
+// Last updated: 2026-12-13T07:59:19.856Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "太子名寶石餐廳將結業午市排長龍　老員工做足60年：完成歷史任務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208803626303098880529806.jpeg/BDDjdignH7_NtL1kHh3cfq3-0JQp7yuWbWUcJW1lHCU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421368/%E5%A4%AA%E5%AD%90%E5%90%8D%E5%AF%B6%E7%9F%B3%E9%A4%90%E5%BB%B3%E5%B0%87%E7%B5%90%E6%A5%AD%E5%8D%88%E5%B8%82%E6%8E%92%E9%95%B7%E9%BE%8D-%E8%80%81%E5%93%A1%E5%B7%A5%E5%81%9A%E8%B6%B360%E5%B9%B4-%E5%AE%8C%E6%88%90%E6%AD%B7%E5%8F%B2%E4%BB%BB%E5%8B%99",
+    "timestamp": "2026-12-13T07:59:19.856Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "哈爾濱正規屠宰廠被曝宰瀕死豬　滿身斑疹肉瘤「黑心肉」流入多省",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207396828148928512857342.jpeg/_nbVYTKcUWmQkVsoiM-1bVNy59t7uCU-8wIQj_MCEI8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60419981/%E5%90%91%E6%B5%B7%E5%B5%90%E5%90%8C%E6%A1%86%E5%88%A9%E5%98%89%E9%96%A3ceo-%E5%BB%96%E5%81%89%E5%BC%B7%E6%9B%BE%E9%AB%98%E8%AA%BF%E6%88%80%E8%90%BD%E9%81%B8%E4%BA%9E%E5%A7%90%E8%A2%81%E5%B0%8F%E6%9B%BC%E4%BD%8E%E8%AA%BF%E4%BA%8C%E5%A9%9A",
     "timestamp": "2026-12-13T00:43:36.473Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飯後散步胃酸倒流、頸椎勞損？專家揭3大誤區　黃金休息時間曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207336327117279232804761.jpeg/j0Fcq_5jLQjhhD_HxVR2aXcuOL_zwtPBStBmRkrQZkY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419491/%E9%A3%AF%E5%BE%8C%E6%95%A3%E6%AD%A5%E8%83%83%E9%85%B8%E5%80%92%E6%B5%81-%E9%A0%B8%E6%A4%8E%E5%8B%9E%E6%90%8D-%E5%B0%88%E5%AE%B6%E6%8F%AD3%E5%A4%A7%E8%AA%A4%E5%8D%80-%E9%BB%83%E9%87%91%E4%BC%91%E6%81%AF%E6%99%82%E9%96%93%E6%9B%9D%E5%85%89",
-    "timestamp": "2026-12-12T23:59:12.149Z",
     "strategy": ".content-card__main"
   }
 ];
