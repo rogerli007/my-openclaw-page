@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-13T20:40:39.262Z
+// Last updated: 2026-12-13T20:59:21.392Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警象山邨截查私家車　搜出6克可卡因　38歲男涉藏毒被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250815/1033057996294590464765193.jpeg/wF_12fWdBto3Fzyr8idzZ00YXVeTzQaWZbSRBUy0kQU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421473/%E8%AD%A6%E8%B1%A1%E5%B1%B1%E9%82%A8%E6%88%AA%E6%9F%A5%E7%A7%81%E5%AE%B6%E8%BB%8A-%E6%90%9C%E5%87%BA6%E5%85%8B%E5%8F%AF%E5%8D%A1%E5%9B%A0-38%E6%AD%B2%E7%94%B7%E6%B6%89%E8%97%8F%E6%AF%92%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-13T20:59:21.392Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英媒：中美元首會晤在即　兩國AI對話陷入停滯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208910142972628992061492.png/Mf2XzR7QOgJUtsCz3DRTjCZiUx1dY7WpTNOsbUzTrG0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421445/%E4%BD%90%E6%95%A6%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E5%8F%B8%E6%A9%9F%E7%96%91%E8%BB%8A%E5%85%A7%E6%9A%88%E5%80%92-%E8%AD%A6%E6%8F%AD-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%85%92%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-13T14:31:37.844Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20邁阿密峰會揭幕　普京視像參會　歐洲憂美對烏立場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208476423073828864296105.png/oupSqSI9pC-5C6bl3DgR0dFOc8pkkRK8Q7BjvUOwY70?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421441/g20%E9%82%81%E9%98%BF%E5%AF%86%E5%B3%B0%E6%9C%83%E6%8F%AD%E5%B9%95-%E6%99%AE%E4%BA%AC%E8%A6%96%E5%83%8F%E5%8F%83%E6%9C%83-%E6%AD%90%E6%B4%B2%E6%86%82%E7%BE%8E%E5%B0%8D%E7%83%8F%E7%AB%8B%E5%A0%B4",
-    "timestamp": "2026-12-13T14:20:36.750Z",
     "strategy": ".content-card__main"
   }
 ];
