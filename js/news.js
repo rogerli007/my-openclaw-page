@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T05:40:36.927Z
+// Last updated: 2026-12-14T07:12:41.029Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳冬季好去處｜五大公園賞落羽杉　紅黃相間倒映湖中宛如油畫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208107377421717504547089.jpeg/5p7LprdtWHe6qY9bSs43uO8Bgu9Q-1riDEhRCgxIUQo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60319994/%E6%B7%B1%E5%9C%B3%E5%86%AC%E5%AD%A3%E5%A5%BD%E5%8E%BB%E8%99%95-%E4%BA%94%E5%A4%A7%E5%85%AC%E5%9C%92%E8%B3%9E%E8%90%BD%E7%BE%BD%E6%9D%89-%E7%B4%85%E9%BB%83%E7%9B%B8%E9%96%93%E5%80%92%E6%98%A0%E6%B9%96%E4%B8%AD%E5%AE%9B%E5%A6%82%E6%B2%B9%E7%95%AB",
+    "timestamp": "2026-12-14T07:12:41.029Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財｜表弟發長文淚訴　11歲幼子抵美送別：爸爸去了很遠的地方",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209030345609973760012786.jpeg/vEv0kpWIYvD0xqP5do-MIxv28qaFzS6bfUpMBn1KTAY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421477/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E5%B0%BE%E5%A4%A7%E6%88%B0%E6%9B%BC%E8%81%AF1-2%E8%B2%A0%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%99%AE%E6%8D%B7%E5%A4%A9%E5%A5%B4%E6%8B%92%E6%80%AA%E8%B2%AC%E5%B8%8C%E9%9B%B2%E7%8A%AF%E9%8C%AF",
     "timestamp": "2026-12-13T22:45:34.891Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日大致天晴　早上稍涼　日間乾燥最高23度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209026285704318976649520.jpeg/ewjDFLBN2ZhVo7PAyInRVmDF3DJnrbs7-mLbdfpi23U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421466/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E7%A8%8D%E6%B6%BC-%E6%97%A5%E9%96%93%E4%B9%BE%E7%87%A5%E6%9C%80%E9%AB%9823%E5%BA%A6",
-    "timestamp": "2026-12-13T22:30:51.361Z",
     "strategy": ".content-card__main"
   }
 ];
