@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T19:02:41.076Z
+// Last updated: 2026-12-14T19:46:28.564Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
+    "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
+    "timestamp": "2026-12-14T19:46:28.564Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199761808877948928381456.png/oekTeJqowo7hkWRS_TwMY_vcilIXS65IskWsMbJFrDE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421822/%E8%B6%8A%E5%8D%97%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%98%87%E6%9E%97%E8%B5%B4%E9%82%81%E9%98%BF%E5%AF%86-%E6%89%B9%E5%87%86%E5%BB%BA%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%A7%E5%BB%88-%E6%96%99%E6%88%90%E6%B2%B3%E5%85%A7%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89",
     "timestamp": "2026-12-14T14:23:43.235Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珠海航展｜俄企展出多款實戰武裝直升機　中國為何完全不心動？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209260081409953792301749.jpeg/KXD_L0WJP3VnI33QTc_RraCdhL1TSwbBn2iBqZ9ogak?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421717/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E4%BF%84%E4%BC%81%E5%B1%95%E5%87%BA%E5%A4%9A%E6%AC%BE%E5%AF%A6%E6%88%B0%E6%AD%A6%E8%A3%9D%E7%9B%B4%E5%8D%87%E6%A9%9F-%E4%B8%AD%E5%9C%8B%E7%82%BA%E4%BD%95%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%BF%83%E5%8B%95",
-    "timestamp": "2026-12-14T13:49:27.019Z",
     "strategy": ".content-card__main"
   }
 ];
