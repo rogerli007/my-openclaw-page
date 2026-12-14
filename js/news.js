@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T03:54:47.026Z
+// Last updated: 2026-12-14T04:05:27.059Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷｜周思傑指現場環境堪憂　疑死者無間斷工作過勞",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208753191001264128207165.jpeg/-qzFKsGfD1nuAXBduzTFeDOCACRdNxRY8NGmE9XRphM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421483/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%91%A8%E6%80%9D%E5%82%91%E6%8C%87%E7%8F%BE%E5%A0%B4%E7%92%B0%E5%A2%83%E5%A0%AA%E6%86%82-%E7%96%91%E6%AD%BB%E8%80%85%E7%84%A1%E9%96%93%E6%96%B7%E5%B7%A5%E4%BD%9C%E9%81%8E%E5%8B%9E",
+    "timestamp": "2026-12-14T04:05:27.059Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WAIC 2027 │聚焦機械人產業應用　冼超舜：AI助推香港新型工業化",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209001660555202560109437.jpeg/sYWFTI1QkZJqhwM1aaFCNjJzItUvPBeXgIYeyYCGHsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421472/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%BD%9C%E5%AE%A21-2%E4%B8%8D%E6%95%B5%E6%A6%9C%E5%B0%BE%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%9C%AA%E8%83%BD%E8%84%AB%E9%9B%A2%E9%99%8D%E7%8F%AD%E5%8D%80",
     "timestamp": "2026-12-13T21:19:41.409Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警象山邨截查私家車　搜出6克可卡因　38歲男涉藏毒被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250815/1033057996294590464765193.jpeg/wF_12fWdBto3Fzyr8idzZ00YXVeTzQaWZbSRBUy0kQU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421473/%E8%AD%A6%E8%B1%A1%E5%B1%B1%E9%82%A8%E6%88%AA%E6%9F%A5%E7%A7%81%E5%AE%B6%E8%BB%8A-%E6%90%9C%E5%87%BA6%E5%85%8B%E5%8F%AF%E5%8D%A1%E5%9B%A0-38%E6%AD%B2%E7%94%B7%E6%B6%89%E8%97%8F%E6%AF%92%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-13T20:59:21.392Z",
     "strategy": ".content-card__main"
   }
 ];
