@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T19:46:28.564Z
+// Last updated: 2026-12-14T19:59:49.581Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
+    "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
+    "timestamp": "2026-12-14T19:59:49.581Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116578084294656270183.png/YqhoTwVq9zcszGrWAEyQ9l2vuJPXeVt_AtqO2wLajts?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421569/j-cup%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%87%8D-%E5%AF%AB%E7%9C%9F%E5%A5%B3%E6%98%9F%E4%B8%83%E5%B7%9D%E6%A5%93%E6%B8%AC%E7%84%A1%E8%83%B8%E9%AB%94%E9%87%8D-%E5%89%8D%E5%BE%8C%E5%B7%AE%E8%B7%9D%E8%AE%93%E5%A5%B9%E9%A9%9A%E5%91%BC",
     "timestamp": "2026-12-14T14:39:56.236Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "越南國家主席蘇林赴邁阿密　批准建特朗普大廈　料成河內最高建築",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199761808877948928381456.png/oekTeJqowo7hkWRS_TwMY_vcilIXS65IskWsMbJFrDE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421822/%E8%B6%8A%E5%8D%97%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%98%87%E6%9E%97%E8%B5%B4%E9%82%81%E9%98%BF%E5%AF%86-%E6%89%B9%E5%87%86%E5%BB%BA%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%A7%E5%BB%88-%E6%96%99%E6%88%90%E6%B2%B3%E5%85%A7%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89",
-    "timestamp": "2026-12-14T14:23:43.235Z",
     "strategy": ".content-card__main"
   }
 ];
