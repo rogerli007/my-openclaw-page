@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T01:39:42.160Z
+// Last updated: 2026-12-14T01:57:38.100Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "拼多多黃崢擬減持套現近6.8億　彭博曾點名捲入補稅潮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261020/1189309786718474240249760.jpeg/uFsz789y2bgi2Ha6rPViNNMBNqb8lYffY9f2g2PX9oM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421485/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E9%BB%83%E5%B4%A2%E6%93%AC%E6%B8%9B%E6%8C%81%E5%A5%97%E7%8F%BE%E8%BF%916-8%E5%84%84-%E5%BD%AD%E5%8D%9A%E6%9B%BE%E9%BB%9E%E5%90%8D%E6%8D%B2%E5%85%A5%E8%A3%9C%E7%A8%85%E6%BD%AE",
+    "timestamp": "2026-12-14T01:57:38.100Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "此刻的生活｜唐嫣孭¥8萬房貸借¥60萬予恩人遭騙　新居秒變爛尾樓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
     "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
     "timestamp": "2026-12-13T19:59:19.906Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
-    "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
-    "timestamp": "2026-12-13T19:45:32.834Z",
     "strategy": ".content-card__main"
   }
 ];
