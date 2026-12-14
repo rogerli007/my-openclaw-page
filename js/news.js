@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T13:25:57.631Z
+// Last updated: 2026-12-14T13:49:27.019Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珠海航展｜俄企展出多款實戰武裝直升機　中國為何完全不心動？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209260081409953792301749.jpeg/KXD_L0WJP3VnI33QTc_RraCdhL1TSwbBn2iBqZ9ogak?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421717/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E4%BF%84%E4%BC%81%E5%B1%95%E5%87%BA%E5%A4%9A%E6%AC%BE%E5%AF%A6%E6%88%B0%E6%AD%A6%E8%A3%9D%E7%9B%B4%E5%8D%87%E6%A9%9F-%E4%B8%AD%E5%9C%8B%E7%82%BA%E4%BD%95%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%BF%83%E5%8B%95",
+    "timestamp": "2026-12-14T13:49:27.019Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梅根傳出「和平回憶錄」望修補與王室裂痕！專家憂破冰成反效果",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209133188983558144038216.jpeg/HaNZMCaq82r69pSiE91szj3pcUHqDwEpffa9FH32vRQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60421538/%E7%88%86%E6%97%8B%E9%99%80%E8%9E%BAbeyblade-x%E4%B8%96%E9%8C%A6%E8%B3%BD2027%E7%A7%BB%E5%B8%AB%E9%A6%99%E6%B8%AF-%E4%BB%A5%E5%BE%80%E8%B3%BD%E5%88%B6-%E7%B5%84%E5%88%A5-%E5%8F%83%E8%B3%BD%E8%B3%87%E6%A0%BC",
     "timestamp": "2026-12-14T05:24:06.545Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荃灣Cafe推介7大｜早餐咖啡店／坐得耐／自家烘焙　1間開到23:30",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209127298242973696371548.jpeg/HuPRqHKrqA3vI402Lj8MqFhTv0VLdtviHURVGh1EVRo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420536/%E8%8D%83%E7%81%A3cafe%E6%8E%A8%E4%BB%8B7%E5%A4%A7-%E6%97%A9%E9%A4%90%E5%92%96%E5%95%A1%E5%BA%97-%E5%9D%90%E5%BE%97%E8%80%90-%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99-1%E9%96%93%E9%96%8B%E5%88%B023-30",
-    "timestamp": "2026-12-14T05:03:30.716Z",
     "strategy": ".content-card__main"
   }
 ];
