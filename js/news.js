@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T13:49:27.019Z
+// Last updated: 2026-12-14T14:23:43.235Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "越南國家主席蘇林赴邁阿密　批准建特朗普大廈　料成河內最高建築",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199761808877948928381456.png/oekTeJqowo7hkWRS_TwMY_vcilIXS65IskWsMbJFrDE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421822/%E8%B6%8A%E5%8D%97%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%98%87%E6%9E%97%E8%B5%B4%E9%82%81%E9%98%BF%E5%AF%86-%E6%89%B9%E5%87%86%E5%BB%BA%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%A7%E5%BB%88-%E6%96%99%E6%88%90%E6%B2%B3%E5%85%A7%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89",
+    "timestamp": "2026-12-14T14:23:43.235Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珠海航展｜俄企展出多款實戰武裝直升機　中國為何完全不心動？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209137251565441024985017.jpeg/pu1Kg8OLBCgvaO62xskXHUkhgFsSZAx5cCHvk3Ah75M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421591/%E6%A2%81%E5%82%91%E8%B2%A1-%E8%A1%A8%E5%BC%9F%E7%99%BC%E9%95%B7%E6%96%87%E6%B7%9A%E8%A8%B4-11%E6%AD%B2%E5%B9%BC%E5%AD%90%E6%8A%B5%E7%BE%8E%E9%80%81%E5%88%A5-%E7%88%B8%E7%88%B8%E5%8E%BB%E4%BA%86%E5%BE%88%E9%81%A0%E7%9A%84%E5%9C%B0%E6%96%B9",
     "timestamp": "2026-12-14T05:40:36.927Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "爆旋陀螺BEYBLADE X世錦賽2027移師香港！以往賽制/組別/參賽資格",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209133188983558144038216.jpeg/HaNZMCaq82r69pSiE91szj3pcUHqDwEpffa9FH32vRQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60421538/%E7%88%86%E6%97%8B%E9%99%80%E8%9E%BAbeyblade-x%E4%B8%96%E9%8C%A6%E8%B3%BD2027%E7%A7%BB%E5%B8%AB%E9%A6%99%E6%B8%AF-%E4%BB%A5%E5%BE%80%E8%B3%BD%E5%88%B6-%E7%B5%84%E5%88%A5-%E5%8F%83%E8%B3%BD%E8%B3%87%E6%A0%BC",
-    "timestamp": "2026-12-14T05:24:06.545Z",
     "strategy": ".content-card__main"
   }
 ];
