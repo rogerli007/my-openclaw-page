@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T08:04:25.657Z
+// Last updated: 2026-12-14T08:27:48.848Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港01經濟高峰論壇｜浸大林子傑：家族辦可成初創「耐心資本」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209170333404368896407326.jpeg/8qk19-EcYc1BNnvqCQBGEFz2o3oEw4wqEbVM1TS1TNU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421671/%E9%A6%99%E6%B8%AF01%E7%B6%93%E6%BF%9F%E9%AB%98%E5%B3%B0%E8%AB%96%E5%A3%87-%E6%B5%B8%E5%A4%A7%E6%9E%97%E5%AD%90%E5%82%91-%E5%AE%B6%E6%97%8F%E8%BE%A6%E5%8F%AF%E6%88%90%E5%88%9D%E5%89%B5-%E8%80%90%E5%BF%83%E8%B3%87%E6%9C%AC",
+    "timestamp": "2026-12-14T08:27:48.848Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寄Email副本要跟職位排先後？網民掀職場禮儀激辯　附6大電郵地雷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208902900785352704823059.jpeg/sLbzgUI37CGVHDLSNBzkfP0LDA9FvzBLJVfhmSVX4Zk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421401/%E6%B8%AF%E5%A7%90%E4%BA%9E%E8%BB%8D%E6%96%BD%E5%AE%87%E7%90%AA%E4%BD%8E%E8%AA%BF%E7%B0%BD%E7%B4%99%E7%B5%90%E5%A9%9A-%E9%AB%98%E5%A4%A7%E4%BF%8A%E6%9C%97%E5%8A%8D%E6%A9%8B%E5%AD%B8%E9%9C%B8%E8%80%81%E5%85%AC%E6%AD%A3%E9%9D%A2%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-13T23:45:40.800Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美貿易代表：華府將繼續限制晶片出口　即使或遭北京報復",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260226/1103512542346481664145029.jpeg/aFDuuyMf61aczKwGTGnTCa7Pn4qphX4yWBwaRlgcGkY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421474/%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BB%A3%E8%A1%A8-%E8%8F%AF%E5%BA%9C%E5%B0%87%E7%B9%BC%E7%BA%8C%E9%99%90%E5%88%B6%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E5%8D%B3%E4%BD%BF%E6%88%96%E9%81%AD%E5%8C%97%E4%BA%AC%E5%A0%B1%E5%BE%A9",
-    "timestamp": "2026-12-13T23:30:47.084Z",
     "strategy": ".content-card__main"
   }
 ];
