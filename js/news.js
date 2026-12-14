@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T19:59:49.581Z
+// Last updated: 2026-12-14T20:21:42.870Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪從害羞少女變「棟篤笑」高手：命運推動改行轉型",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105735955681280926153.jpeg/QaMvEE8PJRgHeeA2zOCTjJAvD8BdEcLh8QOFKfEDhSk",
+    "url": "https://www.hk01.com/01TV/60420904/%E6%9C%B1%E5%92%AA%E5%92%AA%E5%BE%9E%E5%AE%B3%E7%BE%9E%E5%B0%91%E5%A5%B3%E8%AE%8A-%E6%A3%9F%E7%AF%A4%E7%AC%91-%E9%AB%98%E6%89%8B-%E5%91%BD%E9%81%8B%E6%8E%A8%E5%8B%95%E6%94%B9%E8%A1%8C%E8%BD%89%E5%9E%8B",
+    "timestamp": "2026-12-14T20:21:42.870Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116578084294656270183.png/YqhoTwVq9zcszGrWAEyQ9l2vuJPXeVt_AtqO2wLajts?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421569/j-cup%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%87%8D-%E5%AF%AB%E7%9C%9F%E5%A5%B3%E6%98%9F%E4%B8%83%E5%B7%9D%E6%A5%93%E6%B8%AC%E7%84%A1%E8%83%B8%E9%AB%94%E9%87%8D-%E5%89%8D%E5%BE%8C%E5%B7%AE%E8%B7%9D%E8%AE%93%E5%A5%B9%E9%A9%9A%E5%91%BC",
     "timestamp": "2026-12-14T14:46:53.154Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "J Cup到底有多重？寫真女星七川楓測無胸體重　前後差距讓她驚呼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116578084294656270183.png/YqhoTwVq9zcszGrWAEyQ9l2vuJPXeVt_AtqO2wLajts?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421569/j-cup%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%87%8D-%E5%AF%AB%E7%9C%9F%E5%A5%B3%E6%98%9F%E4%B8%83%E5%B7%9D%E6%A5%93%E6%B8%AC%E7%84%A1%E8%83%B8%E9%AB%94%E9%87%8D-%E5%89%8D%E5%BE%8C%E5%B7%AE%E8%B7%9D%E8%AE%93%E5%A5%B9%E9%A9%9A%E5%91%BC",
-    "timestamp": "2026-12-14T14:39:56.236Z",
     "strategy": ".content-card__main"
   }
 ];
