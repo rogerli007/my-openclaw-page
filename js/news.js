@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T11:59:36.135Z
+// Last updated: 2026-12-14T12:28:21.454Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌新豐中心爆炸．意外一刻有片｜中層噴巨火球　玻璃碎伴水飛濺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209239584408342528245679.png/RjNCi_7ZZqPSLMpgZ4PznDbCrjOUP5k542oonsZqKJ4",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421796/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E6%84%8F%E5%A4%96%E4%B8%80%E5%88%BB%E6%9C%89%E7%89%87-%E4%B8%AD%E5%B1%A4%E5%99%B4%E5%B7%A8%E7%81%AB%E7%90%83-%E7%8E%BB%E7%92%83%E7%A2%8E%E4%BC%B4%E6%B0%B4%E9%A3%9B%E6%BF%BA",
+    "timestamp": "2026-12-14T12:28:21.454Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "公主道天橋、夏愨道等明年重鋪　路政署引新物料延壽命、減噪音",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116958612525056458197.jpeg/SwPMPTNJ56KTyvoU2zuRkhkYn1D6bpeBNfoJATX6CQE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421555/%E8%8B%B1%E5%9C%8B%E7%A8%B1%E4%BF%84%E7%BE%85%E6%96%AF%E5%8F%AF%E8%83%BD%E5%8A%A0%E5%8A%87%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E5%8D%87%E7%B4%9A%E5%B0%8D%E5%8C%97%E7%B4%84%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E5%8F%8A%E7%A0%B4%E5%A3%9E%E8%A1%8C%E5%8B%95",
     "timestamp": "2026-12-14T04:25:26.475Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長沙灣道地盤工傷｜周思傑指現場環境堪憂　疑死者無間斷工作過勞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208753191001264128207165.jpeg/-qzFKsGfD1nuAXBduzTFeDOCACRdNxRY8NGmE9XRphM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421483/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%91%A8%E6%80%9D%E5%82%91%E6%8C%87%E7%8F%BE%E5%A0%B4%E7%92%B0%E5%A2%83%E5%A0%AA%E6%86%82-%E7%96%91%E6%AD%BB%E8%80%85%E7%84%A1%E9%96%93%E6%96%B7%E5%B7%A5%E4%BD%9C%E9%81%8E%E5%8B%9E",
-    "timestamp": "2026-12-14T04:05:27.059Z",
     "strategy": ".content-card__main"
   }
 ];
