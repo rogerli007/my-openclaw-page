@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T11:35:38.826Z
+// Last updated: 2026-12-14T11:47:50.906Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "公主道天橋、夏愨道等明年重鋪　路政署引新物料延壽命、減噪音",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3777907/org/b758b3b46f8ebb250660e0df41102869.jpg/iee6M5HE9GH8CZdPwS1MKXk2NKB84vVhGOZITzLmSE8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421782/%E5%85%AC%E4%B8%BB%E9%81%93%E5%A4%A9%E6%A9%8B-%E5%A4%8F%E6%84%A8%E9%81%93%E7%AD%89%E6%98%8E%E5%B9%B4%E9%87%8D%E9%8B%AA-%E8%B7%AF%E6%94%BF%E7%BD%B2%E5%BC%95%E6%96%B0%E7%89%A9%E6%96%99%E5%BB%B6%E5%A3%BD%E5%91%BD-%E6%B8%9B%E5%99%AA%E9%9F%B3",
+    "timestamp": "2026-12-14T11:47:50.906Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李澤楷金髮女伴再起底｜IG疑似晒同一愛犬　二人早於年半前已互動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207688627140694016491502.jpeg/VszxCQQDuO9EXFquqhBjWstSxhjzO_idUa_D7lGvw-4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60421272/waic-2027-%E8%81%9A%E7%84%A6%E6%A9%9F%E6%A2%B0%E4%BA%BA%E7%94%A2%E6%A5%AD%E6%87%89%E7%94%A8-%E5%86%BC%E8%B6%85%E8%88%9C-ai%E5%8A%A9%E6%8E%A8%E9%A6%99%E6%B8%AF%E6%96%B0%E5%9E%8B%E5%B7%A5%E6%A5%AD%E5%8C%96",
     "timestamp": "2026-12-14T03:54:47.026Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長壽秘訣｜略肥更長壽？醫揭長者黃金BMI＋營養不良症狀＋養肉3招",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209105551020003328524639.jpeg/9RYV3XNyLRZ6Ch8JYU0dF1mZNQfHb0pnbxmvYm8Zr2I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60420058/%E9%95%B7%E5%A3%BD%E7%A7%98%E8%A8%A3-%E7%95%A5%E8%82%A5%E6%9B%B4%E9%95%B7%E5%A3%BD-%E9%86%AB%E6%8F%AD%E9%95%B7%E8%80%85%E9%BB%83%E9%87%91bmi-%E7%87%9F%E9%A4%8A%E4%B8%8D%E8%89%AF%E7%97%87%E7%8B%80-%E9%A4%8A%E8%82%893%E6%8B%9B",
-    "timestamp": "2026-12-14T03:26:46.570Z",
     "strategy": ".content-card__main"
   }
 ];
