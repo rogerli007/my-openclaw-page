@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T15:36:25.648Z
+// Last updated: 2026-12-14T15:48:52.893Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Viu聖誕片單｜《好搭檔2》張娜拉審判出軌　《大逃脫》挑戰怪談",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209257027449131008196825.jpeg/U6fSoaCoqOUxrcYOsHlIqEFukgJxr7NZdp377Xad--0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421802/viu%E8%81%96%E8%AA%95%E7%89%87%E5%96%AE-%E5%A5%BD%E6%90%AD%E6%AA%942-%E5%BC%B5%E5%A8%9C%E6%8B%89%E5%AF%A9%E5%88%A4%E5%87%BA%E8%BB%8C-%E5%A4%A7%E9%80%83%E8%84%AB-%E6%8C%91%E6%88%B0%E6%80%AA%E8%AB%87",
+    "timestamp": "2026-12-14T15:48:52.893Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中年好聲音4｜尹景順許雲妮返大馬開騷　孖師兄王鄭浚仁同台飆歌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189671637094400890514.png/kVrslG7s6755dMlzUvfoA3EGNyaPArs4TPPHIUzzxyE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421714/%E5%95%9F%E5%BE%B7%E6%98%8E%E5%B9%B4%E4%B8%80%E6%9C%88%E8%BE%A6%E5%85%A9%E6%97%A5%E5%A4%A7%E5%9E%8B%E7%A4%BE%E5%8D%80%E5%98%89%E5%B9%B4%E8%8F%AF-%E9%80%BE60%E9%A0%85%E6%B4%BB%E5%8B%95%E6%8E%A8%E5%BB%A3%E5%85%A8%E6%B0%91%E9%81%8B%E5%8B%95",
     "timestamp": "2026-12-14T09:27:00.113Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海關羅湖管制站拘48歲抵港內地男　揭行李藏一隻兔仔值$2000",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189084937850880125064.jpeg/rKmR3bZZAhHujTXwchNtrpGHtEC3MvSadUAsnXVALJ0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421711/%E6%B5%B7%E9%97%9C%E7%BE%85%E6%B9%96%E7%AE%A1%E5%88%B6%E7%AB%99%E6%8B%9848%E6%AD%B2%E6%8A%B5%E6%B8%AF%E5%85%A7%E5%9C%B0%E7%94%B7-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E8%97%8F%E4%B8%80%E9%9A%BB%E5%85%94%E4%BB%94%E5%80%BC-2000",
-    "timestamp": "2026-12-14T09:02:31.055Z",
     "strategy": ".content-card__main"
   }
 ];
