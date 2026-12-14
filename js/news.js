@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T18:38:55.240Z
+// Last updated: 2026-12-14T18:46:40.806Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
+    "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
+    "timestamp": "2026-12-14T18:46:40.806Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209187115611459584681507.png/rJ2R2g1U8EN7dRCJLzyr7yPJT3nWup_dMuuX8zLrl_M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421646/%E6%A2%85%E6%A0%B9%E5%82%B3%E5%87%BA-%E5%92%8C%E5%B9%B3%E5%9B%9E%E6%86%B6%E9%8C%84-%E6%9C%9B%E4%BF%AE%E8%A3%9C%E8%88%87%E7%8E%8B%E5%AE%A4%E8%A3%82%E7%97%95-%E5%B0%88%E5%AE%B6%E6%86%82%E7%A0%B4%E5%86%B0%E6%88%90%E5%8F%8D%E6%95%88%E6%9E%9C",
     "timestamp": "2026-12-14T13:25:57.631Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "涉間諜罪遭判囚3年半　日籍製藥廠高管刑滿出獄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209246330875023360938507.jpeg/JKfx_L0I-hRAGWUyjBc-fAXxYgsBzw3IqoejGqqHoxo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421804/%E6%B6%89%E9%96%93%E8%AB%9C%E7%BD%AA%E9%81%AD%E5%88%A4%E5%9B%9A3%E5%B9%B4%E5%8D%8A-%E6%97%A5%E7%B1%8D%E8%A3%BD%E8%97%A5%E5%BB%A0%E9%AB%98%E7%AE%A1%E5%88%91%E6%BB%BF%E5%87%BA%E7%8D%84",
-    "timestamp": "2026-12-14T12:54:46.901Z",
     "strategy": ".content-card__main"
   }
 ];
