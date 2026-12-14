@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T12:28:21.454Z
+// Last updated: 2026-12-14T12:54:46.901Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "涉間諜罪遭判囚3年半　日籍製藥廠高管刑滿出獄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209246330875023360938507.jpeg/JKfx_L0I-hRAGWUyjBc-fAXxYgsBzw3IqoejGqqHoxo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421804/%E6%B6%89%E9%96%93%E8%AB%9C%E7%BD%AA%E9%81%AD%E5%88%A4%E5%9B%9A3%E5%B9%B4%E5%8D%8A-%E6%97%A5%E7%B1%8D%E8%A3%BD%E8%97%A5%E5%BB%A0%E9%AB%98%E7%AE%A1%E5%88%91%E6%BB%BF%E5%87%BA%E7%8D%84",
+    "timestamp": "2026-12-14T12:54:46.901Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌新豐中心爆炸．意外一刻有片｜中層噴巨火球　玻璃碎伴水飛濺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421549/gta-6%E5%82%B3%E9%81%AD%E5%85%A7%E5%9C%B0%E5%B9%B3%E5%8F%B0%E5%85%A8%E9%9D%A2%E7%A6%81%E6%92%AD-%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB-%E7%84%A1%E9%80%B2%E5%8F%A3%E7%89%88%E8%99%9F%E9%81%8A%E6%88%B2%E4%B8%8D%E5%8F%AF%E7%9B%B4%E6%92%AD",
     "timestamp": "2026-12-14T04:43:36.683Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國稱俄羅斯可能加劇俄烏戰爭　升級對北約網絡攻擊及破壞行動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116958612525056458197.jpeg/SwPMPTNJ56KTyvoU2zuRkhkYn1D6bpeBNfoJATX6CQE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421555/%E8%8B%B1%E5%9C%8B%E7%A8%B1%E4%BF%84%E7%BE%85%E6%96%AF%E5%8F%AF%E8%83%BD%E5%8A%A0%E5%8A%87%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E5%8D%87%E7%B4%9A%E5%B0%8D%E5%8C%97%E7%B4%84%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E5%8F%8A%E7%A0%B4%E5%A3%9E%E8%A1%8C%E5%8B%95",
-    "timestamp": "2026-12-14T04:25:26.475Z",
     "strategy": ".content-card__main"
   }
 ];
