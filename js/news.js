@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T01:15:16.592Z
+// Last updated: 2026-12-14T01:39:42.160Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "此刻的生活｜唐嫣孭¥8萬房貸借¥60萬予恩人遭騙　新居秒變爛尾樓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208845199812333568402179.png/h_jN6tsM14UDrJtsVQ2nOR2cyM3i-0If49v5LePb-S0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421394/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB-%E5%94%90%E5%AB%A3%E5%AD%AD-8%E8%90%AC%E6%88%BF%E8%B2%B8%E5%80%9F-60%E8%90%AC%E4%BA%88%E6%81%A9%E4%BA%BA%E9%81%AD%E9%A8%99-%E6%96%B0%E5%B1%85%E7%A7%92%E8%AE%8A%E7%88%9B%E5%B0%BE%E6%A8%93",
+    "timestamp": "2026-12-14T01:39:42.160Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "智能馬桶冬季不再「凍屁股」　選購注意3大關鍵　自動翻蓋沒必要",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
     "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
     "timestamp": "2026-12-13T19:45:32.834Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
-    "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
-    "timestamp": "2026-12-13T19:30:05.091Z",
     "strategy": ".content-card__main"
   }
 ];
