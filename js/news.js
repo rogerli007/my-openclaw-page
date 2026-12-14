@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T23:20:48.650Z
+// Last updated: 2026-12-14T23:59:30.249Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "58歲男三餐白飯烚菜戒油半年　腎功能反跌20分　醫揭3大飲食關鍵",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207370411503783936169583.jpeg/OpelwGlMJPZwABQeWPxxF0KRBMvl9EM2f4ln5n-JZ-Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418943/58%E6%AD%B2%E7%94%B7%E4%B8%89%E9%A4%90%E7%99%BD%E9%A3%AF%E7%83%9A%E8%8F%9C%E6%88%92%E6%B2%B9%E5%8D%8A%E5%B9%B4-%E8%85%8E%E5%8A%9F%E8%83%BD%E5%8F%8D%E8%B7%8C20%E5%88%86-%E9%86%AB%E6%8F%AD3%E5%A4%A7%E9%A3%B2%E9%A3%9F%E9%97%9C%E9%8D%B5",
+    "timestamp": "2026-12-14T23:59:30.249Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "褪黑素糖當零食？女大生連食2月失眠惡化　醫拆「天然無害」迷思",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206445771839246336253106.jpeg/sRFIkf_6EC-CHfQdwb1mjEgc339ZyWOtVsCdOVbAnTk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421836/%E4%BF%84%E5%AE%A3%E5%B8%83%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB3%E6%AC%A1-%E6%AF%8F%E6%AC%A148%E5%B0%8F%E6%99%82",
     "timestamp": "2026-12-14T17:46:25.171Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜習近平：保護主義無助競爭力　各國發展藍圖可相互對接",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209315807935336448081746.jpeg/1sZRUEoeCqdu7wGhD4EzfQTPGlJb3rK8tqf7ILan-yA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421834/g20-%E7%BF%92%E8%BF%91%E5%B9%B3-%E4%BF%9D%E8%AD%B7%E4%B8%BB%E7%BE%A9%E7%84%A1%E5%8A%A9%E7%AB%B6%E7%88%AD%E5%8A%9B-%E5%90%84%E5%9C%8B%E7%99%BC%E5%B1%95%E8%97%8D%E5%9C%96%E5%8F%AF%E7%9B%B8%E4%BA%92%E5%B0%8D%E6%8E%A5",
-    "timestamp": "2026-12-14T17:32:10.940Z",
     "strategy": ".content-card__main"
   }
 ];
