@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T14:39:56.236Z
+// Last updated: 2026-12-14T14:46:53.154Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "J Cup到底有多重？寫真女星七川楓測無胸體重　前後差距讓她驚呼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116578084294656270183.png/YqhoTwVq9zcszGrWAEyQ9l2vuJPXeVt_AtqO2wLajts?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421569/j-cup%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%87%8D-%E5%AF%AB%E7%9C%9F%E5%A5%B3%E6%98%9F%E4%B8%83%E5%B7%9D%E6%A5%93%E6%B8%AC%E7%84%A1%E8%83%B8%E9%AB%94%E9%87%8D-%E5%89%8D%E5%BE%8C%E5%B7%AE%E8%B7%9D%E8%AE%93%E5%A5%B9%E9%A9%9A%E5%91%BC",
+    "timestamp": "2026-12-14T14:46:53.154Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "J Cup到底有多重？寫真女星七川楓測無胸體重　前後差距讓她驚呼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209171767336112128203719.jpeg/rt-nrb8_IjO519FQ_2zJK8Dj3WXMtfV2dnLs2XZy7Nk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420991/%E5%B7%A5%E5%B1%95%E6%9C%83%E7%BE%8E%E9%A3%9F2026%E7%9B%B4%E6%93%8A-10%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%88%86%E6%B1%81%E6%B5%B7%E8%86%BD%E5%8C%85-10%E9%AE%91%E9%AD%9A-50%E4%BD%9B%E8%B7%B3%E7%89%86",
     "timestamp": "2026-12-14T07:45:07.030Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳冬季好去處｜五大公園賞落羽杉　紅黃相間倒映湖中宛如油畫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208107377421717504547089.jpeg/5p7LprdtWHe6qY9bSs43uO8Bgu9Q-1riDEhRCgxIUQo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60319994/%E6%B7%B1%E5%9C%B3%E5%86%AC%E5%AD%A3%E5%A5%BD%E5%8E%BB%E8%99%95-%E4%BA%94%E5%A4%A7%E5%85%AC%E5%9C%92%E8%B3%9E%E8%90%BD%E7%BE%BD%E6%9D%89-%E7%B4%85%E9%BB%83%E7%9B%B8%E9%96%93%E5%80%92%E6%98%A0%E6%B9%96%E4%B8%AD%E5%AE%9B%E5%A6%82%E6%B2%B9%E7%95%AB",
-    "timestamp": "2026-12-14T07:12:41.029Z",
     "strategy": ".content-card__main"
   }
 ];
