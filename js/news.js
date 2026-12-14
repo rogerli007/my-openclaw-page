@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T09:27:00.113Z
+// Last updated: 2026-12-14T09:51:55.236Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌新豐中心爆炸｜內部照片曝光　升降機門變形移位　假天花倒塌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209200514122649600540371.png/TSMDhcVFMFtQxFzcYI-ad_JkvAWqh5SfQIZNokCGTaI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421743/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E5%85%A7%E9%83%A8%E7%85%A7%E7%89%87%E6%9B%9D%E5%85%89-%E5%8D%87%E9%99%8D%E6%A9%9F%E9%96%80%E8%AE%8A%E5%BD%A2%E7%A7%BB%E4%BD%8D-%E5%81%87%E5%A4%A9%E8%8A%B1%E5%80%92%E5%A1%8C",
+    "timestamp": "2026-12-14T09:51:55.236Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "啟德明年一月辦兩日大型社區嘉年華　逾60項活動推廣全民運動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208092351642210304517804.jpeg/JsJ0UhJadkXKQ5siNt6Iy5G0P3UGnD2ncRtdIisbXSI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60420077/%E6%99%BA%E8%83%BD%E9%A6%AC%E6%A1%B6%E5%86%AC%E5%AD%A3%E4%B8%8D%E5%86%8D-%E5%87%8D%E5%B1%81%E8%82%A1-%E9%81%B8%E8%B3%BC%E6%B3%A8%E6%84%8F3%E5%A4%A7%E9%97%9C%E9%8D%B5-%E8%87%AA%E5%8B%95%E7%BF%BB%E8%93%8B%E6%B2%92%E5%BF%85%E8%A6%81",
     "timestamp": "2026-12-14T01:15:16.592Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌凌晨的士切線撞私家車　21歲私家車男司機吹爆波　涉醉駕被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260105/1084967752290013184107623.jpeg/Bj2NvWO2BYJO3XkiNRdf_iRhzbBvktEo7Nbqi8nW6os?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421478/%E8%91%B5%E6%B6%8C%E5%87%8C%E6%99%A8%E7%9A%84%E5%A3%AB%E5%88%87%E7%B7%9A%E6%92%9E%E7%A7%81%E5%AE%B6%E8%BB%8A-21%E6%AD%B2%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E5%8F%B8%E6%A9%9F%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-14T00:43:32.390Z",
     "strategy": ".content-card__main"
   }
 ];
