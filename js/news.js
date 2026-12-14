@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T07:45:07.030Z
+// Last updated: 2026-12-14T08:04:25.657Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寄Email副本要跟職位排先後？網民掀職場禮儀激辯　附6大電郵地雷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260212/1098622087389515776523867.png/xi8apgXCjV70HWBDNEzLihEYy_YYHGkcg0s0-oNLNPo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60419145/%E5%AF%84email%E5%89%AF%E6%9C%AC%E8%A6%81%E8%B7%9F%E8%81%B7%E4%BD%8D%E6%8E%92%E5%85%88%E5%BE%8C-%E7%B6%B2%E6%B0%91%E6%8E%80%E8%81%B7%E5%A0%B4%E7%A6%AE%E5%84%80%E6%BF%80%E8%BE%AF-%E9%99%846%E5%A4%A7%E9%9B%BB%E9%83%B5%E5%9C%B0%E9%9B%B7",
+    "timestamp": "2026-12-14T08:04:25.657Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "工展會美食2026直擊｜10大推介！爆汁海膽包/$10鮑魚/$50佛跳牆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260226/1103512542346481664145029.jpeg/aFDuuyMf61aczKwGTGnTCa7Pn4qphX4yWBwaRlgcGkY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421474/%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BB%A3%E8%A1%A8-%E8%8F%AF%E5%BA%9C%E5%B0%87%E7%B9%BC%E7%BA%8C%E9%99%90%E5%88%B6%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E5%8D%B3%E4%BD%BF%E6%88%96%E9%81%AD%E5%8C%97%E4%BA%AC%E5%A0%B1%E5%BE%A9",
     "timestamp": "2026-12-13T23:30:47.084Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "加拿大前總理馬丁逝世享年88歲　財長任內推動創立G20",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209033871643906048832061.jpeg/EI-PZZINhUohROLBXjcr53SzFYaI8IZb9ksYqPZLGKg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421476/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%89%8D%E7%B8%BD%E7%90%86%E9%A6%AC%E4%B8%81%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B488%E6%AD%B2-%E8%B2%A1%E9%95%B7%E4%BB%BB%E5%85%A7%E6%8E%A8%E5%8B%95%E5%89%B5%E7%AB%8Bg20",
-    "timestamp": "2026-12-13T22:59:18.460Z",
     "strategy": ".content-card__main"
   }
 ];
