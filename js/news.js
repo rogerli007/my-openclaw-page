@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T15:01:32.436Z
+// Last updated: 2026-12-14T15:22:10.710Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "歌神許冠傑2027年4月紅館連開3場個唱　門票580元起12.18優先搶飛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209245699049263104581794.jpeg/5taq9XrdjSiy2J_hUso_JArYq8U2swU5H4mdbB-JnWw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421798/%E6%AD%8C%E7%A5%9E%E8%A8%B1%E5%86%A0%E5%82%912027%E5%B9%B44%E6%9C%88%E7%B4%85%E9%A4%A8%E9%80%A3%E9%96%8B3%E5%A0%B4%E5%80%8B%E5%94%B1-%E9%96%80%E7%A5%A8580%E5%85%83%E8%B5%B712-18%E5%84%AA%E5%85%88%E6%90%B6%E9%A3%9B",
+    "timestamp": "2026-12-14T15:22:10.710Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜大埔公路保時捷逆線撞工程車起火　兩人獲救一乘客當場死亡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209170333404368896407326.jpeg/8qk19-EcYc1BNnvqCQBGEFz2o3oEw4wqEbVM1TS1TNU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421671/%E9%A6%99%E6%B8%AF01%E7%B6%93%E6%BF%9F%E9%AB%98%E5%B3%B0%E8%AB%96%E5%A3%87-%E6%B5%B8%E5%A4%A7%E6%9E%97%E5%AD%90%E5%82%91-%E5%AE%B6%E6%97%8F%E8%BE%A6%E5%8F%AF%E6%88%90%E5%88%9D%E5%89%B5-%E8%80%90%E5%BF%83%E8%B3%87%E6%9C%AC",
     "timestamp": "2026-12-14T08:27:48.848Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寄Email副本要跟職位排先後？網民掀職場禮儀激辯　附6大電郵地雷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260212/1098622087389515776523867.png/xi8apgXCjV70HWBDNEzLihEYy_YYHGkcg0s0-oNLNPo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60419145/%E5%AF%84email%E5%89%AF%E6%9C%AC%E8%A6%81%E8%B7%9F%E8%81%B7%E4%BD%8D%E6%8E%92%E5%85%88%E5%BE%8C-%E7%B6%B2%E6%B0%91%E6%8E%80%E8%81%B7%E5%A0%B4%E7%A6%AE%E5%84%80%E6%BF%80%E8%BE%AF-%E9%99%846%E5%A4%A7%E9%9B%BB%E9%83%B5%E5%9C%B0%E9%9B%B7",
-    "timestamp": "2026-12-14T08:04:25.657Z",
     "strategy": ".content-card__main"
   }
 ];
