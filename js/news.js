@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T16:48:53.302Z
+// Last updated: 2026-12-14T16:59:43.517Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "甘肅5.8級地震｜災區所有道路全部搶通　電力及通信基本恢復",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209308972603936768067231.jpeg/o_MQ6k6oVuYeW-HlVYQ-KJPkFnWmpTCE1iTkkNYk5JA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421831/%E7%94%98%E8%82%855-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E7%81%BD%E5%8D%80%E6%89%80%E6%9C%89%E9%81%93%E8%B7%AF%E5%85%A8%E9%83%A8%E6%90%B6%E9%80%9A-%E9%9B%BB%E5%8A%9B%E5%8F%8A%E9%80%9A%E4%BF%A1%E5%9F%BA%E6%9C%AC%E6%81%A2%E5%BE%A9",
+    "timestamp": "2026-12-14T16:59:43.517Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車CAM直擊｜大埔公路保時捷高速逆線撼工程車　鏟上圍欄起火",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209214966838595584731850.jpeg/95_VrdOVXma4XBvgAyQQ4fTEepRMk-Ub5ttKVObbSlQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60421702/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%9C%B0%E9%90%B51%E7%AB%99%E7%9B%B4%E9%81%94%E8%B5%A4%E5%B0%BE-%E5%85%A7%E5%9C%B0%E8%B2%B7%E9%A4%B8%E6%94%BB%E7%95%A5-%E5%BF%85%E8%B2%B7%E6%BD%AE%E5%BC%8F%E6%BB%B7%E6%B0%B4%E9%B5%9D-%E8%B1%AC%E8%85%B3",
     "timestamp": "2026-12-14T10:59:24.071Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新皇崗口岸地鐵1站直達赤尾｜內地買餸攻略 必買潮式滷水鵝、豬腳",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209214966838595584731850.jpeg/95_VrdOVXma4XBvgAyQQ4fTEepRMk-Ub5ttKVObbSlQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60421702/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%9C%B0%E9%90%B51%E7%AB%99%E7%9B%B4%E9%81%94%E8%B5%A4%E5%B0%BE-%E5%85%A7%E5%9C%B0%E8%B2%B7%E9%A4%B8%E6%94%BB%E7%95%A5-%E5%BF%85%E8%B2%B7%E6%BD%AE%E5%BC%8F%E6%BB%B7%E6%B0%B4%E9%B5%9D-%E8%B1%AC%E8%85%B3",
-    "timestamp": "2026-12-14T10:48:11.855Z",
     "strategy": ".content-card__main"
   }
 ];
