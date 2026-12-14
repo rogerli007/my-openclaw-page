@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T20:21:42.870Z
+// Last updated: 2026-12-14T20:33:23.193Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美參議員致函科技巨頭擴大調查　質疑藉捐款白宮宴會廳換利益",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260520/1133579641227972608098316.jpeg/rPqFamz_Q4Avn8tT3kWvb1bwVvt9frPQupFl5LqRZeQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421845/%E7%BE%8E%E5%8F%83%E8%AD%B0%E5%93%A1%E8%87%B4%E5%87%BD%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E6%93%B4%E5%A4%A7%E8%AA%BF%E6%9F%A5-%E8%B3%AA%E7%96%91%E8%97%89%E6%8D%90%E6%AC%BE%E7%99%BD%E5%AE%AE%E5%AE%B4%E6%9C%83%E5%BB%B3%E6%8F%9B%E5%88%A9%E7%9B%8A",
+    "timestamp": "2026-12-14T20:33:23.193Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪從害羞少女變「棟篤笑」高手：命運推動改行轉型",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209279688141180928412307.jpeg/FLsc4l0ZpcV9afIm7q3kC45C1A90SrvSlUx59JVMefQ",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421824/%E6%9C%89%E7%89%87-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%80%86%E7%B7%9A%E6%92%9E%E5%B7%A5%E7%A8%8B%E8%BB%8A%E8%B5%B7%E7%81%AB-%E5%85%A9%E4%BA%BA%E7%8D%B2%E6%95%91%E4%B8%80%E4%B9%98%E5%AE%A2%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1",
     "timestamp": "2026-12-14T15:01:32.436Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "J Cup到底有多重？寫真女星七川楓測無胸體重　前後差距讓她驚呼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116578084294656270183.png/YqhoTwVq9zcszGrWAEyQ9l2vuJPXeVt_AtqO2wLajts?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421569/j-cup%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%87%8D-%E5%AF%AB%E7%9C%9F%E5%A5%B3%E6%98%9F%E4%B8%83%E5%B7%9D%E6%A5%93%E6%B8%AC%E7%84%A1%E8%83%B8%E9%AB%94%E9%87%8D-%E5%89%8D%E5%BE%8C%E5%B7%AE%E8%B7%9D%E8%AE%93%E5%A5%B9%E9%A9%9A%E5%91%BC",
-    "timestamp": "2026-12-14T14:46:53.154Z",
     "strategy": ".content-card__main"
   }
 ];
