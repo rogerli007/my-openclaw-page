@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T05:03:30.716Z
+// Last updated: 2026-12-14T05:24:06.545Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "爆旋陀螺BEYBLADE X世錦賽2027移師香港！以往賽制/組別/參賽資格",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209133188983558144038216.jpeg/HaNZMCaq82r69pSiE91szj3pcUHqDwEpffa9FH32vRQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60421538/%E7%88%86%E6%97%8B%E9%99%80%E8%9E%BAbeyblade-x%E4%B8%96%E9%8C%A6%E8%B3%BD2027%E7%A7%BB%E5%B8%AB%E9%A6%99%E6%B8%AF-%E4%BB%A5%E5%BE%80%E8%B3%BD%E5%88%B6-%E7%B5%84%E5%88%A5-%E5%8F%83%E8%B3%BD%E8%B3%87%E6%A0%BC",
+    "timestamp": "2026-12-14T05:24:06.545Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荃灣Cafe推介7大｜早餐咖啡店／坐得耐／自家烘焙　1間開到23:30",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209026285704318976649520.jpeg/ewjDFLBN2ZhVo7PAyInRVmDF3DJnrbs7-mLbdfpi23U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421466/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E7%A8%8D%E6%B6%BC-%E6%97%A5%E9%96%93%E4%B9%BE%E7%87%A5%E6%9C%80%E9%AB%9823%E5%BA%A6",
     "timestamp": "2026-12-13T22:20:22.323Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "甘肅清晨發生5.8級地震　震央深度10公里",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209019102920708096687214.jpeg/UoDWmKR15wM8VIatAL_a2gdCqRxngGUDqwwXa6sMF2s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421475/%E7%94%98%E8%82%85%E6%B8%85%E6%99%A8%E7%99%BC%E7%94%9F5-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%A4%AE%E6%B7%B1%E5%BA%A610%E5%85%AC%E9%87%8C",
-    "timestamp": "2026-12-13T21:58:57.240Z",
     "strategy": ".content-card__main"
   }
 ];
