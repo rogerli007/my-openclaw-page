@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T21:45:45.322Z
+// Last updated: 2026-12-14T21:59:34.275Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜歐美多國促俄方結束俄烏戰爭　普京：須先確認烏政府合法性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209364423697764352570134.jpeg/OWppbiQV1yXR-UA06CUmT-DO0TValNQbeLEPr3ixD68?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421844/g20-%E6%AD%90%E7%BE%8E%E5%A4%9A%E5%9C%8B%E4%BF%83%E4%BF%84%E6%96%B9%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%99%AE%E4%BA%AC-%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%94%BF%E5%BA%9C%E5%90%88%E6%B3%95%E6%80%A7",
+    "timestamp": "2026-12-14T21:59:34.275Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜歐美多國促俄方結束俄烏戰爭　普京：須先確認烏政府合法性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
     "timestamp": "2026-12-14T16:23:34.581Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Viu聖誕片單｜《好搭檔2》張娜拉審判出軌　《大逃脫》挑戰怪談",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209257027449131008196825.jpeg/U6fSoaCoqOUxrcYOsHlIqEFukgJxr7NZdp377Xad--0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421802/viu%E8%81%96%E8%AA%95%E7%89%87%E5%96%AE-%E5%A5%BD%E6%90%AD%E6%AA%942-%E5%BC%B5%E5%A8%9C%E6%8B%89%E5%AF%A9%E5%88%A4%E5%87%BA%E8%BB%8C-%E5%A4%A7%E9%80%83%E8%84%AB-%E6%8C%91%E6%88%B0%E6%80%AA%E8%AB%87",
-    "timestamp": "2026-12-14T15:48:52.893Z",
     "strategy": ".content-card__main"
   }
 ];
