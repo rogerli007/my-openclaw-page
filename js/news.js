@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T11:22:17.582Z
+// Last updated: 2026-12-14T11:35:38.826Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李澤楷金髮女伴再起底｜IG疑似晒同一愛犬　二人早於年半前已互動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209223291143720960536402.jpeg/gRLq-Qjq1K3LDN7Z4WW9e7rpPcFNRgM672660O9uutA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421784/%E6%9D%8E%E6%BE%A4%E6%A5%B7%E9%87%91%E9%AB%AE%E5%A5%B3%E4%BC%B4%E5%86%8D%E8%B5%B7%E5%BA%95-ig%E7%96%91%E4%BC%BC%E6%99%92%E5%90%8C%E4%B8%80%E6%84%9B%E7%8A%AC-%E4%BA%8C%E4%BA%BA%E6%97%A9%E6%96%BC%E5%B9%B4%E5%8D%8A%E5%89%8D%E5%B7%B2%E4%BA%92%E5%8B%95",
+    "timestamp": "2026-12-14T11:35:38.826Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李澤楷金髮女伴再起底｜IG疑似晒同一愛犬　二人早於年半前已互動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209105551020003328524639.jpeg/9RYV3XNyLRZ6Ch8JYU0dF1mZNQfHb0pnbxmvYm8Zr2I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60420058/%E9%95%B7%E5%A3%BD%E7%A7%98%E8%A8%A3-%E7%95%A5%E8%82%A5%E6%9B%B4%E9%95%B7%E5%A3%BD-%E9%86%AB%E6%8F%AD%E9%95%B7%E8%80%85%E9%BB%83%E9%87%91bmi-%E7%87%9F%E9%A4%8A%E4%B8%8D%E8%89%AF%E7%97%87%E7%8B%80-%E9%A4%8A%E8%82%893%E6%8B%9B",
     "timestamp": "2026-12-14T03:26:46.570Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20峰會恐18年來首無聯合宣言　特朗普關稅遭中國巴西等多國抵制",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421495/g20%E5%B3%B0%E6%9C%83%E6%81%9018%E5%B9%B4%E4%BE%86%E9%A6%96%E7%84%A1%E8%81%AF%E5%90%88%E5%AE%A3%E8%A8%80-%E7%89%B9%E6%9C%97%E6%99%AE%E9%97%9C%E7%A8%85%E9%81%AD%E4%B8%AD%E5%9C%8B%E5%B7%B4%E8%A5%BF%E7%AD%89%E5%A4%9A%E5%9C%8B%E6%8A%B5%E5%88%B6",
-    "timestamp": "2026-12-14T02:52:45.755Z",
     "strategy": ".content-card__main"
   }
 ];
