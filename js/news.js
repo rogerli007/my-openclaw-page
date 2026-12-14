@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T00:43:32.390Z
+// Last updated: 2026-12-14T01:15:16.592Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "智能馬桶冬季不再「凍屁股」　選購注意3大關鍵　自動翻蓋沒必要",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208092351642210304517804.jpeg/JsJ0UhJadkXKQ5siNt6Iy5G0P3UGnD2ncRtdIisbXSI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60420077/%E6%99%BA%E8%83%BD%E9%A6%AC%E6%A1%B6%E5%86%AC%E5%AD%A3%E4%B8%8D%E5%86%8D-%E5%87%8D%E5%B1%81%E8%82%A1-%E9%81%B8%E8%B3%BC%E6%B3%A8%E6%84%8F3%E5%A4%A7%E9%97%9C%E9%8D%B5-%E8%87%AA%E5%8B%95%E7%BF%BB%E8%93%8B%E6%B2%92%E5%BF%85%E8%A6%81",
+    "timestamp": "2026-12-14T01:15:16.592Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌凌晨的士切線撞私家車　21歲私家車男司機吹爆波　涉醉駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
     "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
     "timestamp": "2026-12-13T19:30:05.091Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
-    "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
-    "timestamp": "2026-12-13T19:19:16.499Z",
     "strategy": ".content-card__main"
   }
 ];
