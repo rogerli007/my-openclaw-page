@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T10:22:18.233Z
+// Last updated: 2026-12-14T10:48:11.855Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新皇崗口岸地鐵1站直達赤尾｜內地買餸攻略 必買潮式滷水鵝、豬腳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209214966838595584731850.jpeg/95_VrdOVXma4XBvgAyQQ4fTEepRMk-Ub5ttKVObbSlQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60421702/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%9C%B0%E9%90%B51%E7%AB%99%E7%9B%B4%E9%81%94%E8%B5%A4%E5%B0%BE-%E5%85%A7%E5%9C%B0%E8%B2%B7%E9%A4%B8%E6%94%BB%E7%95%A5-%E5%BF%85%E8%B2%B7%E6%BD%AE%E5%BC%8F%E6%BB%B7%E6%B0%B4%E9%B5%9D-%E8%B1%AC%E8%85%B3",
+    "timestamp": "2026-12-14T10:48:11.855Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Meta平台大癱瘓打擊廣告商業運作　公司：問題已解決",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261020/1189309786718474240249760.jpeg/uFsz789y2bgi2Ha6rPViNNMBNqb8lYffY9f2g2PX9oM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421485/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E9%BB%83%E5%B4%A2%E6%93%AC%E6%B8%9B%E6%8C%81%E5%A5%97%E7%8F%BE%E8%BF%916-8%E5%84%84-%E5%BD%AD%E5%8D%9A%E6%9B%BE%E9%BB%9E%E5%90%8D%E6%8D%B2%E5%85%A5%E8%A3%9C%E7%A8%85%E6%BD%AE",
     "timestamp": "2026-12-14T01:57:38.100Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "此刻的生活｜唐嫣孭¥8萬房貸借¥60萬予恩人遭騙　新居秒變爛尾樓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208845199812333568402179.png/h_jN6tsM14UDrJtsVQ2nOR2cyM3i-0If49v5LePb-S0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421394/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB-%E5%94%90%E5%AB%A3%E5%AD%AD-8%E8%90%AC%E6%88%BF%E8%B2%B8%E5%80%9F-60%E8%90%AC%E4%BA%88%E6%81%A9%E4%BA%BA%E9%81%AD%E9%A8%99-%E6%96%B0%E5%B1%85%E7%A7%92%E8%AE%8A%E7%88%9B%E5%B0%BE%E6%A8%93",
-    "timestamp": "2026-12-14T01:39:42.160Z",
     "strategy": ".content-card__main"
   }
 ];
