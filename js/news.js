@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T22:59:29.562Z
+// Last updated: 2026-12-14T23:20:48.650Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "褪黑素糖當零食？女大生連食2月失眠惡化　醫拆「天然無害」迷思",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209122526861463552057819.png/yYajQdMvbwtLIYGnb0dMFo2vm58RITTlqVWDpKlVg6Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421501/%E8%A4%AA%E9%BB%91%E7%B4%A0%E7%B3%96%E7%95%B6%E9%9B%B6%E9%A3%9F-%E5%A5%B3%E5%A4%A7%E7%94%9F%E9%80%A3%E9%A3%9F2%E6%9C%88%E5%A4%B1%E7%9C%A0%E6%83%A1%E5%8C%96-%E9%86%AB%E6%8B%86-%E5%A4%A9%E7%84%B6%E7%84%A1%E5%AE%B3-%E8%BF%B7%E6%80%9D",
+    "timestamp": "2026-12-14T23:20:48.650Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜盧拉不點名批評特朗普　稱戰爭及關稅損全球經濟",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209315807935336448081746.jpeg/1sZRUEoeCqdu7wGhD4EzfQTPGlJb3rK8tqf7ILan-yA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421834/g20-%E7%BF%92%E8%BF%91%E5%B9%B3-%E4%BF%9D%E8%AD%B7%E4%B8%BB%E7%BE%A9%E7%84%A1%E5%8A%A9%E7%AB%B6%E7%88%AD%E5%8A%9B-%E5%90%84%E5%9C%8B%E7%99%BC%E5%B1%95%E8%97%8D%E5%9C%96%E5%8F%AF%E7%9B%B8%E4%BA%92%E5%B0%8D%E6%8E%A5",
     "timestamp": "2026-12-14T17:32:10.940Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神2｜李爾晨暗戀11年終深情表白想企身邊　陳星妤送星燈叫傻瓜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208926992225800192758213.jpeg/3Bd5lWMAYXwEF8HJOkreKoonohHQbeUVBCCn7gQgp-4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421455/%E5%A5%B3%E7%A5%9E2-%E6%9D%8E%E7%88%BE%E6%99%A8%E6%9A%97%E6%88%8011%E5%B9%B4%E7%B5%82%E6%B7%B1%E6%83%85%E8%A1%A8%E7%99%BD%E6%83%B3%E4%BC%81%E8%BA%AB%E9%82%8A-%E9%99%B3%E6%98%9F%E5%A6%A4%E9%80%81%E6%98%9F%E7%87%88%E5%8F%AB%E5%82%BB%E7%93%9C",
-    "timestamp": "2026-12-14T17:20:48.654Z",
     "strategy": ".content-card__main"
   }
 ];
