@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T22:20:32.900Z
+// Last updated: 2026-12-14T22:32:11.823Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜侯城2：0勝熱刺　升上第6位",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209385107144577024726148.jpeg/_5MMkS7ElI902pIkx_GJTJZurEKJwpVFoejbCKHo2wg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421848/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E2-0%E5%8B%9D%E7%86%B1%E5%88%BA-%E5%8D%87%E4%B8%8A%E7%AC%AC6%E4%BD%8D",
+    "timestamp": "2026-12-14T22:32:11.823Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日漸轉多雲最高22度　未來一兩日早晚清涼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
     "timestamp": "2026-12-14T16:48:53.302Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車CAM直擊｜大埔公路保時捷高速逆線撼工程車　鏟上圍欄起火",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
-    "timestamp": "2026-12-14T16:37:46.909Z",
     "strategy": ".content-card__main"
   }
 ];
