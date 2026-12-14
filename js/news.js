@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T03:26:46.570Z
+// Last updated: 2026-12-14T03:54:47.026Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WAIC 2027 │聚焦機械人產業應用　冼超舜：AI助推香港新型工業化",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207688627140694016491502.jpeg/VszxCQQDuO9EXFquqhBjWstSxhjzO_idUa_D7lGvw-4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60421272/waic-2027-%E8%81%9A%E7%84%A6%E6%A9%9F%E6%A2%B0%E4%BA%BA%E7%94%A2%E6%A5%AD%E6%87%89%E7%94%A8-%E5%86%BC%E8%B6%85%E8%88%9C-ai%E5%8A%A9%E6%8E%A8%E9%A6%99%E6%B8%AF%E6%96%B0%E5%9E%8B%E5%B7%A5%E6%A5%AD%E5%8C%96",
+    "timestamp": "2026-12-14T03:54:47.026Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長壽秘訣｜略肥更長壽？醫揭長者黃金BMI＋營養不良症狀＋養肉3招",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250815/1033057996294590464765193.jpeg/wF_12fWdBto3Fzyr8idzZ00YXVeTzQaWZbSRBUy0kQU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421473/%E8%AD%A6%E8%B1%A1%E5%B1%B1%E9%82%A8%E6%88%AA%E6%9F%A5%E7%A7%81%E5%AE%B6%E8%BB%8A-%E6%90%9C%E5%87%BA6%E5%85%8B%E5%8F%AF%E5%8D%A1%E5%9B%A0-38%E6%AD%B2%E7%94%B7%E6%B6%89%E8%97%8F%E6%AF%92%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-13T20:59:21.392Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英媒：中美元首會晤在即　兩國AI對話陷入停滯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421470/%E8%8B%B1%E5%AA%92-%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%9C%83%E6%99%A4%E5%9C%A8%E5%8D%B3-%E5%85%A9%E5%9C%8Bai%E5%B0%8D%E8%A9%B1%E9%99%B7%E5%85%A5%E5%81%9C%E6%BB%AF",
-    "timestamp": "2026-12-13T20:40:39.262Z",
     "strategy": ".content-card__main"
   }
 ];
