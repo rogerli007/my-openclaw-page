@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T15:22:10.710Z
+// Last updated: 2026-12-14T15:36:25.648Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中年好聲音4｜尹景順許雲妮返大馬開騷　孖師兄王鄭浚仁同台飆歌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209237580927733760495167.jpeg/5-4qmb9UKCQ1ZNMxSx7psHXK17nzKT48Sxb670sW-u8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421780/%E4%B8%AD%E5%B9%B4%E5%A5%BD%E8%81%B2%E9%9F%B34-%E5%B0%B9%E6%99%AF%E9%A0%86%E8%A8%B1%E9%9B%B2%E5%A6%AE%E8%BF%94%E5%A4%A7%E9%A6%AC%E9%96%8B%E9%A8%B7-%E5%AD%96%E5%B8%AB%E5%85%84%E7%8E%8B%E9%84%AD%E6%B5%9A%E4%BB%81%E5%90%8C%E5%8F%B0%E9%A3%86%E6%AD%8C",
+    "timestamp": "2026-12-14T15:36:25.648Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "歌神許冠傑2027年4月紅館連開3場個唱　門票580元起12.18優先搶飛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189084937850880125064.jpeg/rKmR3bZZAhHujTXwchNtrpGHtEC3MvSadUAsnXVALJ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421711/%E6%B5%B7%E9%97%9C%E7%BE%85%E6%B9%96%E7%AE%A1%E5%88%B6%E7%AB%99%E6%8B%9848%E6%AD%B2%E6%8A%B5%E6%B8%AF%E5%85%A7%E5%9C%B0%E7%94%B7-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E8%97%8F%E4%B8%80%E9%9A%BB%E5%85%94%E4%BB%94%E5%80%BC-2000",
     "timestamp": "2026-12-14T09:02:31.055Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港01經濟高峰論壇｜浸大林子傑：家族辦可成初創「耐心資本」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209170333404368896407326.jpeg/8qk19-EcYc1BNnvqCQBGEFz2o3oEw4wqEbVM1TS1TNU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421671/%E9%A6%99%E6%B8%AF01%E7%B6%93%E6%BF%9F%E9%AB%98%E5%B3%B0%E8%AB%96%E5%A3%87-%E6%B5%B8%E5%A4%A7%E6%9E%97%E5%AD%90%E5%82%91-%E5%AE%B6%E6%97%8F%E8%BE%A6%E5%8F%AF%E6%88%90%E5%88%9D%E5%89%B5-%E8%80%90%E5%BF%83%E8%B3%87%E6%9C%AC",
-    "timestamp": "2026-12-14T08:27:48.848Z",
     "strategy": ".content-card__main"
   }
 ];
