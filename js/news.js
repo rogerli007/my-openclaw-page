@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T14:46:53.154Z
+// Last updated: 2026-12-14T15:01:32.436Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜大埔公路保時捷逆線撞工程車起火　兩人獲救一乘客當場死亡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209279688141180928412307.jpeg/FLsc4l0ZpcV9afIm7q3kC45C1A90SrvSlUx59JVMefQ",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421824/%E6%9C%89%E7%89%87-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%80%86%E7%B7%9A%E6%92%9E%E5%B7%A5%E7%A8%8B%E8%BB%8A%E8%B5%B7%E7%81%AB-%E5%85%A9%E4%BA%BA%E7%8D%B2%E6%95%91%E4%B8%80%E4%B9%98%E5%AE%A2%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1",
+    "timestamp": "2026-12-14T15:01:32.436Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "J Cup到底有多重？寫真女星七川楓測無胸體重　前後差距讓她驚呼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260212/1098622087389515776523867.png/xi8apgXCjV70HWBDNEzLihEYy_YYHGkcg0s0-oNLNPo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60419145/%E5%AF%84email%E5%89%AF%E6%9C%AC%E8%A6%81%E8%B7%9F%E8%81%B7%E4%BD%8D%E6%8E%92%E5%85%88%E5%BE%8C-%E7%B6%B2%E6%B0%91%E6%8E%80%E8%81%B7%E5%A0%B4%E7%A6%AE%E5%84%80%E6%BF%80%E8%BE%AF-%E9%99%846%E5%A4%A7%E9%9B%BB%E9%83%B5%E5%9C%B0%E9%9B%B7",
     "timestamp": "2026-12-14T08:04:25.657Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "工展會美食2026直擊｜10大推介！爆汁海膽包/$10鮑魚/$50佛跳牆",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209171767336112128203719.jpeg/rt-nrb8_IjO519FQ_2zJK8Dj3WXMtfV2dnLs2XZy7Nk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420991/%E5%B7%A5%E5%B1%95%E6%9C%83%E7%BE%8E%E9%A3%9F2026%E7%9B%B4%E6%93%8A-10%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%88%86%E6%B1%81%E6%B5%B7%E8%86%BD%E5%8C%85-10%E9%AE%91%E9%AD%9A-50%E4%BD%9B%E8%B7%B3%E7%89%86",
-    "timestamp": "2026-12-14T07:45:07.030Z",
     "strategy": ".content-card__main"
   }
 ];
