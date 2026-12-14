@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T16:59:43.517Z
+// Last updated: 2026-12-14T17:20:48.654Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女神2｜李爾晨暗戀11年終深情表白想企身邊　陳星妤送星燈叫傻瓜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208926992225800192758213.jpeg/3Bd5lWMAYXwEF8HJOkreKoonohHQbeUVBCCn7gQgp-4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421455/%E5%A5%B3%E7%A5%9E2-%E6%9D%8E%E7%88%BE%E6%99%A8%E6%9A%97%E6%88%8011%E5%B9%B4%E7%B5%82%E6%B7%B1%E6%83%85%E8%A1%A8%E7%99%BD%E6%83%B3%E4%BC%81%E8%BA%AB%E9%82%8A-%E9%99%B3%E6%98%9F%E5%A6%A4%E9%80%81%E6%98%9F%E7%87%88%E5%8F%AB%E5%82%BB%E7%93%9C",
+    "timestamp": "2026-12-14T17:20:48.654Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "甘肅5.8級地震｜災區所有道路全部搶通　電力及通信基本恢復",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209223291143720960536402.jpeg/gRLq-Qjq1K3LDN7Z4WW9e7rpPcFNRgM672660O9uutA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421784/%E6%9D%8E%E6%BE%A4%E6%A5%B7%E9%87%91%E9%AB%AE%E5%A5%B3%E4%BC%B4%E5%86%8D%E8%B5%B7%E5%BA%95-ig%E7%96%91%E4%BC%BC%E6%99%92%E5%90%8C%E4%B8%80%E6%84%9B%E7%8A%AC-%E4%BA%8C%E4%BA%BA%E6%97%A9%E6%96%BC%E5%B9%B4%E5%8D%8A%E5%89%8D%E5%B7%B2%E4%BA%92%E5%8B%95",
     "timestamp": "2026-12-14T11:22:17.582Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新皇崗口岸地鐵1站直達赤尾｜內地買餸攻略 必買潮式滷水鵝、豬腳",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209214966838595584731850.jpeg/95_VrdOVXma4XBvgAyQQ4fTEepRMk-Ub5ttKVObbSlQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60421702/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%9C%B0%E9%90%B51%E7%AB%99%E7%9B%B4%E9%81%94%E8%B5%A4%E5%B0%BE-%E5%85%A7%E5%9C%B0%E8%B2%B7%E9%A4%B8%E6%94%BB%E7%95%A5-%E5%BF%85%E8%B2%B7%E6%BD%AE%E5%BC%8F%E6%BB%B7%E6%B0%B4%E9%B5%9D-%E8%B1%AC%E8%85%B3",
-    "timestamp": "2026-12-14T10:59:24.071Z",
     "strategy": ".content-card__main"
   }
 ];
