@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T17:32:10.940Z
+// Last updated: 2026-12-14T17:46:25.171Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄宣布聖誕新年停火3次　每次48小時",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206445771839246336253106.jpeg/sRFIkf_6EC-CHfQdwb1mjEgc339ZyWOtVsCdOVbAnTk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421836/%E4%BF%84%E5%AE%A3%E5%B8%83%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB3%E6%AC%A1-%E6%AF%8F%E6%AC%A148%E5%B0%8F%E6%99%82",
+    "timestamp": "2026-12-14T17:46:25.171Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜習近平：保護主義無助競爭力　各國發展藍圖可相互對接",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3777907/org/b758b3b46f8ebb250660e0df41102869.jpg/iee6M5HE9GH8CZdPwS1MKXk2NKB84vVhGOZITzLmSE8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421782/%E5%85%AC%E4%B8%BB%E9%81%93%E5%A4%A9%E6%A9%8B-%E5%A4%8F%E6%84%A8%E9%81%93%E7%AD%89%E6%98%8E%E5%B9%B4%E9%87%8D%E9%8B%AA-%E8%B7%AF%E6%94%BF%E7%BD%B2%E5%BC%95%E6%96%B0%E7%89%A9%E6%96%99%E5%BB%B6%E5%A3%BD%E5%91%BD-%E6%B8%9B%E5%99%AA%E9%9F%B3",
     "timestamp": "2026-12-14T11:47:50.906Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李澤楷金髮女伴再起底｜IG疑似晒同一愛犬　二人早於年半前已互動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209223291143720960536402.jpeg/gRLq-Qjq1K3LDN7Z4WW9e7rpPcFNRgM672660O9uutA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421784/%E6%9D%8E%E6%BE%A4%E6%A5%B7%E9%87%91%E9%AB%AE%E5%A5%B3%E4%BC%B4%E5%86%8D%E8%B5%B7%E5%BA%95-ig%E7%96%91%E4%BC%BC%E6%99%92%E5%90%8C%E4%B8%80%E6%84%9B%E7%8A%AC-%E4%BA%8C%E4%BA%BA%E6%97%A9%E6%96%BC%E5%B9%B4%E5%8D%8A%E5%89%8D%E5%B7%B2%E4%BA%92%E5%8B%95",
-    "timestamp": "2026-12-14T11:35:38.826Z",
     "strategy": ".content-card__main"
   }
 ];
