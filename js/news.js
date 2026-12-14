@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T18:23:06.898Z
+// Last updated: 2026-12-14T18:38:55.240Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
+    "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
+    "timestamp": "2026-12-14T18:38:55.240Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209246330875023360938507.jpeg/JKfx_L0I-hRAGWUyjBc-fAXxYgsBzw3IqoejGqqHoxo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421804/%E6%B6%89%E9%96%93%E8%AB%9C%E7%BD%AA%E9%81%AD%E5%88%A4%E5%9B%9A3%E5%B9%B4%E5%8D%8A-%E6%97%A5%E7%B1%8D%E8%A3%BD%E8%97%A5%E5%BB%A0%E9%AB%98%E7%AE%A1%E5%88%91%E6%BB%BF%E5%87%BA%E7%8D%84",
     "timestamp": "2026-12-14T12:54:46.901Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌新豐中心爆炸．意外一刻有片｜中層噴巨火球　玻璃碎伴水飛濺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209239584408342528245679.png/RjNCi_7ZZqPSLMpgZ4PznDbCrjOUP5k542oonsZqKJ4",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421796/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E6%84%8F%E5%A4%96%E4%B8%80%E5%88%BB%E6%9C%89%E7%89%87-%E4%B8%AD%E5%B1%A4%E5%99%B4%E5%B7%A8%E7%81%AB%E7%90%83-%E7%8E%BB%E7%92%83%E7%A2%8E%E4%BC%B4%E6%B0%B4%E9%A3%9B%E6%BF%BA",
-    "timestamp": "2026-12-14T12:28:21.454Z",
     "strategy": ".content-card__main"
   }
 ];
