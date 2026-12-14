@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T11:47:50.906Z
+// Last updated: 2026-12-14T11:59:36.135Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "公主道天橋、夏愨道等明年重鋪　路政署引新物料延壽命、減噪音",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3777907/org/b758b3b46f8ebb250660e0df41102869.jpg/iee6M5HE9GH8CZdPwS1MKXk2NKB84vVhGOZITzLmSE8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421782/%E5%85%AC%E4%B8%BB%E9%81%93%E5%A4%A9%E6%A9%8B-%E5%A4%8F%E6%84%A8%E9%81%93%E7%AD%89%E6%98%8E%E5%B9%B4%E9%87%8D%E9%8B%AA-%E8%B7%AF%E6%94%BF%E7%BD%B2%E5%BC%95%E6%96%B0%E7%89%A9%E6%96%99%E5%BB%B6%E5%A3%BD%E5%91%BD-%E6%B8%9B%E5%99%AA%E9%9F%B3",
+    "timestamp": "2026-12-14T11:59:36.135Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "公主道天橋、夏愨道等明年重鋪　路政署引新物料延壽命、減噪音",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208753191001264128207165.jpeg/-qzFKsGfD1nuAXBduzTFeDOCACRdNxRY8NGmE9XRphM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421483/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E5%91%A8%E6%80%9D%E5%82%91%E6%8C%87%E7%8F%BE%E5%A0%B4%E7%92%B0%E5%A2%83%E5%A0%AA%E6%86%82-%E7%96%91%E6%AD%BB%E8%80%85%E7%84%A1%E9%96%93%E6%96%B7%E5%B7%A5%E4%BD%9C%E9%81%8E%E5%8B%9E",
     "timestamp": "2026-12-14T04:05:27.059Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "WAIC 2027 │聚焦機械人產業應用　冼超舜：AI助推香港新型工業化",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207688627140694016491502.jpeg/VszxCQQDuO9EXFquqhBjWstSxhjzO_idUa_D7lGvw-4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60421272/waic-2027-%E8%81%9A%E7%84%A6%E6%A9%9F%E6%A2%B0%E4%BA%BA%E7%94%A2%E6%A5%AD%E6%87%89%E7%94%A8-%E5%86%BC%E8%B6%85%E8%88%9C-ai%E5%8A%A9%E6%8E%A8%E9%A6%99%E6%B8%AF%E6%96%B0%E5%9E%8B%E5%B7%A5%E6%A5%AD%E5%8C%96",
-    "timestamp": "2026-12-14T03:54:47.026Z",
     "strategy": ".content-card__main"
   }
 ];
