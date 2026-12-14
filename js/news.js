@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T14:23:43.235Z
+// Last updated: 2026-12-14T14:39:56.236Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "J Cup到底有多重？寫真女星七川楓測無胸體重　前後差距讓她驚呼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116578084294656270183.png/YqhoTwVq9zcszGrWAEyQ9l2vuJPXeVt_AtqO2wLajts?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60421569/j-cup%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%87%8D-%E5%AF%AB%E7%9C%9F%E5%A5%B3%E6%98%9F%E4%B8%83%E5%B7%9D%E6%A5%93%E6%B8%AC%E7%84%A1%E8%83%B8%E9%AB%94%E9%87%8D-%E5%89%8D%E5%BE%8C%E5%B7%AE%E8%B7%9D%E8%AE%93%E5%A5%B9%E9%A9%9A%E5%91%BC",
+    "timestamp": "2026-12-14T14:39:56.236Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "越南國家主席蘇林赴邁阿密　批准建特朗普大廈　料成河內最高建築",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208107377421717504547089.jpeg/5p7LprdtWHe6qY9bSs43uO8Bgu9Q-1riDEhRCgxIUQo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60319994/%E6%B7%B1%E5%9C%B3%E5%86%AC%E5%AD%A3%E5%A5%BD%E5%8E%BB%E8%99%95-%E4%BA%94%E5%A4%A7%E5%85%AC%E5%9C%92%E8%B3%9E%E8%90%BD%E7%BE%BD%E6%9D%89-%E7%B4%85%E9%BB%83%E7%9B%B8%E9%96%93%E5%80%92%E6%98%A0%E6%B9%96%E4%B8%AD%E5%AE%9B%E5%A6%82%E6%B2%B9%E7%95%AB",
     "timestamp": "2026-12-14T07:12:41.029Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財｜表弟發長文淚訴　11歲幼子抵美送別：爸爸去了很遠的地方",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209137251565441024985017.jpeg/pu1Kg8OLBCgvaO62xskXHUkhgFsSZAx5cCHvk3Ah75M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421591/%E6%A2%81%E5%82%91%E8%B2%A1-%E8%A1%A8%E5%BC%9F%E7%99%BC%E9%95%B7%E6%96%87%E6%B7%9A%E8%A8%B4-11%E6%AD%B2%E5%B9%BC%E5%AD%90%E6%8A%B5%E7%BE%8E%E9%80%81%E5%88%A5-%E7%88%B8%E7%88%B8%E5%8E%BB%E4%BA%86%E5%BE%88%E9%81%A0%E7%9A%84%E5%9C%B0%E6%96%B9",
-    "timestamp": "2026-12-14T05:40:36.927Z",
     "strategy": ".content-card__main"
   }
 ];
