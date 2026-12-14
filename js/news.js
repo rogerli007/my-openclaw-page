@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T07:12:41.029Z
+// Last updated: 2026-12-14T07:45:07.030Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "工展會美食2026直擊｜10大推介！爆汁海膽包/$10鮑魚/$50佛跳牆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209171767336112128203719.jpeg/rt-nrb8_IjO519FQ_2zJK8Dj3WXMtfV2dnLs2XZy7Nk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420991/%E5%B7%A5%E5%B1%95%E6%9C%83%E7%BE%8E%E9%A3%9F2026%E7%9B%B4%E6%93%8A-10%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%88%86%E6%B1%81%E6%B5%B7%E8%86%BD%E5%8C%85-10%E9%AE%91%E9%AD%9A-50%E4%BD%9B%E8%B7%B3%E7%89%86",
+    "timestamp": "2026-12-14T07:45:07.030Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳冬季好去處｜五大公園賞落羽杉　紅黃相間倒映湖中宛如油畫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209033871643906048832061.jpeg/EI-PZZINhUohROLBXjcr53SzFYaI8IZb9ksYqPZLGKg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421476/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%89%8D%E7%B8%BD%E7%90%86%E9%A6%AC%E4%B8%81%E9%80%9D%E4%B8%96%E4%BA%AB%E5%B9%B488%E6%AD%B2-%E8%B2%A1%E9%95%B7%E4%BB%BB%E5%85%A7%E6%8E%A8%E5%8B%95%E5%89%B5%E7%AB%8Bg20",
     "timestamp": "2026-12-13T22:59:18.460Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜榜尾大戰曼聯1:2負水晶宮  普捷天奴拒怪責希雲犯錯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209030345609973760012786.jpeg/vEv0kpWIYvD0xqP5do-MIxv28qaFzS6bfUpMBn1KTAY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421477/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E5%B0%BE%E5%A4%A7%E6%88%B0%E6%9B%BC%E8%81%AF1-2%E8%B2%A0%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%99%AE%E6%8D%B7%E5%A4%A9%E5%A5%B4%E6%8B%92%E6%80%AA%E8%B2%AC%E5%B8%8C%E9%9B%B2%E7%8A%AF%E9%8C%AF",
-    "timestamp": "2026-12-13T22:45:34.891Z",
     "strategy": ".content-card__main"
   }
 ];
