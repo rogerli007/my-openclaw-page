@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T08:27:48.848Z
+// Last updated: 2026-12-14T09:02:31.055Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海關羅湖管制站拘48歲抵港內地男　揭行李藏一隻兔仔值$2000",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189084937850880125064.jpeg/rKmR3bZZAhHujTXwchNtrpGHtEC3MvSadUAsnXVALJ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421711/%E6%B5%B7%E9%97%9C%E7%BE%85%E6%B9%96%E7%AE%A1%E5%88%B6%E7%AB%99%E6%8B%9848%E6%AD%B2%E6%8A%B5%E6%B8%AF%E5%85%A7%E5%9C%B0%E7%94%B7-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E8%97%8F%E4%B8%80%E9%9A%BB%E5%85%94%E4%BB%94%E5%80%BC-2000",
+    "timestamp": "2026-12-14T09:02:31.055Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港01經濟高峰論壇｜浸大林子傑：家族辦可成初創「耐心資本」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209054053980442624794210.jpeg/PEOZGBHdaPWDzySPGLToSA1jYQUylIWrfrxN9H68TfQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420600/jbl-easysing-mic-mini-duo%E5%AF%A6%E6%B8%AC-ai%E6%B6%88%E9%99%A4%E5%8E%9F%E5%94%B1%E5%85%BC%E6%8B%8D%E7%89%87%E6%94%B6%E9%9F%B32%E5%90%881%E5%8A%9F%E8%83%BD",
     "timestamp": "2026-12-13T23:58:59.592Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港姐亞軍施宇琪低調簽紙結婚　高大俊朗劍橋學霸老公正面曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208902900785352704823059.jpeg/sLbzgUI37CGVHDLSNBzkfP0LDA9FvzBLJVfhmSVX4Zk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421401/%E6%B8%AF%E5%A7%90%E4%BA%9E%E8%BB%8D%E6%96%BD%E5%AE%87%E7%90%AA%E4%BD%8E%E8%AA%BF%E7%B0%BD%E7%B4%99%E7%B5%90%E5%A9%9A-%E9%AB%98%E5%A4%A7%E4%BF%8A%E6%9C%97%E5%8A%8D%E6%A9%8B%E5%AD%B8%E9%9C%B8%E8%80%81%E5%85%AC%E6%AD%A3%E9%9D%A2%E6%9B%9D%E5%85%89",
-    "timestamp": "2026-12-13T23:45:40.800Z",
     "strategy": ".content-card__main"
   }
 ];
