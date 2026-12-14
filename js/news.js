@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T10:48:11.855Z
+// Last updated: 2026-12-14T10:59:24.071Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新皇崗口岸地鐵1站直達赤尾｜內地買餸攻略 必買潮式滷水鵝、豬腳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209214966838595584731850.jpeg/95_VrdOVXma4XBvgAyQQ4fTEepRMk-Ub5ttKVObbSlQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60421702/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E5%9C%B0%E9%90%B51%E7%AB%99%E7%9B%B4%E9%81%94%E8%B5%A4%E5%B0%BE-%E5%85%A7%E5%9C%B0%E8%B2%B7%E9%A4%B8%E6%94%BB%E7%95%A5-%E5%BF%85%E8%B2%B7%E6%BD%AE%E5%BC%8F%E6%BB%B7%E6%B0%B4%E9%B5%9D-%E8%B1%AC%E8%85%B3",
+    "timestamp": "2026-12-14T10:59:24.071Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新皇崗口岸地鐵1站直達赤尾｜內地買餸攻略 必買潮式滷水鵝、豬腳",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209090201331175424813642.png/5mJ2Yc5pj3mdEAMDO5MMXkOEShphBAoCRGE68URhOvE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60420730/%E9%95%B7%E8%80%85%E4%B8%8B%E5%8D%88%E8%8C%B6%E5%84%AA%E6%83%A015%E5%A4%A7-%E7%BE%8E%E5%BF%838%E6%8A%98-%E5%A4%A7%E5%AE%B6%E6%A8%82%E6%B8%9B-3-%E8%AD%9A%E4%BB%94-%E4%B8%80%E7%B2%A5%E9%BA%B5%E9%80%81%E7%86%B1%E9%A3%B2",
     "timestamp": "2026-12-14T02:28:12.640Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "拼多多黃崢擬減持套現近6.8億　彭博曾點名捲入補稅潮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261020/1189309786718474240249760.jpeg/uFsz789y2bgi2Ha6rPViNNMBNqb8lYffY9f2g2PX9oM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421485/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E9%BB%83%E5%B4%A2%E6%93%AC%E6%B8%9B%E6%8C%81%E5%A5%97%E7%8F%BE%E8%BF%916-8%E5%84%84-%E5%BD%AD%E5%8D%9A%E6%9B%BE%E9%BB%9E%E5%90%8D%E6%8D%B2%E5%85%A5%E8%A3%9C%E7%A8%85%E6%BD%AE",
-    "timestamp": "2026-12-14T01:57:38.100Z",
     "strategy": ".content-card__main"
   }
 ];
