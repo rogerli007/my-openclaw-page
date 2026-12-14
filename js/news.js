@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T09:02:31.055Z
+// Last updated: 2026-12-14T09:27:00.113Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "啟德明年一月辦兩日大型社區嘉年華　逾60項活動推廣全民運動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189671637094400890514.png/kVrslG7s6755dMlzUvfoA3EGNyaPArs4TPPHIUzzxyE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421714/%E5%95%9F%E5%BE%B7%E6%98%8E%E5%B9%B4%E4%B8%80%E6%9C%88%E8%BE%A6%E5%85%A9%E6%97%A5%E5%A4%A7%E5%9E%8B%E7%A4%BE%E5%8D%80%E5%98%89%E5%B9%B4%E8%8F%AF-%E9%80%BE60%E9%A0%85%E6%B4%BB%E5%8B%95%E6%8E%A8%E5%BB%A3%E5%85%A8%E6%B0%91%E9%81%8B%E5%8B%95",
+    "timestamp": "2026-12-14T09:27:00.113Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海關羅湖管制站拘48歲抵港內地男　揭行李藏一隻兔仔值$2000",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260105/1084967752290013184107623.jpeg/Bj2NvWO2BYJO3XkiNRdf_iRhzbBvktEo7Nbqi8nW6os?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421478/%E8%91%B5%E6%B6%8C%E5%87%8C%E6%99%A8%E7%9A%84%E5%A3%AB%E5%88%87%E7%B7%9A%E6%92%9E%E7%A7%81%E5%AE%B6%E8%BB%8A-21%E6%AD%B2%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%94%B7%E5%8F%B8%E6%A9%9F%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-14T00:43:32.390Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "JBL EasySing Mic Mini Duo實測｜AI消除原唱兼拍片收音2合1功能",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209054053980442624794210.jpeg/PEOZGBHdaPWDzySPGLToSA1jYQUylIWrfrxN9H68TfQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420600/jbl-easysing-mic-mini-duo%E5%AF%A6%E6%B8%AC-ai%E6%B6%88%E9%99%A4%E5%8E%9F%E5%94%B1%E5%85%BC%E6%8B%8D%E7%89%87%E6%94%B6%E9%9F%B32%E5%90%881%E5%8A%9F%E8%83%BD",
-    "timestamp": "2026-12-13T23:58:59.592Z",
     "strategy": ".content-card__main"
   }
 ];
