@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T21:59:34.275Z
+// Last updated: 2026-12-14T22:20:32.900Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日漸轉多雲最高22度　未來一兩日早晚清涼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209389035655663616452368.jpeg/OFz_hwm4WJWwHm_QRWbl5qLEoocadEtAFENmsRRDZrE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421833/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%BC%B8%E8%BD%89%E5%A4%9A%E9%9B%B2%E6%9C%80%E9%AB%9822%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E6%97%A9%E6%99%9A%E6%B8%85%E6%B6%BC",
+    "timestamp": "2026-12-14T22:20:32.900Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜歐美多國促俄方結束俄烏戰爭　普京：須先確認烏政府合法性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
     "timestamp": "2026-12-14T16:37:46.909Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車CAM直擊｜大埔保時捷高速逆線撼工程車　鏟上圍欄起火",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
-    "timestamp": "2026-12-14T16:23:34.581Z",
     "strategy": ".content-card__main"
   }
 ];
