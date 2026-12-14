@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T20:46:19.728Z
+// Last updated: 2026-12-14T21:21:04.732Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜歐美多國促俄方結束俄烏戰爭　普京：須先確認烏政府合法性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209364423697764352570134.jpeg/OWppbiQV1yXR-UA06CUmT-DO0TValNQbeLEPr3ixD68?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421844/g20-%E6%AD%90%E7%BE%8E%E5%A4%9A%E5%9C%8B%E4%BF%83%E4%BF%84%E6%96%B9%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%99%AE%E4%BA%AC-%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%94%BF%E5%BA%9C%E5%90%88%E6%B3%95%E6%80%A7",
+    "timestamp": "2026-12-14T21:21:04.732Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美參議員致函科技巨頭擴大調查　質疑藉捐款白宮宴會廳換利益",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209237580927733760495167.jpeg/5-4qmb9UKCQ1ZNMxSx7psHXK17nzKT48Sxb670sW-u8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421780/%E4%B8%AD%E5%B9%B4%E5%A5%BD%E8%81%B2%E9%9F%B34-%E5%B0%B9%E6%99%AF%E9%A0%86%E8%A8%B1%E9%9B%B2%E5%A6%AE%E8%BF%94%E5%A4%A7%E9%A6%AC%E9%96%8B%E9%A8%B7-%E5%AD%96%E5%B8%AB%E5%85%84%E7%8E%8B%E9%84%AD%E6%B5%9A%E4%BB%81%E5%90%8C%E5%8F%B0%E9%A3%86%E6%AD%8C",
     "timestamp": "2026-12-14T15:36:25.648Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "歌神許冠傑2027年4月紅館連開3場個唱　門票580元起12.18優先搶飛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209245699049263104581794.jpeg/5taq9XrdjSiy2J_hUso_JArYq8U2swU5H4mdbB-JnWw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421798/%E6%AD%8C%E7%A5%9E%E8%A8%B1%E5%86%A0%E5%82%912027%E5%B9%B44%E6%9C%88%E7%B4%85%E9%A4%A8%E9%80%A3%E9%96%8B3%E5%A0%B4%E5%80%8B%E5%94%B1-%E9%96%80%E7%A5%A8580%E5%85%83%E8%B5%B712-18%E5%84%AA%E5%85%88%E6%90%B6%E9%A3%9B",
-    "timestamp": "2026-12-14T15:22:10.710Z",
     "strategy": ".content-card__main"
   }
 ];
