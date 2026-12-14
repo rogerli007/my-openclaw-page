@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T17:20:48.654Z
+// Last updated: 2026-12-14T17:32:10.940Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜習近平：保護主義無助競爭力　各國發展藍圖可相互對接",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209315807935336448081746.jpeg/1sZRUEoeCqdu7wGhD4EzfQTPGlJb3rK8tqf7ILan-yA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421834/g20-%E7%BF%92%E8%BF%91%E5%B9%B3-%E4%BF%9D%E8%AD%B7%E4%B8%BB%E7%BE%A9%E7%84%A1%E5%8A%A9%E7%AB%B6%E7%88%AD%E5%8A%9B-%E5%90%84%E5%9C%8B%E7%99%BC%E5%B1%95%E8%97%8D%E5%9C%96%E5%8F%AF%E7%9B%B8%E4%BA%92%E5%B0%8D%E6%8E%A5",
+    "timestamp": "2026-12-14T17:32:10.940Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女神2｜李爾晨暗戀11年終深情表白想企身邊　陳星妤送星燈叫傻瓜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209223291143720960536402.jpeg/gRLq-Qjq1K3LDN7Z4WW9e7rpPcFNRgM672660O9uutA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421784/%E6%9D%8E%E6%BE%A4%E6%A5%B7%E9%87%91%E9%AB%AE%E5%A5%B3%E4%BC%B4%E5%86%8D%E8%B5%B7%E5%BA%95-ig%E7%96%91%E4%BC%BC%E6%99%92%E5%90%8C%E4%B8%80%E6%84%9B%E7%8A%AC-%E4%BA%8C%E4%BA%BA%E6%97%A9%E6%96%BC%E5%B9%B4%E5%8D%8A%E5%89%8D%E5%B7%B2%E4%BA%92%E5%8B%95",
     "timestamp": "2026-12-14T11:35:38.826Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李澤楷金髮女伴再起底｜IG疑似晒同一愛犬　二人早於年半前已互動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209223291143720960536402.jpeg/gRLq-Qjq1K3LDN7Z4WW9e7rpPcFNRgM672660O9uutA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421784/%E6%9D%8E%E6%BE%A4%E6%A5%B7%E9%87%91%E9%AB%AE%E5%A5%B3%E4%BC%B4%E5%86%8D%E8%B5%B7%E5%BA%95-ig%E7%96%91%E4%BC%BC%E6%99%92%E5%90%8C%E4%B8%80%E6%84%9B%E7%8A%AC-%E4%BA%8C%E4%BA%BA%E6%97%A9%E6%96%BC%E5%B9%B4%E5%8D%8A%E5%89%8D%E5%B7%B2%E4%BA%92%E5%8B%95",
-    "timestamp": "2026-12-14T11:22:17.582Z",
     "strategy": ".content-card__main"
   }
 ];
