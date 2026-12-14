@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T04:05:27.059Z
+// Last updated: 2026-12-14T04:25:26.475Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國稱俄羅斯可能加劇俄烏戰爭　升級對北約網絡攻擊及破壞行動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209116958612525056458197.jpeg/SwPMPTNJ56KTyvoU2zuRkhkYn1D6bpeBNfoJATX6CQE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421555/%E8%8B%B1%E5%9C%8B%E7%A8%B1%E4%BF%84%E7%BE%85%E6%96%AF%E5%8F%AF%E8%83%BD%E5%8A%A0%E5%8A%87%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E5%8D%87%E7%B4%9A%E5%B0%8D%E5%8C%97%E7%B4%84%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E5%8F%8A%E7%A0%B4%E5%A3%9E%E8%A1%8C%E5%8B%95",
+    "timestamp": "2026-12-14T04:25:26.475Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長沙灣道地盤工傷｜周思傑指現場環境堪憂　疑死者無間斷工作過勞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209001660555202560109437.jpeg/sYWFTI1QkZJqhwM1aaFCNjJzItUvPBeXgIYeyYCGHsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421472/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%BD%9C%E5%AE%A21-2%E4%B8%8D%E6%95%B5%E6%A6%9C%E5%B0%BE%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%9C%AA%E8%83%BD%E8%84%AB%E9%9B%A2%E9%99%8D%E7%8F%AD%E5%8D%80",
     "timestamp": "2026-12-13T21:30:47.739Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯作客1：2不敵榜尾水晶宮　 未能脫離降班區",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209001660555202560109437.jpeg/sYWFTI1QkZJqhwM1aaFCNjJzItUvPBeXgIYeyYCGHsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421472/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%BD%9C%E5%AE%A21-2%E4%B8%8D%E6%95%B5%E6%A6%9C%E5%B0%BE%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%9C%AA%E8%83%BD%E8%84%AB%E9%9B%A2%E9%99%8D%E7%8F%AD%E5%8D%80",
-    "timestamp": "2026-12-13T21:19:41.409Z",
     "strategy": ".content-card__main"
   }
 ];
