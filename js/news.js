@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T05:24:06.545Z
+// Last updated: 2026-12-14T05:40:36.927Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財｜表弟發長文淚訴　11歲幼子抵美送別：爸爸去了很遠的地方",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209137251565441024985017.jpeg/pu1Kg8OLBCgvaO62xskXHUkhgFsSZAx5cCHvk3Ah75M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421591/%E6%A2%81%E5%82%91%E8%B2%A1-%E8%A1%A8%E5%BC%9F%E7%99%BC%E9%95%B7%E6%96%87%E6%B7%9A%E8%A8%B4-11%E6%AD%B2%E5%B9%BC%E5%AD%90%E6%8A%B5%E7%BE%8E%E9%80%81%E5%88%A5-%E7%88%B8%E7%88%B8%E5%8E%BB%E4%BA%86%E5%BE%88%E9%81%A0%E7%9A%84%E5%9C%B0%E6%96%B9",
+    "timestamp": "2026-12-14T05:40:36.927Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "爆旋陀螺BEYBLADE X世錦賽2027移師香港！以往賽制/組別/參賽資格",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209026285704318976649520.jpeg/ewjDFLBN2ZhVo7PAyInRVmDF3DJnrbs7-mLbdfpi23U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421466/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E7%A8%8D%E6%B6%BC-%E6%97%A5%E9%96%93%E4%B9%BE%E7%87%A5%E6%9C%80%E9%AB%9823%E5%BA%A6",
     "timestamp": "2026-12-13T22:30:51.361Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日大致天晴　早上稍涼　日間乾燥最高23度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209026285704318976649520.jpeg/ewjDFLBN2ZhVo7PAyInRVmDF3DJnrbs7-mLbdfpi23U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421466/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%97%A9%E4%B8%8A%E7%A8%8D%E6%B6%BC-%E6%97%A5%E9%96%93%E4%B9%BE%E7%87%A5%E6%9C%80%E9%AB%9823%E5%BA%A6",
-    "timestamp": "2026-12-13T22:20:22.323Z",
     "strategy": ".content-card__main"
   }
 ];
