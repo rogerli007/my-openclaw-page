@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T01:57:38.100Z
+// Last updated: 2026-12-14T02:28:12.640Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長者下午茶優惠15大｜美心8折／大家樂減$3／譚仔、一粥麵送熱飲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209090201331175424813642.png/5mJ2Yc5pj3mdEAMDO5MMXkOEShphBAoCRGE68URhOvE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60420730/%E9%95%B7%E8%80%85%E4%B8%8B%E5%8D%88%E8%8C%B6%E5%84%AA%E6%83%A015%E5%A4%A7-%E7%BE%8E%E5%BF%838%E6%8A%98-%E5%A4%A7%E5%AE%B6%E6%A8%82%E6%B8%9B-3-%E8%AD%9A%E4%BB%94-%E4%B8%80%E7%B2%A5%E9%BA%B5%E9%80%81%E7%86%B1%E9%A3%B2",
+    "timestamp": "2026-12-14T02:28:12.640Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "拼多多黃崢擬減持套現近6.8億　彭博曾點名捲入補稅潮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102519562047488034196.jpeg/oyD9z8RM7OQ2gx2IzBsrsIVoaeE6XaE-rs4C3a7OAt0",
     "url": "https://www.hk01.com/01TV/60420892/%E6%9B%BE%E8%A6%8B%E5%BE%90%E5%B0%8F%E9%B3%B3-%E5%8A%89%E9%B3%B3%E5%B1%8F%E5%B7%A8%E5%B9%85%E6%B5%B7%E5%A0%B1-%E6%9C%B1%E5%92%AA%E5%92%AA%E6%86%B6%E6%B2%B9%E9%BA%BB%E5%9C%B0%E8%8F%AF%E7%9B%9B%E9%A0%93%E9%85%92%E6%A8%93",
     "timestamp": "2026-12-13T20:21:35.519Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪首赴香港登台契機：旺角愛群歌劇院唱給長者聽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208102523798294528146328.jpeg/UMxxo2FJns19JrDZejXLgvYEr1RBo45USgvHbEoLx2w",
-    "url": "https://www.hk01.com/01TV/60420891/%E6%9C%B1%E5%92%AA%E5%92%AA%E9%A6%96%E8%B5%B4%E9%A6%99%E6%B8%AF%E7%99%BB%E5%8F%B0%E5%A5%91%E6%A9%9F-%E6%97%BA%E8%A7%92%E6%84%9B%E7%BE%A4%E6%AD%8C%E5%8A%87%E9%99%A2%E5%94%B1%E7%B5%A6%E9%95%B7%E8%80%85%E8%81%BD",
-    "timestamp": "2026-12-13T19:59:19.906Z",
     "strategy": ".content-card__main"
   }
 ];
