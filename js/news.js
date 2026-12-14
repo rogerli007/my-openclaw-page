@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T04:43:36.683Z
+// Last updated: 2026-12-14T05:03:30.716Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "荃灣Cafe推介7大｜早餐咖啡店／坐得耐／自家烘焙　1間開到23:30",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209127298242973696371548.jpeg/HuPRqHKrqA3vI402Lj8MqFhTv0VLdtviHURVGh1EVRo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420536/%E8%8D%83%E7%81%A3cafe%E6%8E%A8%E4%BB%8B7%E5%A4%A7-%E6%97%A9%E9%A4%90%E5%92%96%E5%95%A1%E5%BA%97-%E5%9D%90%E5%BE%97%E8%80%90-%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99-1%E9%96%93%E9%96%8B%E5%88%B023-30",
+    "timestamp": "2026-12-14T05:03:30.716Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "GTA 6傳遭內地平台全面禁播　知情人士：無進口版號遊戲不可直播",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209019102920708096687214.jpeg/UoDWmKR15wM8VIatAL_a2gdCqRxngGUDqwwXa6sMF2s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421475/%E7%94%98%E8%82%85%E6%B8%85%E6%99%A8%E7%99%BC%E7%94%9F5-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%A4%AE%E6%B7%B1%E5%BA%A610%E5%85%AC%E9%87%8C",
     "timestamp": "2026-12-13T21:58:57.240Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "甘肅清晨發生5.8級地震　震央深度10公里",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209019102920708096687214.jpeg/UoDWmKR15wM8VIatAL_a2gdCqRxngGUDqwwXa6sMF2s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421475/%E7%94%98%E8%82%85%E6%B8%85%E6%99%A8%E7%99%BC%E7%94%9F5-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%A4%AE%E6%B7%B1%E5%BA%A610%E5%85%AC%E9%87%8C",
-    "timestamp": "2026-12-13T21:45:27.665Z",
     "strategy": ".content-card__main"
   }
 ];
