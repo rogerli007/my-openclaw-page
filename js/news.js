@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T17:59:41.264Z
+// Last updated: 2026-12-14T18:23:06.898Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
+    "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
+    "timestamp": "2026-12-14T18:23:06.898Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警聯入境處油尖區掃黃反黑工　拘34男女　最細17歲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209239584408342528245679.png/RjNCi_7ZZqPSLMpgZ4PznDbCrjOUP5k542oonsZqKJ4",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421796/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E6%84%8F%E5%A4%96%E4%B8%80%E5%88%BB%E6%9C%89%E7%89%87-%E4%B8%AD%E5%B1%A4%E5%99%B4%E5%B7%A8%E7%81%AB%E7%90%83-%E7%8E%BB%E7%92%83%E7%A2%8E%E4%BC%B4%E6%B0%B4%E9%A3%9B%E6%BF%BA",
     "timestamp": "2026-12-14T12:28:21.454Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "公主道天橋、夏愨道等明年重鋪　路政署引新物料延壽命、減噪音",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3777907/org/b758b3b46f8ebb250660e0df41102869.jpg/iee6M5HE9GH8CZdPwS1MKXk2NKB84vVhGOZITzLmSE8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421782/%E5%85%AC%E4%B8%BB%E9%81%93%E5%A4%A9%E6%A9%8B-%E5%A4%8F%E6%84%A8%E9%81%93%E7%AD%89%E6%98%8E%E5%B9%B4%E9%87%8D%E9%8B%AA-%E8%B7%AF%E6%94%BF%E7%BD%B2%E5%BC%95%E6%96%B0%E7%89%A9%E6%96%99%E5%BB%B6%E5%A3%BD%E5%91%BD-%E6%B8%9B%E5%99%AA%E9%9F%B3",
-    "timestamp": "2026-12-14T11:59:36.135Z",
     "strategy": ".content-card__main"
   }
 ];
