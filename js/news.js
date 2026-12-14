@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T04:25:26.475Z
+// Last updated: 2026-12-14T04:43:36.683Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "GTA 6傳遭內地平台全面禁播　知情人士：無進口版號遊戲不可直播",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60421549/gta-6%E5%82%B3%E9%81%AD%E5%85%A7%E5%9C%B0%E5%B9%B3%E5%8F%B0%E5%85%A8%E9%9D%A2%E7%A6%81%E6%92%AD-%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB-%E7%84%A1%E9%80%B2%E5%8F%A3%E7%89%88%E8%99%9F%E9%81%8A%E6%88%B2%E4%B8%8D%E5%8F%AF%E7%9B%B4%E6%92%AD",
+    "timestamp": "2026-12-14T04:43:36.683Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國稱俄羅斯可能加劇俄烏戰爭　升級對北約網絡攻擊及破壞行動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209019102920708096687214.jpeg/UoDWmKR15wM8VIatAL_a2gdCqRxngGUDqwwXa6sMF2s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421475/%E7%94%98%E8%82%85%E6%B8%85%E6%99%A8%E7%99%BC%E7%94%9F5-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%A4%AE%E6%B7%B1%E5%BA%A610%E5%85%AC%E9%87%8C",
     "timestamp": "2026-12-13T21:45:27.665Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯作客1：2不敵榜尾水晶宮　 未能脫離降班區",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209001660555202560109437.jpeg/sYWFTI1QkZJqhwM1aaFCNjJzItUvPBeXgIYeyYCGHsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421472/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%BD%9C%E5%AE%A21-2%E4%B8%8D%E6%95%B5%E6%A6%9C%E5%B0%BE%E6%B0%B4%E6%99%B6%E5%AE%AE-%E6%9C%AA%E8%83%BD%E8%84%AB%E9%9B%A2%E9%99%8D%E7%8F%AD%E5%8D%80",
-    "timestamp": "2026-12-13T21:30:47.739Z",
     "strategy": ".content-card__main"
   }
 ];
