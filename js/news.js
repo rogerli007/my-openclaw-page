@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T16:23:34.581Z
+// Last updated: 2026-12-14T16:37:46.909Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車CAM直擊｜大埔公路保時捷高速逆線撼工程車　鏟上圍欄起火",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
+    "timestamp": "2026-12-14T16:37:46.909Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車CAM直擊｜大埔保時捷高速逆線撼工程車　鏟上圍欄起火",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189701244686336534782.jpeg/do6hBYTPgqcq6mooHbI6ckCZokksDJa6KEu4oyhLuKM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421713/meta%E5%B9%B3%E5%8F%B0%E5%A4%A7%E7%99%B1%E7%98%93%E6%89%93%E6%93%8A%E5%BB%A3%E5%91%8A%E5%95%86%E6%A5%AD%E9%81%8B%E4%BD%9C-%E5%85%AC%E5%8F%B8-%E5%95%8F%E9%A1%8C%E5%B7%B2%E8%A7%A3%E6%B1%BA",
     "timestamp": "2026-12-14T10:22:18.233Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌新豐中心爆炸｜內部照片曝光　升降機門變形移位　假天花倒塌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209200514122649600540371.png/TSMDhcVFMFtQxFzcYI-ad_JkvAWqh5SfQIZNokCGTaI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421743/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E5%85%A7%E9%83%A8%E7%85%A7%E7%89%87%E6%9B%9D%E5%85%89-%E5%8D%87%E9%99%8D%E6%A9%9F%E9%96%80%E8%AE%8A%E5%BD%A2%E7%A7%BB%E4%BD%8D-%E5%81%87%E5%A4%A9%E8%8A%B1%E5%80%92%E5%A1%8C",
-    "timestamp": "2026-12-14T09:51:55.236Z",
     "strategy": ".content-card__main"
   }
 ];
