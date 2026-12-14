@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T22:32:11.823Z
+// Last updated: 2026-12-14T22:46:23.566Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜檢方曝CCTV片還原始末：疑犯揮拳扯帽挑釁　再狂毆死者",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209395558641307648413057.jpeg/ksDmWUYaRjPbqmeLaxPix5nHF4pm3GEEuWSYErlkmBI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421846/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E6%AA%A2%E6%96%B9%E6%9B%9Dcctv%E7%89%87%E9%82%84%E5%8E%9F%E5%A7%8B%E6%9C%AB-%E7%96%91%E7%8A%AF%E6%8F%AE%E6%8B%B3%E6%89%AF%E5%B8%BD%E6%8C%91%E9%87%81-%E5%86%8D%E7%8B%82%E6%AF%86%E6%AD%BB%E8%80%85",
+    "timestamp": "2026-12-14T22:46:23.566Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜侯城2：0勝熱刺　升上第6位",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209308972603936768067231.jpeg/o_MQ6k6oVuYeW-HlVYQ-KJPkFnWmpTCE1iTkkNYk5JA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421831/%E7%94%98%E8%82%855-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E7%81%BD%E5%8D%80%E6%89%80%E6%9C%89%E9%81%93%E8%B7%AF%E5%85%A8%E9%83%A8%E6%90%B6%E9%80%9A-%E9%9B%BB%E5%8A%9B%E5%8F%8A%E9%80%9A%E4%BF%A1%E5%9F%BA%E6%9C%AC%E6%81%A2%E5%BE%A9",
     "timestamp": "2026-12-14T16:59:43.517Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車CAM直擊｜大埔公路保時捷高速逆線撼工程車　鏟上圍欄起火",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209298221579374592832610.png/oQwDs7UTjZNw9jNYhrg7DpQAxFHTFwzdkD5CqJA-Qqg",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421830/%E8%BB%8Acam%E7%9B%B4%E6%93%8A-%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E9%AB%98%E9%80%9F%E9%80%86%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A-%E9%8F%9F%E4%B8%8A%E5%9C%8D%E6%AC%84%E8%B5%B7%E7%81%AB",
-    "timestamp": "2026-12-14T16:48:53.302Z",
     "strategy": ".content-card__main"
   }
 ];
