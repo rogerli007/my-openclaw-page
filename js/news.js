@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T09:51:55.236Z
+// Last updated: 2026-12-14T10:22:18.233Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Meta平台大癱瘓打擊廣告商業運作　公司：問題已解決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209189701244686336534782.jpeg/do6hBYTPgqcq6mooHbI6ckCZokksDJa6KEu4oyhLuKM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421713/meta%E5%B9%B3%E5%8F%B0%E5%A4%A7%E7%99%B1%E7%98%93%E6%89%93%E6%93%8A%E5%BB%A3%E5%91%8A%E5%95%86%E6%A5%AD%E9%81%8B%E4%BD%9C-%E5%85%AC%E5%8F%B8-%E5%95%8F%E9%A1%8C%E5%B7%B2%E8%A7%A3%E6%B1%BA",
+    "timestamp": "2026-12-14T10:22:18.233Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌新豐中心爆炸｜內部照片曝光　升降機門變形移位　假天花倒塌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208845199812333568402179.png/h_jN6tsM14UDrJtsVQ2nOR2cyM3i-0If49v5LePb-S0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60421394/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB-%E5%94%90%E5%AB%A3%E5%AD%AD-8%E8%90%AC%E6%88%BF%E8%B2%B8%E5%80%9F-60%E8%90%AC%E4%BA%88%E6%81%A9%E4%BA%BA%E9%81%AD%E9%A8%99-%E6%96%B0%E5%B1%85%E7%A7%92%E8%AE%8A%E7%88%9B%E5%B0%BE%E6%A8%93",
     "timestamp": "2026-12-14T01:39:42.160Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "智能馬桶冬季不再「凍屁股」　選購注意3大關鍵　自動翻蓋沒必要",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208092351642210304517804.jpeg/JsJ0UhJadkXKQ5siNt6Iy5G0P3UGnD2ncRtdIisbXSI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60420077/%E6%99%BA%E8%83%BD%E9%A6%AC%E6%A1%B6%E5%86%AC%E5%AD%A3%E4%B8%8D%E5%86%8D-%E5%87%8D%E5%B1%81%E8%82%A1-%E9%81%B8%E8%B3%BC%E6%B3%A8%E6%84%8F3%E5%A4%A7%E9%97%9C%E9%8D%B5-%E8%87%AA%E5%8B%95%E7%BF%BB%E8%93%8B%E6%B2%92%E5%BF%85%E8%A6%81",
-    "timestamp": "2026-12-14T01:15:16.592Z",
     "strategy": ".content-card__main"
   }
 ];
