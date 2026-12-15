@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T01:51:42.320Z
+// Last updated: 2026-12-15T02:26:51.577Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王菲無預警推出全新EP《是名王菲》  六首歌與張亞東再度合作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209448887627026432542306.jpeg/2dj1Ie3rL1tzrY6gb_K12vUwWHE6v4PzOXNMTjlzTE4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421880/%E7%8E%8B%E8%8F%B2%E7%84%A1%E9%A0%90%E8%AD%A6%E6%8E%A8%E5%87%BA%E5%85%A8%E6%96%B0ep-%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-%E5%85%AD%E9%A6%96%E6%AD%8C%E8%88%87%E5%BC%B5%E4%BA%9E%E6%9D%B1%E5%86%8D%E5%BA%A6%E5%90%88%E4%BD%9C",
+    "timestamp": "2026-12-15T02:26:51.577Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜會場遍布特朗普自家品牌　場外放4.6米高個人金銅像迎賓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
     "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
     "timestamp": "2026-12-14T18:46:40.806Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
-    "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
-    "timestamp": "2026-12-14T18:38:55.240Z",
     "strategy": ".content-card__main"
   }
 ];
