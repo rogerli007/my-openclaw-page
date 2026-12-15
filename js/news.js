@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T06:31:09.188Z
+// Last updated: 2026-12-15T07:00:09.452Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "柴灣基利路單位58歲男暈倒屋內　送院後不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261113/1197783630907183104460512.jpeg/q7PTfAiyFA8Pfe1sLWNv8fhF4a3kkZIvtEO-bI5Dvmw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422052/%E6%9F%B4%E7%81%A3%E5%9F%BA%E5%88%A9%E8%B7%AF%E5%96%AE%E4%BD%8D58%E6%AD%B2%E7%94%B7%E6%9A%88%E5%80%92%E5%B1%8B%E5%85%A7-%E9%80%81%E9%99%A2%E5%BE%8C%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-15T07:00:09.452Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌新豐中心爆炸｜部份單位未復電　毗鄰職員：成幢大廈震咗吓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209385107144577024726148.jpeg/_5MMkS7ElI902pIkx_GJTJZurEKJwpVFoejbCKHo2wg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60421848/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E2-0%E5%8B%9D%E7%86%B1%E5%88%BA-%E5%8D%87%E4%B8%8A%E7%AC%AC6%E4%BD%8D",
     "timestamp": "2026-12-14T22:32:11.823Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日漸轉多雲最高22度　未來一兩日早晚清涼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209389035655663616452368.jpeg/OFz_hwm4WJWwHm_QRWbl5qLEoocadEtAFENmsRRDZrE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421833/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%BC%B8%E8%BD%89%E5%A4%9A%E9%9B%B2%E6%9C%80%E9%AB%9822%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E6%97%A9%E6%99%9A%E6%B8%85%E6%B6%BC",
-    "timestamp": "2026-12-14T22:20:32.900Z",
     "strategy": ".content-card__main"
   }
 ];
