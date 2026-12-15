@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T17:46:31.637Z
+// Last updated: 2026-12-15T17:59:16.707Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
+    "timestamp": "2026-12-15T17:59:16.707Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209572417781895168078923.jpeg/LhSNE02ri3ppSyq6yGFl7M5zMbKdNYL8eGZBq3hmQas?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422196/%E5%8A%89%E5%98%89%E7%8E%B2%E7%8D%B2%E7%99%BE%E5%84%84%E5%90%8D%E5%AA%9B%E9%A6%AE%E8%A9%A0%E5%84%80%E6%85%B6%E7%94%9F-%E6%9D%8E%E6%BE%A4%E6%A5%B7%E4%BD%95%E8%B6%85%E7%93%8A%E5%87%BA%E5%B8%AD%E5%AE%8C%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A9%9A%E5%AE%B4%E8%B5%B4%E6%9C%83",
     "timestamp": "2026-12-15T11:21:23.323Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "eClass死機｜警方︰今早接報案列不誠實使用電腦罪　觀塘警區跟進",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209580316012843008796251.jpeg/PIBiSicGWKK8uk_Rm142BABaj4vOdZDVwRcxWcEXMVk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422223/eclass%E6%AD%BB%E6%A9%9F-%E8%AD%A6%E6%96%B9-%E4%BB%8A%E6%97%A9%E6%8E%A5%E5%A0%B1%E6%A1%88%E5%88%97%E4%B8%8D%E8%AA%A0%E5%AF%A6%E4%BD%BF%E7%94%A8%E9%9B%BB%E8%85%A6%E7%BD%AA-%E8%A7%80%E5%A1%98%E8%AD%A6%E5%8D%80%E8%B7%9F%E9%80%B2",
-    "timestamp": "2026-12-15T10:59:10.462Z",
     "strategy": ".content-card__main"
   }
 ];
