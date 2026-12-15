@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T22:59:27.942Z
+// Last updated: 2026-12-15T23:20:32.217Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本蓄水池底挖出「柯南」　疑1999年原畫 　專家清洗後已交鑑定",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209523142804901888158962.png/HDP0sYLMmftcaKkEFfGDvjnf7bALp6CMQr6FaEK-hWg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422025/%E6%97%A5%E6%9C%AC%E8%93%84%E6%B0%B4%E6%B1%A0%E5%BA%95%E6%8C%96%E5%87%BA-%E6%9F%AF%E5%8D%97-%E7%96%911999%E5%B9%B4%E5%8E%9F%E7%95%AB-%E5%B0%88%E5%AE%B6%E6%B8%85%E6%B4%97%E5%BE%8C%E5%B7%B2%E4%BA%A4%E9%91%91%E5%AE%9A",
+    "timestamp": "2026-12-15T23:20:32.217Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "古巴總統反對哥倫比亞斷交決定　斥屈從於美國孤立政策",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209669525251821568063241.jpeg/s6YMmOrBQrFkmarTGyhC-e7U0Qz0bTTusRI_ZbESP2U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422275/%E8%AD%A6%E9%BB%83%E5%A4%A7%E4%BB%99%E7%AB%B9%E5%9C%92%E5%8D%97%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%8E%83%E6%AF%92-%E6%88%AA%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A%E6%AA%A2-89%E8%90%AC%E8%B2%A8-55%E6%AD%B2%E7%94%B7%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-15T16:52:33.104Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港國際機場膺全球最佳機場　蟬聯全球最佳顧客體驗機場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260113/1087798286842204160975284.jpeg/4qe8JJmytPomuxWmKQC7IRJetPNAsooDV6bIzlemyM4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422271/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E8%86%BA%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E6%A9%9F%E5%A0%B4-%E8%9F%AC%E8%81%AF%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E9%A1%A7%E5%AE%A2%E9%AB%94%E9%A9%97%E6%A9%9F%E5%A0%B4",
-    "timestamp": "2026-12-15T16:39:50.692Z",
     "strategy": ".content-card__main"
   }
 ];
