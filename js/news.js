@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T11:21:23.323Z
+// Last updated: 2026-12-15T11:33:48.037Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門船工疑被帶鐵鈎纜繩擊中頭重創　歷兩次開腦手術留醫17日不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209584129172049920980126.jpeg/J618IWQ_V4Do3ch5FJS8Q6PL76hfV5vksIYgmLCGIJg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422236/%E5%B1%AF%E9%96%80%E8%88%B9%E5%B7%A5%E7%96%91%E8%A2%AB%E5%B8%B6%E9%90%B5%E9%88%8E%E7%BA%9C%E7%B9%A9%E6%93%8A%E4%B8%AD%E9%A0%AD%E9%87%8D%E5%89%B5-%E6%AD%B7%E5%85%A9%E6%AC%A1%E9%96%8B%E8%85%A6%E6%89%8B%E8%A1%93%E7%95%99%E9%86%AB17%E6%97%A5%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-15T11:33:48.037Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉嘉玲獲百億名媛馮詠儀慶生　李澤楷何超瓊出席完霍啟山婚宴赴會",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209463094015692800597041.jpeg/vvmMzEycdw04FSkjPj6xulgX1BbslON705WoV9OVqFc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421861/%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E8%BB%8A%E7%A6%8D-20%E6%AD%B2%E7%94%B7%E4%B9%98%E5%AE%A2%E7%95%B6%E5%A0%B4%E6%96%83%E5%91%BD-%E5%AE%B6%E4%BA%BA%E6%BF%80%E5%8B%95%E5%93%AD%E6%96%B7%E8%85%B8",
     "timestamp": "2026-12-15T03:42:25.389Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜特朗普率各國領袖大合照留念　俄羅斯外長獨缺席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209454209905201152863152.jpeg/9TUGftB8Jr8-ZX6HXmFqNf8jB5-6hk-R0tZDWNLWQ1g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421901/g20-%E7%89%B9%E6%9C%97%E6%99%AE%E7%8E%87%E5%90%84%E5%9C%8B%E9%A0%98%E8%A2%96%E5%A4%A7%E5%90%88%E7%85%A7%E7%95%99%E5%BF%B5-%E4%BF%84%E7%BE%85%E6%96%AF%E5%A4%96%E9%95%B7%E7%8D%A8%E7%BC%BA%E5%B8%AD",
-    "timestamp": "2026-12-15T03:24:53.368Z",
     "strategy": ".content-card__main"
   }
 ];
