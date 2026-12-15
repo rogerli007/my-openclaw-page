@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T01:10:58.891Z
+// Last updated: 2026-12-15T01:51:42.320Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜會場遍布特朗普自家品牌　場外放4.6米高個人金銅像迎賓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209442791059361792468237.jpeg/oXbSSYItwNrxY84dfpz1By0_TVSv_pQxcRF3zXERd80?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421872/g20-%E6%9C%83%E5%A0%B4%E9%81%8D%E5%B8%83%E7%89%B9%E6%9C%97%E6%99%AE%E8%87%AA%E5%AE%B6%E5%93%81%E7%89%8C-%E5%A0%B4%E5%A4%96%E6%94%BE4-6%E7%B1%B3%E9%AB%98%E5%80%8B%E4%BA%BA%E9%87%91%E9%8A%85%E5%83%8F%E8%BF%8E%E8%B3%93",
+    "timestamp": "2026-12-15T01:51:42.320Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李頴彰｜誰來定義香港新聞自由？莫讓政治偏見取代客觀事實",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
     "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
     "timestamp": "2026-12-14T18:38:55.240Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
-    "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
-    "timestamp": "2026-12-14T18:23:06.898Z",
     "strategy": ".content-card__main"
   }
 ];
