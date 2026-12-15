@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T02:26:51.577Z
+// Last updated: 2026-12-15T02:51:34.731Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城打擊包裹阻街本月下旬擴至全港　業界稱速遞派貨速度或減慢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209451007092723712039428.jpeg/2FJwqy9DJPMU8TxNshqf155W6PLy3cVWS3Fa1EtxWtQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421886/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E6%89%93%E6%93%8A%E5%8C%85%E8%A3%B9%E9%98%BB%E8%A1%97%E6%9C%AC%E6%9C%88%E4%B8%8B%E6%97%AC%E6%93%B4%E8%87%B3%E5%85%A8%E6%B8%AF-%E6%A5%AD%E7%95%8C%E7%A8%B1%E9%80%9F%E9%81%9E%E6%B4%BE%E8%B2%A8%E9%80%9F%E5%BA%A6%E6%88%96%E6%B8%9B%E6%85%A2",
+    "timestamp": "2026-12-15T02:51:34.731Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王菲無預警推出全新EP《是名王菲》  六首歌與張亞東再度合作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
     "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
     "timestamp": "2026-12-14T19:02:41.076Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪談夜總會會否遇危險：自嘲樣子純樸沒人感興趣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105646990299136896127.jpeg/OoZmg5gAvka2WgtHvS2f3bd7JJkeuQApMJcSPjCXEj4",
-    "url": "https://www.hk01.com/01TV/60420902/%E6%9C%B1%E5%92%AA%E5%92%AA%E8%AB%87%E5%A4%9C%E7%B8%BD%E6%9C%83%E6%9C%83%E5%90%A6%E9%81%87%E5%8D%B1%E9%9A%AA-%E8%87%AA%E5%98%B2%E6%A8%A3%E5%AD%90%E7%B4%94%E6%A8%B8%E6%B2%92%E4%BA%BA%E6%84%9F%E8%88%88%E8%B6%A3",
-    "timestamp": "2026-12-14T18:46:40.806Z",
     "strategy": ".content-card__main"
   }
 ];
