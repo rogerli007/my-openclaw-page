@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T21:46:34.690Z
+// Last updated: 2026-12-15T21:59:29.496Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-15T21:59:29.496Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209647301379756032192506.jpeg/-AN0DMD7JTGCxAk0pheVStsoIXFqP-sBDR5Giw0eRos?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422267/%E8%B7%A8%E9%83%A8%E9%96%80%E8%8D%83%E7%81%A3%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95-%E5%B9%B4%E7%B4%80%E6%9C%80%E8%BC%9522%E6%AD%B2",
     "timestamp": "2026-12-15T15:21:54.402Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普貿易戰逼反三國盟友？美媒：巴西加拿大墨西哥密謀合作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200749872957886464731946.jpeg/vIgs7YWjkolAPFkVZLj3B0hLoEA9uUfvtlZPoLZWT6A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422264/%E7%89%B9%E6%9C%97%E6%99%AE%E8%B2%BF%E6%98%93%E6%88%B0%E9%80%BC%E5%8F%8D%E4%B8%89%E5%9C%8B%E7%9B%9F%E5%8F%8B-%E7%BE%8E%E5%AA%92-%E5%B7%B4%E8%A5%BF%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%AF%86%E8%AC%80%E5%90%88%E4%BD%9C",
-    "timestamp": "2026-12-15T14:49:37.597Z",
     "strategy": ".content-card__main"
   }
 ];
