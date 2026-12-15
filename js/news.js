@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T21:59:29.496Z
+// Last updated: 2026-12-15T22:21:27.996Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英聯賽盃｜曼城5：0淘汰10人巴拉福特　晉級四強",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209746660545269760743615.jpeg/VDZ3k4iijvbmJiTq74t2choKsdugfDQLGcd6BhnHegY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422293/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%9B%BC%E5%9F%8E5-0%E6%B7%98%E6%B1%B010%E4%BA%BA%E5%B7%B4%E6%8B%89%E7%A6%8F%E7%89%B9-%E6%99%89%E7%B4%9A%E5%9B%9B%E5%BC%B7",
+    "timestamp": "2026-12-15T22:21:27.996Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209550890235596800412985.png/1_S_H8ueCTg42vEZab8hEzoU6Yk6SLJHbw1JSW8NSUk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422117/sj%E5%B4%94%E5%A7%8B%E6%BA%90%E8%A6%AA%E6%9A%B1%E6%91%9F%E6%8A%B1%E5%BD%AD%E4%BA%8E%E6%99%8F%E6%AF%8D%E5%96%8A-%E5%AA%BD%E5%AA%BD-%E9%9B%A3%E5%BF%9812%E5%B9%B4%E5%89%8D%E6%9A%96%E5%BF%83%E7%85%A7%E6%96%99%E6%81%A9%E6%83%85",
     "timestamp": "2026-12-15T15:48:12.298Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跨部門荃灣掃黃　6內地女被捕　年紀最輕22歲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209647301379756032192506.jpeg/-AN0DMD7JTGCxAk0pheVStsoIXFqP-sBDR5Giw0eRos?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422267/%E8%B7%A8%E9%83%A8%E9%96%80%E8%8D%83%E7%81%A3%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95-%E5%B9%B4%E7%B4%80%E6%9C%80%E8%BC%9522%E6%AD%B2",
-    "timestamp": "2026-12-15T15:21:54.402Z",
     "strategy": ".content-card__main"
   }
 ];
