@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T21:20:40.614Z
+// Last updated: 2026-12-15T21:32:06.555Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-15T21:32:06.555Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207089183680630784870294.jpeg/ikpTMh91JvNViK2G23gSw7zv9UW33sBEziInqM4iJ6g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422261/%E5%85%AD%E5%90%88%E5%BD%A912-17%E9%A0%AD%E7%8D%8E1900%E8%90%AC%E6%94%AA%E7%8F%A0%E5%89%8D%E6%94%BB%E7%95%A5-6%E5%80%8B%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC-2%E6%8B%9B%E5%A2%9E%E4%B8%AD%E7%8D%8E%E6%A9%9F%E6%9C%83",
     "timestamp": "2026-12-15T14:22:28.427Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "亞裔警衛隊成員波士頓遭種族辱罵襲擊　飛踢自衛兼護未婚妻｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209611647694409728295184.jpeg/E7Q4zG-NOVNsrwHVfKPGzN2J5cRMXLNaZvouDmb6Lg4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422252/%E4%BA%9E%E8%A3%94%E8%AD%A6%E8%A1%9B%E9%9A%8A%E6%88%90%E5%93%A1%E6%B3%A2%E5%A3%AB%E9%A0%93%E9%81%AD%E7%A8%AE%E6%97%8F%E8%BE%B1%E7%BD%B5%E8%A5%B2%E6%93%8A-%E9%A3%9B%E8%B8%A2%E8%87%AA%E8%A1%9B%E5%85%BC%E8%AD%B7%E6%9C%AA%E5%A9%9A%E5%A6%BB-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-15T13:49:01.535Z",
     "strategy": ".content-card__main"
   }
 ];
