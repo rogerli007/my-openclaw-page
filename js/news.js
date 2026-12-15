@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T22:46:51.847Z
+// Last updated: 2026-12-15T22:59:27.942Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "古巴總統反對哥倫比亞斷交決定　斥屈從於美國孤立政策",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260519/1133404862457843712583016.jpeg/ow7AOvUB04XWHOVKwvxXpauuRof5uqWL8qgcg_KoHIM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422297/%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1%E5%8F%8D%E5%B0%8D%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E6%96%B7%E4%BA%A4%E6%B1%BA%E5%AE%9A-%E6%96%A5%E5%B1%88%E5%BE%9E%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%AD%A4%E7%AB%8B%E6%94%BF%E7%AD%96",
+    "timestamp": "2026-12-15T22:59:27.942Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20峰會｜習近平籲保障能源通道暢通　稱發展AI應以人為本",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260113/1087798286842204160975284.jpeg/4qe8JJmytPomuxWmKQC7IRJetPNAsooDV6bIzlemyM4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422271/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E8%86%BA%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E6%A9%9F%E5%A0%B4-%E8%9F%AC%E8%81%AF%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E9%A1%A7%E5%AE%A2%E9%AB%94%E9%A9%97%E6%A9%9F%E5%A0%B4",
     "timestamp": "2026-12-15T16:39:50.692Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港國際機場膺全球最佳機場　蟬聯全球最佳顧客體驗機場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260113/1087798286842204160975284.jpeg/4qe8JJmytPomuxWmKQC7IRJetPNAsooDV6bIzlemyM4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422271/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E8%86%BA%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E6%A9%9F%E5%A0%B4-%E8%9F%AC%E8%81%AF%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E9%A1%A7%E5%AE%A2%E9%AB%94%E9%A9%97%E6%A9%9F%E5%A0%B4",
-    "timestamp": "2026-12-15T16:23:42.841Z",
     "strategy": ".content-card__main"
   }
 ];
