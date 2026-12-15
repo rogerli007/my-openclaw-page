@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T22:21:27.996Z
+// Last updated: 2026-12-15T22:46:51.847Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20峰會｜習近平籲保障能源通道暢通　稱發展AI應以人為本",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209748433527640064012956.jpeg/0EtFhxzqhbiIklDSbCJW_DCYpmZndSAzKd7F7Cnexew?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422294/g20%E5%B3%B0%E6%9C%83-%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B1%B2%E4%BF%9D%E9%9A%9C%E8%83%BD%E6%BA%90%E9%80%9A%E9%81%93%E6%9A%A2%E9%80%9A-%E7%A8%B1%E7%99%BC%E5%B1%95ai%E6%87%89%E4%BB%A5%E4%BA%BA%E7%82%BA%E6%9C%AC",
+    "timestamp": "2026-12-15T22:46:51.847Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英聯賽盃｜曼城5：0淘汰10人巴拉福特　晉級四強",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260113/1087798286842204160975284.jpeg/4qe8JJmytPomuxWmKQC7IRJetPNAsooDV6bIzlemyM4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422271/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E8%86%BA%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E6%A9%9F%E5%A0%B4-%E8%9F%AC%E8%81%AF%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E9%A1%A7%E5%AE%A2%E9%AB%94%E9%A9%97%E6%A9%9F%E5%A0%B4",
     "timestamp": "2026-12-15T16:23:42.841Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "SJ崔始源親暱摟抱彭于晏母喊「媽媽」　難忘12年前暖心照料恩情",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209550890235596800412985.png/1_S_H8ueCTg42vEZab8hEzoU6Yk6SLJHbw1JSW8NSUk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422117/sj%E5%B4%94%E5%A7%8B%E6%BA%90%E8%A6%AA%E6%9A%B1%E6%91%9F%E6%8A%B1%E5%BD%AD%E4%BA%8E%E6%99%8F%E6%AF%8D%E5%96%8A-%E5%AA%BD%E5%AA%BD-%E9%9B%A3%E5%BF%9812%E5%B9%B4%E5%89%8D%E6%9A%96%E5%BF%83%E7%85%A7%E6%96%99%E6%81%A9%E6%83%85",
-    "timestamp": "2026-12-15T15:48:12.298Z",
     "strategy": ".content-card__main"
   }
 ];
