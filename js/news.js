@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-14T23:59:30.249Z
+// Last updated: 2026-12-15T00:41:20.030Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "eClass證實遭惡意攻擊雲端今全日暫停　強烈建議學校暫將系統下線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209423426830209024951427.jpeg/1p5udbg4uoY2UeuydsU-m6TU4I1EbI6MbOI2PGziNjw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421858/eclass%E8%AD%89%E5%AF%A6%E9%81%AD%E6%83%A1%E6%84%8F%E6%94%BB%E6%93%8A%E9%9B%B2%E7%AB%AF%E4%BB%8A%E5%85%A8%E6%97%A5%E6%9A%AB%E5%81%9C-%E5%BC%B7%E7%83%88%E5%BB%BA%E8%AD%B0%E5%AD%B8%E6%A0%A1%E6%9A%AB%E5%B0%87%E7%B3%BB%E7%B5%B1%E4%B8%8B%E7%B7%9A",
+    "timestamp": "2026-12-15T00:41:20.030Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "58歲男三餐白飯烚菜戒油半年　腎功能反跌20分　醫揭3大飲食關鍵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209323494148411392617859.jpeg/d4N76ANC4aMR2hCizjtfZu_lJ4vXa9OYEvpyDBL6cgw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421837/%E8%AD%A6%E8%81%AF%E5%85%A5%E5%A2%83%E8%99%95%E6%B2%B9%E5%B0%96%E5%8D%80%E6%8E%83%E9%BB%83%E5%8F%8D%E9%BB%91%E5%B7%A5-%E6%8B%9834%E7%94%B7%E5%A5%B3-%E6%9C%80%E7%B4%B017%E6%AD%B2",
     "timestamp": "2026-12-14T17:59:41.264Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄宣布聖誕新年停火3次　每次48小時",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206445771839246336253106.jpeg/sRFIkf_6EC-CHfQdwb1mjEgc339ZyWOtVsCdOVbAnTk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421836/%E4%BF%84%E5%AE%A3%E5%B8%83%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB3%E6%AC%A1-%E6%AF%8F%E6%AC%A148%E5%B0%8F%E6%99%82",
-    "timestamp": "2026-12-14T17:46:25.171Z",
     "strategy": ".content-card__main"
   }
 ];
