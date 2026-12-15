@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T07:52:32.544Z
+// Last updated: 2026-12-15T08:26:09.351Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜美國奢華茶企批紐約治安差　宣布總部撤出遷往加州",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209533097960280064126078.jpeg/VucgoDSinDghgzSknEi56JPxZTaZ3XAH1DUewtQ1HsI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422054/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%9C%8B%E5%A5%A2%E8%8F%AF%E8%8C%B6%E4%BC%81%E6%89%B9%E7%B4%90%E7%B4%84%E6%B2%BB%E5%AE%89%E5%B7%AE-%E5%AE%A3%E5%B8%83%E7%B8%BD%E9%83%A8%E6%92%A4%E5%87%BA%E9%81%B7%E5%BE%80%E5%8A%A0%E5%B7%9E",
+    "timestamp": "2026-12-15T08:26:09.351Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金庫落戶荃灣！港金所建500噸黃金倉庫　倡北都設黃金產業區",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209122526861463552057819.png/yYajQdMvbwtLIYGnb0dMFo2vm58RITTlqVWDpKlVg6Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421501/%E8%A4%AA%E9%BB%91%E7%B4%A0%E7%B3%96%E7%95%B6%E9%9B%B6%E9%A3%9F-%E5%A5%B3%E5%A4%A7%E7%94%9F%E9%80%A3%E9%A3%9F2%E6%9C%88%E5%A4%B1%E7%9C%A0%E6%83%A1%E5%8C%96-%E9%86%AB%E6%8B%86-%E5%A4%A9%E7%84%B6%E7%84%A1%E5%AE%B3-%E8%BF%B7%E6%80%9D",
     "timestamp": "2026-12-14T23:20:48.650Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜盧拉不點名批評特朗普　稱戰爭及關稅損全球經濟",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209392639082762240803527.jpeg/fkYA_qMQNaG0XR2lMuF9Gq0xnmMCXdC2eWpWX3lqVl8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421850/g20-%E7%9B%A7%E6%8B%89%E4%B8%8D%E9%BB%9E%E5%90%8D%E6%89%B9%E8%A9%95%E7%89%B9%E6%9C%97%E6%99%AE-%E7%A8%B1%E6%88%B0%E7%88%AD%E5%8F%8A%E9%97%9C%E7%A8%85%E6%90%8D%E5%85%A8%E7%90%83%E7%B6%93%E6%BF%9F",
-    "timestamp": "2026-12-14T22:59:29.562Z",
     "strategy": ".content-card__main"
   }
 ];
