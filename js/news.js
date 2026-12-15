@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T19:02:29.435Z
+// Last updated: 2026-12-15T19:19:23.729Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪爆酒廊高峰日賺過千：TVB人員聽歌吃牛扒主動邀入台",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208120457203552256368172.jpeg/RI57zrHMk_iQMN6-SwKjIjxvn_hzlHFdmcrHkJnKx5A",
+    "url": "https://www.hk01.com/01TV/60420949/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E9%85%92%E5%BB%8A%E9%AB%98%E5%B3%B0%E6%97%A5%E8%B3%BA%E9%81%8E%E5%8D%83-tvb%E4%BA%BA%E5%93%A1%E8%81%BD%E6%AD%8C%E5%90%83%E7%89%9B%E6%89%92%E4%B8%BB%E5%8B%95%E9%82%80%E5%85%A5%E5%8F%B0",
+    "timestamp": "2026-12-15T19:19:23.729Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旅韓大熊貓雙胞胎返抵成都　將隔離檢疫30天",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209547672894050304876054.jpeg/FOPXaIOMWt0opOcUrF31lCa0nglv4URx9wEzwPcBM8A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422102/%E5%BC%B5%E5%AF%B6%E5%85%92%E8%A2%81%E5%81%89%E8%B1%AA%E6%85%B6%E7%A5%9D%E7%B5%90%E5%A9%9A6%E5%91%A8%E5%B9%B4%E9%90%B5%E5%A9%9A-%E8%A6%AA%E6%89%8B%E8%A8%AD%E8%A8%88%E7%A8%80%E6%9C%89%E8%97%8D%E5%AF%B6%E7%9F%B3%E9%87%91%E6%88%92%E5%86%A7%E8%80%81%E5%85%AC",
     "timestamp": "2026-12-15T12:27:21.113Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "工會與九巴開會協議全體加薪1.5%　前線6.1起計算　本月發放差額",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241113/933395721322106880901864.jpeg/QfDKLu2_GnqPPErnm8uFvRlMDh5d-sO1pC3jOqQt4zo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422243/%E5%B7%A5%E6%9C%83%E8%88%87%E4%B9%9D%E5%B7%B4%E9%96%8B%E6%9C%83%E5%8D%94%E8%AD%B0%E5%85%A8%E9%AB%94%E5%8A%A0%E8%96%AA1-5-%E5%89%8D%E7%B7%9A6-1%E8%B5%B7%E8%A8%88%E7%AE%97-%E6%9C%AC%E6%9C%88%E7%99%BC%E6%94%BE%E5%B7%AE%E9%A1%8D",
-    "timestamp": "2026-12-15T11:59:25.306Z",
     "strategy": ".content-card__main"
   }
 ];
