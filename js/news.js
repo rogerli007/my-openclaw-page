@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T10:48:14.169Z
+// Last updated: 2026-12-15T10:59:10.462Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "eClass死機｜警方︰今早接報案列不誠實使用電腦罪　觀塘警區跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209580316012843008796251.jpeg/PIBiSicGWKK8uk_Rm142BABaj4vOdZDVwRcxWcEXMVk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422223/eclass%E6%AD%BB%E6%A9%9F-%E8%AD%A6%E6%96%B9-%E4%BB%8A%E6%97%A9%E6%8E%A5%E5%A0%B1%E6%A1%88%E5%88%97%E4%B8%8D%E8%AA%A0%E5%AF%A6%E4%BD%BF%E7%94%A8%E9%9B%BB%E8%85%A6%E7%BD%AA-%E8%A7%80%E5%A1%98%E8%AD%A6%E5%8D%80%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-15T10:59:10.462Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "僱主遺棄女嬰失聯　好心保母獨自撫養9年　獲判任法定監護人落淚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209451007092723712039428.jpeg/2FJwqy9DJPMU8TxNshqf155W6PLy3cVWS3Fa1EtxWtQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421886/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E6%89%93%E6%93%8A%E5%8C%85%E8%A3%B9%E9%98%BB%E8%A1%97%E6%9C%AC%E6%9C%88%E4%B8%8B%E6%97%AC%E6%93%B4%E8%87%B3%E5%85%A8%E6%B8%AF-%E6%A5%AD%E7%95%8C%E7%A8%B1%E9%80%9F%E9%81%9E%E6%B4%BE%E8%B2%A8%E9%80%9F%E5%BA%A6%E6%88%96%E6%B8%9B%E6%85%A2",
     "timestamp": "2026-12-15T02:51:34.731Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王菲無預警推出全新EP《是名王菲》  六首歌與張亞東再度合作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209448887627026432542306.jpeg/2dj1Ie3rL1tzrY6gb_K12vUwWHE6v4PzOXNMTjlzTE4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421880/%E7%8E%8B%E8%8F%B2%E7%84%A1%E9%A0%90%E8%AD%A6%E6%8E%A8%E5%87%BA%E5%85%A8%E6%96%B0ep-%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-%E5%85%AD%E9%A6%96%E6%AD%8C%E8%88%87%E5%BC%B5%E4%BA%9E%E6%9D%B1%E5%86%8D%E5%BA%A6%E5%90%88%E4%BD%9C",
-    "timestamp": "2026-12-15T02:26:51.577Z",
     "strategy": ".content-card__main"
   }
 ];
