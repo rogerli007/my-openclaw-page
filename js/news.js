@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T11:59:25.306Z
+// Last updated: 2026-12-15T12:27:21.113Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張寶兒袁偉豪慶祝結婚6周年鐵婚　親手設計稀有藍寶石金戒冧老公",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209547672894050304876054.jpeg/FOPXaIOMWt0opOcUrF31lCa0nglv4URx9wEzwPcBM8A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422102/%E5%BC%B5%E5%AF%B6%E5%85%92%E8%A2%81%E5%81%89%E8%B1%AA%E6%85%B6%E7%A5%9D%E7%B5%90%E5%A9%9A6%E5%91%A8%E5%B9%B4%E9%90%B5%E5%A9%9A-%E8%A6%AA%E6%89%8B%E8%A8%AD%E8%A8%88%E7%A8%80%E6%9C%89%E8%97%8D%E5%AF%B6%E7%9F%B3%E9%87%91%E6%88%92%E5%86%A7%E8%80%81%E5%85%AC",
+    "timestamp": "2026-12-15T12:27:21.113Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "工會與九巴開會協議全體加薪1.5%　前線6.1起計算　本月發放差額",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209489984730435584260873.jpeg/LkK3UiFjckAw7ETG6dp-YAy-KTxT1IzfVlyrkVZcq5E",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421988/%E6%9C%89%E7%89%87-%E5%A4%A7%E7%AA%A9%E5%8F%A3%E9%82%A8%E5%B0%8F%E5%B7%B4%E9%80%86%E7%B7%9A%E5%88%87%E9%9B%99%E7%99%BD%E7%B7%9A%E7%88%AC%E9%A0%AD%E5%9F%8E%E5%B7%B4-%E8%AD%A6%E5%90%8C%E6%97%A5%E6%8B%9856%E6%AD%B2%E5%8F%B8%E6%A9%9F%E5%8D%B1%E9%A7%95",
     "timestamp": "2026-12-15T05:01:34.149Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜習近平會見馬克龍：中歐應就雙邊關係作出「正確選擇」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209479236335702016234971.png/zIKbj33s38Hmd6yOTtTA6WwtcPQctB1L-Ahb5PgIW-Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421969/g20-%E7%BF%92%E8%BF%91%E5%B9%B3%E6%9C%83%E8%A6%8B%E9%A6%AC%E5%85%8B%E9%BE%8D-%E4%B8%AD%E6%AD%90%E6%87%89%E5%B0%B1%E9%9B%99%E9%82%8A%E9%97%9C%E4%BF%82%E4%BD%9C%E5%87%BA-%E6%AD%A3%E7%A2%BA%E9%81%B8%E6%93%87",
-    "timestamp": "2026-12-15T04:41:15.545Z",
     "strategy": ".content-card__main"
   }
 ];
