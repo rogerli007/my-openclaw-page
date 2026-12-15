@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T10:36:03.361Z
+// Last updated: 2026-12-15T10:48:14.169Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "僱主遺棄女嬰失聯　好心保母獨自撫養9年　獲判任法定監護人落淚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209561581210308608568213.jpeg/kDyuc4u5G6BVviKWDEmo4p6KlU3Ek5RD4kPPh-JDz4c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422106/%E5%83%B1%E4%B8%BB%E9%81%BA%E6%A3%84%E5%A5%B3%E5%AC%B0%E5%A4%B1%E8%81%AF-%E5%A5%BD%E5%BF%83%E4%BF%9D%E6%AF%8D%E7%8D%A8%E8%87%AA%E6%92%AB%E9%A4%8A9%E5%B9%B4-%E7%8D%B2%E5%88%A4%E4%BB%BB%E6%B3%95%E5%AE%9A%E7%9B%A3%E8%AD%B7%E4%BA%BA%E8%90%BD%E6%B7%9A",
+    "timestamp": "2026-12-15T10:48:14.169Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "C君黃天頤撐枱腳慶結婚7周年　太太幽默談七年之癢：望大家搲得到",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209448887627026432542306.jpeg/2dj1Ie3rL1tzrY6gb_K12vUwWHE6v4PzOXNMTjlzTE4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60421880/%E7%8E%8B%E8%8F%B2%E7%84%A1%E9%A0%90%E8%AD%A6%E6%8E%A8%E5%87%BA%E5%85%A8%E6%96%B0ep-%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-%E5%85%AD%E9%A6%96%E6%AD%8C%E8%88%87%E5%BC%B5%E4%BA%9E%E6%9D%B1%E5%86%8D%E5%BA%A6%E5%90%88%E4%BD%9C",
     "timestamp": "2026-12-15T02:26:51.577Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜會場遍布特朗普自家品牌　場外放4.6米高個人金銅像迎賓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209442791059361792468237.jpeg/oXbSSYItwNrxY84dfpz1By0_TVSv_pQxcRF3zXERd80?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421872/g20-%E6%9C%83%E5%A0%B4%E9%81%8D%E5%B8%83%E7%89%B9%E6%9C%97%E6%99%AE%E8%87%AA%E5%AE%B6%E5%93%81%E7%89%8C-%E5%A0%B4%E5%A4%96%E6%94%BE4-6%E7%B1%B3%E9%AB%98%E5%80%8B%E4%BA%BA%E9%87%91%E9%8A%85%E5%83%8F%E8%BF%8E%E8%B3%93",
-    "timestamp": "2026-12-15T01:51:42.320Z",
     "strategy": ".content-card__main"
   }
 ];
