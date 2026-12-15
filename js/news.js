@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T23:20:32.217Z
+// Last updated: 2026-12-15T23:31:51.753Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命︱沙田乙明邨男子疑高處墮下　當場不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220724/628001034798632960198720.jpeg/9YeXHxwunvhdlnzmfjJ7n8eJO5aYpOOjWKmOi1ipjos?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422301/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E7%94%B0%E4%B9%99%E6%98%8E%E9%82%A8%E7%94%B7%E5%AD%90%E7%96%91%E9%AB%98%E8%99%95%E5%A2%AE%E4%B8%8B-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-15T23:31:51.753Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本蓄水池底挖出「柯南」　疑1999年原畫 　專家清洗後已交鑑定",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
     "timestamp": "2026-12-15T17:19:48.795Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警黃大仙竹園南停車場掃毒　截毒品快餐車檢$89萬貨　55歲男被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209669525251821568063241.jpeg/s6YMmOrBQrFkmarTGyhC-e7U0Qz0bTTusRI_ZbESP2U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422275/%E8%AD%A6%E9%BB%83%E5%A4%A7%E4%BB%99%E7%AB%B9%E5%9C%92%E5%8D%97%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%8E%83%E6%AF%92-%E6%88%AA%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A%E6%AA%A2-89%E8%90%AC%E8%B2%A8-55%E6%AD%B2%E7%94%B7%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-15T16:52:33.104Z",
     "strategy": ".content-card__main"
   }
 ];
