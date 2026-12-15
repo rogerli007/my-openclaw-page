@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T17:59:16.707Z
+// Last updated: 2026-12-15T18:24:43.718Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "26歲短劇女神趙早兒意外驟逝 兩神作破10億播放生前對話曝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209680743320522752374961.jpeg/k62kTxm9J4UUTuj4qfePgKr2XN3SsZLyzilXRM4pV0Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422282/26%E6%AD%B2%E7%9F%AD%E5%8A%87%E5%A5%B3%E7%A5%9E%E8%B6%99%E6%97%A9%E5%85%92%E6%84%8F%E5%A4%96%E9%A9%9F%E9%80%9D-%E5%85%A9%E7%A5%9E%E4%BD%9C%E7%A0%B410%E5%84%84%E6%92%AD%E6%94%BE%E7%94%9F%E5%89%8D%E5%B0%8D%E8%A9%B1%E6%9B%9D",
+    "timestamp": "2026-12-15T18:24:43.718Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209584129172049920980126.jpeg/J618IWQ_V4Do3ch5FJS8Q6PL76hfV5vksIYgmLCGIJg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422236/%E5%B1%AF%E9%96%80%E8%88%B9%E5%B7%A5%E7%96%91%E8%A2%AB%E5%B8%B6%E9%90%B5%E9%88%8E%E7%BA%9C%E7%B9%A9%E6%93%8A%E4%B8%AD%E9%A0%AD%E9%87%8D%E5%89%B5-%E6%AD%B7%E5%85%A9%E6%AC%A1%E9%96%8B%E8%85%A6%E6%89%8B%E8%A1%93%E7%95%99%E9%86%AB17%E6%97%A5%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-15T11:33:48.037Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉嘉玲獲百億名媛馮詠儀慶生　李澤楷何超瓊出席完霍啟山婚宴赴會",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209572417781895168078923.jpeg/LhSNE02ri3ppSyq6yGFl7M5zMbKdNYL8eGZBq3hmQas?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422196/%E5%8A%89%E5%98%89%E7%8E%B2%E7%8D%B2%E7%99%BE%E5%84%84%E5%90%8D%E5%AA%9B%E9%A6%AE%E8%A9%A0%E5%84%80%E6%85%B6%E7%94%9F-%E6%9D%8E%E6%BE%A4%E6%A5%B7%E4%BD%95%E8%B6%85%E7%93%8A%E5%87%BA%E5%B8%AD%E5%AE%8C%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A9%9A%E5%AE%B4%E8%B5%B4%E6%9C%83",
-    "timestamp": "2026-12-15T11:21:23.323Z",
     "strategy": ".content-card__main"
   }
 ];
