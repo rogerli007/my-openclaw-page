@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T15:21:54.402Z
+// Last updated: 2026-12-15T15:48:12.298Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "SJ崔始源親暱摟抱彭于晏母喊「媽媽」　難忘12年前暖心照料恩情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209550890235596800412985.png/1_S_H8ueCTg42vEZab8hEzoU6Yk6SLJHbw1JSW8NSUk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422117/sj%E5%B4%94%E5%A7%8B%E6%BA%90%E8%A6%AA%E6%9A%B1%E6%91%9F%E6%8A%B1%E5%BD%AD%E4%BA%8E%E6%99%8F%E6%AF%8D%E5%96%8A-%E5%AA%BD%E5%AA%BD-%E9%9B%A3%E5%BF%9812%E5%B9%B4%E5%89%8D%E6%9A%96%E5%BF%83%E7%85%A7%E6%96%99%E6%81%A9%E6%83%85",
+    "timestamp": "2026-12-15T15:48:12.298Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跨部門荃灣掃黃　6內地女被捕　年紀最輕22歲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209533097960280064126078.jpeg/VucgoDSinDghgzSknEi56JPxZTaZ3XAH1DUewtQ1HsI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422054/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%9C%8B%E5%A5%A2%E8%8F%AF%E8%8C%B6%E4%BC%81%E6%89%B9%E7%B4%90%E7%B4%84%E6%B2%BB%E5%AE%89%E5%B7%AE-%E5%AE%A3%E5%B8%83%E7%B8%BD%E9%83%A8%E6%92%A4%E5%87%BA%E9%81%B7%E5%BE%80%E5%8A%A0%E5%B7%9E",
     "timestamp": "2026-12-15T08:26:09.351Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金庫落戶荃灣！港金所建500噸黃金倉庫　倡北都設黃金產業區",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209528002807861248421958.jpeg/HXQ4xP2KrPjXFDdusCBYr0ZwmuZblLLH3Z5oW92eaFs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422070/%E9%87%91%E5%BA%AB%E8%90%BD%E6%88%B6%E8%8D%83%E7%81%A3-%E6%B8%AF%E9%87%91%E6%89%80%E5%BB%BA500%E5%99%B8%E9%BB%83%E9%87%91%E5%80%89%E5%BA%AB-%E5%80%A1%E5%8C%97%E9%83%BD%E8%A8%AD%E9%BB%83%E9%87%91%E7%94%A2%E6%A5%AD%E5%8D%80",
-    "timestamp": "2026-12-15T07:52:32.544Z",
     "strategy": ".content-card__main"
   }
 ];
