@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T11:33:48.037Z
+// Last updated: 2026-12-15T11:46:58.445Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冷鋒周末殺到　天文台下調冬至前市區氣溫至11度　新界多區個位數",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836447981146112193246.jpeg/H-wWtdEZBD3ZU88qXY226EILGDS7pUXCi14EJ65eBCc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60422132/%E5%86%B7%E9%8B%92%E5%91%A8%E6%9C%AB%E6%AE%BA%E5%88%B0-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E5%86%AC%E8%87%B3%E5%89%8D%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B311%E5%BA%A6-%E6%96%B0%E7%95%8C%E5%A4%9A%E5%8D%80%E5%80%8B%E4%BD%8D%E6%95%B8",
+    "timestamp": "2026-12-15T11:46:58.445Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門船工疑被帶鐵鈎纜繩擊中頭重創　歷兩次開腦手術留醫17日不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209477527374925824249583.jpeg/gmLbSavlR_Qk5oRvu_rQ-bGELZXiwFwbETq6nRE6up0",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421951/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%AD%BB%E8%80%85%E5%AE%B6%E4%BA%BA%E5%82%B7%E7%97%9B%E8%AA%8D%E5%B1%8D-%E7%9B%BC%E5%85%AC%E5%8F%B8%E5%8F%8A%E7%95%B6%E5%B1%80%E4%BA%A4%E4%BB%A3%E4%BA%8B%E6%95%85%E8%A9%B3%E6%83%85",
     "timestamp": "2026-12-15T04:24:15.472Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大埔公路保時捷車禍︱20歲男乘客當場斃命　家人激動哭斷腸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209463094015692800597041.jpeg/vvmMzEycdw04FSkjPj6xulgX1BbslON705WoV9OVqFc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421861/%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E8%BB%8A%E7%A6%8D-20%E6%AD%B2%E7%94%B7%E4%B9%98%E5%AE%A2%E7%95%B6%E5%A0%B4%E6%96%83%E5%91%BD-%E5%AE%B6%E4%BA%BA%E6%BF%80%E5%8B%95%E5%93%AD%E6%96%B7%E8%85%B8",
-    "timestamp": "2026-12-15T03:42:25.389Z",
     "strategy": ".content-card__main"
   }
 ];
