@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T09:39:39.836Z
+// Last updated: 2026-12-15T10:36:03.361Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "C君黃天頤撐枱腳慶結婚7周年　太太幽默談七年之癢：望大家搲得到",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209508379630768128357910.jpeg/ggGBvCqHUUfO103O55WD_0n17oUk-ShiXlSeAV5UngE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421940/c%E5%90%9B%E9%BB%83%E5%A4%A9%E9%A0%A4%E6%92%90%E6%9E%B1%E8%85%B3%E6%85%B6%E7%B5%90%E5%A9%9A7%E5%91%A8%E5%B9%B4-%E5%A4%AA%E5%A4%AA%E5%B9%BD%E9%BB%98%E8%AB%87%E4%B8%83%E5%B9%B4%E4%B9%8B%E7%99%A2-%E6%9C%9B%E5%A4%A7%E5%AE%B6%E6%90%B2%E5%BE%97%E5%88%B0",
+    "timestamp": "2026-12-15T10:36:03.361Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "衣服油漬如何清洗？用熱水洗最錯！專家教4步輕鬆除漬10分鐘搞掂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209442791059361792468237.jpeg/oXbSSYItwNrxY84dfpz1By0_TVSv_pQxcRF3zXERd80?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421872/g20-%E6%9C%83%E5%A0%B4%E9%81%8D%E5%B8%83%E7%89%B9%E6%9C%97%E6%99%AE%E8%87%AA%E5%AE%B6%E5%93%81%E7%89%8C-%E5%A0%B4%E5%A4%96%E6%94%BE4-6%E7%B1%B3%E9%AB%98%E5%80%8B%E4%BA%BA%E9%87%91%E9%8A%85%E5%83%8F%E8%BF%8E%E8%B3%93",
     "timestamp": "2026-12-15T01:51:42.320Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李頴彰｜誰來定義香港新聞自由？莫讓政治偏見取代客觀事實",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209202585798447104071264.jpeg/9uBm8ZBgSKZ3RaO78GCVXyN-Sjw8QR3cBcgBOQXIATk?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60421637/%E6%9D%8E%E9%A0%B4%E5%BD%B0-%E8%AA%B0%E4%BE%86%E5%AE%9A%E7%BE%A9%E9%A6%99%E6%B8%AF%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1-%E8%8E%AB%E8%AE%93%E6%94%BF%E6%B2%BB%E5%81%8F%E8%A6%8B%E5%8F%96%E4%BB%A3%E5%AE%A2%E8%A7%80%E4%BA%8B%E5%AF%A6",
-    "timestamp": "2026-12-15T01:10:58.891Z",
     "strategy": ".content-card__main"
   }
 ];
