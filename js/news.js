@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T10:59:10.462Z
+// Last updated: 2026-12-15T11:21:23.323Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉嘉玲獲百億名媛馮詠儀慶生　李澤楷何超瓊出席完霍啟山婚宴赴會",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209572417781895168078923.jpeg/LhSNE02ri3ppSyq6yGFl7M5zMbKdNYL8eGZBq3hmQas?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422196/%E5%8A%89%E5%98%89%E7%8E%B2%E7%8D%B2%E7%99%BE%E5%84%84%E5%90%8D%E5%AA%9B%E9%A6%AE%E8%A9%A0%E5%84%80%E6%85%B6%E7%94%9F-%E6%9D%8E%E6%BE%A4%E6%A5%B7%E4%BD%95%E8%B6%85%E7%93%8A%E5%87%BA%E5%B8%AD%E5%AE%8C%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A9%9A%E5%AE%B4%E8%B5%B4%E6%9C%83",
+    "timestamp": "2026-12-15T11:21:23.323Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "eClass死機｜警方︰今早接報案列不誠實使用電腦罪　觀塘警區跟進",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209454209905201152863152.jpeg/9TUGftB8Jr8-ZX6HXmFqNf8jB5-6hk-R0tZDWNLWQ1g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421901/g20-%E7%89%B9%E6%9C%97%E6%99%AE%E7%8E%87%E5%90%84%E5%9C%8B%E9%A0%98%E8%A2%96%E5%A4%A7%E5%90%88%E7%85%A7%E7%95%99%E5%BF%B5-%E4%BF%84%E7%BE%85%E6%96%AF%E5%A4%96%E9%95%B7%E7%8D%A8%E7%BC%BA%E5%B8%AD",
     "timestamp": "2026-12-15T03:24:53.368Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城打擊包裹阻街本月下旬擴至全港　業界稱速遞派貨速度或減慢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209451007092723712039428.jpeg/2FJwqy9DJPMU8TxNshqf155W6PLy3cVWS3Fa1EtxWtQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421886/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E6%89%93%E6%93%8A%E5%8C%85%E8%A3%B9%E9%98%BB%E8%A1%97%E6%9C%AC%E6%9C%88%E4%B8%8B%E6%97%AC%E6%93%B4%E8%87%B3%E5%85%A8%E6%B8%AF-%E6%A5%AD%E7%95%8C%E7%A8%B1%E9%80%9F%E9%81%9E%E6%B4%BE%E8%B2%A8%E9%80%9F%E5%BA%A6%E6%88%96%E6%B8%9B%E6%85%A2",
-    "timestamp": "2026-12-15T02:51:34.731Z",
     "strategy": ".content-card__main"
   }
 ];
