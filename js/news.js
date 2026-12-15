@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T14:49:37.597Z
+// Last updated: 2026-12-15T15:21:54.402Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨部門荃灣掃黃　6內地女被捕　年紀最輕22歲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209647301379756032192506.jpeg/-AN0DMD7JTGCxAk0pheVStsoIXFqP-sBDR5Giw0eRos?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422267/%E8%B7%A8%E9%83%A8%E9%96%80%E8%8D%83%E7%81%A3%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95-%E5%B9%B4%E7%B4%80%E6%9C%80%E8%BC%9522%E6%AD%B2",
+    "timestamp": "2026-12-15T15:21:54.402Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普貿易戰逼反三國盟友？美媒：巴西加拿大墨西哥密謀合作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209528002807861248421958.jpeg/HXQ4xP2KrPjXFDdusCBYr0ZwmuZblLLH3Z5oW92eaFs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422070/%E9%87%91%E5%BA%AB%E8%90%BD%E6%88%B6%E8%8D%83%E7%81%A3-%E6%B8%AF%E9%87%91%E6%89%80%E5%BB%BA500%E5%99%B8%E9%BB%83%E9%87%91%E5%80%89%E5%BA%AB-%E5%80%A1%E5%8C%97%E9%83%BD%E8%A8%AD%E9%BB%83%E9%87%91%E7%94%A2%E6%A5%AD%E5%8D%80",
     "timestamp": "2026-12-15T07:52:32.544Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京JR案｜中國籍疑犯張雨軒送精神鑑定　明年3月決定是否起訴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204670067233525760413780.jpeg/PqhsUk9OPgQAInGCnw1A4IwqCU8zurLsu3G2Sbtxtkk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422034/%E6%9D%B1%E4%BA%ACjr%E6%A1%88-%E4%B8%AD%E5%9C%8B%E7%B1%8D%E7%96%91%E7%8A%AF%E5%BC%B5%E9%9B%A8%E8%BB%92%E9%80%81%E7%B2%BE%E7%A5%9E%E9%91%91%E5%AE%9A-%E6%98%8E%E5%B9%B43%E6%9C%88%E6%B1%BA%E5%AE%9A%E6%98%AF%E5%90%A6%E8%B5%B7%E8%A8%B4",
-    "timestamp": "2026-12-15T07:24:00.459Z",
     "strategy": ".content-card__main"
   }
 ];
