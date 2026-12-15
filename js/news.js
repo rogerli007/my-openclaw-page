@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T16:52:33.104Z
+// Last updated: 2026-12-15T17:19:48.795Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
+    "timestamp": "2026-12-15T17:19:48.795Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警黃大仙竹園南停車場掃毒　截毒品快餐車檢$89萬貨　55歲男被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209508379630768128357910.jpeg/ggGBvCqHUUfO103O55WD_0n17oUk-ShiXlSeAV5UngE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421940/c%E5%90%9B%E9%BB%83%E5%A4%A9%E9%A0%A4%E6%92%90%E6%9E%B1%E8%85%B3%E6%85%B6%E7%B5%90%E5%A9%9A7%E5%91%A8%E5%B9%B4-%E5%A4%AA%E5%A4%AA%E5%B9%BD%E9%BB%98%E8%AB%87%E4%B8%83%E5%B9%B4%E4%B9%8B%E7%99%A2-%E6%9C%9B%E5%A4%A7%E5%AE%B6%E6%90%B2%E5%BE%97%E5%88%B0",
     "timestamp": "2026-12-15T10:36:03.361Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "衣服油漬如何清洗？用熱水洗最錯！專家教4步輕鬆除漬10分鐘搞掂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207039326165143552483097.jpeg/3hPdk2mJu0Bx91wF_p2M_gXu6KuRj9PwT97n60_e5-s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60419485/%E8%A1%A3%E6%9C%8D%E6%B2%B9%E6%BC%AC%E5%A6%82%E4%BD%95%E6%B8%85%E6%B4%97-%E7%94%A8%E7%86%B1%E6%B0%B4%E6%B4%97%E6%9C%80%E9%8C%AF-%E5%B0%88%E5%AE%B6%E6%95%994%E6%AD%A5%E8%BC%95%E9%AC%86%E9%99%A4%E6%BC%AC10%E5%88%86%E9%90%98%E6%90%9E%E6%8E%82",
-    "timestamp": "2026-12-15T09:39:39.836Z",
     "strategy": ".content-card__main"
   }
 ];
