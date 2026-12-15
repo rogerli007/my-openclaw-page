@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T02:51:34.731Z
+// Last updated: 2026-12-15T03:24:53.368Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜特朗普率各國領袖大合照留念　俄羅斯外長獨缺席",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209454209905201152863152.jpeg/9TUGftB8Jr8-ZX6HXmFqNf8jB5-6hk-R0tZDWNLWQ1g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421901/g20-%E7%89%B9%E6%9C%97%E6%99%AE%E7%8E%87%E5%90%84%E5%9C%8B%E9%A0%98%E8%A2%96%E5%A4%A7%E5%90%88%E7%85%A7%E7%95%99%E5%BF%B5-%E4%BF%84%E7%BE%85%E6%96%AF%E5%A4%96%E9%95%B7%E7%8D%A8%E7%BC%BA%E5%B8%AD",
+    "timestamp": "2026-12-15T03:24:53.368Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城打擊包裹阻街本月下旬擴至全港　業界稱速遞派貨速度或減慢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
     "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
     "timestamp": "2026-12-14T19:46:28.564Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
-    "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
-    "timestamp": "2026-12-14T19:02:41.076Z",
     "strategy": ".content-card__main"
   }
 ];
