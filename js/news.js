@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T09:02:22.006Z
+// Last updated: 2026-12-15T09:24:13.648Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "23萬買鐵飯碗中伏！　外媒揭內地黑中介　折射畢業生就業困局",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240726/893472992875515904830152.jpeg/tZToENUBLjfm0NUS-kLROaHv2fEMW1otHugi_x7oIv8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60421774/23%E8%90%AC%E8%B2%B7%E9%90%B5%E9%A3%AF%E7%A2%97%E4%B8%AD%E4%BC%8F-%E5%A4%96%E5%AA%92%E6%8F%AD%E5%85%A7%E5%9C%B0%E9%BB%91%E4%B8%AD%E4%BB%8B-%E6%8A%98%E5%B0%84%E7%95%A2%E6%A5%AD%E7%94%9F%E5%B0%B1%E6%A5%AD%E5%9B%B0%E5%B1%80",
+    "timestamp": "2026-12-15T09:24:13.648Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "F1｜法拉利領隊華沙個人原因離任　咸美頓陸克萊雙雄難控成主因？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209423426830209024951427.jpeg/1p5udbg4uoY2UeuydsU-m6TU4I1EbI6MbOI2PGziNjw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421858/eclass%E8%AD%89%E5%AF%A6%E9%81%AD%E6%83%A1%E6%84%8F%E6%94%BB%E6%93%8A%E9%9B%B2%E7%AB%AF%E4%BB%8A%E5%85%A8%E6%97%A5%E6%9A%AB%E5%81%9C-%E5%BC%B7%E7%83%88%E5%BB%BA%E8%AD%B0%E5%AD%B8%E6%A0%A1%E6%9A%AB%E5%B0%87%E7%B3%BB%E7%B5%B1%E4%B8%8B%E7%B7%9A",
     "timestamp": "2026-12-15T00:41:20.030Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "58歲男三餐白飯烚菜戒油半年　腎功能反跌20分　醫揭3大飲食關鍵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207370411503783936169583.jpeg/OpelwGlMJPZwABQeWPxxF0KRBMvl9EM2f4ln5n-JZ-Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418943/58%E6%AD%B2%E7%94%B7%E4%B8%89%E9%A4%90%E7%99%BD%E9%A3%AF%E7%83%9A%E8%8F%9C%E6%88%92%E6%B2%B9%E5%8D%8A%E5%B9%B4-%E8%85%8E%E5%8A%9F%E8%83%BD%E5%8F%8D%E8%B7%8C20%E5%88%86-%E9%86%AB%E6%8F%AD3%E5%A4%A7%E9%A3%B2%E9%A3%9F%E9%97%9C%E9%8D%B5",
-    "timestamp": "2026-12-14T23:59:30.249Z",
     "strategy": ".content-card__main"
   }
 ];
