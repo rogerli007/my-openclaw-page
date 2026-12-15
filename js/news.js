@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T19:59:16.855Z
+// Last updated: 2026-12-15T20:48:10.020Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-15T20:48:10.020Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英駐美大使備忘錄外泄：特朗普外交陷僵局　與普京交情阻俄烏和平",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209612499859542016571234.png/tu2F1Amsb5Jhrg8-22SOn6dcoy6ZJgO8gu5jboLuY24?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422253/cash%E9%A6%99%E6%B8%AF%E4%BD%9C%E6%9B%B2%E5%AE%B6%E5%8F%8A%E4%BD%9C%E8%A9%9E%E5%AE%B6%E5%8D%94%E6%9C%83%E9%81%AD%E9%BB%91%E5%AE%A2%E5%8B%92%E7%B4%A2-%E6%B6%892024%E5%B9%B43%E6%9C%88%E6%9C%83%E5%93%A1%E6%95%B8%E6%93%9A%E5%BA%AB",
     "timestamp": "2026-12-15T13:05:05.359Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美孚火｜女戶主仍危殆　物管：承辦商已檢查大廈及各單位氣喉裝置",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207955577540448256482013.jpeg/Qehmdlbc966q5_jXuxe3E5M49ForwAvZTrLlS06y5Us?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422249/%E7%BE%8E%E5%AD%9A%E7%81%AB-%E5%A5%B3%E6%88%B6%E4%B8%BB%E4%BB%8D%E5%8D%B1%E6%AE%86-%E7%89%A9%E7%AE%A1-%E6%89%BF%E8%BE%A6%E5%95%86%E5%B7%B2%E6%AA%A2%E6%9F%A5%E5%A4%A7%E5%BB%88%E5%8F%8A%E5%90%84%E5%96%AE%E4%BD%8D%E6%B0%A3%E5%96%89%E8%A3%9D%E7%BD%AE",
-    "timestamp": "2026-12-15T12:54:01.896Z",
     "strategy": ".content-card__main"
   }
 ];
