@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T07:24:00.459Z
+// Last updated: 2026-12-15T07:52:32.544Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金庫落戶荃灣！港金所建500噸黃金倉庫　倡北都設黃金產業區",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209528002807861248421958.jpeg/HXQ4xP2KrPjXFDdusCBYr0ZwmuZblLLH3Z5oW92eaFs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422070/%E9%87%91%E5%BA%AB%E8%90%BD%E6%88%B6%E8%8D%83%E7%81%A3-%E6%B8%AF%E9%87%91%E6%89%80%E5%BB%BA500%E5%99%B8%E9%BB%83%E9%87%91%E5%80%89%E5%BA%AB-%E5%80%A1%E5%8C%97%E9%83%BD%E8%A8%AD%E9%BB%83%E9%87%91%E7%94%A2%E6%A5%AD%E5%8D%80",
+    "timestamp": "2026-12-15T07:52:32.544Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京JR案｜中國籍疑犯張雨軒送精神鑑定　明年3月決定是否起訴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209392639082762240803527.jpeg/fkYA_qMQNaG0XR2lMuF9Gq0xnmMCXdC2eWpWX3lqVl8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421850/g20-%E7%9B%A7%E6%8B%89%E4%B8%8D%E9%BB%9E%E5%90%8D%E6%89%B9%E8%A9%95%E7%89%B9%E6%9C%97%E6%99%AE-%E7%A8%B1%E6%88%B0%E7%88%AD%E5%8F%8A%E9%97%9C%E7%A8%85%E6%90%8D%E5%85%A8%E7%90%83%E7%B6%93%E6%BF%9F",
     "timestamp": "2026-12-14T22:59:29.562Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜檢方曝CCTV片還原始末：疑犯揮拳扯帽挑釁　再狂毆死者",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209395558641307648413057.jpeg/ksDmWUYaRjPbqmeLaxPix5nHF4pm3GEEuWSYErlkmBI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421846/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E6%AA%A2%E6%96%B9%E6%9B%9Dcctv%E7%89%87%E9%82%84%E5%8E%9F%E5%A7%8B%E6%9C%AB-%E7%96%91%E7%8A%AF%E6%8F%AE%E6%8B%B3%E6%89%AF%E5%B8%BD%E6%8C%91%E9%87%81-%E5%86%8D%E7%8B%82%E6%AF%86%E6%AD%BB%E8%80%85",
-    "timestamp": "2026-12-14T22:46:23.566Z",
     "strategy": ".content-card__main"
   }
 ];
