@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T13:05:05.359Z
+// Last updated: 2026-12-15T13:36:13.352Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日語試JLPT爆出貓風波　香港日本語教育研究會︰46人取消應試資格",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261207/1206656471853436928296458.jpeg/0Ekvy-Sa74D_mx5ucJwl9ZyXPtjAiLX3mAae2L0Gntg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422256/%E6%97%A5%E8%AA%9E%E8%A9%A6jlpt%E7%88%86%E5%87%BA%E8%B2%93%E9%A2%A8%E6%B3%A2-%E9%A6%99%E6%B8%AF%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E6%9C%83-46%E4%BA%BA%E5%8F%96%E6%B6%88%E6%87%89%E8%A9%A6%E8%B3%87%E6%A0%BC",
+    "timestamp": "2026-12-15T13:36:13.352Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "CASH香港作曲家及作詞家協會遭黑客勒索　涉2024年3月會員數據庫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209501273376690176572136.jpeg/plectByzK6zmS_ldFQ8_9dqpuAWH7UO4kxA_xpMQP8Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422010/%E4%BA%9E%E8%A3%94%E6%B3%A2%E5%A3%AB%E9%A0%93%E6%82%BC%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%AD%E5%A8%81%E8%84%85%E6%81%90%E5%9A%87-%E5%A5%B3%E5%AD%90%E6%80%92%E5%90%BC%E7%88%86%E7%B2%97-%E6%88%91%E6%9C%83%E6%8A%8A%E4%BD%A0%E5%80%91%E8%B8%A9%E6%89%81",
     "timestamp": "2026-12-15T05:52:03.192Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本青年台灣試身室偷拍　少女父親當場壓制　淫狼狂叫：Help Me!",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209474506616213504413826.jpeg/Wvl--lHDByx9mnT0erlAyOe3vEs-gdae8CenaPAnp2g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421932/%E6%97%A5%E6%9C%AC%E9%9D%92%E5%B9%B4%E5%8F%B0%E7%81%A3%E8%A9%A6%E8%BA%AB%E5%AE%A4%E5%81%B7%E6%8B%8D-%E5%B0%91%E5%A5%B3%E7%88%B6%E8%A6%AA%E7%95%B6%E5%A0%B4%E5%A3%93%E5%88%B6-%E6%B7%AB%E7%8B%BC%E7%8B%82%E5%8F%AB-help-me",
-    "timestamp": "2026-12-15T05:39:13.373Z",
     "strategy": ".content-card__main"
   }
 ];
