@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T21:32:06.555Z
+// Last updated: 2026-12-15T21:46:34.690Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-15T21:46:34.690Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200749872957886464731946.jpeg/vIgs7YWjkolAPFkVZLj3B0hLoEA9uUfvtlZPoLZWT6A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422264/%E7%89%B9%E6%9C%97%E6%99%AE%E8%B2%BF%E6%98%93%E6%88%B0%E9%80%BC%E5%8F%8D%E4%B8%89%E5%9C%8B%E7%9B%9F%E5%8F%8B-%E7%BE%8E%E5%AA%92-%E5%B7%B4%E8%A5%BF%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%AF%86%E8%AC%80%E5%90%88%E4%BD%9C",
     "timestamp": "2026-12-15T14:49:37.597Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩12.17頭獎1900萬攪珠前攻略！6個最旺號碼+2招增中獎機會",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207089183680630784870294.jpeg/ikpTMh91JvNViK2G23gSw7zv9UW33sBEziInqM4iJ6g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422261/%E5%85%AD%E5%90%88%E5%BD%A912-17%E9%A0%AD%E7%8D%8E1900%E8%90%AC%E6%94%AA%E7%8F%A0%E5%89%8D%E6%94%BB%E7%95%A5-6%E5%80%8B%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC-2%E6%8B%9B%E5%A2%9E%E4%B8%AD%E7%8D%8E%E6%A9%9F%E6%9C%83",
-    "timestamp": "2026-12-15T14:22:28.427Z",
     "strategy": ".content-card__main"
   }
 ];
