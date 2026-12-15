@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T05:52:03.192Z
+// Last updated: 2026-12-15T06:31:09.188Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌新豐中心爆炸｜部份單位未復電　毗鄰職員：成幢大廈震咗吓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209500676942467072091735.jpeg/sSi01i5v-FpVsst875hTbuTxBllNXwuYpSEuaaUhLmk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422006/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E9%83%A8%E4%BB%BD%E5%96%AE%E4%BD%8D%E6%9C%AA%E5%BE%A9%E9%9B%BB-%E6%AF%97%E9%84%B0%E8%81%B7%E5%93%A1-%E6%88%90%E5%B9%A2%E5%A4%A7%E5%BB%88%E9%9C%87%E5%92%97%E5%90%93",
+    "timestamp": "2026-12-15T06:31:09.188Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "亞裔波士頓悼梁傑財遭威脅恐嚇　女子怒吼爆粗「我會把你們踩扁」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209389035655663616452368.jpeg/OFz_hwm4WJWwHm_QRWbl5qLEoocadEtAFENmsRRDZrE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60421833/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%BC%B8%E8%BD%89%E5%A4%9A%E9%9B%B2%E6%9C%80%E9%AB%9822%E5%BA%A6-%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E6%97%A9%E6%99%9A%E6%B8%85%E6%B6%BC",
     "timestamp": "2026-12-14T22:20:32.900Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜歐美多國促俄方結束俄烏戰爭　普京：須先確認烏政府合法性",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209364423697764352570134.jpeg/OWppbiQV1yXR-UA06CUmT-DO0TValNQbeLEPr3ixD68?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421844/g20-%E6%AD%90%E7%BE%8E%E5%A4%9A%E5%9C%8B%E4%BF%83%E4%BF%84%E6%96%B9%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%99%AE%E4%BA%AC-%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%94%BF%E5%BA%9C%E5%90%88%E6%B3%95%E6%80%A7",
-    "timestamp": "2026-12-14T21:59:34.275Z",
     "strategy": ".content-card__main"
   }
 ];
