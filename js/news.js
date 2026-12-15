@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T12:27:21.113Z
+// Last updated: 2026-12-15T12:54:01.896Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美孚火｜女戶主仍危殆　物管：承辦商已檢查大廈及各單位氣喉裝置",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207955577540448256482013.jpeg/Qehmdlbc966q5_jXuxe3E5M49ForwAvZTrLlS06y5Us?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422249/%E7%BE%8E%E5%AD%9A%E7%81%AB-%E5%A5%B3%E6%88%B6%E4%B8%BB%E4%BB%8D%E5%8D%B1%E6%AE%86-%E7%89%A9%E7%AE%A1-%E6%89%BF%E8%BE%A6%E5%95%86%E5%B7%B2%E6%AA%A2%E6%9F%A5%E5%A4%A7%E5%BB%88%E5%8F%8A%E5%90%84%E5%96%AE%E4%BD%8D%E6%B0%A3%E5%96%89%E8%A3%9D%E7%BD%AE",
+    "timestamp": "2026-12-15T12:54:01.896Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "張寶兒袁偉豪慶祝結婚6周年鐵婚　親手設計稀有藍寶石金戒冧老公",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260324/1113142734576685056629103.jpeg/T9JzL4-V3mhIpgG_9iSTDypRDqTyLWaeDvjNcw74zXM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421999/%E9%9F%B3%E6%A8%82%E8%80%81%E5%B8%AB%E5%9C%96%E8%AA%98%E5%A5%B3%E7%94%9F%E6%80%A7%E4%BA%A4-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%B1%85%E6%B0%91%E5%A4%B1%E6%95%99%E8%81%B7%E4%BA%A6%E5%A4%B1%E5%AE%B6%E5%9C%92-%E5%AE%98%E9%85%8C%E6%83%85%E5%9B%9A30%E6%9C%88",
     "timestamp": "2026-12-15T05:23:29.944Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片︱大窩口邨小巴逆線切雙白線爬頭城巴　警同日拘56歲司機危駕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209489984730435584260873.jpeg/LkK3UiFjckAw7ETG6dp-YAy-KTxT1IzfVlyrkVZcq5E",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421988/%E6%9C%89%E7%89%87-%E5%A4%A7%E7%AA%A9%E5%8F%A3%E9%82%A8%E5%B0%8F%E5%B7%B4%E9%80%86%E7%B7%9A%E5%88%87%E9%9B%99%E7%99%BD%E7%B7%9A%E7%88%AC%E9%A0%AD%E5%9F%8E%E5%B7%B4-%E8%AD%A6%E5%90%8C%E6%97%A5%E6%8B%9856%E6%AD%B2%E5%8F%B8%E6%A9%9F%E5%8D%B1%E9%A7%95",
-    "timestamp": "2026-12-15T05:01:34.149Z",
     "strategy": ".content-card__main"
   }
 ];
