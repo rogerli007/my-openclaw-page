@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T05:01:34.149Z
+// Last updated: 2026-12-15T05:23:29.944Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "音樂老師圖誘女生性交　宏福苑居民失教職亦失家園　官酌情囚30月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260324/1113142734576685056629103.jpeg/T9JzL4-V3mhIpgG_9iSTDypRDqTyLWaeDvjNcw74zXM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421999/%E9%9F%B3%E6%A8%82%E8%80%81%E5%B8%AB%E5%9C%96%E8%AA%98%E5%A5%B3%E7%94%9F%E6%80%A7%E4%BA%A4-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%B1%85%E6%B0%91%E5%A4%B1%E6%95%99%E8%81%B7%E4%BA%A6%E5%A4%B1%E5%AE%B6%E5%9C%92-%E5%AE%98%E9%85%8C%E6%83%85%E5%9B%9A30%E6%9C%88",
+    "timestamp": "2026-12-15T05:23:29.944Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片︱大窩口邨小巴逆線切雙白線爬頭城巴　警同日拘56歲司機危駕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209364423697764352570134.jpeg/OWppbiQV1yXR-UA06CUmT-DO0TValNQbeLEPr3ixD68?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421844/g20-%E6%AD%90%E7%BE%8E%E5%A4%9A%E5%9C%8B%E4%BF%83%E4%BF%84%E6%96%B9%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%99%AE%E4%BA%AC-%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%94%BF%E5%BA%9C%E5%90%88%E6%B3%95%E6%80%A7",
     "timestamp": "2026-12-14T21:21:04.732Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美參議員致函科技巨頭擴大調查　質疑藉捐款白宮宴會廳換利益",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260520/1133579641227972608098316.jpeg/rPqFamz_Q4Avn8tT3kWvb1bwVvt9frPQupFl5LqRZeQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421845/%E7%BE%8E%E5%8F%83%E8%AD%B0%E5%93%A1%E8%87%B4%E5%87%BD%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E6%93%B4%E5%A4%A7%E8%AA%BF%E6%9F%A5-%E8%B3%AA%E7%96%91%E8%97%89%E6%8D%90%E6%AC%BE%E7%99%BD%E5%AE%AE%E5%AE%B4%E6%9C%83%E5%BB%B3%E6%8F%9B%E5%88%A9%E7%9B%8A",
-    "timestamp": "2026-12-14T20:46:19.728Z",
     "strategy": ".content-card__main"
   }
 ];
