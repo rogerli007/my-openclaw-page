@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T03:42:25.389Z
+// Last updated: 2026-12-15T04:24:15.472Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長沙灣道地盤工傷｜死者家人傷痛認屍　盼公司及當局交代事故詳情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209477527374925824249583.jpeg/gmLbSavlR_Qk5oRvu_rQ-bGELZXiwFwbETq6nRE6up0",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421951/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%82%B7-%E6%AD%BB%E8%80%85%E5%AE%B6%E4%BA%BA%E5%82%B7%E7%97%9B%E8%AA%8D%E5%B1%8D-%E7%9B%BC%E5%85%AC%E5%8F%B8%E5%8F%8A%E7%95%B6%E5%B1%80%E4%BA%A4%E4%BB%A3%E4%BA%8B%E6%95%85%E8%A9%B3%E6%83%85",
+    "timestamp": "2026-12-15T04:24:15.472Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大埔公路保時捷車禍︱20歲男乘客當場斃命　家人激動哭斷腸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105735955681280926153.jpeg/QaMvEE8PJRgHeeA2zOCTjJAvD8BdEcLh8QOFKfEDhSk",
     "url": "https://www.hk01.com/01TV/60420904/%E6%9C%B1%E5%92%AA%E5%92%AA%E5%BE%9E%E5%AE%B3%E7%BE%9E%E5%B0%91%E5%A5%B3%E8%AE%8A-%E6%A3%9F%E7%AF%A4%E7%AC%91-%E9%AB%98%E6%89%8B-%E5%91%BD%E9%81%8B%E6%8E%A8%E5%8B%95%E6%94%B9%E8%A1%8C%E8%BD%89%E5%9E%8B",
     "timestamp": "2026-12-14T20:21:42.870Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
-    "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
-    "timestamp": "2026-12-14T19:59:49.581Z",
     "strategy": ".content-card__main"
   }
 ];
