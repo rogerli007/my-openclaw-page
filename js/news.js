@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T15:48:12.298Z
+// Last updated: 2026-12-15T16:23:42.841Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港國際機場膺全球最佳機場　蟬聯全球最佳顧客體驗機場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260113/1087798286842204160975284.jpeg/4qe8JJmytPomuxWmKQC7IRJetPNAsooDV6bIzlemyM4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422271/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E8%86%BA%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E6%A9%9F%E5%A0%B4-%E8%9F%AC%E8%81%AF%E5%85%A8%E7%90%83%E6%9C%80%E4%BD%B3%E9%A1%A7%E5%AE%A2%E9%AB%94%E9%A9%97%E6%A9%9F%E5%A0%B4",
+    "timestamp": "2026-12-15T16:23:42.841Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "SJ崔始源親暱摟抱彭于晏母喊「媽媽」　難忘12年前暖心照料恩情",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209532582245437440453812.jpeg/xnw4uz51jJsxucTrRqLHR_5KULMGeV400ARNUdAETVE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422047/f1-%E6%B3%95%E6%8B%89%E5%88%A9%E9%A0%98%E9%9A%8A%E8%8F%AF%E6%B2%99%E5%80%8B%E4%BA%BA%E5%8E%9F%E5%9B%A0%E9%9B%A2%E4%BB%BB-%E5%92%B8%E7%BE%8E%E9%A0%93%E9%99%B8%E5%85%8B%E8%90%8A%E9%9B%99%E9%9B%84%E9%9B%A3%E6%8E%A7%E6%88%90%E4%B8%BB%E5%9B%A0",
     "timestamp": "2026-12-15T09:02:22.006Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜美國奢華茶企批紐約治安差　宣布總部撤出遷往加州",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209533097960280064126078.jpeg/VucgoDSinDghgzSknEi56JPxZTaZ3XAH1DUewtQ1HsI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422054/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%9C%8B%E5%A5%A2%E8%8F%AF%E8%8C%B6%E4%BC%81%E6%89%B9%E7%B4%90%E7%B4%84%E6%B2%BB%E5%AE%89%E5%B7%AE-%E5%AE%A3%E5%B8%83%E7%B8%BD%E9%83%A8%E6%92%A4%E5%87%BA%E9%81%B7%E5%BE%80%E5%8A%A0%E5%B7%9E",
-    "timestamp": "2026-12-15T08:26:09.351Z",
     "strategy": ".content-card__main"
   }
 ];
