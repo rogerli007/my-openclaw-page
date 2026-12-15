@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T13:36:13.352Z
+// Last updated: 2026-12-15T13:49:01.535Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "亞裔警衛隊成員波士頓遭種族辱罵襲擊　飛踢自衛兼護未婚妻｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209611647694409728295184.jpeg/E7Q4zG-NOVNsrwHVfKPGzN2J5cRMXLNaZvouDmb6Lg4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422252/%E4%BA%9E%E8%A3%94%E8%AD%A6%E8%A1%9B%E9%9A%8A%E6%88%90%E5%93%A1%E6%B3%A2%E5%A3%AB%E9%A0%93%E9%81%AD%E7%A8%AE%E6%97%8F%E8%BE%B1%E7%BD%B5%E8%A5%B2%E6%93%8A-%E9%A3%9B%E8%B8%A2%E8%87%AA%E8%A1%9B%E5%85%BC%E8%AD%B7%E6%9C%AA%E5%A9%9A%E5%A6%BB-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-15T13:49:01.535Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日語試JLPT爆出貓風波　香港日本語教育研究會︰46人取消應試資格",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209500676942467072091735.jpeg/sSi01i5v-FpVsst875hTbuTxBllNXwuYpSEuaaUhLmk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422006/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E9%83%A8%E4%BB%BD%E5%96%AE%E4%BD%8D%E6%9C%AA%E5%BE%A9%E9%9B%BB-%E6%AF%97%E9%84%B0%E8%81%B7%E5%93%A1-%E6%88%90%E5%B9%A2%E5%A4%A7%E5%BB%88%E9%9C%87%E5%92%97%E5%90%93",
     "timestamp": "2026-12-15T06:31:09.188Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "亞裔波士頓悼梁傑財遭威脅恐嚇　女子怒吼爆粗「我會把你們踩扁」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209501273376690176572136.jpeg/plectByzK6zmS_ldFQ8_9dqpuAWH7UO4kxA_xpMQP8Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422010/%E4%BA%9E%E8%A3%94%E6%B3%A2%E5%A3%AB%E9%A0%93%E6%82%BC%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%AD%E5%A8%81%E8%84%85%E6%81%90%E5%9A%87-%E5%A5%B3%E5%AD%90%E6%80%92%E5%90%BC%E7%88%86%E7%B2%97-%E6%88%91%E6%9C%83%E6%8A%8A%E4%BD%A0%E5%80%91%E8%B8%A9%E6%89%81",
-    "timestamp": "2026-12-15T05:52:03.192Z",
     "strategy": ".content-card__main"
   }
 ];
