@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T05:39:13.373Z
+// Last updated: 2026-12-15T05:52:03.192Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "亞裔波士頓悼梁傑財遭威脅恐嚇　女子怒吼爆粗「我會把你們踩扁」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209501273376690176572136.jpeg/plectByzK6zmS_ldFQ8_9dqpuAWH7UO4kxA_xpMQP8Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422010/%E4%BA%9E%E8%A3%94%E6%B3%A2%E5%A3%AB%E9%A0%93%E6%82%BC%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%AD%E5%A8%81%E8%84%85%E6%81%90%E5%9A%87-%E5%A5%B3%E5%AD%90%E6%80%92%E5%90%BC%E7%88%86%E7%B2%97-%E6%88%91%E6%9C%83%E6%8A%8A%E4%BD%A0%E5%80%91%E8%B8%A9%E6%89%81",
+    "timestamp": "2026-12-15T05:52:03.192Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本青年台灣試身室偷拍　少女父親當場壓制　淫狼狂叫：Help Me!",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209364423697764352570134.jpeg/OWppbiQV1yXR-UA06CUmT-DO0TValNQbeLEPr3ixD68?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421844/g20-%E6%AD%90%E7%BE%8E%E5%A4%9A%E5%9C%8B%E4%BF%83%E4%BF%84%E6%96%B9%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%99%AE%E4%BA%AC-%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%94%BF%E5%BA%9C%E5%90%88%E6%B3%95%E6%80%A7",
     "timestamp": "2026-12-14T21:59:34.275Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜歐美多國促俄方結束俄烏戰爭　普京：須先確認烏政府合法性",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209364423697764352570134.jpeg/OWppbiQV1yXR-UA06CUmT-DO0TValNQbeLEPr3ixD68?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421844/g20-%E6%AD%90%E7%BE%8E%E5%A4%9A%E5%9C%8B%E4%BF%83%E4%BF%84%E6%96%B9%E7%B5%90%E6%9D%9F%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%99%AE%E4%BA%AC-%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%94%BF%E5%BA%9C%E5%90%88%E6%B3%95%E6%80%A7",
-    "timestamp": "2026-12-14T21:45:45.322Z",
     "strategy": ".content-card__main"
   }
 ];
