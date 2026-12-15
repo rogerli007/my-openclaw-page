@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T18:24:43.718Z
+// Last updated: 2026-12-15T18:42:51.256Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普稱下週將晤艾森科特　讚以色列新總理是「偉大戰士」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209695995944767488690182.jpeg/qJYa7IGrWpawgjTyThIHLrXlRZc4nJQwnzRn1J80Z9Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422279/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E4%B8%8B%E9%80%B1%E5%B0%87%E6%99%A4%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%AE%9A%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86%E6%98%AF-%E5%81%89%E5%A4%A7%E6%88%B0%E5%A3%AB",
+    "timestamp": "2026-12-15T18:42:51.256Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "26歲短劇女神趙早兒意外驟逝 兩神作破10億播放生前對話曝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836447981146112193246.jpeg/H-wWtdEZBD3ZU88qXY226EILGDS7pUXCi14EJ65eBCc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60422132/%E5%86%B7%E9%8B%92%E5%91%A8%E6%9C%AB%E6%AE%BA%E5%88%B0-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E5%86%AC%E8%87%B3%E5%89%8D%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B311%E5%BA%A6-%E6%96%B0%E7%95%8C%E5%A4%9A%E5%8D%80%E5%80%8B%E4%BD%8D%E6%95%B8",
     "timestamp": "2026-12-15T11:46:58.445Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門船工疑被帶鐵鈎纜繩擊中頭重創　歷兩次開腦手術留醫17日不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209584129172049920980126.jpeg/J618IWQ_V4Do3ch5FJS8Q6PL76hfV5vksIYgmLCGIJg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422236/%E5%B1%AF%E9%96%80%E8%88%B9%E5%B7%A5%E7%96%91%E8%A2%AB%E5%B8%B6%E9%90%B5%E9%88%8E%E7%BA%9C%E7%B9%A9%E6%93%8A%E4%B8%AD%E9%A0%AD%E9%87%8D%E5%89%B5-%E6%AD%B7%E5%85%A9%E6%AC%A1%E9%96%8B%E8%85%A6%E6%89%8B%E8%A1%93%E7%95%99%E9%86%AB17%E6%97%A5%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-15T11:33:48.037Z",
     "strategy": ".content-card__main"
   }
 ];
