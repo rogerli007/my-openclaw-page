@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T08:26:09.351Z
+// Last updated: 2026-12-15T09:02:22.006Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "F1｜法拉利領隊華沙個人原因離任　咸美頓陸克萊雙雄難控成主因？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209532582245437440453812.jpeg/xnw4uz51jJsxucTrRqLHR_5KULMGeV400ARNUdAETVE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422047/f1-%E6%B3%95%E6%8B%89%E5%88%A9%E9%A0%98%E9%9A%8A%E8%8F%AF%E6%B2%99%E5%80%8B%E4%BA%BA%E5%8E%9F%E5%9B%A0%E9%9B%A2%E4%BB%BB-%E5%92%B8%E7%BE%8E%E9%A0%93%E9%99%B8%E5%85%8B%E8%90%8A%E9%9B%99%E9%9B%84%E9%9B%A3%E6%8E%A7%E6%88%90%E4%B8%BB%E5%9B%A0",
+    "timestamp": "2026-12-15T09:02:22.006Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜美國奢華茶企批紐約治安差　宣布總部撤出遷往加州",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207370411503783936169583.jpeg/OpelwGlMJPZwABQeWPxxF0KRBMvl9EM2f4ln5n-JZ-Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60418943/58%E6%AD%B2%E7%94%B7%E4%B8%89%E9%A4%90%E7%99%BD%E9%A3%AF%E7%83%9A%E8%8F%9C%E6%88%92%E6%B2%B9%E5%8D%8A%E5%B9%B4-%E8%85%8E%E5%8A%9F%E8%83%BD%E5%8F%8D%E8%B7%8C20%E5%88%86-%E9%86%AB%E6%8F%AD3%E5%A4%A7%E9%A3%B2%E9%A3%9F%E9%97%9C%E9%8D%B5",
     "timestamp": "2026-12-14T23:59:30.249Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "褪黑素糖當零食？女大生連食2月失眠惡化　醫拆「天然無害」迷思",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209122526861463552057819.png/yYajQdMvbwtLIYGnb0dMFo2vm58RITTlqVWDpKlVg6Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421501/%E8%A4%AA%E9%BB%91%E7%B4%A0%E7%B3%96%E7%95%B6%E9%9B%B6%E9%A3%9F-%E5%A5%B3%E5%A4%A7%E7%94%9F%E9%80%A3%E9%A3%9F2%E6%9C%88%E5%A4%B1%E7%9C%A0%E6%83%A1%E5%8C%96-%E9%86%AB%E6%8B%86-%E5%A4%A9%E7%84%B6%E7%84%A1%E5%AE%B3-%E8%BF%B7%E6%80%9D",
-    "timestamp": "2026-12-14T23:20:48.650Z",
     "strategy": ".content-card__main"
   }
 ];
