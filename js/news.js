@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T19:19:23.729Z
+// Last updated: 2026-12-15T19:59:16.855Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英駐美大使備忘錄外泄：特朗普外交陷僵局　與普京交情阻俄烏和平",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209717476573581312491820.jpeg/yJKxUY_an9gW29NfdGkvaPnH61H-j1fX5vmiRub5okY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422287/%E8%8B%B1%E9%A7%90%E7%BE%8E%E5%A4%A7%E4%BD%BF%E5%82%99%E5%BF%98%E9%8C%84%E5%A4%96%E6%B3%84-%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%96%E4%BA%A4%E9%99%B7%E5%83%B5%E5%B1%80-%E8%88%87%E6%99%AE%E4%BA%AC%E4%BA%A4%E6%83%85%E9%98%BB%E4%BF%84%E7%83%8F%E5%92%8C%E5%B9%B3",
+    "timestamp": "2026-12-15T19:59:16.855Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪爆酒廊高峰日賺過千：TVB人員聽歌吃牛扒主動邀入台",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207955577540448256482013.jpeg/Qehmdlbc966q5_jXuxe3E5M49ForwAvZTrLlS06y5Us?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422249/%E7%BE%8E%E5%AD%9A%E7%81%AB-%E5%A5%B3%E6%88%B6%E4%B8%BB%E4%BB%8D%E5%8D%B1%E6%AE%86-%E7%89%A9%E7%AE%A1-%E6%89%BF%E8%BE%A6%E5%95%86%E5%B7%B2%E6%AA%A2%E6%9F%A5%E5%A4%A7%E5%BB%88%E5%8F%8A%E5%90%84%E5%96%AE%E4%BD%8D%E6%B0%A3%E5%96%89%E8%A3%9D%E7%BD%AE",
     "timestamp": "2026-12-15T12:54:01.896Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張寶兒袁偉豪慶祝結婚6周年鐵婚　親手設計稀有藍寶石金戒冧老公",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209547672894050304876054.jpeg/FOPXaIOMWt0opOcUrF31lCa0nglv4URx9wEzwPcBM8A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422102/%E5%BC%B5%E5%AF%B6%E5%85%92%E8%A2%81%E5%81%89%E8%B1%AA%E6%85%B6%E7%A5%9D%E7%B5%90%E5%A9%9A6%E5%91%A8%E5%B9%B4%E9%90%B5%E5%A9%9A-%E8%A6%AA%E6%89%8B%E8%A8%AD%E8%A8%88%E7%A8%80%E6%9C%89%E8%97%8D%E5%AF%B6%E7%9F%B3%E9%87%91%E6%88%92%E5%86%A7%E8%80%81%E5%85%AC",
-    "timestamp": "2026-12-15T12:27:21.113Z",
     "strategy": ".content-card__main"
   }
 ];
