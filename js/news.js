@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T03:24:53.368Z
+// Last updated: 2026-12-15T03:42:25.389Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大埔公路保時捷車禍︱20歲男乘客當場斃命　家人激動哭斷腸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209463094015692800597041.jpeg/vvmMzEycdw04FSkjPj6xulgX1BbslON705WoV9OVqFc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421861/%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E8%BB%8A%E7%A6%8D-20%E6%AD%B2%E7%94%B7%E4%B9%98%E5%AE%A2%E7%95%B6%E5%A0%B4%E6%96%83%E5%91%BD-%E5%AE%B6%E4%BA%BA%E6%BF%80%E5%8B%95%E5%93%AD%E6%96%B7%E8%85%B8",
+    "timestamp": "2026-12-15T03:42:25.389Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜特朗普率各國領袖大合照留念　俄羅斯外長獨缺席",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
     "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
     "timestamp": "2026-12-14T19:59:49.581Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪爆早期酒吧「飲杯仔」條例：有人為賺錢喝稀橙汁到想吐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208105703693094912469128.jpeg/iYhaZfoCfW8MDnI0KQe5kL0vjpRr4tE3SiRrwkoka8I",
-    "url": "https://www.hk01.com/01TV/60420903/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E6%97%A9%E6%9C%9F%E9%85%92%E5%90%A7-%E9%A3%B2%E6%9D%AF%E4%BB%94-%E6%A2%9D%E4%BE%8B-%E6%9C%89%E4%BA%BA%E7%82%BA%E8%B3%BA%E9%8C%A2%E5%96%9D%E7%A8%80%E6%A9%99%E6%B1%81%E5%88%B0%E6%83%B3%E5%90%90",
-    "timestamp": "2026-12-14T19:46:28.564Z",
     "strategy": ".content-card__main"
   }
 ];
