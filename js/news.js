@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T09:24:13.648Z
+// Last updated: 2026-12-15T09:39:39.836Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "衣服油漬如何清洗？用熱水洗最錯！專家教4步輕鬆除漬10分鐘搞掂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207039326165143552483097.jpeg/3hPdk2mJu0Bx91wF_p2M_gXu6KuRj9PwT97n60_e5-s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60419485/%E8%A1%A3%E6%9C%8D%E6%B2%B9%E6%BC%AC%E5%A6%82%E4%BD%95%E6%B8%85%E6%B4%97-%E7%94%A8%E7%86%B1%E6%B0%B4%E6%B4%97%E6%9C%80%E9%8C%AF-%E5%B0%88%E5%AE%B6%E6%95%994%E6%AD%A5%E8%BC%95%E9%AC%86%E9%99%A4%E6%BC%AC10%E5%88%86%E9%90%98%E6%90%9E%E6%8E%82",
+    "timestamp": "2026-12-15T09:39:39.836Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "23萬買鐵飯碗中伏！　外媒揭內地黑中介　折射畢業生就業困局",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209202585798447104071264.jpeg/9uBm8ZBgSKZ3RaO78GCVXyN-Sjw8QR3cBcgBOQXIATk?v=w1920r16_9",
     "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60421637/%E6%9D%8E%E9%A0%B4%E5%BD%B0-%E8%AA%B0%E4%BE%86%E5%AE%9A%E7%BE%A9%E9%A6%99%E6%B8%AF%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1-%E8%8E%AB%E8%AE%93%E6%94%BF%E6%B2%BB%E5%81%8F%E8%A6%8B%E5%8F%96%E4%BB%A3%E5%AE%A2%E8%A7%80%E4%BA%8B%E5%AF%A6",
     "timestamp": "2026-12-15T01:10:58.891Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "eClass證實遭惡意攻擊雲端今全日暫停　強烈建議學校暫將系統下線",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209423426830209024951427.jpeg/1p5udbg4uoY2UeuydsU-m6TU4I1EbI6MbOI2PGziNjw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421858/eclass%E8%AD%89%E5%AF%A6%E9%81%AD%E6%83%A1%E6%84%8F%E6%94%BB%E6%93%8A%E9%9B%B2%E7%AB%AF%E4%BB%8A%E5%85%A8%E6%97%A5%E6%9A%AB%E5%81%9C-%E5%BC%B7%E7%83%88%E5%BB%BA%E8%AD%B0%E5%AD%B8%E6%A0%A1%E6%9A%AB%E5%B0%87%E7%B3%BB%E7%B5%B1%E4%B8%8B%E7%B7%9A",
-    "timestamp": "2026-12-15T00:41:20.030Z",
     "strategy": ".content-card__main"
   }
 ];
