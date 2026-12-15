@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T13:49:01.535Z
+// Last updated: 2026-12-15T14:22:28.427Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩12.17頭獎1900萬攪珠前攻略！6個最旺號碼+2招增中獎機會",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207089183680630784870294.jpeg/ikpTMh91JvNViK2G23gSw7zv9UW33sBEziInqM4iJ6g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422261/%E5%85%AD%E5%90%88%E5%BD%A912-17%E9%A0%AD%E7%8D%8E1900%E8%90%AC%E6%94%AA%E7%8F%A0%E5%89%8D%E6%94%BB%E7%95%A5-6%E5%80%8B%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC-2%E6%8B%9B%E5%A2%9E%E4%B8%AD%E7%8D%8E%E6%A9%9F%E6%9C%83",
+    "timestamp": "2026-12-15T14:22:28.427Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "亞裔警衛隊成員波士頓遭種族辱罵襲擊　飛踢自衛兼護未婚妻｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261113/1197783630907183104460512.jpeg/q7PTfAiyFA8Pfe1sLWNv8fhF4a3kkZIvtEO-bI5Dvmw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422052/%E6%9F%B4%E7%81%A3%E5%9F%BA%E5%88%A9%E8%B7%AF%E5%96%AE%E4%BD%8D58%E6%AD%B2%E7%94%B7%E6%9A%88%E5%80%92%E5%B1%8B%E5%85%A7-%E9%80%81%E9%99%A2%E5%BE%8C%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-15T07:00:09.452Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌新豐中心爆炸｜部份單位未復電　毗鄰職員：成幢大廈震咗吓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209500676942467072091735.jpeg/sSi01i5v-FpVsst875hTbuTxBllNXwuYpSEuaaUhLmk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422006/%E8%91%B5%E6%B6%8C%E6%96%B0%E8%B1%90%E4%B8%AD%E5%BF%83%E7%88%86%E7%82%B8-%E9%83%A8%E4%BB%BD%E5%96%AE%E4%BD%8D%E6%9C%AA%E5%BE%A9%E9%9B%BB-%E6%AF%97%E9%84%B0%E8%81%B7%E5%93%A1-%E6%88%90%E5%B9%A2%E5%A4%A7%E5%BB%88%E9%9C%87%E5%92%97%E5%90%93",
-    "timestamp": "2026-12-15T06:31:09.188Z",
     "strategy": ".content-card__main"
   }
 ];
