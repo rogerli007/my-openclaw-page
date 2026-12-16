@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T23:17:35.876Z
+// Last updated: 2026-12-16T23:29:18.757Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日版《悠長假期》女主角山口智子 62歲靠高酵飲食等5大養生法逆齡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209907608505290752367084.jpeg/HoX9YpXDwEq6pZ2PNfaUdlB39PchY-A5tTEWhLUxFoQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419083/%E6%97%A5%E7%89%88-%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F-%E5%A5%B3%E4%B8%BB%E8%A7%92%E5%B1%B1%E5%8F%A3%E6%99%BA%E5%AD%90-62%E6%AD%B2%E9%9D%A0%E9%AB%98%E9%85%B5%E9%A3%B2%E9%A3%9F%E7%AD%895%E5%A4%A7%E9%A4%8A%E7%94%9F%E6%B3%95%E9%80%86%E9%BD%A1",
+    "timestamp": "2026-12-16T23:29:18.757Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "擁200萬訂閱日超人氣貓頻道引退　世界紀錄認證觀看次數最多貓咪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230311/711360020494684160976450.jpeg/Q4ehhtJzjuN-Lhzbm7TtIM2tb9YScFj3ovxrlaL8a5U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422720/%E8%8B%B1%E5%9C%8B%E6%93%AC%E6%94%B9%E9%9D%A9bbc%E7%B1%8C%E8%B3%87%E6%A8%A1%E5%BC%8F-%E5%80%98%E7%8D%B2%E6%89%B9%E5%87%862028%E5%B9%B4%E8%B5%B7%E5%90%91%E6%89%80%E6%9C%89%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BE%B51500%E5%85%83",
     "timestamp": "2026-12-16T17:45:05.081Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國擬改革BBC籌資模式　倘獲批准2028年起向所有家庭年徵1500元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230311/711360020494684160976450.jpeg/Q4ehhtJzjuN-Lhzbm7TtIM2tb9YScFj3ovxrlaL8a5U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422720/%E8%8B%B1%E5%9C%8B%E6%93%AC%E6%94%B9%E9%9D%A9bbc%E7%B1%8C%E8%B3%87%E6%A8%A1%E5%BC%8F-%E5%80%98%E7%8D%B2%E6%89%B9%E5%87%862028%E5%B9%B4%E8%B5%B7%E5%90%91%E6%89%80%E6%9C%89%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BE%B51500%E5%85%83",
-    "timestamp": "2026-12-16T17:24:06.597Z",
     "strategy": ".content-card__main"
   }
 ];
