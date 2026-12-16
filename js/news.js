@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T13:19:07.606Z
+// Last updated: 2026-12-16T13:44:50.884Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "哈里梅根發聖誕卡曬新居　子女背影同框",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209972511714840576738914.jpeg/tAbacXtm15ucaBd-8vJHhXh7eXvNykWxF5R6rheUeq4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422690/%E5%93%88%E9%87%8C%E6%A2%85%E6%A0%B9%E7%99%BC%E8%81%96%E8%AA%95%E5%8D%A1%E6%9B%AC%E6%96%B0%E5%B1%85-%E5%AD%90%E5%A5%B3%E8%83%8C%E5%BD%B1%E5%90%8C%E6%A1%86",
+    "timestamp": "2026-12-16T13:44:50.884Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "啟德綠色集運｜議員張培剛冀延伸至啟德醫院　與港鐵商討轉乘優惠",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208457659712278528279648.jpeg/rYCsCpbC7YhHNw7sBYDuTH7Vxrz67DP5E6mAFBOpgBQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422465/%E6%A2%81%E5%82%91%E8%B2%A1%E6%8A%96%E9%9F%B3%E5%B8%B3%E8%99%9F%E6%9B%9D%E5%85%89-%E7%94%9F%E5%89%8D%E9%BB%9E%E8%AE%9A%E5%A4%9A%E5%80%8B%E5%AD%B8%E8%8B%B1%E6%96%87%E7%9F%AD%E7%89%87-%E7%B6%B2%E6%B0%91%E5%98%86-%E5%A5%BD%E5%BF%83%E7%97%9B",
     "timestamp": "2026-12-16T06:59:07.726Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Signal 2｜「趙震雄父」李文秀病逝1年　劇組用AI搭原聲重現身影",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209822191009402880845691.png/yRPBEjjnsHYvnlvFt4LgYb4jy2GqgGSooHZYvKB2WLw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422348/signal-2-%E8%B6%99%E9%9C%87%E9%9B%84%E7%88%B6-%E6%9D%8E%E6%96%87%E7%A7%80%E7%97%85%E9%80%9D1%E5%B9%B4-%E5%8A%87%E7%B5%84%E7%94%A8ai%E6%90%AD%E5%8E%9F%E8%81%B2%E9%87%8D%E7%8F%BE%E8%BA%AB%E5%BD%B1",
-    "timestamp": "2026-12-16T06:40:59.507Z",
     "strategy": ".content-card__main"
   }
 ];
