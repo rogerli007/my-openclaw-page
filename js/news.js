@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T15:59:01.158Z
+// Last updated: 2026-12-16T16:18:54.358Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "土瓜灣貓隻被困簷篷頂　消防升雲梯成功救貓　民眾拍掌歡呼｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210023209324253184827061.jpeg/k_1h4WuKzP0wG62oBpNx416FlVZtm3mSnx0rvp8dK74",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422716/%E5%9C%9F%E7%93%9C%E7%81%A3%E8%B2%93%E9%9A%BB%E8%A2%AB%E5%9B%B0%E7%B0%B7%E7%AF%B7%E9%A0%82-%E6%B6%88%E9%98%B2%E5%8D%87%E9%9B%B2%E6%A2%AF%E6%88%90%E5%8A%9F%E6%95%91%E8%B2%93-%E6%B0%91%E7%9C%BE%E6%8B%8D%E6%8E%8C%E6%AD%A1%E5%91%BC-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-16T16:18:54.358Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "統計處調查︰去年31.7萬戶養貓狗　養貓佔16萬　較2018年增5.7萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209924976925216768295746.jpeg/TCKXP10Cxg5pBY47A2QHVpB0yrdzU03kL5Vv3y-Vb98?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422624/%E6%B8%AF%E9%90%B5%E9%87%8D%E9%90%B5%E7%AB%99%E5%91%8A%E5%88%A5%E8%88%8A%E5%94%AE%E7%A5%A8%E6%A9%9F-%E9%A6%96%E9%83%A8%E6%96%B0%E6%A9%9F%E6%9F%B4%E7%81%A3%E7%99%BB%E5%A0%B4-%E7%9B%AE%E6%A8%992028%E5%B9%B4%E5%85%A8%E7%B6%AB%E6%8F%9B%E6%96%B0",
     "timestamp": "2026-12-16T09:45:29.608Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警察樂隊75載寓教於樂　以樂韻伴青年成長　難忘一段跨越數年重逢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209918107238273024684730.jpeg/v9Rom8nAC-gXWkL-wDXBOLPSn3_Jm4Dy7Ab8J-wG_Cc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422610/%E8%AD%A6%E5%AF%9F%E6%A8%82%E9%9A%8A75%E8%BC%89%E5%AF%93%E6%95%99%E6%96%BC%E6%A8%82-%E4%BB%A5%E6%A8%82%E9%9F%BB%E4%BC%B4%E9%9D%92%E5%B9%B4%E6%88%90%E9%95%B7-%E9%9B%A3%E5%BF%98%E4%B8%80%E6%AE%B5%E8%B7%A8%E8%B6%8A%E6%95%B8%E5%B9%B4%E9%87%8D%E9%80%A2",
-    "timestamp": "2026-12-16T09:31:32.206Z",
     "strategy": ".content-card__main"
   }
 ];
