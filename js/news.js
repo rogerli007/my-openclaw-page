@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T16:18:54.358Z
+// Last updated: 2026-12-16T16:31:00.838Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新西蘭政府首發網絡威脅指引　籲儲3日糧食現金　開備用銀行戶口",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210027604069847040831927.jpeg/08SdQRs2bBUxrrJcqdWPCiW92gMdBdVB8KXodPCl6HQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422712/%E6%96%B0%E8%A5%BF%E8%98%AD%E6%94%BF%E5%BA%9C%E9%A6%96%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%84%B23%E6%97%A5%E7%B3%A7%E9%A3%9F%E7%8F%BE%E9%87%91-%E9%96%8B%E5%82%99%E7%94%A8%E9%8A%80%E8%A1%8C%E6%88%B6%E5%8F%A3",
+    "timestamp": "2026-12-16T16:31:00.838Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "土瓜灣貓隻被困簷篷頂　消防升雲梯成功救貓　民眾拍掌歡呼｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209834347280994304759380.jpeg/byh36q9wQsvsxp6mJVwLopfzfWSmDhfUZgv31WYL99U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60422372/android-18%E8%97%8D%E7%89%99%E9%9F%B3%E8%B3%AA%E5%A4%A7%E5%8D%87%E7%B4%9A-%E6%96%B0%E5%A2%9Esbc%E9%9B%99%E8%81%B2%E9%81%93%E6%A8%A1%E5%BC%8F-%E9%9F%B3%E8%B3%AA%E7%9B%B4%E9%80%BCaptx-hd",
     "timestamp": "2026-12-16T09:58:58.300Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港鐵重鐵站告別舊售票機　首部新機柴灣登場　目標2028年全綫換新",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209924976925216768295746.jpeg/TCKXP10Cxg5pBY47A2QHVpB0yrdzU03kL5Vv3y-Vb98?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422624/%E6%B8%AF%E9%90%B5%E9%87%8D%E9%90%B5%E7%AB%99%E5%91%8A%E5%88%A5%E8%88%8A%E5%94%AE%E7%A5%A8%E6%A9%9F-%E9%A6%96%E9%83%A8%E6%96%B0%E6%A9%9F%E6%9F%B4%E7%81%A3%E7%99%BB%E5%A0%B4-%E7%9B%AE%E6%A8%992028%E5%B9%B4%E5%85%A8%E7%B6%AB%E6%8F%9B%E6%96%B0",
-    "timestamp": "2026-12-16T09:45:29.608Z",
     "strategy": ".content-card__main"
   }
 ];
