@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T01:59:19.700Z
+// Last updated: 2026-12-16T02:45:13.027Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜巴西加拿大墨西哥建合作關係抗美　美貿易代表：不構成威脅",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209773640048971776751849.jpeg/YQ91r_zh2dNXjfqDGkzJVC1au54bqiehTLhaFUy4WhU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422353/g20-%E5%B7%B4%E8%A5%BF%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%BB%BA%E5%90%88%E4%BD%9C%E9%97%9C%E4%BF%82%E6%8A%97%E7%BE%8E-%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BB%A3%E8%A1%A8-%E4%B8%8D%E6%A7%8B%E6%88%90%E5%A8%81%E8%84%85",
+    "timestamp": "2026-12-16T02:45:13.027Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "好女無雙｜侯明昊白鹿2017年舊劇無預警改名開播　積壓9年見天日",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209700738750484480931428.jpeg/RbLVhOGs4p_HNig4s0MM42jDUaD7S1PjHHXpXxx16V8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422286/%E6%97%85%E9%9F%93%E5%A4%A7%E7%86%8A%E8%B2%93%E9%9B%99%E8%83%9E%E8%83%8E%E8%BF%94%E6%8A%B5%E6%88%90%E9%83%BD-%E5%B0%87%E9%9A%94%E9%9B%A2%E6%AA%A2%E7%96%AB30%E5%A4%A9",
     "timestamp": "2026-12-15T19:02:29.435Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普稱下週將晤艾森科特　讚以色列新總理是「偉大戰士」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209695995944767488690182.jpeg/qJYa7IGrWpawgjTyThIHLrXlRZc4nJQwnzRn1J80Z9Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422279/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E4%B8%8B%E9%80%B1%E5%B0%87%E6%99%A4%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%AE%9A%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86%E6%98%AF-%E5%81%89%E5%A4%A7%E6%88%B0%E5%A3%AB",
-    "timestamp": "2026-12-15T18:42:51.256Z",
     "strategy": ".content-card__main"
   }
 ];
