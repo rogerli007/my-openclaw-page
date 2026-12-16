@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T14:45:41.038Z
+// Last updated: 2026-12-16T14:58:59.061Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "甲亢哥IShowSpeed傳本周來港　旅發局證實︰正助申請場地拍攝許可",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209958805605978112476125.jpeg/tAnYAe5CXAtUjarSJWTtF6JcGdu-1xGTjn5Tmo5-U5o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422679/%E7%94%B2%E4%BA%A2%E5%93%A5ishowspeed%E5%82%B3%E6%9C%AC%E5%91%A8%E4%BE%86%E6%B8%AF-%E6%97%85%E7%99%BC%E5%B1%80%E8%AD%89%E5%AF%A6-%E6%AD%A3%E5%8A%A9%E7%94%B3%E8%AB%8B%E5%A0%B4%E5%9C%B0%E6%8B%8D%E6%94%9D%E8%A8%B1%E5%8F%AF",
+    "timestamp": "2026-12-16T14:58:59.061Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20｜韓國第一夫人被指戴名牌首飾　李在明：60元平價國產地攤貨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209898736935768064604175.jpeg/dI1bRjyHg4AM09VC6oPG_znr2Jo6FsmEfEObM3xDmzM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422541/%E6%94%BF%E5%BA%9C%E6%93%AC%E8%A8%AD%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%8448%E5%B0%8F%E6%99%82%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6-%E9%81%95%E8%80%85%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E6%88%9610-%E7%87%9F%E6%A5%AD%E9%A1%8D",
     "timestamp": "2026-12-16T08:47:42.712Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "上水文錦渡路48歲男途人捱私家車撞　多處受傷　留醫近1日不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209407575519399936140756.jpeg/VN26VYjYCw3yuuoWLHDNxyL4N0flZStJBtmsiAbZrIg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422553/%E4%B8%8A%E6%B0%B4%E6%96%87%E9%8C%A6%E6%B8%A1%E8%B7%AF48%E6%AD%B2%E7%94%B7%E9%80%94%E4%BA%BA%E6%8D%B1%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E-%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E7%95%99%E9%86%AB%E8%BF%911%E6%97%A5%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-16T08:24:48.292Z",
     "strategy": ".content-card__main"
   }
 ];
