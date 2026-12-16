@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T22:45:07.518Z
+// Last updated: 2026-12-16T22:58:54.133Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "羅蘭憶童年經歷日軍侵華眼濕濕  戰後和平依然擔心：我阿媽未返嚟",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210060085384974336671903.jpeg/q_Bwmh2ZhsOFw9Hz74jeB-7gl3TXw9yN14GkJteBpCY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422730/%E7%BE%85%E8%98%AD%E6%86%B6%E7%AB%A5%E5%B9%B4%E7%B6%93%E6%AD%B7%E6%97%A5%E8%BB%8D%E4%BE%B5%E8%8F%AF%E7%9C%BC%E6%BF%95%E6%BF%95-%E6%88%B0%E5%BE%8C%E5%92%8C%E5%B9%B3%E4%BE%9D%E7%84%B6%E6%93%94%E5%BF%83-%E6%88%91%E9%98%BF%E5%AA%BD%E6%9C%AA%E8%BF%94%E5%9A%9F",
+    "timestamp": "2026-12-16T22:58:54.133Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏第二日換俘各502人　威特科夫及庫什納赴白羅斯監督",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210027604069847040831927.jpeg/08SdQRs2bBUxrrJcqdWPCiW92gMdBdVB8KXodPCl6HQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422712/%E6%96%B0%E8%A5%BF%E8%98%AD%E6%94%BF%E5%BA%9C%E9%A6%96%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%84%B23%E6%97%A5%E7%B3%A7%E9%A3%9F%E7%8F%BE%E9%87%91-%E9%96%8B%E5%82%99%E7%94%A8%E9%8A%80%E8%A1%8C%E6%88%B6%E5%8F%A3",
     "timestamp": "2026-12-16T16:59:36.002Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新西蘭政府首發網絡威脅指引　籲儲3日糧食現金　開備用銀行戶口",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210027604069847040831927.jpeg/08SdQRs2bBUxrrJcqdWPCiW92gMdBdVB8KXodPCl6HQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422712/%E6%96%B0%E8%A5%BF%E8%98%AD%E6%94%BF%E5%BA%9C%E9%A6%96%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%84%B23%E6%97%A5%E7%B3%A7%E9%A3%9F%E7%8F%BE%E9%87%91-%E9%96%8B%E5%82%99%E7%94%A8%E9%8A%80%E8%A1%8C%E6%88%B6%E5%8F%A3",
-    "timestamp": "2026-12-16T16:45:19.024Z",
     "strategy": ".content-card__main"
   }
 ];
