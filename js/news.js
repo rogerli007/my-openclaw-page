@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T07:20:35.780Z
+// Last updated: 2026-12-16T07:59:03.167Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓國軍方：朝鮮向西岸海域發射不明飛行物",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200886074855919616297430.jpeg/7AFGCQb_VcVrkDL36LmdrqeDxTE-AP4gwO_4D8Dv-A8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422546/%E9%9F%93%E5%9C%8B%E8%BB%8D%E6%96%B9-%E6%9C%9D%E9%AE%AE%E5%90%91%E8%A5%BF%E5%B2%B8%E6%B5%B7%E5%9F%9F%E7%99%BC%E5%B0%84%E4%B8%8D%E6%98%8E%E9%A3%9B%E8%A1%8C%E7%89%A9",
+    "timestamp": "2026-12-16T07:59:03.167Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澳洲多家企業遭網攻　阿爾巴尼斯：疑涉犯罪集團　須設AI護欄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208089598127771648297106.jpeg/YFPppSJKieGtbTSoOicRgvKuf7k_2naPsax04rGsdOI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419937/24%E6%AD%B2%E7%94%B7%E4%B8%8D%E7%85%99%E4%B8%8D%E9%85%92%E7%84%A1%E8%82%9D%E7%82%8E-%E5%8F%B3%E8%82%9D%E9%A9%9A%E7%8F%BE18cm%E5%B7%A8%E7%98%A4-%E9%86%AB%E7%94%9F%E6%8B%86%E8%A7%A34%E5%A4%A7%E9%9A%B1%E5%BD%A2%E8%AD%A6%E8%99%9F",
     "timestamp": "2026-12-15T23:46:03.101Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命︱沙田乙明邨男子疑高處墮下　當場不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220724/628001034798632960198720.jpeg/9YeXHxwunvhdlnzmfjJ7n8eJO5aYpOOjWKmOi1ipjos?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422301/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E7%94%B0%E4%B9%99%E6%98%8E%E9%82%A8%E7%94%B7%E5%AD%90%E7%96%91%E9%AB%98%E8%99%95%E5%A2%AE%E4%B8%8B-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-15T23:31:51.753Z",
     "strategy": ".content-card__main"
   }
 ];
