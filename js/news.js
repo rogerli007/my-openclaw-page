@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T06:59:07.726Z
+// Last updated: 2026-12-16T07:20:35.780Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澳洲多家企業遭網攻　阿爾巴尼斯：疑涉犯罪集團　須設AI護欄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209874891642245120054617.jpeg/bSos0OeEclXPqhOkWI1TEnf5kZ2IPqa-0Swu1NEsLtQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422477/%E6%BE%B3%E6%B4%B2%E5%A4%9A%E5%AE%B6%E4%BC%81%E6%A5%AD%E9%81%AD%E7%B6%B2%E6%94%BB-%E9%98%BF%E7%88%BE%E5%B7%B4%E5%B0%BC%E6%96%AF-%E7%96%91%E6%B6%89%E7%8A%AF%E7%BD%AA%E9%9B%86%E5%9C%98-%E9%A0%88%E8%A8%ADai%E8%AD%B7%E6%AC%84",
+    "timestamp": "2026-12-16T07:20:35.780Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財抖音帳號曝光　生前點讚多個學英文短片　網民嘆：好心痛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220724/628001034798632960198720.jpeg/9YeXHxwunvhdlnzmfjJ7n8eJO5aYpOOjWKmOi1ipjos?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422301/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E7%94%B0%E4%B9%99%E6%98%8E%E9%82%A8%E7%94%B7%E5%AD%90%E7%96%91%E9%AB%98%E8%99%95%E5%A2%AE%E4%B8%8B-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-15T23:31:51.753Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本蓄水池底挖出「柯南」　疑1999年原畫 　專家清洗後已交鑑定",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209523142804901888158962.png/HDP0sYLMmftcaKkEFfGDvjnf7bALp6CMQr6FaEK-hWg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422025/%E6%97%A5%E6%9C%AC%E8%93%84%E6%B0%B4%E6%B1%A0%E5%BA%95%E6%8C%96%E5%87%BA-%E6%9F%AF%E5%8D%97-%E7%96%911999%E5%B9%B4%E5%8E%9F%E7%95%AB-%E5%B0%88%E5%AE%B6%E6%B8%85%E6%B4%97%E5%BE%8C%E5%B7%B2%E4%BA%A4%E9%91%91%E5%AE%9A",
-    "timestamp": "2026-12-15T23:20:32.217Z",
     "strategy": ".content-card__main"
   }
 ];
