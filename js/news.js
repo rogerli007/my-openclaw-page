@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T19:46:59.150Z
+// Last updated: 2026-12-16T20:20:14.538Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
+    "timestamp": "2026-12-16T20:20:14.538Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "外媒：紐約州向英偉達發傳票　徹查公司對黃仁勳黃樂婚外情知情度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209902083516403712281539.png/G4SLP--lVIATr-FJns8GwMaG_1--CoAtdaBh3HWgYdw",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422521/%E9%9A%B1%E7%9E%9E%E4%B9%8B%E4%BA%8B%E6%87%B6%E4%BA%BA%E5%8C%85-%E9%99%B3%E6%9B%89%E7%BF%BB%E6%8B%8D%E9%9F%93%E5%8A%87-%E6%83%A1%E4%B9%8B%E8%8A%B1-%E9%99%844%E5%A4%A7%E7%9C%8B%E9%BB%9E-%E8%BF%BD%E5%8A%87%E6%97%A5%E6%9B%86",
     "timestamp": "2026-12-16T14:19:57.782Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傳港島海傍男子跑步突暈倒　路人做心外壓40分鐘續命　妻網尋恩人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193415442652205056917582.jpeg/Mj-HCe74L6XTZPASp6xwvcHrlE93Pqfyvlc7s75XO7M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422693/%E5%82%B3%E6%B8%AF%E5%B3%B6%E6%B5%B7%E5%82%8D%E7%94%B7%E5%AD%90%E8%B7%91%E6%AD%A5%E7%AA%81%E6%9A%88%E5%80%92-%E8%B7%AF%E4%BA%BA%E5%81%9A%E5%BF%83%E5%A4%96%E5%A3%9340%E5%88%86%E9%90%98%E7%BA%8C%E5%91%BD-%E5%A6%BB%E7%B6%B2%E5%B0%8B%E6%81%A9%E4%BA%BA",
-    "timestamp": "2026-12-16T13:58:58.549Z",
     "strategy": ".content-card__main"
   }
 ];
