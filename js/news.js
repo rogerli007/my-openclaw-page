@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T05:19:29.752Z
+// Last updated: 2026-12-16T05:46:07.813Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "復仇者聯盟5｜劇透注意！11重點+彩蛋拆解 結尾一幕令全場驚呼？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209840175174127616874593.jpeg/S4RgEq3n6fypheBkKDSreMixnOc_BNB8DbeVYQ23lWE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60422388/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%8A%87%E9%80%8F%E6%B3%A8%E6%84%8F-11%E9%87%8D%E9%BB%9E-%E5%BD%A9%E8%9B%8B%E6%8B%86%E8%A7%A3-%E7%B5%90%E5%B0%BE%E4%B8%80%E5%B9%95%E4%BB%A4%E5%85%A8%E5%A0%B4%E9%A9%9A%E5%91%BC",
+    "timestamp": "2026-12-16T05:46:07.813Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "渣打料美明年末季或減息　恒指目標價24600點　兩大場景望穿2萬5",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-15T21:59:29.496Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-15T21:46:34.690Z",
     "strategy": ".content-card__main"
   }
 ];
