@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T13:44:50.884Z
+// Last updated: 2026-12-16T13:58:58.549Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳港島海傍男子跑步突暈倒　路人做心外壓40分鐘續命　妻網尋恩人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193415442652205056917582.jpeg/Mj-HCe74L6XTZPASp6xwvcHrlE93Pqfyvlc7s75XO7M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422693/%E5%82%B3%E6%B8%AF%E5%B3%B6%E6%B5%B7%E5%82%8D%E7%94%B7%E5%AD%90%E8%B7%91%E6%AD%A5%E7%AA%81%E6%9A%88%E5%80%92-%E8%B7%AF%E4%BA%BA%E5%81%9A%E5%BF%83%E5%A4%96%E5%A3%9340%E5%88%86%E9%90%98%E7%BA%8C%E5%91%BD-%E5%A6%BB%E7%B6%B2%E5%B0%8B%E6%81%A9%E4%BA%BA",
+    "timestamp": "2026-12-16T13:58:58.549Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "哈里梅根發聖誕卡曬新居　子女背影同框",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209874891642245120054617.jpeg/bSos0OeEclXPqhOkWI1TEnf5kZ2IPqa-0Swu1NEsLtQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422477/%E6%BE%B3%E6%B4%B2%E5%A4%9A%E5%AE%B6%E4%BC%81%E6%A5%AD%E9%81%AD%E7%B6%B2%E6%94%BB-%E9%98%BF%E7%88%BE%E5%B7%B4%E5%B0%BC%E6%96%AF-%E7%96%91%E6%B6%89%E7%8A%AF%E7%BD%AA%E9%9B%86%E5%9C%98-%E9%A0%88%E8%A8%ADai%E8%AD%B7%E6%AC%84",
     "timestamp": "2026-12-16T07:20:35.780Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財抖音帳號曝光　生前點讚多個學英文短片　網民嘆：好心痛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208457659712278528279648.jpeg/rYCsCpbC7YhHNw7sBYDuTH7Vxrz67DP5E6mAFBOpgBQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422465/%E6%A2%81%E5%82%91%E8%B2%A1%E6%8A%96%E9%9F%B3%E5%B8%B3%E8%99%9F%E6%9B%9D%E5%85%89-%E7%94%9F%E5%89%8D%E9%BB%9E%E8%AE%9A%E5%A4%9A%E5%80%8B%E5%AD%B8%E8%8B%B1%E6%96%87%E7%9F%AD%E7%89%87-%E7%B6%B2%E6%B0%91%E5%98%86-%E5%A5%BD%E5%BF%83%E7%97%9B",
-    "timestamp": "2026-12-16T06:59:07.726Z",
     "strategy": ".content-card__main"
   }
 ];
