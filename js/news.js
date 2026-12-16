@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T21:59:46.933Z
+// Last updated: 2026-12-16T22:18:09.440Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日有一兩陣雨最高21度　周末迎冷鋒顯著降溫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210111180878909440402371.jpeg/bBYb7SPbZhySEoaVAjB0lOeCl0QD2xZk_y2r7f8tq-0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60422727/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8%E6%9C%80%E9%AB%9821%E5%BA%A6-%E5%91%A8%E6%9C%AB%E8%BF%8E%E5%86%B7%E9%8B%92%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
+    "timestamp": "2026-12-16T22:18:09.440Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英聯賽盃｜水晶宮1：0淘汰新特蘭　出線四強",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210023209324253184827061.jpeg/k_1h4WuKzP0wG62oBpNx416FlVZtm3mSnx0rvp8dK74",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422716/%E5%9C%9F%E7%93%9C%E7%81%A3%E8%B2%93%E9%9A%BB%E8%A2%AB%E5%9B%B0%E7%B0%B7%E7%AF%B7%E9%A0%82-%E6%B6%88%E9%98%B2%E5%8D%87%E9%9B%B2%E6%A2%AF%E6%88%90%E5%8A%9F%E6%95%91%E8%B2%93-%E6%B0%91%E7%9C%BE%E6%8B%8D%E6%8E%8C%E6%AD%A1%E5%91%BC-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-16T16:18:54.358Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "統計處調查︰去年31.7萬戶養貓狗　養貓佔16萬　較2018年增5.7萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260522/1134582963271503872697143.jpeg/5gKPdJ08muS4xFBNO-BOp_ihpijjA9q7zGWuoellrqE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422602/%E7%B5%B1%E8%A8%88%E8%99%95%E8%AA%BF%E6%9F%A5-%E5%8E%BB%E5%B9%B431-7%E8%90%AC%E6%88%B6%E9%A4%8A%E8%B2%93%E7%8B%97-%E9%A4%8A%E8%B2%93%E4%BD%9416%E8%90%AC-%E8%BC%832018%E5%B9%B4%E5%A2%9E5-7%E8%90%AC",
-    "timestamp": "2026-12-16T15:59:01.158Z",
     "strategy": ".content-card__main"
   }
 ];
