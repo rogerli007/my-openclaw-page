@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T19:29:28.540Z
+// Last updated: 2026-12-16T19:46:59.150Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "外媒：紐約州向英偉達發傳票　徹查公司對黃仁勳黃樂婚外情知情度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210063773168046080685724.jpeg/y-ybt9eyANGKClhHQ07F8TLTkv293lYq6IDX0eiA19E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422723/%E5%A4%96%E5%AA%92-%E7%B4%90%E7%B4%84%E5%B7%9E%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94%E7%99%BC%E5%82%B3%E7%A5%A8-%E5%BE%B9%E6%9F%A5%E5%85%AC%E5%8F%B8%E5%B0%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E7%9F%A5%E6%83%85%E5%BA%A6",
+    "timestamp": "2026-12-16T19:46:59.150Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "外媒：紐約州向英偉達發傳票　徹查公司對黃仁勳黃樂婚外情知情度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193415442652205056917582.jpeg/Mj-HCe74L6XTZPASp6xwvcHrlE93Pqfyvlc7s75XO7M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422693/%E5%82%B3%E6%B8%AF%E5%B3%B6%E6%B5%B7%E5%82%8D%E7%94%B7%E5%AD%90%E8%B7%91%E6%AD%A5%E7%AA%81%E6%9A%88%E5%80%92-%E8%B7%AF%E4%BA%BA%E5%81%9A%E5%BF%83%E5%A4%96%E5%A3%9340%E5%88%86%E9%90%98%E7%BA%8C%E5%91%BD-%E5%A6%BB%E7%B6%B2%E5%B0%8B%E6%81%A9%E4%BA%BA",
     "timestamp": "2026-12-16T13:58:58.549Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "哈里梅根發聖誕卡曬新居　子女背影同框",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209972511714840576738914.jpeg/tAbacXtm15ucaBd-8vJHhXh7eXvNykWxF5R6rheUeq4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422690/%E5%93%88%E9%87%8C%E6%A2%85%E6%A0%B9%E7%99%BC%E8%81%96%E8%AA%95%E5%8D%A1%E6%9B%AC%E6%96%B0%E5%B1%85-%E5%AD%90%E5%A5%B3%E8%83%8C%E5%BD%B1%E5%90%8C%E6%A1%86",
-    "timestamp": "2026-12-16T13:44:50.884Z",
     "strategy": ".content-card__main"
   }
 ];
