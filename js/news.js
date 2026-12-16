@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T06:40:59.507Z
+// Last updated: 2026-12-16T06:59:07.726Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財抖音帳號曝光　生前點讚多個學英文短片　網民嘆：好心痛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208457659712278528279648.jpeg/rYCsCpbC7YhHNw7sBYDuTH7Vxrz67DP5E6mAFBOpgBQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422465/%E6%A2%81%E5%82%91%E8%B2%A1%E6%8A%96%E9%9F%B3%E5%B8%B3%E8%99%9F%E6%9B%9D%E5%85%89-%E7%94%9F%E5%89%8D%E9%BB%9E%E8%AE%9A%E5%A4%9A%E5%80%8B%E5%AD%B8%E8%8B%B1%E6%96%87%E7%9F%AD%E7%89%87-%E7%B6%B2%E6%B0%91%E5%98%86-%E5%A5%BD%E5%BF%83%E7%97%9B",
+    "timestamp": "2026-12-16T06:59:07.726Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Signal 2｜「趙震雄父」李文秀病逝1年　劇組用AI搭原聲重現身影",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209523142804901888158962.png/HDP0sYLMmftcaKkEFfGDvjnf7bALp6CMQr6FaEK-hWg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422025/%E6%97%A5%E6%9C%AC%E8%93%84%E6%B0%B4%E6%B1%A0%E5%BA%95%E6%8C%96%E5%87%BA-%E6%9F%AF%E5%8D%97-%E7%96%911999%E5%B9%B4%E5%8E%9F%E7%95%AB-%E5%B0%88%E5%AE%B6%E6%B8%85%E6%B4%97%E5%BE%8C%E5%B7%B2%E4%BA%A4%E9%91%91%E5%AE%9A",
     "timestamp": "2026-12-15T23:20:32.217Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古巴總統反對哥倫比亞斷交決定　斥屈從於美國孤立政策",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260519/1133404862457843712583016.jpeg/ow7AOvUB04XWHOVKwvxXpauuRof5uqWL8qgcg_KoHIM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422297/%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1%E5%8F%8D%E5%B0%8D%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E6%96%B7%E4%BA%A4%E6%B1%BA%E5%AE%9A-%E6%96%A5%E5%B1%88%E5%BE%9E%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%AD%A4%E7%AB%8B%E6%94%BF%E7%AD%96",
-    "timestamp": "2026-12-15T22:59:27.942Z",
     "strategy": ".content-card__main"
   }
 ];
