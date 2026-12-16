@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T14:19:57.782Z
+// Last updated: 2026-12-16T14:45:41.038Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20｜韓國第一夫人被指戴名牌首飾　李在明：60元平價國產地攤貨",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209998632334397440504382.jpeg/DC3w9Qa_A4IJePRNO7wf6XE7Xwhq4dKqtw8dZ7cPHWc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422706/g20-%E9%9F%93%E5%9C%8B%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E8%A2%AB%E6%8C%87%E6%88%B4%E5%90%8D%E7%89%8C%E9%A6%96%E9%A3%BE-%E6%9D%8E%E5%9C%A8%E6%98%8E-60%E5%85%83%E5%B9%B3%E5%83%B9%E5%9C%8B%E7%94%A2%E5%9C%B0%E6%94%A4%E8%B2%A8",
+    "timestamp": "2026-12-16T14:45:41.038Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "隱瞞之事懶人包｜陳曉翻拍韓劇《惡之花》　附4大看點＋追劇日曆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209407575519399936140756.jpeg/VN26VYjYCw3yuuoWLHDNxyL4N0flZStJBtmsiAbZrIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422553/%E4%B8%8A%E6%B0%B4%E6%96%87%E9%8C%A6%E6%B8%A1%E8%B7%AF48%E6%AD%B2%E7%94%B7%E9%80%94%E4%BA%BA%E6%8D%B1%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E-%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E7%95%99%E9%86%AB%E8%BF%911%E6%97%A5%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-16T08:24:48.292Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓國軍方：朝鮮向西岸海域發射不明飛行物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200886074855919616297430.jpeg/7AFGCQb_VcVrkDL36LmdrqeDxTE-AP4gwO_4D8Dv-A8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422546/%E9%9F%93%E5%9C%8B%E8%BB%8D%E6%96%B9-%E6%9C%9D%E9%AE%AE%E5%90%91%E8%A5%BF%E5%B2%B8%E6%B5%B7%E5%9F%9F%E7%99%BC%E5%B0%84%E4%B8%8D%E6%98%8E%E9%A3%9B%E8%A1%8C%E7%89%A9",
-    "timestamp": "2026-12-16T07:59:03.167Z",
     "strategy": ".content-card__main"
   }
 ];
