@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T16:59:36.002Z
+// Last updated: 2026-12-16T17:24:06.597Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國擬改革BBC籌資模式　倘獲批准2028年起向所有家庭年徵1500元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230311/711360020494684160976450.jpeg/Q4ehhtJzjuN-Lhzbm7TtIM2tb9YScFj3ovxrlaL8a5U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422720/%E8%8B%B1%E5%9C%8B%E6%93%AC%E6%94%B9%E9%9D%A9bbc%E7%B1%8C%E8%B3%87%E6%A8%A1%E5%BC%8F-%E5%80%98%E7%8D%B2%E6%89%B9%E5%87%862028%E5%B9%B4%E8%B5%B7%E5%90%91%E6%89%80%E6%9C%89%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BE%B51500%E5%85%83",
+    "timestamp": "2026-12-16T17:24:06.597Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新西蘭政府首發網絡威脅指引　籲儲3日糧食現金　開備用銀行戶口",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209554120231358464597302.png/bFVxlRXdljXn0haxFpTJsTw7ukmuRcBIPqNgZz6jYGc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60422151/msi%E8%81%96%E8%AA%95%E8%B3%BC%E6%A9%9F%E5%84%AA%E6%83%A0-claw-a8%E4%BD%8E%E8%87%B3-6999-%E6%8C%87%E5%AE%9A%E6%AC%BE8-%E5%9B%9E%E8%B4%88-%E9%80%8140%E5%91%A8%E5%B9%B4%E5%85%AC%E4%BB%94",
     "timestamp": "2026-12-16T10:59:05.473Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「海味街」預先包裝珊瑚蚌檢出致癌物無機砷　食安中心令停售回收",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209933238751989760862175.jpeg/YuGCSEXkcyuIyT8CO2VuttW90iNR6RR04DiBqeA4gak?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422641/%E6%B5%B7%E5%91%B3%E8%A1%97-%E9%A0%90%E5%85%88%E5%8C%85%E8%A3%9D%E7%8F%8A%E7%91%9A%E8%9A%8C%E6%AA%A2%E5%87%BA%E8%87%B4%E7%99%8C%E7%89%A9%E7%84%A1%E6%A9%9F%E7%A0%B7-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E4%BB%A4%E5%81%9C%E5%94%AE%E5%9B%9E%E6%94%B6",
-    "timestamp": "2026-12-16T10:45:09.240Z",
     "strategy": ".content-card__main"
   }
 ];
