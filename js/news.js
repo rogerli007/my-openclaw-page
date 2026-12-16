@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T01:47:24.488Z
+// Last updated: 2026-12-16T01:59:19.700Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "好女無雙｜侯明昊白鹿2017年舊劇無預警改名開播　積壓9年見天日",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209558557926625280619523.png/8h23lY3lAnPNO1eB9WYWJ8lYA88SU9S5E9yoiBPcqIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422111/%E5%A5%BD%E5%A5%B3%E7%84%A1%E9%9B%99-%E4%BE%AF%E6%98%8E%E6%98%8A%E7%99%BD%E9%B9%BF2017%E5%B9%B4%E8%88%8A%E5%8A%87%E7%84%A1%E9%A0%90%E8%AD%A6%E6%94%B9%E5%90%8D%E9%96%8B%E6%92%AD-%E7%A9%8D%E5%A3%939%E5%B9%B4%E8%A6%8B%E5%A4%A9%E6%97%A5",
+    "timestamp": "2026-12-16T01:59:19.700Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "好女無雙｜侯明昊白鹿2017年舊劇無預警改名開播　積壓9年見天日",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209695995944767488690182.jpeg/qJYa7IGrWpawgjTyThIHLrXlRZc4nJQwnzRn1J80Z9Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422279/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E4%B8%8B%E9%80%B1%E5%B0%87%E6%99%A4%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9-%E8%AE%9A%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86%E6%98%AF-%E5%81%89%E5%A4%A7%E6%88%B0%E5%A3%AB",
     "timestamp": "2026-12-15T18:42:51.256Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "26歲短劇女神趙早兒意外驟逝 兩神作破10億播放生前對話曝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209680743320522752374961.jpeg/k62kTxm9J4UUTuj4qfePgKr2XN3SsZLyzilXRM4pV0Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422282/26%E6%AD%B2%E7%9F%AD%E5%8A%87%E5%A5%B3%E7%A5%9E%E8%B6%99%E6%97%A9%E5%85%92%E6%84%8F%E5%A4%96%E9%A9%9F%E9%80%9D-%E5%85%A9%E7%A5%9E%E4%BD%9C%E7%A0%B410%E5%84%84%E6%92%AD%E6%94%BE%E7%94%9F%E5%89%8D%E5%B0%8D%E8%A9%B1%E6%9B%9D",
-    "timestamp": "2026-12-15T18:24:43.718Z",
     "strategy": ".content-card__main"
   }
 ];
