@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T15:44:54.909Z
+// Last updated: 2026-12-16T15:59:01.158Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "統計處調查︰去年31.7萬戶養貓狗　養貓佔16萬　較2018年增5.7萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260522/1134582963271503872697143.jpeg/5gKPdJ08muS4xFBNO-BOp_ihpijjA9q7zGWuoellrqE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422602/%E7%B5%B1%E8%A8%88%E8%99%95%E8%AA%BF%E6%9F%A5-%E5%8E%BB%E5%B9%B431-7%E8%90%AC%E6%88%B6%E9%A4%8A%E8%B2%93%E7%8B%97-%E9%A4%8A%E8%B2%93%E4%BD%9416%E8%90%AC-%E8%BC%832018%E5%B9%B4%E5%A2%9E5-7%E8%90%AC",
+    "timestamp": "2026-12-16T15:59:01.158Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "習近平結束出席G20峰會離開邁阿密　王毅：中美元首達新合作共識",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209918107238273024684730.jpeg/v9Rom8nAC-gXWkL-wDXBOLPSn3_Jm4Dy7Ab8J-wG_Cc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422610/%E8%AD%A6%E5%AF%9F%E6%A8%82%E9%9A%8A75%E8%BC%89%E5%AF%93%E6%95%99%E6%96%BC%E6%A8%82-%E4%BB%A5%E6%A8%82%E9%9F%BB%E4%BC%B4%E9%9D%92%E5%B9%B4%E6%88%90%E9%95%B7-%E9%9B%A3%E5%BF%98%E4%B8%80%E6%AE%B5%E8%B7%A8%E8%B6%8A%E6%95%B8%E5%B9%B4%E9%87%8D%E9%80%A2",
     "timestamp": "2026-12-16T09:31:32.206Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "習特一年四會　特朗普急結束記者會單獨宴請：不能讓習主席等我",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209698315738812416065431.jpeg/Whi9GsipEHpA09ojuPOVGuF4J-jQzn5TNacqWDWnKlg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60422584/%E7%BF%92%E7%89%B9%E4%B8%80%E5%B9%B4%E5%9B%9B%E6%9C%83-%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%A5%E7%B5%90%E6%9D%9F%E8%A8%98%E8%80%85%E6%9C%83%E5%96%AE%E7%8D%A8%E5%AE%B4%E8%AB%8B-%E4%B8%8D%E8%83%BD%E8%AE%93%E7%BF%92%E4%B8%BB%E5%B8%AD%E7%AD%89%E6%88%91",
-    "timestamp": "2026-12-16T09:20:54.133Z",
     "strategy": ".content-card__main"
   }
 ];
