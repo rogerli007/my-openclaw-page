@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T09:31:32.206Z
+// Last updated: 2026-12-16T09:45:29.608Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港鐵重鐵站告別舊售票機　首部新機柴灣登場　目標2028年全綫換新",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209924976925216768295746.jpeg/TCKXP10Cxg5pBY47A2QHVpB0yrdzU03kL5Vv3y-Vb98?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422624/%E6%B8%AF%E9%90%B5%E9%87%8D%E9%90%B5%E7%AB%99%E5%91%8A%E5%88%A5%E8%88%8A%E5%94%AE%E7%A5%A8%E6%A9%9F-%E9%A6%96%E9%83%A8%E6%96%B0%E6%A9%9F%E6%9F%B4%E7%81%A3%E7%99%BB%E5%A0%B4-%E7%9B%AE%E6%A8%992028%E5%B9%B4%E5%85%A8%E7%B6%AB%E6%8F%9B%E6%96%B0",
+    "timestamp": "2026-12-16T09:45:29.608Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警察樂隊75載寓教於樂　以樂韻伴青年成長　難忘一段跨越數年重逢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209820409776574464190825.jpeg/TbCoY_vZWuxdqI-UrEs2MIGcVDeWDJ4apCOwEqQjsBI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422334/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F-%E9%A6%96%E6%92%AD%E5%8D%B3%E9%81%AD%E7%B6%B2%E6%B0%91%E7%8B%A0%E6%89%B9%E5%A4%AA%E5%B0%B7%E5%B0%AC-%E5%B8%83%E5%BF%97%E7%B6%B8%E5%85%AC%E9%96%8B%E7%88%86%E7%B2%97%E6%80%92%E6%96%A5-x%E6%8B%8D",
     "timestamp": "2026-12-16T02:59:00.869Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜巴西加拿大墨西哥建合作關係抗美　美貿易代表：不構成威脅",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209773640048971776751849.jpeg/YQ91r_zh2dNXjfqDGkzJVC1au54bqiehTLhaFUy4WhU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422353/g20-%E5%B7%B4%E8%A5%BF%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%BB%BA%E5%90%88%E4%BD%9C%E9%97%9C%E4%BF%82%E6%8A%97%E7%BE%8E-%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BB%A3%E8%A1%A8-%E4%B8%8D%E6%A7%8B%E6%88%90%E5%A8%81%E8%84%85",
-    "timestamp": "2026-12-16T02:45:13.027Z",
     "strategy": ".content-card__main"
   }
 ];
