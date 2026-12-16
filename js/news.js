@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T06:25:28.496Z
+// Last updated: 2026-12-16T06:40:59.507Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Signal 2｜「趙震雄父」李文秀病逝1年　劇組用AI搭原聲重現身影",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209822191009402880845691.png/yRPBEjjnsHYvnlvFt4LgYb4jy2GqgGSooHZYvKB2WLw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422348/signal-2-%E8%B6%99%E9%9C%87%E9%9B%84%E7%88%B6-%E6%9D%8E%E6%96%87%E7%A7%80%E7%97%85%E9%80%9D1%E5%B9%B4-%E5%8A%87%E7%B5%84%E7%94%A8ai%E6%90%AD%E5%8E%9F%E8%81%B2%E9%87%8D%E7%8F%BE%E8%BA%AB%E5%BD%B1",
+    "timestamp": "2026-12-16T06:40:59.507Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北上注意！冷空氣襲廣東　深圳下周多雨跌至8℃　韶關或現雨夾雪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260519/1133404862457843712583016.jpeg/ow7AOvUB04XWHOVKwvxXpauuRof5uqWL8qgcg_KoHIM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422297/%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1%E5%8F%8D%E5%B0%8D%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E6%96%B7%E4%BA%A4%E6%B1%BA%E5%AE%9A-%E6%96%A5%E5%B1%88%E5%BE%9E%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%AD%A4%E7%AB%8B%E6%94%BF%E7%AD%96",
     "timestamp": "2026-12-15T22:59:27.942Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20峰會｜習近平籲保障能源通道暢通　稱發展AI應以人為本",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209748433527640064012956.jpeg/0EtFhxzqhbiIklDSbCJW_DCYpmZndSAzKd7F7Cnexew?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422294/g20%E5%B3%B0%E6%9C%83-%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B1%B2%E4%BF%9D%E9%9A%9C%E8%83%BD%E6%BA%90%E9%80%9A%E9%81%93%E6%9A%A2%E9%80%9A-%E7%A8%B1%E7%99%BC%E5%B1%95ai%E6%87%89%E4%BB%A5%E4%BA%BA%E7%82%BA%E6%9C%AC",
-    "timestamp": "2026-12-15T22:46:51.847Z",
     "strategy": ".content-card__main"
   }
 ];
