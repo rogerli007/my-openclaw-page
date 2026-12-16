@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T00:36:41.874Z
+// Last updated: 2026-12-16T01:19:38.382Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "手握436萬老本住高級老人院　76歲翁半年即出院：飯堂每晚被問1事",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209528426776498176243501.png/rFYtYju6sW7tSmYzD5gT61XHIy-2koSYsQ3ZObEN2Tk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422024/%E6%89%8B%E6%8F%A1436%E8%90%AC%E8%80%81%E6%9C%AC%E4%BD%8F%E9%AB%98%E7%B4%9A%E8%80%81%E4%BA%BA%E9%99%A2-76%E6%AD%B2%E7%BF%81%E5%8D%8A%E5%B9%B4%E5%8D%B3%E5%87%BA%E9%99%A2-%E9%A3%AF%E5%A0%82%E6%AF%8F%E6%99%9A%E8%A2%AB%E5%95%8F1%E4%BA%8B",
+    "timestamp": "2026-12-16T01:19:38.382Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朴敏英認整容反吸粉！李多海自白稍稍維修　盤點6位坦承動刀韓星",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
     "timestamp": "2026-12-15T17:59:16.707Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
-    "timestamp": "2026-12-15T17:46:31.637Z",
     "strategy": ".content-card__main"
   }
 ];
