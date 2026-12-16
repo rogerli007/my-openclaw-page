@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T08:24:48.292Z
+// Last updated: 2026-12-16T08:47:42.712Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "政府擬設資料外泄48小時通報機制　違者最高罰800萬或10%營業額",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209898736935768064604175.jpeg/dI1bRjyHg4AM09VC6oPG_znr2Jo6FsmEfEObM3xDmzM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422541/%E6%94%BF%E5%BA%9C%E6%93%AC%E8%A8%AD%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%8448%E5%B0%8F%E6%99%82%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6-%E9%81%95%E8%80%85%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E6%88%9610-%E7%87%9F%E6%A5%AD%E9%A1%8D",
+    "timestamp": "2026-12-16T08:47:42.712Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "上水文錦渡路48歲男途人捱私家車撞　多處受傷　留醫近1日不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209528426776498176243501.png/rFYtYju6sW7tSmYzD5gT61XHIy-2koSYsQ3ZObEN2Tk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422024/%E6%89%8B%E6%8F%A1436%E8%90%AC%E8%80%81%E6%9C%AC%E4%BD%8F%E9%AB%98%E7%B4%9A%E8%80%81%E4%BA%BA%E9%99%A2-76%E6%AD%B2%E7%BF%81%E5%8D%8A%E5%B9%B4%E5%8D%B3%E5%87%BA%E9%99%A2-%E9%A3%AF%E5%A0%82%E6%AF%8F%E6%99%9A%E8%A2%AB%E5%95%8F1%E4%BA%8B",
     "timestamp": "2026-12-16T01:19:38.382Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朴敏英認整容反吸粉！李多海自白稍稍維修　盤點6位坦承動刀韓星",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209546849606701056863415.png/4Zc94Lnubpga62gC1s1cMSNvzEAl93CxzHuVe8x7lXs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421888/%E6%9C%B4%E6%95%8F%E8%8B%B1%E8%AA%8D%E6%95%B4%E5%AE%B9%E5%8F%8D%E5%90%B8%E7%B2%89-%E6%9D%8E%E5%A4%9A%E6%B5%B7%E8%87%AA%E7%99%BD%E7%A8%8D%E7%A8%8D%E7%B6%AD%E4%BF%AE-%E7%9B%A4%E9%BB%9E6%E4%BD%8D%E5%9D%A6%E6%89%BF%E5%8B%95%E5%88%80%E9%9F%93%E6%98%9F",
-    "timestamp": "2026-12-16T00:36:41.874Z",
     "strategy": ".content-card__main"
   }
 ];
