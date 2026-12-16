@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T01:19:38.382Z
+// Last updated: 2026-12-16T01:47:24.488Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "好女無雙｜侯明昊白鹿2017年舊劇無預警改名開播　積壓9年見天日",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209558557926625280619523.png/8h23lY3lAnPNO1eB9WYWJ8lYA88SU9S5E9yoiBPcqIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422111/%E5%A5%BD%E5%A5%B3%E7%84%A1%E9%9B%99-%E4%BE%AF%E6%98%8E%E6%98%8A%E7%99%BD%E9%B9%BF2017%E5%B9%B4%E8%88%8A%E5%8A%87%E7%84%A1%E9%A0%90%E8%AD%A6%E6%94%B9%E5%90%8D%E9%96%8B%E6%92%AD-%E7%A9%8D%E5%A3%939%E5%B9%B4%E8%A6%8B%E5%A4%A9%E6%97%A5",
+    "timestamp": "2026-12-16T01:47:24.488Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "手握436萬老本住高級老人院　76歲翁半年即出院：飯堂每晚被問1事",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209680743320522752374961.jpeg/k62kTxm9J4UUTuj4qfePgKr2XN3SsZLyzilXRM4pV0Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422282/26%E6%AD%B2%E7%9F%AD%E5%8A%87%E5%A5%B3%E7%A5%9E%E8%B6%99%E6%97%A9%E5%85%92%E6%84%8F%E5%A4%96%E9%A9%9F%E9%80%9D-%E5%85%A9%E7%A5%9E%E4%BD%9C%E7%A0%B410%E5%84%84%E6%92%AD%E6%94%BE%E7%94%9F%E5%89%8D%E5%B0%8D%E8%A9%B1%E6%9B%9D",
     "timestamp": "2026-12-15T18:24:43.718Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
-    "timestamp": "2026-12-15T17:59:16.707Z",
     "strategy": ".content-card__main"
   }
 ];
