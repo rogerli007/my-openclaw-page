@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T10:59:05.473Z
+// Last updated: 2026-12-16T11:19:05.991Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "入境處明起擴展e-道服務範圍　7歲以上持簽證身份書香港居民可用",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20211130/542392402036527104628179.jpeg/bR4pHYfkoTAmtzt8NdCLh3eK0wmjWSwa8BZlBeYWZQU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422667/%E5%85%A5%E5%A2%83%E8%99%95%E6%98%8E%E8%B5%B7%E6%93%B4%E5%B1%95e-%E9%81%93%E6%9C%8D%E5%8B%99%E7%AF%84%E5%9C%8D-7%E6%AD%B2%E4%BB%A5%E4%B8%8A%E6%8C%81%E7%B0%BD%E8%AD%89%E8%BA%AB%E4%BB%BD%E6%9B%B8%E9%A6%99%E6%B8%AF%E5%B1%85%E6%B0%91%E5%8F%AF%E7%94%A8",
+    "timestamp": "2026-12-16T11:19:05.991Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "MSI聖誕購機優惠！Claw A8低至$6999 指定款8%回贈 送40周年公仔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209851736387227648370159.jpeg/DXPv08dOqhJJZKG0I6D_SFN9SxdAXi9_UfFeWlHxXlo",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422436/%E6%9C%89%E7%89%87-%E9%9D%92%E8%A1%A3%E5%9F%8E%E4%BA%8C%E6%9C%9F%E6%BB%85%E7%81%AB%E7%AD%92%E9%81%8B%E9%80%81%E6%99%82%E7%96%91%E6%BB%BE%E4%B8%8B-%E6%92%9E%E7%88%86%E6%89%B6%E6%89%8B%E6%A2%AF%E7%8E%BB%E7%92%83%E6%93%8A%E4%B8%AD%E5%85%A9%E9%80%94%E4%BA%BA",
     "timestamp": "2026-12-16T04:58:55.985Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "賴清德稱台灣要靠實力取得和平　國台辦：觸碰紅線必迎頭痛擊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260303/1105524581902454784813694.jpeg/v59yI-5_8-8RnbpS8ZSKklVbxyhsVxuZdsAjPXbAIz0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60422434/%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%A8%B1%E5%8F%B0%E7%81%A3%E8%A6%81%E9%9D%A0%E5%AF%A6%E5%8A%9B%E5%8F%96%E5%BE%97%E5%92%8C%E5%B9%B3-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E8%A7%B8%E7%A2%B0%E7%B4%85%E7%B7%9A%E5%BF%85%E8%BF%8E%E9%A0%AD%E7%97%9B%E6%93%8A",
-    "timestamp": "2026-12-16T04:45:05.470Z",
     "strategy": ".content-card__main"
   }
 ];
