@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T18:59:01.295Z
+// Last updated: 2026-12-16T19:16:59.421Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "外媒：紐約州向英偉達發傳票　徹查公司對黃仁勳黃樂婚外情知情度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210063773168046080685724.jpeg/y-ybt9eyANGKClhHQ07F8TLTkv293lYq6IDX0eiA19E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422723/%E5%A4%96%E5%AA%92-%E7%B4%90%E7%B4%84%E5%B7%9E%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94%E7%99%BC%E5%82%B3%E7%A5%A8-%E5%BE%B9%E6%9F%A5%E5%85%AC%E5%8F%B8%E5%B0%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E7%9F%A5%E6%83%85%E5%BA%A6",
+    "timestamp": "2026-12-16T19:16:59.421Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "上水街頭血案｜兩漢腳中刀浴血送院　37歲刀手落網　累計兩男被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260331/1115640264229130240638507.jpeg/ELh10-OR2-i4LS3qCD_4KYe7psv9uUB0thKjFbYSoxU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422694/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E8%AD%B0%E5%93%A1%E5%BC%B5%E5%9F%B9%E5%89%9B%E5%86%80%E5%BB%B6%E4%BC%B8%E8%87%B3%E5%95%9F%E5%BE%B7%E9%86%AB%E9%99%A2-%E8%88%87%E6%B8%AF%E9%90%B5%E5%95%86%E8%A8%8E%E8%BD%89%E4%B9%98%E5%84%AA%E6%83%A0",
     "timestamp": "2026-12-16T13:19:07.606Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "啟德綠色集運｜引入中車智軌　全程劃一收$6　繁忙時間2分鐘一班",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209975576543105024569421.jpeg/oxjlcNSKxRH7jI6HGbO0rjjSYd5xUE8b7AWi4OwFouA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422682/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E5%BC%95%E5%85%A5%E4%B8%AD%E8%BB%8A%E6%99%BA%E8%BB%8C-%E5%85%A8%E7%A8%8B%E5%8A%83%E4%B8%80%E6%94%B6-6-%E7%B9%81%E5%BF%99%E6%99%82%E9%96%932%E5%88%86%E9%90%98%E4%B8%80%E7%8F%AD",
-    "timestamp": "2026-12-16T12:59:04.338Z",
     "strategy": ".content-card__main"
   }
 ];
