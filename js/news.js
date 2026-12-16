@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T21:45:01.559Z
+// Last updated: 2026-12-16T21:59:46.933Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英聯賽盃｜水晶宮1：0淘汰新特蘭　出線四強",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210103749771530240823576.jpeg/YgVipnc8e1fYCHYFZ03m7DziT6IsFHAHlyrZAZcq2QE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422741/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%B0%B4%E6%99%B6%E5%AE%AE1-0%E6%B7%98%E6%B1%B0%E6%96%B0%E7%89%B9%E8%98%AD-%E5%87%BA%E7%B7%9A%E5%9B%9B%E5%BC%B7",
+    "timestamp": "2026-12-16T21:59:46.933Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英聯賽盃｜水晶宮1：0淘汰新特蘭　出線四強",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260522/1134582963271503872697143.jpeg/5gKPdJ08muS4xFBNO-BOp_ihpijjA9q7zGWuoellrqE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422602/%E7%B5%B1%E8%A8%88%E8%99%95%E8%AA%BF%E6%9F%A5-%E5%8E%BB%E5%B9%B431-7%E8%90%AC%E6%88%B6%E9%A4%8A%E8%B2%93%E7%8B%97-%E9%A4%8A%E8%B2%93%E4%BD%9416%E8%90%AC-%E8%BC%832018%E5%B9%B4%E5%A2%9E5-7%E8%90%AC",
     "timestamp": "2026-12-16T15:59:01.158Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "習近平結束出席G20峰會離開邁阿密　王毅：中美元首達新合作共識",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209317791102930944907843.jpeg/VJbZ6q9d-UHORh3gZEYcAU35rpU1ljin76O80e-jvNE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422714/%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B5%90%E6%9D%9F%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E6%9C%83%E9%9B%A2%E9%96%8B%E9%82%81%E9%98%BF%E5%AF%86-%E7%8E%8B%E6%AF%85-%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E9%81%94%E6%96%B0%E5%90%88%E4%BD%9C%E5%85%B1%E8%AD%98",
-    "timestamp": "2026-12-16T15:44:54.909Z",
     "strategy": ".content-card__main"
   }
 ];
