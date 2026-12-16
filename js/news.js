@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T14:58:59.061Z
+// Last updated: 2026-12-16T15:29:24.650Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李澤楷IG｜IG Story重溫8年前港台訪問　講述勿傷害一國致失兩制",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261212/1208505050305925120283497.jpeg/b39ZJZUcFdPOR2WHeAuxbQDG2ILbeXjlvBXYUIYV2FA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422713/%E6%9D%8E%E6%BE%A4%E6%A5%B7ig-ig-story%E9%87%8D%E6%BA%AB8%E5%B9%B4%E5%89%8D%E6%B8%AF%E5%8F%B0%E8%A8%AA%E5%95%8F-%E8%AC%9B%E8%BF%B0%E5%8B%BF%E5%82%B7%E5%AE%B3%E4%B8%80%E5%9C%8B%E8%87%B4%E5%A4%B1%E5%85%A9%E5%88%B6",
+    "timestamp": "2026-12-16T15:29:24.650Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "甲亢哥IShowSpeed傳本周來港　旅發局證實︰正助申請場地拍攝許可",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209913425224798208978560.png/3xuWDt4x8J3QGYw3xtVsS8Sv21b_-es6I_-mrSP_pq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60422418/%E6%97%A5%E6%9C%AC%E6%BA%AB%E6%B3%89-%E6%AF%9B%E5%B7%BE%E6%94%BE%E6%B0%B4%E8%A3%A1%E5%A4%A7%E5%BF%8C-%E5%B0%8F%E7%B4%85%E6%9B%B8%E5%A5%B3%E7%94%9F%E6%83%B9%E7%9C%BE%E6%80%92-%E6%97%85%E9%A4%A8%E6%8F%AD4%E5%A4%B1%E7%A6%AE%E8%A1%8C%E7%82%BA",
     "timestamp": "2026-12-16T08:59:06.717Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "政府擬設資料外泄48小時通報機制　違者最高罰800萬或10%營業額",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209898736935768064604175.jpeg/dI1bRjyHg4AM09VC6oPG_znr2Jo6FsmEfEObM3xDmzM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422541/%E6%94%BF%E5%BA%9C%E6%93%AC%E8%A8%AD%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%8448%E5%B0%8F%E6%99%82%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6-%E9%81%95%E8%80%85%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E6%88%9610-%E7%87%9F%E6%A5%AD%E9%A1%8D",
-    "timestamp": "2026-12-16T08:47:42.712Z",
     "strategy": ".content-card__main"
   }
 ];
