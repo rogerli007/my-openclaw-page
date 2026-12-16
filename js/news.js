@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T09:45:29.608Z
+// Last updated: 2026-12-16T09:58:58.300Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Android 18藍牙音質大升級！新增SBC雙聲道模式　音質直逼aptX HD",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209834347280994304759380.jpeg/byh36q9wQsvsxp6mJVwLopfzfWSmDhfUZgv31WYL99U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60422372/android-18%E8%97%8D%E7%89%99%E9%9F%B3%E8%B3%AA%E5%A4%A7%E5%8D%87%E7%B4%9A-%E6%96%B0%E5%A2%9Esbc%E9%9B%99%E8%81%B2%E9%81%93%E6%A8%A1%E5%BC%8F-%E9%9F%B3%E8%B3%AA%E7%9B%B4%E9%80%BCaptx-hd",
+    "timestamp": "2026-12-16T09:58:58.300Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港鐵重鐵站告別舊售票機　首部新機柴灣登場　目標2028年全綫換新",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209830538962014208934627.png/1Q9WemBW7P10TN4lYmqyCLDC9LU0w2VgY4SfvWOEn70?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60419043/%E9%8A%80%E8%A1%8C%E5%AE%9A%E5%AD%98%E5%84%AA%E6%83%A0%E6%AF%94%E8%BC%8315%E5%A4%A7-%E4%B8%AD%E9%8A%80-%E6%81%92%E7%94%9F-%E6%BB%99%E8%B1%90%E6%9C%80%E9%AB%987%E5%8E%98-%E8%87%AA%E8%A3%BD%E9%95%B7%E7%B3%A7%E9%96%80%E6%AA%BB-1%E8%B5%B7",
     "timestamp": "2026-12-16T03:20:57.241Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "悠長假期丨首播即遭網民狠批太尷尬　布志綸公開爆粗怒斥「X拍」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209820409776574464190825.jpeg/TbCoY_vZWuxdqI-UrEs2MIGcVDeWDJ4apCOwEqQjsBI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422334/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F-%E9%A6%96%E6%92%AD%E5%8D%B3%E9%81%AD%E7%B6%B2%E6%B0%91%E7%8B%A0%E6%89%B9%E5%A4%AA%E5%B0%B7%E5%B0%AC-%E5%B8%83%E5%BF%97%E7%B6%B8%E5%85%AC%E9%96%8B%E7%88%86%E7%B2%97%E6%80%92%E6%96%A5-x%E6%8B%8D",
-    "timestamp": "2026-12-16T02:59:00.869Z",
     "strategy": ".content-card__main"
   }
 ];
