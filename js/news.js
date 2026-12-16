@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T17:24:06.597Z
+// Last updated: 2026-12-16T17:45:05.081Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國擬改革BBC籌資模式　倘獲批准2028年起向所有家庭年徵1500元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230311/711360020494684160976450.jpeg/Q4ehhtJzjuN-Lhzbm7TtIM2tb9YScFj3ovxrlaL8a5U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422720/%E8%8B%B1%E5%9C%8B%E6%93%AC%E6%94%B9%E9%9D%A9bbc%E7%B1%8C%E8%B3%87%E6%A8%A1%E5%BC%8F-%E5%80%98%E7%8D%B2%E6%89%B9%E5%87%862028%E5%B9%B4%E8%B5%B7%E5%90%91%E6%89%80%E6%9C%89%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BE%B51500%E5%85%83",
+    "timestamp": "2026-12-16T17:45:05.081Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國擬改革BBC籌資模式　倘獲批准2028年起向所有家庭年徵1500元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20211130/542392402036527104628179.jpeg/bR4pHYfkoTAmtzt8NdCLh3eK0wmjWSwa8BZlBeYWZQU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422667/%E5%85%A5%E5%A2%83%E8%99%95%E6%98%8E%E8%B5%B7%E6%93%B4%E5%B1%95e-%E9%81%93%E6%9C%8D%E5%8B%99%E7%AF%84%E5%9C%8D-7%E6%AD%B2%E4%BB%A5%E4%B8%8A%E6%8C%81%E7%B0%BD%E8%AD%89%E8%BA%AB%E4%BB%BD%E6%9B%B8%E9%A6%99%E6%B8%AF%E5%B1%85%E6%B0%91%E5%8F%AF%E7%94%A8",
     "timestamp": "2026-12-16T11:19:05.991Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MSI聖誕購機優惠！Claw A8低至$6999 指定款8%回贈 送40周年公仔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209554120231358464597302.png/bFVxlRXdljXn0haxFpTJsTw7ukmuRcBIPqNgZz6jYGc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60422151/msi%E8%81%96%E8%AA%95%E8%B3%BC%E6%A9%9F%E5%84%AA%E6%83%A0-claw-a8%E4%BD%8E%E8%87%B3-6999-%E6%8C%87%E5%AE%9A%E6%AC%BE8-%E5%9B%9E%E8%B4%88-%E9%80%8140%E5%91%A8%E5%B9%B4%E5%85%AC%E4%BB%94",
-    "timestamp": "2026-12-16T10:59:05.473Z",
     "strategy": ".content-card__main"
   }
 ];
