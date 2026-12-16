@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T17:45:05.081Z
+// Last updated: 2026-12-16T17:58:52.647Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京住所發現遭肢解初生嬰　日媒：尼泊爾籍母親自行報警稱誕死胎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210049096757284864034762.jpeg/tW-ywlCMDbRkfdJFMsTT3ltiTIZSsRVzFxBDARcQQwE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422724/%E6%9D%B1%E4%BA%AC%E4%BD%8F%E6%89%80%E7%99%BC%E7%8F%BE%E9%81%AD%E8%82%A2%E8%A7%A3%E5%88%9D%E7%94%9F%E5%AC%B0-%E6%97%A5%E5%AA%92-%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%B1%8D%E6%AF%8D%E8%A6%AA%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1%E8%AA%95%E6%AD%BB%E8%83%8E",
+    "timestamp": "2026-12-16T17:58:52.647Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國擬改革BBC籌資模式　倘獲批准2028年起向所有家庭年徵1500元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209916850427662336405193.jpeg/xx6kvJcCvYkUlq6hE5wd-aXTBDoshTpjXDa36lw2t-o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422530/%E8%B6%99%E4%B8%96%E6%9B%BE%E8%88%8A%E6%84%9B%E8%94%A1%E7%9B%88%E7%9B%88%E7%8F%BE%E8%BA%AB%E8%81%9A%E6%9C%83%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA-%E9%A2%A8%E9%9F%BB%E7%8C%B6%E5%AD%98%E8%87%AA%E7%88%8618%E6%AD%B2%E7%82%BA%E6%84%9B%E6%A3%84%E4%BA%8B%E6%A5%AD",
     "timestamp": "2026-12-16T11:45:14.629Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "入境處明起擴展e-道服務範圍　7歲以上持簽證身份書香港居民可用",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20211130/542392402036527104628179.jpeg/bR4pHYfkoTAmtzt8NdCLh3eK0wmjWSwa8BZlBeYWZQU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422667/%E5%85%A5%E5%A2%83%E8%99%95%E6%98%8E%E8%B5%B7%E6%93%B4%E5%B1%95e-%E9%81%93%E6%9C%8D%E5%8B%99%E7%AF%84%E5%9C%8D-7%E6%AD%B2%E4%BB%A5%E4%B8%8A%E6%8C%81%E7%B0%BD%E8%AD%89%E8%BA%AB%E4%BB%BD%E6%9B%B8%E9%A6%99%E6%B8%AF%E5%B1%85%E6%B0%91%E5%8F%AF%E7%94%A8",
-    "timestamp": "2026-12-16T11:19:05.991Z",
     "strategy": ".content-card__main"
   }
 ];
