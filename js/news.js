@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T18:45:22.002Z
+// Last updated: 2026-12-16T18:59:01.295Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "上水街頭血案｜兩漢腳中刀浴血送院　37歲刀手落網　累計兩男被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209961010622894080587109.jpeg/L3CxYacUt5NwJDlCBcCPRxpQhDC24l1bSydU9m4nVPY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422733/%E4%B8%8A%E6%B0%B4%E8%A1%97%E9%A0%AD%E8%A1%80%E6%A1%88-%E5%85%A9%E6%BC%A2%E8%85%B3%E4%B8%AD%E5%88%80%E6%B5%B4%E8%A1%80%E9%80%81%E9%99%A2-37%E6%AD%B2%E5%88%80%E6%89%8B%E8%90%BD%E7%B6%B2-%E7%B4%AF%E8%A8%88%E5%85%A9%E7%94%B7%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-16T18:59:01.295Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英漢策劃大規模傷亡襲擊判囚20年　曾計劃劫機及將王室成員斬首",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209975576543105024569421.jpeg/oxjlcNSKxRH7jI6HGbO0rjjSYd5xUE8b7AWi4OwFouA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422682/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E5%BC%95%E5%85%A5%E4%B8%AD%E8%BB%8A%E6%99%BA%E8%BB%8C-%E5%85%A8%E7%A8%8B%E5%8A%83%E4%B8%80%E6%94%B6-6-%E7%B9%81%E5%BF%99%E6%99%82%E9%96%932%E5%88%86%E9%90%98%E4%B8%80%E7%8F%AD",
     "timestamp": "2026-12-16T12:59:04.338Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "秋冬粉底推薦2026｜編輯實試4款保濕抗暗沉：SUQQU Clarins不卡紋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209868945213886464045123.jpeg/OJ_1iPttDD7mWRfWxoVXT1i5l9srY4FiThKPQk4Sj0I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60421980/%E7%A7%8B%E5%86%AC%E7%B2%89%E5%BA%95%E6%8E%A8%E8%96%A62026-%E7%B7%A8%E8%BC%AF%E5%AF%A6%E8%A9%A64%E6%AC%BE%E4%BF%9D%E6%BF%95%E6%8A%97%E6%9A%97%E6%B2%89-suqqu-clarins%E4%B8%8D%E5%8D%A1%E7%B4%8B",
-    "timestamp": "2026-12-16T12:35:55.504Z",
     "strategy": ".content-card__main"
   }
 ];
