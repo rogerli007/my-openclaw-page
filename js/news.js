@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T03:58:58.567Z
+// Last updated: 2026-12-16T04:30:19.073Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "見女老師與學生來往感背叛　隱蔽男認作恐嚇行為　官給機會判感化",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199774305815105536583742.jpeg/mEjUb8g0fh9FVLF3kGF0N3z_zOkPTTOnWGKpDX1iqQ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422432/%E8%A6%8B%E5%A5%B3%E8%80%81%E5%B8%AB%E8%88%87%E5%AD%B8%E7%94%9F%E4%BE%86%E5%BE%80%E6%84%9F%E8%83%8C%E5%8F%9B-%E9%9A%B1%E8%94%BD%E7%94%B7%E8%AA%8D%E4%BD%9C%E6%81%90%E5%9A%87%E8%A1%8C%E7%82%BA-%E5%AE%98%E7%B5%A6%E6%A9%9F%E6%9C%83%E5%88%A4%E6%84%9F%E5%8C%96",
+    "timestamp": "2026-12-16T04:30:19.073Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "iOS 27.3新版健康App登場｜AI分析Health Age及12項居家體能測試",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-15T20:59:24.753Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-15T20:48:10.020Z",
     "strategy": ".content-card__main"
   }
 ];
