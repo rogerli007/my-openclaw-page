@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T22:29:26.168Z
+// Last updated: 2026-12-16T22:45:07.518Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏第二日換俘各502人　威特科夫及庫什納赴白羅斯監督",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210118188965040128561923.jpeg/oKJTQMfcrGVr0s1RF9SmTOMhY6sarNqTqmo4kqpqOJI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422743/%E4%BF%84%E7%83%8F%E7%AC%AC%E4%BA%8C%E6%97%A5%E6%8F%9B%E4%BF%98%E5%90%84502%E4%BA%BA-%E5%A8%81%E7%89%B9%E7%A7%91%E5%A4%AB%E5%8F%8A%E5%BA%AB%E4%BB%80%E7%B4%8D%E8%B5%B4%E7%99%BD%E7%BE%85%E6%96%AF%E7%9B%A3%E7%9D%A3",
+    "timestamp": "2026-12-16T22:45:07.518Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普稱中美元首晚宴涉AI安全、晶片等話題：習近平很尊重黃仁勳",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210027604069847040831927.jpeg/08SdQRs2bBUxrrJcqdWPCiW92gMdBdVB8KXodPCl6HQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422712/%E6%96%B0%E8%A5%BF%E8%98%AD%E6%94%BF%E5%BA%9C%E9%A6%96%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%84%B23%E6%97%A5%E7%B3%A7%E9%A3%9F%E7%8F%BE%E9%87%91-%E9%96%8B%E5%82%99%E7%94%A8%E9%8A%80%E8%A1%8C%E6%88%B6%E5%8F%A3",
     "timestamp": "2026-12-16T16:45:19.024Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新西蘭政府首發網絡威脅指引　籲儲3日糧食現金　開備用銀行戶口",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210027604069847040831927.jpeg/08SdQRs2bBUxrrJcqdWPCiW92gMdBdVB8KXodPCl6HQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422712/%E6%96%B0%E8%A5%BF%E8%98%AD%E6%94%BF%E5%BA%9C%E9%A6%96%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%84%B23%E6%97%A5%E7%B3%A7%E9%A3%9F%E7%8F%BE%E9%87%91-%E9%96%8B%E5%82%99%E7%94%A8%E9%8A%80%E8%A1%8C%E6%88%B6%E5%8F%A3",
-    "timestamp": "2026-12-16T16:31:00.838Z",
     "strategy": ".content-card__main"
   }
 ];
