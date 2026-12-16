@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T08:47:42.712Z
+// Last updated: 2026-12-16T08:59:06.717Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本溫泉｜毛巾放水裡大忌！小紅書女生惹眾怒　旅館揭4失禮行為",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209913425224798208978560.png/3xuWDt4x8J3QGYw3xtVsS8Sv21b_-es6I_-mrSP_pq0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60422418/%E6%97%A5%E6%9C%AC%E6%BA%AB%E6%B3%89-%E6%AF%9B%E5%B7%BE%E6%94%BE%E6%B0%B4%E8%A3%A1%E5%A4%A7%E5%BF%8C-%E5%B0%8F%E7%B4%85%E6%9B%B8%E5%A5%B3%E7%94%9F%E6%83%B9%E7%9C%BE%E6%80%92-%E6%97%85%E9%A4%A8%E6%8F%AD4%E5%A4%B1%E7%A6%AE%E8%A1%8C%E7%82%BA",
+    "timestamp": "2026-12-16T08:59:06.717Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "政府擬設資料外泄48小時通報機制　違者最高罰800萬或10%營業額",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209558557926625280619523.png/8h23lY3lAnPNO1eB9WYWJ8lYA88SU9S5E9yoiBPcqIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422111/%E5%A5%BD%E5%A5%B3%E7%84%A1%E9%9B%99-%E4%BE%AF%E6%98%8E%E6%98%8A%E7%99%BD%E9%B9%BF2017%E5%B9%B4%E8%88%8A%E5%8A%87%E7%84%A1%E9%A0%90%E8%AD%A6%E6%94%B9%E5%90%8D%E9%96%8B%E6%92%AD-%E7%A9%8D%E5%A3%939%E5%B9%B4%E8%A6%8B%E5%A4%A9%E6%97%A5",
     "timestamp": "2026-12-16T01:47:24.488Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "手握436萬老本住高級老人院　76歲翁半年即出院：飯堂每晚被問1事",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209528426776498176243501.png/rFYtYju6sW7tSmYzD5gT61XHIy-2koSYsQ3ZObEN2Tk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422024/%E6%89%8B%E6%8F%A1436%E8%90%AC%E8%80%81%E6%9C%AC%E4%BD%8F%E9%AB%98%E7%B4%9A%E8%80%81%E4%BA%BA%E9%99%A2-76%E6%AD%B2%E7%BF%81%E5%8D%8A%E5%B9%B4%E5%8D%B3%E5%87%BA%E9%99%A2-%E9%A3%AF%E5%A0%82%E6%AF%8F%E6%99%9A%E8%A2%AB%E5%95%8F1%E4%BA%8B",
-    "timestamp": "2026-12-16T01:19:38.382Z",
     "strategy": ".content-card__main"
   }
 ];
