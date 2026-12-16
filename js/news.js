@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T05:58:59.511Z
+// Last updated: 2026-12-16T06:25:28.496Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北上注意！冷空氣襲廣東　深圳下周多雨跌至8℃　韶關或現雨夾雪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209866339376697344135246.jpeg/wnHjhrZa3FeyCKrWIkZ9sH0ZwRZpYlqJhhGROYYRkTk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422471/%E5%8C%97%E4%B8%8A%E6%B3%A8%E6%84%8F-%E5%86%B7%E7%A9%BA%E6%B0%A3%E8%A5%B2%E5%BB%A3%E6%9D%B1-%E6%B7%B1%E5%9C%B3%E4%B8%8B%E5%91%A8%E5%A4%9A%E9%9B%A8%E8%B7%8C%E8%87%B38-%E9%9F%B6%E9%97%9C%E6%88%96%E7%8F%BE%E9%9B%A8%E5%A4%BE%E9%9B%AA",
+    "timestamp": "2026-12-16T06:25:28.496Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "MBC歌謠大祭典2026除夕直播懶人包｜Karina珉豪搭檔、37組演出",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209748433527640064012956.jpeg/0EtFhxzqhbiIklDSbCJW_DCYpmZndSAzKd7F7Cnexew?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422294/g20%E5%B3%B0%E6%9C%83-%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B1%B2%E4%BF%9D%E9%9A%9C%E8%83%BD%E6%BA%90%E9%80%9A%E9%81%93%E6%9A%A2%E9%80%9A-%E7%A8%B1%E7%99%BC%E5%B1%95ai%E6%87%89%E4%BB%A5%E4%BA%BA%E7%82%BA%E6%9C%AC",
     "timestamp": "2026-12-15T22:46:51.847Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英聯賽盃｜曼城5：0淘汰10人巴拉福特　晉級四強",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209746660545269760743615.jpeg/VDZ3k4iijvbmJiTq74t2choKsdugfDQLGcd6BhnHegY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422293/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%9B%BC%E5%9F%8E5-0%E6%B7%98%E6%B1%B010%E4%BA%BA%E5%B7%B4%E6%8B%89%E7%A6%8F%E7%89%B9-%E6%99%89%E7%B4%9A%E5%9B%9B%E5%BC%B7",
-    "timestamp": "2026-12-15T22:21:27.996Z",
     "strategy": ".content-card__main"
   }
 ];
