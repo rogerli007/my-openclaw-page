@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T02:59:00.869Z
+// Last updated: 2026-12-16T03:20:57.241Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "銀行定存優惠比較15大｜中銀/恒生/滙豐最高7厘 自製長糧門檻$1起",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209830538962014208934627.png/1Q9WemBW7P10TN4lYmqyCLDC9LU0w2VgY4SfvWOEn70?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60419043/%E9%8A%80%E8%A1%8C%E5%AE%9A%E5%AD%98%E5%84%AA%E6%83%A0%E6%AF%94%E8%BC%8315%E5%A4%A7-%E4%B8%AD%E9%8A%80-%E6%81%92%E7%94%9F-%E6%BB%99%E8%B1%90%E6%9C%80%E9%AB%987%E5%8E%98-%E8%87%AA%E8%A3%BD%E9%95%B7%E7%B3%A7%E9%96%80%E6%AA%BB-1%E8%B5%B7",
+    "timestamp": "2026-12-16T03:20:57.241Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "悠長假期丨首播即遭網民狠批太尷尬　布志綸公開爆粗怒斥「X拍」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209717476573581312491820.jpeg/yJKxUY_an9gW29NfdGkvaPnH61H-j1fX5vmiRub5okY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422287/%E8%8B%B1%E9%A7%90%E7%BE%8E%E5%A4%A7%E4%BD%BF%E5%82%99%E5%BF%98%E9%8C%84%E5%A4%96%E6%B3%84-%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%96%E4%BA%A4%E9%99%B7%E5%83%B5%E5%B1%80-%E8%88%87%E6%99%AE%E4%BA%AC%E4%BA%A4%E6%83%85%E9%98%BB%E4%BF%84%E7%83%8F%E5%92%8C%E5%B9%B3",
     "timestamp": "2026-12-15T19:59:16.855Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪爆酒廊高峰日賺過千：TVB人員聽歌吃牛扒主動邀入台",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208120457203552256368172.jpeg/RI57zrHMk_iQMN6-SwKjIjxvn_hzlHFdmcrHkJnKx5A",
-    "url": "https://www.hk01.com/01TV/60420949/%E6%9C%B1%E5%92%AA%E5%92%AA%E7%88%86%E9%85%92%E5%BB%8A%E9%AB%98%E5%B3%B0%E6%97%A5%E8%B3%BA%E9%81%8E%E5%8D%83-tvb%E4%BA%BA%E5%93%A1%E8%81%BD%E6%AD%8C%E5%90%83%E7%89%9B%E6%89%92%E4%B8%BB%E5%8B%95%E9%82%80%E5%85%A5%E5%8F%B0",
-    "timestamp": "2026-12-15T19:19:23.729Z",
     "strategy": ".content-card__main"
   }
 ];
