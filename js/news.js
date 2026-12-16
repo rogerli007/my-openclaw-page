@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T11:19:05.991Z
+// Last updated: 2026-12-16T11:45:14.629Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "趙世曾舊愛蔡盈盈現身聚會掀回憶殺　風韻猶存自爆18歲為愛棄事業",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209916850427662336405193.jpeg/xx6kvJcCvYkUlq6hE5wd-aXTBDoshTpjXDa36lw2t-o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422530/%E8%B6%99%E4%B8%96%E6%9B%BE%E8%88%8A%E6%84%9B%E8%94%A1%E7%9B%88%E7%9B%88%E7%8F%BE%E8%BA%AB%E8%81%9A%E6%9C%83%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA-%E9%A2%A8%E9%9F%BB%E7%8C%B6%E5%AD%98%E8%87%AA%E7%88%8618%E6%AD%B2%E7%82%BA%E6%84%9B%E6%A3%84%E4%BA%8B%E6%A5%AD",
+    "timestamp": "2026-12-16T11:45:14.629Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "入境處明起擴展e-道服務範圍　7歲以上持簽證身份書香港居民可用",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209855460992094208754892.jpeg/6RI2ou1yla46uAoij9hw2T3qncx_cfLUMUMwhjFDMIY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422455/%E6%B8%A3%E6%89%93%E6%96%99%E7%BE%8E%E6%98%8E%E5%B9%B4%E6%9C%AB%E5%AD%A3%E6%88%96%E6%B8%9B%E6%81%AF-%E6%81%92%E6%8C%87%E7%9B%AE%E6%A8%99%E5%83%B924600%E9%BB%9E-%E5%85%A9%E5%A4%A7%E5%A0%B4%E6%99%AF%E6%9C%9B%E7%A9%BF2%E8%90%AC5",
     "timestamp": "2026-12-16T05:19:29.752Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜青衣城二期滅火筒運送時疑滾下　撞爆扶手梯玻璃擊中兩途人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209851736387227648370159.jpeg/DXPv08dOqhJJZKG0I6D_SFN9SxdAXi9_UfFeWlHxXlo",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422436/%E6%9C%89%E7%89%87-%E9%9D%92%E8%A1%A3%E5%9F%8E%E4%BA%8C%E6%9C%9F%E6%BB%85%E7%81%AB%E7%AD%92%E9%81%8B%E9%80%81%E6%99%82%E7%96%91%E6%BB%BE%E4%B8%8B-%E6%92%9E%E7%88%86%E6%89%B6%E6%89%8B%E6%A2%AF%E7%8E%BB%E7%92%83%E6%93%8A%E4%B8%AD%E5%85%A9%E9%80%94%E4%BA%BA",
-    "timestamp": "2026-12-16T04:58:55.985Z",
     "strategy": ".content-card__main"
   }
 ];
