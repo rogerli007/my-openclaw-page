@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T09:20:54.133Z
+// Last updated: 2026-12-16T09:31:32.206Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警察樂隊75載寓教於樂　以樂韻伴青年成長　難忘一段跨越數年重逢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209918107238273024684730.jpeg/v9Rom8nAC-gXWkL-wDXBOLPSn3_Jm4Dy7Ab8J-wG_Cc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422610/%E8%AD%A6%E5%AF%9F%E6%A8%82%E9%9A%8A75%E8%BC%89%E5%AF%93%E6%95%99%E6%96%BC%E6%A8%82-%E4%BB%A5%E6%A8%82%E9%9F%BB%E4%BC%B4%E9%9D%92%E5%B9%B4%E6%88%90%E9%95%B7-%E9%9B%A3%E5%BF%98%E4%B8%80%E6%AE%B5%E8%B7%A8%E8%B6%8A%E6%95%B8%E5%B9%B4%E9%87%8D%E9%80%A2",
+    "timestamp": "2026-12-16T09:31:32.206Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "習特一年四會　特朗普急結束記者會單獨宴請：不能讓習主席等我",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209773640048971776751849.jpeg/YQ91r_zh2dNXjfqDGkzJVC1au54bqiehTLhaFUy4WhU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422353/g20-%E5%B7%B4%E8%A5%BF%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%BB%BA%E5%90%88%E4%BD%9C%E9%97%9C%E4%BF%82%E6%8A%97%E7%BE%8E-%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BB%A3%E8%A1%A8-%E4%B8%8D%E6%A7%8B%E6%88%90%E5%A8%81%E8%84%85",
     "timestamp": "2026-12-16T02:45:13.027Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "好女無雙｜侯明昊白鹿2017年舊劇無預警改名開播　積壓9年見天日",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209558557926625280619523.png/8h23lY3lAnPNO1eB9WYWJ8lYA88SU9S5E9yoiBPcqIg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422111/%E5%A5%BD%E5%A5%B3%E7%84%A1%E9%9B%99-%E4%BE%AF%E6%98%8E%E6%98%8A%E7%99%BD%E9%B9%BF2017%E5%B9%B4%E8%88%8A%E5%8A%87%E7%84%A1%E9%A0%90%E8%AD%A6%E6%94%B9%E5%90%8D%E9%96%8B%E6%92%AD-%E7%A9%8D%E5%A3%939%E5%B9%B4%E8%A6%8B%E5%A4%A9%E6%97%A5",
-    "timestamp": "2026-12-16T01:59:19.700Z",
     "strategy": ".content-card__main"
   }
 ];
