@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T04:30:19.073Z
+// Last updated: 2026-12-16T04:45:05.470Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "賴清德稱台灣要靠實力取得和平　國台辦：觸碰紅線必迎頭痛擊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260303/1105524581902454784813694.jpeg/v59yI-5_8-8RnbpS8ZSKklVbxyhsVxuZdsAjPXbAIz0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60422434/%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%A8%B1%E5%8F%B0%E7%81%A3%E8%A6%81%E9%9D%A0%E5%AF%A6%E5%8A%9B%E5%8F%96%E5%BE%97%E5%92%8C%E5%B9%B3-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E8%A7%B8%E7%A2%B0%E7%B4%85%E7%B7%9A%E5%BF%85%E8%BF%8E%E9%A0%AD%E7%97%9B%E6%93%8A",
+    "timestamp": "2026-12-16T04:45:05.470Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "見女老師與學生來往感背叛　隱蔽男認作恐嚇行為　官給機會判感化",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-15T21:20:40.614Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-15T20:59:24.753Z",
     "strategy": ".content-card__main"
   }
 ];
