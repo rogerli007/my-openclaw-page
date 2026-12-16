@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-15T23:46:03.101Z
+// Last updated: 2026-12-16T00:36:41.874Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朴敏英認整容反吸粉！李多海自白稍稍維修　盤點6位坦承動刀韓星",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209546849606701056863415.png/4Zc94Lnubpga62gC1s1cMSNvzEAl93CxzHuVe8x7lXs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421888/%E6%9C%B4%E6%95%8F%E8%8B%B1%E8%AA%8D%E6%95%B4%E5%AE%B9%E5%8F%8D%E5%90%B8%E7%B2%89-%E6%9D%8E%E5%A4%9A%E6%B5%B7%E8%87%AA%E7%99%BD%E7%A8%8D%E7%A8%8D%E7%B6%AD%E4%BF%AE-%E7%9B%A4%E9%BB%9E6%E4%BD%8D%E5%9D%A6%E6%89%BF%E5%8B%95%E5%88%80%E9%9F%93%E6%98%9F",
+    "timestamp": "2026-12-16T00:36:41.874Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "24歲男不煙不酒無肝炎　右肝驚現18cm巨瘤　醫生拆解4大隱形警號",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
     "timestamp": "2026-12-15T17:46:31.637Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "的士12.28起續牌年檢須裝行車記錄系統　運輸署提醒車主及早安裝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675016787070976645809.jpeg/GkKBMaH4RehEEUUTkH6DpbEoCdh08pEtYUdy1GFHctQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422278/%E7%9A%84%E5%A3%AB12-28%E8%B5%B7%E7%BA%8C%E7%89%8C%E5%B9%B4%E6%AA%A2%E9%A0%88%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%8F%90%E9%86%92%E8%BB%8A%E4%B8%BB%E5%8F%8A%E6%97%A9%E5%AE%89%E8%A3%9D",
-    "timestamp": "2026-12-15T17:31:44.438Z",
     "strategy": ".content-card__main"
   }
 ];
