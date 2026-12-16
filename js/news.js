@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T07:59:03.167Z
+// Last updated: 2026-12-16T08:24:48.292Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "上水文錦渡路48歲男途人捱私家車撞　多處受傷　留醫近1日不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209407575519399936140756.jpeg/VN26VYjYCw3yuuoWLHDNxyL4N0flZStJBtmsiAbZrIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422553/%E4%B8%8A%E6%B0%B4%E6%96%87%E9%8C%A6%E6%B8%A1%E8%B7%AF48%E6%AD%B2%E7%94%B7%E9%80%94%E4%BA%BA%E6%8D%B1%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E-%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E7%95%99%E9%86%AB%E8%BF%911%E6%97%A5%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-16T08:24:48.292Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓國軍方：朝鮮向西岸海域發射不明飛行物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209546849606701056863415.png/4Zc94Lnubpga62gC1s1cMSNvzEAl93CxzHuVe8x7lXs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421888/%E6%9C%B4%E6%95%8F%E8%8B%B1%E8%AA%8D%E6%95%B4%E5%AE%B9%E5%8F%8D%E5%90%B8%E7%B2%89-%E6%9D%8E%E5%A4%9A%E6%B5%B7%E8%87%AA%E7%99%BD%E7%A8%8D%E7%A8%8D%E7%B6%AD%E4%BF%AE-%E7%9B%A4%E9%BB%9E6%E4%BD%8D%E5%9D%A6%E6%89%BF%E5%8B%95%E5%88%80%E9%9F%93%E6%98%9F",
     "timestamp": "2026-12-16T00:36:41.874Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "24歲男不煙不酒無肝炎　右肝驚現18cm巨瘤　醫生拆解4大隱形警號",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208089598127771648297106.jpeg/YFPppSJKieGtbTSoOicRgvKuf7k_2naPsax04rGsdOI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419937/24%E6%AD%B2%E7%94%B7%E4%B8%8D%E7%85%99%E4%B8%8D%E9%85%92%E7%84%A1%E8%82%9D%E7%82%8E-%E5%8F%B3%E8%82%9D%E9%A9%9A%E7%8F%BE18cm%E5%B7%A8%E7%98%A4-%E9%86%AB%E7%94%9F%E6%8B%86%E8%A7%A34%E5%A4%A7%E9%9A%B1%E5%BD%A2%E8%AD%A6%E8%99%9F",
-    "timestamp": "2026-12-15T23:46:03.101Z",
     "strategy": ".content-card__main"
   }
 ];
