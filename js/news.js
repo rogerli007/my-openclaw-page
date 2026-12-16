@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T11:45:14.629Z
+// Last updated: 2026-12-16T12:22:37.921Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "據報皇馬派員赴港　尋求平息基利安麥巴比meme圖辱華風波",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197519564150149120827563.jpeg/Nywej3BmlUatY0DsLJUG5mTh6FUegtPWu1QTDrtUEw4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422677/%E6%93%9A%E5%A0%B1%E7%9A%87%E9%A6%AC%E6%B4%BE%E5%93%A1%E8%B5%B4%E6%B8%AF-%E5%B0%8B%E6%B1%82%E5%B9%B3%E6%81%AF%E5%9F%BA%E5%88%A9%E5%AE%89%E9%BA%A5%E5%B7%B4%E6%AF%94meme%E5%9C%96%E8%BE%B1%E8%8F%AF%E9%A2%A8%E6%B3%A2",
+    "timestamp": "2026-12-16T12:22:37.921Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "趙世曾舊愛蔡盈盈現身聚會掀回憶殺　風韻猶存自爆18歲為愛棄事業",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209840175174127616874593.jpeg/S4RgEq3n6fypheBkKDSreMixnOc_BNB8DbeVYQ23lWE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60422388/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%8A%87%E9%80%8F%E6%B3%A8%E6%84%8F-11%E9%87%8D%E9%BB%9E-%E5%BD%A9%E8%9B%8B%E6%8B%86%E8%A7%A3-%E7%B5%90%E5%B0%BE%E4%B8%80%E5%B9%95%E4%BB%A4%E5%85%A8%E5%A0%B4%E9%A9%9A%E5%91%BC",
     "timestamp": "2026-12-16T05:46:07.813Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "渣打料美明年末季或減息　恒指目標價24600點　兩大場景望穿2萬5",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209855460992094208754892.jpeg/6RI2ou1yla46uAoij9hw2T3qncx_cfLUMUMwhjFDMIY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422455/%E6%B8%A3%E6%89%93%E6%96%99%E7%BE%8E%E6%98%8E%E5%B9%B4%E6%9C%AB%E5%AD%A3%E6%88%96%E6%B8%9B%E6%81%AF-%E6%81%92%E6%8C%87%E7%9B%AE%E6%A8%99%E5%83%B924600%E9%BB%9E-%E5%85%A9%E5%A4%A7%E5%A0%B4%E6%99%AF%E6%9C%9B%E7%A9%BF2%E8%90%AC5",
-    "timestamp": "2026-12-16T05:19:29.752Z",
     "strategy": ".content-card__main"
   }
 ];
