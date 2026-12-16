@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T10:19:34.832Z
+// Last updated: 2026-12-16T10:45:09.240Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「海味街」預先包裝珊瑚蚌檢出致癌物無機砷　食安中心令停售回收",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209933238751989760862175.jpeg/YuGCSEXkcyuIyT8CO2VuttW90iNR6RR04DiBqeA4gak?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422641/%E6%B5%B7%E5%91%B3%E8%A1%97-%E9%A0%90%E5%85%88%E5%8C%85%E8%A3%9D%E7%8F%8A%E7%91%9A%E8%9A%8C%E6%AA%A2%E5%87%BA%E8%87%B4%E7%99%8C%E7%89%A9%E7%84%A1%E6%A9%9F%E7%A0%B7-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E4%BB%A4%E5%81%9C%E5%94%AE%E5%9B%9E%E6%94%B6",
+    "timestamp": "2026-12-16T10:45:09.240Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "八成家庭照顧者被迫減薪辭職　民建聯倡外傭免稅額及24小時暫託",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199774305815105536583742.jpeg/mEjUb8g0fh9FVLF3kGF0N3z_zOkPTTOnWGKpDX1iqQ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422432/%E8%A6%8B%E5%A5%B3%E8%80%81%E5%B8%AB%E8%88%87%E5%AD%B8%E7%94%9F%E4%BE%86%E5%BE%80%E6%84%9F%E8%83%8C%E5%8F%9B-%E9%9A%B1%E8%94%BD%E7%94%B7%E8%AA%8D%E4%BD%9C%E6%81%90%E5%9A%87%E8%A1%8C%E7%82%BA-%E5%AE%98%E7%B5%A6%E6%A9%9F%E6%9C%83%E5%88%A4%E6%84%9F%E5%8C%96",
     "timestamp": "2026-12-16T04:30:19.073Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "iOS 27.3新版健康App登場｜AI分析Health Age及12項居家體能測試",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209837633019056128862704.jpeg/VKN04raIRL403WUgsSt0RvFNf7ANhhVTOc-0bTnPtG0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60422381/ios-27-3%E6%96%B0%E7%89%88%E5%81%A5%E5%BA%B7app%E7%99%BB%E5%A0%B4-ai%E5%88%86%E6%9E%90health-age%E5%8F%8A12%E9%A0%85%E5%B1%85%E5%AE%B6%E9%AB%94%E8%83%BD%E6%B8%AC%E8%A9%A6",
-    "timestamp": "2026-12-16T03:58:58.567Z",
     "strategy": ".content-card__main"
   }
 ];
