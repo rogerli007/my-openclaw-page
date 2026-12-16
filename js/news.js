@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T12:22:37.921Z
+// Last updated: 2026-12-16T12:35:55.504Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "秋冬粉底推薦2026｜編輯實試4款保濕抗暗沉：SUQQU Clarins不卡紋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209868945213886464045123.jpeg/OJ_1iPttDD7mWRfWxoVXT1i5l9srY4FiThKPQk4Sj0I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60421980/%E7%A7%8B%E5%86%AC%E7%B2%89%E5%BA%95%E6%8E%A8%E8%96%A62026-%E7%B7%A8%E8%BC%AF%E5%AF%A6%E8%A9%A64%E6%AC%BE%E4%BF%9D%E6%BF%95%E6%8A%97%E6%9A%97%E6%B2%89-suqqu-clarins%E4%B8%8D%E5%8D%A1%E7%B4%8B",
+    "timestamp": "2026-12-16T12:35:55.504Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "據報皇馬派員赴港　尋求平息基利安麥巴比meme圖辱華風波",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209867563043917824056427.jpeg/OkU5BORd7kX6itMhygXtD6grpQx0nnta3QWu590Fruc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60422438/mbc%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%AD%E5%85%B82026%E9%99%A4%E5%A4%95%E7%9B%B4%E6%92%AD%E6%87%B6%E4%BA%BA%E5%8C%85-karina%E7%8F%89%E8%B1%AA%E6%90%AD%E6%AA%94-37%E7%B5%84%E6%BC%94%E5%87%BA",
     "timestamp": "2026-12-16T05:58:59.511Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "復仇者聯盟5｜劇透注意！11重點+彩蛋拆解 結尾一幕令全場驚呼？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209840175174127616874593.jpeg/S4RgEq3n6fypheBkKDSreMixnOc_BNB8DbeVYQ23lWE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60422388/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%8A%87%E9%80%8F%E6%B3%A8%E6%84%8F-11%E9%87%8D%E9%BB%9E-%E5%BD%A9%E8%9B%8B%E6%8B%86%E8%A7%A3-%E7%B5%90%E5%B0%BE%E4%B8%80%E5%B9%95%E4%BB%A4%E5%85%A8%E5%A0%B4%E9%A9%9A%E5%91%BC",
-    "timestamp": "2026-12-16T05:46:07.813Z",
     "strategy": ".content-card__main"
   }
 ];
