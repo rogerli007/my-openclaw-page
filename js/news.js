@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T20:45:06.637Z
+// Last updated: 2026-12-16T20:59:04.847Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
+    "timestamp": "2026-12-16T20:59:04.847Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209958805605978112476125.jpeg/tAnYAe5CXAtUjarSJWTtF6JcGdu-1xGTjn5Tmo5-U5o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422679/%E7%94%B2%E4%BA%A2%E5%93%A5ishowspeed%E5%82%B3%E6%9C%AC%E5%91%A8%E4%BE%86%E6%B8%AF-%E6%97%85%E7%99%BC%E5%B1%80%E8%AD%89%E5%AF%A6-%E6%AD%A3%E5%8A%A9%E7%94%B3%E8%AB%8B%E5%A0%B4%E5%9C%B0%E6%8B%8D%E6%94%9D%E8%A8%B1%E5%8F%AF",
     "timestamp": "2026-12-16T14:58:59.061Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20｜韓國第一夫人被指戴名牌首飾　李在明：60元平價國產地攤貨",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209998632334397440504382.jpeg/DC3w9Qa_A4IJePRNO7wf6XE7Xwhq4dKqtw8dZ7cPHWc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422706/g20-%E9%9F%93%E5%9C%8B%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E8%A2%AB%E6%8C%87%E6%88%B4%E5%90%8D%E7%89%8C%E9%A6%96%E9%A3%BE-%E6%9D%8E%E5%9C%A8%E6%98%8E-60%E5%85%83%E5%B9%B3%E5%83%B9%E5%9C%8B%E7%94%A2%E5%9C%B0%E6%94%A4%E8%B2%A8",
-    "timestamp": "2026-12-16T14:45:41.038Z",
     "strategy": ".content-card__main"
   }
 ];
