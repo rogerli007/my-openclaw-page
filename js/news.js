@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T12:35:55.504Z
+// Last updated: 2026-12-16T12:59:04.338Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "啟德綠色集運｜引入中車智軌　全程劃一收$6　繁忙時間2分鐘一班",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209975576543105024569421.jpeg/oxjlcNSKxRH7jI6HGbO0rjjSYd5xUE8b7AWi4OwFouA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422682/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E5%BC%95%E5%85%A5%E4%B8%AD%E8%BB%8A%E6%99%BA%E8%BB%8C-%E5%85%A8%E7%A8%8B%E5%8A%83%E4%B8%80%E6%94%B6-6-%E7%B9%81%E5%BF%99%E6%99%82%E9%96%932%E5%88%86%E9%90%98%E4%B8%80%E7%8F%AD",
+    "timestamp": "2026-12-16T12:59:04.338Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "秋冬粉底推薦2026｜編輯實試4款保濕抗暗沉：SUQQU Clarins不卡紋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209866339376697344135246.jpeg/wnHjhrZa3FeyCKrWIkZ9sH0ZwRZpYlqJhhGROYYRkTk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422471/%E5%8C%97%E4%B8%8A%E6%B3%A8%E6%84%8F-%E5%86%B7%E7%A9%BA%E6%B0%A3%E8%A5%B2%E5%BB%A3%E6%9D%B1-%E6%B7%B1%E5%9C%B3%E4%B8%8B%E5%91%A8%E5%A4%9A%E9%9B%A8%E8%B7%8C%E8%87%B38-%E9%9F%B6%E9%97%9C%E6%88%96%E7%8F%BE%E9%9B%A8%E5%A4%BE%E9%9B%AA",
     "timestamp": "2026-12-16T06:25:28.496Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MBC歌謠大祭典2026除夕直播懶人包｜Karina珉豪搭檔、37組演出",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209867563043917824056427.jpeg/OkU5BORd7kX6itMhygXtD6grpQx0nnta3QWu590Fruc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60422438/mbc%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%AD%E5%85%B82026%E9%99%A4%E5%A4%95%E7%9B%B4%E6%92%AD%E6%87%B6%E4%BA%BA%E5%8C%85-karina%E7%8F%89%E8%B1%AA%E6%90%AD%E6%AA%94-37%E7%B5%84%E6%BC%94%E5%87%BA",
-    "timestamp": "2026-12-16T05:58:59.511Z",
     "strategy": ".content-card__main"
   }
 ];
