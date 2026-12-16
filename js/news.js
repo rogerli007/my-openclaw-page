@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T05:46:07.813Z
+// Last updated: 2026-12-16T05:58:59.511Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "MBC歌謠大祭典2026除夕直播懶人包｜Karina珉豪搭檔、37組演出",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209867563043917824056427.jpeg/OkU5BORd7kX6itMhygXtD6grpQx0nnta3QWu590Fruc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60422438/mbc%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%AD%E5%85%B82026%E9%99%A4%E5%A4%95%E7%9B%B4%E6%92%AD%E6%87%B6%E4%BA%BA%E5%8C%85-karina%E7%8F%89%E8%B1%AA%E6%90%AD%E6%AA%94-37%E7%B5%84%E6%BC%94%E5%87%BA",
+    "timestamp": "2026-12-16T05:58:59.511Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "復仇者聯盟5｜劇透注意！11重點+彩蛋拆解 結尾一幕令全場驚呼？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209746660545269760743615.jpeg/VDZ3k4iijvbmJiTq74t2choKsdugfDQLGcd6BhnHegY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422293/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%9B%BC%E5%9F%8E5-0%E6%B7%98%E6%B1%B010%E4%BA%BA%E5%B7%B4%E6%8B%89%E7%A6%8F%E7%89%B9-%E6%99%89%E7%B4%9A%E5%9B%9B%E5%BC%B7",
     "timestamp": "2026-12-15T22:21:27.996Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-15T21:59:29.496Z",
     "strategy": ".content-card__main"
   }
 ];
