@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T04:45:05.470Z
+// Last updated: 2026-12-16T04:58:55.985Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜青衣城二期滅火筒運送時疑滾下　撞爆扶手梯玻璃擊中兩途人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209851736387227648370159.jpeg/DXPv08dOqhJJZKG0I6D_SFN9SxdAXi9_UfFeWlHxXlo",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422436/%E6%9C%89%E7%89%87-%E9%9D%92%E8%A1%A3%E5%9F%8E%E4%BA%8C%E6%9C%9F%E6%BB%85%E7%81%AB%E7%AD%92%E9%81%8B%E9%80%81%E6%99%82%E7%96%91%E6%BB%BE%E4%B8%8B-%E6%92%9E%E7%88%86%E6%89%B6%E6%89%8B%E6%A2%AF%E7%8E%BB%E7%92%83%E6%93%8A%E4%B8%AD%E5%85%A9%E9%80%94%E4%BA%BA",
+    "timestamp": "2026-12-16T04:58:55.985Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "賴清德稱台灣要靠實力取得和平　國台辦：觸碰紅線必迎頭痛擊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-15T21:32:06.555Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城廣場附近　鼠群爬垃圾袋鑽通風口　目擊者：旁若無人｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209727876853665792628715.jpeg/5eXf0k-5Sg-N_hawcxaA5fxgnK1z3HBP3guKKN4Liig",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422289/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%99%84%E8%BF%91-%E9%BC%A0%E7%BE%A4%E7%88%AC%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%91%BD%E9%80%9A%E9%A2%A8%E5%8F%A3-%E7%9B%AE%E6%93%8A%E8%80%85-%E6%97%81%E8%8B%A5%E7%84%A1%E4%BA%BA-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-15T21:20:40.614Z",
     "strategy": ".content-card__main"
   }
 ];
