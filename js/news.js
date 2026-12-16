@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T17:58:52.647Z
+// Last updated: 2026-12-16T18:20:45.145Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱咪咪曝光《審死官》奶媽造型秘辛：女人街買大Bra塞床褥",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208124138506424320729514.jpeg/eW6ADJe36FE0ddZ3wLdFP65LaXKvyoDZe2TA2ntkwNo",
+    "url": "https://www.hk01.com/01TV/60420954/%E6%9C%B1%E5%92%AA%E5%92%AA%E6%9B%9D%E5%85%89-%E5%AF%A9%E6%AD%BB%E5%AE%98-%E5%A5%B6%E5%AA%BD%E9%80%A0%E5%9E%8B%E7%A7%98%E8%BE%9B-%E5%A5%B3%E4%BA%BA%E8%A1%97%E8%B2%B7%E5%A4%A7bra%E5%A1%9E%E5%BA%8A%E8%A4%A5",
+    "timestamp": "2026-12-16T18:20:45.145Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京住所發現遭肢解初生嬰　日媒：尼泊爾籍母親自行報警稱誕死胎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197519564150149120827563.jpeg/Nywej3BmlUatY0DsLJUG5mTh6FUegtPWu1QTDrtUEw4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422677/%E6%93%9A%E5%A0%B1%E7%9A%87%E9%A6%AC%E6%B4%BE%E5%93%A1%E8%B5%B4%E6%B8%AF-%E5%B0%8B%E6%B1%82%E5%B9%B3%E6%81%AF%E5%9F%BA%E5%88%A9%E5%AE%89%E9%BA%A5%E5%B7%B4%E6%AF%94meme%E5%9C%96%E8%BE%B1%E8%8F%AF%E9%A2%A8%E6%B3%A2",
     "timestamp": "2026-12-16T12:22:37.921Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "趙世曾舊愛蔡盈盈現身聚會掀回憶殺　風韻猶存自爆18歲為愛棄事業",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209916850427662336405193.jpeg/xx6kvJcCvYkUlq6hE5wd-aXTBDoshTpjXDa36lw2t-o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422530/%E8%B6%99%E4%B8%96%E6%9B%BE%E8%88%8A%E6%84%9B%E8%94%A1%E7%9B%88%E7%9B%88%E7%8F%BE%E8%BA%AB%E8%81%9A%E6%9C%83%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA-%E9%A2%A8%E9%9F%BB%E7%8C%B6%E5%AD%98%E8%87%AA%E7%88%8618%E6%AD%B2%E7%82%BA%E6%84%9B%E6%A3%84%E4%BA%8B%E6%A5%AD",
-    "timestamp": "2026-12-16T11:45:14.629Z",
     "strategy": ".content-card__main"
   }
 ];
