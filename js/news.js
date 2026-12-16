@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T18:20:45.145Z
+// Last updated: 2026-12-16T18:45:22.002Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英漢策劃大規模傷亡襲擊判囚20年　曾計劃劫機及將王室成員斬首",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210060184601235456213980.png/RYkLyemrd2WF7rn8gEiJemzy4Tqtkr0Gu5P50ruT-dI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422732/%E8%8B%B1%E6%BC%A2%E7%AD%96%E5%8A%83%E5%A4%A7%E8%A6%8F%E6%A8%A1%E5%82%B7%E4%BA%A1%E8%A5%B2%E6%93%8A%E5%88%A4%E5%9B%9A20%E5%B9%B4-%E6%9B%BE%E8%A8%88%E5%8A%83%E5%8A%AB%E6%A9%9F%E5%8F%8A%E5%B0%87%E7%8E%8B%E5%AE%A4%E6%88%90%E5%93%A1%E6%96%AC%E9%A6%96",
+    "timestamp": "2026-12-16T18:45:22.002Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朱咪咪曝光《審死官》奶媽造型秘辛：女人街買大Bra塞床褥",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209868945213886464045123.jpeg/OJ_1iPttDD7mWRfWxoVXT1i5l9srY4FiThKPQk4Sj0I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60421980/%E7%A7%8B%E5%86%AC%E7%B2%89%E5%BA%95%E6%8E%A8%E8%96%A62026-%E7%B7%A8%E8%BC%AF%E5%AF%A6%E8%A9%A64%E6%AC%BE%E4%BF%9D%E6%BF%95%E6%8A%97%E6%9A%97%E6%B2%89-suqqu-clarins%E4%B8%8D%E5%8D%A1%E7%B4%8B",
     "timestamp": "2026-12-16T12:35:55.504Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "據報皇馬派員赴港　尋求平息基利安麥巴比meme圖辱華風波",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197519564150149120827563.jpeg/Nywej3BmlUatY0DsLJUG5mTh6FUegtPWu1QTDrtUEw4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422677/%E6%93%9A%E5%A0%B1%E7%9A%87%E9%A6%AC%E6%B4%BE%E5%93%A1%E8%B5%B4%E6%B8%AF-%E5%B0%8B%E6%B1%82%E5%B9%B3%E6%81%AF%E5%9F%BA%E5%88%A9%E5%AE%89%E9%BA%A5%E5%B7%B4%E6%AF%94meme%E5%9C%96%E8%BE%B1%E8%8F%AF%E9%A2%A8%E6%B3%A2",
-    "timestamp": "2026-12-16T12:22:37.921Z",
     "strategy": ".content-card__main"
   }
 ];
