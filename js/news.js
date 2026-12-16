@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T22:18:09.440Z
+// Last updated: 2026-12-16T22:29:26.168Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普稱中美元首晚宴涉AI安全、晶片等話題：習近平很尊重黃仁勳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210117504626593792107265.jpeg/ltd5l65cVW-eAeqgwMvXHaIys7ftPcN6JWKPVyVij1c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422744/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E6%B6%89ai%E5%AE%89%E5%85%A8-%E6%99%B6%E7%89%87%E7%AD%89%E8%A9%B1%E9%A1%8C-%E7%BF%92%E8%BF%91%E5%B9%B3%E5%BE%88%E5%B0%8A%E9%87%8D%E9%BB%83%E4%BB%81%E5%8B%B3",
+    "timestamp": "2026-12-16T22:29:26.168Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日有一兩陣雨最高21度　周末迎冷鋒顯著降溫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210027604069847040831927.jpeg/08SdQRs2bBUxrrJcqdWPCiW92gMdBdVB8KXodPCl6HQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422712/%E6%96%B0%E8%A5%BF%E8%98%AD%E6%94%BF%E5%BA%9C%E9%A6%96%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%84%B23%E6%97%A5%E7%B3%A7%E9%A3%9F%E7%8F%BE%E9%87%91-%E9%96%8B%E5%82%99%E7%94%A8%E9%8A%80%E8%A1%8C%E6%88%B6%E5%8F%A3",
     "timestamp": "2026-12-16T16:31:00.838Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "土瓜灣貓隻被困簷篷頂　消防升雲梯成功救貓　民眾拍掌歡呼｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210023209324253184827061.jpeg/k_1h4WuKzP0wG62oBpNx416FlVZtm3mSnx0rvp8dK74",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422716/%E5%9C%9F%E7%93%9C%E7%81%A3%E8%B2%93%E9%9A%BB%E8%A2%AB%E5%9B%B0%E7%B0%B7%E7%AF%B7%E9%A0%82-%E6%B6%88%E9%98%B2%E5%8D%87%E9%9B%B2%E6%A2%AF%E6%88%90%E5%8A%9F%E6%95%91%E8%B2%93-%E6%B0%91%E7%9C%BE%E6%8B%8D%E6%8E%8C%E6%AD%A1%E5%91%BC-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-16T16:18:54.358Z",
     "strategy": ".content-card__main"
   }
 ];
