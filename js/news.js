@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T04:20:49.160Z
+// Last updated: 2026-12-17T04:31:19.793Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城廣場鼠患｜食環署增設鼠餌盒等　老鼠依然橫行無忌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210203472926871552167453.jpeg/db2V_28oQBtBIWb0zRu-GYiNx9z28E3W7sUmUO7FJlA",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422845/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%BC%A0%E6%82%A3-%E9%A3%9F%E7%92%B0%E7%BD%B2%E5%A2%9E%E8%A8%AD%E9%BC%A0%E9%A4%8C%E7%9B%92%E7%AD%89-%E8%80%81%E9%BC%A0%E4%BE%9D%E7%84%B6%E6%A9%AB%E8%A1%8C%E7%84%A1%E5%BF%8C",
+    "timestamp": "2026-12-17T04:31:19.793Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20‧有片│中國紅旗專車抵會場畫面瘋傳　網傳距禮兵僅1cm精準停車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210103749771530240823576.jpeg/YgVipnc8e1fYCHYFZ03m7DziT6IsFHAHlyrZAZcq2QE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422741/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%B0%B4%E6%99%B6%E5%AE%AE1-0%E6%B7%98%E6%B1%B0%E6%96%B0%E7%89%B9%E8%98%AD-%E5%87%BA%E7%B7%9A%E5%9B%9B%E5%BC%B7",
     "timestamp": "2026-12-16T21:59:46.933Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英聯賽盃｜水晶宮1：0淘汰新特蘭　出線四強",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210103749771530240823576.jpeg/YgVipnc8e1fYCHYFZ03m7DziT6IsFHAHlyrZAZcq2QE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422741/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%B0%B4%E6%99%B6%E5%AE%AE1-0%E6%B7%98%E6%B1%B0%E6%96%B0%E7%89%B9%E8%98%AD-%E5%87%BA%E7%B7%9A%E5%9B%9B%E5%BC%B7",
-    "timestamp": "2026-12-16T21:45:01.559Z",
     "strategy": ".content-card__main"
   }
 ];
