@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T12:34:12.239Z
+// Last updated: 2026-12-17T12:46:05.679Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京塔旁又建？大阪AI數據中心排熱達40℃　居民：還我原來生活",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/2407836/org/3da56f593927ae8d20f18c93e7b1445b.jpg/WHcVZMgZ0unfgSX_hzLqT4Xhg0lnVhvVnNjXGJzY1xg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423144/%E6%9D%B1%E4%BA%AC%E5%A1%94%E6%97%81%E5%8F%88%E5%BB%BA-%E5%A4%A7%E9%98%AAai%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83%E6%8E%92%E7%86%B1%E9%81%9440-%E5%B1%85%E6%B0%91-%E9%82%84%E6%88%91%E5%8E%9F%E4%BE%86%E7%94%9F%E6%B4%BB",
+    "timestamp": "2026-12-17T12:46:05.679Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "36歲華婦意大利郵輪離奇失蹤案重審　德籍夫涉殺妻毀屍遭求刑26年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210253581383372800895473.jpeg/GlbhaMlZb7BIX3mkjZyLC57_O_HmXSNWUrRtP1K0bT8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60422946/%E8%B6%85%E5%B8%82%E5%84%AA%E6%83%A0-%E7%99%BE%E4%BD%B3-%E6%83%A0%E5%BA%B7-%E4%BD%B3%E5%AE%9D-aeon-67%E6%8A%98%E8%B5%B7-aeon%E7%94%A8%E5%85%AB%E9%81%94%E9%80%9A%E5%8D%B3%E6%B8%9B-20",
     "timestamp": "2026-12-17T07:30:38.488Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中環尖沙咀冬日小鎮光影表演　平安夜聖誕延至凌晨　加推歌舞表演",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210247978682421248938204.jpeg/G7sR4eWD-zp-Sm1-Nn5AmKBNashkUHbf2YOUc9mDlHM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422941/%E4%B8%AD%E7%92%B0%E5%B0%96%E6%B2%99%E5%92%80%E5%86%AC%E6%97%A5%E5%B0%8F%E9%8E%AE%E5%85%89%E5%BD%B1%E8%A1%A8%E6%BC%94-%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%81%96%E8%AA%95%E5%BB%B6%E8%87%B3%E5%87%8C%E6%99%A8-%E5%8A%A0%E6%8E%A8%E6%AD%8C%E8%88%9E%E8%A1%A8%E6%BC%94",
-    "timestamp": "2026-12-17T07:19:44.631Z",
     "strategy": ".content-card__main"
   }
 ];
