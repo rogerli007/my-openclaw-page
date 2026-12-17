@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T01:02:15.558Z
+// Last updated: 2026-12-17T01:20:00.087Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命︱長沙灣樂年花園女子危坐簷篷　消防「飛將軍」游繩營救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210159974169186304598276.jpeg/eLLQYbfPvx93w2jyQoqTRRjL8KqPpM5pfl40An5eNAI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422755/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E9%95%B7%E6%B2%99%E7%81%A3%E6%A8%82%E5%B9%B4%E8%8A%B1%E5%9C%92%E5%A5%B3%E5%AD%90%E5%8D%B1%E5%9D%90%E7%B0%B7%E7%AF%B7-%E6%B6%88%E9%98%B2-%E9%A3%9B%E5%B0%87%E8%BB%8D-%E6%B8%B8%E7%B9%A9%E7%87%9F%E6%95%91",
+    "timestamp": "2026-12-17T01:20:00.087Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "殲-20A垂直環形機動引關注！　鴨翼氣動佈局與五代機機動性能差異",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209961010622894080587109.jpeg/L3CxYacUt5NwJDlCBcCPRxpQhDC24l1bSydU9m4nVPY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422733/%E4%B8%8A%E6%B0%B4%E8%A1%97%E9%A0%AD%E8%A1%80%E6%A1%88-%E5%85%A9%E6%BC%A2%E8%85%B3%E4%B8%AD%E5%88%80%E6%B5%B4%E8%A1%80%E9%80%81%E9%99%A2-37%E6%AD%B2%E5%88%80%E6%89%8B%E8%90%BD%E7%B6%B2-%E7%B4%AF%E8%A8%88%E5%85%A9%E7%94%B7%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-16T18:59:01.295Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英漢策劃大規模傷亡襲擊判囚20年　曾計劃劫機及將王室成員斬首",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210060184601235456213980.png/RYkLyemrd2WF7rn8gEiJemzy4Tqtkr0Gu5P50ruT-dI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422732/%E8%8B%B1%E6%BC%A2%E7%AD%96%E5%8A%83%E5%A4%A7%E8%A6%8F%E6%A8%A1%E5%82%B7%E4%BA%A1%E8%A5%B2%E6%93%8A%E5%88%A4%E5%9B%9A20%E5%B9%B4-%E6%9B%BE%E8%A8%88%E5%8A%83%E5%8A%AB%E6%A9%9F%E5%8F%8A%E5%B0%87%E7%8E%8B%E5%AE%A4%E6%88%90%E5%93%A1%E6%96%AC%E9%A6%96",
-    "timestamp": "2026-12-16T18:45:22.002Z",
     "strategy": ".content-card__main"
   }
 ];
