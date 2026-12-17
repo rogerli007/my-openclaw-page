@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T04:31:19.793Z
+// Last updated: 2026-12-17T04:59:03.768Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "房協居屋啟德翱然、安達臣灝然明日可申請　最平26萬上車　附須知",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210208440324984832826105.jpeg/ek4PrLM9xV-SQ-iZk9XBE4pPHC7_AXYY7x3Sye8d0sk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422872/%E6%88%BF%E5%8D%94%E5%B1%85%E5%B1%8B%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6-%E5%AE%89%E9%81%94%E8%87%A3%E7%81%9D%E7%84%B6%E6%98%8E%E6%97%A5%E5%8F%AF%E7%94%B3%E8%AB%8B-%E6%9C%80%E5%B9%B326%E8%90%AC%E4%B8%8A%E8%BB%8A-%E9%99%84%E9%A0%88%E7%9F%A5",
+    "timestamp": "2026-12-17T04:59:03.768Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城廣場鼠患｜食環署增設鼠餌盒等　老鼠依然橫行無忌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210111180878909440402371.jpeg/bBYb7SPbZhySEoaVAjB0lOeCl0QD2xZk_y2r7f8tq-0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60422727/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8%E6%9C%80%E9%AB%9821%E5%BA%A6-%E5%91%A8%E6%9C%AB%E8%BF%8E%E5%86%B7%E9%8B%92%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
     "timestamp": "2026-12-16T22:18:09.440Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英聯賽盃｜水晶宮1：0淘汰新特蘭　出線四強",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210103749771530240823576.jpeg/YgVipnc8e1fYCHYFZ03m7DziT6IsFHAHlyrZAZcq2QE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422741/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%B0%B4%E6%99%B6%E5%AE%AE1-0%E6%B7%98%E6%B1%B0%E6%96%B0%E7%89%B9%E8%98%AD-%E5%87%BA%E7%B7%9A%E5%9B%9B%E5%BC%B7",
-    "timestamp": "2026-12-16T21:59:46.933Z",
     "strategy": ".content-card__main"
   }
 ];
