@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T10:23:53.495Z
+// Last updated: 2026-12-17T10:45:07.392Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗偷相機｜店員憶述女賊兩度逃脫　靠吹水拖延與鄰店合力擒人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210295579310034944153094.jpeg/-RHPX4ShRNsey8Nvb3UVUQ_Wn72zP4i3HxHb7h8R2-4",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423070/%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%81%B7%E7%9B%B8%E6%A9%9F-%E5%BA%97%E5%93%A1%E6%86%B6%E8%BF%B0%E5%A5%B3%E8%B3%8A%E5%85%A9%E5%BA%A6%E9%80%83%E8%84%AB-%E9%9D%A0%E5%90%B9%E6%B0%B4%E6%8B%96%E5%BB%B6%E8%88%87%E9%84%B0%E5%BA%97%E5%90%88%E5%8A%9B%E6%93%92%E4%BA%BA",
+    "timestamp": "2026-12-17T10:45:07.392Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "資料外洩頻生　銀公︰銀行業推動四大工作應對　「以AI對抗AI」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210203472926871552167453.jpeg/db2V_28oQBtBIWb0zRu-GYiNx9z28E3W7sUmUO7FJlA",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422845/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%BC%A0%E6%82%A3-%E9%A3%9F%E7%92%B0%E7%BD%B2%E5%A2%9E%E8%A8%AD%E9%BC%A0%E9%A4%8C%E7%9B%92%E7%AD%89-%E8%80%81%E9%BC%A0%E4%BE%9D%E7%84%B6%E6%A9%AB%E8%A1%8C%E7%84%A1%E5%BF%8C",
     "timestamp": "2026-12-17T04:31:19.793Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20‧有片│中國紅旗專車抵會場畫面瘋傳　網傳距禮兵僅1cm精準停車",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210201224456966144719806.jpeg/lC-IcsRyi9mEgSzinBmJHJHgI5bwvl2gUB4xKFAeMSg",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422828/g20-%E6%9C%89%E7%89%87-%E4%B8%AD%E5%9C%8B%E7%B4%85%E6%97%97%E5%B0%88%E8%BB%8A%E6%8A%B5%E6%9C%83%E5%A0%B4%E7%95%AB%E9%9D%A2%E7%98%8B%E5%82%B3-%E7%B6%B2%E5%82%B3%E8%B7%9D%E7%A6%AE%E5%85%B5%E5%83%851cm%E7%B2%BE%E6%BA%96%E5%81%9C%E8%BB%8A",
-    "timestamp": "2026-12-17T04:20:49.160Z",
     "strategy": ".content-card__main"
   }
 ];
