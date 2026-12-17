@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T09:44:54.387Z
+// Last updated: 2026-12-17T10:18:44.911Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "榮梓杉爆涉聚眾淫亂被拘　陳思誠公司火速切割　待播影視劇陷死局",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209882527246848000264935.jpeg/98S8F8yOw62c75d67njTq4w98mU8H-NoyJVSa8iVUms?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423086/%E6%A6%AE%E6%A2%93%E6%9D%89%E7%88%86%E6%B6%89%E8%81%9A%E7%9C%BE%E6%B7%AB%E4%BA%82%E8%A2%AB%E6%8B%98-%E9%99%B3%E6%80%9D%E8%AA%A0%E5%85%AC%E5%8F%B8%E7%81%AB%E9%80%9F%E5%88%87%E5%89%B2-%E5%BE%85%E6%92%AD%E5%BD%B1%E8%A6%96%E5%8A%87%E9%99%B7%E6%AD%BB%E5%B1%80",
+    "timestamp": "2026-12-17T10:18:44.911Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "3億設社福AI實驗室　 孫玉菡：更有效辨高風險個案惟難定誤判責任",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210072566723514368150942.jpeg/Tant0h730n0KcHSdqrVYtw4HgT4-jonNxcjPPf_Izz0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422735/%E5%BC%B5%E9%A0%B4%E5%BA%B7%E8%AA%8D-%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E6%88%90%E6%9C%80%E5%BE%8C%E5%AD%98%E8%B2%A8-%E6%8C%87tvb%E8%BD%89%E7%B7%8A%E5%9E%8B-%E5%A5%BD%E4%BC%BC%E5%94%94%E5%86%8D%E6%8B%8D%E9%95%B7%E5%8A%87",
     "timestamp": "2026-12-17T03:59:02.338Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荷里活影星尚格雲頓廟街打卡　網民紛憶《拳霸天下》山頂經典照",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210195524745957376720143.png/2nvfVwNexXwxXyV3S4IisfeMXDLkmCyg7jIymO4yMpg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60422839/%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BD%B1%E6%98%9F%E5%B0%9A%E6%A0%BC%E9%9B%B2%E9%A0%93%E5%BB%9F%E8%A1%97%E6%89%93%E5%8D%A1-%E7%B6%B2%E6%B0%91%E7%B4%9B%E6%86%B6-%E6%8B%B3%E9%9C%B8%E5%A4%A9%E4%B8%8B-%E5%B1%B1%E9%A0%82%E7%B6%93%E5%85%B8%E7%85%A7",
-    "timestamp": "2026-12-17T03:45:51.018Z",
     "strategy": ".content-card__main"
   }
 ];
