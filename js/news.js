@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T17:17:58.945Z
+// Last updated: 2026-12-17T17:45:15.611Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "盧特尼克：黃仁勳私訊抱怨　美晶片管制讓英偉達失逾3000億元營收",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210267495923978240092751.jpeg/OSvWhGpVWUfKmloUeMf_HLYdm7H8mgFwjnLEOo5yxDo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423176/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E9%BB%83%E4%BB%81%E5%8B%B3%E7%A7%81%E8%A8%8A%E6%8A%B1%E6%80%A8-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%AE%93%E8%8B%B1%E5%81%89%E9%81%94%E5%A4%B1%E9%80%BE3000%E5%84%84%E5%85%83%E7%87%9F%E6%94%B6",
+    "timestamp": "2026-12-17T17:45:15.611Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盧特尼克：黃仁勳私訊抱怨　美晶片管制讓英偉達失逾3000億元營收",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210323188253200384405167.png/64Dnn_7lHz3pDbraZ-Vuif19L6qPiGmUDIEMUQyBDFE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423143/%E5%85%83%E6%9C%9743%E6%AD%B2%E7%94%B7%E8%81%B7%E5%93%A1%E6%B4%97%E6%89%8B%E9%96%93%E5%85%A7%E6%9A%88%E5%80%92-%E5%90%8C%E4%BA%8B%E6%8F%AD%E7%99%BC%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
     "timestamp": "2026-12-17T12:22:02.244Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李司棋《溏心》金句變WhatsApp有聲圖　自嘲面目猙獰：大家唔好用",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210318977318785024576102.jpeg/cl2gko71WFat9FDOaVZzyR78wWZ-x1osqUnPuKlJz7g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423131/%E6%9D%8E%E5%8F%B8%E6%A3%8B-%E6%BA%8F%E5%BF%83-%E9%87%91%E5%8F%A5%E8%AE%8Awhatsapp%E6%9C%89%E8%81%B2%E5%9C%96-%E8%87%AA%E5%98%B2%E9%9D%A2%E7%9B%AE%E7%8C%99%E7%8D%B0-%E5%A4%A7%E5%AE%B6%E5%94%94%E5%A5%BD%E7%94%A8",
-    "timestamp": "2026-12-17T11:58:56.316Z",
     "strategy": ".content-card__main"
   }
 ];
