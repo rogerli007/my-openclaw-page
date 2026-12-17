@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T16:45:17.146Z
+// Last updated: 2026-12-17T16:59:10.667Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "網紅英文師夢露獲獎哭憶亡父 打賭打出名堂學生28分變86分",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210386578082369536851079.jpeg/NKhWb5WWkL4En5S_N2cB-GoX-radrO6psAdjeIoHY3g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423181/%E7%B6%B2%E7%B4%85%E8%8B%B1%E6%96%87%E5%B8%AB%E5%A4%A2%E9%9C%B2%E7%8D%B2%E7%8D%8E%E5%93%AD%E6%86%B6%E4%BA%A1%E7%88%B6-%E6%89%93%E8%B3%AD%E6%89%93%E5%87%BA%E5%90%8D%E5%A0%82%E5%AD%B8%E7%94%9F28%E5%88%86%E8%AE%8A86%E5%88%86",
+    "timestamp": "2026-12-17T16:59:10.667Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "網紅英文師夢露獲獎哭憶亡父 打賭打出名堂學生28分變86分",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205180249998888960702934.jpeg/IjnSRZQ5y14HJVFI02DSNc3XEpdcK9UMdKqRax6qkWs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60417766/%E4%B8%80%E5%80%8B%E4%BA%BA%E6%AF%94%E6%8B%8D%E6%8B%96%E6%9B%B4%E7%88%BD-%E5%96%AE%E8%BA%AB%E6%97%8F5%E5%A4%A7%E9%99%90%E5%AE%9A%E5%BF%AB%E6%A8%82-%E8%87%AA%E5%B8%B6%E5%BA%95%E6%B0%A3%E6%9B%B4%E4%BA%AB%E5%8F%97%E7%B4%94%E7%B2%B9%E5%B9%B8%E7%A6%8F",
     "timestamp": "2026-12-17T11:45:35.352Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "拜月老後重逢牽情緣　小學同學變夫婦定終生　黃大仙祠辦道教婚禮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210260747062349824012378.jpeg/0woDC17H7ZDmuUfFf4OS5e1DnP4ckmDEoBzAfKAcwHw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422961/%E6%8B%9C%E6%9C%88%E8%80%81%E5%BE%8C%E9%87%8D%E9%80%A2%E7%89%BD%E6%83%85%E7%B7%A3-%E5%B0%8F%E5%AD%B8%E5%90%8C%E5%AD%B8%E8%AE%8A%E5%A4%AB%E5%A9%A6%E5%AE%9A%E7%B5%82%E7%94%9F-%E9%BB%83%E5%A4%A7%E4%BB%99%E7%A5%A0%E8%BE%A6%E9%81%93%E6%95%99%E5%A9%9A%E7%A6%AE",
-    "timestamp": "2026-12-17T11:29:24.257Z",
     "strategy": ".content-card__main"
   }
 ];
