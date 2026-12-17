@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T00:32:48.942Z
+// Last updated: 2026-12-17T01:02:15.558Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "殲-20A垂直環形機動引關注！　鴨翼氣動佈局與五代機機動性能差異",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209902141506850816425816.png/KR-1ueqQoM_9icDLfvkK_qxJvBJKZR891Zpn5dWaZ-U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60422525/%E6%AE%B2-20a%E5%9E%82%E7%9B%B4%E7%92%B0%E5%BD%A2%E6%A9%9F%E5%8B%95%E5%BC%95%E9%97%9C%E6%B3%A8-%E9%B4%A8%E7%BF%BC%E6%B0%A3%E5%8B%95%E4%BD%88%E5%B1%80%E8%88%87%E4%BA%94%E4%BB%A3%E6%A9%9F%E6%A9%9F%E5%8B%95%E6%80%A7%E8%83%BD%E5%B7%AE%E7%95%B0",
+    "timestamp": "2026-12-17T01:02:15.558Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盤點8位整容級成長韓男神｜車銀優曾係肥仔　南柱赫箍完牙變初戀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210060184601235456213980.png/RYkLyemrd2WF7rn8gEiJemzy4Tqtkr0Gu5P50ruT-dI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422732/%E8%8B%B1%E6%BC%A2%E7%AD%96%E5%8A%83%E5%A4%A7%E8%A6%8F%E6%A8%A1%E5%82%B7%E4%BA%A1%E8%A5%B2%E6%93%8A%E5%88%A4%E5%9B%9A20%E5%B9%B4-%E6%9B%BE%E8%A8%88%E5%8A%83%E5%8A%AB%E6%A9%9F%E5%8F%8A%E5%B0%87%E7%8E%8B%E5%AE%A4%E6%88%90%E5%93%A1%E6%96%AC%E9%A6%96",
     "timestamp": "2026-12-16T18:45:22.002Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱咪咪曝光《審死官》奶媽造型秘辛：女人街買大Bra塞床褥",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208124138506424320729514.jpeg/eW6ADJe36FE0ddZ3wLdFP65LaXKvyoDZe2TA2ntkwNo",
-    "url": "https://www.hk01.com/01TV/60420954/%E6%9C%B1%E5%92%AA%E5%92%AA%E6%9B%9D%E5%85%89-%E5%AF%A9%E6%AD%BB%E5%AE%98-%E5%A5%B6%E5%AA%BD%E9%80%A0%E5%9E%8B%E7%A7%98%E8%BE%9B-%E5%A5%B3%E4%BA%BA%E8%A1%97%E8%B2%B7%E5%A4%A7bra%E5%A1%9E%E5%BA%8A%E8%A4%A5",
-    "timestamp": "2026-12-16T18:20:45.145Z",
     "strategy": ".content-card__main"
   }
 ];
