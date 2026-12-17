@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T07:58:56.022Z
+// Last updated: 2026-12-17T08:22:27.200Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西貢區中學校網｜26間英中/官津學額名單+直資學費課程+收生準則",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240913/911205903745683456751804.jpeg/ygZXp4SkxTyG8pd0BhryV0iLJRgPYHl7qMQnvqjEJ74?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411824/%E8%A5%BF%E8%B2%A2%E5%8D%80%E4%B8%AD%E5%AD%B8%E6%A0%A1%E7%B6%B2-26%E9%96%93%E8%8B%B1%E4%B8%AD-%E5%AE%98%E6%B4%A5%E5%AD%B8%E9%A1%8D%E5%90%8D%E5%96%AE-%E7%9B%B4%E8%B3%87%E5%AD%B8%E8%B2%BB%E8%AA%B2%E7%A8%8B-%E6%94%B6%E7%94%9F%E6%BA%96%E5%89%87",
+    "timestamp": "2026-12-17T08:22:27.200Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "76歲譚詠麟相隔47年再演劇被指本色出演！凍齡5秘訣1日5餐+吃紅參",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209825413367336960845036.jpeg/wQxLU_nZ8wd_16qW6cqHC-2wZLeSqNoDUOwWHFDsFhw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422347/%E5%86%AC%E5%A4%A9%E8%86%9D%E7%97%9B%E9%95%B7%E8%80%85%E6%89%8D%E6%9C%83%E6%9C%89-%E6%8B%86%E8%A7%A3%E9%80%80%E5%8C%96%E6%80%A7%E9%97%9C%E7%AF%80%E7%82%8E%E8%BF%B7%E6%80%9D-%E5%B9%BE%E9%A1%9E%E5%B9%B4%E8%BC%95%E7%BE%A4%E9%AB%94%E8%A6%81%E6%B3%A8%E6%84%8F",
     "timestamp": "2026-12-17T01:47:30.651Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命︱長沙灣樂年花園女子危坐簷篷　消防「飛將軍」游繩營救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210159974169186304598276.jpeg/eLLQYbfPvx93w2jyQoqTRRjL8KqPpM5pfl40An5eNAI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422755/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E9%95%B7%E6%B2%99%E7%81%A3%E6%A8%82%E5%B9%B4%E8%8A%B1%E5%9C%92%E5%A5%B3%E5%AD%90%E5%8D%B1%E5%9D%90%E7%B0%B7%E7%AF%B7-%E6%B6%88%E9%98%B2-%E9%A3%9B%E5%B0%87%E8%BB%8D-%E6%B8%B8%E7%B9%A9%E7%87%9F%E6%95%91",
-    "timestamp": "2026-12-17T01:20:00.087Z",
     "strategy": ".content-card__main"
   }
 ];
