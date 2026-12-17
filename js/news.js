@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T03:45:51.018Z
+// Last updated: 2026-12-17T03:59:02.338Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張頴康認《玫瑰戰爭》成最後存貨　指TVB轉緊型：好似唔再拍長劇",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210072566723514368150942.jpeg/Tant0h730n0KcHSdqrVYtw4HgT4-jonNxcjPPf_Izz0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422735/%E5%BC%B5%E9%A0%B4%E5%BA%B7%E8%AA%8D-%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E6%88%90%E6%9C%80%E5%BE%8C%E5%AD%98%E8%B2%A8-%E6%8C%87tvb%E8%BD%89%E7%B7%8A%E5%9E%8B-%E5%A5%BD%E4%BC%BC%E5%94%94%E5%86%8D%E6%8B%8D%E9%95%B7%E5%8A%87",
+    "timestamp": "2026-12-17T03:59:02.338Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荷里活影星尚格雲頓廟街打卡　網民紛憶《拳霸天下》山頂經典照",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
     "timestamp": "2026-12-16T21:19:03.143Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
-    "timestamp": "2026-12-16T20:59:04.847Z",
     "strategy": ".content-card__main"
   }
 ];
