@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T13:20:14.759Z
+// Last updated: 2026-12-17T13:32:45.441Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴基斯坦南部汽車墜運河　一家10口不幸溺斃　包括7童",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210331660722114560317568.jpeg/8_2ezPG9EzSRsAc9y1ra3PJpXgUPwYR8vPojV7z6I1c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423149/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%8D%97%E9%83%A8%E6%B1%BD%E8%BB%8A%E5%A2%9C%E9%81%8B%E6%B2%B3-%E4%B8%80%E5%AE%B610%E5%8F%A3%E4%B8%8D%E5%B9%B8%E6%BA%BA%E6%96%83-%E5%8C%85%E6%8B%AC7%E7%AB%A5",
+    "timestamp": "2026-12-17T13:32:45.441Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "龍真咲7個月大幼女驟逝　親見小小棺木痛哭發聲　警方介入調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240913/911205903745683456751804.jpeg/ygZXp4SkxTyG8pd0BhryV0iLJRgPYHl7qMQnvqjEJ74?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411824/%E8%A5%BF%E8%B2%A2%E5%8D%80%E4%B8%AD%E5%AD%B8%E6%A0%A1%E7%B6%B2-26%E9%96%93%E8%8B%B1%E4%B8%AD-%E5%AE%98%E6%B4%A5%E5%AD%B8%E9%A1%8D%E5%90%8D%E5%96%AE-%E7%9B%B4%E8%B3%87%E5%AD%B8%E8%B2%BB%E8%AA%B2%E7%A8%8B-%E6%94%B6%E7%94%9F%E6%BA%96%E5%89%87",
     "timestamp": "2026-12-17T08:22:27.200Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "76歲譚詠麟相隔47年再演劇被指本色出演！凍齡5秘訣1日5餐+吃紅參",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210207302913626112594168.jpeg/tqyrpGxsiAJdyE4NKF3PhjfjvtWSRN5ph2wE7odsBO4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60422820/76%E6%AD%B2%E8%AD%9A%E8%A9%A0%E9%BA%9F%E7%9B%B8%E9%9A%9447%E5%B9%B4%E5%86%8D%E6%BC%94%E5%8A%87%E8%A2%AB%E6%8C%87%E6%9C%AC%E8%89%B2%E5%87%BA%E6%BC%94-%E5%87%8D%E9%BD%A15%E7%A7%98%E8%A8%A31%E6%97%A55%E9%A4%90-%E5%90%83%E7%B4%85%E5%8F%83",
-    "timestamp": "2026-12-17T07:58:56.022Z",
     "strategy": ".content-card__main"
   }
 ];
