@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-16T23:58:57.958Z
+// Last updated: 2026-12-17T00:32:48.942Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "盤點8位整容級成長韓男神｜車銀優曾係肥仔　南柱赫箍完牙變初戀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209910649023369216489025.png/c3rT30US3oEYMQIjtg8s6xZPqngFFNSzumFT8LphU_A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422333/%E7%9B%A4%E9%BB%9E8%E4%BD%8D%E6%95%B4%E5%AE%B9%E7%B4%9A%E6%88%90%E9%95%B7%E9%9F%93%E7%94%B7%E7%A5%9E-%E8%BB%8A%E9%8A%80%E5%84%AA%E6%9B%BE%E4%BF%82%E8%82%A5%E4%BB%94-%E5%8D%97%E6%9F%B1%E8%B5%AB%E7%AE%8D%E5%AE%8C%E7%89%99%E8%AE%8A%E5%88%9D%E6%88%80",
+    "timestamp": "2026-12-17T00:32:48.942Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財葬禮12月18日舉行開放民眾弔唁　紐約市長曼達尼將出席",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208124138506424320729514.jpeg/eW6ADJe36FE0ddZ3wLdFP65LaXKvyoDZe2TA2ntkwNo",
     "url": "https://www.hk01.com/01TV/60420954/%E6%9C%B1%E5%92%AA%E5%92%AA%E6%9B%9D%E5%85%89-%E5%AF%A9%E6%AD%BB%E5%AE%98-%E5%A5%B6%E5%AA%BD%E9%80%A0%E5%9E%8B%E7%A7%98%E8%BE%9B-%E5%A5%B3%E4%BA%BA%E8%A1%97%E8%B2%B7%E5%A4%A7bra%E5%A1%9E%E5%BA%8A%E8%A4%A5",
     "timestamp": "2026-12-16T18:20:45.145Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京住所發現遭肢解初生嬰　日媒：尼泊爾籍母親自行報警稱誕死胎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210049096757284864034762.jpeg/tW-ywlCMDbRkfdJFMsTT3ltiTIZSsRVzFxBDARcQQwE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422724/%E6%9D%B1%E4%BA%AC%E4%BD%8F%E6%89%80%E7%99%BC%E7%8F%BE%E9%81%AD%E8%82%A2%E8%A7%A3%E5%88%9D%E7%94%9F%E5%AC%B0-%E6%97%A5%E5%AA%92-%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%B1%8D%E6%AF%8D%E8%A6%AA%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1%E8%AA%95%E6%AD%BB%E8%83%8E",
-    "timestamp": "2026-12-16T17:58:52.647Z",
     "strategy": ".content-card__main"
   }
 ];
