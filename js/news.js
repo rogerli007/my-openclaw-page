@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T14:45:19.647Z
+// Last updated: 2026-12-17T14:58:56.368Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "甲亢哥IShowSpeed洞洞鞋賣¥479惹議　廣東造白牌僅¥30網轟智商稅",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209505880496672768498317.jpeg/qywq1yTcW3Q8J8pVr5lhM78bQc2PE0D5aLDkm2iw5Js?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421622/%E7%94%B2%E4%BA%A2%E5%93%A5ishowspeed%E6%B4%9E%E6%B4%9E%E9%9E%8B%E8%B3%A3-479%E6%83%B9%E8%AD%B0-%E5%BB%A3%E6%9D%B1%E9%80%A0%E7%99%BD%E7%89%8C%E5%83%85-30%E7%B6%B2%E8%BD%9F%E6%99%BA%E5%95%86%E7%A8%85",
+    "timestamp": "2026-12-17T14:58:56.368Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "甲亢哥IShowSpeed洞洞鞋賣¥479惹議　廣東造白牌僅¥30網轟智商稅",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260402/1116344312443965440452910.png/p6yaW1qnzdc7i88BM_4EwCZDabF74H3OuOA9wrjgPcI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60422990/3%E5%84%84%E8%A8%AD%E7%A4%BE%E7%A6%8Fai%E5%AF%A6%E9%A9%97%E5%AE%A4-%E5%AD%AB%E7%8E%89%E8%8F%A1-%E6%9B%B4%E6%9C%89%E6%95%88%E8%BE%A8%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%80%8B%E6%A1%88%E6%83%9F%E9%9B%A3%E5%AE%9A%E8%AA%A4%E5%88%A4%E8%B2%AC%E4%BB%BB",
     "timestamp": "2026-12-17T09:44:54.387Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "通訊局建議鬆電視限制　涵訂AI指引、屏幕邊緣廣告　冀明年中落實",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210275853271830528165938.jpeg/6LPShq4Xg8LJN-Kk5V2kfamY9L0lP98VfBVZmHwVWZg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423042/%E9%80%9A%E8%A8%8A%E5%B1%80%E5%BB%BA%E8%AD%B0%E9%AC%86%E9%9B%BB%E8%A6%96%E9%99%90%E5%88%B6-%E6%B6%B5%E8%A8%82ai%E6%8C%87%E5%BC%95-%E5%B1%8F%E5%B9%95%E9%82%8A%E7%B7%A3%E5%BB%A3%E5%91%8A-%E5%86%80%E6%98%8E%E5%B9%B4%E4%B8%AD%E8%90%BD%E5%AF%A6",
-    "timestamp": "2026-12-17T09:20:04.063Z",
     "strategy": ".content-card__main"
   }
 ];
