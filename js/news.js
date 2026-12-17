@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T17:59:02.689Z
+// Last updated: 2026-12-17T18:30:00.239Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "機場T2英籍華裔男從後猛撲　50歲女頭傷送院　警到場拘36歲男",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210402937386307584756019.jpeg/CaFL6FI07TxuSYwpuQj3NG_TM7Jg6C5uVoMFyFaDBcg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423186/%E6%A9%9F%E5%A0%B4t2%E8%8B%B1%E7%B1%8D%E8%8F%AF%E8%A3%94%E7%94%B7%E5%BE%9E%E5%BE%8C%E7%8C%9B%E6%92%B2-50%E6%AD%B2%E5%A5%B3%E9%A0%AD%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E5%88%B0%E5%A0%B4%E6%8B%9836%E6%AD%B2%E7%94%B7",
+    "timestamp": "2026-12-17T18:30:00.239Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盧特尼克：黃仁勳私訊抱怨　美晶片管制讓英偉達失逾3000億元營收",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/2407836/org/3da56f593927ae8d20f18c93e7b1445b.jpg/WHcVZMgZ0unfgSX_hzLqT4Xhg0lnVhvVnNjXGJzY1xg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423144/%E6%9D%B1%E4%BA%AC%E5%A1%94%E6%97%81%E5%8F%88%E5%BB%BA-%E5%A4%A7%E9%98%AAai%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83%E6%8E%92%E7%86%B1%E9%81%9440-%E5%B1%85%E6%B0%91-%E9%82%84%E6%88%91%E5%8E%9F%E4%BE%86%E7%94%9F%E6%B4%BB",
     "timestamp": "2026-12-17T12:46:05.679Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "36歲華婦意大利郵輪離奇失蹤案重審　德籍夫涉殺妻毀屍遭求刑26年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210275053556469760176320.jpeg/dQMYWfBGG6IDgOFoHvYIU57ALvJChKrjxdzFesXcxXo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423028/36%E6%AD%B2%E8%8F%AF%E5%A9%A6%E6%84%8F%E5%A4%A7%E5%88%A9%E9%83%B5%E8%BC%AA%E9%9B%A2%E5%A5%87%E5%A4%B1%E8%B9%A4%E6%A1%88%E9%87%8D%E5%AF%A9-%E5%BE%B7%E7%B1%8D%E5%A4%AB%E6%B6%89%E6%AE%BA%E5%A6%BB%E6%AF%80%E5%B1%8D%E9%81%AD%E6%B1%82%E5%88%9126%E5%B9%B4",
-    "timestamp": "2026-12-17T12:34:12.239Z",
     "strategy": ".content-card__main"
   }
 ];
