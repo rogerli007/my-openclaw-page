@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T12:22:02.244Z
+// Last updated: 2026-12-17T12:34:12.239Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "36歲華婦意大利郵輪離奇失蹤案重審　德籍夫涉殺妻毀屍遭求刑26年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210275053556469760176320.jpeg/dQMYWfBGG6IDgOFoHvYIU57ALvJChKrjxdzFesXcxXo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423028/36%E6%AD%B2%E8%8F%AF%E5%A9%A6%E6%84%8F%E5%A4%A7%E5%88%A9%E9%83%B5%E8%BC%AA%E9%9B%A2%E5%A5%87%E5%A4%B1%E8%B9%A4%E6%A1%88%E9%87%8D%E5%AF%A9-%E5%BE%B7%E7%B1%8D%E5%A4%AB%E6%B6%89%E6%AE%BA%E5%A6%BB%E6%AF%80%E5%B1%8D%E9%81%AD%E6%B1%82%E5%88%9126%E5%B9%B4",
+    "timestamp": "2026-12-17T12:34:12.239Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "元朗43歲男職員洗手間內暈倒　同事揭發昏迷送院搶救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210247978682421248938204.jpeg/G7sR4eWD-zp-Sm1-Nn5AmKBNashkUHbf2YOUc9mDlHM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422941/%E4%B8%AD%E7%92%B0%E5%B0%96%E6%B2%99%E5%92%80%E5%86%AC%E6%97%A5%E5%B0%8F%E9%8E%AE%E5%85%89%E5%BD%B1%E8%A1%A8%E6%BC%94-%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%81%96%E8%AA%95%E5%BB%B6%E8%87%B3%E5%87%8C%E6%99%A8-%E5%8A%A0%E6%8E%A8%E6%AD%8C%E8%88%9E%E8%A1%A8%E6%BC%94",
     "timestamp": "2026-12-17T07:19:44.631Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "公廁邊格最乾淨？名醫教直接選這格：最少細菌　4大防菌自保法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206951372377821184237815.jpeg/SzEynu2JSZWYxl6Jo_QyjZQ5oNKY4W9rbiyfIW4snyE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418951/%E5%85%AC%E5%BB%81%E9%82%8A%E6%A0%BC%E6%9C%80%E4%B9%BE%E6%B7%A8-%E5%90%8D%E9%86%AB%E6%95%99%E7%9B%B4%E6%8E%A5%E9%81%B8%E9%80%99%E6%A0%BC-%E6%9C%80%E5%B0%91%E7%B4%B0%E8%8F%8C-4%E5%A4%A7%E9%98%B2%E8%8F%8C%E8%87%AA%E4%BF%9D%E6%B3%95",
-    "timestamp": "2026-12-17T06:50:02.020Z",
     "strategy": ".content-card__main"
   }
 ];
