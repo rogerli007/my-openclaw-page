@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T23:29:13.272Z
+// Last updated: 2026-12-17T23:44:37.076Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "柬埔寨吸中資廠家進駐　中銀香港劉錚︰企業需面對文化差異等挑戰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207379878635114496754068.jpeg/ymXZuY_4C5UzpRlCH85nG2VgMjvHaORaSAQKj0gECo8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60420012/%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%90%B8%E4%B8%AD%E8%B3%87%E5%BB%A0%E5%AE%B6%E9%80%B2%E9%A7%90-%E4%B8%AD%E9%8A%80%E9%A6%99%E6%B8%AF%E5%8A%89%E9%8C%9A-%E4%BC%81%E6%A5%AD%E9%9C%80%E9%9D%A2%E5%B0%8D%E6%96%87%E5%8C%96%E5%B7%AE%E7%95%B0%E7%AD%89%E6%8C%91%E6%88%B0",
+    "timestamp": "2026-12-17T23:44:37.076Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2.4億日圓遺產全留兒妻1蚊都無！入贅夫隱忍25年　遺囑附言揭真相",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210267495923978240092751.jpeg/OSvWhGpVWUfKmloUeMf_HLYdm7H8mgFwjnLEOo5yxDo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423176/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E9%BB%83%E4%BB%81%E5%8B%B3%E7%A7%81%E8%A8%8A%E6%8A%B1%E6%80%A8-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%AE%93%E8%8B%B1%E5%81%89%E9%81%94%E5%A4%B1%E9%80%BE3000%E5%84%84%E5%85%83%E7%87%9F%E6%94%B6",
     "timestamp": "2026-12-17T17:17:58.945Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "網紅英文師夢露獲獎哭憶亡父 打賭打出名堂學生28分變86分",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210386578082369536851079.jpeg/NKhWb5WWkL4En5S_N2cB-GoX-radrO6psAdjeIoHY3g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423181/%E7%B6%B2%E7%B4%85%E8%8B%B1%E6%96%87%E5%B8%AB%E5%A4%A2%E9%9C%B2%E7%8D%B2%E7%8D%8E%E5%93%AD%E6%86%B6%E4%BA%A1%E7%88%B6-%E6%89%93%E8%B3%AD%E6%89%93%E5%87%BA%E5%90%8D%E5%A0%82%E5%AD%B8%E7%94%9F28%E5%88%86%E8%AE%8A86%E5%88%86",
-    "timestamp": "2026-12-17T16:59:10.667Z",
     "strategy": ".content-card__main"
   }
 ];
