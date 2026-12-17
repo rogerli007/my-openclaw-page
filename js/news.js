@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T03:59:02.338Z
+// Last updated: 2026-12-17T04:20:49.160Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20‧有片│中國紅旗專車抵會場畫面瘋傳　網傳距禮兵僅1cm精準停車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210201224456966144719806.jpeg/lC-IcsRyi9mEgSzinBmJHJHgI5bwvl2gUB4xKFAeMSg",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422828/g20-%E6%9C%89%E7%89%87-%E4%B8%AD%E5%9C%8B%E7%B4%85%E6%97%97%E5%B0%88%E8%BB%8A%E6%8A%B5%E6%9C%83%E5%A0%B4%E7%95%AB%E9%9D%A2%E7%98%8B%E5%82%B3-%E7%B6%B2%E5%82%B3%E8%B7%9D%E7%A6%AE%E5%85%B5%E5%83%851cm%E7%B2%BE%E6%BA%96%E5%81%9C%E8%BB%8A",
+    "timestamp": "2026-12-17T04:20:49.160Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "張頴康認《玫瑰戰爭》成最後存貨　指TVB轉緊型：好似唔再拍長劇",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210103749771530240823576.jpeg/YgVipnc8e1fYCHYFZ03m7DziT6IsFHAHlyrZAZcq2QE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60422741/%E8%8B%B1%E8%81%AF%E8%B3%BD%E7%9B%83-%E6%B0%B4%E6%99%B6%E5%AE%AE1-0%E6%B7%98%E6%B1%B0%E6%96%B0%E7%89%B9%E8%98%AD-%E5%87%BA%E7%B7%9A%E5%9B%9B%E5%BC%B7",
     "timestamp": "2026-12-16T21:45:01.559Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
-    "timestamp": "2026-12-16T21:19:03.143Z",
     "strategy": ".content-card__main"
   }
 ];
