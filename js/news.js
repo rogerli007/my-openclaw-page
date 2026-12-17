@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T11:58:56.316Z
+// Last updated: 2026-12-17T12:22:02.244Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元朗43歲男職員洗手間內暈倒　同事揭發昏迷送院搶救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210323188253200384405167.png/64Dnn_7lHz3pDbraZ-Vuif19L6qPiGmUDIEMUQyBDFE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423143/%E5%85%83%E6%9C%9743%E6%AD%B2%E7%94%B7%E8%81%B7%E5%93%A1%E6%B4%97%E6%89%8B%E9%96%93%E5%85%A7%E6%9A%88%E5%80%92-%E5%90%8C%E4%BA%8B%E6%8F%AD%E7%99%BC%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
+    "timestamp": "2026-12-17T12:22:02.244Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李司棋《溏心》金句變WhatsApp有聲圖　自嘲面目猙獰：大家唔好用",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206951372377821184237815.jpeg/SzEynu2JSZWYxl6Jo_QyjZQ5oNKY4W9rbiyfIW4snyE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418951/%E5%85%AC%E5%BB%81%E9%82%8A%E6%A0%BC%E6%9C%80%E4%B9%BE%E6%B7%A8-%E5%90%8D%E9%86%AB%E6%95%99%E7%9B%B4%E6%8E%A5%E9%81%B8%E9%80%99%E6%A0%BC-%E6%9C%80%E5%B0%91%E7%B4%B0%E8%8F%8C-4%E5%A4%A7%E9%98%B2%E8%8F%8C%E8%87%AA%E4%BF%9D%E6%B3%95",
     "timestamp": "2026-12-17T06:50:02.020Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "性商教母周媛被罰後改名重出江湖！12月照開10場線下課教授媚術",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210228232222150656645937.jpeg/3wmqCsuo5XmY2sgVmKV89FNXqrhZjLEJVKN481SjePM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422906/%E6%80%A7%E5%95%86%E6%95%99%E6%AF%8D%E5%91%A8%E5%AA%9B%E8%A2%AB%E7%BD%B0%E5%BE%8C%E6%94%B9%E5%90%8D%E9%87%8D%E5%87%BA%E6%B1%9F%E6%B9%96-12%E6%9C%88%E7%85%A7%E9%96%8B10%E5%A0%B4%E7%B7%9A%E4%B8%8B%E8%AA%B2%E6%95%99%E6%8E%88%E5%AA%9A%E8%A1%93",
-    "timestamp": "2026-12-17T06:26:09.113Z",
     "strategy": ".content-card__main"
   }
 ];
