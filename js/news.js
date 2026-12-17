@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T08:33:53.228Z
+// Last updated: 2026-12-17T08:44:53.010Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "G20・有片│習近平享用特朗普準備的甜品　白色保溫杯不離身引熱議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210269580237213696241705.jpeg/_nSX7mHfNwiUEuTY9bTGLFZKrCvV3vu41Ab33NQG99w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60422968/g20-%E6%9C%89%E7%89%87-%E7%BF%92%E8%BF%91%E5%B9%B3%E4%BA%AB%E7%94%A8%E7%89%B9%E6%9C%97%E6%99%AE%E6%BA%96%E5%82%99%E7%9A%84%E7%94%9C%E5%93%81-%E7%99%BD%E8%89%B2%E4%BF%9D%E6%BA%AB%E6%9D%AF%E4%B8%8D%E9%9B%A2%E8%BA%AB%E5%BC%95%E7%86%B1%E8%AD%B0",
+    "timestamp": "2026-12-17T08:44:53.010Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "放任英偉達Nvidia晶片流向中國？　美商務部長今面臨國會5大拷問",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210178118849925120679152.jpeg/yoKrXvk4XkoG5rLJ3hLJj2RKw2nhpbaaDGhMUgxoTFI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422760/%E6%B6%88%E5%A7%94%E6%9C%83%E9%9B%BB%E8%A8%8A%E5%85%AC%E5%8F%B8%E6%8A%95%E8%A8%B4-%E8%80%81%E7%BF%81%E8%BD%89%E5%B9%B3plan%E5%8F%8D%E8%A2%AB%E7%BA%8C50%E6%9C%88%E8%B2%B4%E7%B4%84-%E6%9C%88%E8%B2%BB%E9%81%9E%E5%A2%9E%E5%80%8D%E5%8D%8A",
     "timestamp": "2026-12-17T02:35:27.096Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "入主恒大物業後再出手！太盟擬28.8億私有化雅生活　溢價逾6成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20211118/537924864724439040576981.jpeg/A8_OkWeHRr1X3tEekMybxu4lX3hX1YRnxXV_gcV1f4E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422767/%E5%85%A5%E4%B8%BB%E6%81%92%E5%A4%A7%E7%89%A9%E6%A5%AD%E5%BE%8C%E5%86%8D%E5%87%BA%E6%89%8B-%E5%A4%AA%E7%9B%9F%E6%93%AC28-8%E5%84%84%E7%A7%81%E6%9C%89%E5%8C%96%E9%9B%85%E7%94%9F%E6%B4%BB-%E6%BA%A2%E5%83%B9%E9%80%BE6%E6%88%90",
-    "timestamp": "2026-12-17T01:58:53.178Z",
     "strategy": ".content-card__main"
   }
 ];
