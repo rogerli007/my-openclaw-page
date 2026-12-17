@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T12:58:58.916Z
+// Last updated: 2026-12-17T13:20:14.759Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "龍真咲7個月大幼女驟逝　親見小小棺木痛哭發聲　警方介入調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210189266043277312426315.png/LsXJXSjZqj3pU-2n3cm9D_aM6mp25057I1RnPiNUZz4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422802/%E9%BE%8D%E7%9C%9F%E5%92%B27%E5%80%8B%E6%9C%88%E5%A4%A7%E5%B9%BC%E5%A5%B3%E9%A9%9F%E9%80%9D-%E8%A6%AA%E8%A6%8B%E5%B0%8F%E5%B0%8F%E6%A3%BA%E6%9C%A8%E7%97%9B%E5%93%AD%E7%99%BC%E8%81%B2-%E8%AD%A6%E6%96%B9%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-17T13:20:14.759Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《雲初令》大結局劇情！虞書欣復仇謝家覆滅　第五次重生彩蛋超神",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210207302913626112594168.jpeg/tqyrpGxsiAJdyE4NKF3PhjfjvtWSRN5ph2wE7odsBO4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60422820/76%E6%AD%B2%E8%AD%9A%E8%A9%A0%E9%BA%9F%E7%9B%B8%E9%9A%9447%E5%B9%B4%E5%86%8D%E6%BC%94%E5%8A%87%E8%A2%AB%E6%8C%87%E6%9C%AC%E8%89%B2%E5%87%BA%E6%BC%94-%E5%87%8D%E9%BD%A15%E7%A7%98%E8%A8%A31%E6%97%A55%E9%A4%90-%E5%90%83%E7%B4%85%E5%8F%83",
     "timestamp": "2026-12-17T07:58:56.022Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "佐丹奴45年最大規模轉型　首家新店落戶大馬　明年推展至香港等地",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210238623882940416309127.jpeg/2Nr2U83gmKXM4ifSg1qxmBSe5ujuWu_1hBYxr4QWMa8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422932/%E4%BD%90%E4%B8%B9%E5%A5%B445%E5%B9%B4%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1%E8%BD%89%E5%9E%8B-%E9%A6%96%E5%AE%B6%E6%96%B0%E5%BA%97%E8%90%BD%E6%88%B6%E5%A4%A7%E9%A6%AC-%E6%98%8E%E5%B9%B4%E6%8E%A8%E5%B1%95%E8%87%B3%E9%A6%99%E6%B8%AF%E7%AD%89%E5%9C%B0",
-    "timestamp": "2026-12-17T07:45:08.648Z",
     "strategy": ".content-card__main"
   }
 ];
