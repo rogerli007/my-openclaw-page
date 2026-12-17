@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T22:44:52.864Z
+// Last updated: 2026-12-17T23:18:06.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2.4億日圓遺產全留兒妻1蚊都無！入贅夫隱忍25年　遺囑附言揭真相",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210245933804032000594807.png/QWY3Xi-JRX-jYDJD9dGXt8pamn_cTryTZD83mmQ_N5o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422917/2-4%E5%84%84%E6%97%A5%E5%9C%93%E9%81%BA%E7%94%A2%E5%85%A8%E7%95%99%E5%85%92%E5%A6%BB1%E8%9A%8A%E9%83%BD%E7%84%A1-%E5%85%A5%E8%B4%85%E5%A4%AB%E9%9A%B1%E5%BF%8D25%E5%B9%B4-%E9%81%BA%E5%9B%91%E9%99%84%E8%A8%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
+    "timestamp": "2026-12-17T23:18:06.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本電視台直播大炒車　女主播與男同事拔大蘿蔔惹無限遐想｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210386578082369536851079.jpeg/NKhWb5WWkL4En5S_N2cB-GoX-radrO6psAdjeIoHY3g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423181/%E7%B6%B2%E7%B4%85%E8%8B%B1%E6%96%87%E5%B8%AB%E5%A4%A2%E9%9C%B2%E7%8D%B2%E7%8D%8E%E5%93%AD%E6%86%B6%E4%BA%A1%E7%88%B6-%E6%89%93%E8%B3%AD%E6%89%93%E5%87%BA%E5%90%8D%E5%A0%82%E5%AD%B8%E7%94%9F28%E5%88%86%E8%AE%8A86%E5%88%86",
     "timestamp": "2026-12-17T16:45:17.146Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東張西望｜肺癌男花逾百萬經中介赴日打免疫針　回港留醫兩周離世",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210364667696779264480597.jpeg/ZQX02qgWgkOx3f6OwWsaOfwWwhVM0GxiIdJ2UiHSdlI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423174/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E8%82%BA%E7%99%8C%E7%94%B7%E8%8A%B1%E9%80%BE%E7%99%BE%E8%90%AC%E7%B6%93%E4%B8%AD%E4%BB%8B%E8%B5%B4%E6%97%A5%E6%89%93%E5%85%8D%E7%96%AB%E9%87%9D-%E5%9B%9E%E6%B8%AF%E7%95%99%E9%86%AB%E5%85%A9%E5%91%A8%E9%9B%A2%E4%B8%96",
-    "timestamp": "2026-12-17T16:20:08.972Z",
     "strategy": ".content-card__main"
   }
 ];
