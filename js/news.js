@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T10:18:44.911Z
+// Last updated: 2026-12-17T10:23:53.495Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "資料外洩頻生　銀公︰銀行業推動四大工作應對　「以AI對抗AI」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210294768437825536635028.jpeg/luq5p1cMzLa3smf0fR5TlqW-iMUjXl0vtahFEbWoRRE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423110/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%A0%BB%E7%94%9F-%E9%8A%80%E5%85%AC-%E9%8A%80%E8%A1%8C%E6%A5%AD%E6%8E%A8%E5%8B%95%E5%9B%9B%E5%A4%A7%E5%B7%A5%E4%BD%9C%E6%87%89%E5%B0%8D-%E4%BB%A5ai%E5%B0%8D%E6%8A%97ai",
+    "timestamp": "2026-12-17T10:23:53.495Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "榮梓杉爆涉聚眾淫亂被拘　陳思誠公司火速切割　待播影視劇陷死局",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210201224456966144719806.jpeg/lC-IcsRyi9mEgSzinBmJHJHgI5bwvl2gUB4xKFAeMSg",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422828/g20-%E6%9C%89%E7%89%87-%E4%B8%AD%E5%9C%8B%E7%B4%85%E6%97%97%E5%B0%88%E8%BB%8A%E6%8A%B5%E6%9C%83%E5%A0%B4%E7%95%AB%E9%9D%A2%E7%98%8B%E5%82%B3-%E7%B6%B2%E5%82%B3%E8%B7%9D%E7%A6%AE%E5%85%B5%E5%83%851cm%E7%B2%BE%E6%BA%96%E5%81%9C%E8%BB%8A",
     "timestamp": "2026-12-17T04:20:49.160Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張頴康認《玫瑰戰爭》成最後存貨　指TVB轉緊型：好似唔再拍長劇",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210072566723514368150942.jpeg/Tant0h730n0KcHSdqrVYtw4HgT4-jonNxcjPPf_Izz0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422735/%E5%BC%B5%E9%A0%B4%E5%BA%B7%E8%AA%8D-%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD-%E6%88%90%E6%9C%80%E5%BE%8C%E5%AD%98%E8%B2%A8-%E6%8C%87tvb%E8%BD%89%E7%B7%8A%E5%9E%8B-%E5%A5%BD%E4%BC%BC%E5%94%94%E5%86%8D%E6%8B%8D%E9%95%B7%E5%8A%87",
-    "timestamp": "2026-12-17T03:59:02.338Z",
     "strategy": ".content-card__main"
   }
 ];
