@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T05:58:51.327Z
+// Last updated: 2026-12-17T06:26:09.113Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "性商教母周媛被罰後改名重出江湖！12月照開10場線下課教授媚術",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210228232222150656645937.jpeg/3wmqCsuo5XmY2sgVmKV89FNXqrhZjLEJVKN481SjePM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422906/%E6%80%A7%E5%95%86%E6%95%99%E6%AF%8D%E5%91%A8%E5%AA%9B%E8%A2%AB%E7%BD%B0%E5%BE%8C%E6%94%B9%E5%90%8D%E9%87%8D%E5%87%BA%E6%B1%9F%E6%B9%96-12%E6%9C%88%E7%85%A7%E9%96%8B10%E5%A0%B4%E7%B7%9A%E4%B8%8B%E8%AA%B2%E6%95%99%E6%8E%88%E5%AA%9A%E8%A1%93",
+    "timestamp": "2026-12-17T06:26:09.113Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜筲箕灣爆水管　水柱橫射3條行車線　小巴遭直射急掉頭",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209849129165918208358429.png/P0DcHFU6rO_sFoqTMbwkIpNEk9JszjTPZUcXOmVHFzo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422647/%E6%93%81200%E8%90%AC%E8%A8%82%E9%96%B1%E6%97%A5%E8%B6%85%E4%BA%BA%E6%B0%A3%E8%B2%93%E9%A0%BB%E9%81%93%E5%BC%95%E9%80%80-%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84%E8%AA%8D%E8%AD%89%E8%A7%80%E7%9C%8B%E6%AC%A1%E6%95%B8%E6%9C%80%E5%A4%9A%E8%B2%93%E5%92%AA",
     "timestamp": "2026-12-16T23:17:35.876Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "羅蘭憶童年經歷日軍侵華眼濕濕  戰後和平依然擔心：我阿媽未返嚟",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210060085384974336671903.jpeg/q_Bwmh2ZhsOFw9Hz74jeB-7gl3TXw9yN14GkJteBpCY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422730/%E7%BE%85%E8%98%AD%E6%86%B6%E7%AB%A5%E5%B9%B4%E7%B6%93%E6%AD%B7%E6%97%A5%E8%BB%8D%E4%BE%B5%E8%8F%AF%E7%9C%BC%E6%BF%95%E6%BF%95-%E6%88%B0%E5%BE%8C%E5%92%8C%E5%B9%B3%E4%BE%9D%E7%84%B6%E6%93%94%E5%BF%83-%E6%88%91%E9%98%BF%E5%AA%BD%E6%9C%AA%E8%BF%94%E5%9A%9F",
-    "timestamp": "2026-12-16T22:58:54.133Z",
     "strategy": ".content-card__main"
   }
 ];
