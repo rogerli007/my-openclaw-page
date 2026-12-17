@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T11:18:12.396Z
+// Last updated: 2026-12-17T11:29:24.257Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "拜月老後重逢牽情緣　小學同學變夫婦定終生　黃大仙祠辦道教婚禮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210260747062349824012378.jpeg/0woDC17H7ZDmuUfFf4OS5e1DnP4ckmDEoBzAfKAcwHw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422961/%E6%8B%9C%E6%9C%88%E8%80%81%E5%BE%8C%E9%87%8D%E9%80%A2%E7%89%BD%E6%83%85%E7%B7%A3-%E5%B0%8F%E5%AD%B8%E5%90%8C%E5%AD%B8%E8%AE%8A%E5%A4%AB%E5%A9%A6%E5%AE%9A%E7%B5%82%E7%94%9F-%E9%BB%83%E5%A4%A7%E4%BB%99%E7%A5%A0%E8%BE%A6%E9%81%93%E6%95%99%E5%A9%9A%E7%A6%AE",
+    "timestamp": "2026-12-17T11:29:24.257Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "醫管局有盈餘？陳健波首以主席身份解釋：非有盈餘　僅少用8億元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210225151459725312236947.png/04O7ipLsA2CYCekSKP0TBOv68XlxDmyesn5lD7J-ZQ8",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422897/%E6%9C%89%E7%89%87-%E7%AD%B2%E7%AE%95%E7%81%A3%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E6%9F%B1%E6%A9%AB%E5%B0%843%E6%A2%9D%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E5%B0%8F%E5%B7%B4%E9%81%AD%E7%9B%B4%E5%B0%84%E6%80%A5%E6%8E%89%E9%A0%AD",
     "timestamp": "2026-12-17T05:45:19.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "安老｜廣東院舍計劃新增7院　涵廣州、深圳等地　附36院舍全名單",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162516501635272704648932.jpeg/wZKns4infYAPbLOjZRQohJpMsEGyOx93PIzgrTyM4K0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422886/%E5%AE%89%E8%80%81-%E5%BB%A3%E6%9D%B1%E9%99%A2%E8%88%8D%E8%A8%88%E5%8A%83%E6%96%B0%E5%A2%9E7%E9%99%A2-%E6%B6%B5%E5%BB%A3%E5%B7%9E-%E6%B7%B1%E5%9C%B3%E7%AD%89%E5%9C%B0-%E9%99%8436%E9%99%A2%E8%88%8D%E5%85%A8%E5%90%8D%E5%96%AE",
-    "timestamp": "2026-12-17T05:19:27.939Z",
     "strategy": ".content-card__main"
   }
 ];
