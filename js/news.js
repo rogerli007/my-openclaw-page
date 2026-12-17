@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T18:30:00.239Z
+// Last updated: 2026-12-17T18:45:21.058Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普否決公開愛潑斯坦案文件法案　眾議院大比數推翻總統否決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210419737574510592079824.jpeg/ogA3Z_zpt1g_xjI-OuJ3mlZahkqfvVWvV9H3LVfR9y0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423183/%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E6%B1%BA%E5%85%AC%E9%96%8B%E6%84%9B%E6%BD%91%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%B3%95%E6%A1%88-%E7%9C%BE%E8%AD%B0%E9%99%A2%E5%A4%A7%E6%AF%94%E6%95%B8%E6%8E%A8%E7%BF%BB%E7%B8%BD%E7%B5%B1%E5%90%A6%E6%B1%BA",
+    "timestamp": "2026-12-17T18:45:21.058Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "機場T2英籍華裔男從後猛撲　50歲女頭傷送院　警到場拘36歲男",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210292599739387904679340.png/pNvFEuIqqTz8a5BIO4ew4UbLieUl5p2PIZFT0SGRU9E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423066/%E9%9B%B2%E5%88%9D%E4%BB%A4-%E5%A4%A7%E7%B5%90%E5%B1%80%E5%8A%87%E6%83%85-%E8%99%9E%E6%9B%B8%E6%AC%A3%E5%BE%A9%E4%BB%87%E8%AC%9D%E5%AE%B6%E8%A6%86%E6%BB%85-%E7%AC%AC%E4%BA%94%E6%AC%A1%E9%87%8D%E7%94%9F%E5%BD%A9%E8%9B%8B%E8%B6%85%E7%A5%9E",
     "timestamp": "2026-12-17T12:58:58.916Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京塔旁又建？大阪AI數據中心排熱達40℃　居民：還我原來生活",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/2407836/org/3da56f593927ae8d20f18c93e7b1445b.jpg/WHcVZMgZ0unfgSX_hzLqT4Xhg0lnVhvVnNjXGJzY1xg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423144/%E6%9D%B1%E4%BA%AC%E5%A1%94%E6%97%81%E5%8F%88%E5%BB%BA-%E5%A4%A7%E9%98%AAai%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83%E6%8E%92%E7%86%B1%E9%81%9440-%E5%B1%85%E6%B0%91-%E9%82%84%E6%88%91%E5%8E%9F%E4%BE%86%E7%94%9F%E6%B4%BB",
-    "timestamp": "2026-12-17T12:46:05.679Z",
     "strategy": ".content-card__main"
   }
 ];
