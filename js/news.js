@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T15:18:41.637Z
+// Last updated: 2026-12-17T15:29:30.426Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "榮梓杉涉強姦女子與另一男子被捕　律師：若涉輪姦，最重判死刑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210373493011517440891427.png/eFqhkKqvmmp-ui0k-xHYY43pBbkwvfsjcXcMf3F3DH8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423177/%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6%E5%A5%B3%E5%AD%90%E8%88%87%E5%8F%A6%E4%B8%80%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8D%95-%E5%BE%8B%E5%B8%AB-%E8%8B%A5%E6%B6%89%E8%BC%AA%E5%A7%A6-%E6%9C%80%E9%87%8D%E5%88%A4%E6%AD%BB%E5%88%91",
+    "timestamp": "2026-12-17T15:29:30.426Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "房協翱然50伙破千萬　白表達審查上限仍無法買　梁文廣：合理情況",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210294768437825536635028.jpeg/luq5p1cMzLa3smf0fR5TlqW-iMUjXl0vtahFEbWoRRE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423110/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%A0%BB%E7%94%9F-%E9%8A%80%E5%85%AC-%E9%8A%80%E8%A1%8C%E6%A5%AD%E6%8E%A8%E5%8B%95%E5%9B%9B%E5%A4%A7%E5%B7%A5%E4%BD%9C%E6%87%89%E5%B0%8D-%E4%BB%A5ai%E5%B0%8D%E6%8A%97ai",
     "timestamp": "2026-12-17T10:23:53.495Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "榮梓杉爆涉聚眾淫亂被拘　陳思誠公司火速切割　待播影視劇陷死局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209882527246848000264935.jpeg/98S8F8yOw62c75d67njTq4w98mU8H-NoyJVSa8iVUms?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423086/%E6%A6%AE%E6%A2%93%E6%9D%89%E7%88%86%E6%B6%89%E8%81%9A%E7%9C%BE%E6%B7%AB%E4%BA%82%E8%A2%AB%E6%8B%98-%E9%99%B3%E6%80%9D%E8%AA%A0%E5%85%AC%E5%8F%B8%E7%81%AB%E9%80%9F%E5%88%87%E5%89%B2-%E5%BE%85%E6%92%AD%E5%BD%B1%E8%A6%96%E5%8A%87%E9%99%B7%E6%AD%BB%E5%B1%80",
-    "timestamp": "2026-12-17T10:18:44.911Z",
     "strategy": ".content-card__main"
   }
 ];
