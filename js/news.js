@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T16:20:08.972Z
+// Last updated: 2026-12-17T16:45:17.146Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "網紅英文師夢露獲獎哭憶亡父 打賭打出名堂學生28分變86分",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210386578082369536851079.jpeg/NKhWb5WWkL4En5S_N2cB-GoX-radrO6psAdjeIoHY3g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423181/%E7%B6%B2%E7%B4%85%E8%8B%B1%E6%96%87%E5%B8%AB%E5%A4%A2%E9%9C%B2%E7%8D%B2%E7%8D%8E%E5%93%AD%E6%86%B6%E4%BA%A1%E7%88%B6-%E6%89%93%E8%B3%AD%E6%89%93%E5%87%BA%E5%90%8D%E5%A0%82%E5%AD%B8%E7%94%9F28%E5%88%86%E8%AE%8A86%E5%88%86",
+    "timestamp": "2026-12-17T16:45:17.146Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜肺癌男花逾百萬經中介赴日打免疫針　回港留醫兩周離世",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210260747062349824012378.jpeg/0woDC17H7ZDmuUfFf4OS5e1DnP4ckmDEoBzAfKAcwHw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422961/%E6%8B%9C%E6%9C%88%E8%80%81%E5%BE%8C%E9%87%8D%E9%80%A2%E7%89%BD%E6%83%85%E7%B7%A3-%E5%B0%8F%E5%AD%B8%E5%90%8C%E5%AD%B8%E8%AE%8A%E5%A4%AB%E5%A9%A6%E5%AE%9A%E7%B5%82%E7%94%9F-%E9%BB%83%E5%A4%A7%E4%BB%99%E7%A5%A0%E8%BE%A6%E9%81%93%E6%95%99%E5%A9%9A%E7%A6%AE",
     "timestamp": "2026-12-17T11:29:24.257Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫管局有盈餘？陳健波首以主席身份解釋：非有盈餘　僅少用8億元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210292079486308352318752.jpeg/vOUCroE5eaDF1ugxLqzAiJnxLajuPpo0uF9Omp1fTpo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423082/%E9%86%AB%E7%AE%A1%E5%B1%80%E6%9C%89%E7%9B%88%E9%A4%98-%E9%99%B3%E5%81%A5%E6%B3%A2%E9%A6%96%E4%BB%A5%E4%B8%BB%E5%B8%AD%E8%BA%AB%E4%BB%BD%E8%A7%A3%E9%87%8B-%E9%9D%9E%E6%9C%89%E7%9B%88%E9%A4%98-%E5%83%85%E5%B0%91%E7%94%A88%E5%84%84%E5%85%83",
-    "timestamp": "2026-12-17T11:18:12.396Z",
     "strategy": ".content-card__main"
   }
 ];
