@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T09:20:04.063Z
+// Last updated: 2026-12-17T09:44:54.387Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "3億設社福AI實驗室　 孫玉菡：更有效辨高風險個案惟難定誤判責任",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260402/1116344312443965440452910.png/p6yaW1qnzdc7i88BM_4EwCZDabF74H3OuOA9wrjgPcI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60422990/3%E5%84%84%E8%A8%AD%E7%A4%BE%E7%A6%8Fai%E5%AF%A6%E9%A9%97%E5%AE%A4-%E5%AD%AB%E7%8E%89%E8%8F%A1-%E6%9B%B4%E6%9C%89%E6%95%88%E8%BE%A8%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%80%8B%E6%A1%88%E6%83%9F%E9%9B%A3%E5%AE%9A%E8%AA%A4%E5%88%A4%E8%B2%AC%E4%BB%BB",
+    "timestamp": "2026-12-17T09:44:54.387Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "通訊局建議鬆電視限制　涵訂AI指引、屏幕邊緣廣告　冀明年中落實",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210195524745957376720143.png/2nvfVwNexXwxXyV3S4IisfeMXDLkmCyg7jIymO4yMpg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60422839/%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BD%B1%E6%98%9F%E5%B0%9A%E6%A0%BC%E9%9B%B2%E9%A0%93%E5%BB%9F%E8%A1%97%E6%89%93%E5%8D%A1-%E7%B6%B2%E6%B0%91%E7%B4%9B%E6%86%B6-%E6%8B%B3%E9%9C%B8%E5%A4%A9%E4%B8%8B-%E5%B1%B1%E9%A0%82%E7%B6%93%E5%85%B8%E7%85%A7",
     "timestamp": "2026-12-17T03:45:51.018Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東海堂天水圍T Town店結業　升級概念店料難抵「大西北」消費外流",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210186715092750336659031.jpeg/7LLwqL3M3EO5qTsOIBLBXuxvI26-hHT2TrtjwU67Y8E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422814/%E6%9D%B1%E6%B5%B7%E5%A0%82%E5%A4%A9%E6%B0%B4%E5%9C%8Dt-town%E5%BA%97%E7%B5%90%E6%A5%AD-%E5%8D%87%E7%B4%9A%E6%A6%82%E5%BF%B5%E5%BA%97%E6%96%99%E9%9B%A3%E6%8A%B5-%E5%A4%A7%E8%A5%BF%E5%8C%97-%E6%B6%88%E8%B2%BB%E5%A4%96%E6%B5%81",
-    "timestamp": "2026-12-17T03:20:50.179Z",
     "strategy": ".content-card__main"
   }
 ];
