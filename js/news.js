@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T11:29:24.257Z
+// Last updated: 2026-12-17T11:45:35.352Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "一個人比拍拖更爽？單身族5大限定快樂　自帶底氣更享受純粹幸福",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205180249998888960702934.jpeg/IjnSRZQ5y14HJVFI02DSNc3XEpdcK9UMdKqRax6qkWs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60417766/%E4%B8%80%E5%80%8B%E4%BA%BA%E6%AF%94%E6%8B%8D%E6%8B%96%E6%9B%B4%E7%88%BD-%E5%96%AE%E8%BA%AB%E6%97%8F5%E5%A4%A7%E9%99%90%E5%AE%9A%E5%BF%AB%E6%A8%82-%E8%87%AA%E5%B8%B6%E5%BA%95%E6%B0%A3%E6%9B%B4%E4%BA%AB%E5%8F%97%E7%B4%94%E7%B2%B9%E5%B9%B8%E7%A6%8F",
+    "timestamp": "2026-12-17T11:45:35.352Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "拜月老後重逢牽情緣　小學同學變夫婦定終生　黃大仙祠辦道教婚禮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210225151459725312236947.png/04O7ipLsA2CYCekSKP0TBOv68XlxDmyesn5lD7J-ZQ8",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422897/%E6%9C%89%E7%89%87-%E7%AD%B2%E7%AE%95%E7%81%A3%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E6%9F%B1%E6%A9%AB%E5%B0%843%E6%A2%9D%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E5%B0%8F%E5%B7%B4%E9%81%AD%E7%9B%B4%E5%B0%84%E6%80%A5%E6%8E%89%E9%A0%AD",
     "timestamp": "2026-12-17T05:58:51.327Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜筲箕灣爆水管　水柱橫射3條行車線　小巴遭直射急掉頭",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210225151459725312236947.png/04O7ipLsA2CYCekSKP0TBOv68XlxDmyesn5lD7J-ZQ8",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422897/%E6%9C%89%E7%89%87-%E7%AD%B2%E7%AE%95%E7%81%A3%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E6%9F%B1%E6%A9%AB%E5%B0%843%E6%A2%9D%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E5%B0%8F%E5%B7%B4%E9%81%AD%E7%9B%B4%E5%B0%84%E6%80%A5%E6%8E%89%E9%A0%AD",
-    "timestamp": "2026-12-17T05:45:19.638Z",
     "strategy": ".content-card__main"
   }
 ];
