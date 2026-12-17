@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T14:29:56.589Z
+// Last updated: 2026-12-17T14:45:19.647Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "甲亢哥IShowSpeed洞洞鞋賣¥479惹議　廣東造白牌僅¥30網轟智商稅",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209505880496672768498317.jpeg/qywq1yTcW3Q8J8pVr5lhM78bQc2PE0D5aLDkm2iw5Js?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421622/%E7%94%B2%E4%BA%A2%E5%93%A5ishowspeed%E6%B4%9E%E6%B4%9E%E9%9E%8B%E8%B3%A3-479%E6%83%B9%E8%AD%B0-%E5%BB%A3%E6%9D%B1%E9%80%A0%E7%99%BD%E7%89%8C%E5%83%85-30%E7%B6%B2%E8%BD%9F%E6%99%BA%E5%95%86%E7%A8%85",
+    "timestamp": "2026-12-17T14:45:19.647Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "情侶戲院散場轉身爆粗怒轟少年踢櫈　指雙腳咆哮：好X臭啊你對腳",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210275853271830528165938.jpeg/6LPShq4Xg8LJN-Kk5V2kfamY9L0lP98VfBVZmHwVWZg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423042/%E9%80%9A%E8%A8%8A%E5%B1%80%E5%BB%BA%E8%AD%B0%E9%AC%86%E9%9B%BB%E8%A6%96%E9%99%90%E5%88%B6-%E6%B6%B5%E8%A8%82ai%E6%8C%87%E5%BC%95-%E5%B1%8F%E5%B9%95%E9%82%8A%E7%B7%A3%E5%BB%A3%E5%91%8A-%E5%86%80%E6%98%8E%E5%B9%B4%E4%B8%AD%E8%90%BD%E5%AF%A6",
     "timestamp": "2026-12-17T09:20:04.063Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新地第1A期東成里YOHO SEASONS快登場　全盤665伙　主打兩房逾7成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210276533093011456260345.jpeg/a2oLIbQWI1Cg7dVjaVRC-TsuZ7hkFYZIx6Kfecein3k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423009/%E6%96%B0%E5%9C%B0%E7%AC%AC1a%E6%9C%9F%E6%9D%B1%E6%88%90%E9%87%8Cyoho-seasons%E5%BF%AB%E7%99%BB%E5%A0%B4-%E5%85%A8%E7%9B%A4665%E4%BC%99-%E4%B8%BB%E6%89%93%E5%85%A9%E6%88%BF%E9%80%BE7%E6%88%90",
-    "timestamp": "2026-12-17T08:58:55.493Z",
     "strategy": ".content-card__main"
   }
 ];
