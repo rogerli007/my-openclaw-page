@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T07:19:44.631Z
+// Last updated: 2026-12-17T07:30:38.488Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "超市優惠｜百佳/惠康/佳宝/AEON 67折起！AEON用八達通即減$20",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210253581383372800895473.jpeg/GlbhaMlZb7BIX3mkjZyLC57_O_HmXSNWUrRtP1K0bT8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60422946/%E8%B6%85%E5%B8%82%E5%84%AA%E6%83%A0-%E7%99%BE%E4%BD%B3-%E6%83%A0%E5%BA%B7-%E4%BD%B3%E5%AE%9D-aeon-67%E6%8A%98%E8%B5%B7-aeon%E7%94%A8%E5%85%AB%E9%81%94%E9%80%9A%E5%8D%B3%E6%B8%9B-20",
+    "timestamp": "2026-12-17T07:30:38.488Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中環尖沙咀冬日小鎮光影表演　平安夜聖誕延至凌晨　加推歌舞表演",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209910649023369216489025.png/c3rT30US3oEYMQIjtg8s6xZPqngFFNSzumFT8LphU_A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422333/%E7%9B%A4%E9%BB%9E8%E4%BD%8D%E6%95%B4%E5%AE%B9%E7%B4%9A%E6%88%90%E9%95%B7%E9%9F%93%E7%94%B7%E7%A5%9E-%E8%BB%8A%E9%8A%80%E5%84%AA%E6%9B%BE%E4%BF%82%E8%82%A5%E4%BB%94-%E5%8D%97%E6%9F%B1%E8%B5%AB%E7%AE%8D%E5%AE%8C%E7%89%99%E8%AE%8A%E5%88%9D%E6%88%80",
     "timestamp": "2026-12-17T00:32:48.942Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財葬禮12月18日舉行開放民眾弔唁　紐約市長曼達尼將出席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207215414505902080290673.jpeg/b3y2ipqx5Yu_hGm1G-5SgoOAdaoiery0ZCLwf2Qi8H8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422747/%E6%A2%81%E5%82%91%E8%B2%A1%E8%91%AC%E7%A6%AE12%E6%9C%8818%E6%97%A5%E8%88%89%E8%A1%8C%E9%96%8B%E6%94%BE%E6%B0%91%E7%9C%BE%E5%BC%94%E5%94%81-%E7%B4%90%E7%B4%84%E5%B8%82%E9%95%B7%E6%9B%BC%E9%81%94%E5%B0%BC%E5%B0%87%E5%87%BA%E5%B8%AD",
-    "timestamp": "2026-12-16T23:58:57.958Z",
     "strategy": ".content-card__main"
   }
 ];
