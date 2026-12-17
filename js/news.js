@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T08:58:55.493Z
+// Last updated: 2026-12-17T09:20:04.063Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "通訊局建議鬆電視限制　涵訂AI指引、屏幕邊緣廣告　冀明年中落實",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210275853271830528165938.jpeg/6LPShq4Xg8LJN-Kk5V2kfamY9L0lP98VfBVZmHwVWZg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423042/%E9%80%9A%E8%A8%8A%E5%B1%80%E5%BB%BA%E8%AD%B0%E9%AC%86%E9%9B%BB%E8%A6%96%E9%99%90%E5%88%B6-%E6%B6%B5%E8%A8%82ai%E6%8C%87%E5%BC%95-%E5%B1%8F%E5%B9%95%E9%82%8A%E7%B7%A3%E5%BB%A3%E5%91%8A-%E5%86%80%E6%98%8E%E5%B9%B4%E4%B8%AD%E8%90%BD%E5%AF%A6",
+    "timestamp": "2026-12-17T09:20:04.063Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新地第1A期東成里YOHO SEASONS快登場　全盤665伙　主打兩房逾7成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210186715092750336659031.jpeg/7LLwqL3M3EO5qTsOIBLBXuxvI26-hHT2TrtjwU67Y8E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422814/%E6%9D%B1%E6%B5%B7%E5%A0%82%E5%A4%A9%E6%B0%B4%E5%9C%8Dt-town%E5%BA%97%E7%B5%90%E6%A5%AD-%E5%8D%87%E7%B4%9A%E6%A6%82%E5%BF%B5%E5%BA%97%E6%96%99%E9%9B%A3%E6%8A%B5-%E5%A4%A7%E8%A5%BF%E5%8C%97-%E6%B6%88%E8%B2%BB%E5%A4%96%E6%B5%81",
     "timestamp": "2026-12-17T03:20:50.179Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廣州男求刺激肛塞大膠樽　用30厘米衣架圖鈎出卻卡體內劇痛腸穿窿",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210177303192014848791453.jpeg/eWIkgxctNrXmkVQAMUkcJ-ZA56wHz2G8B4IYiAeCGIg?v=w1920",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422772/%E5%BB%A3%E5%B7%9E%E7%94%B7%E6%B1%82%E5%88%BA%E6%BF%80%E8%82%9B%E5%A1%9E%E5%A4%A7%E8%86%A0%E6%A8%BD-%E7%94%A830%E5%8E%98%E7%B1%B3%E8%A1%A3%E6%9E%B6%E5%9C%96%E9%88%8E%E5%87%BA%E5%8D%BB%E5%8D%A1%E9%AB%94%E5%85%A7%E5%8A%87%E7%97%9B%E8%85%B8%E7%A9%BF%E7%AA%BF",
-    "timestamp": "2026-12-17T02:58:58.430Z",
     "strategy": ".content-card__main"
   }
 ];
