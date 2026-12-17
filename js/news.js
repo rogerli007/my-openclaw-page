@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T08:44:53.010Z
+// Last updated: 2026-12-17T08:58:55.493Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新地第1A期東成里YOHO SEASONS快登場　全盤665伙　主打兩房逾7成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210276533093011456260345.jpeg/a2oLIbQWI1Cg7dVjaVRC-TsuZ7hkFYZIx6Kfecein3k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423009/%E6%96%B0%E5%9C%B0%E7%AC%AC1a%E6%9C%9F%E6%9D%B1%E6%88%90%E9%87%8Cyoho-seasons%E5%BF%AB%E7%99%BB%E5%A0%B4-%E5%85%A8%E7%9B%A4665%E4%BC%99-%E4%B8%BB%E6%89%93%E5%85%A9%E6%88%BF%E9%80%BE7%E6%88%90",
+    "timestamp": "2026-12-17T08:58:55.493Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "G20・有片│習近平享用特朗普準備的甜品　白色保溫杯不離身引熱議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210177303192014848791453.jpeg/eWIkgxctNrXmkVQAMUkcJ-ZA56wHz2G8B4IYiAeCGIg?v=w1920",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422772/%E5%BB%A3%E5%B7%9E%E7%94%B7%E6%B1%82%E5%88%BA%E6%BF%80%E8%82%9B%E5%A1%9E%E5%A4%A7%E8%86%A0%E6%A8%BD-%E7%94%A830%E5%8E%98%E7%B1%B3%E8%A1%A3%E6%9E%B6%E5%9C%96%E9%88%8E%E5%87%BA%E5%8D%BB%E5%8D%A1%E9%AB%94%E5%85%A7%E5%8A%87%E7%97%9B%E8%85%B8%E7%A9%BF%E7%AA%BF",
     "timestamp": "2026-12-17T02:58:58.430Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "消委會電訊公司投訴｜老翁轉平Plan反被續50月貴約　月費遞增倍半",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210178118849925120679152.jpeg/yoKrXvk4XkoG5rLJ3hLJj2RKw2nhpbaaDGhMUgxoTFI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422760/%E6%B6%88%E5%A7%94%E6%9C%83%E9%9B%BB%E8%A8%8A%E5%85%AC%E5%8F%B8%E6%8A%95%E8%A8%B4-%E8%80%81%E7%BF%81%E8%BD%89%E5%B9%B3plan%E5%8F%8D%E8%A2%AB%E7%BA%8C50%E6%9C%88%E8%B2%B4%E7%B4%84-%E6%9C%88%E8%B2%BB%E9%81%9E%E5%A2%9E%E5%80%8D%E5%8D%8A",
-    "timestamp": "2026-12-17T02:35:27.096Z",
     "strategy": ".content-card__main"
   }
 ];
