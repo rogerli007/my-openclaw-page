@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T14:18:58.779Z
+// Last updated: 2026-12-17T14:29:56.589Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "情侶戲院散場轉身爆粗怒轟少年踢櫈　指雙腳咆哮：好X臭啊你對腳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210358358268186624283150.jpeg/ZQ85fX1DF9BOUJ0mlecUiA4w6wBaLGD2UR0qrFEdKqw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423171/%E6%83%85%E4%BE%B6%E6%88%B2%E9%99%A2%E6%95%A3%E5%A0%B4%E8%BD%89%E8%BA%AB%E7%88%86%E7%B2%97%E6%80%92%E8%BD%9F%E5%B0%91%E5%B9%B4%E8%B8%A2%E6%AB%88-%E6%8C%87%E9%9B%99%E8%85%B3%E5%92%86%E5%93%AE-%E5%A5%BDx%E8%87%AD%E5%95%8A%E4%BD%A0%E5%B0%8D%E8%85%B3",
+    "timestamp": "2026-12-17T14:29:56.589Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港隊再戰香港國際棒球公開賽　投手莫竣棓串演捕手獲「特別鼓勵」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210276533093011456260345.jpeg/a2oLIbQWI1Cg7dVjaVRC-TsuZ7hkFYZIx6Kfecein3k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423009/%E6%96%B0%E5%9C%B0%E7%AC%AC1a%E6%9C%9F%E6%9D%B1%E6%88%90%E9%87%8Cyoho-seasons%E5%BF%AB%E7%99%BB%E5%A0%B4-%E5%85%A8%E7%9B%A4665%E4%BC%99-%E4%B8%BB%E6%89%93%E5%85%A9%E6%88%BF%E9%80%BE7%E6%88%90",
     "timestamp": "2026-12-17T08:58:55.493Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "G20・有片│習近平享用特朗普準備的甜品　白色保溫杯不離身引熱議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210269580237213696241705.jpeg/_nSX7mHfNwiUEuTY9bTGLFZKrCvV3vu41Ab33NQG99w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60422968/g20-%E6%9C%89%E7%89%87-%E7%BF%92%E8%BF%91%E5%B9%B3%E4%BA%AB%E7%94%A8%E7%89%B9%E6%9C%97%E6%99%AE%E6%BA%96%E5%82%99%E7%9A%84%E7%94%9C%E5%93%81-%E7%99%BD%E8%89%B2%E4%BF%9D%E6%BA%AB%E6%9D%AF%E4%B8%8D%E9%9B%A2%E8%BA%AB%E5%BC%95%E7%86%B1%E8%AD%B0",
-    "timestamp": "2026-12-17T08:44:53.010Z",
     "strategy": ".content-card__main"
   }
 ];
