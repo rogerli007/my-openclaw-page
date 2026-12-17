@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T02:58:58.430Z
+// Last updated: 2026-12-17T03:20:50.179Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東海堂天水圍T Town店結業　升級概念店料難抵「大西北」消費外流",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210186715092750336659031.jpeg/7LLwqL3M3EO5qTsOIBLBXuxvI26-hHT2TrtjwU67Y8E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422814/%E6%9D%B1%E6%B5%B7%E5%A0%82%E5%A4%A9%E6%B0%B4%E5%9C%8Dt-town%E5%BA%97%E7%B5%90%E6%A5%AD-%E5%8D%87%E7%B4%9A%E6%A6%82%E5%BF%B5%E5%BA%97%E6%96%99%E9%9B%A3%E6%8A%B5-%E5%A4%A7%E8%A5%BF%E5%8C%97-%E6%B6%88%E8%B2%BB%E5%A4%96%E6%B5%81",
+    "timestamp": "2026-12-17T03:20:50.179Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廣州男求刺激肛塞大膠樽　用30厘米衣架圖鈎出卻卡體內劇痛腸穿窿",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
     "timestamp": "2026-12-16T20:45:06.637Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
-    "timestamp": "2026-12-16T20:20:14.538Z",
     "strategy": ".content-card__main"
   }
 ];
