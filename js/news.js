@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T11:45:35.352Z
+// Last updated: 2026-12-17T11:58:56.316Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李司棋《溏心》金句變WhatsApp有聲圖　自嘲面目猙獰：大家唔好用",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210318977318785024576102.jpeg/cl2gko71WFat9FDOaVZzyR78wWZ-x1osqUnPuKlJz7g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423131/%E6%9D%8E%E5%8F%B8%E6%A3%8B-%E6%BA%8F%E5%BF%83-%E9%87%91%E5%8F%A5%E8%AE%8Awhatsapp%E6%9C%89%E8%81%B2%E5%9C%96-%E8%87%AA%E5%98%B2%E9%9D%A2%E7%9B%AE%E7%8C%99%E7%8D%B0-%E5%A4%A7%E5%AE%B6%E5%94%94%E5%A5%BD%E7%94%A8",
+    "timestamp": "2026-12-17T11:58:56.316Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "一個人比拍拖更爽？單身族5大限定快樂　自帶底氣更享受純粹幸福",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210228232222150656645937.jpeg/3wmqCsuo5XmY2sgVmKV89FNXqrhZjLEJVKN481SjePM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422906/%E6%80%A7%E5%95%86%E6%95%99%E6%AF%8D%E5%91%A8%E5%AA%9B%E8%A2%AB%E7%BD%B0%E5%BE%8C%E6%94%B9%E5%90%8D%E9%87%8D%E5%87%BA%E6%B1%9F%E6%B9%96-12%E6%9C%88%E7%85%A7%E9%96%8B10%E5%A0%B4%E7%B7%9A%E4%B8%8B%E8%AA%B2%E6%95%99%E6%8E%88%E5%AA%9A%E8%A1%93",
     "timestamp": "2026-12-17T06:26:09.113Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜筲箕灣爆水管　水柱橫射3條行車線　小巴遭直射急掉頭",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210225151459725312236947.png/04O7ipLsA2CYCekSKP0TBOv68XlxDmyesn5lD7J-ZQ8",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422897/%E6%9C%89%E7%89%87-%E7%AD%B2%E7%AE%95%E7%81%A3%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E6%9F%B1%E6%A9%AB%E5%B0%843%E6%A2%9D%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E5%B0%8F%E5%B7%B4%E9%81%AD%E7%9B%B4%E5%B0%84%E6%80%A5%E6%8E%89%E9%A0%AD",
-    "timestamp": "2026-12-17T05:58:51.327Z",
     "strategy": ".content-card__main"
   }
 ];
