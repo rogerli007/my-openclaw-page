@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T16:59:10.667Z
+// Last updated: 2026-12-17T17:17:58.945Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "盧特尼克：黃仁勳私訊抱怨　美晶片管制讓英偉達失逾3000億元營收",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210267495923978240092751.jpeg/OSvWhGpVWUfKmloUeMf_HLYdm7H8mgFwjnLEOo5yxDo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423176/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E9%BB%83%E4%BB%81%E5%8B%B3%E7%A7%81%E8%A8%8A%E6%8A%B1%E6%80%A8-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%AE%93%E8%8B%B1%E5%81%89%E9%81%94%E5%A4%B1%E9%80%BE3000%E5%84%84%E5%85%83%E7%87%9F%E6%94%B6",
+    "timestamp": "2026-12-17T17:17:58.945Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "網紅英文師夢露獲獎哭憶亡父 打賭打出名堂學生28分變86分",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210318977318785024576102.jpeg/cl2gko71WFat9FDOaVZzyR78wWZ-x1osqUnPuKlJz7g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423131/%E6%9D%8E%E5%8F%B8%E6%A3%8B-%E6%BA%8F%E5%BF%83-%E9%87%91%E5%8F%A5%E8%AE%8Awhatsapp%E6%9C%89%E8%81%B2%E5%9C%96-%E8%87%AA%E5%98%B2%E9%9D%A2%E7%9B%AE%E7%8C%99%E7%8D%B0-%E5%A4%A7%E5%AE%B6%E5%94%94%E5%A5%BD%E7%94%A8",
     "timestamp": "2026-12-17T11:58:56.316Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "一個人比拍拖更爽？單身族5大限定快樂　自帶底氣更享受純粹幸福",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205180249998888960702934.jpeg/IjnSRZQ5y14HJVFI02DSNc3XEpdcK9UMdKqRax6qkWs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60417766/%E4%B8%80%E5%80%8B%E4%BA%BA%E6%AF%94%E6%8B%8D%E6%8B%96%E6%9B%B4%E7%88%BD-%E5%96%AE%E8%BA%AB%E6%97%8F5%E5%A4%A7%E9%99%90%E5%AE%9A%E5%BF%AB%E6%A8%82-%E8%87%AA%E5%B8%B6%E5%BA%95%E6%B0%A3%E6%9B%B4%E4%BA%AB%E5%8F%97%E7%B4%94%E7%B2%B9%E5%B9%B8%E7%A6%8F",
-    "timestamp": "2026-12-17T11:45:35.352Z",
     "strategy": ".content-card__main"
   }
 ];
