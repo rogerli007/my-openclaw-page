@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T13:32:45.441Z
+// Last updated: 2026-12-17T13:53:17.373Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期12.17攪珠一注獨中可獲1900萬　即對7個攪出號碼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20241009/920774063834533888183769.jpeg/AYxeY3kbwG6kZb3zeGqkIjEGseDj2QiauUiU65xIlOs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423166/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-17%E6%94%AA%E7%8F%A0%E4%B8%80%E6%B3%A8%E7%8D%A8%E4%B8%AD%E5%8F%AF%E7%8D%B21900%E8%90%AC-%E5%8D%B3%E5%B0%8D7%E5%80%8B%E6%94%AA%E5%87%BA%E8%99%9F%E7%A2%BC",
+    "timestamp": "2026-12-17T13:53:17.373Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴基斯坦南部汽車墜運河　一家10口不幸溺斃　包括7童",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423007/%E6%94%BE%E4%BB%BB%E8%8B%B1%E5%81%89%E9%81%94nvidia%E6%99%B6%E7%89%87%E6%B5%81%E5%90%91%E4%B8%AD%E5%9C%8B-%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8%E9%95%B7%E4%BB%8A%E9%9D%A2%E8%87%A8%E5%9C%8B%E6%9C%835%E5%A4%A7%E6%8B%B7%E5%95%8F",
     "timestamp": "2026-12-17T08:33:53.228Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西貢區中學校網｜26間英中/官津學額名單+直資學費課程+收生準則",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240913/911205903745683456751804.jpeg/ygZXp4SkxTyG8pd0BhryV0iLJRgPYHl7qMQnvqjEJ74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%A0%A1%E5%9C%92/60411824/%E8%A5%BF%E8%B2%A2%E5%8D%80%E4%B8%AD%E5%AD%B8%E6%A0%A1%E7%B6%B2-26%E9%96%93%E8%8B%B1%E4%B8%AD-%E5%AE%98%E6%B4%A5%E5%AD%B8%E9%A1%8D%E5%90%8D%E5%96%AE-%E7%9B%B4%E8%B3%87%E5%AD%B8%E8%B2%BB%E8%AA%B2%E7%A8%8B-%E6%94%B6%E7%94%9F%E6%BA%96%E5%89%87",
-    "timestamp": "2026-12-17T08:22:27.200Z",
     "strategy": ".content-card__main"
   }
 ];
