@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T21:18:08.924Z
+// Last updated: 2026-12-17T21:29:39.082Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貝森特：不會對中國出售比英偉達H200先進晶片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210434229637222400092536.jpeg/rH4RwFnbgCGOzfscpsyCmZXsatda4WxfdMXG-3TFxvs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423196/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E4%B8%8D%E6%9C%83%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%94%AE%E6%AF%94%E8%8B%B1%E5%81%89%E9%81%94h200%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87",
+    "timestamp": "2026-12-17T21:29:39.082Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "貝森特：不會對中國出售比英偉達H200先進晶片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210290953525399552459637.png/RO7dqgte5004EUlV5J7y9bO1BnpseCVzpNh9nqTYfZ4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423164/%E6%88%BF%E5%8D%94%E7%BF%B1%E7%84%B650%E4%BC%99%E7%A0%B4%E5%8D%83%E8%90%AC-%E7%99%BD%E8%A1%A8%E9%81%94%E5%AF%A9%E6%9F%A5%E4%B8%8A%E9%99%90%E4%BB%8D%E7%84%A1%E6%B3%95%E8%B2%B7-%E6%A2%81%E6%96%87%E5%BB%A3-%E5%90%88%E7%90%86%E6%83%85%E6%B3%81",
     "timestamp": "2026-12-17T15:18:41.637Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "甲亢哥IShowSpeed洞洞鞋賣¥479惹議　廣東造白牌僅¥30網轟智商稅",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209505880496672768498317.jpeg/qywq1yTcW3Q8J8pVr5lhM78bQc2PE0D5aLDkm2iw5Js?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421622/%E7%94%B2%E4%BA%A2%E5%93%A5ishowspeed%E6%B4%9E%E6%B4%9E%E9%9E%8B%E8%B3%A3-479%E6%83%B9%E8%AD%B0-%E5%BB%A3%E6%9D%B1%E9%80%A0%E7%99%BD%E7%89%8C%E5%83%85-30%E7%B6%B2%E8%BD%9F%E6%99%BA%E5%95%86%E7%A8%85",
-    "timestamp": "2026-12-17T14:58:56.368Z",
     "strategy": ".content-card__main"
   }
 ];
