@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T18:58:56.646Z
+// Last updated: 2026-12-17T19:17:46.412Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油塘油美苑梯間紙皮起火　消防認為有可疑　案件暫列縱火",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210427534345244672964752.jpeg/k_EsJqt59BZOXAUesHChAtu7xBBbcyY7ONkRMQLZETE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423195/%E6%B2%B9%E5%A1%98%E6%B2%B9%E7%BE%8E%E8%8B%91%E6%A2%AF%E9%96%93%E7%B4%99%E7%9A%AE%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E8%AA%8D%E7%82%BA%E6%9C%89%E5%8F%AF%E7%96%91-%E6%A1%88%E4%BB%B6%E6%9A%AB%E5%88%97%E7%B8%B1%E7%81%AB",
+    "timestamp": "2026-12-17T19:17:46.412Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港仔太白海鮮舫平安？多圖直擊中山船廠現況　正拆綠色瓦頂翻新",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210331660722114560317568.jpeg/8_2ezPG9EzSRsAc9y1ra3PJpXgUPwYR8vPojV7z6I1c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423149/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%8D%97%E9%83%A8%E6%B1%BD%E8%BB%8A%E5%A2%9C%E9%81%8B%E6%B2%B3-%E4%B8%80%E5%AE%B610%E5%8F%A3%E4%B8%8D%E5%B9%B8%E6%BA%BA%E6%96%83-%E5%8C%85%E6%8B%AC7%E7%AB%A5",
     "timestamp": "2026-12-17T13:32:45.441Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "龍真咲7個月大幼女驟逝　親見小小棺木痛哭發聲　警方介入調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210189266043277312426315.png/LsXJXSjZqj3pU-2n3cm9D_aM6mp25057I1RnPiNUZz4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422802/%E9%BE%8D%E7%9C%9F%E5%92%B27%E5%80%8B%E6%9C%88%E5%A4%A7%E5%B9%BC%E5%A5%B3%E9%A9%9F%E9%80%9D-%E8%A6%AA%E8%A6%8B%E5%B0%8F%E5%B0%8F%E6%A3%BA%E6%9C%A8%E7%97%9B%E5%93%AD%E7%99%BC%E8%81%B2-%E8%AD%A6%E6%96%B9%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-17T13:20:14.759Z",
     "strategy": ".content-card__main"
   }
 ];
