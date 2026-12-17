@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T03:20:50.179Z
+// Last updated: 2026-12-17T03:45:51.018Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "荷里活影星尚格雲頓廟街打卡　網民紛憶《拳霸天下》山頂經典照",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210195524745957376720143.png/2nvfVwNexXwxXyV3S4IisfeMXDLkmCyg7jIymO4yMpg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60422839/%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BD%B1%E6%98%9F%E5%B0%9A%E6%A0%BC%E9%9B%B2%E9%A0%93%E5%BB%9F%E8%A1%97%E6%89%93%E5%8D%A1-%E7%B6%B2%E6%B0%91%E7%B4%9B%E6%86%B6-%E6%8B%B3%E9%9C%B8%E5%A4%A9%E4%B8%8B-%E5%B1%B1%E9%A0%82%E7%B6%93%E5%85%B8%E7%85%A7",
+    "timestamp": "2026-12-17T03:45:51.018Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東海堂天水圍T Town店結業　升級概念店料難抵「大西北」消費外流",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
     "timestamp": "2026-12-16T20:59:04.847Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本11月遊客達362萬人創新高　內地遊客連跌12個月　同期跌近4成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210071195702005760056124.jpeg/MLtD-8BF9iX4hw45AGgjVA2bp0cUHl_8HXjX5h141-Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422731/%E6%97%A5%E6%9C%AC11%E6%9C%88%E9%81%8A%E5%AE%A2%E9%81%94362%E8%90%AC%E4%BA%BA%E5%89%B5%E6%96%B0%E9%AB%98-%E5%85%A7%E5%9C%B0%E9%81%8A%E5%AE%A2%E9%80%A3%E8%B7%8C12%E5%80%8B%E6%9C%88-%E5%90%8C%E6%9C%9F%E8%B7%8C%E8%BF%914%E6%88%90",
-    "timestamp": "2026-12-16T20:45:06.637Z",
     "strategy": ".content-card__main"
   }
 ];
