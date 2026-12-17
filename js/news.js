@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T01:20:00.087Z
+// Last updated: 2026-12-17T01:47:30.651Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬天膝痛長者才會有？拆解退化性關節炎迷思　幾類年輕群體要注意",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209825413367336960845036.jpeg/wQxLU_nZ8wd_16qW6cqHC-2wZLeSqNoDUOwWHFDsFhw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422347/%E5%86%AC%E5%A4%A9%E8%86%9D%E7%97%9B%E9%95%B7%E8%80%85%E6%89%8D%E6%9C%83%E6%9C%89-%E6%8B%86%E8%A7%A3%E9%80%80%E5%8C%96%E6%80%A7%E9%97%9C%E7%AF%80%E7%82%8E%E8%BF%B7%E6%80%9D-%E5%B9%BE%E9%A1%9E%E5%B9%B4%E8%BC%95%E7%BE%A4%E9%AB%94%E8%A6%81%E6%B3%A8%E6%84%8F",
+    "timestamp": "2026-12-17T01:47:30.651Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命︱長沙灣樂年花園女子危坐簷篷　消防「飛將軍」游繩營救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210063773168046080685724.jpeg/y-ybt9eyANGKClhHQ07F8TLTkv293lYq6IDX0eiA19E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422723/%E5%A4%96%E5%AA%92-%E7%B4%90%E7%B4%84%E5%B7%9E%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94%E7%99%BC%E5%82%B3%E7%A5%A8-%E5%BE%B9%E6%9F%A5%E5%85%AC%E5%8F%B8%E5%B0%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E7%9F%A5%E6%83%85%E5%BA%A6",
     "timestamp": "2026-12-16T19:16:59.421Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "上水街頭血案｜兩漢腳中刀浴血送院　37歲刀手落網　累計兩男被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209961010622894080587109.jpeg/L3CxYacUt5NwJDlCBcCPRxpQhDC24l1bSydU9m4nVPY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422733/%E4%B8%8A%E6%B0%B4%E8%A1%97%E9%A0%AD%E8%A1%80%E6%A1%88-%E5%85%A9%E6%BC%A2%E8%85%B3%E4%B8%AD%E5%88%80%E6%B5%B4%E8%A1%80%E9%80%81%E9%99%A2-37%E6%AD%B2%E5%88%80%E6%89%8B%E8%90%BD%E7%B6%B2-%E7%B4%AF%E8%A8%88%E5%85%A9%E7%94%B7%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-16T18:59:01.295Z",
     "strategy": ".content-card__main"
   }
 ];
