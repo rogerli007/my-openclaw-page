@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T22:29:34.502Z
+// Last updated: 2026-12-17T22:44:52.864Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本電視台直播大炒車　女主播與男同事拔大蘿蔔惹無限遐想｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210416397138530304356429.jpeg/zjYj5xJAXIumpQyW2roXSIUzO0Rdsdxp2NlVLNjZVSw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423185/%E6%97%A5%E6%9C%AC%E9%9B%BB%E8%A6%96%E5%8F%B0%E7%9B%B4%E6%92%AD%E5%A4%A7%E7%82%92%E8%BB%8A-%E5%A5%B3%E4%B8%BB%E6%92%AD%E8%88%87%E7%94%B7%E5%90%8C%E4%BA%8B%E6%8B%94%E5%A4%A7%E8%98%BF%E8%94%94%E6%83%B9%E7%84%A1%E9%99%90%E9%81%90%E6%83%B3-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-17T22:44:52.864Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "真實版GTA！澳男攜家人賞聖誕燈遭暴打　汽車連82歲母被一併劫走",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210364667696779264480597.jpeg/ZQX02qgWgkOx3f6OwWsaOfwWwhVM0GxiIdJ2UiHSdlI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423174/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E8%82%BA%E7%99%8C%E7%94%B7%E8%8A%B1%E9%80%BE%E7%99%BE%E8%90%AC%E7%B6%93%E4%B8%AD%E4%BB%8B%E8%B5%B4%E6%97%A5%E6%89%93%E5%85%8D%E7%96%AB%E9%87%9D-%E5%9B%9E%E6%B8%AF%E7%95%99%E9%86%AB%E5%85%A9%E5%91%A8%E9%9B%A2%E4%B8%96",
     "timestamp": "2026-12-17T16:20:08.972Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "任期還有三年半　李在明民調失守30%　兩大導火線引爆憲政海嘯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260725/1157631018966978560508342.jpeg/buMoR_ypOszwHEW7JIpBITXsT2jFwGSMDssMBQ7LDAU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423173/%E4%BB%BB%E6%9C%9F%E9%82%84%E6%9C%89%E4%B8%89%E5%B9%B4%E5%8D%8A-%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%B0%91%E8%AA%BF%E5%A4%B1%E5%AE%8830-%E5%85%A9%E5%A4%A7%E5%B0%8E%E7%81%AB%E7%B7%9A%E5%BC%95%E7%88%86%E6%86%B2%E6%94%BF%E6%B5%B7%E5%98%AF",
-    "timestamp": "2026-12-17T15:58:49.615Z",
     "strategy": ".content-card__main"
   }
 ];
