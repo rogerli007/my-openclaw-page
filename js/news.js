@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T15:44:46.274Z
+// Last updated: 2026-12-17T15:58:49.615Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "任期還有三年半　李在明民調失守30%　兩大導火線引爆憲政海嘯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260725/1157631018966978560508342.jpeg/buMoR_ypOszwHEW7JIpBITXsT2jFwGSMDssMBQ7LDAU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423173/%E4%BB%BB%E6%9C%9F%E9%82%84%E6%9C%89%E4%B8%89%E5%B9%B4%E5%8D%8A-%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%B0%91%E8%AA%BF%E5%A4%B1%E5%AE%8830-%E5%85%A9%E5%A4%A7%E5%B0%8E%E7%81%AB%E7%B7%9A%E5%BC%95%E7%88%86%E6%86%B2%E6%94%BF%E6%B5%B7%E5%98%AF",
+    "timestamp": "2026-12-17T15:58:49.615Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "任期還有三年半　李在明民調失守30%　兩大導火線引爆憲政海嘯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20241206/941771259883032576470613.jpeg/tzPopjVmgYy-NIAoN547_XT-ev2PhPuAF2mGGjJphho?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423124/%E7%BE%8E%E7%B1%8D%E8%8F%AF%E4%BA%BA%E8%AA%8D%E6%B3%95%E5%BA%AD%E6%8B%8D%E7%85%A7%E8%A2%AB%E7%BD%B0%E6%AC%BE-%E7%94%B3%E6%8E%A8%E7%BF%BB%E7%AD%94%E8%BE%AF-%E7%A8%B1%E9%AB%98%E5%BA%A6%E7%B7%8A%E5%BC%B5%E5%8F%97%E5%A3%93%E4%B8%8B%E8%AA%8D%E7%BD%AA",
     "timestamp": "2026-12-17T10:59:03.075Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深水埗偷相機｜店員憶述女賊兩度逃脫　靠吹水拖延與鄰店合力擒人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210295579310034944153094.jpeg/-RHPX4ShRNsey8Nvb3UVUQ_Wn72zP4i3HxHb7h8R2-4",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423070/%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%81%B7%E7%9B%B8%E6%A9%9F-%E5%BA%97%E5%93%A1%E6%86%B6%E8%BF%B0%E5%A5%B3%E8%B3%8A%E5%85%A9%E5%BA%A6%E9%80%83%E8%84%AB-%E9%9D%A0%E5%90%B9%E6%B0%B4%E6%8B%96%E5%BB%B6%E8%88%87%E9%84%B0%E5%BA%97%E5%90%88%E5%8A%9B%E6%93%92%E4%BA%BA",
-    "timestamp": "2026-12-17T10:45:07.392Z",
     "strategy": ".content-card__main"
   }
 ];
