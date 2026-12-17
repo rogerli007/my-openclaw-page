@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T14:58:56.368Z
+// Last updated: 2026-12-17T15:18:41.637Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "房協翱然50伙破千萬　白表達審查上限仍無法買　梁文廣：合理情況",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210290953525399552459637.png/RO7dqgte5004EUlV5J7y9bO1BnpseCVzpNh9nqTYfZ4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423164/%E6%88%BF%E5%8D%94%E7%BF%B1%E7%84%B650%E4%BC%99%E7%A0%B4%E5%8D%83%E8%90%AC-%E7%99%BD%E8%A1%A8%E9%81%94%E5%AF%A9%E6%9F%A5%E4%B8%8A%E9%99%90%E4%BB%8D%E7%84%A1%E6%B3%95%E8%B2%B7-%E6%A2%81%E6%96%87%E5%BB%A3-%E5%90%88%E7%90%86%E6%83%85%E6%B3%81",
+    "timestamp": "2026-12-17T15:18:41.637Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "甲亢哥IShowSpeed洞洞鞋賣¥479惹議　廣東造白牌僅¥30網轟智商稅",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209882527246848000264935.jpeg/98S8F8yOw62c75d67njTq4w98mU8H-NoyJVSa8iVUms?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423086/%E6%A6%AE%E6%A2%93%E6%9D%89%E7%88%86%E6%B6%89%E8%81%9A%E7%9C%BE%E6%B7%AB%E4%BA%82%E8%A2%AB%E6%8B%98-%E9%99%B3%E6%80%9D%E8%AA%A0%E5%85%AC%E5%8F%B8%E7%81%AB%E9%80%9F%E5%88%87%E5%89%B2-%E5%BE%85%E6%92%AD%E5%BD%B1%E8%A6%96%E5%8A%87%E9%99%B7%E6%AD%BB%E5%B1%80",
     "timestamp": "2026-12-17T10:18:44.911Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "3億設社福AI實驗室　 孫玉菡：更有效辨高風險個案惟難定誤判責任",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260402/1116344312443965440452910.png/p6yaW1qnzdc7i88BM_4EwCZDabF74H3OuOA9wrjgPcI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60422990/3%E5%84%84%E8%A8%AD%E7%A4%BE%E7%A6%8Fai%E5%AF%A6%E9%A9%97%E5%AE%A4-%E5%AD%AB%E7%8E%89%E8%8F%A1-%E6%9B%B4%E6%9C%89%E6%95%88%E8%BE%A8%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%80%8B%E6%A1%88%E6%83%9F%E9%9B%A3%E5%AE%9A%E8%AA%A4%E5%88%A4%E8%B2%AC%E4%BB%BB",
-    "timestamp": "2026-12-17T09:44:54.387Z",
     "strategy": ".content-card__main"
   }
 ];
