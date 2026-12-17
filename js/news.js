@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T12:46:05.679Z
+// Last updated: 2026-12-17T12:58:58.916Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《雲初令》大結局劇情！虞書欣復仇謝家覆滅　第五次重生彩蛋超神",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210292599739387904679340.png/pNvFEuIqqTz8a5BIO4ew4UbLieUl5p2PIZFT0SGRU9E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423066/%E9%9B%B2%E5%88%9D%E4%BB%A4-%E5%A4%A7%E7%B5%90%E5%B1%80%E5%8A%87%E6%83%85-%E8%99%9E%E6%9B%B8%E6%AC%A3%E5%BE%A9%E4%BB%87%E8%AC%9D%E5%AE%B6%E8%A6%86%E6%BB%85-%E7%AC%AC%E4%BA%94%E6%AC%A1%E9%87%8D%E7%94%9F%E5%BD%A9%E8%9B%8B%E8%B6%85%E7%A5%9E",
+    "timestamp": "2026-12-17T12:58:58.916Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東京塔旁又建？大阪AI數據中心排熱達40℃　居民：還我原來生活",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210238623882940416309127.jpeg/2Nr2U83gmKXM4ifSg1qxmBSe5ujuWu_1hBYxr4QWMa8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422932/%E4%BD%90%E4%B8%B9%E5%A5%B445%E5%B9%B4%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1%E8%BD%89%E5%9E%8B-%E9%A6%96%E5%AE%B6%E6%96%B0%E5%BA%97%E8%90%BD%E6%88%B6%E5%A4%A7%E9%A6%AC-%E6%98%8E%E5%B9%B4%E6%8E%A8%E5%B1%95%E8%87%B3%E9%A6%99%E6%B8%AF%E7%AD%89%E5%9C%B0",
     "timestamp": "2026-12-17T07:45:08.648Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "超市優惠｜百佳/惠康/佳宝/AEON 67折起！AEON用八達通即減$20",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210253581383372800895473.jpeg/GlbhaMlZb7BIX3mkjZyLC57_O_HmXSNWUrRtP1K0bT8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60422946/%E8%B6%85%E5%B8%82%E5%84%AA%E6%83%A0-%E7%99%BE%E4%BD%B3-%E6%83%A0%E5%BA%B7-%E4%BD%B3%E5%AE%9D-aeon-67%E6%8A%98%E8%B5%B7-aeon%E7%94%A8%E5%85%AB%E9%81%94%E9%80%9A%E5%8D%B3%E6%B8%9B-20",
-    "timestamp": "2026-12-17T07:30:38.488Z",
     "strategy": ".content-card__main"
   }
 ];
