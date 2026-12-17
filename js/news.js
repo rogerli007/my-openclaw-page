@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T10:45:07.392Z
+// Last updated: 2026-12-17T10:59:03.075Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美籍華人認法庭拍照被罰款　申推翻答辯　稱高度緊張受壓下認罪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20241206/941771259883032576470613.jpeg/tzPopjVmgYy-NIAoN547_XT-ev2PhPuAF2mGGjJphho?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423124/%E7%BE%8E%E7%B1%8D%E8%8F%AF%E4%BA%BA%E8%AA%8D%E6%B3%95%E5%BA%AD%E6%8B%8D%E7%85%A7%E8%A2%AB%E7%BD%B0%E6%AC%BE-%E7%94%B3%E6%8E%A8%E7%BF%BB%E7%AD%94%E8%BE%AF-%E7%A8%B1%E9%AB%98%E5%BA%A6%E7%B7%8A%E5%BC%B5%E5%8F%97%E5%A3%93%E4%B8%8B%E8%AA%8D%E7%BD%AA",
+    "timestamp": "2026-12-17T10:59:03.075Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深水埗偷相機｜店員憶述女賊兩度逃脫　靠吹水拖延與鄰店合力擒人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210208440324984832826105.jpeg/ek4PrLM9xV-SQ-iZk9XBE4pPHC7_AXYY7x3Sye8d0sk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422872/%E6%88%BF%E5%8D%94%E5%B1%85%E5%B1%8B%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6-%E5%AE%89%E9%81%94%E8%87%A3%E7%81%9D%E7%84%B6%E6%98%8E%E6%97%A5%E5%8F%AF%E7%94%B3%E8%AB%8B-%E6%9C%80%E5%B9%B326%E8%90%AC%E4%B8%8A%E8%BB%8A-%E9%99%84%E9%A0%88%E7%9F%A5",
     "timestamp": "2026-12-17T04:59:03.768Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城廣場鼠患｜食環署增設鼠餌盒等　老鼠依然橫行無忌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210203472926871552167453.jpeg/db2V_28oQBtBIWb0zRu-GYiNx9z28E3W7sUmUO7FJlA",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422845/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%BB%A3%E5%A0%B4%E9%BC%A0%E6%82%A3-%E9%A3%9F%E7%92%B0%E7%BD%B2%E5%A2%9E%E8%A8%AD%E9%BC%A0%E9%A4%8C%E7%9B%92%E7%AD%89-%E8%80%81%E9%BC%A0%E4%BE%9D%E7%84%B6%E6%A9%AB%E8%A1%8C%E7%84%A1%E5%BF%8C",
-    "timestamp": "2026-12-17T04:31:19.793Z",
     "strategy": ".content-card__main"
   }
 ];
