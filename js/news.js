@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T01:58:53.178Z
+// Last updated: 2026-12-17T02:35:27.096Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "消委會電訊公司投訴｜老翁轉平Plan反被續50月貴約　月費遞增倍半",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210178118849925120679152.jpeg/yoKrXvk4XkoG5rLJ3hLJj2RKw2nhpbaaDGhMUgxoTFI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422760/%E6%B6%88%E5%A7%94%E6%9C%83%E9%9B%BB%E8%A8%8A%E5%85%AC%E5%8F%B8%E6%8A%95%E8%A8%B4-%E8%80%81%E7%BF%81%E8%BD%89%E5%B9%B3plan%E5%8F%8D%E8%A2%AB%E7%BA%8C50%E6%9C%88%E8%B2%B4%E7%B4%84-%E6%9C%88%E8%B2%BB%E9%81%9E%E5%A2%9E%E5%80%8D%E5%8D%8A",
+    "timestamp": "2026-12-17T02:35:27.096Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "入主恒大物業後再出手！太盟擬28.8億私有化雅生活　溢價逾6成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210063773168046080685724.jpeg/y-ybt9eyANGKClhHQ07F8TLTkv293lYq6IDX0eiA19E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422723/%E5%A4%96%E5%AA%92-%E7%B4%90%E7%B4%84%E5%B7%9E%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94%E7%99%BC%E5%82%B3%E7%A5%A8-%E5%BE%B9%E6%9F%A5%E5%85%AC%E5%8F%B8%E5%B0%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E7%9F%A5%E6%83%85%E5%BA%A6",
     "timestamp": "2026-12-16T19:46:59.150Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "外媒：紐約州向英偉達發傳票　徹查公司對黃仁勳黃樂婚外情知情度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210063773168046080685724.jpeg/y-ybt9eyANGKClhHQ07F8TLTkv293lYq6IDX0eiA19E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422723/%E5%A4%96%E5%AA%92-%E7%B4%90%E7%B4%84%E5%B7%9E%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94%E7%99%BC%E5%82%B3%E7%A5%A8-%E5%BE%B9%E6%9F%A5%E5%85%AC%E5%8F%B8%E5%B0%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E9%BB%83%E6%A8%82%E5%A9%9A%E5%A4%96%E6%83%85%E7%9F%A5%E6%83%85%E5%BA%A6",
-    "timestamp": "2026-12-16T19:29:28.540Z",
     "strategy": ".content-card__main"
   }
 ];
