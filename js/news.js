@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T15:58:49.615Z
+// Last updated: 2026-12-17T16:20:08.972Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜肺癌男花逾百萬經中介赴日打免疫針　回港留醫兩周離世",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210364667696779264480597.jpeg/ZQX02qgWgkOx3f6OwWsaOfwWwhVM0GxiIdJ2UiHSdlI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423174/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E8%82%BA%E7%99%8C%E7%94%B7%E8%8A%B1%E9%80%BE%E7%99%BE%E8%90%AC%E7%B6%93%E4%B8%AD%E4%BB%8B%E8%B5%B4%E6%97%A5%E6%89%93%E5%85%8D%E7%96%AB%E9%87%9D-%E5%9B%9E%E6%B8%AF%E7%95%99%E9%86%AB%E5%85%A9%E5%91%A8%E9%9B%A2%E4%B8%96",
+    "timestamp": "2026-12-17T16:20:08.972Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "任期還有三年半　李在明民調失守30%　兩大導火線引爆憲政海嘯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210292079486308352318752.jpeg/vOUCroE5eaDF1ugxLqzAiJnxLajuPpo0uF9Omp1fTpo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423082/%E9%86%AB%E7%AE%A1%E5%B1%80%E6%9C%89%E7%9B%88%E9%A4%98-%E9%99%B3%E5%81%A5%E6%B3%A2%E9%A6%96%E4%BB%A5%E4%B8%BB%E5%B8%AD%E8%BA%AB%E4%BB%BD%E8%A7%A3%E9%87%8B-%E9%9D%9E%E6%9C%89%E7%9B%88%E9%A4%98-%E5%83%85%E5%B0%91%E7%94%A88%E5%84%84%E5%85%83",
     "timestamp": "2026-12-17T11:18:12.396Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美籍華人認法庭拍照被罰款　申推翻答辯　稱高度緊張受壓下認罪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241206/941771259883032576470613.jpeg/tzPopjVmgYy-NIAoN547_XT-ev2PhPuAF2mGGjJphho?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423124/%E7%BE%8E%E7%B1%8D%E8%8F%AF%E4%BA%BA%E8%AA%8D%E6%B3%95%E5%BA%AD%E6%8B%8D%E7%85%A7%E8%A2%AB%E7%BD%B0%E6%AC%BE-%E7%94%B3%E6%8E%A8%E7%BF%BB%E7%AD%94%E8%BE%AF-%E7%A8%B1%E9%AB%98%E5%BA%A6%E7%B7%8A%E5%BC%B5%E5%8F%97%E5%A3%93%E4%B8%8B%E8%AA%8D%E7%BD%AA",
-    "timestamp": "2026-12-17T10:59:03.075Z",
     "strategy": ".content-card__main"
   }
 ];
