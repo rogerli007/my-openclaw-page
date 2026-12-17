@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T05:45:19.638Z
+// Last updated: 2026-12-17T05:58:51.327Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜筲箕灣爆水管　水柱橫射3條行車線　小巴遭直射急掉頭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210225151459725312236947.png/04O7ipLsA2CYCekSKP0TBOv68XlxDmyesn5lD7J-ZQ8",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422897/%E6%9C%89%E7%89%87-%E7%AD%B2%E7%AE%95%E7%81%A3%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E6%9F%B1%E6%A9%AB%E5%B0%843%E6%A2%9D%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E5%B0%8F%E5%B7%B4%E9%81%AD%E7%9B%B4%E5%B0%84%E6%80%A5%E6%8E%89%E9%A0%AD",
+    "timestamp": "2026-12-17T05:58:51.327Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜筲箕灣爆水管　水柱橫射3條行車線　小巴遭直射急掉頭",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210060085384974336671903.jpeg/q_Bwmh2ZhsOFw9Hz74jeB-7gl3TXw9yN14GkJteBpCY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60422730/%E7%BE%85%E8%98%AD%E6%86%B6%E7%AB%A5%E5%B9%B4%E7%B6%93%E6%AD%B7%E6%97%A5%E8%BB%8D%E4%BE%B5%E8%8F%AF%E7%9C%BC%E6%BF%95%E6%BF%95-%E6%88%B0%E5%BE%8C%E5%92%8C%E5%B9%B3%E4%BE%9D%E7%84%B6%E6%93%94%E5%BF%83-%E6%88%91%E9%98%BF%E5%AA%BD%E6%9C%AA%E8%BF%94%E5%9A%9F",
     "timestamp": "2026-12-16T22:58:54.133Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄烏第二日換俘各502人　威特科夫及庫什納赴白羅斯監督",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210118188965040128561923.jpeg/oKJTQMfcrGVr0s1RF9SmTOMhY6sarNqTqmo4kqpqOJI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422743/%E4%BF%84%E7%83%8F%E7%AC%AC%E4%BA%8C%E6%97%A5%E6%8F%9B%E4%BF%98%E5%90%84502%E4%BA%BA-%E5%A8%81%E7%89%B9%E7%A7%91%E5%A4%AB%E5%8F%8A%E5%BA%AB%E4%BB%80%E7%B4%8D%E8%B5%B4%E7%99%BD%E7%BE%85%E6%96%AF%E7%9B%A3%E7%9D%A3",
-    "timestamp": "2026-12-16T22:45:07.518Z",
     "strategy": ".content-card__main"
   }
 ];
