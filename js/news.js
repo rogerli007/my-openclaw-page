@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T06:26:09.113Z
+// Last updated: 2026-12-17T06:50:02.020Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "公廁邊格最乾淨？名醫教直接選這格：最少細菌　4大防菌自保法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206951372377821184237815.jpeg/SzEynu2JSZWYxl6Jo_QyjZQ5oNKY4W9rbiyfIW4snyE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60418951/%E5%85%AC%E5%BB%81%E9%82%8A%E6%A0%BC%E6%9C%80%E4%B9%BE%E6%B7%A8-%E5%90%8D%E9%86%AB%E6%95%99%E7%9B%B4%E6%8E%A5%E9%81%B8%E9%80%99%E6%A0%BC-%E6%9C%80%E5%B0%91%E7%B4%B0%E8%8F%8C-4%E5%A4%A7%E9%98%B2%E8%8F%8C%E8%87%AA%E4%BF%9D%E6%B3%95",
+    "timestamp": "2026-12-17T06:50:02.020Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "性商教母周媛被罰後改名重出江湖！12月照開10場線下課教授媚術",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209907608505290752367084.jpeg/HoX9YpXDwEq6pZ2PNfaUdlB39PchY-A5tTEWhLUxFoQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60419083/%E6%97%A5%E7%89%88-%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F-%E5%A5%B3%E4%B8%BB%E8%A7%92%E5%B1%B1%E5%8F%A3%E6%99%BA%E5%AD%90-62%E6%AD%B2%E9%9D%A0%E9%AB%98%E9%85%B5%E9%A3%B2%E9%A3%9F%E7%AD%895%E5%A4%A7%E9%A4%8A%E7%94%9F%E6%B3%95%E9%80%86%E9%BD%A1",
     "timestamp": "2026-12-16T23:29:18.757Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "擁200萬訂閱日超人氣貓頻道引退　世界紀錄認證觀看次數最多貓咪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209849129165918208358429.png/P0DcHFU6rO_sFoqTMbwkIpNEk9JszjTPZUcXOmVHFzo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422647/%E6%93%81200%E8%90%AC%E8%A8%82%E9%96%B1%E6%97%A5%E8%B6%85%E4%BA%BA%E6%B0%A3%E8%B2%93%E9%A0%BB%E9%81%93%E5%BC%95%E9%80%80-%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84%E8%AA%8D%E8%AD%89%E8%A7%80%E7%9C%8B%E6%AC%A1%E6%95%B8%E6%9C%80%E5%A4%9A%E8%B2%93%E5%92%AA",
-    "timestamp": "2026-12-16T23:17:35.876Z",
     "strategy": ".content-card__main"
   }
 ];
