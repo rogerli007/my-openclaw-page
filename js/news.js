@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T19:45:04.640Z
+// Last updated: 2026-12-17T19:53:27.842Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海洋公園50周年｜港人專享50元特惠門票今午4時開售　附搶票連結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210431539364499456193546.jpeg/W4fErsO3_NbopvO5Po3Q4LObvZClSVoOdwAgh1IAIIc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423197/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4-%E6%B8%AF%E4%BA%BA%E5%B0%88%E4%BA%AB50%E5%85%83%E7%89%B9%E6%83%A0%E9%96%80%E7%A5%A8%E4%BB%8A%E5%8D%884%E6%99%82%E9%96%8B%E5%94%AE-%E9%99%84%E6%90%B6%E7%A5%A8%E9%80%A3%E7%B5%90",
+    "timestamp": "2026-12-17T19:53:27.842Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海洋公園50周年｜港人專享50元特惠門票今午4時開售　附搶票連結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210358359987851264376910.jpeg/8LLqe6uIss8IjolON97CbsferdI_w09d_16wkv9esJI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423162/%E6%B8%AF%E9%9A%8A%E5%86%8D%E6%88%B0%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E5%85%AC%E9%96%8B%E8%B3%BD-%E6%8A%95%E6%89%8B%E8%8E%AB%E7%AB%A3%E6%A3%93%E4%B8%B2%E6%BC%94%E6%8D%95%E6%89%8B%E7%8D%B2-%E7%89%B9%E5%88%A5%E9%BC%93%E5%8B%B5",
     "timestamp": "2026-12-17T14:18:58.779Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩結果｜今期12.17攪珠一注獨中可獲1900萬　即對7個攪出號碼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241009/920774063834533888183769.jpeg/AYxeY3kbwG6kZb3zeGqkIjEGseDj2QiauUiU65xIlOs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423166/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-17%E6%94%AA%E7%8F%A0%E4%B8%80%E6%B3%A8%E7%8D%A8%E4%B8%AD%E5%8F%AF%E7%8D%B21900%E8%90%AC-%E5%8D%B3%E5%B0%8D7%E5%80%8B%E6%94%AA%E5%87%BA%E8%99%9F%E7%A2%BC",
-    "timestamp": "2026-12-17T13:53:17.373Z",
     "strategy": ".content-card__main"
   }
 ];
