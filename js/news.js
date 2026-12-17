@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-17T04:59:03.768Z
+// Last updated: 2026-12-17T05:19:27.939Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "安老｜廣東院舍計劃新增7院　涵廣州、深圳等地　附36院舍全名單",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260807/1162516501635272704648932.jpeg/wZKns4infYAPbLOjZRQohJpMsEGyOx93PIzgrTyM4K0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422886/%E5%AE%89%E8%80%81-%E5%BB%A3%E6%9D%B1%E9%99%A2%E8%88%8D%E8%A8%88%E5%8A%83%E6%96%B0%E5%A2%9E7%E9%99%A2-%E6%B6%B5%E5%BB%A3%E5%B7%9E-%E6%B7%B1%E5%9C%B3%E7%AD%89%E5%9C%B0-%E9%99%8436%E9%99%A2%E8%88%8D%E5%85%A8%E5%90%8D%E5%96%AE",
+    "timestamp": "2026-12-17T05:19:27.939Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "房協居屋啟德翱然、安達臣灝然明日可申請　最平26萬上車　附須知",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210117504626593792107265.jpeg/ltd5l65cVW-eAeqgwMvXHaIys7ftPcN6JWKPVyVij1c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422744/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E6%B6%89ai%E5%AE%89%E5%85%A8-%E6%99%B6%E7%89%87%E7%AD%89%E8%A9%B1%E9%A1%8C-%E7%BF%92%E8%BF%91%E5%B9%B3%E5%BE%88%E5%B0%8A%E9%87%8D%E9%BB%83%E4%BB%81%E5%8B%B3",
     "timestamp": "2026-12-16T22:29:26.168Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日有一兩陣雨最高21度　周末迎冷鋒顯著降溫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210111180878909440402371.jpeg/bBYb7SPbZhySEoaVAjB0lOeCl0QD2xZk_y2r7f8tq-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60422727/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8%E6%9C%80%E9%AB%9821%E5%BA%A6-%E5%91%A8%E6%9C%AB%E8%BF%8E%E5%86%B7%E9%8B%92%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
-    "timestamp": "2026-12-16T22:18:09.440Z",
     "strategy": ".content-card__main"
   }
 ];
