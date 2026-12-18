@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T23:29:22.339Z
+// Last updated: 2026-12-18T23:58:58.812Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬至三九貼｜改善鼻敏感　醫警告5類人不宜：敷太久起水泡反傷身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210218031695794176304158.jpeg/rFnWG0C2msimAhsrj8_eUtckLb_6A8Yewp9fc8KfX3M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60422382/%E5%86%AC%E8%87%B3%E4%B8%89%E4%B9%9D%E8%B2%BC-%E6%94%B9%E5%96%84%E9%BC%BB%E6%95%8F%E6%84%9F-%E9%86%AB%E8%AD%A6%E5%91%8A5%E9%A1%9E%E4%BA%BA%E4%B8%8D%E5%AE%9C-%E6%95%B7%E5%A4%AA%E4%B9%85%E8%B5%B7%E6%B0%B4%E6%B3%A1%E5%8F%8D%E5%82%B7%E8%BA%AB",
+    "timestamp": "2026-12-18T23:58:58.812Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "12月新手爸媽講座｜孕期健康及產後主題精華回顧 送豐富福袋大獎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210749811100225536907162.jpeg/kHN9BihoMLehlOgtO8zHE1OKgZD9z3AvNonYAjaJ2AI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423587/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%8F%A4%E5%A4%A9%E6%A8%82%E9%A9%9A%E5%96%9C-%E7%8F%BE%E8%BA%AB-%E4%B8%8A%E6%BC%94%E5%BE%AE%E5%A6%99%E4%B8%89%E8%A7%92%E9%97%9C%E4%BF%82%E5%BC%95%E7%88%86%E5%85%A8%E5%A0%B4",
     "timestamp": "2026-12-18T17:18:17.512Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Twins演唱會｜古天樂驚喜「現身」　上演微妙三角關係引爆全場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210749811100225536907162.jpeg/kHN9BihoMLehlOgtO8zHE1OKgZD9z3AvNonYAjaJ2AI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423587/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%8F%A4%E5%A4%A9%E6%A8%82%E9%A9%9A%E5%96%9C-%E7%8F%BE%E8%BA%AB-%E4%B8%8A%E6%BC%94%E5%BE%AE%E5%A6%99%E4%B8%89%E8%A7%92%E9%97%9C%E4%BF%82%E5%BC%95%E7%88%86%E5%85%A8%E5%A0%B4",
-    "timestamp": "2026-12-18T16:59:03.668Z",
     "strategy": ".content-card__main"
   }
 ];
