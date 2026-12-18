@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T07:20:42.140Z
+// Last updated: 2026-12-18T07:46:45.765Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "iPhone內地用戶受限　蘋果轉區新規：需等足90日+海外App難快閃",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201138819240300544891423.jpeg/lfHnvdASO8osCxBem1grFaU6s0WrY_VADoN6Qw6DekM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423402/iphone%E5%85%A7%E5%9C%B0%E7%94%A8%E6%88%B6%E5%8F%97%E9%99%90-%E8%98%8B%E6%9E%9C%E8%BD%89%E5%8D%80%E6%96%B0%E8%A6%8F-%E9%9C%80%E7%AD%89%E8%B6%B390%E6%97%A5-%E6%B5%B7%E5%A4%96app%E9%9B%A3%E5%BF%AB%E9%96%83",
+    "timestamp": "2026-12-18T07:46:45.765Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吉隆坡捷運男乘客遭狂摸大腿　網民爆口罩男疑為慣犯｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210281499874562048028394.png/9Yugl6BWZTKucGv-RutzPZOyVK1RwZGf15pZx9eaWcc",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60422995/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-%E5%BD%B1%E5%8A%87%E5%85%A9%E7%89%88%E9%96%8B%E6%92%AD%E5%B0%8D%E6%AF%94-%E6%96%B0%E7%89%88%E9%90%B5%E4%B8%89%E8%A7%92%E7%9F%B3%E5%85%A7%E5%8D%9C%E9%81%B8%E8%A7%92%E8%AA%B0%E6%9C%80%E9%82%84%E5%8E%9F",
     "timestamp": "2026-12-18T01:59:00.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "盧特尼克：美國暫停一項出口管制　換取中國繼續供應稀土",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387015263064064437256.jpeg/nRRkoqwcOh64A9V6rdddrEYNLz7IgE68E6EbnhOhG54?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423217/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%9C%8B%E6%9A%AB%E5%81%9C%E4%B8%80%E9%A0%85%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%8F%9B%E5%8F%96%E4%B8%AD%E5%9C%8B%E7%B9%BC%E7%BA%8C%E4%BE%9B%E6%87%89%E7%A8%80%E5%9C%9F",
-    "timestamp": "2026-12-18T01:31:24.650Z",
     "strategy": ".content-card__main"
   }
 ];
