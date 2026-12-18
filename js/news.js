@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T04:59:16.802Z
+// Last updated: 2026-12-18T05:13:59.685Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洪泳城扮張保仔驚現IShowSpeed直播　破5萬人睇衝出國際",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210579799240609792516480.jpeg/4eagZWoBewGPpFNYfjMYZz16cUVTU80t1FTcPNRU3Dw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423343/%E6%B4%AA%E6%B3%B3%E5%9F%8E%E6%89%AE%E5%BC%B5%E4%BF%9D%E4%BB%94%E9%A9%9A%E7%8F%BEishowspeed%E7%9B%B4%E6%92%AD-%E7%A0%B45%E8%90%AC%E4%BA%BA%E7%9D%87%E8%A1%9D%E5%87%BA%E5%9C%8B%E9%9A%9B",
+    "timestamp": "2026-12-18T05:13:59.685Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳海景飲茶6間推介｜180度無敵海景/K11 ECOAST/44樓俯瞰紅樹林",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210416397138530304356429.jpeg/zjYj5xJAXIumpQyW2roXSIUzO0Rdsdxp2NlVLNjZVSw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423185/%E6%97%A5%E6%9C%AC%E9%9B%BB%E8%A6%96%E5%8F%B0%E7%9B%B4%E6%92%AD%E5%A4%A7%E7%82%92%E8%BB%8A-%E5%A5%B3%E4%B8%BB%E6%92%AD%E8%88%87%E7%94%B7%E5%90%8C%E4%BA%8B%E6%8B%94%E5%A4%A7%E8%98%BF%E8%94%94%E6%83%B9%E7%84%A1%E9%99%90%E9%81%90%E6%83%B3-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-17T22:44:52.864Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "真實版GTA！澳男攜家人賞聖誕燈遭暴打　汽車連82歲母被一併劫走",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210273067960373248703146.png/ugDHl_JBB0Z4l78moAUNiUnp41tduRySxlKl0cZSpdE",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422638/%E7%9C%9F%E5%AF%A6%E7%89%88gta-%E6%BE%B3%E7%94%B7%E6%94%9C%E5%AE%B6%E4%BA%BA%E8%B3%9E%E8%81%96%E8%AA%95%E7%87%88%E9%81%AD%E6%9A%B4%E6%89%93-%E6%B1%BD%E8%BB%8A%E9%80%A382%E6%AD%B2%E6%AF%8D%E8%A2%AB%E4%B8%80%E4%BD%B5%E5%8A%AB%E8%B5%B0",
-    "timestamp": "2026-12-17T22:29:34.502Z",
     "strategy": ".content-card__main"
   }
 ];
