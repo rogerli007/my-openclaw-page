@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T10:29:34.576Z
+// Last updated: 2026-12-18T11:29:26.663Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約地鐵2少年持刀搶劫致男乘客縫18針　被捕後獲監督釋放惹議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210662010866372608253710.jpeg/7p1FfEUA--n-17aVO2run3jLWxxQ0IWQV9k32VfZN9k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423513/%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B52%E5%B0%91%E5%B9%B4%E6%8C%81%E5%88%80%E6%90%B6%E5%8A%AB%E8%87%B4%E7%94%B7%E4%B9%98%E5%AE%A2%E7%B8%AB18%E9%87%9D-%E8%A2%AB%E6%8D%95%E5%BE%8C%E7%8D%B2%E7%9B%A3%E7%9D%A3%E9%87%8B%E6%94%BE%E6%83%B9%E8%AD%B0",
+    "timestamp": "2026-12-18T11:29:26.663Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食環署蛇王風波｜署方就其中11人開展紀律處分程序　最嚴重可革職",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210579799240609792516480.jpeg/4eagZWoBewGPpFNYfjMYZz16cUVTU80t1FTcPNRU3Dw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423343/%E6%B4%AA%E6%B3%B3%E5%9F%8E%E6%89%AE%E5%BC%B5%E4%BF%9D%E4%BB%94%E9%A9%9A%E7%8F%BEishowspeed%E7%9B%B4%E6%92%AD-%E7%A0%B45%E8%90%AC%E4%BA%BA%E7%9D%87%E8%A1%9D%E5%87%BA%E5%9C%8B%E9%9A%9B",
     "timestamp": "2026-12-18T05:13:59.685Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳海景飲茶6間推介｜180度無敵海景/K11 ECOAST/44樓俯瞰紅樹林",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210579201669730304169430.jpeg/ndT6KQSCo3kN97S2G10x-6sHeS1cReC0kw6fg5MOn4M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60423341/%E6%B7%B1%E5%9C%B3%E6%B5%B7%E6%99%AF%E9%A3%B2%E8%8C%B66%E9%96%93%E6%8E%A8%E4%BB%8B-180%E5%BA%A6%E7%84%A1%E6%95%B5%E6%B5%B7%E6%99%AF-k11-ecoast-44%E6%A8%93%E4%BF%AF%E7%9E%B0%E7%B4%85%E6%A8%B9%E6%9E%97",
-    "timestamp": "2026-12-18T04:59:16.802Z",
     "strategy": ".content-card__main"
   }
 ];
