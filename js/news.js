@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T05:13:59.685Z
+// Last updated: 2026-12-18T05:29:33.477Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "觀塘凱滙會所引入AI健康科技　提供防跌測試、非觸式健康評估服務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210586262335918080106245.jpeg/nXHdTAXGt_Lmxy80TL5mQ34oHlqylSyhG_YRaRv2EWk?v=w1920r16_9",
+    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423340/%E8%A7%80%E5%A1%98%E5%87%B1%E6%BB%99%E6%9C%83%E6%89%80%E5%BC%95%E5%85%A5ai%E5%81%A5%E5%BA%B7%E7%A7%91%E6%8A%80-%E6%8F%90%E4%BE%9B%E9%98%B2%E8%B7%8C%E6%B8%AC%E8%A9%A6-%E9%9D%9E%E8%A7%B8%E5%BC%8F%E5%81%A5%E5%BA%B7%E8%A9%95%E4%BC%B0%E6%9C%8D%E5%8B%99",
+    "timestamp": "2026-12-18T05:29:33.477Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "洪泳城扮張保仔驚現IShowSpeed直播　破5萬人睇衝出國際",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210245933804032000594807.png/QWY3Xi-JRX-jYDJD9dGXt8pamn_cTryTZD83mmQ_N5o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422917/2-4%E5%84%84%E6%97%A5%E5%9C%93%E9%81%BA%E7%94%A2%E5%85%A8%E7%95%99%E5%85%92%E5%A6%BB1%E8%9A%8A%E9%83%BD%E7%84%A1-%E5%85%A5%E8%B4%85%E5%A4%AB%E9%9A%B1%E5%BF%8D25%E5%B9%B4-%E9%81%BA%E5%9B%91%E9%99%84%E8%A8%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
     "timestamp": "2026-12-17T23:18:06.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本電視台直播大炒車　女主播與男同事拔大蘿蔔惹無限遐想｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210416397138530304356429.jpeg/zjYj5xJAXIumpQyW2roXSIUzO0Rdsdxp2NlVLNjZVSw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423185/%E6%97%A5%E6%9C%AC%E9%9B%BB%E8%A6%96%E5%8F%B0%E7%9B%B4%E6%92%AD%E5%A4%A7%E7%82%92%E8%BB%8A-%E5%A5%B3%E4%B8%BB%E6%92%AD%E8%88%87%E7%94%B7%E5%90%8C%E4%BA%8B%E6%8B%94%E5%A4%A7%E8%98%BF%E8%94%94%E6%83%B9%E7%84%A1%E9%99%90%E9%81%90%E6%83%B3-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-17T22:44:52.864Z",
     "strategy": ".content-card__main"
   }
 ];
