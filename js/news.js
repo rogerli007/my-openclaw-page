@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T01:59:00.638Z
+// Last updated: 2026-12-18T02:22:27.753Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北京稱特朗普不支持台領袖　美國務院：言論不準確　對台政策未變",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209781139498078208172648.jpeg/IwiZ5Vk-PllkWEzf46N_AWHNJ-6CdNBwT31rek99a3o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423232/%E5%8C%97%E4%BA%AC%E7%A8%B1%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E9%A0%98%E8%A2%96-%E7%BE%8E%E5%9C%8B%E5%8B%99%E9%99%A2-%E8%A8%80%E8%AB%96%E4%B8%8D%E6%BA%96%E7%A2%BA-%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E6%9C%AA%E8%AE%8A",
+    "timestamp": "2026-12-18T02:22:27.753Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《哈利波特》影劇兩版開播對比：新版鐵三角石內卜選角誰最還原？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210427534345244672964752.jpeg/k_EsJqt59BZOXAUesHChAtu7xBBbcyY7ONkRMQLZETE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423195/%E6%B2%B9%E5%A1%98%E6%B2%B9%E7%BE%8E%E8%8B%91%E6%A2%AF%E9%96%93%E7%B4%99%E7%9A%AE%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E8%AA%8D%E7%82%BA%E6%9C%89%E5%8F%AF%E7%96%91-%E6%A1%88%E4%BB%B6%E6%9A%AB%E5%88%97%E7%B8%B1%E7%81%AB",
     "timestamp": "2026-12-17T19:17:46.412Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港仔太白海鮮舫平安？多圖直擊中山船廠現況　正拆綠色瓦頂翻新",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210423534136856576472013.jpeg/2KcY2rKfJcn-wvLdFtIsFC1rAQ80E4dKcnBJpnJwSaY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423193/%E9%A6%99%E6%B8%AF%E4%BB%94%E5%A4%AA%E7%99%BD%E6%B5%B7%E9%AE%AE%E8%88%AB%E5%B9%B3%E5%AE%89-%E5%A4%9A%E5%9C%96%E7%9B%B4%E6%93%8A%E4%B8%AD%E5%B1%B1%E8%88%B9%E5%BB%A0%E7%8F%BE%E6%B3%81-%E6%AD%A3%E6%8B%86%E7%B6%A0%E8%89%B2%E7%93%A6%E9%A0%82%E7%BF%BB%E6%96%B0",
-    "timestamp": "2026-12-17T18:58:56.646Z",
     "strategy": ".content-card__main"
   }
 ];
