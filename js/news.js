@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T04:20:38.444Z
+// Last updated: 2026-12-18T04:45:58.146Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港青失業率升至8.5%！LinkedIn CEO四招求職勝利術　AI改CV易被篩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209193178754715648761489.jpeg/gwtiJGXUyppK1FrTcWtbMIoJfyLvtLsDhJq3cYSat3E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60421708/%E6%B8%AF%E9%9D%92%E5%A4%B1%E6%A5%AD%E7%8E%87%E5%8D%87%E8%87%B38-5-linkedin-ceo%E5%9B%9B%E6%8B%9B%E6%B1%82%E8%81%B7%E5%8B%9D%E5%88%A9%E8%A1%93-ai%E6%94%B9cv%E6%98%93%E8%A2%AB%E7%AF%A9",
+    "timestamp": "2026-12-18T04:45:58.146Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "男星榮梓杉涉強姦被刑拘事業全面急凍　七人車撞孕婦傳聞再成焦點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210273067960373248703146.png/ugDHl_JBB0Z4l78moAUNiUnp41tduRySxlKl0cZSpdE",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422638/%E7%9C%9F%E5%AF%A6%E7%89%88gta-%E6%BE%B3%E7%94%B7%E6%94%9C%E5%AE%B6%E4%BA%BA%E8%B3%9E%E8%81%96%E8%AA%95%E7%87%88%E9%81%AD%E6%9A%B4%E6%89%93-%E6%B1%BD%E8%BB%8A%E9%80%A382%E6%AD%B2%E6%AF%8D%E8%A2%AB%E4%B8%80%E4%BD%B5%E5%8A%AB%E8%B5%B0",
     "timestamp": "2026-12-17T22:17:20.615Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "貝森特：不會對中國出售比英偉達H200先進晶片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210434229637222400092536.jpeg/rH4RwFnbgCGOzfscpsyCmZXsatda4WxfdMXG-3TFxvs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423196/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E4%B8%8D%E6%9C%83%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%94%AE%E6%AF%94%E8%8B%B1%E5%81%89%E9%81%94h200%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87",
-    "timestamp": "2026-12-17T21:59:01.969Z",
     "strategy": ".content-card__main"
   }
 ];
