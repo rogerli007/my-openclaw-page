@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T02:45:11.474Z
+// Last updated: 2026-12-18T02:59:06.498Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國會議員追問黃仁勳涉國安風險　盧特尼克：應對他進行調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210443978512535552514683.jpeg/cLT15vs9WUwX-uOeDEF32wg2lob3k6FRf0WMFH9FjBQ?v=w1920",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423257/%E7%BE%8E%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E8%BF%BD%E5%95%8F%E9%BB%83%E4%BB%81%E5%8B%B3%E6%B6%89%E5%9C%8B%E5%AE%89%E9%A2%A8%E9%9A%AA-%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E6%87%89%E5%B0%8D%E4%BB%96%E9%80%B2%E8%A1%8C%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-18T02:59:06.498Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美晶片禁令擬升級！將強制植入追蹤器　流入中國即自動「熄掣」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210444639002169344617539.jpeg/TDRzDMOiOpxW6KMW8Ppu2psir9xaKI3WnDQO1Zw0DtU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423194/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E7%A8%B1%E6%96%99%E9%BB%83%E6%A8%82%E5%B0%87%E8%A2%AB%E8%A8%B4-%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7%E4%B8%8D%E7%9F%A5%E6%83%85-%E6%B2%92%E6%8E%88%E6%AC%8A%E9%96%A3%E5%93%A1%E6%8A%AB%E9%9C%B2%E8%B3%87%E8%A8%8A",
     "timestamp": "2026-12-17T20:18:58.182Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海洋公園50周年｜港人專享50元特惠門票今午4時開售　附搶票連結",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210431539364499456193546.jpeg/W4fErsO3_NbopvO5Po3Q4LObvZClSVoOdwAgh1IAIIc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423197/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4-%E6%B8%AF%E4%BA%BA%E5%B0%88%E4%BA%AB50%E5%85%83%E7%89%B9%E6%83%A0%E9%96%80%E7%A5%A8%E4%BB%8A%E5%8D%884%E6%99%82%E9%96%8B%E5%94%AE-%E9%99%84%E6%90%B6%E7%A5%A8%E9%80%A3%E7%B5%90",
-    "timestamp": "2026-12-17T19:53:27.842Z",
     "strategy": ".content-card__main"
   }
 ];
