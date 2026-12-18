@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T01:20:44.107Z
+// Last updated: 2026-12-18T01:31:24.650Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "盧特尼克：美國暫停一項出口管制　換取中國繼續供應稀土",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387015263064064437256.jpeg/nRRkoqwcOh64A9V6rdddrEYNLz7IgE68E6EbnhOhG54?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423217/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%9C%8B%E6%9A%AB%E5%81%9C%E4%B8%80%E9%A0%85%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%8F%9B%E5%8F%96%E4%B8%AD%E5%9C%8B%E7%B9%BC%E7%BA%8C%E4%BE%9B%E6%87%89%E7%A8%80%E5%9C%9F",
+    "timestamp": "2026-12-18T01:31:24.650Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盧特尼克：美國暫停一項出口管制　換取中國繼續供應稀土",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210419737574510592079824.jpeg/ogA3Z_zpt1g_xjI-OuJ3mlZahkqfvVWvV9H3LVfR9y0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423183/%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E6%B1%BA%E5%85%AC%E9%96%8B%E6%84%9B%E6%BD%91%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%B3%95%E6%A1%88-%E7%9C%BE%E8%AD%B0%E9%99%A2%E5%A4%A7%E6%AF%94%E6%95%B8%E6%8E%A8%E7%BF%BB%E7%B8%BD%E7%B5%B1%E5%90%A6%E6%B1%BA",
     "timestamp": "2026-12-17T18:45:21.058Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "機場T2英籍華裔男從後猛撲　50歲女頭傷送院　警到場拘36歲男",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210402937386307584756019.jpeg/CaFL6FI07TxuSYwpuQj3NG_TM7Jg6C5uVoMFyFaDBcg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423186/%E6%A9%9F%E5%A0%B4t2%E8%8B%B1%E7%B1%8D%E8%8F%AF%E8%A3%94%E7%94%B7%E5%BE%9E%E5%BE%8C%E7%8C%9B%E6%92%B2-50%E6%AD%B2%E5%A5%B3%E9%A0%AD%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E5%88%B0%E5%A0%B4%E6%8B%9836%E6%AD%B2%E7%94%B7",
-    "timestamp": "2026-12-17T18:30:00.239Z",
     "strategy": ".content-card__main"
   }
 ];
