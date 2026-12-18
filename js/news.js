@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T21:17:50.538Z
+// Last updated: 2026-12-18T21:29:33.501Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新田交匯處私家車撞欄　39歲男司機「吹爆波」　涉醉駕被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210821206131871744705863.jpeg/fknEfPD9A6e8FUuqt0karQQrPrwiS90ssWLVioti1Yo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423606/%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84-39%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-18T21:29:33.501Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新田交匯處私家車撞欄　39歲男司機「吹爆波」　涉醉駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210713922995228672610283.jpeg/atNlaPKRePI34C-52BKP53bqa-AEu1nYsurGJbLqxiU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423572/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E5%90%B3%E5%8D%93%E7%BE%B2%E5%B9%AB%E6%A8%82%E6%98%93%E7%8E%B2%E6%8B%8E%E6%89%8B%E8%A2%8B-%E8%AD%B7%E8%88%AA%E6%A8%82%E5%B0%8F%E5%A7%90%E6%90%B5%E8%8B%97%E5%83%91%E5%81%89%E8%81%9A%E8%88%8A",
     "timestamp": "2026-12-18T13:59:00.653Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Twins演唱會｜首度挑戰Sidetrack冷門歌單　掀全場回憶殺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210709469709733888816705.jpeg/rZ-narrSCZUn8IZOaD-MmOZlynjP_6GTuN4B943eAfc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423570/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E9%A6%96%E5%BA%A6%E6%8C%91%E6%88%B0sidetrack%E5%86%B7%E9%96%80%E6%AD%8C%E5%96%AE-%E6%8E%80%E5%85%A8%E5%A0%B4%E5%9B%9E%E6%86%B6%E6%AE%BA",
-    "timestamp": "2026-12-18T13:45:54.301Z",
     "strategy": ".content-card__main"
   }
 ];
