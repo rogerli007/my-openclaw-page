@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T19:29:32.670Z
+// Last updated: 2026-12-18T19:44:53.905Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-18T19:44:53.905Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210680814572933120687210.png/LyZN9qEjaHEKFna8NoZAT2dd_zO7wZe9QwnAp0MJwKc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423534/%E8%80%81%E5%AD%97%E8%99%9F%E7%94%84%E6%B2%BE%E8%A8%98%E6%A4%B0%E5%AD%90%E5%91%B3%E9%9B%AA%E7%B3%95%E5%A4%A7%E8%85%B8%E8%8F%8C%E7%BE%A4%E8%B6%85%E6%A8%991-4%E5%80%8D-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E7%B1%B2%E5%B8%82%E6%B0%91%E5%8B%BF%E5%90%83",
     "timestamp": "2026-12-18T12:58:50.609Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "彭博︰中信資本擬急售麥當勞中國股權還債",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/934211/org/f965c49bebc7d2806f9ac89f5a97e3a4.jpg/vBMylvC9LxbC8w_COc0iriwOI02DQE4giozBcIqMwXA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423554/%E5%BD%AD%E5%8D%9A-%E4%B8%AD%E4%BF%A1%E8%B3%87%E6%9C%AC%E6%93%AC%E6%80%A5%E5%94%AE%E9%BA%A5%E7%95%B6%E5%8B%9E%E4%B8%AD%E5%9C%8B%E8%82%A1%E6%AC%8A%E9%82%84%E5%82%B5",
-    "timestamp": "2026-12-18T12:47:26.544Z",
     "strategy": ".content-card__main"
   }
 ];
