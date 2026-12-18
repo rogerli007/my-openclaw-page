@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T15:29:29.788Z
+// Last updated: 2026-12-18T15:44:53.096Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華演唱會丨20場完整歌單全曝光　首唱新歌尾聲藏神秘彩蛋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210695373337661440628075.jpeg/lU5AJBXQM3y4VyXz7sFY0hu3lIXMxjNSK3_kBit_5AY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423551/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-20%E5%A0%B4%E5%AE%8C%E6%95%B4%E6%AD%8C%E5%96%AE%E5%85%A8%E6%9B%9D%E5%85%89-%E9%A6%96%E5%94%B1%E6%96%B0%E6%AD%8C%E5%B0%BE%E8%81%B2%E8%97%8F%E7%A5%9E%E7%A7%98%E5%BD%A9%E8%9B%8B",
+    "timestamp": "2026-12-18T15:44:53.096Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華演唱會丨20場完整歌單全曝光　首唱新歌尾聲藏神秘彩蛋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260911/1175200798896820224741602.jpeg/AaQUanHN2ccfW0HXIZpz1fOCuu8X5vazHPufRBz7n0Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423468/%E6%97%A5%E6%9C%AC%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%88%86%E7%96%91%E8%99%90%E6%AD%BB%E6%A1%88-%E9%98%B2%E7%9B%B8%E5%B0%8F%E6%B3%89%E9%80%B2%E6%AC%A1%E9%83%8E%E5%8F%97%E5%A3%93-%E8%AA%8D3%E6%AC%A1%E9%80%9A%E5%A0%B1%E5%83%85%E9%9D%A0%E9%9B%BB%E9%83%B5",
     "timestamp": "2026-12-18T09:45:27.149Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "China GT上海站撞車起火　官方通報承辦公司漏做消防演練罰￥50萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210644183929327616490365.jpeg/tjNAURrylLU2s_Vt7tJ_pGiOB15usXzsJlRGIiZURiI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423474/china-gt%E4%B8%8A%E6%B5%B7%E7%AB%99%E6%92%9E%E8%BB%8A%E8%B5%B7%E7%81%AB-%E5%AE%98%E6%96%B9%E9%80%9A%E5%A0%B1%E6%89%BF%E8%BE%A6%E5%85%AC%E5%8F%B8%E6%BC%8F%E5%81%9A%E6%B6%88%E9%98%B2%E6%BC%94%E7%B7%B4%E7%BD%B0-50%E8%90%AC",
-    "timestamp": "2026-12-18T09:20:08.039Z",
     "strategy": ".content-card__main"
   }
 ];
