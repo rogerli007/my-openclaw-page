@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T12:47:26.544Z
+// Last updated: 2026-12-18T12:58:50.609Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "老字號甄沾記椰子味雪糕大腸菌群超標1.4倍　食安中心籲市民勿吃",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210680814572933120687210.png/LyZN9qEjaHEKFna8NoZAT2dd_zO7wZe9QwnAp0MJwKc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423534/%E8%80%81%E5%AD%97%E8%99%9F%E7%94%84%E6%B2%BE%E8%A8%98%E6%A4%B0%E5%AD%90%E5%91%B3%E9%9B%AA%E7%B3%95%E5%A4%A7%E8%85%B8%E8%8F%8C%E7%BE%A4%E8%B6%85%E6%A8%991-4%E5%80%8D-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E7%B1%B2%E5%B8%82%E6%B0%91%E5%8B%BF%E5%90%83",
+    "timestamp": "2026-12-18T12:58:50.609Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "彭博︰中信資本擬急售麥當勞中國股權還債",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230329/717598504486178816150329.jpeg/55Irrq1H6T2XV1ly5OYfBQm9_GAznPbYICcC4SAnAuE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423386/%E4%BD%95%E4%BF%8A%E4%BB%81%E8%A2%AB%E5%BE%8B%E5%B8%AB%E7%B4%80%E5%BE%8B%E5%AF%A9%E8%A3%81%E7%B5%84%E5%90%8A%E9%8A%B7%E5%BE%8B%E5%B8%AB%E5%9F%B7%E6%A5%AD%E8%B3%87%E6%A0%BC12%E5%80%8B%E6%9C%88",
     "timestamp": "2026-12-18T07:00:02.770Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黑幫「螞蟻搬家」改裝中港車偷運鬼油入境　檢$73.7萬油拘10男",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210601013602422784976418.jpeg/Tqmxi_Ifb1uZr3qHJXxiGrOh8jLV6368CO8xagjvMWo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423336/%E9%BB%91%E5%B9%AB-%E8%9E%9E%E8%9F%BB%E6%90%AC%E5%AE%B6-%E6%94%B9%E8%A3%9D%E4%B8%AD%E6%B8%AF%E8%BB%8A%E5%81%B7%E9%81%8B%E9%AC%BC%E6%B2%B9%E5%85%A5%E5%A2%83-%E6%AA%A2-73-7%E8%90%AC%E6%B2%B9%E6%8B%9810%E7%94%B7",
-    "timestamp": "2026-12-18T06:41:20.805Z",
     "strategy": ".content-card__main"
   }
 ];
