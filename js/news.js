@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T06:25:15.970Z
+// Last updated: 2026-12-18T06:41:20.805Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黑幫「螞蟻搬家」改裝中港車偷運鬼油入境　檢$73.7萬油拘10男",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210601013602422784976418.jpeg/Tqmxi_Ifb1uZr3qHJXxiGrOh8jLV6368CO8xagjvMWo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423336/%E9%BB%91%E5%B9%AB-%E8%9E%9E%E8%9F%BB%E6%90%AC%E5%AE%B6-%E6%94%B9%E8%A3%9D%E4%B8%AD%E6%B8%AF%E8%BB%8A%E5%81%B7%E9%81%8B%E9%AC%BC%E6%B2%B9%E5%85%A5%E5%A2%83-%E6%AA%A2-73-7%E8%90%AC%E6%B2%B9%E6%8B%9810%E7%94%B7",
+    "timestamp": "2026-12-18T06:41:20.805Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "洪水橋綠色智運系統西線展開招標　撥一住宅地補貼　料2031年通車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423200/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E5%A4%96%E5%AA%92-%E5%85%A8%E7%A8%8B%E5%8D%B8%E8%B2%AC%E8%B2%9D%E6%A3%AE%E7%89%B9-%E6%A0%BC%E9%87%8C%E7%88%BE%E7%AD%89%E4%BA%BA",
     "timestamp": "2026-12-18T00:53:55.061Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "盧特尼克聽證會　外媒：全程卸責貝森特、格里爾等人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423200/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E5%A4%96%E5%AA%92-%E5%85%A8%E7%A8%8B%E5%8D%B8%E8%B2%AC%E8%B2%9D%E6%A3%AE%E7%89%B9-%E6%A0%BC%E9%87%8C%E7%88%BE%E7%AD%89%E4%BA%BA",
-    "timestamp": "2026-12-18T00:33:32.932Z",
     "strategy": ".content-card__main"
   }
 ];
