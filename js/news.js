@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T12:22:54.623Z
+// Last updated: 2026-12-18T12:36:38.338Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冬取暖片單｜6部頂級治癒內地劇推薦　劉亦菲井柏然陪你慢下來",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210612338953031680641875.png/CnwnlxBqCRItZdPq9uaT4wvr7qNEOw7zs7NdarOzXWo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423327/%E5%AF%92%E5%86%AC%E5%8F%96%E6%9A%96%E7%89%87%E5%96%AE-6%E9%83%A8%E9%A0%82%E7%B4%9A%E6%B2%BB%E7%99%92%E5%85%A7%E5%9C%B0%E5%8A%87%E6%8E%A8%E8%96%A6-%E5%8A%89%E4%BA%A6%E8%8F%B2%E4%BA%95%E6%9F%8F%E7%84%B6%E9%99%AA%E4%BD%A0%E6%85%A2%E4%B8%8B%E4%BE%86",
+    "timestamp": "2026-12-18T12:36:38.338Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩件Carhartt古著改成Birkin!水行俠Jason Momoa街拍曝光特製袋款",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210584060599078912506489.png/xm303VHkGfRiAQhNLxMlbVVS5d6xy28CzpHjo86R46M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423351/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%B6%A0%E8%89%B2%E6%99%BA%E9%81%8B%E7%B3%BB%E7%B5%B1%E8%A5%BF%E7%B7%9A%E5%B1%95%E9%96%8B%E6%8B%9B%E6%A8%99-%E6%92%A5%E4%B8%80%E4%BD%8F%E5%AE%85%E5%9C%B0%E8%A3%9C%E8%B2%BC-%E6%96%992031%E5%B9%B4%E9%80%9A%E8%BB%8A",
     "timestamp": "2026-12-18T06:25:15.970Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阮嘉敏目擊柴犬被撞死怒斥司機　無人認領自費辦喪禮送最後一程",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210415502040502272910372.jpeg/U-cY1epjVtvO8b_uHZskWNobSxb-SWN26v_9WOr__Vg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423188/%E9%98%AE%E5%98%89%E6%95%8F%E7%9B%AE%E6%93%8A%E6%9F%B4%E7%8A%AC%E8%A2%AB%E6%92%9E%E6%AD%BB%E6%80%92%E6%96%A5%E5%8F%B8%E6%A9%9F-%E7%84%A1%E4%BA%BA%E8%AA%8D%E9%A0%98%E8%87%AA%E8%B2%BB%E8%BE%A6%E5%96%AA%E7%A6%AE%E9%80%81%E6%9C%80%E5%BE%8C%E4%B8%80%E7%A8%8B",
-    "timestamp": "2026-12-18T05:58:57.507Z",
     "strategy": ".content-card__main"
   }
 ];
