@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T11:29:26.663Z
+// Last updated: 2026-12-18T11:45:00.823Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "猴痘｜36歲獨居男生殖器官現皮疹證感染　潛伏期內曾與兩男性接觸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207073538633109504012893.jpeg/7VfRAQwnxFyJQ-8fXZtk0Srt3Gj3bMjCYS2GtWEthrU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423531/%E7%8C%B4%E7%97%98-36%E6%AD%B2%E7%8D%A8%E5%B1%85%E7%94%B7%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98%E7%8F%BE%E7%9A%AE%E7%96%B9%E8%AD%89%E6%84%9F%E6%9F%93-%E6%BD%9B%E4%BC%8F%E6%9C%9F%E5%85%A7%E6%9B%BE%E8%88%87%E5%85%A9%E7%94%B7%E6%80%A7%E6%8E%A5%E8%A7%B8",
+    "timestamp": "2026-12-18T11:45:00.823Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐約地鐵2少年持刀搶劫致男乘客縫18針　被捕後獲監督釋放惹議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210586262335918080106245.jpeg/nXHdTAXGt_Lmxy80TL5mQ34oHlqylSyhG_YRaRv2EWk?v=w1920r16_9",
     "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423340/%E8%A7%80%E5%A1%98%E5%87%B1%E6%BB%99%E6%9C%83%E6%89%80%E5%BC%95%E5%85%A5ai%E5%81%A5%E5%BA%B7%E7%A7%91%E6%8A%80-%E6%8F%90%E4%BE%9B%E9%98%B2%E8%B7%8C%E6%B8%AC%E8%A9%A6-%E9%9D%9E%E8%A7%B8%E5%BC%8F%E5%81%A5%E5%BA%B7%E8%A9%95%E4%BC%B0%E6%9C%8D%E5%8B%99",
     "timestamp": "2026-12-18T05:29:33.477Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "洪泳城扮張保仔驚現IShowSpeed直播　破5萬人睇衝出國際",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210579799240609792516480.jpeg/4eagZWoBewGPpFNYfjMYZz16cUVTU80t1FTcPNRU3Dw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423343/%E6%B4%AA%E6%B3%B3%E5%9F%8E%E6%89%AE%E5%BC%B5%E4%BF%9D%E4%BB%94%E9%A9%9A%E7%8F%BEishowspeed%E7%9B%B4%E6%92%AD-%E7%A0%B45%E8%90%AC%E4%BA%BA%E7%9D%87%E8%A1%9D%E5%87%BA%E5%9C%8B%E9%9A%9B",
-    "timestamp": "2026-12-18T05:13:59.685Z",
     "strategy": ".content-card__main"
   }
 ];
