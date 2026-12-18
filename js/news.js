@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T05:58:57.507Z
+// Last updated: 2026-12-18T06:25:15.970Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洪水橋綠色智運系統西線展開招標　撥一住宅地補貼　料2031年通車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210584060599078912506489.png/xm303VHkGfRiAQhNLxMlbVVS5d6xy28CzpHjo86R46M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423351/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%B6%A0%E8%89%B2%E6%99%BA%E9%81%8B%E7%B3%BB%E7%B5%B1%E8%A5%BF%E7%B7%9A%E5%B1%95%E9%96%8B%E6%8B%9B%E6%A8%99-%E6%92%A5%E4%B8%80%E4%BD%8F%E5%AE%85%E5%9C%B0%E8%A3%9C%E8%B2%BC-%E6%96%992031%E5%B9%B4%E9%80%9A%E8%BB%8A",
+    "timestamp": "2026-12-18T06:25:15.970Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阮嘉敏目擊柴犬被撞死怒斥司機　無人認領自費辦喪禮送最後一程",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423200/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E5%A4%96%E5%AA%92-%E5%85%A8%E7%A8%8B%E5%8D%B8%E8%B2%AC%E8%B2%9D%E6%A3%AE%E7%89%B9-%E6%A0%BC%E9%87%8C%E7%88%BE%E7%AD%89%E4%BA%BA",
     "timestamp": "2026-12-18T00:33:32.932Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "柬埔寨吸中資廠家進駐　中銀香港劉錚︰企業需面對文化差異等挑戰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207379878635114496754068.jpeg/ymXZuY_4C5UzpRlCH85nG2VgMjvHaORaSAQKj0gECo8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60420012/%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%90%B8%E4%B8%AD%E8%B3%87%E5%BB%A0%E5%AE%B6%E9%80%B2%E9%A7%90-%E4%B8%AD%E9%8A%80%E9%A6%99%E6%B8%AF%E5%8A%89%E9%8C%9A-%E4%BC%81%E6%A5%AD%E9%9C%80%E9%9D%A2%E5%B0%8D%E6%96%87%E5%8C%96%E5%B7%AE%E7%95%B0%E7%AD%89%E6%8C%91%E6%88%B0",
-    "timestamp": "2026-12-17T23:44:37.076Z",
     "strategy": ".content-card__main"
   }
 ];
