@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T02:34:20.812Z
+// Last updated: 2026-12-18T02:45:11.474Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美晶片禁令擬升級！將強制植入追蹤器　流入中國即自動「熄掣」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423231/%E7%BE%8E%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E6%93%AC%E5%8D%87%E7%B4%9A-%E5%B0%87%E5%BC%B7%E5%88%B6%E6%A4%8D%E5%85%A5%E8%BF%BD%E8%B9%A4%E5%99%A8-%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%8D%B3%E8%87%AA%E5%8B%95-%E7%86%84%E6%8E%A3",
+    "timestamp": "2026-12-18T02:45:11.474Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜屋頂韓國人：華人不能只顧賺錢　須用選票發聲｜01訪問",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210431539364499456193546.jpeg/W4fErsO3_NbopvO5Po3Q4LObvZClSVoOdwAgh1IAIIc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423197/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4-%E6%B8%AF%E4%BA%BA%E5%B0%88%E4%BA%AB50%E5%85%83%E7%89%B9%E6%83%A0%E9%96%80%E7%A5%A8%E4%BB%8A%E5%8D%884%E6%99%82%E9%96%8B%E5%94%AE-%E9%99%84%E6%90%B6%E7%A5%A8%E9%80%A3%E7%B5%90",
     "timestamp": "2026-12-17T19:53:27.842Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "海洋公園50周年｜港人專享50元特惠門票今午4時開售　附搶票連結",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210431539364499456193546.jpeg/W4fErsO3_NbopvO5Po3Q4LObvZClSVoOdwAgh1IAIIc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423197/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4-%E6%B8%AF%E4%BA%BA%E5%B0%88%E4%BA%AB50%E5%85%83%E7%89%B9%E6%83%A0%E9%96%80%E7%A5%A8%E4%BB%8A%E5%8D%884%E6%99%82%E9%96%8B%E5%94%AE-%E9%99%84%E6%90%B6%E7%A5%A8%E9%80%A3%E7%B5%90",
-    "timestamp": "2026-12-17T19:45:04.640Z",
     "strategy": ".content-card__main"
   }
 ];
