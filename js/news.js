@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T17:59:09.459Z
+// Last updated: 2026-12-18T18:45:11.546Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "醫委會｜政府新委任13名委員包括高拔陞劉澤星等　蔡堅陳沛然出局",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260825/1168955255883304960914672.jpeg/w9Ylv4N0wYfaFpU8xEPI_EBUiAVDpgqGfX8CfH1_Anw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423584/%E9%86%AB%E5%A7%94%E6%9C%83-%E6%94%BF%E5%BA%9C%E6%96%B0%E5%A7%94%E4%BB%BB13%E5%90%8D%E5%A7%94%E5%93%A1%E5%8C%85%E6%8B%AC%E9%AB%98%E6%8B%94%E9%99%9E%E5%8A%89%E6%BE%A4%E6%98%9F%E7%AD%89-%E8%94%A1%E5%A0%85%E9%99%B3%E6%B2%9B%E7%84%B6%E5%87%BA%E5%B1%80",
+    "timestamp": "2026-12-18T18:45:11.546Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙丘瀚戰3｜內地突煞停優先場　疑因戲服靈感涉達賴喇嘛恐要撤檔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210664447727636480763895.jpeg/Zq-KlBcyyTeNWn5u6oLlC28q_YMKqxf3F1uFuBdbhbg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60423333/%E5%85%A9%E4%BB%B6carhartt%E5%8F%A4%E8%91%97%E6%94%B9%E6%88%90birkin-%E6%B0%B4%E8%A1%8C%E4%BF%A0jason-momoa%E8%A1%97%E6%8B%8D%E6%9B%9D%E5%85%89%E7%89%B9%E8%A3%BD%E8%A2%8B%E6%AC%BE",
     "timestamp": "2026-12-18T12:22:54.623Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "58萬港元的生日禮物！台灣實況主Ray贈Chrome Hearts勞力士予好友",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210676253271527424876340.jpeg/nx-ucvpbDNwsd8RqLpb2-ipcYWVX87P0rbPDS62zw0s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60423285/58%E8%90%AC%E6%B8%AF%E5%85%83%E7%9A%84%E7%94%9F%E6%97%A5%E7%A6%AE%E7%89%A9-%E5%8F%B0%E7%81%A3%E5%AF%A6%E6%B3%81%E4%B8%BBray%E8%B4%88chrome-hearts%E5%8B%9E%E5%8A%9B%E5%A3%AB%E4%BA%88%E5%A5%BD%E5%8F%8B",
-    "timestamp": "2026-12-18T11:59:03.232Z",
     "strategy": ".content-card__main"
   }
 ];
