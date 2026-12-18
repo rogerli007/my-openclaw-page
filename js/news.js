@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T14:44:34.587Z
+// Last updated: 2026-12-18T15:29:29.788Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華演唱會丨20場完整歌單全曝光　首唱新歌尾聲藏神秘彩蛋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210695373337661440628075.jpeg/lU5AJBXQM3y4VyXz7sFY0hu3lIXMxjNSK3_kBit_5AY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423551/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-20%E5%A0%B4%E5%AE%8C%E6%95%B4%E6%AD%8C%E5%96%AE%E5%85%A8%E6%9B%9D%E5%85%89-%E9%A6%96%E5%94%B1%E6%96%B0%E6%AD%8C%E5%B0%BE%E8%81%B2%E8%97%8F%E7%A5%9E%E7%A7%98%E5%BD%A9%E8%9B%8B",
+    "timestamp": "2026-12-18T15:29:29.788Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓亞航空38年謝幕｜朴珠美、韓佳人等多代女神曬舊制服代言照道別",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210644183929327616490365.jpeg/tjNAURrylLU2s_Vt7tJ_pGiOB15usXzsJlRGIiZURiI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423474/china-gt%E4%B8%8A%E6%B5%B7%E7%AB%99%E6%92%9E%E8%BB%8A%E8%B5%B7%E7%81%AB-%E5%AE%98%E6%96%B9%E9%80%9A%E5%A0%B1%E6%89%BF%E8%BE%A6%E5%85%AC%E5%8F%B8%E6%BC%8F%E5%81%9A%E6%B6%88%E9%98%B2%E6%BC%94%E7%B7%B4%E7%BD%B0-50%E8%90%AC",
     "timestamp": "2026-12-18T09:20:08.039Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Steam 2026冬特30款必買遊戲清單｜一折大作、史低價新作HK$11起",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210629250827161600649275.jpeg/KGRL07QprQRNvs-Of7IfnOcObZgVz-XHX31vsV99b7E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60423396/steam-2026%E5%86%AC%E7%89%B930%E6%AC%BE%E5%BF%85%E8%B2%B7%E9%81%8A%E6%88%B2%E6%B8%85%E5%96%AE-%E4%B8%80%E6%8A%98%E5%A4%A7%E4%BD%9C-%E5%8F%B2%E4%BD%8E%E5%83%B9%E6%96%B0%E4%BD%9Chk-11%E8%B5%B7",
-    "timestamp": "2026-12-18T08:58:57.801Z",
     "strategy": ".content-card__main"
   }
 ];
