@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T08:58:57.801Z
+// Last updated: 2026-12-18T09:20:08.039Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "China GT上海站撞車起火　官方通報承辦公司漏做消防演練罰￥50萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210644183929327616490365.jpeg/tjNAURrylLU2s_Vt7tJ_pGiOB15usXzsJlRGIiZURiI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423474/china-gt%E4%B8%8A%E6%B5%B7%E7%AB%99%E6%92%9E%E8%BB%8A%E8%B5%B7%E7%81%AB-%E5%AE%98%E6%96%B9%E9%80%9A%E5%A0%B1%E6%89%BF%E8%BE%A6%E5%85%AC%E5%8F%B8%E6%BC%8F%E5%81%9A%E6%B6%88%E9%98%B2%E6%BC%94%E7%B7%B4%E7%BD%B0-50%E8%90%AC",
+    "timestamp": "2026-12-18T09:20:08.039Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Steam 2026冬特30款必買遊戲清單｜一折大作、史低價新作HK$11起",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210556383309598720182745.jpeg/V1QvDfTqFpC0ardWYZkk4uyQ7eWghpmm8v6g3_L-oN8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423268/%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6%E8%88%87%E5%8F%A6%E4%B8%80%E7%94%B7%E5%AD%90%E5%90%8C%E8%A2%AB%E6%8D%95-%E4%B8%AD%E6%88%B2%E5%88%AA%E9%99%A4%E9%96%8B%E5%AD%B8%E8%87%B4%E8%BE%AD-%E5%BE%85%E6%92%AD%E5%8A%87%E6%80%A5%E9%99%A4%E5%90%8D",
     "timestamp": "2026-12-18T03:45:47.314Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中環雅盈峰三房5768萬沽　內地客大年初一入市　10個月炒升666萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210550652086784000457601.jpeg/dgKxNOS8GLZWV8y-1kA2sGnHAI9hwRiP2TGg-9kxoPs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423264/%E4%B8%AD%E7%92%B0%E9%9B%85%E7%9B%88%E5%B3%B0%E4%B8%89%E6%88%BF5768%E8%90%AC%E6%B2%BD-%E5%85%A7%E5%9C%B0%E5%AE%A2%E5%A4%A7%E5%B9%B4%E5%88%9D%E4%B8%80%E5%85%A5%E5%B8%82-10%E5%80%8B%E6%9C%88%E7%82%92%E5%8D%87666%E8%90%AC",
-    "timestamp": "2026-12-18T03:21:03.522Z",
     "strategy": ".content-card__main"
   }
 ];
