@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T14:29:48.299Z
+// Last updated: 2026-12-18T14:44:34.587Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓亞航空38年謝幕｜朴珠美、韓佳人等多代女神曬舊制服代言照道別",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210651901746483200631289.png/bwsJt23oNWflhJzzqBSPb4IQqzyh1BWxSlRyukpUcro?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423490/%E9%9F%93%E4%BA%9E%E8%88%AA%E7%A9%BA38%E5%B9%B4%E8%AC%9D%E5%B9%95-%E6%9C%B4%E7%8F%A0%E7%BE%8E-%E9%9F%93%E4%BD%B3%E4%BA%BA%E7%AD%89%E5%A4%9A%E4%BB%A3%E5%A5%B3%E7%A5%9E%E6%9B%AC%E8%88%8A%E5%88%B6%E6%9C%8D%E4%BB%A3%E8%A8%80%E7%85%A7%E9%81%93%E5%88%A5",
+    "timestamp": "2026-12-18T14:44:34.587Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "全國政協主席會議｜劉結一將任發言人　撤｢紅頂｣律師彭靜委員資格",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210629250827161600649275.jpeg/KGRL07QprQRNvs-Of7IfnOcObZgVz-XHX31vsV99b7E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60423396/steam-2026%E5%86%AC%E7%89%B930%E6%AC%BE%E5%BF%85%E8%B2%B7%E9%81%8A%E6%88%B2%E6%B8%85%E5%96%AE-%E4%B8%80%E6%8A%98%E5%A4%A7%E4%BD%9C-%E5%8F%B2%E4%BD%8E%E5%83%B9%E6%96%B0%E4%BD%9Chk-11%E8%B5%B7",
     "timestamp": "2026-12-18T08:58:57.801Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特別天氣提示｜天文台料明晚氣溫跌至約13度　下周日及周一僅10度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206962337261948928314869.jpeg/I_P09JHZMuRQxo6tzta1WoWU8sSTJAb_073Dfva9w34?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423448/%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E6%98%8E%E6%99%9A%E6%B0%A3%E6%BA%AB%E8%B7%8C%E8%87%B3%E7%B4%8413%E5%BA%A6-%E4%B8%8B%E5%91%A8%E6%97%A5%E5%8F%8A%E5%91%A8%E4%B8%80%E5%83%8510%E5%BA%A6",
-    "timestamp": "2026-12-18T08:45:42.244Z",
     "strategy": ".content-card__main"
   }
 ];
