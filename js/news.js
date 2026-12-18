@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T22:29:30.317Z
+// Last updated: 2026-12-18T22:44:47.175Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財葬禮｜大量民眾到場送別　兒子捧牌位伴父親走最後一程",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210843785655750656854160.jpeg/faeScf_PmL55V4vQ7NmMXFeQ1k1R40hQv9ljq7_ZY6s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423603/%E6%A2%81%E5%82%91%E8%B2%A1%E8%91%AC%E7%A6%AE-%E5%A4%A7%E9%87%8F%E6%B0%91%E7%9C%BE%E5%88%B0%E5%A0%B4%E9%80%81%E5%88%A5-%E5%85%92%E5%AD%90%E6%8D%A7%E7%89%8C%E4%BD%8D%E4%BC%B4%E7%88%B6%E8%A6%AA%E8%B5%B0%E6%9C%80%E5%BE%8C%E4%B8%80%E7%A8%8B",
+    "timestamp": "2026-12-18T22:44:47.175Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜今日有幾陣雨兼氣溫下降　晚上市區最低13度　後日跌至10度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210695373337661440628075.jpeg/lU5AJBXQM3y4VyXz7sFY0hu3lIXMxjNSK3_kBit_5AY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423551/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-20%E5%A0%B4%E5%AE%8C%E6%95%B4%E6%AD%8C%E5%96%AE%E5%85%A8%E6%9B%9D%E5%85%89-%E9%A6%96%E5%94%B1%E6%96%B0%E6%AD%8C%E5%B0%BE%E8%81%B2%E8%97%8F%E7%A5%9E%E7%A7%98%E5%BD%A9%E8%9B%8B",
     "timestamp": "2026-12-18T15:44:53.096Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉德華演唱會丨20場完整歌單全曝光　首唱新歌尾聲藏神秘彩蛋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210695373337661440628075.jpeg/lU5AJBXQM3y4VyXz7sFY0hu3lIXMxjNSK3_kBit_5AY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423551/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-20%E5%A0%B4%E5%AE%8C%E6%95%B4%E6%AD%8C%E5%96%AE%E5%85%A8%E6%9B%9D%E5%85%89-%E9%A6%96%E5%94%B1%E6%96%B0%E6%AD%8C%E5%B0%BE%E8%81%B2%E8%97%8F%E7%A5%9E%E7%A7%98%E5%BD%A9%E8%9B%8B",
-    "timestamp": "2026-12-18T15:29:29.788Z",
     "strategy": ".content-card__main"
   }
 ];
