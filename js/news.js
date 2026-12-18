@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T18:45:11.546Z
+// Last updated: 2026-12-18T18:59:10.969Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油麻地兩「室友」噪音問題起爭執　男子大腿中刀受傷　醉男被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210782616488251392872539.jpeg/F-jVweS-6AUfaerSn9aryb1svlRA_TLx5AdQ-t4HUPo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423600/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%85%A9-%E5%AE%A4%E5%8F%8B-%E5%99%AA%E9%9F%B3%E5%95%8F%E9%A1%8C%E8%B5%B7%E7%88%AD%E5%9F%B7-%E7%94%B7%E5%AD%90%E5%A4%A7%E8%85%BF%E4%B8%AD%E5%88%80%E5%8F%97%E5%82%B7-%E9%86%89%E7%94%B7%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-18T18:59:10.969Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "醫委會｜政府新委任13名委員包括高拔陞劉澤星等　蔡堅陳沛然出局",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210612338953031680641875.png/CnwnlxBqCRItZdPq9uaT4wvr7qNEOw7zs7NdarOzXWo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423327/%E5%AF%92%E5%86%AC%E5%8F%96%E6%9A%96%E7%89%87%E5%96%AE-6%E9%83%A8%E9%A0%82%E7%B4%9A%E6%B2%BB%E7%99%92%E5%85%A7%E5%9C%B0%E5%8A%87%E6%8E%A8%E8%96%A6-%E5%8A%89%E4%BA%A6%E8%8F%B2%E4%BA%95%E6%9F%8F%E7%84%B6%E9%99%AA%E4%BD%A0%E6%85%A2%E4%B8%8B%E4%BE%86",
     "timestamp": "2026-12-18T12:36:38.338Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩件Carhartt古著改成Birkin!水行俠Jason Momoa街拍曝光特製袋款",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210664447727636480763895.jpeg/Zq-KlBcyyTeNWn5u6oLlC28q_YMKqxf3F1uFuBdbhbg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60423333/%E5%85%A9%E4%BB%B6carhartt%E5%8F%A4%E8%91%97%E6%94%B9%E6%88%90birkin-%E6%B0%B4%E8%A1%8C%E4%BF%A0jason-momoa%E8%A1%97%E6%8B%8D%E6%9B%9D%E5%85%89%E7%89%B9%E8%A3%BD%E8%A2%8B%E6%AC%BE",
-    "timestamp": "2026-12-18T12:22:54.623Z",
     "strategy": ".content-card__main"
   }
 ];
