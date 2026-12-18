@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T12:36:38.338Z
+// Last updated: 2026-12-18T12:47:26.544Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "彭博︰中信資本擬急售麥當勞中國股權還債",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/934211/org/f965c49bebc7d2806f9ac89f5a97e3a4.jpg/vBMylvC9LxbC8w_COc0iriwOI02DQE4giozBcIqMwXA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423554/%E5%BD%AD%E5%8D%9A-%E4%B8%AD%E4%BF%A1%E8%B3%87%E6%9C%AC%E6%93%AC%E6%80%A5%E5%94%AE%E9%BA%A5%E7%95%B6%E5%8B%9E%E4%B8%AD%E5%9C%8B%E8%82%A1%E6%AC%8A%E9%82%84%E5%82%B5",
+    "timestamp": "2026-12-18T12:47:26.544Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冬取暖片單｜6部頂級治癒內地劇推薦　劉亦菲井柏然陪你慢下來",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210601013602422784976418.jpeg/Tqmxi_Ifb1uZr3qHJXxiGrOh8jLV6368CO8xagjvMWo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423336/%E9%BB%91%E5%B9%AB-%E8%9E%9E%E8%9F%BB%E6%90%AC%E5%AE%B6-%E6%94%B9%E8%A3%9D%E4%B8%AD%E6%B8%AF%E8%BB%8A%E5%81%B7%E9%81%8B%E9%AC%BC%E6%B2%B9%E5%85%A5%E5%A2%83-%E6%AA%A2-73-7%E8%90%AC%E6%B2%B9%E6%8B%9810%E7%94%B7",
     "timestamp": "2026-12-18T06:41:20.805Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "洪水橋綠色智運系統西線展開招標　撥一住宅地補貼　料2031年通車",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210584060599078912506489.png/xm303VHkGfRiAQhNLxMlbVVS5d6xy28CzpHjo86R46M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423351/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%B6%A0%E8%89%B2%E6%99%BA%E9%81%8B%E7%B3%BB%E7%B5%B1%E8%A5%BF%E7%B7%9A%E5%B1%95%E9%96%8B%E6%8B%9B%E6%A8%99-%E6%92%A5%E4%B8%80%E4%BD%8F%E5%AE%85%E5%9C%B0%E8%A3%9C%E8%B2%BC-%E6%96%992031%E5%B9%B4%E9%80%9A%E8%BB%8A",
-    "timestamp": "2026-12-18T06:25:15.970Z",
     "strategy": ".content-card__main"
   }
 ];
