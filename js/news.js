@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T06:41:20.805Z
+// Last updated: 2026-12-18T07:00:02.770Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何俊仁被律師紀律審裁組吊銷律師執業資格12個月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230329/717598504486178816150329.jpeg/55Irrq1H6T2XV1ly5OYfBQm9_GAznPbYICcC4SAnAuE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423386/%E4%BD%95%E4%BF%8A%E4%BB%81%E8%A2%AB%E5%BE%8B%E5%B8%AB%E7%B4%80%E5%BE%8B%E5%AF%A9%E8%A3%81%E7%B5%84%E5%90%8A%E9%8A%B7%E5%BE%8B%E5%B8%AB%E5%9F%B7%E6%A5%AD%E8%B3%87%E6%A0%BC12%E5%80%8B%E6%9C%88",
+    "timestamp": "2026-12-18T07:00:02.770Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黑幫「螞蟻搬家」改裝中港車偷運鬼油入境　檢$73.7萬油拘10男",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387015263064064437256.jpeg/nRRkoqwcOh64A9V6rdddrEYNLz7IgE68E6EbnhOhG54?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423217/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%9C%8B%E6%9A%AB%E5%81%9C%E4%B8%80%E9%A0%85%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%8F%9B%E5%8F%96%E4%B8%AD%E5%9C%8B%E7%B9%BC%E7%BA%8C%E4%BE%9B%E6%87%89%E7%A8%80%E5%9C%9F",
     "timestamp": "2026-12-18T01:20:44.107Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "盧特尼克聽證會　外媒：全程卸責貝森特、格里爾等人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423200/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E8%81%BD%E8%AD%89%E6%9C%83-%E5%A4%96%E5%AA%92-%E5%85%A8%E7%A8%8B%E5%8D%B8%E8%B2%AC%E8%B2%9D%E6%A3%AE%E7%89%B9-%E6%A0%BC%E9%87%8C%E7%88%BE%E7%AD%89%E4%BA%BA",
-    "timestamp": "2026-12-18T00:53:55.061Z",
     "strategy": ".content-card__main"
   }
 ];
