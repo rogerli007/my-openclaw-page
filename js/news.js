@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T13:18:46.158Z
+// Last updated: 2026-12-18T13:29:30.282Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "房協啟德翱然自設商場會所　兩港鐵站步程6分鐘　周邊配套一文看",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210654923596107776564023.jpeg/8Nd_vUvbtfZwuFLpjZmd-NvEceb2eAgA3-ugTvrroE4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423265/%E6%88%BF%E5%8D%94%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6%E8%87%AA%E8%A8%AD%E5%95%86%E5%A0%B4%E6%9C%83%E6%89%80-%E5%85%A9%E6%B8%AF%E9%90%B5%E7%AB%99%E6%AD%A5%E7%A8%8B6%E5%88%86%E9%90%98-%E5%91%A8%E9%82%8A%E9%85%8D%E5%A5%97%E4%B8%80%E6%96%87%E7%9C%8B",
+    "timestamp": "2026-12-18T13:29:30.282Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "醫衞局研究基金秘書處系統約5000帳戶疑資料外泄　涉銀行帳戶號碼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201138819240300544891423.jpeg/lfHnvdASO8osCxBem1grFaU6s0WrY_VADoN6Qw6DekM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423402/iphone%E5%85%A7%E5%9C%B0%E7%94%A8%E6%88%B6%E5%8F%97%E9%99%90-%E8%98%8B%E6%9E%9C%E8%BD%89%E5%8D%80%E6%96%B0%E8%A6%8F-%E9%9C%80%E7%AD%89%E8%B6%B390%E6%97%A5-%E6%B5%B7%E5%A4%96app%E9%9B%A3%E5%BF%AB%E9%96%83",
     "timestamp": "2026-12-18T07:46:45.765Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "吉隆坡捷運男乘客遭狂摸大腿　網民爆口罩男疑為慣犯｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210611138992017408026438.jpeg/Bu8wwxR2Ic9mPZN_TjdjaQK3zB-9zzLd9CdQp_QnUKc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423394/%E5%90%89%E9%9A%86%E5%9D%A1%E6%8D%B7%E9%81%8B%E7%94%B7%E4%B9%98%E5%AE%A2%E9%81%AD%E7%8B%82%E6%91%B8%E5%A4%A7%E8%85%BF-%E7%B6%B2%E6%B0%91%E7%88%86%E5%8F%A3%E7%BD%A9%E7%94%B7%E7%96%91%E7%82%BA%E6%85%A3%E7%8A%AF-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-18T07:20:42.140Z",
     "strategy": ".content-card__main"
   }
 ];
