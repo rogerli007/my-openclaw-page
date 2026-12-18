@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T13:29:30.282Z
+// Last updated: 2026-12-18T13:45:54.301Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins演唱會｜首度挑戰Sidetrack冷門歌單　掀全場回憶殺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210709469709733888816705.jpeg/rZ-narrSCZUn8IZOaD-MmOZlynjP_6GTuN4B943eAfc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423570/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E9%A6%96%E5%BA%A6%E6%8C%91%E6%88%B0sidetrack%E5%86%B7%E9%96%80%E6%AD%8C%E5%96%AE-%E6%8E%80%E5%85%A8%E5%A0%B4%E5%9B%9E%E6%86%B6%E6%AE%BA",
+    "timestamp": "2026-12-18T13:45:54.301Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "房協啟德翱然自設商場會所　兩港鐵站步程6分鐘　周邊配套一文看",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210557871951974400961758.jpeg/SkSh89CJ50o93kjGEfErE3hT2qjXgZXp6mtoJupraCY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60422630/%E6%A9%9F%E6%A2%B0%E7%8B%97%E8%B7%91%E9%80%B2%E9%A6%99%E6%B8%AF%E5%B1%B1%E5%BE%91%E8%B6%8A%E9%87%8E%E8%B3%BD-%E6%B8%85%E8%8F%AF%E6%B8%AF%E5%A4%A7%E8%81%AF%E9%9A%8A%E5%A5%AA%E7%93%9C%E5%88%8615%E8%90%AC%E7%BE%8E%E5%85%83",
     "timestamp": "2026-12-18T07:59:01.717Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "iPhone內地用戶受限　蘋果轉區新規：需等足90日+海外App難快閃",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201138819240300544891423.jpeg/lfHnvdASO8osCxBem1grFaU6s0WrY_VADoN6Qw6DekM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423402/iphone%E5%85%A7%E5%9C%B0%E7%94%A8%E6%88%B6%E5%8F%97%E9%99%90-%E8%98%8B%E6%9E%9C%E8%BD%89%E5%8D%80%E6%96%B0%E8%A6%8F-%E9%9C%80%E7%AD%89%E8%B6%B390%E6%97%A5-%E6%B5%B7%E5%A4%96app%E9%9B%A3%E5%BF%AB%E9%96%83",
-    "timestamp": "2026-12-18T07:46:45.765Z",
     "strategy": ".content-card__main"
   }
 ];
