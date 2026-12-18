@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T19:59:09.199Z
+// Last updated: 2026-12-18T20:58:59.891Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "極右另類選擇黨魁：德國已非富裕國家　人民生活不如數十年前好",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970549627268894720830296.jpeg/98mYwFjbr2ryxzVzDyUGhAnErRxQnoHuLG6p4yxuqeM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423599/%E6%A5%B5%E5%8F%B3%E5%8F%A6%E9%A1%9E%E9%81%B8%E6%93%87%E9%BB%A8%E9%AD%81-%E5%BE%B7%E5%9C%8B%E5%B7%B2%E9%9D%9E%E5%AF%8C%E8%A3%95%E5%9C%8B%E5%AE%B6-%E4%BA%BA%E6%B0%91%E7%94%9F%E6%B4%BB%E4%B8%8D%E5%A6%82%E6%95%B8%E5%8D%81%E5%B9%B4%E5%89%8D%E5%A5%BD",
+    "timestamp": "2026-12-18T20:58:59.891Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210654923596107776564023.jpeg/8Nd_vUvbtfZwuFLpjZmd-NvEceb2eAgA3-ugTvrroE4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423265/%E6%88%BF%E5%8D%94%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6%E8%87%AA%E8%A8%AD%E5%95%86%E5%A0%B4%E6%9C%83%E6%89%80-%E5%85%A9%E6%B8%AF%E9%90%B5%E7%AB%99%E6%AD%A5%E7%A8%8B6%E5%88%86%E9%90%98-%E5%91%A8%E9%82%8A%E9%85%8D%E5%A5%97%E4%B8%80%E6%96%87%E7%9C%8B",
     "timestamp": "2026-12-18T13:29:30.282Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫衞局研究基金秘書處系統約5000帳戶疑資料外泄　涉銀行帳戶號碼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970725662220357632170849.jpeg/rLJ5wX2DDdkReHJx1DhOKako1HYFjIWOjWvQQY1r0EE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423566/%E9%86%AB%E8%A1%9E%E5%B1%80%E7%A0%94%E7%A9%B6%E5%9F%BA%E9%87%91%E7%A7%98%E6%9B%B8%E8%99%95%E7%B3%BB%E7%B5%B1%E7%B4%845000%E5%B8%B3%E6%88%B6%E7%96%91%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E6%B6%89%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E8%99%9F%E7%A2%BC",
-    "timestamp": "2026-12-18T13:18:46.158Z",
     "strategy": ".content-card__main"
   }
 ];
