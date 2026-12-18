@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T08:32:39.497Z
+// Last updated: 2026-12-18T08:45:42.244Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特別天氣提示｜天文台料明晚氣溫跌至約13度　下周日及周一僅10度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206962337261948928314869.jpeg/I_P09JHZMuRQxo6tzta1WoWU8sSTJAb_073Dfva9w34?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423448/%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E6%98%8E%E6%99%9A%E6%B0%A3%E6%BA%AB%E8%B7%8C%E8%87%B3%E7%B4%8413%E5%BA%A6-%E4%B8%8B%E5%91%A8%E6%97%A5%E5%8F%8A%E5%91%A8%E4%B8%80%E5%83%8510%E5%BA%A6",
+    "timestamp": "2026-12-18T08:45:42.244Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "CCL止跌回升報157.74點　按周微升0.52%　分析：樓價調整未完",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210443978512535552514683.jpeg/cLT15vs9WUwX-uOeDEF32wg2lob3k6FRf0WMFH9FjBQ?v=w1920",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423257/%E7%BE%8E%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E8%BF%BD%E5%95%8F%E9%BB%83%E4%BB%81%E5%8B%B3%E6%B6%89%E5%9C%8B%E5%AE%89%E9%A2%A8%E9%9A%AA-%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E6%87%89%E5%B0%8D%E4%BB%96%E9%80%B2%E8%A1%8C%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-18T02:59:06.498Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美晶片禁令擬升級！將強制植入追蹤器　流入中國即自動「熄掣」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423231/%E7%BE%8E%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E6%93%AC%E5%8D%87%E7%B4%9A-%E5%B0%87%E5%BC%B7%E5%88%B6%E6%A4%8D%E5%85%A5%E8%BF%BD%E8%B9%A4%E5%99%A8-%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%8D%B3%E8%87%AA%E5%8B%95-%E7%86%84%E6%8E%A3",
-    "timestamp": "2026-12-18T02:45:11.474Z",
     "strategy": ".content-card__main"
   }
 ];
