@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T05:45:10.067Z
+// Last updated: 2026-12-18T05:58:57.507Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阮嘉敏目擊柴犬被撞死怒斥司機　無人認領自費辦喪禮送最後一程",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210415502040502272910372.jpeg/U-cY1epjVtvO8b_uHZskWNobSxb-SWN26v_9WOr__Vg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423188/%E9%98%AE%E5%98%89%E6%95%8F%E7%9B%AE%E6%93%8A%E6%9F%B4%E7%8A%AC%E8%A2%AB%E6%92%9E%E6%AD%BB%E6%80%92%E6%96%A5%E5%8F%B8%E6%A9%9F-%E7%84%A1%E4%BA%BA%E8%AA%8D%E9%A0%98%E8%87%AA%E8%B2%BB%E8%BE%A6%E5%96%AA%E7%A6%AE%E9%80%81%E6%9C%80%E5%BE%8C%E4%B8%80%E7%A8%8B",
+    "timestamp": "2026-12-18T05:58:57.507Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "IShowSpeed訪港｜靚女導遊Chrissy身份曝光　曾與占士同框睇NBA",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261209/1207379878635114496754068.jpeg/ymXZuY_4C5UzpRlCH85nG2VgMjvHaORaSAQKj0gECo8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%B0%88%E9%A1%8C%E4%BA%BA%E8%A8%AA/60420012/%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%90%B8%E4%B8%AD%E8%B3%87%E5%BB%A0%E5%AE%B6%E9%80%B2%E9%A7%90-%E4%B8%AD%E9%8A%80%E9%A6%99%E6%B8%AF%E5%8A%89%E9%8C%9A-%E4%BC%81%E6%A5%AD%E9%9C%80%E9%9D%A2%E5%B0%8D%E6%96%87%E5%8C%96%E5%B7%AE%E7%95%B0%E7%AD%89%E6%8C%91%E6%88%B0",
     "timestamp": "2026-12-17T23:44:37.076Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2.4億日圓遺產全留兒妻1蚊都無！入贅夫隱忍25年　遺囑附言揭真相",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210245933804032000594807.png/QWY3Xi-JRX-jYDJD9dGXt8pamn_cTryTZD83mmQ_N5o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422917/2-4%E5%84%84%E6%97%A5%E5%9C%93%E9%81%BA%E7%94%A2%E5%85%A8%E7%95%99%E5%85%92%E5%A6%BB1%E8%9A%8A%E9%83%BD%E7%84%A1-%E5%85%A5%E8%B4%85%E5%A4%AB%E9%9A%B1%E5%BF%8D25%E5%B9%B4-%E9%81%BA%E5%9B%91%E9%99%84%E8%A8%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
-    "timestamp": "2026-12-17T23:29:13.272Z",
     "strategy": ".content-card__main"
   }
 ];
