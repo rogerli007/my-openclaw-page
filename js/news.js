@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T18:59:10.969Z
+// Last updated: 2026-12-18T19:29:32.670Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-18T19:29:32.670Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油麻地兩「室友」噪音問題起爭執　男子大腿中刀受傷　醉男被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/934211/org/f965c49bebc7d2806f9ac89f5a97e3a4.jpg/vBMylvC9LxbC8w_COc0iriwOI02DQE4giozBcIqMwXA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423554/%E5%BD%AD%E5%8D%9A-%E4%B8%AD%E4%BF%A1%E8%B3%87%E6%9C%AC%E6%93%AC%E6%80%A5%E5%94%AE%E9%BA%A5%E7%95%B6%E5%8B%9E%E4%B8%AD%E5%9C%8B%E8%82%A1%E6%AC%8A%E9%82%84%E5%82%B5",
     "timestamp": "2026-12-18T12:47:26.544Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寒冬取暖片單｜6部頂級治癒內地劇推薦　劉亦菲井柏然陪你慢下來",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210612338953031680641875.png/CnwnlxBqCRItZdPq9uaT4wvr7qNEOw7zs7NdarOzXWo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423327/%E5%AF%92%E5%86%AC%E5%8F%96%E6%9A%96%E7%89%87%E5%96%AE-6%E9%83%A8%E9%A0%82%E7%B4%9A%E6%B2%BB%E7%99%92%E5%85%A7%E5%9C%B0%E5%8A%87%E6%8E%A8%E8%96%A6-%E5%8A%89%E4%BA%A6%E8%8F%B2%E4%BA%95%E6%9F%8F%E7%84%B6%E9%99%AA%E4%BD%A0%E6%85%A2%E4%B8%8B%E4%BE%86",
-    "timestamp": "2026-12-18T12:36:38.338Z",
     "strategy": ".content-card__main"
   }
 ];
