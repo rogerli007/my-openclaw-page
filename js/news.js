@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T07:59:01.717Z
+// Last updated: 2026-12-18T08:22:02.540Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓2男酒後吵架扭打撞破𨋢門　1人從4樓直墮地下3樓命危　對方被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210620216803856384562417.png/hUgbUTUhV28Hz5K-Z_JOv2UcWF5cNZpBmwHXgpsB14I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423400/%E9%9F%932%E7%94%B7%E9%85%92%E5%BE%8C%E5%90%B5%E6%9E%B6%E6%89%AD%E6%89%93%E6%92%9E%E7%A0%B4%F0%A8%8B%A2%E9%96%80-1%E4%BA%BA%E5%BE%9E4%E6%A8%93%E7%9B%B4%E5%A2%AE%E5%9C%B0%E4%B8%8B3%E6%A8%93%E5%91%BD%E5%8D%B1-%E5%B0%8D%E6%96%B9%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-18T08:22:02.540Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "機械狗跑進香港山徑越野賽　清華港大聯隊奪瓜分15萬美元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210537913788403712072869.png/fcxE6Xc02eOIA0fU2SC0NpLMEayruh0XMOTjOTDk4zk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60423141/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%B1%8B%E9%A0%82%E9%9F%93%E5%9C%8B%E4%BA%BA-%E8%8F%AF%E4%BA%BA%E4%B8%8D%E8%83%BD%E5%8F%AA%E9%A1%A7%E8%B3%BA%E9%8C%A2-%E9%A0%88%E7%94%A8%E9%81%B8%E7%A5%A8%E7%99%BC%E8%81%B2-01%E8%A8%AA%E5%95%8F",
     "timestamp": "2026-12-18T02:34:20.812Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北京稱特朗普不支持台領袖　美國務院：言論不準確　對台政策未變",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209781139498078208172648.jpeg/IwiZ5Vk-PllkWEzf46N_AWHNJ-6CdNBwT31rek99a3o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423232/%E5%8C%97%E4%BA%AC%E7%A8%B1%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E9%A0%98%E8%A2%96-%E7%BE%8E%E5%9C%8B%E5%8B%99%E9%99%A2-%E8%A8%80%E8%AB%96%E4%B8%8D%E6%BA%96%E7%A2%BA-%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E6%9C%AA%E8%AE%8A",
-    "timestamp": "2026-12-18T02:22:27.753Z",
     "strategy": ".content-card__main"
   }
 ];
