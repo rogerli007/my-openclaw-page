@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T21:45:36.963Z
+// Last updated: 2026-12-18T21:58:59.963Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "灣仔16歲男遇截查徒手襲警　身上藏電子煙被捕　男警輕傷送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210834197149650944391420.jpeg/61xSmV1eRnRXiR1q2ZochD4NmIuweZvwIUIppRtCKaU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423611/%E7%81%A3%E4%BB%9416%E6%AD%B2%E7%94%B7%E9%81%87%E6%88%AA%E6%9F%A5%E5%BE%92%E6%89%8B%E8%A5%B2%E8%AD%A6-%E8%BA%AB%E4%B8%8A%E8%97%8F%E9%9B%BB%E5%AD%90%E7%85%99%E8%A2%AB%E6%8D%95-%E7%94%B7%E8%AD%A6%E8%BC%95%E5%82%B7%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-18T21:58:59.963Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新田交匯處私家車撞欄　39歲男司機「吹爆波」　涉醉駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210721361450766336964273.png/NI5SjwnmsGkRT2eHHaNQMz_qD9E0CX_o98ggnPfIIJw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423575/%E5%85%A8%E5%9C%8B%E6%94%BF%E5%8D%94%E4%B8%BB%E5%B8%AD%E6%9C%83%E8%AD%B0-%E5%8A%89%E7%B5%90%E4%B8%80%E5%B0%87%E4%BB%BB%E7%99%BC%E8%A8%80%E4%BA%BA-%E6%92%A4-%E7%B4%85%E9%A0%82-%E5%BE%8B%E5%B8%AB%E5%BD%AD%E9%9D%9C%E5%A7%94%E5%93%A1%E8%B3%87%E6%A0%BC",
     "timestamp": "2026-12-18T14:29:48.299Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國前女警夥2女兒報復丈夫情婦　裸照電話傳應召網　3母女同被控",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209560242354917376789601.png/HaWga30rPGJ5UW0EUO6Oq96Ce8jE85fjA0u7fQNLu30?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60422058/%E8%8B%B1%E5%9C%8B%E5%89%8D%E5%A5%B3%E8%AD%A6%E5%A4%A52%E5%A5%B3%E5%85%92%E5%A0%B1%E5%BE%A9%E4%B8%88%E5%A4%AB%E6%83%85%E5%A9%A6-%E8%A3%B8%E7%85%A7%E9%9B%BB%E8%A9%B1%E5%82%B3%E6%87%89%E5%8F%AC%E7%B6%B2-3%E6%AF%8D%E5%A5%B3%E5%90%8C%E8%A2%AB%E6%8E%A7",
-    "timestamp": "2026-12-18T14:18:52.674Z",
     "strategy": ".content-card__main"
   }
 ];
