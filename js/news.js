@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T12:58:50.609Z
+// Last updated: 2026-12-18T13:18:46.158Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "醫衞局研究基金秘書處系統約5000帳戶疑資料外泄　涉銀行帳戶號碼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970725662220357632170849.jpeg/rLJ5wX2DDdkReHJx1DhOKako1HYFjIWOjWvQQY1r0EE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423566/%E9%86%AB%E8%A1%9E%E5%B1%80%E7%A0%94%E7%A9%B6%E5%9F%BA%E9%87%91%E7%A7%98%E6%9B%B8%E8%99%95%E7%B3%BB%E7%B5%B1%E7%B4%845000%E5%B8%B3%E6%88%B6%E7%96%91%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E6%B6%89%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E8%99%9F%E7%A2%BC",
+    "timestamp": "2026-12-18T13:18:46.158Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "老字號甄沾記椰子味雪糕大腸菌群超標1.4倍　食安中心籲市民勿吃",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210611138992017408026438.jpeg/Bu8wwxR2Ic9mPZN_TjdjaQK3zB-9zzLd9CdQp_QnUKc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423394/%E5%90%89%E9%9A%86%E5%9D%A1%E6%8D%B7%E9%81%8B%E7%94%B7%E4%B9%98%E5%AE%A2%E9%81%AD%E7%8B%82%E6%91%B8%E5%A4%A7%E8%85%BF-%E7%B6%B2%E6%B0%91%E7%88%86%E5%8F%A3%E7%BD%A9%E7%94%B7%E7%96%91%E7%82%BA%E6%85%A3%E7%8A%AF-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-18T07:20:42.140Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何俊仁被律師紀律審裁組吊銷律師執業資格12個月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230329/717598504486178816150329.jpeg/55Irrq1H6T2XV1ly5OYfBQm9_GAznPbYICcC4SAnAuE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423386/%E4%BD%95%E4%BF%8A%E4%BB%81%E8%A2%AB%E5%BE%8B%E5%B8%AB%E7%B4%80%E5%BE%8B%E5%AF%A9%E8%A3%81%E7%B5%84%E5%90%8A%E9%8A%B7%E5%BE%8B%E5%B8%AB%E5%9F%B7%E6%A5%AD%E8%B3%87%E6%A0%BC12%E5%80%8B%E6%9C%88",
-    "timestamp": "2026-12-18T07:00:02.770Z",
     "strategy": ".content-card__main"
   }
 ];
