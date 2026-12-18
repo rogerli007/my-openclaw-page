@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T17:29:34.572Z
+// Last updated: 2026-12-18T17:59:09.459Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙丘瀚戰3｜內地突煞停優先場　疑因戲服靈感涉達賴喇嘛恐要撤檔",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210772521985511424859721.jpeg/doAZfkcnb1Fb4MLO-xiPyNLIJXq6p_9S4nhQU-J4UFM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423596/%E6%B2%99%E4%B8%98%E7%80%9A%E6%88%B03-%E5%85%A7%E5%9C%B0%E7%AA%81%E7%85%9E%E5%81%9C%E5%84%AA%E5%85%88%E5%A0%B4-%E7%96%91%E5%9B%A0%E6%88%B2%E6%9C%8D%E9%9D%88%E6%84%9F%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E6%81%90%E8%A6%81%E6%92%A4%E6%AA%94",
+    "timestamp": "2026-12-18T17:59:09.459Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國保險公司CEO槍殺案　犯人Luigi Mangione判刑在即　或囚終身",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210676253271527424876340.jpeg/nx-ucvpbDNwsd8RqLpb2-ipcYWVX87P0rbPDS62zw0s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60423285/58%E8%90%AC%E6%B8%AF%E5%85%83%E7%9A%84%E7%94%9F%E6%97%A5%E7%A6%AE%E7%89%A9-%E5%8F%B0%E7%81%A3%E5%AF%A6%E6%B3%81%E4%B8%BBray%E8%B4%88chrome-hearts%E5%8B%9E%E5%8A%9B%E5%A3%AB%E4%BA%88%E5%A5%BD%E5%8F%8B",
     "timestamp": "2026-12-18T11:59:03.232Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "猴痘｜36歲獨居男生殖器官現皮疹證感染　潛伏期內曾與兩男性接觸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207073538633109504012893.jpeg/7VfRAQwnxFyJQ-8fXZtk0Srt3Gj3bMjCYS2GtWEthrU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423531/%E7%8C%B4%E7%97%98-36%E6%AD%B2%E7%8D%A8%E5%B1%85%E7%94%B7%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98%E7%8F%BE%E7%9A%AE%E7%96%B9%E8%AD%89%E6%84%9F%E6%9F%93-%E6%BD%9B%E4%BC%8F%E6%9C%9F%E5%85%A7%E6%9B%BE%E8%88%87%E5%85%A9%E7%94%B7%E6%80%A7%E6%8E%A5%E8%A7%B8",
-    "timestamp": "2026-12-18T11:45:00.823Z",
     "strategy": ".content-card__main"
   }
 ];
