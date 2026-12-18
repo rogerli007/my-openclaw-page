@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T17:18:17.512Z
+// Last updated: 2026-12-18T17:29:34.572Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國保險公司CEO槍殺案　犯人Luigi Mangione判刑在即　或囚終身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210766969389715456672095.jpeg/SUtgnGetJTH-UwGNxp_yEt8V88oB43JOdQv5B3UL-Qc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423595/%E7%BE%8E%E5%9C%8B%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8ceo%E6%A7%8D%E6%AE%BA%E6%A1%88-%E7%8A%AF%E4%BA%BAluigi-mangione%E5%88%A4%E5%88%91%E5%9C%A8%E5%8D%B3-%E6%88%96%E5%9B%9A%E7%B5%82%E8%BA%AB",
+    "timestamp": "2026-12-18T17:29:34.572Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Twins演唱會｜古天樂驚喜「現身」　上演微妙三角關係引爆全場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207073538633109504012893.jpeg/7VfRAQwnxFyJQ-8fXZtk0Srt3Gj3bMjCYS2GtWEthrU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423531/%E7%8C%B4%E7%97%98-36%E6%AD%B2%E7%8D%A8%E5%B1%85%E7%94%B7%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98%E7%8F%BE%E7%9A%AE%E7%96%B9%E8%AD%89%E6%84%9F%E6%9F%93-%E6%BD%9B%E4%BC%8F%E6%9C%9F%E5%85%A7%E6%9B%BE%E8%88%87%E5%85%A9%E7%94%B7%E6%80%A7%E6%8E%A5%E8%A7%B8",
     "timestamp": "2026-12-18T11:45:00.823Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紐約地鐵2少年持刀搶劫致男乘客縫18針　被捕後獲監督釋放惹議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210662010866372608253710.jpeg/7p1FfEUA--n-17aVO2run3jLWxxQ0IWQV9k32VfZN9k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423513/%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B52%E5%B0%91%E5%B9%B4%E6%8C%81%E5%88%80%E6%90%B6%E5%8A%AB%E8%87%B4%E7%94%B7%E4%B9%98%E5%AE%A2%E7%B8%AB18%E9%87%9D-%E8%A2%AB%E6%8D%95%E5%BE%8C%E7%8D%B2%E7%9B%A3%E7%9D%A3%E9%87%8B%E6%94%BE%E6%83%B9%E8%AD%B0",
-    "timestamp": "2026-12-18T11:29:26.663Z",
     "strategy": ".content-card__main"
   }
 ];
