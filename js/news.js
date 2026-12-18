@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T08:22:02.540Z
+// Last updated: 2026-12-18T08:32:39.497Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "CCL止跌回升報157.74點　按周微升0.52%　分析：樓價調整未完",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210631957185040384432860.jpeg/YSLdA_hyiiNw1wnJbFiC7EvNQmWjmq2sAK1FJwCtRSc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423434/ccl%E6%AD%A2%E8%B7%8C%E5%9B%9E%E5%8D%87%E5%A0%B1157-74%E9%BB%9E-%E6%8C%89%E5%91%A8%E5%BE%AE%E5%8D%870-52-%E5%88%86%E6%9E%90-%E6%A8%93%E5%83%B9%E8%AA%BF%E6%95%B4%E6%9C%AA%E5%AE%8C",
+    "timestamp": "2026-12-18T08:32:39.497Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓2男酒後吵架扭打撞破𨋢門　1人從4樓直墮地下3樓命危　對方被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210508144568963072903568.jpeg/ujnsr8MY4UT3a5SXYX55IqS4Zj-PHzboLr2EUC69hFA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60423231/%E7%BE%8E%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E6%93%AC%E5%8D%87%E7%B4%9A-%E5%B0%87%E5%BC%B7%E5%88%B6%E6%A4%8D%E5%85%A5%E8%BF%BD%E8%B9%A4%E5%99%A8-%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9C%8B%E5%8D%B3%E8%87%AA%E5%8B%95-%E7%86%84%E6%8E%A3",
     "timestamp": "2026-12-18T02:45:11.474Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜屋頂韓國人：華人不能只顧賺錢　須用選票發聲｜01訪問",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210537913788403712072869.png/fcxE6Xc02eOIA0fU2SC0NpLMEayruh0XMOTjOTDk4zk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60423141/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%B1%8B%E9%A0%82%E9%9F%93%E5%9C%8B%E4%BA%BA-%E8%8F%AF%E4%BA%BA%E4%B8%8D%E8%83%BD%E5%8F%AA%E9%A1%A7%E8%B3%BA%E9%8C%A2-%E9%A0%88%E7%94%A8%E9%81%B8%E7%A5%A8%E7%99%BC%E8%81%B2-01%E8%A8%AA%E5%95%8F",
-    "timestamp": "2026-12-18T02:34:20.812Z",
     "strategy": ".content-card__main"
   }
 ];
