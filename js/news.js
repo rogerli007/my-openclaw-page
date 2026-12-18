@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T15:44:53.096Z
+// Last updated: 2026-12-18T16:29:29.656Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張杰香港演唱會周日啟德體育園舉行　運輸署微博籲離場勿坐白牌車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250109/953849653990789120920754.jpeg/ecisV-NbSzJ467UUDTdzxMsI7rc2V058xGEcG8RhHBs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423564/%E5%BC%B5%E6%9D%B0%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E6%9C%83%E5%91%A8%E6%97%A5%E5%95%9F%E5%BE%B7%E9%AB%94%E8%82%B2%E5%9C%92%E8%88%89%E8%A1%8C-%E9%81%8B%E8%BC%B8%E7%BD%B2%E5%BE%AE%E5%8D%9A%E7%B1%B2%E9%9B%A2%E5%A0%B4%E5%8B%BF%E5%9D%90%E7%99%BD%E7%89%8C%E8%BB%8A",
+    "timestamp": "2026-12-18T16:29:29.656Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華演唱會丨20場完整歌單全曝光　首唱新歌尾聲藏神秘彩蛋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210639295342186496315067.png/NickRqIZN4EhY5Frdqt9_JGhhKWZWJruaLaZDWi2mQ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423442/ishowspeed%E7%94%B2%E4%BA%A2%E5%93%A5%E9%BB%9E%E8%A7%A3%E7%B4%85-%E6%8B%86%E8%A7%A3z%E4%B8%96%E4%BB%A3%E8%BF%BD%E6%8D%A76%E5%A4%A7%E5%8E%9F%E5%9B%A0-%E6%8F%AD%E8%8D%89%E6%A0%B9%E9%80%86%E8%A5%B2%E7%B6%93%E9%81%8E",
     "timestamp": "2026-12-18T09:58:53.689Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本自衛隊爆疑虐死案　防相小泉進次郎受壓　認3次通報僅靠電郵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260911/1175200798896820224741602.jpeg/AaQUanHN2ccfW0HXIZpz1fOCuu8X5vazHPufRBz7n0Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423468/%E6%97%A5%E6%9C%AC%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%88%86%E7%96%91%E8%99%90%E6%AD%BB%E6%A1%88-%E9%98%B2%E7%9B%B8%E5%B0%8F%E6%B3%89%E9%80%B2%E6%AC%A1%E9%83%8E%E5%8F%97%E5%A3%93-%E8%AA%8D3%E6%AC%A1%E9%80%9A%E5%A0%B1%E5%83%85%E9%9D%A0%E9%9B%BB%E9%83%B5",
-    "timestamp": "2026-12-18T09:45:27.149Z",
     "strategy": ".content-card__main"
   }
 ];
