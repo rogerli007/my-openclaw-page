@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T07:00:02.770Z
+// Last updated: 2026-12-18T07:20:42.140Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "吉隆坡捷運男乘客遭狂摸大腿　網民爆口罩男疑為慣犯｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210611138992017408026438.jpeg/Bu8wwxR2Ic9mPZN_TjdjaQK3zB-9zzLd9CdQp_QnUKc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423394/%E5%90%89%E9%9A%86%E5%9D%A1%E6%8D%B7%E9%81%8B%E7%94%B7%E4%B9%98%E5%AE%A2%E9%81%AD%E7%8B%82%E6%91%B8%E5%A4%A7%E8%85%BF-%E7%B6%B2%E6%B0%91%E7%88%86%E5%8F%A3%E7%BD%A9%E7%94%B7%E7%96%91%E7%82%BA%E6%85%A3%E7%8A%AF-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-18T07:20:42.140Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何俊仁被律師紀律審裁組吊銷律師執業資格12個月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387015263064064437256.jpeg/nRRkoqwcOh64A9V6rdddrEYNLz7IgE68E6EbnhOhG54?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423217/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%9C%8B%E6%9A%AB%E5%81%9C%E4%B8%80%E9%A0%85%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%8F%9B%E5%8F%96%E4%B8%AD%E5%9C%8B%E7%B9%BC%E7%BA%8C%E4%BE%9B%E6%87%89%E7%A8%80%E5%9C%9F",
     "timestamp": "2026-12-18T01:31:24.650Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "盧特尼克：美國暫停一項出口管制　換取中國繼續供應稀土",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387015263064064437256.jpeg/nRRkoqwcOh64A9V6rdddrEYNLz7IgE68E6EbnhOhG54?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423217/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%9C%8B%E6%9A%AB%E5%81%9C%E4%B8%80%E9%A0%85%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%8F%9B%E5%8F%96%E4%B8%AD%E5%9C%8B%E7%B9%BC%E7%BA%8C%E4%BE%9B%E6%87%89%E7%A8%80%E5%9C%9F",
-    "timestamp": "2026-12-18T01:20:44.107Z",
     "strategy": ".content-card__main"
   }
 ];
