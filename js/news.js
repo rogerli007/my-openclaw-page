@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T09:45:27.149Z
+// Last updated: 2026-12-18T09:58:53.689Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "IShowSpeed甲亢哥點解紅？拆解Z世代追捧6大原因　揭草根逆襲經過",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210639295342186496315067.png/NickRqIZN4EhY5Frdqt9_JGhhKWZWJruaLaZDWi2mQ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423442/ishowspeed%E7%94%B2%E4%BA%A2%E5%93%A5%E9%BB%9E%E8%A7%A3%E7%B4%85-%E6%8B%86%E8%A7%A3z%E4%B8%96%E4%BB%A3%E8%BF%BD%E6%8D%A76%E5%A4%A7%E5%8E%9F%E5%9B%A0-%E6%8F%AD%E8%8D%89%E6%A0%B9%E9%80%86%E8%A5%B2%E7%B6%93%E9%81%8E",
+    "timestamp": "2026-12-18T09:58:53.689Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本自衛隊爆疑虐死案　防相小泉進次郎受壓　認3次通報僅靠電郵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210554269804007424981407.png/xG4vHGysVtw86UfKL-j4Vbwkpa5od1TZKC5v1ygub9c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423251/%E7%94%B7%E6%98%9F%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6%E8%A2%AB%E5%88%91%E6%8B%98%E4%BA%8B%E6%A5%AD%E5%85%A8%E9%9D%A2%E6%80%A5%E5%87%8D-%E4%B8%83%E4%BA%BA%E8%BB%8A%E6%92%9E%E5%AD%95%E5%A9%A6%E5%82%B3%E8%81%9E%E5%86%8D%E6%88%90%E7%84%A6%E9%BB%9E",
     "timestamp": "2026-12-18T04:20:38.444Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "古洞北公共運輸交匯處12.20啟用　分三階段運作　巴士小巴線一覽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202654974517972992102369.jpeg/pOKqK0NW81o02Fr4d_12lQ24p-OwK3K8NJw0DzScNA8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423291/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%85%AC%E5%85%B1%E9%81%8B%E8%BC%B8%E4%BA%A4%E5%8C%AF%E8%99%9512-20%E5%95%9F%E7%94%A8-%E5%88%86%E4%B8%89%E9%9A%8E%E6%AE%B5%E9%81%8B%E4%BD%9C-%E5%B7%B4%E5%A3%AB%E5%B0%8F%E5%B7%B4%E7%B7%9A%E4%B8%80%E8%A6%BD",
-    "timestamp": "2026-12-18T03:59:10.210Z",
     "strategy": ".content-card__main"
   }
 ];
