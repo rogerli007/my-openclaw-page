@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T11:45:00.823Z
+// Last updated: 2026-12-18T11:59:03.232Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "58萬港元的生日禮物！台灣實況主Ray贈Chrome Hearts勞力士予好友",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210676253271527424876340.jpeg/nx-ucvpbDNwsd8RqLpb2-ipcYWVX87P0rbPDS62zw0s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60423285/58%E8%90%AC%E6%B8%AF%E5%85%83%E7%9A%84%E7%94%9F%E6%97%A5%E7%A6%AE%E7%89%A9-%E5%8F%B0%E7%81%A3%E5%AF%A6%E6%B3%81%E4%B8%BBray%E8%B4%88chrome-hearts%E5%8B%9E%E5%8A%9B%E5%A3%AB%E4%BA%88%E5%A5%BD%E5%8F%8B",
+    "timestamp": "2026-12-18T11:59:03.232Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "猴痘｜36歲獨居男生殖器官現皮疹證感染　潛伏期內曾與兩男性接觸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210584900504129536249875.png/PemF73gZ0vYrWmCxWuLnuSx2490aDhouXeft213n7ds?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423345/ishowspeed%E8%A8%AA%E6%B8%AF-%E9%9D%9A%E5%A5%B3%E5%B0%8E%E9%81%8Achrissy%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89-%E6%9B%BE%E8%88%87%E5%8D%A0%E5%A3%AB%E5%90%8C%E6%A1%86%E7%9D%87nba",
     "timestamp": "2026-12-18T05:45:10.067Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "觀塘凱滙會所引入AI健康科技　提供防跌測試、非觸式健康評估服務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210586262335918080106245.jpeg/nXHdTAXGt_Lmxy80TL5mQ34oHlqylSyhG_YRaRv2EWk?v=w1920r16_9",
-    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423340/%E8%A7%80%E5%A1%98%E5%87%B1%E6%BB%99%E6%9C%83%E6%89%80%E5%BC%95%E5%85%A5ai%E5%81%A5%E5%BA%B7%E7%A7%91%E6%8A%80-%E6%8F%90%E4%BE%9B%E9%98%B2%E8%B7%8C%E6%B8%AC%E8%A9%A6-%E9%9D%9E%E8%A7%B8%E5%BC%8F%E5%81%A5%E5%BA%B7%E8%A9%95%E4%BC%B0%E6%9C%8D%E5%8B%99",
-    "timestamp": "2026-12-18T05:29:33.477Z",
     "strategy": ".content-card__main"
   }
 ];
