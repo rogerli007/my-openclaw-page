@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T00:53:55.061Z
+// Last updated: 2026-12-18T01:20:44.107Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "盧特尼克：美國暫停一項出口管制　換取中國繼續供應稀土",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387015263064064437256.jpeg/nRRkoqwcOh64A9V6rdddrEYNLz7IgE68E6EbnhOhG54?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423217/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%9C%8B%E6%9A%AB%E5%81%9C%E4%B8%80%E9%A0%85%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%8F%9B%E5%8F%96%E4%B8%AD%E5%9C%8B%E7%B9%BC%E7%BA%8C%E4%BE%9B%E6%87%89%E7%A8%80%E5%9C%9F",
+    "timestamp": "2026-12-18T01:20:44.107Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盧特尼克聽證會　外媒：全程卸責貝森特、格里爾等人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210402937386307584756019.jpeg/CaFL6FI07TxuSYwpuQj3NG_TM7Jg6C5uVoMFyFaDBcg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423186/%E6%A9%9F%E5%A0%B4t2%E8%8B%B1%E7%B1%8D%E8%8F%AF%E8%A3%94%E7%94%B7%E5%BE%9E%E5%BE%8C%E7%8C%9B%E6%92%B2-50%E6%AD%B2%E5%A5%B3%E9%A0%AD%E5%82%B7%E9%80%81%E9%99%A2-%E8%AD%A6%E5%88%B0%E5%A0%B4%E6%8B%9836%E6%AD%B2%E7%94%B7",
     "timestamp": "2026-12-17T18:30:00.239Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "盧特尼克：黃仁勳私訊抱怨　美晶片管制讓英偉達失逾3000億元營收",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210267495923978240092751.jpeg/OSvWhGpVWUfKmloUeMf_HLYdm7H8mgFwjnLEOo5yxDo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423176/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E9%BB%83%E4%BB%81%E5%8B%B3%E7%A7%81%E8%A8%8A%E6%8A%B1%E6%80%A8-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%AE%93%E8%8B%B1%E5%81%89%E9%81%94%E5%A4%B1%E9%80%BE3000%E5%84%84%E5%85%83%E7%87%9F%E6%94%B6",
-    "timestamp": "2026-12-17T17:59:02.689Z",
     "strategy": ".content-card__main"
   }
 ];
