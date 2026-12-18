@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T10:18:51.733Z
+// Last updated: 2026-12-18T10:29:34.576Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食環署蛇王風波｜署方就其中11人開展紀律處分程序　最嚴重可革職",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205345826348470272325986.jpeg/UTRquKJB2XO3TfD_rKlAhxeVgd5hlTkU-P1l-_j9Zfs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423510/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E7%BD%B2%E6%96%B9%E5%B0%B1%E5%85%B6%E4%B8%AD11%E4%BA%BA%E9%96%8B%E5%B1%95%E7%B4%80%E5%BE%8B%E8%99%95%E5%88%86%E7%A8%8B%E5%BA%8F-%E6%9C%80%E5%9A%B4%E9%87%8D%E5%8F%AF%E9%9D%A9%E8%81%B7",
+    "timestamp": "2026-12-18T10:29:34.576Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳奕迅第四場錄音騷　重穿25年前唱片封面迷彩軍褸身價逾30萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210579201669730304169430.jpeg/ndT6KQSCo3kN97S2G10x-6sHeS1cReC0kw6fg5MOn4M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60423341/%E6%B7%B1%E5%9C%B3%E6%B5%B7%E6%99%AF%E9%A3%B2%E8%8C%B66%E9%96%93%E6%8E%A8%E4%BB%8B-180%E5%BA%A6%E7%84%A1%E6%95%B5%E6%B5%B7%E6%99%AF-k11-ecoast-44%E6%A8%93%E4%BF%AF%E7%9E%B0%E7%B4%85%E6%A8%B9%E6%9E%97",
     "timestamp": "2026-12-18T04:59:16.802Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港青失業率升至8.5%！LinkedIn CEO四招求職勝利術　AI改CV易被篩",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209193178754715648761489.jpeg/gwtiJGXUyppK1FrTcWtbMIoJfyLvtLsDhJq3cYSat3E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60421708/%E6%B8%AF%E9%9D%92%E5%A4%B1%E6%A5%AD%E7%8E%87%E5%8D%87%E8%87%B38-5-linkedin-ceo%E5%9B%9B%E6%8B%9B%E6%B1%82%E8%81%B7%E5%8B%9D%E5%88%A9%E8%A1%93-ai%E6%94%B9cv%E6%98%93%E8%A2%AB%E7%AF%A9",
-    "timestamp": "2026-12-18T04:45:58.146Z",
     "strategy": ".content-card__main"
   }
 ];
