@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T09:58:53.689Z
+// Last updated: 2026-12-18T10:18:51.733Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳奕迅第四場錄音騷　重穿25年前唱片封面迷彩軍褸身價逾30萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210658058854731776730529.jpeg/WY_qaE6DT-zxutcSNtbUF7LoBbJxVNqo0aGjIdGhoyE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423504/%E9%99%B3%E5%A5%95%E8%BF%85%E7%AC%AC%E5%9B%9B%E5%A0%B4%E9%8C%84%E9%9F%B3%E9%A8%B7-%E9%87%8D%E7%A9%BF25%E5%B9%B4%E5%89%8D%E5%94%B1%E7%89%87%E5%B0%81%E9%9D%A2%E8%BF%B7%E5%BD%A9%E8%BB%8D%E8%A4%B8%E8%BA%AB%E5%83%B9%E9%80%BE30%E8%90%AC",
+    "timestamp": "2026-12-18T10:18:51.733Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "IShowSpeed甲亢哥點解紅？拆解Z世代追捧6大原因　揭草根逆襲經過",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209193178754715648761489.jpeg/gwtiJGXUyppK1FrTcWtbMIoJfyLvtLsDhJq3cYSat3E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60421708/%E6%B8%AF%E9%9D%92%E5%A4%B1%E6%A5%AD%E7%8E%87%E5%8D%87%E8%87%B38-5-linkedin-ceo%E5%9B%9B%E6%8B%9B%E6%B1%82%E8%81%B7%E5%8B%9D%E5%88%A9%E8%A1%93-ai%E6%94%B9cv%E6%98%93%E8%A2%AB%E7%AF%A9",
     "timestamp": "2026-12-18T04:45:58.146Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "男星榮梓杉涉強姦被刑拘事業全面急凍　七人車撞孕婦傳聞再成焦點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210554269804007424981407.png/xG4vHGysVtw86UfKL-j4Vbwkpa5od1TZKC5v1ygub9c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423251/%E7%94%B7%E6%98%9F%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6%E8%A2%AB%E5%88%91%E6%8B%98%E4%BA%8B%E6%A5%AD%E5%85%A8%E9%9D%A2%E6%80%A5%E5%87%8D-%E4%B8%83%E4%BA%BA%E8%BB%8A%E6%92%9E%E5%AD%95%E5%A9%A6%E5%82%B3%E8%81%9E%E5%86%8D%E6%88%90%E7%84%A6%E9%BB%9E",
-    "timestamp": "2026-12-18T04:20:38.444Z",
     "strategy": ".content-card__main"
   }
 ];
