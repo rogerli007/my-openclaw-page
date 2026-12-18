@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T03:45:47.314Z
+// Last updated: 2026-12-18T03:59:10.210Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "古洞北公共運輸交匯處12.20啟用　分三階段運作　巴士小巴線一覽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202654974517972992102369.jpeg/pOKqK0NW81o02Fr4d_12lQ24p-OwK3K8NJw0DzScNA8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423291/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%85%AC%E5%85%B1%E9%81%8B%E8%BC%B8%E4%BA%A4%E5%8C%AF%E8%99%9512-20%E5%95%9F%E7%94%A8-%E5%88%86%E4%B8%89%E9%9A%8E%E6%AE%B5%E9%81%8B%E4%BD%9C-%E5%B7%B4%E5%A3%AB%E5%B0%8F%E5%B7%B4%E7%B7%9A%E4%B8%80%E8%A6%BD",
+    "timestamp": "2026-12-18T03:59:10.210Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "榮梓杉涉強姦與另一男子同被捕　中戲刪除開學致辭　待播劇急除名",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210434229637222400092536.jpeg/rH4RwFnbgCGOzfscpsyCmZXsatda4WxfdMXG-3TFxvs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423196/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E4%B8%8D%E6%9C%83%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%94%AE%E6%AF%94%E8%8B%B1%E5%81%89%E9%81%94h200%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87",
     "timestamp": "2026-12-17T21:29:39.082Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "貝森特：不會對中國出售比英偉達H200先進晶片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210434229637222400092536.jpeg/rH4RwFnbgCGOzfscpsyCmZXsatda4WxfdMXG-3TFxvs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423196/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E4%B8%8D%E6%9C%83%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%94%AE%E6%AF%94%E8%8B%B1%E5%81%89%E9%81%94h200%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87",
-    "timestamp": "2026-12-17T21:18:08.924Z",
     "strategy": ".content-card__main"
   }
 ];
