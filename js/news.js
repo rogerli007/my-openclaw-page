@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T16:45:08.803Z
+// Last updated: 2026-12-18T16:59:03.668Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins演唱會｜古天樂驚喜「現身」　上演微妙三角關係引爆全場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210749811100225536907162.jpeg/kHN9BihoMLehlOgtO8zHE1OKgZD9z3AvNonYAjaJ2AI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423587/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%8F%A4%E5%A4%A9%E6%A8%82%E9%A9%9A%E5%96%9C-%E7%8F%BE%E8%BA%AB-%E4%B8%8A%E6%BC%94%E5%BE%AE%E5%A6%99%E4%B8%89%E8%A7%92%E9%97%9C%E4%BF%82%E5%BC%95%E7%88%86%E5%85%A8%E5%A0%B4",
+    "timestamp": "2026-12-18T16:59:03.668Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Twins演唱會｜古天樂驚喜「現身」　上演微妙三角關係引爆全場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261204/1205345826348470272325986.jpeg/UTRquKJB2XO3TfD_rKlAhxeVgd5hlTkU-P1l-_j9Zfs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423510/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E7%BD%B2%E6%96%B9%E5%B0%B1%E5%85%B6%E4%B8%AD11%E4%BA%BA%E9%96%8B%E5%B1%95%E7%B4%80%E5%BE%8B%E8%99%95%E5%88%86%E7%A8%8B%E5%BA%8F-%E6%9C%80%E5%9A%B4%E9%87%8D%E5%8F%AF%E9%9D%A9%E8%81%B7",
     "timestamp": "2026-12-18T10:29:34.576Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳奕迅第四場錄音騷　重穿25年前唱片封面迷彩軍褸身價逾30萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210658058854731776730529.jpeg/WY_qaE6DT-zxutcSNtbUF7LoBbJxVNqo0aGjIdGhoyE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423504/%E9%99%B3%E5%A5%95%E8%BF%85%E7%AC%AC%E5%9B%9B%E5%A0%B4%E9%8C%84%E9%9F%B3%E9%A8%B7-%E9%87%8D%E7%A9%BF25%E5%B9%B4%E5%89%8D%E5%94%B1%E7%89%87%E5%B0%81%E9%9D%A2%E8%BF%B7%E5%BD%A9%E8%BB%8D%E8%A4%B8%E8%BA%AB%E5%83%B9%E9%80%BE30%E8%90%AC",
-    "timestamp": "2026-12-18T10:18:51.733Z",
     "strategy": ".content-card__main"
   }
 ];
