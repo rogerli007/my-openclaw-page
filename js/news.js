@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T03:59:10.210Z
+// Last updated: 2026-12-18T04:20:38.444Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "男星榮梓杉涉強姦被刑拘事業全面急凍　七人車撞孕婦傳聞再成焦點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210554269804007424981407.png/xG4vHGysVtw86UfKL-j4Vbwkpa5od1TZKC5v1ygub9c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423251/%E7%94%B7%E6%98%9F%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6%E8%A2%AB%E5%88%91%E6%8B%98%E4%BA%8B%E6%A5%AD%E5%85%A8%E9%9D%A2%E6%80%A5%E5%87%8D-%E4%B8%83%E4%BA%BA%E8%BB%8A%E6%92%9E%E5%AD%95%E5%A9%A6%E5%82%B3%E8%81%9E%E5%86%8D%E6%88%90%E7%84%A6%E9%BB%9E",
+    "timestamp": "2026-12-18T04:20:38.444Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "古洞北公共運輸交匯處12.20啟用　分三階段運作　巴士小巴線一覽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210434229637222400092536.jpeg/rH4RwFnbgCGOzfscpsyCmZXsatda4WxfdMXG-3TFxvs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423196/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E4%B8%8D%E6%9C%83%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%94%AE%E6%AF%94%E8%8B%B1%E5%81%89%E9%81%94h200%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87",
     "timestamp": "2026-12-17T21:59:01.969Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "貝森特：不會對中國出售比英偉達H200先進晶片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210434229637222400092536.jpeg/rH4RwFnbgCGOzfscpsyCmZXsatda4WxfdMXG-3TFxvs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423196/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E4%B8%8D%E6%9C%83%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%94%AE%E6%AF%94%E8%8B%B1%E5%81%89%E9%81%94h200%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87",
-    "timestamp": "2026-12-17T21:29:39.082Z",
     "strategy": ".content-card__main"
   }
 ];
