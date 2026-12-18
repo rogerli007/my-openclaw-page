@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T19:44:53.905Z
+// Last updated: 2026-12-18T19:59:09.199Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-18T19:59:09.199Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970725662220357632170849.jpeg/rLJ5wX2DDdkReHJx1DhOKako1HYFjIWOjWvQQY1r0EE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423566/%E9%86%AB%E8%A1%9E%E5%B1%80%E7%A0%94%E7%A9%B6%E5%9F%BA%E9%87%91%E7%A7%98%E6%9B%B8%E8%99%95%E7%B3%BB%E7%B5%B1%E7%B4%845000%E5%B8%B3%E6%88%B6%E7%96%91%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E6%B6%89%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E8%99%9F%E7%A2%BC",
     "timestamp": "2026-12-18T13:18:46.158Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "老字號甄沾記椰子味雪糕大腸菌群超標1.4倍　食安中心籲市民勿吃",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210680814572933120687210.png/LyZN9qEjaHEKFna8NoZAT2dd_zO7wZe9QwnAp0MJwKc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423534/%E8%80%81%E5%AD%97%E8%99%9F%E7%94%84%E6%B2%BE%E8%A8%98%E6%A4%B0%E5%AD%90%E5%91%B3%E9%9B%AA%E7%B3%95%E5%A4%A7%E8%85%B8%E8%8F%8C%E7%BE%A4%E8%B6%85%E6%A8%991-4%E5%80%8D-%E9%A3%9F%E5%AE%89%E4%B8%AD%E5%BF%83%E7%B1%B2%E5%B8%82%E6%B0%91%E5%8B%BF%E5%90%83",
-    "timestamp": "2026-12-18T12:58:50.609Z",
     "strategy": ".content-card__main"
   }
 ];
