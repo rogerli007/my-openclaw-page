@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T02:22:27.753Z
+// Last updated: 2026-12-18T02:34:20.812Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜屋頂韓國人：華人不能只顧賺錢　須用選票發聲｜01訪問",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210537913788403712072869.png/fcxE6Xc02eOIA0fU2SC0NpLMEayruh0XMOTjOTDk4zk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60423141/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%B1%8B%E9%A0%82%E9%9F%93%E5%9C%8B%E4%BA%BA-%E8%8F%AF%E4%BA%BA%E4%B8%8D%E8%83%BD%E5%8F%AA%E9%A1%A7%E8%B3%BA%E9%8C%A2-%E9%A0%88%E7%94%A8%E9%81%B8%E7%A5%A8%E7%99%BC%E8%81%B2-01%E8%A8%AA%E5%95%8F",
+    "timestamp": "2026-12-18T02:34:20.812Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北京稱特朗普不支持台領袖　美國務院：言論不準確　對台政策未變",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210431539364499456193546.jpeg/W4fErsO3_NbopvO5Po3Q4LObvZClSVoOdwAgh1IAIIc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423197/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%9250%E5%91%A8%E5%B9%B4-%E6%B8%AF%E4%BA%BA%E5%B0%88%E4%BA%AB50%E5%85%83%E7%89%B9%E6%83%A0%E9%96%80%E7%A5%A8%E4%BB%8A%E5%8D%884%E6%99%82%E9%96%8B%E5%94%AE-%E9%99%84%E6%90%B6%E7%A5%A8%E9%80%A3%E7%B5%90",
     "timestamp": "2026-12-17T19:45:04.640Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油塘油美苑梯間紙皮起火　消防認為有可疑　案件暫列縱火",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210427534345244672964752.jpeg/k_EsJqt59BZOXAUesHChAtu7xBBbcyY7ONkRMQLZETE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423195/%E6%B2%B9%E5%A1%98%E6%B2%B9%E7%BE%8E%E8%8B%91%E6%A2%AF%E9%96%93%E7%B4%99%E7%9A%AE%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E8%AA%8D%E7%82%BA%E6%9C%89%E5%8F%AF%E7%96%91-%E6%A1%88%E4%BB%B6%E6%9A%AB%E5%88%97%E7%B8%B1%E7%81%AB",
-    "timestamp": "2026-12-17T19:17:46.412Z",
     "strategy": ".content-card__main"
   }
 ];
