@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T11:59:03.232Z
+// Last updated: 2026-12-18T12:22:54.623Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩件Carhartt古著改成Birkin!水行俠Jason Momoa街拍曝光特製袋款",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210664447727636480763895.jpeg/Zq-KlBcyyTeNWn5u6oLlC28q_YMKqxf3F1uFuBdbhbg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60423333/%E5%85%A9%E4%BB%B6carhartt%E5%8F%A4%E8%91%97%E6%94%B9%E6%88%90birkin-%E6%B0%B4%E8%A1%8C%E4%BF%A0jason-momoa%E8%A1%97%E6%8B%8D%E6%9B%9D%E5%85%89%E7%89%B9%E8%A3%BD%E8%A2%8B%E6%AC%BE",
+    "timestamp": "2026-12-18T12:22:54.623Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "58萬港元的生日禮物！台灣實況主Ray贈Chrome Hearts勞力士予好友",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210415502040502272910372.jpeg/U-cY1epjVtvO8b_uHZskWNobSxb-SWN26v_9WOr__Vg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423188/%E9%98%AE%E5%98%89%E6%95%8F%E7%9B%AE%E6%93%8A%E6%9F%B4%E7%8A%AC%E8%A2%AB%E6%92%9E%E6%AD%BB%E6%80%92%E6%96%A5%E5%8F%B8%E6%A9%9F-%E7%84%A1%E4%BA%BA%E8%AA%8D%E9%A0%98%E8%87%AA%E8%B2%BB%E8%BE%A6%E5%96%AA%E7%A6%AE%E9%80%81%E6%9C%80%E5%BE%8C%E4%B8%80%E7%A8%8B",
     "timestamp": "2026-12-18T05:58:57.507Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "IShowSpeed訪港｜靚女導遊Chrissy身份曝光　曾與占士同框睇NBA",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210584900504129536249875.png/PemF73gZ0vYrWmCxWuLnuSx2490aDhouXeft213n7ds?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423345/ishowspeed%E8%A8%AA%E6%B8%AF-%E9%9D%9A%E5%A5%B3%E5%B0%8E%E9%81%8Achrissy%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89-%E6%9B%BE%E8%88%87%E5%8D%A0%E5%A3%AB%E5%90%8C%E6%A1%86%E7%9D%87nba",
-    "timestamp": "2026-12-18T05:45:10.067Z",
     "strategy": ".content-card__main"
   }
 ];
