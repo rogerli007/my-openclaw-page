@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T13:59:00.653Z
+// Last updated: 2026-12-18T14:18:52.674Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國前女警夥2女兒報復丈夫情婦　裸照電話傳應召網　3母女同被控",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209560242354917376789601.png/HaWga30rPGJ5UW0EUO6Oq96Ce8jE85fjA0u7fQNLu30?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60422058/%E8%8B%B1%E5%9C%8B%E5%89%8D%E5%A5%B3%E8%AD%A6%E5%A4%A52%E5%A5%B3%E5%85%92%E5%A0%B1%E5%BE%A9%E4%B8%88%E5%A4%AB%E6%83%85%E5%A9%A6-%E8%A3%B8%E7%85%A7%E9%9B%BB%E8%A9%B1%E5%82%B3%E6%87%89%E5%8F%AC%E7%B6%B2-3%E6%AF%8D%E5%A5%B3%E5%90%8C%E8%A2%AB%E6%8E%A7",
+    "timestamp": "2026-12-18T14:18:52.674Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華演唱會丨吳卓羲幫樂易玲拎手袋　護航樂小姐搵苗僑偉聚舊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210631957185040384432860.jpeg/YSLdA_hyiiNw1wnJbFiC7EvNQmWjmq2sAK1FJwCtRSc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423434/ccl%E6%AD%A2%E8%B7%8C%E5%9B%9E%E5%8D%87%E5%A0%B1157-74%E9%BB%9E-%E6%8C%89%E5%91%A8%E5%BE%AE%E5%8D%870-52-%E5%88%86%E6%9E%90-%E6%A8%93%E5%83%B9%E8%AA%BF%E6%95%B4%E6%9C%AA%E5%AE%8C",
     "timestamp": "2026-12-18T08:32:39.497Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓2男酒後吵架扭打撞破𨋢門　1人從4樓直墮地下3樓命危　對方被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210620216803856384562417.png/hUgbUTUhV28Hz5K-Z_JOv2UcWF5cNZpBmwHXgpsB14I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423400/%E9%9F%932%E7%94%B7%E9%85%92%E5%BE%8C%E5%90%B5%E6%9E%B6%E6%89%AD%E6%89%93%E6%92%9E%E7%A0%B4%F0%A8%8B%A2%E9%96%80-1%E4%BA%BA%E5%BE%9E4%E6%A8%93%E7%9B%B4%E5%A2%AE%E5%9C%B0%E4%B8%8B3%E6%A8%93%E5%91%BD%E5%8D%B1-%E5%B0%8D%E6%96%B9%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-18T08:22:02.540Z",
     "strategy": ".content-card__main"
   }
 ];
