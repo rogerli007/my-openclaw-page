@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T04:45:58.146Z
+// Last updated: 2026-12-18T04:59:16.802Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳海景飲茶6間推介｜180度無敵海景/K11 ECOAST/44樓俯瞰紅樹林",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210579201669730304169430.jpeg/ndT6KQSCo3kN97S2G10x-6sHeS1cReC0kw6fg5MOn4M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60423341/%E6%B7%B1%E5%9C%B3%E6%B5%B7%E6%99%AF%E9%A3%B2%E8%8C%B66%E9%96%93%E6%8E%A8%E4%BB%8B-180%E5%BA%A6%E7%84%A1%E6%95%B5%E6%B5%B7%E6%99%AF-k11-ecoast-44%E6%A8%93%E4%BF%AF%E7%9E%B0%E7%B4%85%E6%A8%B9%E6%9E%97",
+    "timestamp": "2026-12-18T04:59:16.802Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港青失業率升至8.5%！LinkedIn CEO四招求職勝利術　AI改CV易被篩",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210273067960373248703146.png/ugDHl_JBB0Z4l78moAUNiUnp41tduRySxlKl0cZSpdE",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422638/%E7%9C%9F%E5%AF%A6%E7%89%88gta-%E6%BE%B3%E7%94%B7%E6%94%9C%E5%AE%B6%E4%BA%BA%E8%B3%9E%E8%81%96%E8%AA%95%E7%87%88%E9%81%AD%E6%9A%B4%E6%89%93-%E6%B1%BD%E8%BB%8A%E9%80%A382%E6%AD%B2%E6%AF%8D%E8%A2%AB%E4%B8%80%E4%BD%B5%E5%8A%AB%E8%B5%B0",
     "timestamp": "2026-12-17T22:29:34.502Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "真實版GTA！澳男攜家人賞聖誕燈遭暴打　汽車連82歲母被一併劫走",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210273067960373248703146.png/ugDHl_JBB0Z4l78moAUNiUnp41tduRySxlKl0cZSpdE",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422638/%E7%9C%9F%E5%AF%A6%E7%89%88gta-%E6%BE%B3%E7%94%B7%E6%94%9C%E5%AE%B6%E4%BA%BA%E8%B3%9E%E8%81%96%E8%AA%95%E7%87%88%E9%81%AD%E6%9A%B4%E6%89%93-%E6%B1%BD%E8%BB%8A%E9%80%A382%E6%AD%B2%E6%AF%8D%E8%A2%AB%E4%B8%80%E4%BD%B5%E5%8A%AB%E8%B5%B0",
-    "timestamp": "2026-12-17T22:17:20.615Z",
     "strategy": ".content-card__main"
   }
 ];
