@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T05:29:33.477Z
+// Last updated: 2026-12-18T05:45:10.067Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "IShowSpeed訪港｜靚女導遊Chrissy身份曝光　曾與占士同框睇NBA",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210584900504129536249875.png/PemF73gZ0vYrWmCxWuLnuSx2490aDhouXeft213n7ds?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423345/ishowspeed%E8%A8%AA%E6%B8%AF-%E9%9D%9A%E5%A5%B3%E5%B0%8E%E9%81%8Achrissy%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89-%E6%9B%BE%E8%88%87%E5%8D%A0%E5%A3%AB%E5%90%8C%E6%A1%86%E7%9D%87nba",
+    "timestamp": "2026-12-18T05:45:10.067Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "觀塘凱滙會所引入AI健康科技　提供防跌測試、非觸式健康評估服務",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210245933804032000594807.png/QWY3Xi-JRX-jYDJD9dGXt8pamn_cTryTZD83mmQ_N5o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422917/2-4%E5%84%84%E6%97%A5%E5%9C%93%E9%81%BA%E7%94%A2%E5%85%A8%E7%95%99%E5%85%92%E5%A6%BB1%E8%9A%8A%E9%83%BD%E7%84%A1-%E5%85%A5%E8%B4%85%E5%A4%AB%E9%9A%B1%E5%BF%8D25%E5%B9%B4-%E9%81%BA%E5%9B%91%E9%99%84%E8%A8%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
     "timestamp": "2026-12-17T23:29:13.272Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2.4億日圓遺產全留兒妻1蚊都無！入贅夫隱忍25年　遺囑附言揭真相",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210245933804032000594807.png/QWY3Xi-JRX-jYDJD9dGXt8pamn_cTryTZD83mmQ_N5o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422917/2-4%E5%84%84%E6%97%A5%E5%9C%93%E9%81%BA%E7%94%A2%E5%85%A8%E7%95%99%E5%85%92%E5%A6%BB1%E8%9A%8A%E9%83%BD%E7%84%A1-%E5%85%A5%E8%B4%85%E5%A4%AB%E9%9A%B1%E5%BF%8D25%E5%B9%B4-%E9%81%BA%E5%9B%91%E9%99%84%E8%A8%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
-    "timestamp": "2026-12-17T23:18:06.895Z",
     "strategy": ".content-card__main"
   }
 ];
