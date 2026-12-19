@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T13:29:19.895Z
+// Last updated: 2026-12-19T13:44:31.025Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "40歲內地漢行李藏80隻活鳥　落馬洲闖關　遭海關斷正拘捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211072200052838400386704.jpeg/gM8Cazlf5Vsfx4HqDuQFpyPr-_-262RN945fifeOX4k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423814/40%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E8%A1%8C%E6%9D%8E%E8%97%8F80%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%90%BD%E9%A6%AC%E6%B4%B2%E9%97%96%E9%97%9C-%E9%81%AD%E6%B5%B7%E9%97%9C%E6%96%B7%E6%AD%A3%E6%8B%98%E6%8D%95",
+    "timestamp": "2026-12-19T13:44:31.025Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣警告工展會羽絨4折售$199　意大利客購衝鋒衣讚平過歐洲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210972398698893312185039.jpeg/1S_psipuQXAombdeLZhEOQU2vx-PMYITxh5_u8Yef7s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423704/%E5%BB%96%E5%81%89%E9%9B%8469%E6%AD%B2%E7%94%9F%E6%97%A5%E7%8D%B2%E6%A5%8A%E6%98%8E%E9%A9%9A%E5%96%9C%E7%AA%81%E8%A5%B2-%E7%87%A6%E5%AB%82%E6%A5%8A%E6%85%A7%E7%8E%B2-%E7%86%8A%E6%8A%B1-%E6%94%BE%E9%96%83%E6%81%A9%E6%84%9B%E7%88%86%E7%87%88",
     "timestamp": "2026-12-19T07:58:59.909Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旅行注意！台北街頭直播　網紅斗艾遭路人逼問：你是台灣人嗎？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209918202612551680627893.jpeg/rQnZpQN7mT14gF7XLHznHvmoDMzKygDq6W9jDulvYw4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60422572/%E6%97%85%E8%A1%8C%E6%B3%A8%E6%84%8F-%E5%8F%B0%E5%8C%97%E8%A1%97%E9%A0%AD%E7%9B%B4%E6%92%AD-%E7%B6%B2%E7%B4%85%E6%96%97%E8%89%BE%E9%81%AD%E8%B7%AF%E4%BA%BA%E9%80%BC%E5%95%8F-%E4%BD%A0%E6%98%AF%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%97%8E",
-    "timestamp": "2026-12-19T07:44:57.847Z",
     "strategy": ".content-card__main"
   }
 ];
