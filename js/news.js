@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T12:21:49.206Z
+// Last updated: 2026-12-19T12:32:42.454Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王鶴棣反擊「下體整形壞死」傳聞　節目自嘲離譜：說我做手術了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211024205101928448015984.jpeg/s5i-gptoUzbv7kOqfbI76g4S6VZbdX8t2gaQn9oGkJ8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423781/%E7%8E%8B%E9%B6%B4%E6%A3%A3%E5%8F%8D%E6%93%8A-%E4%B8%8B%E9%AB%94%E6%95%B4%E5%BD%A2%E5%A3%9E%E6%AD%BB-%E5%82%B3%E8%81%9E-%E7%AF%80%E7%9B%AE%E8%87%AA%E5%98%B2%E9%9B%A2%E8%AD%9C-%E8%AA%AA%E6%88%91%E5%81%9A%E6%89%8B%E8%A1%93%E4%BA%86",
+    "timestamp": "2026-12-19T12:32:42.454Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王鶴棣反擊「下體整形壞死」傳聞　節目自嘲離譜：說我做手術了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208757189389324288543891.png/3wsLWywUVvo-Ln1hR47_2ni7JPc8cBTXdu7pG3bu6Rs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60423685/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%8B%A4%E5%A5%AE%E4%B8%80%E8%BC%A9%E5%AD%90-%E7%82%BA%E4%BD%95%E4%BB%8D%E6%8F%9B%E4%B8%8D%E4%BE%86%E4%B8%80%E5%80%8B%E6%AD%B8%E5%B1%AC",
     "timestamp": "2026-12-19T06:38:26.658Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荃灣街頭MMA｜涉生意糾紛　11男女掟凳群毆　反黑拘5男追緝黨羽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210421394207150080509478.jpeg/72y1SsH2lkd9f8MmjzbhWqNltSuZlwQJ7x6Yde8emHU",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423677/%E8%8D%83%E7%81%A3%E8%A1%97%E9%A0%ADmma-%E6%B6%89%E7%94%9F%E6%84%8F%E7%B3%BE%E7%B4%9B-11%E7%94%B7%E5%A5%B3%E6%8E%9F%E5%87%B3%E7%BE%A4%E6%AF%86-%E5%8F%8D%E9%BB%91%E6%8B%985%E7%94%B7%E8%BF%BD%E7%B7%9D%E9%BB%A8%E7%BE%BD",
-    "timestamp": "2026-12-19T05:59:02.510Z",
     "strategy": ".content-card__main"
   }
 ];
