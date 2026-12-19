@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T22:59:08.068Z
+// Last updated: 2026-12-19T23:29:19.235Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女護理員趁腦退化翁換衫偷錢　抬頭見CCTV爆粗：Sh*t！　判決出爐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209919494323965952501348.png/b3qjwlNPmTetO4RDbevkg7G2qbg3CFAMrNJO06zSTtM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422547/%E5%A5%B3%E8%AD%B7%E7%90%86%E5%93%A1%E8%B6%81%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E6%8F%9B%E8%A1%AB%E5%81%B7%E9%8C%A2-%E6%8A%AC%E9%A0%AD%E8%A6%8Bcctv%E7%88%86%E7%B2%97-sh-t-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
+    "timestamp": "2026-12-19T23:29:19.235Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣｜天文台總部上午6時40分錄10.3度　破近兩年最低氣溫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211118651239829504457861.png/t-I-k3_YEKMOD0E0xSOx9zLaEoxn_8WsQkBQkUJAUJE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423825/%E6%97%A5%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%96%91%E7%88%86%E8%99%90%E6%AD%BB%E6%A1%88-%E5%8F%97%E5%AE%B3%E8%80%85%E9%87%8D%E5%82%B7%E9%81%AD%E6%8A%AC%E5%9B%9E%E9%A7%90%E5%B1%AF%E5%9C%B0-%E7%96%91%E7%8A%AF%E7%84%A1%E8%A6%96%E9%80%81%E9%99%A2%E5%8B%B8%E5%91%8A",
     "timestamp": "2026-12-19T16:59:06.122Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天文台深夜發特別天氣提示注意保暖　同時下調今日市區氣溫至10度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836444709457920580934.jpeg/SHHoXVd5ErSPHXEAxZbe2QlWiExDV60LctMmX1fTJl8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423823/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%B7%B1%E5%A4%9C%E7%99%BC%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA%E6%B3%A8%E6%84%8F%E4%BF%9D%E6%9A%96-%E5%90%8C%E6%99%82%E4%B8%8B%E8%AA%BF%E4%BB%8A%E6%97%A5%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B310%E5%BA%A6",
-    "timestamp": "2026-12-19T16:44:52.740Z",
     "strategy": ".content-card__main"
   }
 ];
