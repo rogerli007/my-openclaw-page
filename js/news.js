@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T07:58:59.909Z
+// Last updated: 2026-12-19T08:20:21.771Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊日注意｜日本關東12.20至21恐降大雪　東京23區料積雪5厘米",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200778924498358272241068.png/tMESUIDWM4PNz8BEBaUq4J1IpW-fE7FRn4R-_5-Efv8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423723/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B112-20%E8%87%B321%E6%81%90%E9%99%8D%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC23%E5%8D%80%E6%96%99%E7%A9%8D%E9%9B%AA5%E5%8E%98%E7%B1%B3",
+    "timestamp": "2026-12-19T08:20:21.771Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廖偉雄69歲生日獲楊明驚喜突襲　燦嫂楊慧玲「熊抱」放閃恩愛爆燈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056846503210913792592463.jpeg/Yaa1mhj_BO99dQUuF_KC9qIWlUdKBwy2hZ06KoWdOio?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423621/%E5%85%A9%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%97%8F-370%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%A2%AB%E6%8D%95-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
     "timestamp": "2026-12-19T01:47:16.559Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "睇《復仇者聯盟5》遭踢凳！情侶爆粗鬧少年：腳好X臭　網上爆內情",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210808353626787840649308.jpeg/H3uQEzYgHQMCieZfdlYTq1w9horrXJKf6tk8OerZPDk",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423589/%E7%9D%87-%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E9%81%AD%E8%B8%A2%E5%87%B3-%E6%83%85%E4%BE%B6%E7%88%86%E7%B2%97%E9%AC%A7%E5%B0%91%E5%B9%B4-%E8%85%B3%E5%A5%BDx%E8%87%AD-%E7%B6%B2%E4%B8%8A%E7%88%86%E5%85%A7%E6%83%85",
-    "timestamp": "2026-12-19T01:19:25.284Z",
     "strategy": ".content-card__main"
   }
 ];
