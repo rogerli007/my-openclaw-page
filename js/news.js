@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T13:44:31.025Z
+// Last updated: 2026-12-19T13:59:04.582Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "復仇者聯盟5｜劉思慕笑談健身室偶遇澤連斯基　跟跑45分鐘險斷氣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211074905529913344918526.png/75nBpm7LNXNnt1Ou1xb_kPbiJZYK9JoJ-Qj5-vkI-fo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423813/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%B0%9A%E6%B0%A3%E5%8A%89%E6%80%9D%E6%85%95%E5%81%A5%E8%BA%AB%E5%AE%A4%E5%81%B6%E9%81%87%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E8%B7%9F%E8%B7%9145%E5%88%86%E9%90%98%E9%9A%AA%E6%96%B7%E6%B0%A3",
+    "timestamp": "2026-12-19T13:59:04.582Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "40歲內地漢行李藏80隻活鳥　落馬洲闖關　遭海關斷正拘捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200778924498358272241068.png/tMESUIDWM4PNz8BEBaUq4J1IpW-fE7FRn4R-_5-Efv8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423723/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B112-20%E8%87%B321%E6%81%90%E9%99%8D%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC23%E5%8D%80%E6%96%99%E7%A9%8D%E9%9B%AA5%E5%8E%98%E7%B1%B3",
     "timestamp": "2026-12-19T08:20:21.771Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廖偉雄69歲生日獲楊明驚喜突襲　燦嫂楊慧玲「熊抱」放閃恩愛爆燈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210972398698893312185039.jpeg/1S_psipuQXAombdeLZhEOQU2vx-PMYITxh5_u8Yef7s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423704/%E5%BB%96%E5%81%89%E9%9B%8469%E6%AD%B2%E7%94%9F%E6%97%A5%E7%8D%B2%E6%A5%8A%E6%98%8E%E9%A9%9A%E5%96%9C%E7%AA%81%E8%A5%B2-%E7%87%A6%E5%AB%82%E6%A5%8A%E6%85%A7%E7%8E%B2-%E7%86%8A%E6%8A%B1-%E6%94%BE%E9%96%83%E6%81%A9%E6%84%9B%E7%88%86%E7%87%88",
-    "timestamp": "2026-12-19T07:58:59.909Z",
     "strategy": ".content-card__main"
   }
 ];
