@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T01:59:01.027Z
+// Last updated: 2026-12-19T02:32:05.082Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「意大利後生仔9大必經處境」帖文被瘋傳　網民嘆：似港男寫照",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210560203368435712034612.jpeg/YVtWkFpSfdlKV1BCRNuw3rd-DzMtLpv4wKaKscCmirE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423242/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%BE%8C%E7%94%9F%E4%BB%949%E5%A4%A7%E5%BF%85%E7%B6%93%E8%99%95%E5%A2%83-%E5%B8%96%E6%96%87%E8%A2%AB%E7%98%8B%E5%82%B3-%E7%B6%B2%E6%B0%91%E5%98%86-%E4%BC%BC%E6%B8%AF%E7%94%B7%E5%AF%AB%E7%85%A7",
+    "timestamp": "2026-12-19T02:32:05.082Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩內地漢曼谷抵港　揭行李箱藏$370萬大麻被捕　今早提堂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-18T19:44:53.905Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-18T19:29:32.670Z",
     "strategy": ".content-card__main"
   }
 ];
