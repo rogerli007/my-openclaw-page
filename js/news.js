@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T15:44:28.048Z
+// Last updated: 2026-12-19T16:18:48.044Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天文台深夜發特別天氣提示注意保暖　同時下調今日市區氣溫至10度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836444709457920580934.jpeg/SHHoXVd5ErSPHXEAxZbe2QlWiExDV60LctMmX1fTJl8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423823/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%B7%B1%E5%A4%9C%E7%99%BC%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA%E6%B3%A8%E6%84%8F%E4%BF%9D%E6%9A%96-%E5%90%8C%E6%99%82%E4%B8%8B%E8%AA%BF%E4%BB%8A%E6%97%A5%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B310%E5%BA%A6",
+    "timestamp": "2026-12-19T16:18:48.044Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "彭博社：魯比奧傾向不參選2028年總統大選　正考慮多重因素",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211021459862851584941750.jpeg/ZlnicC_KUYKjUYqXanIOwX0GLIbOm3fBLsIIAS7CCAE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423782/twins%E6%BC%94%E5%94%B1%E6%9C%83-twins-side-by-side-concert-%E5%AE%8C%E6%95%B4%E6%AD%8C%E5%96%AE%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-19T10:17:51.955Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜旺角凌晨警街頭撳地制服一人　目擊者：警爆粗問｢做咩打劫｣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211007245991546880357849.png/NQ2PMF6LKvLMtX24fO4uhyDQABMT2APyiksP0YpLD9E",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423750/%E6%9C%89%E7%89%87-%E6%97%BA%E8%A7%92%E5%87%8C%E6%99%A8%E8%AD%A6%E8%A1%97%E9%A0%AD%E6%92%B3%E5%9C%B0%E5%88%B6%E6%9C%8D%E4%B8%80%E4%BA%BA-%E7%9B%AE%E6%93%8A%E8%80%85-%E8%AD%A6%E7%88%86%E7%B2%97%E5%95%8F-%E5%81%9A%E5%92%A9%E6%89%93%E5%8A%AB",
-    "timestamp": "2026-12-19T09:59:04.784Z",
     "strategy": ".content-card__main"
   }
 ];
