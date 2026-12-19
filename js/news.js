@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T02:59:11.069Z
+// Last updated: 2026-12-19T03:30:02.841Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬至節氣陰氣重易染風寒　中醫分享5大養生要點3大滋陰湯水食譜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251218/1078229963284418560608295.jpeg/RqeCk5mMVhAhB_coBvifPH8JxjJBjVcjePpQc3j6UHM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60304287/%E5%86%AC%E8%87%B3%E7%AF%80%E6%B0%A3%E9%99%B0%E6%B0%A3%E9%87%8D%E6%98%93%E6%9F%93%E9%A2%A8%E5%AF%92-%E4%B8%AD%E9%86%AB%E5%88%86%E4%BA%AB5%E5%A4%A7%E9%A4%8A%E7%94%9F%E8%A6%81%E9%BB%9E3%E5%A4%A7%E6%BB%8B%E9%99%B0%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C",
+    "timestamp": "2026-12-19T03:30:02.841Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "拆解日本新版安保三文書　五年軍費狂飆66萬億日圓　冀引進核潛艇",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210821206131871744705863.jpeg/fknEfPD9A6e8FUuqt0karQQrPrwiS90ssWLVioti1Yo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423606/%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84-39%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-18T21:17:50.538Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "極右另類選擇黨魁：德國已非富裕國家　人民生活不如數十年前好",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970549627268894720830296.jpeg/98mYwFjbr2ryxzVzDyUGhAnErRxQnoHuLG6p4yxuqeM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423599/%E6%A5%B5%E5%8F%B3%E5%8F%A6%E9%A1%9E%E9%81%B8%E6%93%87%E9%BB%A8%E9%AD%81-%E5%BE%B7%E5%9C%8B%E5%B7%B2%E9%9D%9E%E5%AF%8C%E8%A3%95%E5%9C%8B%E5%AE%B6-%E4%BA%BA%E6%B0%91%E7%94%9F%E6%B4%BB%E4%B8%8D%E5%A6%82%E6%95%B8%E5%8D%81%E5%B9%B4%E5%89%8D%E5%A5%BD",
-    "timestamp": "2026-12-18T20:58:59.891Z",
     "strategy": ".content-card__main"
   }
 ];
