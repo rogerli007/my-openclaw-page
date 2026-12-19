@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T05:29:37.286Z
+// Last updated: 2026-12-19T05:45:01.268Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "34歲消防員因訓練意外高位截癱13年去世　媽媽：至少他不痛苦了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210909371433750528945073.jpeg/qhcLUFv7LhvOSC6GbNlD0Tubug_k6_H-YJ0Et2CdBLc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423639/34%E6%AD%B2%E6%B6%88%E9%98%B2%E5%93%A1%E5%9B%A0%E8%A8%93%E7%B7%B4%E6%84%8F%E5%A4%96%E9%AB%98%E4%BD%8D%E6%88%AA%E7%99%B113%E5%B9%B4%E5%8E%BB%E4%B8%96-%E5%AA%BD%E5%AA%BD-%E8%87%B3%E5%B0%91%E4%BB%96%E4%B8%8D%E7%97%9B%E8%8B%A6%E4%BA%86",
+    "timestamp": "2026-12-19T05:45:01.268Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國新增47個出口管制實體　MegaSpeed印尼子公司及3間中企上榜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210843785655750656854160.jpeg/faeScf_PmL55V4vQ7NmMXFeQ1k1R40hQv9ljq7_ZY6s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423603/%E6%A2%81%E5%82%91%E8%B2%A1%E8%91%AC%E7%A6%AE-%E5%A4%A7%E9%87%8F%E6%B0%91%E7%9C%BE%E5%88%B0%E5%A0%B4%E9%80%81%E5%88%A5-%E5%85%92%E5%AD%90%E6%8D%A7%E7%89%8C%E4%BD%8D%E4%BC%B4%E7%88%B6%E8%A6%AA%E8%B5%B0%E6%9C%80%E5%BE%8C%E4%B8%80%E7%A8%8B",
     "timestamp": "2026-12-18T22:44:47.175Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜今日有幾陣雨兼氣溫下降　晚上市區最低13度　後日跌至10度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210836962529775616517083.jpeg/rEtpYiWMbIz4NY6Imf4w_clGRTRpeD_l32Epx-VhKcc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423605/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E6%9C%89%E5%B9%BE%E9%99%A3%E9%9B%A8%E5%85%BC%E6%B0%A3%E6%BA%AB%E4%B8%8B%E9%99%8D-%E6%99%9A%E4%B8%8A%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E13%E5%BA%A6-%E5%BE%8C%E6%97%A5%E8%B7%8C%E8%87%B310%E5%BA%A6",
-    "timestamp": "2026-12-18T22:29:30.317Z",
     "strategy": ".content-card__main"
   }
 ];
