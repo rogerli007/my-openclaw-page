@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T05:45:01.268Z
+// Last updated: 2026-12-19T05:59:02.510Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "荃灣街頭MMA｜涉生意糾紛　11男女掟凳群毆　反黑拘5男追緝黨羽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210421394207150080509478.jpeg/72y1SsH2lkd9f8MmjzbhWqNltSuZlwQJ7x6Yde8emHU",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423677/%E8%8D%83%E7%81%A3%E8%A1%97%E9%A0%ADmma-%E6%B6%89%E7%94%9F%E6%84%8F%E7%B3%BE%E7%B4%9B-11%E7%94%B7%E5%A5%B3%E6%8E%9F%E5%87%B3%E7%BE%A4%E6%AF%86-%E5%8F%8D%E9%BB%91%E6%8B%985%E7%94%B7%E8%BF%BD%E7%B7%9D%E9%BB%A8%E7%BE%BD",
+    "timestamp": "2026-12-19T05:59:02.510Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "34歲消防員因訓練意外高位截癱13年去世　媽媽：至少他不痛苦了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-18T22:58:54.296Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財葬禮｜大量民眾到場送別　兒子捧牌位伴父親走最後一程",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210843785655750656854160.jpeg/faeScf_PmL55V4vQ7NmMXFeQ1k1R40hQv9ljq7_ZY6s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423603/%E6%A2%81%E5%82%91%E8%B2%A1%E8%91%AC%E7%A6%AE-%E5%A4%A7%E9%87%8F%E6%B0%91%E7%9C%BE%E5%88%B0%E5%A0%B4%E9%80%81%E5%88%A5-%E5%85%92%E5%AD%90%E6%8D%A7%E7%89%8C%E4%BD%8D%E4%BC%B4%E7%88%B6%E8%A6%AA%E8%B5%B0%E6%9C%80%E5%BE%8C%E4%B8%80%E7%A8%8B",
-    "timestamp": "2026-12-18T22:44:47.175Z",
     "strategy": ".content-card__main"
   }
 ];
