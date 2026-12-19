@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T23:29:19.235Z
+// Last updated: 2026-12-19T23:44:43.156Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女護理員趁腦退化翁換衫偷錢　抬頭見CCTV爆粗：Sh*t！　判決出爐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209919494323965952501348.png/b3qjwlNPmTetO4RDbevkg7G2qbg3CFAMrNJO06zSTtM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422547/%E5%A5%B3%E8%AD%B7%E7%90%86%E5%93%A1%E8%B6%81%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E6%8F%9B%E8%A1%AB%E5%81%B7%E9%8C%A2-%E6%8A%AC%E9%A0%AD%E8%A6%8Bcctv%E7%88%86%E7%B2%97-sh-t-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
+    "timestamp": "2026-12-19T23:44:43.156Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女護理員趁腦退化翁換衫偷錢　抬頭見CCTV爆粗：Sh*t！　判決出爐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211118596676128768428735.jpeg/ce1zm5ASFIo_Jad3XgsEzXMhml_AQ_Cco9npp4bZ6ac?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423827/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E6%B2%B9%E9%BA%BB%E5%9C%B0%E7%86%9F%E9%A3%9F%E5%B8%82%E5%A0%B4%E5%B8%82%E6%B0%91%E5%86%92%E9%9B%A8%E6%89%93%E9%82%8A%E7%88%90-%E5%B0%8F%E7%AB%A5%E8%AE%9A-%E5%86%B0%E7%81%AB%E5%85%A9%E9%87%8D%E5%A4%A9",
     "timestamp": "2026-12-19T17:16:56.109Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日自衛隊疑爆虐死案　受害者重傷遭抬回駐屯地　疑犯無視送院勸告",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211118651239829504457861.png/t-I-k3_YEKMOD0E0xSOx9zLaEoxn_8WsQkBQkUJAUJE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423825/%E6%97%A5%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%96%91%E7%88%86%E8%99%90%E6%AD%BB%E6%A1%88-%E5%8F%97%E5%AE%B3%E8%80%85%E9%87%8D%E5%82%B7%E9%81%AD%E6%8A%AC%E5%9B%9E%E9%A7%90%E5%B1%AF%E5%9C%B0-%E7%96%91%E7%8A%AF%E7%84%A1%E8%A6%96%E9%80%81%E9%99%A2%E5%8B%B8%E5%91%8A",
-    "timestamp": "2026-12-19T16:59:06.122Z",
     "strategy": ".content-card__main"
   }
 ];
