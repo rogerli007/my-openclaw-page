@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T21:44:59.654Z
+// Last updated: 2026-12-19T22:17:48.814Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞軍工廠大爆炸　美媒：美國情報界相信是俄軍情機構所為",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211182909839380480916470.jpeg/69H7vNr_8B_CrPKUj1J57dinuqlgbiZpG3Z9zRt2fc0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423834/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%A4%A7%E7%88%86%E7%82%B8-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%8C%E7%9B%B8%E4%BF%A1%E6%98%AF%E4%BF%84%E8%BB%8D%E6%83%85%E6%A9%9F%E6%A7%8B%E6%89%80%E7%82%BA",
+    "timestamp": "2026-12-19T22:17:48.814Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼城2：1挫侯城　利物浦2：1勝熱刺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423817/%E5%BD%AD%E5%8D%9A%E7%A4%BE-%E9%AD%AF%E6%AF%94%E5%A5%A7%E5%82%BE%E5%90%91%E4%B8%8D%E5%8F%83%E9%81%B82028%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8-%E6%AD%A3%E8%80%83%E6%85%AE%E5%A4%9A%E9%87%8D%E5%9B%A0%E7%B4%A0",
     "timestamp": "2026-12-19T15:29:28.545Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澳洲華女公園散步遭電動滑板車猛撞　骨折甩牙恐終身痛　疑犯逃逸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210740577528713216451069.jpeg/5HXNjwAdsx1VScVKwaXC8enVffGgIDBEVGAdylRgHco?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422129/%E6%BE%B3%E6%B4%B2%E8%8F%AF%E5%A5%B3%E5%85%AC%E5%9C%92%E6%95%A3%E6%AD%A5%E9%81%AD%E9%9B%BB%E5%8B%95%E6%BB%91%E6%9D%BF%E8%BB%8A%E7%8C%9B%E6%92%9E-%E9%AA%A8%E6%8A%98%E7%94%A9%E7%89%99%E6%81%90%E7%B5%82%E8%BA%AB%E7%97%9B-%E7%96%91%E7%8A%AF%E9%80%83%E9%80%B8",
-    "timestamp": "2026-12-19T15:17:44.794Z",
     "strategy": ".content-card__main"
   }
 ];
