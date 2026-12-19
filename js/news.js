@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T01:19:25.284Z
+// Last updated: 2026-12-19T01:47:16.559Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩內地漢曼谷抵港　揭行李箱藏$370萬大麻被捕　今早提堂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056846503210913792592463.jpeg/Yaa1mhj_BO99dQUuF_KC9qIWlUdKBwy2hZ06KoWdOio?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423621/%E5%85%A9%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%97%8F-370%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%A2%AB%E6%8D%95-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
+    "timestamp": "2026-12-19T01:47:16.559Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "睇《復仇者聯盟5》遭踢凳！情侶爆粗鬧少年：腳好X臭　網上爆內情",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210782616488251392872539.jpeg/F-jVweS-6AUfaerSn9aryb1svlRA_TLx5AdQ-t4HUPo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423600/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%85%A9-%E5%AE%A4%E5%8F%8B-%E5%99%AA%E9%9F%B3%E5%95%8F%E9%A1%8C%E8%B5%B7%E7%88%AD%E5%9F%B7-%E7%94%B7%E5%AD%90%E5%A4%A7%E8%85%BF%E4%B8%AD%E5%88%80%E5%8F%97%E5%82%B7-%E9%86%89%E7%94%B7%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-18T18:59:10.969Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫委會｜政府新委任13名委員包括高拔陞劉澤星等　蔡堅陳沛然出局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260825/1168955255883304960914672.jpeg/w9Ylv4N0wYfaFpU8xEPI_EBUiAVDpgqGfX8CfH1_Anw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423584/%E9%86%AB%E5%A7%94%E6%9C%83-%E6%94%BF%E5%BA%9C%E6%96%B0%E5%A7%94%E4%BB%BB13%E5%90%8D%E5%A7%94%E5%93%A1%E5%8C%85%E6%8B%AC%E9%AB%98%E6%8B%94%E9%99%9E%E5%8A%89%E6%BE%A4%E6%98%9F%E7%AD%89-%E8%94%A1%E5%A0%85%E9%99%B3%E6%B2%9B%E7%84%B6%E5%87%BA%E5%B1%80",
-    "timestamp": "2026-12-18T18:45:11.546Z",
     "strategy": ".content-card__main"
   }
 ];
