@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T10:44:54.175Z
+// Last updated: 2026-12-19T11:17:19.499Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "緬北電騙｜44名中國人墮1.5萬餐廳工騙局　帳篷內被捕檢獲4套星鏈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211034038630879232240536.png/OTmDrV2SyFqWlhsopNLz3zIBgcIii9RZzoaKqs6Giqo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423791/%E7%B7%AC%E5%8C%97%E9%9B%BB%E9%A8%99-44%E5%90%8D%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%A2%AE1-5%E8%90%AC%E9%A4%90%E5%BB%B3%E5%B7%A5%E9%A8%99%E5%B1%80-%E5%B8%B3%E7%AF%B7%E5%85%A7%E8%A2%AB%E6%8D%95%E6%AA%A2%E7%8D%B24%E5%A5%97%E6%98%9F%E9%8F%88",
+    "timestamp": "2026-12-19T11:17:19.499Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴西抵港日籍漢行李夾層藏毒　海關搜出$220萬可卡因拉人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210298033896427520865074.jpeg/RKIQu5e2M2MSgraGQB5Vj8qgAzuRmcrC3QTjW90E41s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423058/2026%E5%86%AC%E8%87%B3%E7%A6%81%E5%BF%8C-%E7%82%BA%E4%BD%95%E6%B9%AF%E5%9C%93%E5%BF%8C%E5%96%AE%E6%95%B8-%E5%81%9A%E7%AF%80%E5%88%87%E5%BF%8C%E6%99%9A%E6%AD%B8-%E8%A7%A3%E6%A7%8B6%E5%A4%A7%E9%96%8B%E9%81%8B%E7%BF%92%E4%BF%97",
     "timestamp": "2026-12-19T05:18:30.482Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "商台DJ雲妮再戰病魔暫別開咪　8年前曾患癌症：對死亡不再恐懼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210937029668376576591807.png/vuvV30Iwi_ivTxfj4V5UVPVBB9JKSX-nI8-PwyPPj8M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423672/%E5%95%86%E5%8F%B0dj%E9%9B%B2%E5%A6%AE%E5%86%8D%E6%88%B0%E7%97%85%E9%AD%94%E6%9A%AB%E5%88%A5%E9%96%8B%E5%92%AA-8%E5%B9%B4%E5%89%8D%E6%9B%BE%E6%82%A3%E7%99%8C%E7%97%87-%E5%B0%8D%E6%AD%BB%E4%BA%A1%E4%B8%8D%E5%86%8D%E6%81%90%E6%87%BC",
-    "timestamp": "2026-12-19T04:59:09.700Z",
     "strategy": ".content-card__main"
   }
 ];
