@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T00:53:12.229Z
+// Last updated: 2026-12-19T01:19:25.284Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "睇《復仇者聯盟5》遭踢凳！情侶爆粗鬧少年：腳好X臭　網上爆內情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210808353626787840649308.jpeg/H3uQEzYgHQMCieZfdlYTq1w9horrXJKf6tk8OerZPDk",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423589/%E7%9D%87-%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E9%81%AD%E8%B8%A2%E5%87%B3-%E6%83%85%E4%BE%B6%E7%88%86%E7%B2%97%E9%AC%A7%E5%B0%91%E5%B9%B4-%E8%85%B3%E5%A5%BDx%E8%87%AD-%E7%B6%B2%E4%B8%8A%E7%88%86%E5%85%A7%E6%83%85",
+    "timestamp": "2026-12-19T01:19:25.284Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澳洲邦迪海灘槍擊案最終報告：非情報失誤　增派警力難阻重大傷亡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260825/1168955255883304960914672.jpeg/w9Ylv4N0wYfaFpU8xEPI_EBUiAVDpgqGfX8CfH1_Anw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423584/%E9%86%AB%E5%A7%94%E6%9C%83-%E6%94%BF%E5%BA%9C%E6%96%B0%E5%A7%94%E4%BB%BB13%E5%90%8D%E5%A7%94%E5%93%A1%E5%8C%85%E6%8B%AC%E9%AB%98%E6%8B%94%E9%99%9E%E5%8A%89%E6%BE%A4%E6%98%9F%E7%AD%89-%E8%94%A1%E5%A0%85%E9%99%B3%E6%B2%9B%E7%84%B6%E5%87%BA%E5%B1%80",
     "timestamp": "2026-12-18T18:45:11.546Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙丘瀚戰3｜內地突煞停優先場　疑因戲服靈感涉達賴喇嘛恐要撤檔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210772521985511424859721.jpeg/doAZfkcnb1Fb4MLO-xiPyNLIJXq6p_9S4nhQU-J4UFM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423596/%E6%B2%99%E4%B8%98%E7%80%9A%E6%88%B03-%E5%85%A7%E5%9C%B0%E7%AA%81%E7%85%9E%E5%81%9C%E5%84%AA%E5%85%88%E5%A0%B4-%E7%96%91%E5%9B%A0%E6%88%B2%E6%9C%8D%E9%9D%88%E6%84%9F%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E6%81%90%E8%A6%81%E6%92%A4%E6%AA%94",
-    "timestamp": "2026-12-18T17:59:09.459Z",
     "strategy": ".content-card__main"
   }
 ];
