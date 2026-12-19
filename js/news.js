@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T09:30:00.040Z
+// Last updated: 2026-12-19T09:59:04.784Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜旺角凌晨警街頭撳地制服一人　目擊者：警爆粗問｢做咩打劫｣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211007245991546880357849.png/NQ2PMF6LKvLMtX24fO4uhyDQABMT2APyiksP0YpLD9E",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423750/%E6%9C%89%E7%89%87-%E6%97%BA%E8%A7%92%E5%87%8C%E6%99%A8%E8%AD%A6%E8%A1%97%E9%A0%AD%E6%92%B3%E5%9C%B0%E5%88%B6%E6%9C%8D%E4%B8%80%E4%BA%BA-%E7%9B%AE%E6%93%8A%E8%80%85-%E8%AD%A6%E7%88%86%E7%B2%97%E5%95%8F-%E5%81%9A%E5%92%A9%E6%89%93%E5%8A%AB",
+    "timestamp": "2026-12-19T09:59:04.784Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油麻地文明里五旬漢家中倒斃　家人報案惜天人永隔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251218/1078229963284418560608295.jpeg/RqeCk5mMVhAhB_coBvifPH8JxjJBjVcjePpQc3j6UHM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60304287/%E5%86%AC%E8%87%B3%E7%AF%80%E6%B0%A3%E9%99%B0%E6%B0%A3%E9%87%8D%E6%98%93%E6%9F%93%E9%A2%A8%E5%AF%92-%E4%B8%AD%E9%86%AB%E5%88%86%E4%BA%AB5%E5%A4%A7%E9%A4%8A%E7%94%9F%E8%A6%81%E9%BB%9E3%E5%A4%A7%E6%BB%8B%E9%99%B0%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C",
     "timestamp": "2026-12-19T03:30:02.841Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "拆解日本新版安保三文書　五年軍費狂飆66萬億日圓　冀引進核潛艇",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210744488587169792913240.jpeg/5GyQhQw-p1N_2N8q456nSVcoG4Ef4LT4hf4q84X-KvM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60423633/%E6%8B%86%E8%A7%A3%E6%97%A5%E6%9C%AC%E6%96%B0%E7%89%88%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E6%9B%B8-%E4%BA%94%E5%B9%B4%E8%BB%8D%E8%B2%BB%E7%8B%82%E9%A3%8666%E8%90%AC%E5%84%84%E6%97%A5%E5%9C%93-%E5%86%80%E5%BC%95%E9%80%B2%E6%A0%B8%E6%BD%9B%E8%89%87",
-    "timestamp": "2026-12-19T02:59:11.069Z",
     "strategy": ".content-card__main"
   }
 ];
