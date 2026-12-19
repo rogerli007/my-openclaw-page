@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T17:59:05.726Z
+// Last updated: 2026-12-19T18:19:51.861Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒憶童年與移民初期：受爸爸薰陶愛唱歌 赴加卻適應難",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210994185730002944794081.jpeg/hWFzL7fN7IrMObKoHr_qsQ5DpEKOwcbmuyJozrsiaM4",
+    "url": "https://www.hk01.com/01TV/60423727/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%B6%E7%AB%A5%E5%B9%B4%E8%88%87%E7%A7%BB%E6%B0%91%E5%88%9D%E6%9C%9F-%E5%8F%97%E7%88%B8%E7%88%B8%E8%96%B0%E9%99%B6%E6%84%9B%E5%94%B1%E6%AD%8C-%E8%B5%B4%E5%8A%A0%E5%8D%BB%E9%81%A9%E6%87%89%E9%9B%A3",
+    "timestamp": "2026-12-19T18:19:51.861Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳美寶︰洪水橋現代物流圈爭取明年招標　低空經濟展示區已落成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211024205101928448015984.jpeg/s5i-gptoUzbv7kOqfbI76g4S6VZbdX8t2gaQn9oGkJ8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423781/%E7%8E%8B%E9%B6%B4%E6%A3%A3%E5%8F%8D%E6%93%8A-%E4%B8%8B%E9%AB%94%E6%95%B4%E5%BD%A2%E5%A3%9E%E6%AD%BB-%E5%82%B3%E8%81%9E-%E7%AF%80%E7%9B%AE%E8%87%AA%E5%98%B2%E9%9B%A2%E8%AD%9C-%E8%AA%AA%E6%88%91%E5%81%9A%E6%89%8B%E8%A1%93%E4%BA%86",
     "timestamp": "2026-12-19T12:32:42.454Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王鶴棣反擊「下體整形壞死」傳聞　節目自嘲離譜：說我做手術了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211024205101928448015984.jpeg/s5i-gptoUzbv7kOqfbI76g4S6VZbdX8t2gaQn9oGkJ8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423781/%E7%8E%8B%E9%B6%B4%E6%A3%A3%E5%8F%8D%E6%93%8A-%E4%B8%8B%E9%AB%94%E6%95%B4%E5%BD%A2%E5%A3%9E%E6%AD%BB-%E5%82%B3%E8%81%9E-%E7%AF%80%E7%9B%AE%E8%87%AA%E5%98%B2%E9%9B%A2%E8%AD%9C-%E8%AA%AA%E6%88%91%E5%81%9A%E6%89%8B%E8%A1%93%E4%BA%86",
-    "timestamp": "2026-12-19T12:21:49.206Z",
     "strategy": ".content-card__main"
   }
 ];
