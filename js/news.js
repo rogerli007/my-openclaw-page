@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T02:45:14.534Z
+// Last updated: 2026-12-19T02:59:11.069Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "拆解日本新版安保三文書　五年軍費狂飆66萬億日圓　冀引進核潛艇",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210744488587169792913240.jpeg/5GyQhQw-p1N_2N8q456nSVcoG4Ef4LT4hf4q84X-KvM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60423633/%E6%8B%86%E8%A7%A3%E6%97%A5%E6%9C%AC%E6%96%B0%E7%89%88%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E6%9B%B8-%E4%BA%94%E5%B9%B4%E8%BB%8D%E8%B2%BB%E7%8B%82%E9%A3%8666%E8%90%AC%E5%84%84%E6%97%A5%E5%9C%93-%E5%86%80%E5%BC%95%E9%80%B2%E6%A0%B8%E6%BD%9B%E8%89%87",
+    "timestamp": "2026-12-19T02:59:11.069Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《甄嬛傳》播15年仍能年賺千萬！與《知否》穩佔內地長青神劇王座",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970549627268894720830296.jpeg/98mYwFjbr2ryxzVzDyUGhAnErRxQnoHuLG6p4yxuqeM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423599/%E6%A5%B5%E5%8F%B3%E5%8F%A6%E9%A1%9E%E9%81%B8%E6%93%87%E9%BB%A8%E9%AD%81-%E5%BE%B7%E5%9C%8B%E5%B7%B2%E9%9D%9E%E5%AF%8C%E8%A3%95%E5%9C%8B%E5%AE%B6-%E4%BA%BA%E6%B0%91%E7%94%9F%E6%B4%BB%E4%B8%8D%E5%A6%82%E6%95%B8%E5%8D%81%E5%B9%B4%E5%89%8D%E5%A5%BD",
     "timestamp": "2026-12-18T20:58:59.891Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-18T19:59:09.199Z",
     "strategy": ".content-card__main"
   }
 ];
