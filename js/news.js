@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-18T23:58:58.812Z
+// Last updated: 2026-12-19T00:32:30.317Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普施壓韓國貿易軍費讓步否則撤駐軍　稱或安排明年晤金正恩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251018/1056319485939552256207834.jpeg/XpTFGj9EMqr-7GPLMkMU13R7UjDI0hunJxYnLicWJy4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423609/%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%BD%E5%A3%93%E9%9F%93%E5%9C%8B%E8%B2%BF%E6%98%93%E8%BB%8D%E8%B2%BB%E8%AE%93%E6%AD%A5%E5%90%A6%E5%89%87%E6%92%A4%E9%A7%90%E8%BB%8D-%E7%A8%B1%E6%88%96%E5%AE%89%E6%8E%92%E6%98%8E%E5%B9%B4%E6%99%A4%E9%87%91%E6%AD%A3%E6%81%A9",
+    "timestamp": "2026-12-19T00:32:30.317Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬至三九貼｜改善鼻敏感　醫警告5類人不宜：敷太久起水泡反傷身",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210766969389715456672095.jpeg/SUtgnGetJTH-UwGNxp_yEt8V88oB43JOdQv5B3UL-Qc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423595/%E7%BE%8E%E5%9C%8B%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8ceo%E6%A7%8D%E6%AE%BA%E6%A1%88-%E7%8A%AF%E4%BA%BAluigi-mangione%E5%88%A4%E5%88%91%E5%9C%A8%E5%8D%B3-%E6%88%96%E5%9B%9A%E7%B5%82%E8%BA%AB",
     "timestamp": "2026-12-18T17:29:34.572Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Twins演唱會｜古天樂驚喜「現身」　上演微妙三角關係引爆全場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210749811100225536907162.jpeg/kHN9BihoMLehlOgtO8zHE1OKgZD9z3AvNonYAjaJ2AI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423587/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%8F%A4%E5%A4%A9%E6%A8%82%E9%A9%9A%E5%96%9C-%E7%8F%BE%E8%BA%AB-%E4%B8%8A%E6%BC%94%E5%BE%AE%E5%A6%99%E4%B8%89%E8%A7%92%E9%97%9C%E4%BF%82%E5%BC%95%E7%88%86%E5%85%A8%E5%A0%B4",
-    "timestamp": "2026-12-18T17:18:17.512Z",
     "strategy": ".content-card__main"
   }
 ];
