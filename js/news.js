@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T01:47:16.559Z
+// Last updated: 2026-12-19T01:59:01.027Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩內地漢曼谷抵港　揭行李箱藏$370萬大麻被捕　今早提堂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056846503210913792592463.jpeg/Yaa1mhj_BO99dQUuF_KC9qIWlUdKBwy2hZ06KoWdOio?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423621/%E5%85%A9%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%97%8F-370%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%A2%AB%E6%8D%95-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
+    "timestamp": "2026-12-19T01:59:01.027Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩內地漢曼谷抵港　揭行李箱藏$370萬大麻被捕　今早提堂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-18T19:29:32.670Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油麻地兩「室友」噪音問題起爭執　男子大腿中刀受傷　醉男被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210782616488251392872539.jpeg/F-jVweS-6AUfaerSn9aryb1svlRA_TLx5AdQ-t4HUPo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423600/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%85%A9-%E5%AE%A4%E5%8F%8B-%E5%99%AA%E9%9F%B3%E5%95%8F%E9%A1%8C%E8%B5%B7%E7%88%AD%E5%9F%B7-%E7%94%B7%E5%AD%90%E5%A4%A7%E8%85%BF%E4%B8%AD%E5%88%80%E5%8F%97%E5%82%B7-%E9%86%89%E7%94%B7%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-18T18:59:10.969Z",
     "strategy": ".content-card__main"
   }
 ];
