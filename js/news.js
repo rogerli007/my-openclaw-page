@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T15:29:28.545Z
+// Last updated: 2026-12-19T15:44:28.048Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "彭博社：魯比奧傾向不參選2028年總統大選　正考慮多重因素",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423817/%E5%BD%AD%E5%8D%9A%E7%A4%BE-%E9%AD%AF%E6%AF%94%E5%A5%A7%E5%82%BE%E5%90%91%E4%B8%8D%E5%8F%83%E9%81%B82028%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8-%E6%AD%A3%E8%80%83%E6%85%AE%E5%A4%9A%E9%87%8D%E5%9B%A0%E7%B4%A0",
+    "timestamp": "2026-12-19T15:44:28.048Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "彭博社：魯比奧傾向不參選2028年總統大選　正考慮多重因素",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211007245991546880357849.png/NQ2PMF6LKvLMtX24fO4uhyDQABMT2APyiksP0YpLD9E",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423750/%E6%9C%89%E7%89%87-%E6%97%BA%E8%A7%92%E5%87%8C%E6%99%A8%E8%AD%A6%E8%A1%97%E9%A0%AD%E6%92%B3%E5%9C%B0%E5%88%B6%E6%9C%8D%E4%B8%80%E4%BA%BA-%E7%9B%AE%E6%93%8A%E8%80%85-%E8%AD%A6%E7%88%86%E7%B2%97%E5%95%8F-%E5%81%9A%E5%92%A9%E6%89%93%E5%8A%AB",
     "timestamp": "2026-12-19T09:59:04.784Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油麻地文明里五旬漢家中倒斃　家人報案惜天人永隔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211008278255898624891203.jpeg/rOl9jSc4-8cqunVVfngSZP65XHipKSiFZ318Rmd9fEY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423755/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%96%87%E6%98%8E%E9%87%8C%E4%BA%94%E6%97%AC%E6%BC%A2%E5%AE%B6%E4%B8%AD%E5%80%92%E6%96%83-%E5%AE%B6%E4%BA%BA%E5%A0%B1%E6%A1%88%E6%83%9C%E5%A4%A9%E4%BA%BA%E6%B0%B8%E9%9A%94",
-    "timestamp": "2026-12-19T09:30:00.040Z",
     "strategy": ".content-card__main"
   }
 ];
