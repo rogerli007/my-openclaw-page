@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T09:59:04.784Z
+// Last updated: 2026-12-19T10:17:51.955Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins演唱會｜《Twins Side by Side Concert》完整歌單曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211021459862851584941750.jpeg/ZlnicC_KUYKjUYqXanIOwX0GLIbOm3fBLsIIAS7CCAE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423782/twins%E6%BC%94%E5%94%B1%E6%9C%83-twins-side-by-side-concert-%E5%AE%8C%E6%95%B4%E6%AD%8C%E5%96%AE%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-19T10:17:51.955Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜旺角凌晨警街頭撳地制服一人　目擊者：警爆粗問｢做咩打劫｣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210921608345030656705342.jpeg/sHB6AGPC526Rsx4jca2PYtRlVe3APVsy1_brWNf261g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423653/%E5%85%A7%E5%9C%B0%E8%88%AA%E7%8F%AD%E5%B0%BF%E8%A2%8B%E6%9F%A5%E9%A9%97%E5%B0%87%E9%8A%9C%E6%8E%A5%E6%96%B0%E5%9C%8B%E6%A8%99-%E6%B0%91%E8%88%AA%E5%B1%80-%E5%BB%BA%E8%AD%B0%E6%97%85%E5%AE%A2%E4%B9%98%E6%A9%9F%E9%9D%9E%E5%BF%85%E8%A6%81%E5%8B%BF%E5%B8%B6",
     "timestamp": "2026-12-19T03:59:12.938Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬至節氣陰氣重易染風寒　中醫分享5大養生要點3大滋陰湯水食譜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251218/1078229963284418560608295.jpeg/RqeCk5mMVhAhB_coBvifPH8JxjJBjVcjePpQc3j6UHM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60304287/%E5%86%AC%E8%87%B3%E7%AF%80%E6%B0%A3%E9%99%B0%E6%B0%A3%E9%87%8D%E6%98%93%E6%9F%93%E9%A2%A8%E5%AF%92-%E4%B8%AD%E9%86%AB%E5%88%86%E4%BA%AB5%E5%A4%A7%E9%A4%8A%E7%94%9F%E8%A6%81%E9%BB%9E3%E5%A4%A7%E6%BB%8B%E9%99%B0%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C",
-    "timestamp": "2026-12-19T03:30:02.841Z",
     "strategy": ".content-card__main"
   }
 ];
