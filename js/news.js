@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T05:18:30.482Z
+// Last updated: 2026-12-19T05:29:37.286Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國新增47個出口管制實體　MegaSpeed印尼子公司及3間中企上榜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204476218519326720493851.jpeg/zTcaZDMsNuCKgvWqrvqq1pAr4qluMa_x9Pr_EvT6_xI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423668/%E7%BE%8E%E5%9C%8B%E6%96%B0%E5%A2%9E47%E5%80%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%AF%A6%E9%AB%94-megaspeed%E5%8D%B0%E5%B0%BC%E5%AD%90%E5%85%AC%E5%8F%B8%E5%8F%8A3%E9%96%93%E4%B8%AD%E4%BC%81%E4%B8%8A%E6%A6%9C",
+    "timestamp": "2026-12-19T05:29:37.286Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2026冬至禁忌｜為何湯圓忌單數？做節切忌晚歸　解構6大開運習俗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210836962529775616517083.jpeg/rEtpYiWMbIz4NY6Imf4w_clGRTRpeD_l32Epx-VhKcc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423605/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E6%9C%89%E5%B9%BE%E9%99%A3%E9%9B%A8%E5%85%BC%E6%B0%A3%E6%BA%AB%E4%B8%8B%E9%99%8D-%E6%99%9A%E4%B8%8A%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E13%E5%BA%A6-%E5%BE%8C%E6%97%A5%E8%B7%8C%E8%87%B310%E5%BA%A6",
     "timestamp": "2026-12-18T22:29:30.317Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜今日有幾陣雨兼氣溫下降　晚上市區最低13度　後日跌至10度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210836962529775616517083.jpeg/rEtpYiWMbIz4NY6Imf4w_clGRTRpeD_l32Epx-VhKcc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423605/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E6%9C%89%E5%B9%BE%E9%99%A3%E9%9B%A8%E5%85%BC%E6%B0%A3%E6%BA%AB%E4%B8%8B%E9%99%8D-%E6%99%9A%E4%B8%8A%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E13%E5%BA%A6-%E5%BE%8C%E6%97%A5%E8%B7%8C%E8%87%B310%E5%BA%A6",
-    "timestamp": "2026-12-18T22:17:26.410Z",
     "strategy": ".content-card__main"
   }
 ];
