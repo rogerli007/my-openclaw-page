@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T09:18:31.567Z
+// Last updated: 2026-12-19T09:30:00.040Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油麻地文明里五旬漢家中倒斃　家人報案惜天人永隔",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211008278255898624891203.jpeg/rOl9jSc4-8cqunVVfngSZP65XHipKSiFZ318Rmd9fEY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423755/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%96%87%E6%98%8E%E9%87%8C%E4%BA%94%E6%97%AC%E6%BC%A2%E5%AE%B6%E4%B8%AD%E5%80%92%E6%96%83-%E5%AE%B6%E4%BA%BA%E5%A0%B1%E6%A1%88%E6%83%9C%E5%A4%A9%E4%BA%BA%E6%B0%B8%E9%9A%94",
+    "timestamp": "2026-12-19T09:30:00.040Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "彭博：黃仁勳復職女兒黃敏珊變和善　曾被指遭英偉達員工投訴嚴厲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210744488587169792913240.jpeg/5GyQhQw-p1N_2N8q456nSVcoG4Ef4LT4hf4q84X-KvM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60423633/%E6%8B%86%E8%A7%A3%E6%97%A5%E6%9C%AC%E6%96%B0%E7%89%88%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E6%9B%B8-%E4%BA%94%E5%B9%B4%E8%BB%8D%E8%B2%BB%E7%8B%82%E9%A3%8666%E8%90%AC%E5%84%84%E6%97%A5%E5%9C%93-%E5%86%80%E5%BC%95%E9%80%B2%E6%A0%B8%E6%BD%9B%E8%89%87",
     "timestamp": "2026-12-19T02:59:11.069Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《甄嬛傳》播15年仍能年賺千萬！與《知否》穩佔內地長青神劇王座",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210647582187982848439021.png/TEVqhMFQzB9N5p16VrI2UE1BOL1xGp-A-iA5hfogOYU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423425/%E7%94%84%E5%AC%9B%E5%82%B3-%E6%92%AD15%E5%B9%B4%E4%BB%8D%E8%83%BD%E5%B9%B4%E8%B3%BA%E5%8D%83%E8%90%AC-%E8%88%87-%E7%9F%A5%E5%90%A6-%E7%A9%A9%E4%BD%94%E5%85%A7%E5%9C%B0%E9%95%B7%E9%9D%92%E7%A5%9E%E5%8A%87%E7%8E%8B%E5%BA%A7",
-    "timestamp": "2026-12-19T02:45:14.534Z",
     "strategy": ".content-card__main"
   }
 ];
