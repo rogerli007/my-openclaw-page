@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T13:59:04.582Z
+// Last updated: 2026-12-19T14:44:31.954Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜賓福特門將基利靴生涯首度被逐　紐卡素連轟4球反勝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211084976808792064901627.jpeg/VeO9S3JhOODinw5yYVEIxKMGfwPm7bOciZge1YmYHtU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423818/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E9%96%80%E5%B0%87%E5%9F%BA%E5%88%A9%E9%9D%B4%E7%94%9F%E6%B6%AF%E9%A6%96%E5%BA%A6%E8%A2%AB%E9%80%90-%E7%B4%90%E5%8D%A1%E7%B4%A0%E9%80%A3%E8%BD%9F4%E7%90%83%E5%8F%8D%E5%8B%9D",
+    "timestamp": "2026-12-19T14:44:31.954Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "復仇者聯盟5｜劉思慕笑談健身室偶遇澤連斯基　跟跑45分鐘險斷氣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210994309071900672236054.jpeg/rdVCBXrZKYTJcygZI_G49pO4l8aQfjDyaLeHQWi3h0E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423680/%E9%BB%83%E5%8A%8D%E6%96%87%E7%8D%B2%E6%9B%B9%E6%B0%B8%E5%BB%89%E5%A4%A7%E5%88%A9%E6%98%AF%E8%A3%9C%E5%84%9F%E5%A4%B110%E8%90%AC%E7%8D%8E%E9%87%91-%E9%A6%96%E6%8A%AB%E9%9C%B2%E9%87%91%E9%A1%8D-%E5%A5%BD%E6%9C%89%E5%BF%83%E5%A5%BD%E6%BA%AB%E6%9A%96",
     "timestamp": "2026-12-19T08:45:02.137Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意｜日本關東12.20至21恐降大雪　東京23區料積雪5厘米",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200778924498358272241068.png/tMESUIDWM4PNz8BEBaUq4J1IpW-fE7FRn4R-_5-Efv8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423723/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B112-20%E8%87%B321%E6%81%90%E9%99%8D%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC23%E5%8D%80%E6%96%99%E7%A9%8D%E9%9B%AA5%E5%8E%98%E7%B1%B3",
-    "timestamp": "2026-12-19T08:20:21.771Z",
     "strategy": ".content-card__main"
   }
 ];
