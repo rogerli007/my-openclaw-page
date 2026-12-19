@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T17:29:15.655Z
+// Last updated: 2026-12-19T17:44:27.517Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳美寶︰洪水橋現代物流圈爭取明年招標　低空經濟展示區已落成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211080357500162048549631.jpeg/3VJrc4uLIkGvFcWs0ENNvpW5lw436Hbu5cW5kuXFuZI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423815/%E9%99%B3%E7%BE%8E%E5%AF%B6-%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%8F%BE%E4%BB%A3%E7%89%A9%E6%B5%81%E5%9C%88%E7%88%AD%E5%8F%96%E6%98%8E%E5%B9%B4%E6%8B%9B%E6%A8%99-%E4%BD%8E%E7%A9%BA%E7%B6%93%E6%BF%9F%E5%B1%95%E7%A4%BA%E5%8D%80%E5%B7%B2%E8%90%BD%E6%88%90",
+    "timestamp": "2026-12-19T17:44:27.517Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳美寶︰洪水橋現代物流圈爭取明年招標　低空經濟展示區已落成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211047341071536128687140.jpeg/kkczvsSUd0HhE_ZYIgPdJjghF6Wqkztdut1uTLrdbkw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423792/%E7%BE%8E%E5%9C%8B%E6%AC%BA%E8%A9%90%E7%8A%AF%E9%A7%95%E9%A3%9B%E6%A9%9F%E9%9B%A2%E5%A5%87%E5%A4%B1%E8%B9%A4-%E6%A3%84%E6%A9%9F%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%86%8D%E6%8A%95%E5%A5%94%E4%BF%84%E7%BE%85%E6%96%AF%E6%B1%82%E5%BA%87%E8%AD%B7",
     "timestamp": "2026-12-19T11:58:57.345Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "IShowSpeed訪港｜林心兒帶遊九龍城寨　與草蜢跳《失戀陣線聯盟》",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211005374535045120625843.jpeg/SAQoqdqhNt7KSrUTzIp9yX7rFF_m2DaJ2MqmxtjKpsY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423752/ishowspeed%E8%A8%AA%E6%B8%AF-%E6%9E%97%E5%BF%83%E5%85%92%E5%B8%B6%E9%81%8A%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%AF%A8-%E8%88%87%E8%8D%89%E8%9C%A2%E8%B7%B3-%E5%A4%B1%E6%88%80%E9%99%A3%E7%B7%9A%E8%81%AF%E7%9B%9F",
-    "timestamp": "2026-12-19T11:44:44.941Z",
     "strategy": ".content-card__main"
   }
 ];
