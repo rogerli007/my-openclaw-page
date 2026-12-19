@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T13:17:48.913Z
+// Last updated: 2026-12-19T13:29:19.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣警告工展會羽絨4折售$199　意大利客購衝鋒衣讚平過歐洲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211054421153419264248561.jpeg/53MsTT54EnVMfrY5NpGdNS3ca4bS0B6nvqqRm5uqkZs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423801/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3%E8%AD%A6%E5%91%8A%E5%B7%A5%E5%B1%95%E6%9C%83%E7%BE%BD%E7%B5%A84%E6%8A%98%E5%94%AE-199-%E6%84%8F%E5%A4%A7%E5%88%A9%E5%AE%A2%E8%B3%BC%E8%A1%9D%E9%8B%92%E8%A1%A3%E8%AE%9A%E5%B9%B3%E9%81%8E%E6%AD%90%E6%B4%B2",
+    "timestamp": "2026-12-19T13:29:19.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期12.19頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209918202612551680627893.jpeg/rQnZpQN7mT14gF7XLHznHvmoDMzKygDq6W9jDulvYw4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60422572/%E6%97%85%E8%A1%8C%E6%B3%A8%E6%84%8F-%E5%8F%B0%E5%8C%97%E8%A1%97%E9%A0%AD%E7%9B%B4%E6%92%AD-%E7%B6%B2%E7%B4%85%E6%96%97%E8%89%BE%E9%81%AD%E8%B7%AF%E4%BA%BA%E9%80%BC%E5%95%8F-%E4%BD%A0%E6%98%AF%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%97%8E",
     "timestamp": "2026-12-19T07:44:57.847Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國貓Donut喵一聲82分貝「全球最吵」　獲健力士世界紀錄｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210976688758853632065148.png/mHU4TZWfhpus6EwVCwEbKWBAu9Bkwzbl5nkTBeZ5EwU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423700/%E8%8B%B1%E5%9C%8B%E8%B2%93donut%E5%96%B5%E4%B8%80%E8%81%B282%E5%88%86%E8%B2%9D-%E5%85%A8%E7%90%83%E6%9C%80%E5%90%B5-%E7%8D%B2%E5%81%A5%E5%8A%9B%E5%A3%AB%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-19T07:29:42.642Z",
     "strategy": ".content-card__main"
   }
 ];
