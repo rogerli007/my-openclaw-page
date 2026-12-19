@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T03:59:12.938Z
+// Last updated: 2026-12-19T04:20:23.799Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李慧琼回顧醫療加價爭議：政府摸底不夠議員把關不足　冀完善互動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208030464716050432018753.jpeg/Oyo5FxodDn92XF76vGrLsbW5lKX6hF9Jn0Gpyp9Bqco?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423643/%E6%9D%8E%E6%85%A7%E7%90%BC%E5%9B%9E%E9%A1%A7%E9%86%AB%E7%99%82%E5%8A%A0%E5%83%B9%E7%88%AD%E8%AD%B0-%E6%94%BF%E5%BA%9C%E6%91%B8%E5%BA%95%E4%B8%8D%E5%A4%A0%E8%AD%B0%E5%93%A1%E6%8A%8A%E9%97%9C%E4%B8%8D%E8%B6%B3-%E5%86%80%E5%AE%8C%E5%96%84%E4%BA%92%E5%8B%95",
+    "timestamp": "2026-12-19T04:20:23.799Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地航班尿袋查驗將銜接新國標　民航局：建議旅客乘機非必要勿帶",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210821206131871744705863.jpeg/fknEfPD9A6e8FUuqt0karQQrPrwiS90ssWLVioti1Yo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423606/%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84-39%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-18T21:45:36.963Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新田交匯處私家車撞欄　39歲男司機「吹爆波」　涉醉駕被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210821206131871744705863.jpeg/fknEfPD9A6e8FUuqt0karQQrPrwiS90ssWLVioti1Yo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423606/%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84-39%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-18T21:29:33.501Z",
     "strategy": ".content-card__main"
   }
 ];
