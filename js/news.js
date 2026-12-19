@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T22:17:48.814Z
+// Last updated: 2026-12-19T22:29:38.312Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞軍工廠大爆炸　美媒：美國情報界相信是俄軍情機構所為",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211182909839380480916470.jpeg/69H7vNr_8B_CrPKUj1J57dinuqlgbiZpG3Z9zRt2fc0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423834/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%A4%A7%E7%88%86%E7%82%B8-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%8C%E7%9B%B8%E4%BF%A1%E6%98%AF%E4%BF%84%E8%BB%8D%E6%83%85%E6%A9%9F%E6%A7%8B%E6%89%80%E7%82%BA",
+    "timestamp": "2026-12-19T22:29:38.312Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "塞爾維亞軍工廠大爆炸　美媒：美國情報界相信是俄軍情機構所為",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423817/%E5%BD%AD%E5%8D%9A%E7%A4%BE-%E9%AD%AF%E6%AF%94%E5%A5%A7%E5%82%BE%E5%90%91%E4%B8%8D%E5%8F%83%E9%81%B82028%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8-%E6%AD%A3%E8%80%83%E6%85%AE%E5%A4%9A%E9%87%8D%E5%9B%A0%E7%B4%A0",
     "timestamp": "2026-12-19T15:44:28.048Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "彭博社：魯比奧傾向不參選2028年總統大選　正考慮多重因素",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261101/1193499826977771520402195.jpeg/_aTAa_p7mCIVNebxgefAw7xN5mahfrwxVgxtblYMbW4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423817/%E5%BD%AD%E5%8D%9A%E7%A4%BE-%E9%AD%AF%E6%AF%94%E5%A5%A7%E5%82%BE%E5%90%91%E4%B8%8D%E5%8F%83%E9%81%B82028%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8-%E6%AD%A3%E8%80%83%E6%85%AE%E5%A4%9A%E9%87%8D%E5%9B%A0%E7%B4%A0",
-    "timestamp": "2026-12-19T15:29:28.545Z",
     "strategy": ".content-card__main"
   }
 ];
