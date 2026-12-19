@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T04:59:09.700Z
+// Last updated: 2026-12-19T05:18:30.482Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2026冬至禁忌｜為何湯圓忌單數？做節切忌晚歸　解構6大開運習俗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210298033896427520865074.jpeg/RKIQu5e2M2MSgraGQB5Vj8qgAzuRmcrC3QTjW90E41s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423058/2026%E5%86%AC%E8%87%B3%E7%A6%81%E5%BF%8C-%E7%82%BA%E4%BD%95%E6%B9%AF%E5%9C%93%E5%BF%8C%E5%96%AE%E6%95%B8-%E5%81%9A%E7%AF%80%E5%88%87%E5%BF%8C%E6%99%9A%E6%AD%B8-%E8%A7%A3%E6%A7%8B6%E5%A4%A7%E9%96%8B%E9%81%8B%E7%BF%92%E4%BF%97",
+    "timestamp": "2026-12-19T05:18:30.482Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "商台DJ雲妮再戰病魔暫別開咪　8年前曾患癌症：對死亡不再恐懼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210836962529775616517083.jpeg/rEtpYiWMbIz4NY6Imf4w_clGRTRpeD_l32Epx-VhKcc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423605/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E6%9C%89%E5%B9%BE%E9%99%A3%E9%9B%A8%E5%85%BC%E6%B0%A3%E6%BA%AB%E4%B8%8B%E9%99%8D-%E6%99%9A%E4%B8%8A%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E13%E5%BA%A6-%E5%BE%8C%E6%97%A5%E8%B7%8C%E8%87%B310%E5%BA%A6",
     "timestamp": "2026-12-18T22:17:26.410Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "灣仔16歲男遇截查徒手襲警　身上藏電子煙被捕　男警輕傷送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210834197149650944391420.jpeg/61xSmV1eRnRXiR1q2ZochD4NmIuweZvwIUIppRtCKaU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423611/%E7%81%A3%E4%BB%9416%E6%AD%B2%E7%94%B7%E9%81%87%E6%88%AA%E6%9F%A5%E5%BE%92%E6%89%8B%E8%A5%B2%E8%AD%A6-%E8%BA%AB%E4%B8%8A%E8%97%8F%E9%9B%BB%E5%AD%90%E7%85%99%E8%A2%AB%E6%8D%95-%E7%94%B7%E8%AD%A6%E8%BC%95%E5%82%B7%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-18T21:58:59.963Z",
     "strategy": ".content-card__main"
   }
 ];
