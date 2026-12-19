@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T22:44:35.328Z
+// Last updated: 2026-12-19T22:59:08.068Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣｜天文台總部上午6時40分錄10.3度　破近兩年最低氣溫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211212594958831616157924.jpeg/X3wxz1xF0MIzflkfUzDxVj12Y_xiNsaCDqOxAg6jsQI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423836/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E4%B8%8A%E5%8D%886%E6%99%8240%E5%88%86%E9%8C%8410-3%E5%BA%A6-%E7%A0%B4%E8%BF%91%E5%85%A9%E5%B9%B4%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB",
+    "timestamp": "2026-12-19T22:59:08.068Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣｜天文台總部截至清晨5時半錄10.5度　破近兩年最低氣溫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836444709457920580934.jpeg/SHHoXVd5ErSPHXEAxZbe2QlWiExDV60LctMmX1fTJl8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423823/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%B7%B1%E5%A4%9C%E7%99%BC%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA%E6%B3%A8%E6%84%8F%E4%BF%9D%E6%9A%96-%E5%90%8C%E6%99%82%E4%B8%8B%E8%AA%BF%E4%BB%8A%E6%97%A5%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B310%E5%BA%A6",
     "timestamp": "2026-12-19T16:44:52.740Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天文台深夜發特別天氣提示注意保暖　同時下調今日市區氣溫至10度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200836444709457920580934.jpeg/SHHoXVd5ErSPHXEAxZbe2QlWiExDV60LctMmX1fTJl8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423823/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%B7%B1%E5%A4%9C%E7%99%BC%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA%E6%B3%A8%E6%84%8F%E4%BF%9D%E6%9A%96-%E5%90%8C%E6%99%82%E4%B8%8B%E8%AA%BF%E4%BB%8A%E6%97%A5%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B310%E5%BA%A6",
-    "timestamp": "2026-12-19T16:18:48.044Z",
     "strategy": ".content-card__main"
   }
 ];
