@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T20:18:24.562Z
+// Last updated: 2026-12-19T20:44:18.669Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
+    "timestamp": "2026-12-19T20:44:18.669Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211074905529913344918526.png/75nBpm7LNXNnt1Ou1xb_kPbiJZYK9JoJ-Qj5-vkI-fo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423813/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%B0%9A%E6%B0%A3%E5%8A%89%E6%80%9D%E6%85%95%E5%81%A5%E8%BA%AB%E5%AE%A4%E5%81%B6%E9%81%87%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E8%B7%9F%E8%B7%9145%E5%88%86%E9%90%98%E9%9A%AA%E6%96%B7%E6%B0%A3",
     "timestamp": "2026-12-19T13:59:04.582Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "40歲內地漢行李藏80隻活鳥　落馬洲闖關　遭海關斷正拘捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211072200052838400386704.jpeg/gM8Cazlf5Vsfx4HqDuQFpyPr-_-262RN945fifeOX4k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423814/40%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E8%A1%8C%E6%9D%8E%E8%97%8F80%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%90%BD%E9%A6%AC%E6%B4%B2%E9%97%96%E9%97%9C-%E9%81%AD%E6%B5%B7%E9%97%9C%E6%96%B7%E6%AD%A3%E6%8B%98%E6%8D%95",
-    "timestamp": "2026-12-19T13:44:31.025Z",
     "strategy": ".content-card__main"
   }
 ];
