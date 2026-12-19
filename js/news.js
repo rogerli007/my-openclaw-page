@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T03:30:02.841Z
+// Last updated: 2026-12-19T03:59:12.938Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地航班尿袋查驗將銜接新國標　民航局：建議旅客乘機非必要勿帶",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210921608345030656705342.jpeg/sHB6AGPC526Rsx4jca2PYtRlVe3APVsy1_brWNf261g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423653/%E5%85%A7%E5%9C%B0%E8%88%AA%E7%8F%AD%E5%B0%BF%E8%A2%8B%E6%9F%A5%E9%A9%97%E5%B0%87%E9%8A%9C%E6%8E%A5%E6%96%B0%E5%9C%8B%E6%A8%99-%E6%B0%91%E8%88%AA%E5%B1%80-%E5%BB%BA%E8%AD%B0%E6%97%85%E5%AE%A2%E4%B9%98%E6%A9%9F%E9%9D%9E%E5%BF%85%E8%A6%81%E5%8B%BF%E5%B8%B6",
+    "timestamp": "2026-12-19T03:59:12.938Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬至節氣陰氣重易染風寒　中醫分享5大養生要點3大滋陰湯水食譜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210821206131871744705863.jpeg/fknEfPD9A6e8FUuqt0karQQrPrwiS90ssWLVioti1Yo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423606/%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84-39%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-18T21:29:33.501Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新田交匯處私家車撞欄　39歲男司機「吹爆波」　涉醉駕被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210821206131871744705863.jpeg/fknEfPD9A6e8FUuqt0karQQrPrwiS90ssWLVioti1Yo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423606/%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%AC%84-39%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F-%E5%90%B9%E7%88%86%E6%B3%A2-%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-18T21:17:50.538Z",
     "strategy": ".content-card__main"
   }
 ];
