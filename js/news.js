@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T18:44:55.945Z
+// Last updated: 2026-12-19T18:58:56.789Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐時：黃仁勳曾施壓拜登政府勿限晶片出口　要求約束限令推手官員",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205304771741749248718659.jpeg/2LPK_5SgR--t36wbm7H-kfB3__3Sf4A2sHiHwLB4h8A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423826/%E7%B4%90%E6%99%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%BE%E6%96%BD%E5%A3%93%E6%8B%9C%E7%99%BB%E6%94%BF%E5%BA%9C%E5%8B%BF%E9%99%90%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E8%A6%81%E6%B1%82%E7%B4%84%E6%9D%9F%E9%99%90%E4%BB%A4%E6%8E%A8%E6%89%8B%E5%AE%98%E5%93%A1",
+    "timestamp": "2026-12-19T18:58:56.789Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐時：黃仁勳曾施壓拜登政府勿限晶片出口　要求約束限令推手官員",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211051687381307392839476.jpeg/CARd0cammKBjl49fXlnrzOIgIOQewIk583wLO_N8Czs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423799/%E7%99%BD%E5%AE%AE%E5%85%AC%E5%B8%83g20%E5%90%88%E7%85%A7-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E9%81%AD%E9%81%AE%E9%9D%A2-%E6%B6%88%E5%A4%B1-%E6%97%A5%E6%9C%AC%E7%B6%B2%E6%B0%91-%E5%AE%89%E6%8E%92%E4%B8%8D%E5%91%A8",
     "timestamp": "2026-12-19T12:59:04.336Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Threads熱議內地液氮生蠔含多種添加劑 兒童誤食未熟蠔恐食物中毒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211030586093735936846019.png/Maaawvn2y2iPaRcckwF_ISbp4goFHMeLTOkKfEzpCnw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60423730/threads%E7%86%B1%E8%AD%B0%E5%85%A7%E5%9C%B0%E6%B6%B2%E6%B0%AE%E7%94%9F%E8%A0%94%E5%90%AB%E5%A4%9A%E7%A8%AE%E6%B7%BB%E5%8A%A0%E5%8A%91-%E5%85%92%E7%AB%A5%E8%AA%A4%E9%A3%9F%E6%9C%AA%E7%86%9F%E8%A0%94%E6%81%90%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92",
-    "timestamp": "2026-12-19T12:44:32.446Z",
     "strategy": ".content-card__main"
   }
 ];
