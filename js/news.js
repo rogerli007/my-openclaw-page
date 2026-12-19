@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T16:59:06.122Z
+// Last updated: 2026-12-19T17:16:56.109Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣｜油麻地熟食市場市民冒雨打邊爐　小童讚「冰火兩重天」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211118596676128768428735.jpeg/ce1zm5ASFIo_Jad3XgsEzXMhml_AQ_Cco9npp4bZ6ac?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423827/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E6%B2%B9%E9%BA%BB%E5%9C%B0%E7%86%9F%E9%A3%9F%E5%B8%82%E5%A0%B4%E5%B8%82%E6%B0%91%E5%86%92%E9%9B%A8%E6%89%93%E9%82%8A%E7%88%90-%E5%B0%8F%E7%AB%A5%E8%AE%9A-%E5%86%B0%E7%81%AB%E5%85%A9%E9%87%8D%E5%A4%A9",
+    "timestamp": "2026-12-19T17:16:56.109Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日自衛隊疑爆虐死案　受害者重傷遭抬回駐屯地　疑犯無視送院勸告",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211034038630879232240536.png/OTmDrV2SyFqWlhsopNLz3zIBgcIii9RZzoaKqs6Giqo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423791/%E7%B7%AC%E5%8C%97%E9%9B%BB%E9%A8%99-44%E5%90%8D%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%A2%AE1-5%E8%90%AC%E9%A4%90%E5%BB%B3%E5%B7%A5%E9%A8%99%E5%B1%80-%E5%B8%B3%E7%AF%B7%E5%85%A7%E8%A2%AB%E6%8D%95%E6%AA%A2%E7%8D%B24%E5%A5%97%E6%98%9F%E9%8F%88",
     "timestamp": "2026-12-19T11:17:19.499Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴西抵港日籍漢行李夾層藏毒　海關搜出$220萬可卡因拉人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211024943479787520234186.jpeg/-YBNm4F6l74EdBDU0CG03HemwUpWon7tZ-vmfGfr5nw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423787/%E5%B7%B4%E8%A5%BF%E6%8A%B5%E6%B8%AF%E6%97%A5%E7%B1%8D%E6%BC%A2%E8%A1%8C%E6%9D%8E%E5%A4%BE%E5%B1%A4%E8%97%8F%E6%AF%92-%E6%B5%B7%E9%97%9C%E6%90%9C%E5%87%BA-220%E8%90%AC%E5%8F%AF%E5%8D%A1%E5%9B%A0%E6%8B%89%E4%BA%BA",
-    "timestamp": "2026-12-19T10:44:54.175Z",
     "strategy": ".content-card__main"
   }
 ];
