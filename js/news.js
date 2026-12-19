@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T08:45:02.137Z
+// Last updated: 2026-12-19T08:59:03.095Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "幫手搵人｜大圍隆亨邨14歲女童楊芯蕎離家後失蹤　家人心急尋人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210993975054307328864157.png/zEuTqLtHqujEtg7p8lK6ZXDpI7inpx0PUz5ZFlM-WRY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423726/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%A4%A7%E5%9C%8D%E9%9A%86%E4%BA%A8%E9%82%A814%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%A5%8A%E8%8A%AF%E8%95%8E%E9%9B%A2%E5%AE%B6%E5%BE%8C%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E5%BF%83%E6%80%A5%E5%B0%8B%E4%BA%BA",
+    "timestamp": "2026-12-19T08:59:03.095Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃劍文獲曹永廉大利是補償失10萬獎金　首披露金額︰好有心好溫暖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210560203368435712034612.jpeg/YVtWkFpSfdlKV1BCRNuw3rd-DzMtLpv4wKaKscCmirE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423242/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%BE%8C%E7%94%9F%E4%BB%949%E5%A4%A7%E5%BF%85%E7%B6%93%E8%99%95%E5%A2%83-%E5%B8%96%E6%96%87%E8%A2%AB%E7%98%8B%E5%82%B3-%E7%B6%B2%E6%B0%91%E5%98%86-%E4%BC%BC%E6%B8%AF%E7%94%B7%E5%AF%AB%E7%85%A7",
     "timestamp": "2026-12-19T02:32:05.082Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩內地漢曼谷抵港　揭行李箱藏$370萬大麻被捕　今早提堂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056846503210913792592463.jpeg/Yaa1mhj_BO99dQUuF_KC9qIWlUdKBwy2hZ06KoWdOio?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423621/%E5%85%A9%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%97%8F-370%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%A2%AB%E6%8D%95-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
-    "timestamp": "2026-12-19T01:59:01.027Z",
     "strategy": ".content-card__main"
   }
 ];
