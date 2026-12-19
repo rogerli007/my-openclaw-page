@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T10:17:51.955Z
+// Last updated: 2026-12-19T10:29:28.228Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警家國情及共融嘉年華逾400人參與　陳國基籲化家國情為成長動力",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211018040783671296097821.jpeg/hkRUmz3YGv0mZEAX-BZ1HD2Y9ilJa1qMpFesD6RXrA8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423746/%E8%AD%A6%E5%AE%B6%E5%9C%8B%E6%83%85%E5%8F%8A%E5%85%B1%E8%9E%8D%E5%98%89%E5%B9%B4%E8%8F%AF%E9%80%BE400%E4%BA%BA%E5%8F%83%E8%88%87-%E9%99%B3%E5%9C%8B%E5%9F%BA%E7%B1%B2%E5%8C%96%E5%AE%B6%E5%9C%8B%E6%83%85%E7%82%BA%E6%88%90%E9%95%B7%E5%8B%95%E5%8A%9B",
+    "timestamp": "2026-12-19T10:29:28.228Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Twins演唱會｜《Twins Side by Side Concert》完整歌單曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208030464716050432018753.jpeg/Oyo5FxodDn92XF76vGrLsbW5lKX6hF9Jn0Gpyp9Bqco?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423643/%E6%9D%8E%E6%85%A7%E7%90%BC%E5%9B%9E%E9%A1%A7%E9%86%AB%E7%99%82%E5%8A%A0%E5%83%B9%E7%88%AD%E8%AD%B0-%E6%94%BF%E5%BA%9C%E6%91%B8%E5%BA%95%E4%B8%8D%E5%A4%A0%E8%AD%B0%E5%93%A1%E6%8A%8A%E9%97%9C%E4%B8%8D%E8%B6%B3-%E5%86%80%E5%AE%8C%E5%96%84%E4%BA%92%E5%8B%95",
     "timestamp": "2026-12-19T04:20:23.799Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地航班尿袋查驗將銜接新國標　民航局：建議旅客乘機非必要勿帶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210921608345030656705342.jpeg/sHB6AGPC526Rsx4jca2PYtRlVe3APVsy1_brWNf261g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423653/%E5%85%A7%E5%9C%B0%E8%88%AA%E7%8F%AD%E5%B0%BF%E8%A2%8B%E6%9F%A5%E9%A9%97%E5%B0%87%E9%8A%9C%E6%8E%A5%E6%96%B0%E5%9C%8B%E6%A8%99-%E6%B0%91%E8%88%AA%E5%B1%80-%E5%BB%BA%E8%AD%B0%E6%97%85%E5%AE%A2%E4%B9%98%E6%A9%9F%E9%9D%9E%E5%BF%85%E8%A6%81%E5%8B%BF%E5%B8%B6",
-    "timestamp": "2026-12-19T03:59:12.938Z",
     "strategy": ".content-card__main"
   }
 ];
