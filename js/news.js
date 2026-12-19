@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T08:20:21.771Z
+// Last updated: 2026-12-19T08:45:02.137Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃劍文獲曹永廉大利是補償失10萬獎金　首披露金額︰好有心好溫暖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210994309071900672236054.jpeg/rdVCBXrZKYTJcygZI_G49pO4l8aQfjDyaLeHQWi3h0E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423680/%E9%BB%83%E5%8A%8D%E6%96%87%E7%8D%B2%E6%9B%B9%E6%B0%B8%E5%BB%89%E5%A4%A7%E5%88%A9%E6%98%AF%E8%A3%9C%E5%84%9F%E5%A4%B110%E8%90%AC%E7%8D%8E%E9%87%91-%E9%A6%96%E6%8A%AB%E9%9C%B2%E9%87%91%E9%A1%8D-%E5%A5%BD%E6%9C%89%E5%BF%83%E5%A5%BD%E6%BA%AB%E6%9A%96",
+    "timestamp": "2026-12-19T08:45:02.137Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊日注意｜日本關東12.20至21恐降大雪　東京23區料積雪5厘米",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056846503210913792592463.jpeg/Yaa1mhj_BO99dQUuF_KC9qIWlUdKBwy2hZ06KoWdOio?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423621/%E5%85%A9%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%97%8F-370%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%A2%AB%E6%8D%95-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
     "timestamp": "2026-12-19T01:59:01.027Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩內地漢曼谷抵港　揭行李箱藏$370萬大麻被捕　今早提堂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251020/1056846503210913792592463.jpeg/Yaa1mhj_BO99dQUuF_KC9qIWlUdKBwy2hZ06KoWdOio?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423621/%E5%85%A9%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF-%E6%8F%AD%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%97%8F-370%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%A2%AB%E6%8D%95-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
-    "timestamp": "2026-12-19T01:47:16.559Z",
     "strategy": ".content-card__main"
   }
 ];
