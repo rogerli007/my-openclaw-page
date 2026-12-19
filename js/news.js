@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T02:32:05.082Z
+// Last updated: 2026-12-19T02:45:14.534Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《甄嬛傳》播15年仍能年賺千萬！與《知否》穩佔內地長青神劇王座",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210647582187982848439021.png/TEVqhMFQzB9N5p16VrI2UE1BOL1xGp-A-iA5hfogOYU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423425/%E7%94%84%E5%AC%9B%E5%82%B3-%E6%92%AD15%E5%B9%B4%E4%BB%8D%E8%83%BD%E5%B9%B4%E8%B3%BA%E5%8D%83%E8%90%AC-%E8%88%87-%E7%9F%A5%E5%90%A6-%E7%A9%A9%E4%BD%94%E5%85%A7%E5%9C%B0%E9%95%B7%E9%9D%92%E7%A5%9E%E5%8A%87%E7%8E%8B%E5%BA%A7",
+    "timestamp": "2026-12-19T02:45:14.534Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「意大利後生仔9大必經處境」帖文被瘋傳　網民嘆：似港男寫照",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-18T19:59:09.199Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角情侶疑亂拋垃圾　遛狗男提醒捱罵　金髮男幫口：你理虧｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210787922693853184954702.jpeg/O6oW1L6RbLeB5ZAMA8ar_eFI_pAve6P7YOa5WWDmuVk",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423601/%E6%97%BA%E8%A7%92%E6%83%85%E4%BE%B6%E7%96%91%E4%BA%82%E6%8B%8B%E5%9E%83%E5%9C%BE-%E9%81%9B%E7%8B%97%E7%94%B7%E6%8F%90%E9%86%92%E6%8D%B1%E7%BD%B5-%E9%87%91%E9%AB%AE%E7%94%B7%E5%B9%AB%E5%8F%A3-%E4%BD%A0%E7%90%86%E8%99%A7-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-18T19:44:53.905Z",
     "strategy": ".content-card__main"
   }
 ];
