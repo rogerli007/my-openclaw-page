@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T05:59:02.510Z
+// Last updated: 2026-12-19T06:38:26.658Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜勤奮一輩子，為何仍換不來一個歸屬？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208757189389324288543891.png/3wsLWywUVvo-Ln1hR47_2ni7JPc8cBTXdu7pG3bu6Rs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60423685/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%8B%A4%E5%A5%AE%E4%B8%80%E8%BC%A9%E5%AD%90-%E7%82%BA%E4%BD%95%E4%BB%8D%E6%8F%9B%E4%B8%8D%E4%BE%86%E4%B8%80%E5%80%8B%E6%AD%B8%E5%B1%AC",
+    "timestamp": "2026-12-19T06:38:26.658Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荃灣街頭MMA｜涉生意糾紛　11男女掟凳群毆　反黑拘5男追緝黨羽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210837726849404928307189.png/f6H_hFLDyFVYB5F4ECQCpriIGc3-fIgTweLyrMHi8qw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60423608/12%E6%9C%88%E6%96%B0%E6%89%8B%E7%88%B8%E5%AA%BD%E8%AC%9B%E5%BA%A7-%E5%AD%95%E6%9C%9F%E5%81%A5%E5%BA%B7%E5%8F%8A%E7%94%A2%E5%BE%8C%E4%B8%BB%E9%A1%8C%E7%B2%BE%E8%8F%AF%E5%9B%9E%E9%A1%A7-%E9%80%81%E8%B1%90%E5%AF%8C%E7%A6%8F%E8%A2%8B%E5%A4%A7%E7%8D%8E",
     "timestamp": "2026-12-18T23:17:43.771Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-18T22:58:54.296Z",
     "strategy": ".content-card__main"
   }
 ];
