@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T19:17:51.875Z
+// Last updated: 2026-12-19T19:59:01.707Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙丘3｜涉達賴喇嘛言論惹議　英媒：發行方致歉稱對掀誤會感遺憾",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211156462554845184725031.jpeg/Izx9ps1hOiJ8JIgAfuO21S5NIap2qLbWkKq7zpCqu84?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423831/%E6%B2%99%E4%B8%983-%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E8%A8%80%E8%AB%96%E6%83%B9%E8%AD%B0-%E8%8B%B1%E5%AA%92-%E7%99%BC%E8%A1%8C%E6%96%B9%E8%87%B4%E6%AD%89%E7%A8%B1%E5%B0%8D%E6%8E%80%E8%AA%A4%E6%9C%83%E6%84%9F%E9%81%BA%E6%86%BE",
+    "timestamp": "2026-12-19T19:59:01.707Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙丘3｜涉達賴喇嘛言論惹議　英媒：發行方致歉稱對掀誤會感遺憾",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211054421153419264248561.jpeg/53MsTT54EnVMfrY5NpGdNS3ca4bS0B6nvqqRm5uqkZs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423801/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3%E8%AD%A6%E5%91%8A%E5%B7%A5%E5%B1%95%E6%9C%83%E7%BE%BD%E7%B5%A84%E6%8A%98%E5%94%AE-199-%E6%84%8F%E5%A4%A7%E5%88%A9%E5%AE%A2%E8%B3%BC%E8%A1%9D%E9%8B%92%E8%A1%A3%E8%AE%9A%E5%B9%B3%E9%81%8E%E6%AD%90%E6%B4%B2",
     "timestamp": "2026-12-19T13:29:19.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩結果｜今期12.19頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423763/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-19%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
-    "timestamp": "2026-12-19T13:17:48.913Z",
     "strategy": ".content-card__main"
   }
 ];
