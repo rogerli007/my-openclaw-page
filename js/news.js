@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T18:19:51.861Z
+// Last updated: 2026-12-19T18:44:55.945Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐時：黃仁勳曾施壓拜登政府勿限晶片出口　要求約束限令推手官員",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205304771741749248718659.jpeg/2LPK_5SgR--t36wbm7H-kfB3__3Sf4A2sHiHwLB4h8A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423826/%E7%B4%90%E6%99%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%BE%E6%96%BD%E5%A3%93%E6%8B%9C%E7%99%BB%E6%94%BF%E5%BA%9C%E5%8B%BF%E9%99%90%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E8%A6%81%E6%B1%82%E7%B4%84%E6%9D%9F%E9%99%90%E4%BB%A4%E6%8E%A8%E6%89%8B%E5%AE%98%E5%93%A1",
+    "timestamp": "2026-12-19T18:44:55.945Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒憶童年與移民初期：受爸爸薰陶愛唱歌 赴加卻適應難",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211030586093735936846019.png/Maaawvn2y2iPaRcckwF_ISbp4goFHMeLTOkKfEzpCnw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60423730/threads%E7%86%B1%E8%AD%B0%E5%85%A7%E5%9C%B0%E6%B6%B2%E6%B0%AE%E7%94%9F%E8%A0%94%E5%90%AB%E5%A4%9A%E7%A8%AE%E6%B7%BB%E5%8A%A0%E5%8A%91-%E5%85%92%E7%AB%A5%E8%AA%A4%E9%A3%9F%E6%9C%AA%E7%86%9F%E8%A0%94%E6%81%90%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92",
     "timestamp": "2026-12-19T12:44:32.446Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王鶴棣反擊「下體整形壞死」傳聞　節目自嘲離譜：說我做手術了",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211024205101928448015984.jpeg/s5i-gptoUzbv7kOqfbI76g4S6VZbdX8t2gaQn9oGkJ8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423781/%E7%8E%8B%E9%B6%B4%E6%A3%A3%E5%8F%8D%E6%93%8A-%E4%B8%8B%E9%AB%94%E6%95%B4%E5%BD%A2%E5%A3%9E%E6%AD%BB-%E5%82%B3%E8%81%9E-%E7%AF%80%E7%9B%AE%E8%87%AA%E5%98%B2%E9%9B%A2%E8%AD%9C-%E8%AA%AA%E6%88%91%E5%81%9A%E6%89%8B%E8%A1%93%E4%BA%86",
-    "timestamp": "2026-12-19T12:32:42.454Z",
     "strategy": ".content-card__main"
   }
 ];
