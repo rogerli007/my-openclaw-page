@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T00:32:30.317Z
+// Last updated: 2026-12-19T00:53:12.229Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澳洲邦迪海灘槍擊案最終報告：非情報失誤　增派警力難阻重大傷亡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210841423507623936539274.jpeg/logDlnX0MjXxXO1D65Wpt0H3DLqis7xECMTu0AjE7tA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423607/%E6%BE%B3%E6%B4%B2%E9%82%A6%E8%BF%AA%E6%B5%B7%E7%81%98%E6%A7%8D%E6%93%8A%E6%A1%88%E6%9C%80%E7%B5%82%E5%A0%B1%E5%91%8A-%E9%9D%9E%E6%83%85%E5%A0%B1%E5%A4%B1%E8%AA%A4-%E5%A2%9E%E6%B4%BE%E8%AD%A6%E5%8A%9B%E9%9B%A3%E9%98%BB%E9%87%8D%E5%A4%A7%E5%82%B7%E4%BA%A1",
+    "timestamp": "2026-12-19T00:53:12.229Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普施壓韓國貿易軍費讓步否則撤駐軍　稱或安排明年晤金正恩",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210772521985511424859721.jpeg/doAZfkcnb1Fb4MLO-xiPyNLIJXq6p_9S4nhQU-J4UFM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423596/%E6%B2%99%E4%B8%98%E7%80%9A%E6%88%B03-%E5%85%A7%E5%9C%B0%E7%AA%81%E7%85%9E%E5%81%9C%E5%84%AA%E5%85%88%E5%A0%B4-%E7%96%91%E5%9B%A0%E6%88%B2%E6%9C%8D%E9%9D%88%E6%84%9F%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E6%81%90%E8%A6%81%E6%92%A4%E6%AA%94",
     "timestamp": "2026-12-18T17:59:09.459Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國保險公司CEO槍殺案　犯人Luigi Mangione判刑在即　或囚終身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210766969389715456672095.jpeg/SUtgnGetJTH-UwGNxp_yEt8V88oB43JOdQv5B3UL-Qc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423595/%E7%BE%8E%E5%9C%8B%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8ceo%E6%A7%8D%E6%AE%BA%E6%A1%88-%E7%8A%AF%E4%BA%BAluigi-mangione%E5%88%A4%E5%88%91%E5%9C%A8%E5%8D%B3-%E6%88%96%E5%9B%9A%E7%B5%82%E8%BA%AB",
-    "timestamp": "2026-12-18T17:29:34.572Z",
     "strategy": ".content-card__main"
   }
 ];
