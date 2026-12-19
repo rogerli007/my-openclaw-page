@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T20:59:04.532Z
+// Last updated: 2026-12-19T21:17:11.709Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
+    "timestamp": "2026-12-19T21:17:11.709Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211076319706615808561789.jpeg/l58EA6jl063HZVZISUDjk0t-pVHM22M1_5ldXdqZXV0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423816/%E5%86%AC%E8%87%B3%E5%89%8D%E5%91%A8%E6%9C%AB%E6%97%BA%E8%A7%92%E5%80%AB%E6%95%A6%E5%A4%A7%E9%85%92%E6%A8%93%E7%88%86%E6%BB%BF%E7%94%9F%E6%84%8F%E5%8D%8720-%E6%9C%89%E5%AE%B6%E5%BA%AD%E7%82%BA95%E6%AD%B2%E9%95%B7%E8%BC%A9%E6%85%B6%E7%94%9F",
     "timestamp": "2026-12-19T14:59:02.210Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜賓福特門將基利靴生涯首度被逐　紐卡素連轟4球反勝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211084976808792064901627.jpeg/VeO9S3JhOODinw5yYVEIxKMGfwPm7bOciZge1YmYHtU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423818/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E9%96%80%E5%B0%87%E5%9F%BA%E5%88%A9%E9%9D%B4%E7%94%9F%E6%B6%AF%E9%A6%96%E5%BA%A6%E8%A2%AB%E9%80%90-%E7%B4%90%E5%8D%A1%E7%B4%A0%E9%80%A3%E8%BD%9F4%E7%90%83%E5%8F%8D%E5%8B%9D",
-    "timestamp": "2026-12-19T14:44:31.954Z",
     "strategy": ".content-card__main"
   }
 ];
