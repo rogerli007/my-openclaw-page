@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T20:44:18.669Z
+// Last updated: 2026-12-19T20:59:04.532Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
+    "timestamp": "2026-12-19T20:59:04.532Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211084976808792064901627.jpeg/VeO9S3JhOODinw5yYVEIxKMGfwPm7bOciZge1YmYHtU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423818/%E8%8B%B1%E8%B6%85-%E8%B3%93%E7%A6%8F%E7%89%B9%E9%96%80%E5%B0%87%E5%9F%BA%E5%88%A9%E9%9D%B4%E7%94%9F%E6%B6%AF%E9%A6%96%E5%BA%A6%E8%A2%AB%E9%80%90-%E7%B4%90%E5%8D%A1%E7%B4%A0%E9%80%A3%E8%BD%9F4%E7%90%83%E5%8F%8D%E5%8B%9D",
     "timestamp": "2026-12-19T14:44:31.954Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "復仇者聯盟5｜劉思慕笑談健身室偶遇澤連斯基　跟跑45分鐘險斷氣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211074905529913344918526.png/75nBpm7LNXNnt1Ou1xb_kPbiJZYK9JoJ-Qj5-vkI-fo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423813/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E5%B0%9A%E6%B0%A3%E5%8A%89%E6%80%9D%E6%85%95%E5%81%A5%E8%BA%AB%E5%AE%A4%E5%81%B6%E9%81%87%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E8%B7%9F%E8%B7%9145%E5%88%86%E9%90%98%E9%9A%AA%E6%96%B7%E6%B0%A3",
-    "timestamp": "2026-12-19T13:59:04.582Z",
     "strategy": ".content-card__main"
   }
 ];
