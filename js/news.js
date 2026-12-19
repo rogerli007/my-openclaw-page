@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T12:59:04.336Z
+// Last updated: 2026-12-19T13:17:48.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期12.19頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423763/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-19%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
+    "timestamp": "2026-12-19T13:17:48.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "白宮公布G20合照　高市早苗遭遮面「消失」　日本網民：安排不周",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210976688758853632065148.png/mHU4TZWfhpus6EwVCwEbKWBAu9Bkwzbl5nkTBeZ5EwU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423700/%E8%8B%B1%E5%9C%8B%E8%B2%93donut%E5%96%B5%E4%B8%80%E8%81%B282%E5%88%86%E8%B2%9D-%E5%85%A8%E7%90%83%E6%9C%80%E5%90%B5-%E7%8D%B2%E5%81%A5%E5%8A%9B%E5%A3%AB%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-19T07:29:42.642Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "充電池選購攻略2026｜消委會實測15款尿袋！邊款便宜又安全？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260724/1157369679065387008420378.png/VAAj5HwV6W5453s6DaJGTKoRPE4oWVFIUI2-_VCNvv0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60373323/%E6%B6%88%E5%A7%94%E6%9C%8315%E6%AC%BE%E5%B0%BF%E8%A2%8B%E5%AF%A6%E6%B8%AC-%E6%9C%80%E5%B9%B3%E9%9D%9A%E6%AD%A3%E5%B1%85%E7%84%B6%E6%98%AF%E9%80%99%E6%AC%BE-%E6%8B%86%E8%A7%A3%E5%AE%89%E5%85%A8%E8%88%87%E8%BD%89%E5%8C%96%E6%95%88%E7%8E%87",
-    "timestamp": "2026-12-19T07:18:50.396Z",
     "strategy": ".content-card__main"
   }
 ];
