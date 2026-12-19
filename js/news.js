@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T06:58:57.267Z
+// Last updated: 2026-12-19T07:18:50.396Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "充電池選購攻略2026｜消委會實測15款尿袋！邊款便宜又安全？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260724/1157369679065387008420378.png/VAAj5HwV6W5453s6DaJGTKoRPE4oWVFIUI2-_VCNvv0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60373323/%E6%B6%88%E5%A7%94%E6%9C%8315%E6%AC%BE%E5%B0%BF%E8%A2%8B%E5%AF%A6%E6%B8%AC-%E6%9C%80%E5%B9%B3%E9%9D%9A%E6%AD%A3%E5%B1%85%E7%84%B6%E6%98%AF%E9%80%99%E6%AC%BE-%E6%8B%86%E8%A7%A3%E5%AE%89%E5%85%A8%E8%88%87%E8%BD%89%E5%8C%96%E6%95%88%E7%8E%87",
+    "timestamp": "2026-12-19T07:18:50.396Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港鐵聖誕節新年交通｜平安夜除夕通宵行駛　東鐵綫及港島綫加班次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210218031695794176304158.jpeg/rFnWG0C2msimAhsrj8_eUtckLb_6A8Yewp9fc8KfX3M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60422382/%E5%86%AC%E8%87%B3%E4%B8%89%E4%B9%9D%E8%B2%BC-%E6%94%B9%E5%96%84%E9%BC%BB%E6%95%8F%E6%84%9F-%E9%86%AB%E8%AD%A6%E5%91%8A5%E9%A1%9E%E4%BA%BA%E4%B8%8D%E5%AE%9C-%E6%95%B7%E5%A4%AA%E4%B9%85%E8%B5%B7%E6%B0%B4%E6%B3%A1%E5%8F%8D%E5%82%B7%E8%BA%AB",
     "timestamp": "2026-12-18T23:58:58.812Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "12月新手爸媽講座｜孕期健康及產後主題精華回顧 送豐富福袋大獎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210837726849404928307189.png/f6H_hFLDyFVYB5F4ECQCpriIGc3-fIgTweLyrMHi8qw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60423608/12%E6%9C%88%E6%96%B0%E6%89%8B%E7%88%B8%E5%AA%BD%E8%AC%9B%E5%BA%A7-%E5%AD%95%E6%9C%9F%E5%81%A5%E5%BA%B7%E5%8F%8A%E7%94%A2%E5%BE%8C%E4%B8%BB%E9%A1%8C%E7%B2%BE%E8%8F%AF%E5%9B%9E%E9%A1%A7-%E9%80%81%E8%B1%90%E5%AF%8C%E7%A6%8F%E8%A2%8B%E5%A4%A7%E7%8D%8E",
-    "timestamp": "2026-12-18T23:29:22.339Z",
     "strategy": ".content-card__main"
   }
 ];
