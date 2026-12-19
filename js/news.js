@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T14:44:31.954Z
+// Last updated: 2026-12-19T14:59:02.210Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬至前周末旺角倫敦大酒樓爆滿生意升20%　有家庭為95歲長輩慶生",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211076319706615808561789.jpeg/l58EA6jl063HZVZISUDjk0t-pVHM22M1_5ldXdqZXV0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423816/%E5%86%AC%E8%87%B3%E5%89%8D%E5%91%A8%E6%9C%AB%E6%97%BA%E8%A7%92%E5%80%AB%E6%95%A6%E5%A4%A7%E9%85%92%E6%A8%93%E7%88%86%E6%BB%BF%E7%94%9F%E6%84%8F%E5%8D%8720-%E6%9C%89%E5%AE%B6%E5%BA%AD%E7%82%BA95%E6%AD%B2%E9%95%B7%E8%BC%A9%E6%85%B6%E7%94%9F",
+    "timestamp": "2026-12-19T14:59:02.210Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜賓福特門將基利靴生涯首度被逐　紐卡素連轟4球反勝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210993975054307328864157.png/zEuTqLtHqujEtg7p8lK6ZXDpI7inpx0PUz5ZFlM-WRY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423726/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%A4%A7%E5%9C%8D%E9%9A%86%E4%BA%A8%E9%82%A814%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%A5%8A%E8%8A%AF%E8%95%8E%E9%9B%A2%E5%AE%B6%E5%BE%8C%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E5%BF%83%E6%80%A5%E5%B0%8B%E4%BA%BA",
     "timestamp": "2026-12-19T08:59:03.095Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃劍文獲曹永廉大利是補償失10萬獎金　首披露金額︰好有心好溫暖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210994309071900672236054.jpeg/rdVCBXrZKYTJcygZI_G49pO4l8aQfjDyaLeHQWi3h0E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423680/%E9%BB%83%E5%8A%8D%E6%96%87%E7%8D%B2%E6%9B%B9%E6%B0%B8%E5%BB%89%E5%A4%A7%E5%88%A9%E6%98%AF%E8%A3%9C%E5%84%9F%E5%A4%B110%E8%90%AC%E7%8D%8E%E9%87%91-%E9%A6%96%E6%8A%AB%E9%9C%B2%E9%87%91%E9%A1%8D-%E5%A5%BD%E6%9C%89%E5%BF%83%E5%A5%BD%E6%BA%AB%E6%9A%96",
-    "timestamp": "2026-12-19T08:45:02.137Z",
     "strategy": ".content-card__main"
   }
 ];
