@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T07:44:57.847Z
+// Last updated: 2026-12-19T07:58:59.909Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廖偉雄69歲生日獲楊明驚喜突襲　燦嫂楊慧玲「熊抱」放閃恩愛爆燈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210972398698893312185039.jpeg/1S_psipuQXAombdeLZhEOQU2vx-PMYITxh5_u8Yef7s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423704/%E5%BB%96%E5%81%89%E9%9B%8469%E6%AD%B2%E7%94%9F%E6%97%A5%E7%8D%B2%E6%A5%8A%E6%98%8E%E9%A9%9A%E5%96%9C%E7%AA%81%E8%A5%B2-%E7%87%A6%E5%AB%82%E6%A5%8A%E6%85%A7%E7%8E%B2-%E7%86%8A%E6%8A%B1-%E6%94%BE%E9%96%83%E6%81%A9%E6%84%9B%E7%88%86%E7%87%88",
+    "timestamp": "2026-12-19T07:58:59.909Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旅行注意！台北街頭直播　網紅斗艾遭路人逼問：你是台灣人嗎？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210808353626787840649308.jpeg/H3uQEzYgHQMCieZfdlYTq1w9horrXJKf6tk8OerZPDk",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423589/%E7%9D%87-%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5-%E9%81%AD%E8%B8%A2%E5%87%B3-%E6%83%85%E4%BE%B6%E7%88%86%E7%B2%97%E9%AC%A7%E5%B0%91%E5%B9%B4-%E8%85%B3%E5%A5%BDx%E8%87%AD-%E7%B6%B2%E4%B8%8A%E7%88%86%E5%85%A7%E6%83%85",
     "timestamp": "2026-12-19T01:19:25.284Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澳洲邦迪海灘槍擊案最終報告：非情報失誤　增派警力難阻重大傷亡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210841423507623936539274.jpeg/logDlnX0MjXxXO1D65Wpt0H3DLqis7xECMTu0AjE7tA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423607/%E6%BE%B3%E6%B4%B2%E9%82%A6%E8%BF%AA%E6%B5%B7%E7%81%98%E6%A7%8D%E6%93%8A%E6%A1%88%E6%9C%80%E7%B5%82%E5%A0%B1%E5%91%8A-%E9%9D%9E%E6%83%85%E5%A0%B1%E5%A4%B1%E8%AA%A4-%E5%A2%9E%E6%B4%BE%E8%AD%A6%E5%8A%9B%E9%9B%A3%E9%98%BB%E9%87%8D%E5%A4%A7%E5%82%B7%E4%BA%A1",
-    "timestamp": "2026-12-19T00:53:12.229Z",
     "strategy": ".content-card__main"
   }
 ];
