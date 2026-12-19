@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T12:32:42.454Z
+// Last updated: 2026-12-19T12:44:32.446Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Threads熱議內地液氮生蠔含多種添加劑 兒童誤食未熟蠔恐食物中毒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211030586093735936846019.png/Maaawvn2y2iPaRcckwF_ISbp4goFHMeLTOkKfEzpCnw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60423730/threads%E7%86%B1%E8%AD%B0%E5%85%A7%E5%9C%B0%E6%B6%B2%E6%B0%AE%E7%94%9F%E8%A0%94%E5%90%AB%E5%A4%9A%E7%A8%AE%E6%B7%BB%E5%8A%A0%E5%8A%91-%E5%85%92%E7%AB%A5%E8%AA%A4%E9%A3%9F%E6%9C%AA%E7%86%9F%E8%A0%94%E6%81%90%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92",
+    "timestamp": "2026-12-19T12:44:32.446Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王鶴棣反擊「下體整形壞死」傳聞　節目自嘲離譜：說我做手術了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260726/1157961610438905856421309.jpeg/hZJ33ecp_xWeIJh9d3JGaT6p4Z19WnHNbT3q42096uM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423698/%E6%B8%AF%E9%90%B5%E8%81%96%E8%AA%95%E7%AF%80%E6%96%B0%E5%B9%B4%E4%BA%A4%E9%80%9A-%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%99%A4%E5%A4%95%E9%80%9A%E5%AE%B5%E8%A1%8C%E9%A7%9B-%E6%9D%B1%E9%90%B5%E7%B6%AB%E5%8F%8A%E6%B8%AF%E5%B3%B6%E7%B6%AB%E5%8A%A0%E7%8F%AD%E6%AC%A1",
     "timestamp": "2026-12-19T06:58:57.267Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜勤奮一輩子，為何仍換不來一個歸屬？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208757189389324288543891.png/3wsLWywUVvo-Ln1hR47_2ni7JPc8cBTXdu7pG3bu6Rs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60423685/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%8B%A4%E5%A5%AE%E4%B8%80%E8%BC%A9%E5%AD%90-%E7%82%BA%E4%BD%95%E4%BB%8D%E6%8F%9B%E4%B8%8D%E4%BE%86%E4%B8%80%E5%80%8B%E6%AD%B8%E5%B1%AC",
-    "timestamp": "2026-12-19T06:38:26.658Z",
     "strategy": ".content-card__main"
   }
 ];
