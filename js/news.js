@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T18:58:56.789Z
+// Last updated: 2026-12-19T19:17:51.875Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙丘3｜涉達賴喇嘛言論惹議　英媒：發行方致歉稱對掀誤會感遺憾",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211156462554845184725031.jpeg/Izx9ps1hOiJ8JIgAfuO21S5NIap2qLbWkKq7zpCqu84?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423831/%E6%B2%99%E4%B8%983-%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E8%A8%80%E8%AB%96%E6%83%B9%E8%AD%B0-%E8%8B%B1%E5%AA%92-%E7%99%BC%E8%A1%8C%E6%96%B9%E8%87%B4%E6%AD%89%E7%A8%B1%E5%B0%8D%E6%8E%80%E8%AA%A4%E6%9C%83%E6%84%9F%E9%81%BA%E6%86%BE",
+    "timestamp": "2026-12-19T19:17:51.875Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐時：黃仁勳曾施壓拜登政府勿限晶片出口　要求約束限令推手官員",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423763/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-19%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
     "timestamp": "2026-12-19T13:17:48.913Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "白宮公布G20合照　高市早苗遭遮面「消失」　日本網民：安排不周",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211051687381307392839476.jpeg/CARd0cammKBjl49fXlnrzOIgIOQewIk583wLO_N8Czs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423799/%E7%99%BD%E5%AE%AE%E5%85%AC%E5%B8%83g20%E5%90%88%E7%85%A7-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E9%81%AD%E9%81%AE%E9%9D%A2-%E6%B6%88%E5%A4%B1-%E6%97%A5%E6%9C%AC%E7%B6%B2%E6%B0%91-%E5%AE%89%E6%8E%92%E4%B8%8D%E5%91%A8",
-    "timestamp": "2026-12-19T12:59:04.336Z",
     "strategy": ".content-card__main"
   }
 ];
