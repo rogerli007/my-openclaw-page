@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T07:18:50.396Z
+// Last updated: 2026-12-19T07:29:42.642Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國貓Donut喵一聲82分貝「全球最吵」　獲健力士世界紀錄｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210976688758853632065148.png/mHU4TZWfhpus6EwVCwEbKWBAu9Bkwzbl5nkTBeZ5EwU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60423700/%E8%8B%B1%E5%9C%8B%E8%B2%93donut%E5%96%B5%E4%B8%80%E8%81%B282%E5%88%86%E8%B2%9D-%E5%85%A8%E7%90%83%E6%9C%80%E5%90%B5-%E7%8D%B2%E5%81%A5%E5%8A%9B%E5%A3%AB%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-19T07:29:42.642Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "充電池選購攻略2026｜消委會實測15款尿袋！邊款便宜又安全？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251018/1056319485939552256207834.jpeg/XpTFGj9EMqr-7GPLMkMU13R7UjDI0hunJxYnLicWJy4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423609/%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%BD%E5%A3%93%E9%9F%93%E5%9C%8B%E8%B2%BF%E6%98%93%E8%BB%8D%E8%B2%BB%E8%AE%93%E6%AD%A5%E5%90%A6%E5%89%87%E6%92%A4%E9%A7%90%E8%BB%8D-%E7%A8%B1%E6%88%96%E5%AE%89%E6%8E%92%E6%98%8E%E5%B9%B4%E6%99%A4%E9%87%91%E6%AD%A3%E6%81%A9",
     "timestamp": "2026-12-19T00:32:30.317Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬至三九貼｜改善鼻敏感　醫警告5類人不宜：敷太久起水泡反傷身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210218031695794176304158.jpeg/rFnWG0C2msimAhsrj8_eUtckLb_6A8Yewp9fc8KfX3M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60422382/%E5%86%AC%E8%87%B3%E4%B8%89%E4%B9%9D%E8%B2%BC-%E6%94%B9%E5%96%84%E9%BC%BB%E6%95%8F%E6%84%9F-%E9%86%AB%E8%AD%A6%E5%91%8A5%E9%A1%9E%E4%BA%BA%E4%B8%8D%E5%AE%9C-%E6%95%B7%E5%A4%AA%E4%B9%85%E8%B5%B7%E6%B0%B4%E6%B3%A1%E5%8F%8D%E5%82%B7%E8%BA%AB",
-    "timestamp": "2026-12-18T23:58:58.812Z",
     "strategy": ".content-card__main"
   }
 ];
