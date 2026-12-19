@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-19T14:59:02.210Z
+// Last updated: 2026-12-19T15:17:44.794Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澳洲華女公園散步遭電動滑板車猛撞　骨折甩牙恐終身痛　疑犯逃逸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210740577528713216451069.jpeg/5HXNjwAdsx1VScVKwaXC8enVffGgIDBEVGAdylRgHco?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422129/%E6%BE%B3%E6%B4%B2%E8%8F%AF%E5%A5%B3%E5%85%AC%E5%9C%92%E6%95%A3%E6%AD%A5%E9%81%AD%E9%9B%BB%E5%8B%95%E6%BB%91%E6%9D%BF%E8%BB%8A%E7%8C%9B%E6%92%9E-%E9%AA%A8%E6%8A%98%E7%94%A9%E7%89%99%E6%81%90%E7%B5%82%E8%BA%AB%E7%97%9B-%E7%96%91%E7%8A%AF%E9%80%83%E9%80%B8",
+    "timestamp": "2026-12-19T15:17:44.794Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬至前周末旺角倫敦大酒樓爆滿生意升20%　有家庭為95歲長輩慶生",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210993398509473792302865.jpeg/78_B713vCDYDpRO1EHjg1J2WGTTedIxT2y9P2dsvT9k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423724/%E5%BD%AD%E5%8D%9A-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%A9%E8%81%B7%E5%A5%B3%E5%85%92%E9%BB%83%E6%95%8F%E7%8F%8A%E8%AE%8A%E5%92%8C%E5%96%84-%E6%9B%BE%E8%A2%AB%E6%8C%87%E9%81%AD%E8%8B%B1%E5%81%89%E9%81%94%E5%93%A1%E5%B7%A5%E6%8A%95%E8%A8%B4%E5%9A%B4%E5%8E%B2",
     "timestamp": "2026-12-19T09:18:31.567Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "幫手搵人｜大圍隆亨邨14歲女童楊芯蕎離家後失蹤　家人心急尋人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210993975054307328864157.png/zEuTqLtHqujEtg7p8lK6ZXDpI7inpx0PUz5ZFlM-WRY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423726/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%A4%A7%E5%9C%8D%E9%9A%86%E4%BA%A8%E9%82%A814%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%A5%8A%E8%8A%AF%E8%95%8E%E9%9B%A2%E5%AE%B6%E5%BE%8C%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E5%BF%83%E6%80%A5%E5%B0%8B%E4%BA%BA",
-    "timestamp": "2026-12-19T08:59:03.095Z",
     "strategy": ".content-card__main"
   }
 ];
