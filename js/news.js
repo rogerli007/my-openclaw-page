@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T20:22:52.245Z
+// Last updated: 2026-12-20T20:34:37.121Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒落淚談父子冷戰：打工存錢買機票",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998443317661696139540.jpeg/Qoq2NoIPhCJqWbaRp93LrSqhtaX1CmXL95G0CveRtAo",
+    "url": "https://www.hk01.com/01TV/60423737/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0-%E6%89%93%E5%B7%A5%E5%AD%98%E9%8C%A2%E8%B2%B7%E6%A9%9F%E7%A5%A8",
+    "timestamp": "2026-12-20T20:34:37.121Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒落淚談父子冷戰：打工存錢買機票",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211441629689286656673240.jpeg/kCKbVJk0ef8AcREogBhTVNngcdTDz4BTdiZW7nYmVu4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424016/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%99%B3%E6%98%9F%E5%A6%A4%E8%AA%8D%E5%BF%83%E5%8B%95%E4%BD%86%E6%8B%92%E6%8F%80oswald-%E6%AD%A5%E4%BC%90%E5%B0%8D%E6%9C%AA%E4%BE%86%E4%BF%82%E5%94%94%E4%B8%80%E8%87%B4",
     "timestamp": "2026-12-20T14:33:25.612Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神配對計劃2｜陳星妤認心動但拒揀Oswald：步伐對未來係唔一致",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211441629689286656673240.jpeg/kCKbVJk0ef8AcREogBhTVNngcdTDz4BTdiZW7nYmVu4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424016/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%99%B3%E6%98%9F%E5%A6%A4%E8%AA%8D%E5%BF%83%E5%8B%95%E4%BD%86%E6%8B%92%E6%8F%80oswald-%E6%AD%A5%E4%BC%90%E5%B0%8D%E6%9C%AA%E4%BE%86%E4%BF%82%E5%94%94%E4%B8%80%E8%87%B4",
-    "timestamp": "2026-12-20T14:22:45.415Z",
     "strategy": ".content-card__main"
   }
 ];
