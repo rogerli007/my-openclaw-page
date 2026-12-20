@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T16:37:18.441Z
+// Last updated: 2026-12-20T16:48:49.918Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣｜天文台總部凌晨錄10.2度再破入冬最低　今早市區料8度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211315109222682624328957.jpeg/wTnppOcX0SzZZe2Vq91ykA7hJF918cDudj9XB3Y_Vwc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424040/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E5%87%8C%E6%99%A8%E9%8C%8410-2%E5%BA%A6%E5%86%8D%E7%A0%B4%E5%85%A5%E5%86%AC%E6%9C%80%E4%BD%8E-%E4%BB%8A%E6%97%A9%E5%B8%82%E5%8D%80%E6%96%998%E5%BA%A6",
+    "timestamp": "2026-12-20T16:48:49.918Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣最新｜天文台提示：今早市區8度　新界嚴寒　高地或結冰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211404979185651712013897.jpeg/69dJ--w-la0iqy4pEAZrBcHrjrAgBpvZ2pc36NqXN-g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423991/%E6%AD%A6%E6%BC%A2%E9%A9%9A%E7%8F%BE2688%E5%85%83%E4%B8%80%E6%9D%AF%E5%A4%A9%E5%83%B9%E5%92%96%E5%95%A1-%E5%BA%97%E4%B8%BB-%E9%9D%9E%E7%8D%B5%E5%A5%87%E7%87%9F%E9%8A%B7-%E5%9B%9E%E9%A0%AD%E5%AE%A2%E9%80%BE%E5%85%AB%E6%88%90",
     "timestamp": "2026-12-20T11:44:50.537Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "彭博示警：美若逼走黃仁勳　恐重演50年代驅逐錢學森之禍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210922193655959552906842.jpeg/a70c5MlhfPiNbEdCK2MzGlWXeoiSoqbW8JF-pfCRfqU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423940/%E5%BD%AD%E5%8D%9A%E7%A4%BA%E8%AD%A6-%E7%BE%8E%E8%8B%A5%E9%80%BC%E8%B5%B0%E9%BB%83%E4%BB%81%E5%8B%B3-%E6%81%90%E9%87%8D%E6%BC%9450%E5%B9%B4%E4%BB%A3%E9%A9%85%E9%80%90%E9%8C%A2%E5%AD%B8%E6%A3%AE%E4%B9%8B%E7%A6%8D",
-    "timestamp": "2026-12-20T11:17:13.890Z",
     "strategy": ".content-card__main"
   }
 ];
