@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T01:47:06.901Z
+// Last updated: 2026-12-20T01:58:59.166Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "輕鐵豐年路輪椅女沿路軌逆行惹議　港鐵：輪椅乘客墮軌獲協助離開",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211252889582833664720836.jpeg/dvVrxL0SRIfduHxQiR6A9aRLUPKyBm4o8m4ZyvJuGco",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423847/%E8%BC%95%E9%90%B5%E8%B1%90%E5%B9%B4%E8%B7%AF%E8%BC%AA%E6%A4%85%E5%A5%B3%E6%B2%BF%E8%B7%AF%E8%BB%8C%E9%80%86%E8%A1%8C%E6%83%B9%E8%AD%B0-%E6%B8%AF%E9%90%B5-%E8%BC%AA%E6%A4%85%E4%B9%98%E5%AE%A2%E5%A2%AE%E8%BB%8C%E7%8D%B2%E5%8D%94%E5%8A%A9%E9%9B%A2%E9%96%8B",
+    "timestamp": "2026-12-20T01:58:59.166Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【今日當年】TVB御用醫生鄺佐輝病逝　演活83版神鵰尹志平成經典",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210994185730002944794081.jpeg/hWFzL7fN7IrMObKoHr_qsQ5DpEKOwcbmuyJozrsiaM4",
     "url": "https://www.hk01.com/01TV/60423727/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%B6%E7%AB%A5%E5%B9%B4%E8%88%87%E7%A7%BB%E6%B0%91%E5%88%9D%E6%9C%9F-%E5%8F%97%E7%88%B8%E7%88%B8%E8%96%B0%E9%99%B6%E6%84%9B%E5%94%B1%E6%AD%8C-%E8%B5%B4%E5%8A%A0%E5%8D%BB%E9%81%A9%E6%87%89%E9%9B%A3",
     "timestamp": "2026-12-19T18:19:51.861Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳美寶︰洪水橋現代物流圈爭取明年招標　低空經濟展示區已落成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211080357500162048549631.jpeg/3VJrc4uLIkGvFcWs0ENNvpW5lw436Hbu5cW5kuXFuZI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423815/%E9%99%B3%E7%BE%8E%E5%AF%B6-%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%8F%BE%E4%BB%A3%E7%89%A9%E6%B5%81%E5%9C%88%E7%88%AD%E5%8F%96%E6%98%8E%E5%B9%B4%E6%8B%9B%E6%A8%99-%E4%BD%8E%E7%A9%BA%E7%B6%93%E6%BF%9F%E5%B1%95%E7%A4%BA%E5%8D%80%E5%B7%B2%E8%90%BD%E6%88%90",
-    "timestamp": "2026-12-19T17:59:05.726Z",
     "strategy": ".content-card__main"
   }
 ];
