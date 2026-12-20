@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T17:34:13.182Z
+// Last updated: 2026-12-20T17:45:50.072Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒對唱歌開始有熱忱：開始參加歌唱比賽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998437483384832690537.jpeg/qIds2LlrgagWhLSi3Qf64XF4EOYeRmZH-ZrttPma7bQ",
+    "url": "https://www.hk01.com/01TV/60423734/%E6%B2%88%E9%9C%87%E8%BB%92%E5%B0%8D%E5%94%B1%E6%AD%8C%E9%96%8B%E5%A7%8B%E6%9C%89%E7%86%B1%E5%BF%B1-%E9%96%8B%E5%A7%8B%E5%8F%83%E5%8A%A0%E6%AD%8C%E5%94%B1%E6%AF%94%E8%B3%BD",
+    "timestamp": "2026-12-20T17:45:50.072Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒對唱歌開始有熱忱：開始參加歌唱比賽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211414154359869440042563.jpeg/3migoMKUJG82sE22Fe7pb4Qj-tiIAZA-jjPT-44z0_s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423998/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%94%B1%E7%A5%A8%E9%81%B8no-1-%E5%8F%8B%E8%AA%BC%E7%AC%AC%E4%B8%80-%E7%9C%BC%E6%BF%95%E6%BF%95-elvis%E8%91%97%E6%87%89%E6%8F%B4%E6%9C%8D%E6%8D%A7%E5%A0%B4",
     "timestamp": "2026-12-20T12:21:53.062Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "足球︱世界盃決賽周暫不擴充　韓媒諷國足晉級機會如「摘星追月」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211379413015334912756402.jpeg/IJ4da_73LsCWQmei2azyWWoUCUQiiU2a4WYGuuFmBro?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423958/%E8%B6%B3%E7%90%83-%E4%B8%96%E7%95%8C%E7%9B%83%E6%B1%BA%E8%B3%BD%E5%91%A8%E6%9A%AB%E4%B8%8D%E6%93%B4%E5%85%85-%E9%9F%93%E5%AA%92%E8%AB%B7%E5%9C%8B%E8%B6%B3%E6%99%89%E7%B4%9A%E6%A9%9F%E6%9C%83%E5%A6%82-%E6%91%98%E6%98%9F%E8%BF%BD%E6%9C%88",
-    "timestamp": "2026-12-20T11:58:55.159Z",
     "strategy": ".content-card__main"
   }
 ];
