@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T00:34:14.021Z
+// Last updated: 2026-12-20T00:54:05.625Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾麗緹北京獨立屋豪宅健身室曝光　逾500呎設備齊全操肌曬蜜桃臀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211068355239219200743501.jpeg/g7-Mm_FpYS-yIcTZlkfDS4FdVtclENd7JSF3qiUhd6o",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423733/%E9%8D%BE%E9%BA%97%E7%B7%B9%E5%8C%97%E4%BA%AC%E7%8D%A8%E7%AB%8B%E5%B1%8B%E8%B1%AA%E5%AE%85%E5%81%A5%E8%BA%AB%E5%AE%A4%E6%9B%9D%E5%85%89-%E9%80%BE500%E5%91%8E%E8%A8%AD%E5%82%99%E9%BD%8A%E5%85%A8%E6%93%8D%E8%82%8C%E6%9B%AC%E8%9C%9C%E6%A1%83%E8%87%80",
+    "timestamp": "2026-12-20T00:54:05.625Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鍾麗緹北京獨立屋豪宅健身室曝光　逾500呎設備齊全操肌曬蜜桃臀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211080357500162048549631.jpeg/3VJrc4uLIkGvFcWs0ENNvpW5lw436Hbu5cW5kuXFuZI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423815/%E9%99%B3%E7%BE%8E%E5%AF%B6-%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%8F%BE%E4%BB%A3%E7%89%A9%E6%B5%81%E5%9C%88%E7%88%AD%E5%8F%96%E6%98%8E%E5%B9%B4%E6%8B%9B%E6%A8%99-%E4%BD%8E%E7%A9%BA%E7%B6%93%E6%BF%9F%E5%B1%95%E7%A4%BA%E5%8D%80%E5%B7%B2%E8%90%BD%E6%88%90",
     "timestamp": "2026-12-19T17:44:27.517Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳美寶︰洪水橋現代物流圈爭取明年招標　低空經濟展示區已落成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211080357500162048549631.jpeg/3VJrc4uLIkGvFcWs0ENNvpW5lw436Hbu5cW5kuXFuZI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423815/%E9%99%B3%E7%BE%8E%E5%AF%B6-%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%8F%BE%E4%BB%A3%E7%89%A9%E6%B5%81%E5%9C%88%E7%88%AD%E5%8F%96%E6%98%8E%E5%B9%B4%E6%8B%9B%E6%A8%99-%E4%BD%8E%E7%A9%BA%E7%B6%93%E6%BF%9F%E5%B1%95%E7%A4%BA%E5%8D%80%E5%B7%B2%E8%90%BD%E6%88%90",
-    "timestamp": "2026-12-19T17:29:15.655Z",
     "strategy": ".content-card__main"
   }
 ];
