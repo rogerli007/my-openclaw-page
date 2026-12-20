@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T04:59:02.645Z
+// Last updated: 2026-12-20T05:18:37.061Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "曾睹長者上巴士仆直！乘客見九巴司機暖心舉動發文大讚：手車又穩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210658154098987008791023.jpeg/SHqXPiAH1Qe1oySdC8EVs3Y7xUOsnZ7IBqdtXwanbV8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422870/%E6%9B%BE%E7%9D%B9%E9%95%B7%E8%80%85%E4%B8%8A%E5%B7%B4%E5%A3%AB%E4%BB%86%E7%9B%B4-%E4%B9%98%E5%AE%A2%E8%A6%8B%E4%B9%9D%E5%B7%B4%E5%8F%B8%E6%A9%9F%E6%9A%96%E5%BF%83%E8%88%89%E5%8B%95%E7%99%BC%E6%96%87%E5%A4%A7%E8%AE%9A-%E6%89%8B%E8%BB%8A%E5%8F%88%E7%A9%A9",
+    "timestamp": "2026-12-20T05:18:37.061Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2026年度十大科學突破中國佔兩席　專家：中國在科學領域位居第一",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211188906934931456512468.jpeg/EoODkwAqlj7mH9Nce65lME_y5v-tNmWG8uKjrfLio60?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423835/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E5%9F%8E2-1%E6%8C%AB%E4%BE%AF%E5%9F%8E-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E5%8B%9D%E7%86%B1%E5%88%BA",
     "timestamp": "2026-12-19T21:44:59.654Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
-    "timestamp": "2026-12-19T21:17:11.709Z",
     "strategy": ".content-card__main"
   }
 ];
