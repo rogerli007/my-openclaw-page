@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T09:45:00.222Z
+// Last updated: 2026-12-20T09:59:06.400Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西貢東壩遊人翻牆｜何敬康倡告票罰$400　莊雅婷盼增巡查引入罰則",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211369099880304640458671.jpeg/FjnlsiDPQrjSWlROsWrCg1sNgRVICtDKjQPfZ40D32c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423956/%E8%A5%BF%E8%B2%A2%E6%9D%B1%E5%A3%A9%E9%81%8A%E4%BA%BA%E7%BF%BB%E7%89%86-%E4%BD%95%E6%95%AC%E5%BA%B7%E5%80%A1%E5%91%8A%E7%A5%A8%E7%BD%B0-400-%E8%8E%8A%E9%9B%85%E5%A9%B7%E7%9B%BC%E5%A2%9E%E5%B7%A1%E6%9F%A5%E5%BC%95%E5%85%A5%E7%BD%B0%E5%89%87",
+    "timestamp": "2026-12-20T09:59:06.400Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "半小時兩宗｜何文田深水埗老人院　兩翁疑鯁喉暈倒　昏迷送院搶救",
     "summary": "",
@@ -155,14 +163,6 @@ const hk01News = [
     "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60422371/2027%E9%96%8B%E9%81%8B%E8%AD%B7%E6%89%8B%E9%9C%9C%E6%80%8E%E9%BA%BC%E6%8C%91-8%E6%AC%BE%E9%9B%AA%E6%9D%BE%E6%9C%A8%E8%B3%AA%E9%A6%99%E6%8E%A8%E8%96%A6-%E4%B8%8A%E7%8F%AD%E6%97%8F%E5%BF%85%E6%94%B6%E6%8B%9B%E8%B2%A1%E5%A5%BD%E7%89%A9",
     "timestamp": "2026-12-20T03:45:20.781Z",
     "strategy": ".content-card__main"
-  },
-  {
-    "headline": "無法獲取最新新聞",
-    "summary": "點擊查睇詳情",
-    "image": "https://via.placeholder.com/600x300?text=HK01",
-    "url": "https://www.hk01.com/latest",
-    "timestamp": "2026-12-20T03:32:09.860Z",
-    "strategy": "fallback"
   }
 ];
 
