@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T11:17:13.890Z
+// Last updated: 2026-12-20T11:44:50.537Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "武漢驚現2688元一杯天價咖啡　店主：非獵奇營銷，回頭客逾八成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211404979185651712013897.jpeg/69dJ--w-la0iqy4pEAZrBcHrjrAgBpvZ2pc36NqXN-g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423991/%E6%AD%A6%E6%BC%A2%E9%A9%9A%E7%8F%BE2688%E5%85%83%E4%B8%80%E6%9D%AF%E5%A4%A9%E5%83%B9%E5%92%96%E5%95%A1-%E5%BA%97%E4%B8%BB-%E9%9D%9E%E7%8D%B5%E5%A5%87%E7%87%9F%E9%8A%B7-%E5%9B%9E%E9%A0%AD%E5%AE%A2%E9%80%BE%E5%85%AB%E6%88%90",
+    "timestamp": "2026-12-20T11:44:50.537Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "彭博示警：美若逼走黃仁勳　恐重演50年代驅逐錢學森之禍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220508/599974086718132224812945.jpeg/8pX5bD_Re4dWuiwQoxGnq8LM_7BAfyQJyxAR59EQEec?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423872/%E7%89%B9%E9%A6%96%E9%81%B8%E6%88%B0%E5%BF%AB%E6%9C%89%E7%9C%89%E7%9B%AE%E6%94%BF%E5%9C%88-%E4%BC%B0%E9%A0%98%E8%A2%96-%E5%80%98%E9%80%A3%E4%BB%BB%E6%88%96-%E4%B8%80%E4%BA%BA%E6%A8%A1%E5%BC%8F-%E6%94%BF%E5%9C%88%E9%A2%A8%E8%81%B2",
     "timestamp": "2026-12-20T05:29:27.605Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "曾睹長者上巴士仆直！乘客見九巴司機暖心舉動發文大讚：手車又穩",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210658154098987008791023.jpeg/SHqXPiAH1Qe1oySdC8EVs3Y7xUOsnZ7IBqdtXwanbV8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422870/%E6%9B%BE%E7%9D%B9%E9%95%B7%E8%80%85%E4%B8%8A%E5%B7%B4%E5%A3%AB%E4%BB%86%E7%9B%B4-%E4%B9%98%E5%AE%A2%E8%A6%8B%E4%B9%9D%E5%B7%B4%E5%8F%B8%E6%A9%9F%E6%9A%96%E5%BF%83%E8%88%89%E5%8B%95%E7%99%BC%E6%96%87%E5%A4%A7%E8%AE%9A-%E6%89%8B%E8%BB%8A%E5%8F%88%E7%A9%A9",
-    "timestamp": "2026-12-20T05:18:37.061Z",
     "strategy": ".content-card__main"
   }
 ];
