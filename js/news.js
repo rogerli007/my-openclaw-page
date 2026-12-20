@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T07:45:02.195Z
+// Last updated: 2026-12-20T07:59:04.062Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新世界奕館頂層戶2.18億沽、呎價6.5萬　黃少媚：體現對品牌認可",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211344400391606272820596.jpeg/5XWl8duFihRjaXiUVvZB6vsDXfGCO7Hlg_lgwYP5YME?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423905/%E6%96%B0%E4%B8%96%E7%95%8C%E5%A5%95%E9%A4%A8%E9%A0%82%E5%B1%A4%E6%88%B62-18%E5%84%84%E6%B2%BD-%E5%91%8E%E5%83%B96-5%E8%90%AC-%E9%BB%83%E5%B0%91%E5%AA%9A-%E9%AB%94%E7%8F%BE%E5%B0%8D%E5%93%81%E7%89%8C%E8%AA%8D%E5%8F%AF",
+    "timestamp": "2026-12-20T07:59:04.062Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本關東大雪｜東京23區或積雪3厘米　交通大亂逾10航班取消",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211068355239219200743501.jpeg/g7-Mm_FpYS-yIcTZlkfDS4FdVtclENd7JSF3qiUhd6o",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423733/%E9%8D%BE%E9%BA%97%E7%B7%B9%E5%8C%97%E4%BA%AC%E7%8D%A8%E7%AB%8B%E5%B1%8B%E8%B1%AA%E5%AE%85%E5%81%A5%E8%BA%AB%E5%AE%A4%E6%9B%9D%E5%85%89-%E9%80%BE500%E5%91%8E%E8%A8%AD%E5%82%99%E9%BD%8A%E5%85%A8%E6%93%8D%E8%82%8C%E6%9B%AC%E8%9C%9C%E6%A1%83%E8%87%80",
     "timestamp": "2026-12-20T00:54:05.625Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鍾麗緹北京獨立屋豪宅健身室曝光　逾500呎設備齊全操肌曬蜜桃臀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211068355239219200743501.jpeg/g7-Mm_FpYS-yIcTZlkfDS4FdVtclENd7JSF3qiUhd6o",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423733/%E9%8D%BE%E9%BA%97%E7%B7%B9%E5%8C%97%E4%BA%AC%E7%8D%A8%E7%AB%8B%E5%B1%8B%E8%B1%AA%E5%AE%85%E5%81%A5%E8%BA%AB%E5%AE%A4%E6%9B%9D%E5%85%89-%E9%80%BE500%E5%91%8E%E8%A8%AD%E5%82%99%E9%BD%8A%E5%85%A8%E6%93%8D%E8%82%8C%E6%9B%AC%E8%9C%9C%E6%A1%83%E8%87%80",
-    "timestamp": "2026-12-20T00:34:14.021Z",
     "strategy": ".content-card__main"
   }
 ];
