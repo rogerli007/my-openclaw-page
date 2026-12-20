@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T12:21:53.062Z
+// Last updated: 2026-12-20T12:32:58.620Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國泰飛印度航班疑故障突中止起飛　制動系統過熱　消防戒備｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211406468541059072294018.jpeg/NP-x4aYHZBuuQudBYn4opoWPHijpytaPeXLxHXly8R0",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423999/%E5%9C%8B%E6%B3%B0%E9%A3%9B%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%8F%AD%E7%96%91%E6%95%85%E9%9A%9C%E7%AA%81%E4%B8%AD%E6%AD%A2%E8%B5%B7%E9%A3%9B-%E5%88%B6%E5%8B%95%E7%B3%BB%E7%B5%B1%E9%81%8E%E7%86%B1-%E6%B6%88%E9%98%B2%E6%88%92%E5%82%99-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-20T12:32:58.620Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Twins演唱會｜唱票選No.1《友誼第一》眼濕濕　Elvis著應援服捧場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207846218160410624294580.jpeg/2hXGzPRk_odzBiL4rBkxGc-nBPMPissLtLwVKLS8FSg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60423914/anthropic%E8%82%A1%E5%83%B917%E5%A4%A9%E7%BF%BB%E5%80%8D-%E5%B8%82%E5%80%BC%E7%9B%B4%E9%80%BCspacex-%E4%B8%89%E9%87%8D%E5%8A%9B%E9%87%8F%E5%9C%A8%E7%99%BC%E5%8A%9F",
     "timestamp": "2026-12-20T06:39:36.612Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《好聲音》伍佳麗乳癌離世終年40歲　臨終意識模糊仍哼唱自己歌曲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211309583843201024659140.jpeg/tY7MxBmKhQ8Dyxq6NW01NVaXi4KzfOvDzDOnr8wzp68?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423873/%E5%A5%BD%E8%81%B2%E9%9F%B3-%E4%BC%8D%E4%BD%B3%E9%BA%97%E4%B9%B3%E7%99%8C%E9%9B%A2%E4%B8%96%E7%B5%82%E5%B9%B440%E6%AD%B2-%E8%87%A8%E7%B5%82%E6%84%8F%E8%AD%98%E6%A8%A1%E7%B3%8A%E4%BB%8D%E5%93%BC%E5%94%B1%E8%87%AA%E5%B7%B1%E6%AD%8C%E6%9B%B2",
-    "timestamp": "2026-12-20T05:59:07.347Z",
     "strategy": ".content-card__main"
   }
 ];
