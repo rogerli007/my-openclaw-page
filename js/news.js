@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T04:29:45.328Z
+// Last updated: 2026-12-20T04:59:02.645Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2026年度十大科學突破中國佔兩席　專家：中國在科學領域位居第一",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211301689231937536249830.jpeg/Ng49gT_b8Nfvbix69Li5S_j7vnMN-ONN-aRagvmkWoI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423896/2026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E7%A7%91%E5%AD%B8%E7%AA%81%E7%A0%B4%E4%B8%AD%E5%9C%8B%E4%BD%94%E5%85%A9%E5%B8%AD-%E5%B0%88%E5%AE%B6-%E4%B8%AD%E5%9C%8B%E5%9C%A8%E7%A7%91%E5%AD%B8%E9%A0%98%E5%9F%9F%E4%BD%8D%E5%B1%85%E7%AC%AC%E4%B8%80",
+    "timestamp": "2026-12-20T04:59:02.645Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西貢大網仔路兩私家車迎頭相撞　3人受傷送院　交通一度擠塞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
     "timestamp": "2026-12-19T21:17:11.709Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
-    "timestamp": "2026-12-19T20:59:04.532Z",
     "strategy": ".content-card__main"
   }
 ];
