@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T20:48:21.370Z
+// Last updated: 2026-12-20T20:59:12.724Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
+    "timestamp": "2026-12-20T20:59:12.724Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211291627620929536954617.png/LaogolAh0-PuSfD31houPKKN5DzIMlsrUfq5UlH6uVI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423880/%E5%81%B6%E5%83%8Fmelmo%E6%90%AD%E9%9B%BB%E8%BB%8A%E9%81%AD%E9%B9%B9%E8%B1%AC%E6%89%8B-%E6%8B%8D12%E7%A7%92%E8%92%90%E8%AD%89%E7%89%87%E8%A6%8B%E8%89%B2%E7%8B%BC%E5%B7%A6%E6%89%8B%E7%B4%B0%E7%AF%80%E7%9B%B4%E5%91%BC%E5%99%81%E5%BF%83",
     "timestamp": "2026-12-20T14:59:42.053Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王敏奕上節目擺烏龍！將洪永城老婆講做黃翠如　陳展鵬大方解圍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211447343845478400437850.jpeg/kd441OJZL4y5S_WfivFQRA6-ZfChqisud_5tRHf-bUQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424021/%E7%8E%8B%E6%95%8F%E5%A5%95%E4%B8%8A%E7%AF%80%E7%9B%AE%E6%93%BA%E7%83%8F%E9%BE%8D-%E5%B0%87%E6%B4%AA%E6%B0%B8%E5%9F%8E%E8%80%81%E5%A9%86%E8%AC%9B%E5%81%9A%E9%BB%83%E7%BF%A0%E5%A6%82-%E9%99%B3%E5%B1%95%E9%B5%AC%E5%A4%A7%E6%96%B9%E8%A7%A3%E5%9C%8D",
-    "timestamp": "2026-12-20T14:46:04.736Z",
     "strategy": ".content-card__main"
   }
 ];
