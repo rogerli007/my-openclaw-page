@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T05:29:27.605Z
+// Last updated: 2026-12-20T05:45:13.099Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紅果短劇大減霸總重生穿越等題材　「現實向爽劇」成出路熱度急升",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207698392390569984258031.jpeg/1M8k_LMMBDOgsDu5LRQ8UwsYXcjRb_qiKhNyCCoTcgg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/60419976/%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87%E5%A4%A7%E6%B8%9B%E9%9C%B8%E7%B8%BD%E9%87%8D%E7%94%9F%E7%A9%BF%E8%B6%8A%E7%AD%89%E9%A1%8C%E6%9D%90-%E7%8F%BE%E5%AF%A6%E5%90%91%E7%88%BD%E5%8A%87-%E6%88%90%E5%87%BA%E8%B7%AF%E7%86%B1%E5%BA%A6%E6%80%A5%E5%8D%87",
+    "timestamp": "2026-12-20T05:45:13.099Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特首選戰快有眉目政圈｢估領袖｣　倘連任或｢一人模式｣？｜政圈風聲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211182909839380480916470.jpeg/69H7vNr_8B_CrPKUj1J57dinuqlgbiZpG3Z9zRt2fc0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423834/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%A4%A7%E7%88%86%E7%82%B8-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%8C%E7%9B%B8%E4%BF%A1%E6%98%AF%E4%BF%84%E8%BB%8D%E6%83%85%E6%A9%9F%E6%A7%8B%E6%89%80%E7%82%BA",
     "timestamp": "2026-12-19T22:29:38.312Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "塞爾維亞軍工廠大爆炸　美媒：美國情報界相信是俄軍情機構所為",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211182909839380480916470.jpeg/69H7vNr_8B_CrPKUj1J57dinuqlgbiZpG3Z9zRt2fc0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423834/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%A4%A7%E7%88%86%E7%82%B8-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%8C%E7%9B%B8%E4%BF%A1%E6%98%AF%E4%BF%84%E8%BB%8D%E6%83%85%E6%A9%9F%E6%A7%8B%E6%89%80%E7%82%BA",
-    "timestamp": "2026-12-19T22:17:48.814Z",
     "strategy": ".content-card__main"
   }
 ];
