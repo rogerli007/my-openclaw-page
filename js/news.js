@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T17:59:01.357Z
+// Last updated: 2026-12-20T18:20:55.091Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女神2｜郭珮文獲ICE求婚晒逾3卡鑽戒　計劃一至兩年內港美擺酒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211504605901361152785213.jpeg/_c9SEh6FT1ZAHXmM9N5yqeG8eYOCHkX3eg2b7XoNm-0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424045/%E5%A5%B3%E7%A5%9E2-%E9%83%AD%E7%8F%AE%E6%96%87%E7%8D%B2ice%E6%B1%82%E5%A9%9A%E6%99%92%E9%80%BE3%E5%8D%A1%E9%91%BD%E6%88%92-%E8%A8%88%E5%8A%83%E4%B8%80%E8%87%B3%E5%85%A9%E5%B9%B4%E5%85%A7%E6%B8%AF%E7%BE%8E%E6%93%BA%E9%85%92",
+    "timestamp": "2026-12-20T18:20:55.091Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警拉封鎖線人車禁上大帽山　市民遭勸喻離開　估計：結霜機會不高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211420446038167552068175.jpeg/kZV7PMV08uDzy73KH9LxZo3E2ZSJagnAJzgqJSc4KiU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424008/%E5%9C%8B%E5%AE%B6%E6%96%87%E7%89%A9%E5%B1%80%E5%8E%9F%E5%89%AF%E5%B1%80%E9%95%B7%E8%83%A1%E5%86%B0%E8%90%BD%E9%A6%AC-%E6%9B%BE%E4%BB%BB%E5%9C%8B%E5%AE%B6%E4%BF%A1%E8%A8%AA%E5%B1%80%E7%B4%80%E6%AA%A2%E7%B5%84%E9%95%B7",
     "timestamp": "2026-12-20T12:46:15.581Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國泰飛印度航班疑故障突中止起飛　制動系統過熱　消防戒備｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211406468541059072294018.jpeg/NP-x4aYHZBuuQudBYn4opoWPHijpytaPeXLxHXly8R0",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423999/%E5%9C%8B%E6%B3%B0%E9%A3%9B%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%8F%AD%E7%96%91%E6%95%85%E9%9A%9C%E7%AA%81%E4%B8%AD%E6%AD%A2%E8%B5%B7%E9%A3%9B-%E5%88%B6%E5%8B%95%E7%B3%BB%E7%B5%B1%E9%81%8E%E7%86%B1-%E6%B6%88%E9%98%B2%E6%88%92%E5%82%99-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-20T12:32:58.620Z",
     "strategy": ".content-card__main"
   }
 ];
