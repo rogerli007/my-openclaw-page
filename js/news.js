@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T13:48:08.445Z
+// Last updated: 2026-12-20T13:59:00.178Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女神配對計劃2｜郭珮文與Ice配對成功　直播趁機求婚引全場哄動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211437432679960576390726.jpeg/FSfH0RfP_2d6uMpbrc7qtrPuNx8cnUK0WnAmEVpwJhE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423990/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%83%AD%E7%8F%AE%E6%96%87%E8%88%87ice%E9%85%8D%E5%B0%8D%E6%88%90%E5%8A%9F-%E7%9B%B4%E6%92%AD%E8%B6%81%E6%A9%9F%E6%B1%82%E5%A9%9A%E5%BC%95%E5%85%A8%E5%A0%B4%E5%93%84%E5%8B%95",
+    "timestamp": "2026-12-20T13:59:00.178Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女神配對計劃2｜郭珮文與Ice配對成功　直播趁機求婚引全場哄動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211345631763763200354019.png/pcZUKNrHDEe0gqCBFs_SWcHNpmy2bnFc3hw7Gd4cOxk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60423923/%E5%8A%89%E5%BE%B7%E8%8F%AF%E5%B8%AB%E5%BC%9F%E4%BC%8D%E6%80%9D%E5%87%B1%E5%85%92%E5%AD%90%E8%A2%AB%E6%8C%87%E6%8E%A7%E6%80%A7%E4%BE%B5-%E5%85%AC%E9%96%8B%E9%97%9C%E9%8D%B5%E7%A7%81%E8%A8%8A%E6%A1%88%E6%83%85%E9%80%86%E8%BD%89%E7%8D%B2%E4%B8%8D%E8%B5%B7%E8%A8%B4",
     "timestamp": "2026-12-20T08:44:58.299Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "重慶旅遊｜探索魔幻山城歷史　看31具恐龍骨架　遊4大防空洞景點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210561374107734016860723.jpeg/b9wqsH1Nf36qP5AcAeUAceeDLZAbplIKJEI8AiRCPAI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60423093/%E9%87%8D%E6%85%B6%E6%97%85%E9%81%8A-%E6%8E%A2%E7%B4%A2%E9%AD%94%E5%B9%BB%E5%B1%B1%E5%9F%8E%E6%AD%B7%E5%8F%B2-%E7%9C%8B31%E5%85%B7%E6%81%90%E9%BE%8D%E9%AA%A8%E6%9E%B6-%E9%81%8A4%E5%A4%A7%E9%98%B2%E7%A9%BA%E6%B4%9E%E6%99%AF%E9%BB%9E",
-    "timestamp": "2026-12-20T08:20:54.945Z",
     "strategy": ".content-card__main"
   }
 ];
