@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T13:17:46.667Z
+// Last updated: 2026-12-20T13:31:37.380Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以色列新總理艾森科特首度通話阿聯酋總統　商議加深雙邊合作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211367825369731072369407.jpeg/cbUfCcLfkf2CmjNk6pUt9JQ7AP2coE6n-rqZZPq6mWQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423957/%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E9%A6%96%E5%BA%A6%E9%80%9A%E8%A9%B1%E9%98%BF%E8%81%AF%E9%85%8B%E7%B8%BD%E7%B5%B1-%E5%95%86%E8%AD%B0%E5%8A%A0%E6%B7%B1%E9%9B%99%E9%82%8A%E5%90%88%E4%BD%9C",
+    "timestamp": "2026-12-20T13:31:37.380Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以色列新總理艾森科特首度通話阿聯酋總統　商議加深雙邊合作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211344400391606272820596.jpeg/5XWl8duFihRjaXiUVvZB6vsDXfGCO7Hlg_lgwYP5YME?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423905/%E6%96%B0%E4%B8%96%E7%95%8C%E5%A5%95%E9%A4%A8%E9%A0%82%E5%B1%A4%E6%88%B62-18%E5%84%84%E6%B2%BD-%E5%91%8E%E5%83%B96-5%E8%90%AC-%E9%BB%83%E5%B0%91%E5%AA%9A-%E9%AB%94%E7%8F%BE%E5%B0%8D%E5%93%81%E7%89%8C%E8%AA%8D%E5%8F%AF",
     "timestamp": "2026-12-20T07:59:04.062Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本關東大雪｜東京23區或積雪3厘米　交通大亂逾10航班取消",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211344901212475392139576.png/A3ICitXvEyNK8vvabyVkC-AcokElmYxgKL48WCi-PFg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423932/%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B1%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC23%E5%8D%80%E6%88%96%E7%A9%8D%E9%9B%AA3%E5%8E%98%E7%B1%B3-%E4%BA%A4%E9%80%9A%E5%A4%A7%E4%BA%82%E9%80%BE10%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88",
-    "timestamp": "2026-12-20T07:45:02.195Z",
     "strategy": ".content-card__main"
   }
 ];
