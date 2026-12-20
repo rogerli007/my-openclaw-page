@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T10:17:59.010Z
+// Last updated: 2026-12-20T10:29:33.690Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "YMCA長跑賽慶祝成立125周年　楊文蔚傷後復出寄語面對挑戰要堅持",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211386584297902080891360.jpeg/B9UtoEmQjLKN5TSpR8jdZIFRudQRalDdkqH_85Kh__M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423983/ymca%E9%95%B7%E8%B7%91%E8%B3%BD%E6%85%B6%E7%A5%9D%E6%88%90%E7%AB%8B125%E5%91%A8%E5%B9%B4-%E6%A5%8A%E6%96%87%E8%94%9A%E5%82%B7%E5%BE%8C%E5%BE%A9%E5%87%BA%E5%AF%84%E8%AA%9E%E9%9D%A2%E5%B0%8D%E6%8C%91%E6%88%B0%E8%A6%81%E5%A0%85%E6%8C%81",
+    "timestamp": "2026-12-20T10:29:33.690Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "免費開通Muse 150GB雲端硬碟！實測一條提示詞起檔案管理介面教學",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211283383846440960041689.jpeg/-Umsqj0byUbrNOzX7nBDEm609NAtRw7OZbeyD2W3sg8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423879/%E8%A5%BF%E8%B2%A2%E5%A4%A7%E7%B6%B2%E4%BB%94%E8%B7%AF%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BF%8E%E9%A0%AD%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2-%E4%BA%A4%E9%80%9A%E4%B8%80%E5%BA%A6%E6%93%A0%E5%A1%9E",
     "timestamp": "2026-12-20T04:14:52.074Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "散步好去處！連接西九至大角咀海濱行人道12.28啟用　步程15分鐘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211280911472005120180275.png/LENuJMihmHBh2Oi3HFkrGJVZ4gjZWHU7AiRNzwIkTc8?v=w1920r16_9",
-    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423874/%E6%95%A3%E6%AD%A5%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%A3%E6%8E%A5%E8%A5%BF%E4%B9%9D%E8%87%B3%E5%A4%A7%E8%A7%92%E5%92%80%E6%B5%B7%E6%BF%B1%E8%A1%8C%E4%BA%BA%E9%81%9312-28%E5%95%9F%E7%94%A8-%E6%AD%A5%E7%A8%8B15%E5%88%86%E9%90%98",
-    "timestamp": "2026-12-20T03:59:06.721Z",
     "strategy": ".content-card__main"
   }
 ];
