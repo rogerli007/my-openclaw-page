@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T22:00:08.011Z
+// Last updated: 2026-12-20T22:20:38.161Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洪水橋2男女捱斬　負傷自行到醫院求醫　4刀手在逃",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211563692567564288590364.jpeg/ZTlG9K0z3R_ega0DlKp3La-5fOXyAatkb2Z-fFVmfnw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424059/%E6%B4%AA%E6%B0%B4%E6%A9%8B2%E7%94%B7%E5%A5%B3%E6%8D%B1%E6%96%AC-%E8%B2%A0%E5%82%B7%E8%87%AA%E8%A1%8C%E5%88%B0%E9%86%AB%E9%99%A2%E6%B1%82%E9%86%AB-4%E5%88%80%E6%89%8B%E5%9C%A8%E9%80%83",
+    "timestamp": "2026-12-20T22:20:38.161Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211315109222682624328957.jpeg/wTnppOcX0SzZZe2Vq91ykA7hJF918cDudj9XB3Y_Vwc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424040/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3%E6%9C%80%E6%96%B0-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E4%BB%8A%E6%97%A9%E5%B8%82%E5%8D%808%E5%BA%A6-%E6%96%B0%E7%95%8C%E5%9A%B4%E5%AF%92-%E9%AB%98%E5%9C%B0%E6%88%96%E7%B5%90%E5%86%B0",
     "timestamp": "2026-12-20T16:37:18.441Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Bomberman炸彈人41周年紀念！中本伸一72小時爆肝移植變派對經典",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211240132552691712609213.jpeg/JzmwDTm7VnrdOabgLr1Jeuld5okvhOjFHdFFcR3RRXE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60423843/bomberman%E7%82%B8%E5%BD%88%E4%BA%BA41%E5%91%A8%E5%B9%B4%E7%B4%80%E5%BF%B5-%E4%B8%AD%E6%9C%AC%E4%BC%B8%E4%B8%8072%E5%B0%8F%E6%99%82%E7%88%86%E8%82%9D%E7%A7%BB%E6%A4%8D%E8%AE%8A%E6%B4%BE%E5%B0%8D%E7%B6%93%E5%85%B8",
-    "timestamp": "2026-12-20T16:23:42.727Z",
     "strategy": ".content-card__main"
   }
 ];
