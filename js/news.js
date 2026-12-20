@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T14:33:25.612Z
+// Last updated: 2026-12-20T14:46:04.736Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王敏奕上節目擺烏龍！將洪永城老婆講做黃翠如　陳展鵬大方解圍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211447343845478400437850.jpeg/kd441OJZL4y5S_WfivFQRA6-ZfChqisud_5tRHf-bUQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424021/%E7%8E%8B%E6%95%8F%E5%A5%95%E4%B8%8A%E7%AF%80%E7%9B%AE%E6%93%BA%E7%83%8F%E9%BE%8D-%E5%B0%87%E6%B4%AA%E6%B0%B8%E5%9F%8E%E8%80%81%E5%A9%86%E8%AC%9B%E5%81%9A%E9%BB%83%E7%BF%A0%E5%A6%82-%E9%99%B3%E5%B1%95%E9%B5%AC%E5%A4%A7%E6%96%B9%E8%A7%A3%E5%9C%8D",
+    "timestamp": "2026-12-20T14:46:04.736Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女神配對計劃2｜陳星妤認心動但拒揀Oswald：步伐對未來係唔一致",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177191944246398976358470.jpeg/Fj8iD4Clc9goaur5T2503U_vXrb4xUXH50K41udCuNY?v=w1920",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423960/%E5%8D%8A%E5%B0%8F%E6%99%82%E5%85%A9%E5%AE%97-%E4%BD%95%E6%96%87%E7%94%B0%E6%B7%B1%E6%B0%B4%E5%9F%97%E8%80%81%E4%BA%BA%E9%99%A2-%E5%85%A9%E7%BF%81%E7%96%91%E9%AF%81%E5%96%89%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
     "timestamp": "2026-12-20T09:45:00.222Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯大戰阿仙奴前整周加操　普捷天奴指要戰勝槍手全仗信念",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211371278758318080915473.jpeg/_Bsu6BzChrlzLoIfj34a5HEmmXxTW4r45X7oMOV-6DA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423889/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E5%A4%A7%E6%88%B0%E9%98%BF%E4%BB%99%E5%A5%B4%E5%89%8D%E6%95%B4%E5%91%A8%E5%8A%A0%E6%93%8D-%E6%99%AE%E6%8D%B7%E5%A4%A9%E5%A5%B4%E6%8C%87%E8%A6%81%E6%88%B0%E5%8B%9D%E6%A7%8D%E6%89%8B%E5%85%A8%E4%BB%97%E4%BF%A1%E5%BF%B5",
-    "timestamp": "2026-12-20T09:29:26.075Z",
     "strategy": ".content-card__main"
   }
 ];
