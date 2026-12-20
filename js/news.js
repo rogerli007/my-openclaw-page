@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T10:29:33.690Z
+// Last updated: 2026-12-20T10:44:47.367Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨境白牌車｜觀塘往惠州索價1500人民幣　警拘司機扣兩地牌七人車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211387115376611328698257.jpeg/_olhbGKk-hAeRGBRANboX4WY2eEHNL81wQTMQdcEzEE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423976/%E8%B7%A8%E5%A2%83%E7%99%BD%E7%89%8C%E8%BB%8A-%E8%A7%80%E5%A1%98%E5%BE%80%E6%83%A0%E5%B7%9E%E7%B4%A2%E5%83%B91500%E4%BA%BA%E6%B0%91%E5%B9%A3-%E8%AD%A6%E6%8B%98%E5%8F%B8%E6%A9%9F%E6%89%A3%E5%85%A9%E5%9C%B0%E7%89%8C%E4%B8%83%E4%BA%BA%E8%BB%8A",
+    "timestamp": "2026-12-20T10:44:47.367Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "YMCA長跑賽慶祝成立125周年　楊文蔚傷後復出寄語面對挑戰要堅持",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211283383846440960041689.jpeg/-Umsqj0byUbrNOzX7nBDEm609NAtRw7OZbeyD2W3sg8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423879/%E8%A5%BF%E8%B2%A2%E5%A4%A7%E7%B6%B2%E4%BB%94%E8%B7%AF%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BF%8E%E9%A0%AD%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2-%E4%BA%A4%E9%80%9A%E4%B8%80%E5%BA%A6%E6%93%A0%E5%A1%9E",
     "timestamp": "2026-12-20T04:29:45.328Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西貢大網仔路兩私家車迎頭相撞　3人受傷送院　交通一度擠塞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211283383846440960041689.jpeg/-Umsqj0byUbrNOzX7nBDEm609NAtRw7OZbeyD2W3sg8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423879/%E8%A5%BF%E8%B2%A2%E5%A4%A7%E7%B6%B2%E4%BB%94%E8%B7%AF%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BF%8E%E9%A0%AD%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2-%E4%BA%A4%E9%80%9A%E4%B8%80%E5%BA%A6%E6%93%A0%E5%A1%9E",
-    "timestamp": "2026-12-20T04:14:52.074Z",
     "strategy": ".content-card__main"
   }
 ];
