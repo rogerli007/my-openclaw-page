@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T14:46:04.736Z
+// Last updated: 2026-12-20T14:59:42.053Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "偶像Melmo搭電車遭鹹豬手　拍12秒蒐證片見色狼左手細節直呼噁心",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211291627620929536954617.png/LaogolAh0-PuSfD31houPKKN5DzIMlsrUfq5UlH6uVI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423880/%E5%81%B6%E5%83%8Fmelmo%E6%90%AD%E9%9B%BB%E8%BB%8A%E9%81%AD%E9%B9%B9%E8%B1%AC%E6%89%8B-%E6%8B%8D12%E7%A7%92%E8%92%90%E8%AD%89%E7%89%87%E8%A6%8B%E8%89%B2%E7%8B%BC%E5%B7%A6%E6%89%8B%E7%B4%B0%E7%AF%80%E7%9B%B4%E5%91%BC%E5%99%81%E5%BF%83",
+    "timestamp": "2026-12-20T14:59:42.053Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王敏奕上節目擺烏龍！將洪永城老婆講做黃翠如　陳展鵬大方解圍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211369099880304640458671.jpeg/FjnlsiDPQrjSWlROsWrCg1sNgRVICtDKjQPfZ40D32c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423956/%E8%A5%BF%E8%B2%A2%E6%9D%B1%E5%A3%A9%E9%81%8A%E4%BA%BA%E7%BF%BB%E7%89%86-%E4%BD%95%E6%95%AC%E5%BA%B7%E5%80%A1%E5%91%8A%E7%A5%A8%E7%BD%B0-400-%E8%8E%8A%E9%9B%85%E5%A9%B7%E7%9B%BC%E5%A2%9E%E5%B7%A1%E6%9F%A5%E5%BC%95%E5%85%A5%E7%BD%B0%E5%89%87",
     "timestamp": "2026-12-20T09:59:06.400Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "半小時兩宗｜何文田深水埗老人院　兩翁疑鯁喉暈倒　昏迷送院搶救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177191944246398976358470.jpeg/Fj8iD4Clc9goaur5T2503U_vXrb4xUXH50K41udCuNY?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423960/%E5%8D%8A%E5%B0%8F%E6%99%82%E5%85%A9%E5%AE%97-%E4%BD%95%E6%96%87%E7%94%B0%E6%B7%B1%E6%B0%B4%E5%9F%97%E8%80%81%E4%BA%BA%E9%99%A2-%E5%85%A9%E7%BF%81%E7%96%91%E9%AF%81%E5%96%89%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
-    "timestamp": "2026-12-20T09:45:00.222Z",
     "strategy": ".content-card__main"
   }
 ];
