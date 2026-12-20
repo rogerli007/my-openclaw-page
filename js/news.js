@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T06:39:36.612Z
+// Last updated: 2026-12-20T06:59:00.984Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《紐時》曝美國FAA密推AI取代空管員　 官方急否認：僅作輔助工具",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261114/1198217345466634240193562.jpeg/weTb5ZPQmVYiFI9lHriLXJvgFOvHKfRabYXA022FwNM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423920/%E7%B4%90%E6%99%82-%E6%9B%9D%E7%BE%8E%E5%9C%8Bfaa%E5%AF%86%E6%8E%A8ai%E5%8F%96%E4%BB%A3%E7%A9%BA%E7%AE%A1%E5%93%A1-%E5%AE%98%E6%96%B9%E6%80%A5%E5%90%A6%E8%AA%8D-%E5%83%85%E4%BD%9C%E8%BC%94%E5%8A%A9%E5%B7%A5%E5%85%B7",
+    "timestamp": "2026-12-20T06:59:00.984Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Anthropic股價17天翻倍，市值直逼SpaceX！　三重力量在發功",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209919494323965952501348.png/b3qjwlNPmTetO4RDbevkg7G2qbg3CFAMrNJO06zSTtM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422547/%E5%A5%B3%E8%AD%B7%E7%90%86%E5%93%A1%E8%B6%81%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E6%8F%9B%E8%A1%AB%E5%81%B7%E9%8C%A2-%E6%8A%AC%E9%A0%AD%E8%A6%8Bcctv%E7%88%86%E7%B2%97-sh-t-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
     "timestamp": "2026-12-19T23:29:19.235Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寒冷天氣｜天文台總部上午6時40分錄10.3度　破近兩年最低氣溫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211212594958831616157924.jpeg/X3wxz1xF0MIzflkfUzDxVj12Y_xiNsaCDqOxAg6jsQI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423836/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E4%B8%8A%E5%8D%886%E6%99%8240%E5%88%86%E9%8C%8410-3%E5%BA%A6-%E7%A0%B4%E8%BF%91%E5%85%A9%E5%B9%B4%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB",
-    "timestamp": "2026-12-19T22:59:08.068Z",
     "strategy": ".content-card__main"
   }
 ];
