@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T22:46:48.752Z
+// Last updated: 2026-12-20T22:59:56.960Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《慈雲山十三太保》陳慎芝踢爆黑幫劈友內幕　揭晚年：幸福到窒息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211393063511920640637891.jpeg/MdlTDb5qoLQwvGgPZ0DLYQMYoxMW3LbtpYm4EKWJuBA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423981/%E6%85%88%E9%9B%B2%E5%B1%B1%E5%8D%81%E4%B8%89%E5%A4%AA%E4%BF%9D-%E9%99%B3%E6%85%8E%E8%8A%9D%E8%B8%A2%E7%88%86%E5%8A%88%E5%8F%8B%E7%A7%98%E5%B9%95-%E6%8F%AD%E6%99%9A%E5%B9%B4%E7%94%9F%E6%B4%BB-%E5%B9%B8%E7%A6%8F%E5%88%B0%E7%AA%92%E6%81%AF",
+    "timestamp": "2026-12-20T22:59:56.960Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《慈雲山十三太保》陳慎芝踢爆黑幫劈友內幕　揭晚年：幸福到窒息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998437483384832690537.jpeg/qIds2LlrgagWhLSi3Qf64XF4EOYeRmZH-ZrttPma7bQ",
     "url": "https://www.hk01.com/01TV/60423734/%E6%B2%88%E9%9C%87%E8%BB%92%E5%B0%8D%E5%94%B1%E6%AD%8C%E9%96%8B%E5%A7%8B%E6%9C%89%E7%86%B1%E5%BF%B1-%E9%96%8B%E5%A7%8B%E5%8F%83%E5%8A%A0%E6%AD%8C%E5%94%B1%E6%AF%94%E8%B3%BD",
     "timestamp": "2026-12-20T17:34:13.182Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寒冷天氣｜天文台總部凌晨錄10.2度再破入冬最低　今早市區料8度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211315109222682624328957.jpeg/wTnppOcX0SzZZe2Vq91ykA7hJF918cDudj9XB3Y_Vwc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424040/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E5%87%8C%E6%99%A8%E9%8C%8410-2%E5%BA%A6%E5%86%8D%E7%A0%B4%E5%85%A5%E5%86%AC%E6%9C%80%E4%BD%8E-%E4%BB%8A%E6%97%A9%E5%B8%82%E5%8D%80%E6%96%998%E5%BA%A6",
-    "timestamp": "2026-12-20T16:48:49.918Z",
     "strategy": ".content-card__main"
   }
 ];
