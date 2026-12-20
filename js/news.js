@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T13:59:00.178Z
+// Last updated: 2026-12-20T14:22:45.415Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女神配對計劃2｜陳星妤認心動但拒揀Oswald：步伐對未來係唔一致",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211441629689286656673240.jpeg/kCKbVJk0ef8AcREogBhTVNngcdTDz4BTdiZW7nYmVu4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424016/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%99%B3%E6%98%9F%E5%A6%A4%E8%AA%8D%E5%BF%83%E5%8B%95%E4%BD%86%E6%8B%92%E6%8F%80oswald-%E6%AD%A5%E4%BC%90%E5%B0%8D%E6%9C%AA%E4%BE%86%E4%BF%82%E5%94%94%E4%B8%80%E8%87%B4",
+    "timestamp": "2026-12-20T14:22:45.415Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女神配對計劃2｜郭珮文與Ice配對成功　直播趁機求婚引全場哄動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211365724065370112360852.png/HqcnSdMyLrHeqwJTW-SauCISX7CEoAceeCFrsHgha7A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423953/%E6%97%A5%E6%9C%AC%E9%97%9C%E8%A5%BF%E8%B2%A1%E7%95%8C80%E4%BA%BA%E5%9C%98%E6%8A%B5%E5%8C%97%E4%BA%AC-%E6%94%BF%E7%B6%93%E5%88%86%E9%9B%A2%E5%9C%96%E6%8C%BD%E4%B8%AD%E6%97%A5%E9%97%9C%E4%BF%82",
     "timestamp": "2026-12-20T09:18:40.050Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉德華師弟伍思凱兒子被指控性侵　公開關鍵私訊案情逆轉獲不起訴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211345631763763200354019.png/pcZUKNrHDEe0gqCBFs_SWcHNpmy2bnFc3hw7Gd4cOxk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60423923/%E5%8A%89%E5%BE%B7%E8%8F%AF%E5%B8%AB%E5%BC%9F%E4%BC%8D%E6%80%9D%E5%87%B1%E5%85%92%E5%AD%90%E8%A2%AB%E6%8C%87%E6%8E%A7%E6%80%A7%E4%BE%B5-%E5%85%AC%E9%96%8B%E9%97%9C%E9%8D%B5%E7%A7%81%E8%A8%8A%E6%A1%88%E6%83%85%E9%80%86%E8%BD%89%E7%8D%B2%E4%B8%8D%E8%B5%B7%E8%A8%B4",
-    "timestamp": "2026-12-20T08:44:58.299Z",
     "strategy": ".content-card__main"
   }
 ];
