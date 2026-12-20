@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T08:20:54.945Z
+// Last updated: 2026-12-20T08:44:58.299Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華師弟伍思凱兒子被指控性侵　公開關鍵私訊案情逆轉獲不起訴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211345631763763200354019.png/pcZUKNrHDEe0gqCBFs_SWcHNpmy2bnFc3hw7Gd4cOxk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60423923/%E5%8A%89%E5%BE%B7%E8%8F%AF%E5%B8%AB%E5%BC%9F%E4%BC%8D%E6%80%9D%E5%87%B1%E5%85%92%E5%AD%90%E8%A2%AB%E6%8C%87%E6%8E%A7%E6%80%A7%E4%BE%B5-%E5%85%AC%E9%96%8B%E9%97%9C%E9%8D%B5%E7%A7%81%E8%A8%8A%E6%A1%88%E6%83%85%E9%80%86%E8%BD%89%E7%8D%B2%E4%B8%8D%E8%B5%B7%E8%A8%B4",
+    "timestamp": "2026-12-20T08:44:58.299Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "重慶旅遊｜探索魔幻山城歷史　看31具恐龍骨架　遊4大防空洞景點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211252889582833664720836.jpeg/dvVrxL0SRIfduHxQiR6A9aRLUPKyBm4o8m4ZyvJuGco",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423847/%E8%BC%95%E9%90%B5%E8%B1%90%E5%B9%B4%E8%B7%AF%E8%BC%AA%E6%A4%85%E5%A5%B3%E6%B2%BF%E8%B7%AF%E8%BB%8C%E9%80%86%E8%A1%8C%E6%83%B9%E8%AD%B0-%E6%B8%AF%E9%90%B5-%E8%BC%AA%E6%A4%85%E4%B9%98%E5%AE%A2%E5%A2%AE%E8%BB%8C%E7%8D%B2%E5%8D%94%E5%8A%A9%E9%9B%A2%E9%96%8B",
     "timestamp": "2026-12-20T01:58:59.166Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "【今日當年】TVB御用醫生鄺佐輝病逝　演活83版神鵰尹志平成經典",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022106431590400026374.jpeg/1EEGH9TVY5T1zOzDXRE4J2zG4-SovRwTHsJS1h7CUtY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423679/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-tvb%E5%BE%A1%E7%94%A8%E9%86%AB%E7%94%9F%E9%84%BA%E4%BD%90%E8%BC%9D%E7%97%85%E9%80%9D-%E6%BC%94%E6%B4%BB83%E7%89%88%E7%A5%9E%E9%B5%B0%E5%B0%B9%E5%BF%97%E5%B9%B3%E6%88%90%E7%B6%93%E5%85%B8",
-    "timestamp": "2026-12-20T01:47:06.901Z",
     "strategy": ".content-card__main"
   }
 ];
