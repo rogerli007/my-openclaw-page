@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T01:58:59.166Z
+// Last updated: 2026-12-20T02:22:17.006Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "烏克蘭淪歐洲電詐之都　AI深偽扮安全局　官商勾結保護傘曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230224/705911366673764352078193.jpeg/RcqPvvGIvsBCvw0-jmrxSIrtCldI4PtHsRndzbEZ3c0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423858/%E7%83%8F%E5%85%8B%E8%98%AD%E6%B7%AA%E6%AD%90%E6%B4%B2%E9%9B%BB%E8%A9%90%E4%B9%8B%E9%83%BD-ai%E6%B7%B1%E5%81%BD%E6%89%AE%E5%AE%89%E5%85%A8%E5%B1%80-%E5%AE%98%E5%95%86%E5%8B%BE%E7%B5%90%E4%BF%9D%E8%AD%B7%E5%82%98%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-20T02:22:17.006Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "輕鐵豐年路輪椅女沿路軌逆行惹議　港鐵：輪椅乘客墮軌獲協助離開",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205304771741749248718659.jpeg/2LPK_5SgR--t36wbm7H-kfB3__3Sf4A2sHiHwLB4h8A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423826/%E7%B4%90%E6%99%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%BE%E6%96%BD%E5%A3%93%E6%8B%9C%E7%99%BB%E6%94%BF%E5%BA%9C%E5%8B%BF%E9%99%90%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E8%A6%81%E6%B1%82%E7%B4%84%E6%9D%9F%E9%99%90%E4%BB%A4%E6%8E%A8%E6%89%8B%E5%AE%98%E5%93%A1",
     "timestamp": "2026-12-19T18:44:55.945Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒憶童年與移民初期：受爸爸薰陶愛唱歌 赴加卻適應難",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210994185730002944794081.jpeg/hWFzL7fN7IrMObKoHr_qsQ5DpEKOwcbmuyJozrsiaM4",
-    "url": "https://www.hk01.com/01TV/60423727/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%B6%E7%AB%A5%E5%B9%B4%E8%88%87%E7%A7%BB%E6%B0%91%E5%88%9D%E6%9C%9F-%E5%8F%97%E7%88%B8%E7%88%B8%E8%96%B0%E9%99%B6%E6%84%9B%E5%94%B1%E6%AD%8C-%E8%B5%B4%E5%8A%A0%E5%8D%BB%E9%81%A9%E6%87%89%E9%9B%A3",
-    "timestamp": "2026-12-19T18:19:51.861Z",
     "strategy": ".content-card__main"
   }
 ];
