@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T21:46:04.355Z
+// Last updated: 2026-12-20T22:00:08.011Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
+    "timestamp": "2026-12-20T22:00:08.011Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211240132552691712609213.jpeg/JzmwDTm7VnrdOabgLr1Jeuld5okvhOjFHdFFcR3RRXE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/60423843/bomberman%E7%82%B8%E5%BD%88%E4%BA%BA41%E5%91%A8%E5%B9%B4%E7%B4%80%E5%BF%B5-%E4%B8%AD%E6%9C%AC%E4%BC%B8%E4%B8%8072%E5%B0%8F%E6%99%82%E7%88%86%E8%82%9D%E7%A7%BB%E6%A4%8D%E8%AE%8A%E6%B4%BE%E5%B0%8D%E7%B6%93%E5%85%B8",
     "timestamp": "2026-12-20T16:23:42.727Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大帽山跌穿零度　最低氣溫跌至-0.6度　運輸署宣布封路禁上山",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211466451740266496913706.jpeg/Jrwolz7uBd9D8t4XK8i2btFa8OoBkkqdINmhNSDZoTU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424038/%E5%A4%A7%E5%B8%BD%E5%B1%B1%E8%B7%8C%E7%A9%BF%E9%9B%B6%E5%BA%A6-%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB%E8%B7%8C%E8%87%B3-0-6%E5%BA%A6-%E9%81%8B%E8%BC%B8%E7%BD%B2%E5%AE%A3%E5%B8%83%E5%B0%81%E8%B7%AF%E7%A6%81%E4%B8%8A%E5%B1%B1",
-    "timestamp": "2026-12-20T15:54:55.928Z",
     "strategy": ".content-card__main"
   }
 ];
