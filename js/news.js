@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T07:59:04.062Z
+// Last updated: 2026-12-20T08:20:54.945Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "重慶旅遊｜探索魔幻山城歷史　看31具恐龍骨架　遊4大防空洞景點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210561374107734016860723.jpeg/b9wqsH1Nf36qP5AcAeUAceeDLZAbplIKJEI8AiRCPAI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60423093/%E9%87%8D%E6%85%B6%E6%97%85%E9%81%8A-%E6%8E%A2%E7%B4%A2%E9%AD%94%E5%B9%BB%E5%B1%B1%E5%9F%8E%E6%AD%B7%E5%8F%B2-%E7%9C%8B31%E5%85%B7%E6%81%90%E9%BE%8D%E9%AA%A8%E6%9E%B6-%E9%81%8A4%E5%A4%A7%E9%98%B2%E7%A9%BA%E6%B4%9E%E6%99%AF%E9%BB%9E",
+    "timestamp": "2026-12-20T08:20:54.945Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新世界奕館頂層戶2.18億沽、呎價6.5萬　黃少媚：體現對品牌認可",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022106431590400026374.jpeg/1EEGH9TVY5T1zOzDXRE4J2zG4-SovRwTHsJS1h7CUtY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423679/%E4%BB%8A%E6%97%A5%E7%95%B6%E5%B9%B4-tvb%E5%BE%A1%E7%94%A8%E9%86%AB%E7%94%9F%E9%84%BA%E4%BD%90%E8%BC%9D%E7%97%85%E9%80%9D-%E6%BC%94%E6%B4%BB83%E7%89%88%E7%A5%9E%E9%B5%B0%E5%B0%B9%E5%BF%97%E5%B9%B3%E6%88%90%E7%B6%93%E5%85%B8",
     "timestamp": "2026-12-20T01:47:06.901Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鍾麗緹北京獨立屋豪宅健身室曝光　逾500呎設備齊全操肌曬蜜桃臀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211068355239219200743501.jpeg/g7-Mm_FpYS-yIcTZlkfDS4FdVtclENd7JSF3qiUhd6o",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423733/%E9%8D%BE%E9%BA%97%E7%B7%B9%E5%8C%97%E4%BA%AC%E7%8D%A8%E7%AB%8B%E5%B1%8B%E8%B1%AA%E5%AE%85%E5%81%A5%E8%BA%AB%E5%AE%A4%E6%9B%9D%E5%85%89-%E9%80%BE500%E5%91%8E%E8%A8%AD%E5%82%99%E9%BD%8A%E5%85%A8%E6%93%8D%E8%82%8C%E6%9B%AC%E8%9C%9C%E6%A1%83%E8%87%80",
-    "timestamp": "2026-12-20T00:54:05.625Z",
     "strategy": ".content-card__main"
   }
 ];
