@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T03:45:20.781Z
+// Last updated: 2026-12-20T03:59:06.721Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "散步好去處！連接西九至大角咀海濱行人道12.28啟用　步程15分鐘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211280911472005120180275.png/LENuJMihmHBh2Oi3HFkrGJVZ4gjZWHU7AiRNzwIkTc8?v=w1920r16_9",
+    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423874/%E6%95%A3%E6%AD%A5%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%A3%E6%8E%A5%E8%A5%BF%E4%B9%9D%E8%87%B3%E5%A4%A7%E8%A7%92%E5%92%80%E6%B5%B7%E6%BF%B1%E8%A1%8C%E4%BA%BA%E9%81%9312-28%E5%95%9F%E7%94%A8-%E6%AD%A5%E7%A8%8B15%E5%88%86%E9%90%98",
+    "timestamp": "2026-12-20T03:59:06.721Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2027開運護手霜怎麼挑？8款雪松木質香推薦　上班族必收招財好物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
     "timestamp": "2026-12-19T20:18:24.562Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙丘3｜涉達賴喇嘛言論惹議　英媒：發行方致歉稱對掀誤會感遺憾",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211156462554845184725031.jpeg/Izx9ps1hOiJ8JIgAfuO21S5NIap2qLbWkKq7zpCqu84?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423831/%E6%B2%99%E4%B8%983-%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E8%A8%80%E8%AB%96%E6%83%B9%E8%AD%B0-%E8%8B%B1%E5%AA%92-%E7%99%BC%E8%A1%8C%E6%96%B9%E8%87%B4%E6%AD%89%E7%A8%B1%E5%B0%8D%E6%8E%80%E8%AA%A4%E6%9C%83%E6%84%9F%E9%81%BA%E6%86%BE",
-    "timestamp": "2026-12-19T19:59:01.707Z",
     "strategy": ".content-card__main"
   }
 ];
