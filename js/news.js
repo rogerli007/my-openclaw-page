@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T12:46:15.581Z
+// Last updated: 2026-12-20T12:58:58.714Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國家文物局原副局長胡冰落馬　曾任國家信訪局紀檢組長",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211420446038167552068175.jpeg/kZV7PMV08uDzy73KH9LxZo3E2ZSJagnAJzgqJSc4KiU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424008/%E5%9C%8B%E5%AE%B6%E6%96%87%E7%89%A9%E5%B1%80%E5%8E%9F%E5%89%AF%E5%B1%80%E9%95%B7%E8%83%A1%E5%86%B0%E8%90%BD%E9%A6%AC-%E6%9B%BE%E4%BB%BB%E5%9C%8B%E5%AE%B6%E4%BF%A1%E8%A8%AA%E5%B1%80%E7%B4%80%E6%AA%A2%E7%B5%84%E9%95%B7",
+    "timestamp": "2026-12-20T12:58:58.714Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國家文物局原副局長胡冰落馬　曾任國家信訪局紀檢組長",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210920696465592320290785.png/xsWh7Q4RELmxb9OFO7z-8AzUVc6pDoZGaDKcxWgynMU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423628/%E8%A9%A6%E7%AE%A1%E5%AC%B0%E5%85%92%E8%A2%AB%E7%95%B6%E9%9A%B1%E7%9E%9E%E7%BC%BA%E9%99%B7-%E5%85%A7%E5%9C%B0%E7%94%B7%E5%9B%A0%E8%BA%AB%E4%B8%96%E5%8D%B3%E9%81%AD%E9%80%80%E5%A9%9A-%E5%B0%88%E5%AE%B6-%E7%84%A1%E9%A1%AF%E8%91%97%E9%A2%A8%E9%9A%AA",
     "timestamp": "2026-12-20T07:20:26.410Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《紐時》曝美國FAA密推AI取代空管員　 官方急否認：僅作輔助工具",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261114/1198217345466634240193562.jpeg/weTb5ZPQmVYiFI9lHriLXJvgFOvHKfRabYXA022FwNM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423920/%E7%B4%90%E6%99%82-%E6%9B%9D%E7%BE%8E%E5%9C%8Bfaa%E5%AF%86%E6%8E%A8ai%E5%8F%96%E4%BB%A3%E7%A9%BA%E7%AE%A1%E5%93%A1-%E5%AE%98%E6%96%B9%E6%80%A5%E5%90%A6%E8%AA%8D-%E5%83%85%E4%BD%9C%E8%BC%94%E5%8A%A9%E5%B7%A5%E5%85%B7",
-    "timestamp": "2026-12-20T06:59:00.984Z",
     "strategy": ".content-card__main"
   }
 ];
