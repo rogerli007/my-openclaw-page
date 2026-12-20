@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T08:44:58.299Z
+// Last updated: 2026-12-20T09:18:40.050Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本關西財界80人團抵北京　政經分離圖挽中日關係",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211365724065370112360852.png/HqcnSdMyLrHeqwJTW-SauCISX7CEoAceeCFrsHgha7A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423953/%E6%97%A5%E6%9C%AC%E9%97%9C%E8%A5%BF%E8%B2%A1%E7%95%8C80%E4%BA%BA%E5%9C%98%E6%8A%B5%E5%8C%97%E4%BA%AC-%E6%94%BF%E7%B6%93%E5%88%86%E9%9B%A2%E5%9C%96%E6%8C%BD%E4%B8%AD%E6%97%A5%E9%97%9C%E4%BF%82",
+    "timestamp": "2026-12-20T09:18:40.050Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華師弟伍思凱兒子被指控性侵　公開關鍵私訊案情逆轉獲不起訴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230224/705911366673764352078193.jpeg/RcqPvvGIvsBCvw0-jmrxSIrtCldI4PtHsRndzbEZ3c0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423858/%E7%83%8F%E5%85%8B%E8%98%AD%E6%B7%AA%E6%AD%90%E6%B4%B2%E9%9B%BB%E8%A9%90%E4%B9%8B%E9%83%BD-ai%E6%B7%B1%E5%81%BD%E6%89%AE%E5%AE%89%E5%85%A8%E5%B1%80-%E5%AE%98%E5%95%86%E5%8B%BE%E7%B5%90%E4%BF%9D%E8%AD%B7%E5%82%98%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-20T02:22:17.006Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "輕鐵豐年路輪椅女沿路軌逆行惹議　港鐵：輪椅乘客墮軌獲協助離開",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211252889582833664720836.jpeg/dvVrxL0SRIfduHxQiR6A9aRLUPKyBm4o8m4ZyvJuGco",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423847/%E8%BC%95%E9%90%B5%E8%B1%90%E5%B9%B4%E8%B7%AF%E8%BC%AA%E6%A4%85%E5%A5%B3%E6%B2%BF%E8%B7%AF%E8%BB%8C%E9%80%86%E8%A1%8C%E6%83%B9%E8%AD%B0-%E6%B8%AF%E9%90%B5-%E8%BC%AA%E6%A4%85%E4%B9%98%E5%AE%A2%E5%A2%AE%E8%BB%8C%E7%8D%B2%E5%8D%94%E5%8A%A9%E9%9B%A2%E9%96%8B",
-    "timestamp": "2026-12-20T01:58:59.166Z",
     "strategy": ".content-card__main"
   }
 ];
