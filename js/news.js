@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T14:59:42.053Z
+// Last updated: 2026-12-20T15:17:56.231Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深水埗大埔道警截毒品快餐車拘兩男　檢依托咪酯煙彈及可卡因",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211456404045434880819023.jpeg/oxjytCz6zcOpNR7Qaqhbo7gxD0Dvo4hVvc883KvPPNw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424028/%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%A4%A7%E5%9F%94%E9%81%93%E8%AD%A6%E6%88%AA%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A%E6%8B%98%E5%85%A9%E7%94%B7-%E6%AA%A2%E4%BE%9D%E6%89%98%E5%92%AA%E9%85%AF%E7%85%99%E5%BD%88%E5%8F%8A%E5%8F%AF%E5%8D%A1%E5%9B%A0",
+    "timestamp": "2026-12-20T15:17:56.231Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "偶像Melmo搭電車遭鹹豬手　拍12秒蒐證片見色狼左手細節直呼噁心",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211381967631683584285130.jpeg/z8d0x2-wUUfFIMtWBcD-ia5TWazLamB4ECfKWRAnylk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60423965/%E5%85%8D%E8%B2%BB%E9%96%8B%E9%80%9Amuse-150gb%E9%9B%B2%E7%AB%AF%E7%A1%AC%E7%A2%9F-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%A2%9D%E6%8F%90%E7%A4%BA%E8%A9%9E%E8%B5%B7%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86%E4%BB%8B%E9%9D%A2%E6%95%99%E5%AD%B8",
     "timestamp": "2026-12-20T10:17:59.010Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西貢東壩遊人翻牆｜何敬康倡告票罰$400　莊雅婷盼增巡查引入罰則",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211369099880304640458671.jpeg/FjnlsiDPQrjSWlROsWrCg1sNgRVICtDKjQPfZ40D32c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423956/%E8%A5%BF%E8%B2%A2%E6%9D%B1%E5%A3%A9%E9%81%8A%E4%BA%BA%E7%BF%BB%E7%89%86-%E4%BD%95%E6%95%AC%E5%BA%B7%E5%80%A1%E5%91%8A%E7%A5%A8%E7%BD%B0-400-%E8%8E%8A%E9%9B%85%E5%A9%B7%E7%9B%BC%E5%A2%9E%E5%B7%A1%E6%9F%A5%E5%BC%95%E5%85%A5%E7%BD%B0%E5%89%87",
-    "timestamp": "2026-12-20T09:59:06.400Z",
     "strategy": ".content-card__main"
   }
 ];
