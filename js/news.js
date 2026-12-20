@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T10:58:56.729Z
+// Last updated: 2026-12-20T11:17:13.890Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "彭博示警：美若逼走黃仁勳　恐重演50年代驅逐錢學森之禍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210922193655959552906842.jpeg/a70c5MlhfPiNbEdCK2MzGlWXeoiSoqbW8JF-pfCRfqU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423940/%E5%BD%AD%E5%8D%9A%E7%A4%BA%E8%AD%A6-%E7%BE%8E%E8%8B%A5%E9%80%BC%E8%B5%B0%E9%BB%83%E4%BB%81%E5%8B%B3-%E6%81%90%E9%87%8D%E6%BC%9450%E5%B9%B4%E4%BB%A3%E9%A9%85%E9%80%90%E9%8C%A2%E5%AD%B8%E6%A3%AE%E4%B9%8B%E7%A6%8D",
+    "timestamp": "2026-12-20T11:17:13.890Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁朝偉現身日本賽車場重現童真笑臉　親自拆解獨愛山路：石澳好靚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210658154098987008791023.jpeg/SHqXPiAH1Qe1oySdC8EVs3Y7xUOsnZ7IBqdtXwanbV8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422870/%E6%9B%BE%E7%9D%B9%E9%95%B7%E8%80%85%E4%B8%8A%E5%B7%B4%E5%A3%AB%E4%BB%86%E7%9B%B4-%E4%B9%98%E5%AE%A2%E8%A6%8B%E4%B9%9D%E5%B7%B4%E5%8F%B8%E6%A9%9F%E6%9A%96%E5%BF%83%E8%88%89%E5%8B%95%E7%99%BC%E6%96%87%E5%A4%A7%E8%AE%9A-%E6%89%8B%E8%BB%8A%E5%8F%88%E7%A9%A9",
     "timestamp": "2026-12-20T05:18:37.061Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2026年度十大科學突破中國佔兩席　專家：中國在科學領域位居第一",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211301689231937536249830.jpeg/Ng49gT_b8Nfvbix69Li5S_j7vnMN-ONN-aRagvmkWoI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423896/2026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E7%A7%91%E5%AD%B8%E7%AA%81%E7%A0%B4%E4%B8%AD%E5%9C%8B%E4%BD%94%E5%85%A9%E5%B8%AD-%E5%B0%88%E5%AE%B6-%E4%B8%AD%E5%9C%8B%E5%9C%A8%E7%A7%91%E5%AD%B8%E9%A0%98%E5%9F%9F%E4%BD%8D%E5%B1%85%E7%AC%AC%E4%B8%80",
-    "timestamp": "2026-12-20T04:59:02.645Z",
     "strategy": ".content-card__main"
   }
 ];
