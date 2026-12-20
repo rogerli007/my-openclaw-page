@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T11:44:50.537Z
+// Last updated: 2026-12-20T11:58:55.159Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "足球︱世界盃決賽周暫不擴充　韓媒諷國足晉級機會如「摘星追月」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211379413015334912756402.jpeg/IJ4da_73LsCWQmei2azyWWoUCUQiiU2a4WYGuuFmBro?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423958/%E8%B6%B3%E7%90%83-%E4%B8%96%E7%95%8C%E7%9B%83%E6%B1%BA%E8%B3%BD%E5%91%A8%E6%9A%AB%E4%B8%8D%E6%93%B4%E5%85%85-%E9%9F%93%E5%AA%92%E8%AB%B7%E5%9C%8B%E8%B6%B3%E6%99%89%E7%B4%9A%E6%A9%9F%E6%9C%83%E5%A6%82-%E6%91%98%E6%98%9F%E8%BF%BD%E6%9C%88",
+    "timestamp": "2026-12-20T11:58:55.159Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "武漢驚現2688元一杯天價咖啡　店主：非獵奇營銷，回頭客逾八成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207698392390569984258031.jpeg/1M8k_LMMBDOgsDu5LRQ8UwsYXcjRb_qiKhNyCCoTcgg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/60419976/%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87%E5%A4%A7%E6%B8%9B%E9%9C%B8%E7%B8%BD%E9%87%8D%E7%94%9F%E7%A9%BF%E8%B6%8A%E7%AD%89%E9%A1%8C%E6%9D%90-%E7%8F%BE%E5%AF%A6%E5%90%91%E7%88%BD%E5%8A%87-%E6%88%90%E5%87%BA%E8%B7%AF%E7%86%B1%E5%BA%A6%E6%80%A5%E5%8D%87",
     "timestamp": "2026-12-20T05:45:13.099Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特首選戰快有眉目政圈｢估領袖｣　倘連任或｢一人模式｣？｜政圈風聲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220508/599974086718132224812945.jpeg/8pX5bD_Re4dWuiwQoxGnq8LM_7BAfyQJyxAR59EQEec?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423872/%E7%89%B9%E9%A6%96%E9%81%B8%E6%88%B0%E5%BF%AB%E6%9C%89%E7%9C%89%E7%9B%AE%E6%94%BF%E5%9C%88-%E4%BC%B0%E9%A0%98%E8%A2%96-%E5%80%98%E9%80%A3%E4%BB%BB%E6%88%96-%E4%B8%80%E4%BA%BA%E6%A8%A1%E5%BC%8F-%E6%94%BF%E5%9C%88%E9%A2%A8%E8%81%B2",
-    "timestamp": "2026-12-20T05:29:27.605Z",
     "strategy": ".content-card__main"
   }
 ];
