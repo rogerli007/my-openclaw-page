@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T17:45:50.072Z
+// Last updated: 2026-12-20T17:59:01.357Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警拉封鎖線人車禁上大帽山　市民遭勸喻離開　估計：結霜機會不高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211494622086303744693521.jpeg/E2BVA9KjrzcRHQpY15dDvXRdBNKcDSXcmV-SzKNfksw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424042/%E8%AD%A6%E6%8B%89%E5%B0%81%E9%8E%96%E7%B7%9A%E4%BA%BA%E8%BB%8A%E7%A6%81%E4%B8%8A%E5%A4%A7%E5%B8%BD%E5%B1%B1-%E5%B8%82%E6%B0%91%E9%81%AD%E5%8B%B8%E5%96%BB%E9%9B%A2%E9%96%8B-%E4%BC%B0%E8%A8%88-%E7%B5%90%E9%9C%9C%E6%A9%9F%E6%9C%83%E4%B8%8D%E9%AB%98",
+    "timestamp": "2026-12-20T17:59:01.357Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒對唱歌開始有熱忱：開始參加歌唱比賽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211406468541059072294018.jpeg/NP-x4aYHZBuuQudBYn4opoWPHijpytaPeXLxHXly8R0",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423999/%E5%9C%8B%E6%B3%B0%E9%A3%9B%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%8F%AD%E7%96%91%E6%95%85%E9%9A%9C%E7%AA%81%E4%B8%AD%E6%AD%A2%E8%B5%B7%E9%A3%9B-%E5%88%B6%E5%8B%95%E7%B3%BB%E7%B5%B1%E9%81%8E%E7%86%B1-%E6%B6%88%E9%98%B2%E6%88%92%E5%82%99-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-20T12:32:58.620Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Twins演唱會｜唱票選No.1《友誼第一》眼濕濕　Elvis著應援服捧場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211414154359869440042563.jpeg/3migoMKUJG82sE22Fe7pb4Qj-tiIAZA-jjPT-44z0_s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423998/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%94%B1%E7%A5%A8%E9%81%B8no-1-%E5%8F%8B%E8%AA%BC%E7%AC%AC%E4%B8%80-%E7%9C%BC%E6%BF%95%E6%BF%95-elvis%E8%91%97%E6%87%89%E6%8F%B4%E6%9C%8D%E6%8D%A7%E5%A0%B4",
-    "timestamp": "2026-12-20T12:21:53.062Z",
     "strategy": ".content-card__main"
   }
 ];
