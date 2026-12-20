@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T09:18:40.050Z
+// Last updated: 2026-12-20T09:29:26.075Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯大戰阿仙奴前整周加操　普捷天奴指要戰勝槍手全仗信念",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211371278758318080915473.jpeg/_Bsu6BzChrlzLoIfj34a5HEmmXxTW4r45X7oMOV-6DA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423889/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E5%A4%A7%E6%88%B0%E9%98%BF%E4%BB%99%E5%A5%B4%E5%89%8D%E6%95%B4%E5%91%A8%E5%8A%A0%E6%93%8D-%E6%99%AE%E6%8D%B7%E5%A4%A9%E5%A5%B4%E6%8C%87%E8%A6%81%E6%88%B0%E5%8B%9D%E6%A7%8D%E6%89%8B%E5%85%A8%E4%BB%97%E4%BF%A1%E5%BF%B5",
+    "timestamp": "2026-12-20T09:29:26.075Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本關西財界80人團抵北京　政經分離圖挽中日關係",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211269621663928320831504.jpeg/eyNAFweLTn0ATvs4t_mqIwLfHaVCozQtbR2US20dlEs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423865/2026%E5%B9%B4%E5%A5%B3%E9%81%8B%E5%8B%95%E5%93%A1%E6%94%B6%E5%85%A5%E6%A6%9C%E5%85%AC%E5%B8%83-%E8%B0%B7%E6%84%9B%E5%87%8C%E8%A2%8B2%E5%84%84-%E9%84%AD%E6%AC%BD%E6%96%871-9%E5%84%84-%E5%88%97%E7%AC%AC4%E5%8F%8A5",
     "timestamp": "2026-12-20T02:59:10.765Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "烏克蘭淪歐洲電詐之都　AI深偽扮安全局　官商勾結保護傘曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230224/705911366673764352078193.jpeg/RcqPvvGIvsBCvw0-jmrxSIrtCldI4PtHsRndzbEZ3c0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423858/%E7%83%8F%E5%85%8B%E8%98%AD%E6%B7%AA%E6%AD%90%E6%B4%B2%E9%9B%BB%E8%A9%90%E4%B9%8B%E9%83%BD-ai%E6%B7%B1%E5%81%BD%E6%89%AE%E5%AE%89%E5%85%A8%E5%B1%80-%E5%AE%98%E5%95%86%E5%8B%BE%E7%B5%90%E4%BF%9D%E8%AD%B7%E5%82%98%E6%9B%9D%E5%85%89",
-    "timestamp": "2026-12-20T02:22:17.006Z",
     "strategy": ".content-card__main"
   }
 ];
