@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T05:45:13.099Z
+// Last updated: 2026-12-20T05:59:07.347Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《好聲音》伍佳麗乳癌離世終年40歲　臨終意識模糊仍哼唱自己歌曲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211309583843201024659140.jpeg/tY7MxBmKhQ8Dyxq6NW01NVaXi4KzfOvDzDOnr8wzp68?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423873/%E5%A5%BD%E8%81%B2%E9%9F%B3-%E4%BC%8D%E4%BD%B3%E9%BA%97%E4%B9%B3%E7%99%8C%E9%9B%A2%E4%B8%96%E7%B5%82%E5%B9%B440%E6%AD%B2-%E8%87%A8%E7%B5%82%E6%84%8F%E8%AD%98%E6%A8%A1%E7%B3%8A%E4%BB%8D%E5%93%BC%E5%94%B1%E8%87%AA%E5%B7%B1%E6%AD%8C%E6%9B%B2",
+    "timestamp": "2026-12-20T05:59:07.347Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紅果短劇大減霸總重生穿越等題材　「現實向爽劇」成出路熱度急升",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211186172760428544975461.jpeg/VAxxjbXDWVdeemHqHDKJGp5XYQbtE53yabyhHly8oR4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423836/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E6%88%AA%E8%87%B3%E6%B8%85%E6%99%A85%E6%99%82%E5%8D%8A%E9%8C%8410-5%E5%BA%A6-%E7%A0%B4%E8%BF%91%E5%85%A9%E5%B9%B4%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB",
     "timestamp": "2026-12-19T22:44:35.328Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "塞爾維亞軍工廠大爆炸　美媒：美國情報界相信是俄軍情機構所為",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211182909839380480916470.jpeg/69H7vNr_8B_CrPKUj1J57dinuqlgbiZpG3Z9zRt2fc0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423834/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%A4%A7%E7%88%86%E7%82%B8-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%8C%E7%9B%B8%E4%BF%A1%E6%98%AF%E4%BF%84%E8%BB%8D%E6%83%85%E6%A9%9F%E6%A7%8B%E6%89%80%E7%82%BA",
-    "timestamp": "2026-12-19T22:29:38.312Z",
     "strategy": ".content-card__main"
   }
 ];
