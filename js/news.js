@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T04:14:52.074Z
+// Last updated: 2026-12-20T04:29:45.328Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西貢大網仔路兩私家車迎頭相撞　3人受傷送院　交通一度擠塞",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211283383846440960041689.jpeg/-Umsqj0byUbrNOzX7nBDEm609NAtRw7OZbeyD2W3sg8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423879/%E8%A5%BF%E8%B2%A2%E5%A4%A7%E7%B6%B2%E4%BB%94%E8%B7%AF%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BF%8E%E9%A0%AD%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2-%E4%BA%A4%E9%80%9A%E4%B8%80%E5%BA%A6%E6%93%A0%E5%A1%9E",
+    "timestamp": "2026-12-20T04:29:45.328Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西貢大網仔路兩私家車迎頭相撞　3人受傷送院　交通一度擠塞",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
     "timestamp": "2026-12-19T20:59:04.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜BTS全體發聲悼念　隊長RM：願你安息",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211169726126886912109583.jpeg/xl85LCpXb3yobDwqtdVtuQRSt-d9qVQj4FRwK-BUcCs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423832/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-bts%E5%85%A8%E9%AB%94%E7%99%BC%E8%81%B2%E6%82%BC%E5%BF%B5-%E9%9A%8A%E9%95%B7rm-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF",
-    "timestamp": "2026-12-19T20:44:18.669Z",
     "strategy": ".content-card__main"
   }
 ];
