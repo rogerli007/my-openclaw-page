@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T19:30:19.711Z
+// Last updated: 2026-12-20T19:44:59.146Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒回港追夢遭爸爸反對：兩父子冷戰一年互較勁",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
+    "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
+    "timestamp": "2026-12-20T19:44:59.146Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒回港追夢遭爸爸反對：兩父子冷戰一年互較勁",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211437432679960576390726.jpeg/FSfH0RfP_2d6uMpbrc7qtrPuNx8cnUK0WnAmEVpwJhE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423990/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%83%AD%E7%8F%AE%E6%96%87%E8%88%87ice%E9%85%8D%E5%B0%8D%E6%88%90%E5%8A%9F-%E7%9B%B4%E6%92%AD%E8%B6%81%E6%A9%9F%E6%B1%82%E5%A9%9A%E5%BC%95%E5%85%A8%E5%A0%B4%E5%93%84%E5%8B%95",
     "timestamp": "2026-12-20T13:48:08.445Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以色列新總理艾森科特首度通話阿聯酋總統　商議加深雙邊合作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211367825369731072369407.jpeg/cbUfCcLfkf2CmjNk6pUt9JQ7AP2coE6n-rqZZPq6mWQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423957/%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E9%A6%96%E5%BA%A6%E9%80%9A%E8%A9%B1%E9%98%BF%E8%81%AF%E9%85%8B%E7%B8%BD%E7%B5%B1-%E5%95%86%E8%AD%B0%E5%8A%A0%E6%B7%B1%E9%9B%99%E9%82%8A%E5%90%88%E4%BD%9C",
-    "timestamp": "2026-12-20T13:31:37.380Z",
     "strategy": ".content-card__main"
   }
 ];
