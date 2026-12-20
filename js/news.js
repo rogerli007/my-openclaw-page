@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T02:59:10.765Z
+// Last updated: 2026-12-20T03:32:09.860Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "無法獲取最新新聞",
+    "summary": "點擊查睇詳情",
+    "image": "https://via.placeholder.com/600x300?text=HK01",
+    "url": "https://www.hk01.com/latest",
+    "timestamp": "2026-12-20T03:32:09.860Z",
+    "strategy": "fallback"
+  },
   {
     "headline": "2026年女運動員收入榜公布：谷愛凌袋2億　鄭欽文1.9億　列第4及5",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211156462554845184725031.jpeg/Izx9ps1hOiJ8JIgAfuO21S5NIap2qLbWkKq7zpCqu84?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423831/%E6%B2%99%E4%B8%983-%E6%B6%89%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E8%A8%80%E8%AB%96%E6%83%B9%E8%AD%B0-%E8%8B%B1%E5%AA%92-%E7%99%BC%E8%A1%8C%E6%96%B9%E8%87%B4%E6%AD%89%E7%A8%B1%E5%B0%8D%E6%8E%80%E8%AA%A4%E6%9C%83%E6%84%9F%E9%81%BA%E6%86%BE",
     "timestamp": "2026-12-19T19:17:51.875Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紐時：黃仁勳曾施壓拜登政府勿限晶片出口　要求約束限令推手官員",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205304771741749248718659.jpeg/2LPK_5SgR--t36wbm7H-kfB3__3Sf4A2sHiHwLB4h8A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423826/%E7%B4%90%E6%99%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%BE%E6%96%BD%E5%A3%93%E6%8B%9C%E7%99%BB%E6%94%BF%E5%BA%9C%E5%8B%BF%E9%99%90%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3-%E8%A6%81%E6%B1%82%E7%B4%84%E6%9D%9F%E9%99%90%E4%BB%A4%E6%8E%A8%E6%89%8B%E5%AE%98%E5%93%A1",
-    "timestamp": "2026-12-19T18:58:56.789Z",
     "strategy": ".content-card__main"
   }
 ];
