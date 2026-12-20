@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T13:31:37.380Z
+// Last updated: 2026-12-20T13:48:08.445Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "女神配對計劃2｜郭珮文與Ice配對成功　直播趁機求婚引全場哄動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211437432679960576390726.jpeg/FSfH0RfP_2d6uMpbrc7qtrPuNx8cnUK0WnAmEVpwJhE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423990/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%83%AD%E7%8F%AE%E6%96%87%E8%88%87ice%E9%85%8D%E5%B0%8D%E6%88%90%E5%8A%9F-%E7%9B%B4%E6%92%AD%E8%B6%81%E6%A9%9F%E6%B1%82%E5%A9%9A%E5%BC%95%E5%85%A8%E5%A0%B4%E5%93%84%E5%8B%95",
+    "timestamp": "2026-12-20T13:48:08.445Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以色列新總理艾森科特首度通話阿聯酋總統　商議加深雙邊合作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210561374107734016860723.jpeg/b9wqsH1Nf36qP5AcAeUAceeDLZAbplIKJEI8AiRCPAI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60423093/%E9%87%8D%E6%85%B6%E6%97%85%E9%81%8A-%E6%8E%A2%E7%B4%A2%E9%AD%94%E5%B9%BB%E5%B1%B1%E5%9F%8E%E6%AD%B7%E5%8F%B2-%E7%9C%8B31%E5%85%B7%E6%81%90%E9%BE%8D%E9%AA%A8%E6%9E%B6-%E9%81%8A4%E5%A4%A7%E9%98%B2%E7%A9%BA%E6%B4%9E%E6%99%AF%E9%BB%9E",
     "timestamp": "2026-12-20T08:20:54.945Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新世界奕館頂層戶2.18億沽、呎價6.5萬　黃少媚：體現對品牌認可",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211344400391606272820596.jpeg/5XWl8duFihRjaXiUVvZB6vsDXfGCO7Hlg_lgwYP5YME?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423905/%E6%96%B0%E4%B8%96%E7%95%8C%E5%A5%95%E9%A4%A8%E9%A0%82%E5%B1%A4%E6%88%B62-18%E5%84%84%E6%B2%BD-%E5%91%8E%E5%83%B96-5%E8%90%AC-%E9%BB%83%E5%B0%91%E5%AA%9A-%E9%AB%94%E7%8F%BE%E5%B0%8D%E5%93%81%E7%89%8C%E8%AA%8D%E5%8F%AF",
-    "timestamp": "2026-12-20T07:59:04.062Z",
     "strategy": ".content-card__main"
   }
 ];
