@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T05:59:07.347Z
+// Last updated: 2026-12-20T06:39:36.612Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Anthropic股價17天翻倍，市值直逼SpaceX！　三重力量在發功",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207846218160410624294580.jpeg/2hXGzPRk_odzBiL4rBkxGc-nBPMPissLtLwVKLS8FSg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60423914/anthropic%E8%82%A1%E5%83%B917%E5%A4%A9%E7%BF%BB%E5%80%8D-%E5%B8%82%E5%80%BC%E7%9B%B4%E9%80%BCspacex-%E4%B8%89%E9%87%8D%E5%8A%9B%E9%87%8F%E5%9C%A8%E7%99%BC%E5%8A%9F",
+    "timestamp": "2026-12-20T06:39:36.612Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《好聲音》伍佳麗乳癌離世終年40歲　臨終意識模糊仍哼唱自己歌曲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211212594958831616157924.jpeg/X3wxz1xF0MIzflkfUzDxVj12Y_xiNsaCDqOxAg6jsQI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423836/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E4%B8%8A%E5%8D%886%E6%99%8240%E5%88%86%E9%8C%8410-3%E5%BA%A6-%E7%A0%B4%E8%BF%91%E5%85%A9%E5%B9%B4%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB",
     "timestamp": "2026-12-19T22:59:08.068Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寒冷天氣｜天文台總部截至清晨5時半錄10.5度　破近兩年最低氣溫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211186172760428544975461.jpeg/VAxxjbXDWVdeemHqHDKJGp5XYQbtE53yabyhHly8oR4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60423836/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%B8%BD%E9%83%A8%E6%88%AA%E8%87%B3%E6%B8%85%E6%99%A85%E6%99%82%E5%8D%8A%E9%8C%8410-5%E5%BA%A6-%E7%A0%B4%E8%BF%91%E5%85%A9%E5%B9%B4%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB",
-    "timestamp": "2026-12-19T22:44:35.328Z",
     "strategy": ".content-card__main"
   }
 ];
