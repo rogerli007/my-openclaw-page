@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T05:18:37.061Z
+// Last updated: 2026-12-20T05:29:27.605Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特首選戰快有眉目政圈｢估領袖｣　倘連任或｢一人模式｣？｜政圈風聲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220508/599974086718132224812945.jpeg/8pX5bD_Re4dWuiwQoxGnq8LM_7BAfyQJyxAR59EQEec?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423872/%E7%89%B9%E9%A6%96%E9%81%B8%E6%88%B0%E5%BF%AB%E6%9C%89%E7%9C%89%E7%9B%AE%E6%94%BF%E5%9C%88-%E4%BC%B0%E9%A0%98%E8%A2%96-%E5%80%98%E9%80%A3%E4%BB%BB%E6%88%96-%E4%B8%80%E4%BA%BA%E6%A8%A1%E5%BC%8F-%E6%94%BF%E5%9C%88%E9%A2%A8%E8%81%B2",
+    "timestamp": "2026-12-20T05:29:27.605Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "曾睹長者上巴士仆直！乘客見九巴司機暖心舉動發文大讚：手車又穩",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211182909839380480916470.jpeg/69H7vNr_8B_CrPKUj1J57dinuqlgbiZpG3Z9zRt2fc0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423834/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%A4%A7%E7%88%86%E7%82%B8-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E7%95%8C%E7%9B%B8%E4%BF%A1%E6%98%AF%E4%BF%84%E8%BB%8D%E6%83%85%E6%A9%9F%E6%A7%8B%E6%89%80%E7%82%BA",
     "timestamp": "2026-12-19T22:17:48.814Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼城2：1挫侯城　利物浦2：1勝熱刺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211188906934931456512468.jpeg/EoODkwAqlj7mH9Nce65lME_y5v-tNmWG8uKjrfLio60?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423835/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E5%9F%8E2-1%E6%8C%AB%E4%BE%AF%E5%9F%8E-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E5%8B%9D%E7%86%B1%E5%88%BA",
-    "timestamp": "2026-12-19T21:44:59.654Z",
     "strategy": ".content-card__main"
   }
 ];
