@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T21:18:59.114Z
+// Last updated: 2026-12-20T21:29:46.044Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
+    "timestamp": "2026-12-20T21:29:46.044Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211461118581542912164705.jpeg/s7rjUxbouRxvvA7LCevpfWVbV-u4NRJJTqE4WU6hOFk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424034/%E5%AF%92%E8%AD%A6%E7%94%9F%E6%95%88-%E5%B1%AF%E9%96%80%E5%85%A7%E6%B2%B3%E7%A2%BC%E9%A0%AD49%E6%AD%B2%E7%94%B7%E8%88%B9%E5%93%A1%E7%94%A8%E8%86%B3%E5%BE%8C%E4%BC%91%E6%81%AF%E6%9A%88%E5%80%92-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-20T15:31:03.959Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深水埗大埔道警截毒品快餐車拘兩男　檢依托咪酯煙彈及可卡因",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211456404045434880819023.jpeg/oxjytCz6zcOpNR7Qaqhbo7gxD0Dvo4hVvc883KvPPNw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424028/%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%A4%A7%E5%9F%94%E9%81%93%E8%AD%A6%E6%88%AA%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A%E6%8B%98%E5%85%A9%E7%94%B7-%E6%AA%A2%E4%BE%9D%E6%89%98%E5%92%AA%E9%85%AF%E7%85%99%E5%BD%88%E5%8F%8A%E5%8F%AF%E5%8D%A1%E5%9B%A0",
-    "timestamp": "2026-12-20T15:17:56.231Z",
     "strategy": ".content-card__main"
   }
 ];
