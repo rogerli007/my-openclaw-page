@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T16:23:42.727Z
+// Last updated: 2026-12-20T16:37:18.441Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣最新｜天文台提示：今早市區8度　新界嚴寒　高地或結冰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211315109222682624328957.jpeg/wTnppOcX0SzZZe2Vq91ykA7hJF918cDudj9XB3Y_Vwc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424040/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3%E6%9C%80%E6%96%B0-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8F%90%E7%A4%BA-%E4%BB%8A%E6%97%A9%E5%B8%82%E5%8D%808%E5%BA%A6-%E6%96%B0%E7%95%8C%E5%9A%B4%E5%AF%92-%E9%AB%98%E5%9C%B0%E6%88%96%E7%B5%90%E5%86%B0",
+    "timestamp": "2026-12-20T16:37:18.441Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Bomberman炸彈人41周年紀念！中本伸一72小時爆肝移植變派對經典",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210922193655959552906842.jpeg/a70c5MlhfPiNbEdCK2MzGlWXeoiSoqbW8JF-pfCRfqU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423940/%E5%BD%AD%E5%8D%9A%E7%A4%BA%E8%AD%A6-%E7%BE%8E%E8%8B%A5%E9%80%BC%E8%B5%B0%E9%BB%83%E4%BB%81%E5%8B%B3-%E6%81%90%E9%87%8D%E6%BC%9450%E5%B9%B4%E4%BB%A3%E9%A9%85%E9%80%90%E9%8C%A2%E5%AD%B8%E6%A3%AE%E4%B9%8B%E7%A6%8D",
     "timestamp": "2026-12-20T11:17:13.890Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁朝偉現身日本賽車場重現童真笑臉　親自拆解獨愛山路：石澳好靚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211388642698727424386729.png/NhoJAGGtr7F9VEjGFxjBrFIdDh64ZImFNa67qjWuu6o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423982/%E6%A2%81%E6%9C%9D%E5%81%89%E7%8F%BE%E8%BA%AB%E6%97%A5%E6%9C%AC%E8%B3%BD%E8%BB%8A%E5%A0%B4%E9%87%8D%E7%8F%BE%E7%AB%A5%E7%9C%9F%E7%AC%91%E8%87%89-%E8%A6%AA%E8%87%AA%E6%8B%86%E8%A7%A3%E7%8D%A8%E6%84%9B%E5%B1%B1%E8%B7%AF-%E7%9F%B3%E6%BE%B3%E5%A5%BD%E9%9D%9A",
-    "timestamp": "2026-12-20T10:58:56.729Z",
     "strategy": ".content-card__main"
   }
 ];
