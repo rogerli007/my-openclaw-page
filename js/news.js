@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T07:20:26.410Z
+// Last updated: 2026-12-20T07:45:02.195Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本關東大雪｜東京23區或積雪3厘米　交通大亂逾10航班取消",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211344901212475392139576.png/A3ICitXvEyNK8vvabyVkC-AcokElmYxgKL48WCi-PFg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60423932/%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B1%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC23%E5%8D%80%E6%88%96%E7%A9%8D%E9%9B%AA3%E5%8E%98%E7%B1%B3-%E4%BA%A4%E9%80%9A%E5%A4%A7%E4%BA%82%E9%80%BE10%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88",
+    "timestamp": "2026-12-20T07:45:02.195Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "試管嬰兒被當隱瞞缺陷？內地男因身世即遭退婚　專家：無顯著風險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211068355239219200743501.jpeg/g7-Mm_FpYS-yIcTZlkfDS4FdVtclENd7JSF3qiUhd6o",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423733/%E9%8D%BE%E9%BA%97%E7%B7%B9%E5%8C%97%E4%BA%AC%E7%8D%A8%E7%AB%8B%E5%B1%8B%E8%B1%AA%E5%AE%85%E5%81%A5%E8%BA%AB%E5%AE%A4%E6%9B%9D%E5%85%89-%E9%80%BE500%E5%91%8E%E8%A8%AD%E5%82%99%E9%BD%8A%E5%85%A8%E6%93%8D%E8%82%8C%E6%9B%AC%E8%9C%9C%E6%A1%83%E8%87%80",
     "timestamp": "2026-12-20T00:34:14.021Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女護理員趁腦退化翁換衫偷錢　抬頭見CCTV爆粗：Sh*t！　判決出爐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209919494323965952501348.png/b3qjwlNPmTetO4RDbevkg7G2qbg3CFAMrNJO06zSTtM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422547/%E5%A5%B3%E8%AD%B7%E7%90%86%E5%93%A1%E8%B6%81%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E6%8F%9B%E8%A1%AB%E5%81%B7%E9%8C%A2-%E6%8A%AC%E9%A0%AD%E8%A6%8Bcctv%E7%88%86%E7%B2%97-sh-t-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
-    "timestamp": "2026-12-19T23:44:43.156Z",
     "strategy": ".content-card__main"
   }
 ];
