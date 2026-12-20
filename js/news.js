@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T20:34:37.121Z
+// Last updated: 2026-12-20T20:48:21.370Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
+    "timestamp": "2026-12-20T20:48:21.370Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒落淚談父子冷戰：打工存錢買機票",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211447343845478400437850.jpeg/kd441OJZL4y5S_WfivFQRA6-ZfChqisud_5tRHf-bUQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424021/%E7%8E%8B%E6%95%8F%E5%A5%95%E4%B8%8A%E7%AF%80%E7%9B%AE%E6%93%BA%E7%83%8F%E9%BE%8D-%E5%B0%87%E6%B4%AA%E6%B0%B8%E5%9F%8E%E8%80%81%E5%A9%86%E8%AC%9B%E5%81%9A%E9%BB%83%E7%BF%A0%E5%A6%82-%E9%99%B3%E5%B1%95%E9%B5%AC%E5%A4%A7%E6%96%B9%E8%A7%A3%E5%9C%8D",
     "timestamp": "2026-12-20T14:46:04.736Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神配對計劃2｜陳星妤認心動但拒揀Oswald：步伐對未來係唔一致",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211441629689286656673240.jpeg/kCKbVJk0ef8AcREogBhTVNngcdTDz4BTdiZW7nYmVu4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424016/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E9%99%B3%E6%98%9F%E5%A6%A4%E8%AA%8D%E5%BF%83%E5%8B%95%E4%BD%86%E6%8B%92%E6%8F%80oswald-%E6%AD%A5%E4%BC%90%E5%B0%8D%E6%9C%AA%E4%BE%86%E4%BF%82%E5%94%94%E4%B8%80%E8%87%B4",
-    "timestamp": "2026-12-20T14:33:25.612Z",
     "strategy": ".content-card__main"
   }
 ];
