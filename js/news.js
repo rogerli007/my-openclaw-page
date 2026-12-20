@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T16:48:49.918Z
+// Last updated: 2026-12-20T17:34:13.182Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒對唱歌開始有熱忱：開始參加歌唱比賽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998437483384832690537.jpeg/qIds2LlrgagWhLSi3Qf64XF4EOYeRmZH-ZrttPma7bQ",
+    "url": "https://www.hk01.com/01TV/60423734/%E6%B2%88%E9%9C%87%E8%BB%92%E5%B0%8D%E5%94%B1%E6%AD%8C%E9%96%8B%E5%A7%8B%E6%9C%89%E7%86%B1%E5%BF%B1-%E9%96%8B%E5%A7%8B%E5%8F%83%E5%8A%A0%E6%AD%8C%E5%94%B1%E6%AF%94%E8%B3%BD",
+    "timestamp": "2026-12-20T17:34:13.182Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣｜天文台總部凌晨錄10.2度再破入冬最低　今早市區料8度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211379413015334912756402.jpeg/IJ4da_73LsCWQmei2azyWWoUCUQiiU2a4WYGuuFmBro?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60423958/%E8%B6%B3%E7%90%83-%E4%B8%96%E7%95%8C%E7%9B%83%E6%B1%BA%E8%B3%BD%E5%91%A8%E6%9A%AB%E4%B8%8D%E6%93%B4%E5%85%85-%E9%9F%93%E5%AA%92%E8%AB%B7%E5%9C%8B%E8%B6%B3%E6%99%89%E7%B4%9A%E6%A9%9F%E6%9C%83%E5%A6%82-%E6%91%98%E6%98%9F%E8%BF%BD%E6%9C%88",
     "timestamp": "2026-12-20T11:58:55.159Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "武漢驚現2688元一杯天價咖啡　店主：非獵奇營銷，回頭客逾八成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211404979185651712013897.jpeg/69dJ--w-la0iqy4pEAZrBcHrjrAgBpvZ2pc36NqXN-g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423991/%E6%AD%A6%E6%BC%A2%E9%A9%9A%E7%8F%BE2688%E5%85%83%E4%B8%80%E6%9D%AF%E5%A4%A9%E5%83%B9%E5%92%96%E5%95%A1-%E5%BA%97%E4%B8%BB-%E9%9D%9E%E7%8D%B5%E5%A5%87%E7%87%9F%E9%8A%B7-%E5%9B%9E%E9%A0%AD%E5%AE%A2%E9%80%BE%E5%85%AB%E6%88%90",
-    "timestamp": "2026-12-20T11:44:50.537Z",
     "strategy": ".content-card__main"
   }
 ];
