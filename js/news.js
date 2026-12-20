@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T09:59:06.400Z
+// Last updated: 2026-12-20T10:17:59.010Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "免費開通Muse 150GB雲端硬碟！實測一條提示詞起檔案管理介面教學",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211381967631683584285130.jpeg/z8d0x2-wUUfFIMtWBcD-ia5TWazLamB4ECfKWRAnylk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60423965/%E5%85%8D%E8%B2%BB%E9%96%8B%E9%80%9Amuse-150gb%E9%9B%B2%E7%AB%AF%E7%A1%AC%E7%A2%9F-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%A2%9D%E6%8F%90%E7%A4%BA%E8%A9%9E%E8%B5%B7%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86%E4%BB%8B%E9%9D%A2%E6%95%99%E5%AD%B8",
+    "timestamp": "2026-12-20T10:17:59.010Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西貢東壩遊人翻牆｜何敬康倡告票罰$400　莊雅婷盼增巡查引入罰則",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211280911472005120180275.png/LENuJMihmHBh2Oi3HFkrGJVZ4gjZWHU7AiRNzwIkTc8?v=w1920r16_9",
     "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423874/%E6%95%A3%E6%AD%A5%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%A3%E6%8E%A5%E8%A5%BF%E4%B9%9D%E8%87%B3%E5%A4%A7%E8%A7%92%E5%92%80%E6%B5%B7%E6%BF%B1%E8%A1%8C%E4%BA%BA%E9%81%9312-28%E5%95%9F%E7%94%A8-%E6%AD%A5%E7%A8%8B15%E5%88%86%E9%90%98",
     "timestamp": "2026-12-20T03:59:06.721Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2027開運護手霜怎麼挑？8款雪松木質香推薦　上班族必收招財好物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209839911763447808470361.jpeg/aAurS6D7EcF1HmFA4qBC4qu9rTu1Wd92kQtMx5ELTMc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60422371/2027%E9%96%8B%E9%81%8B%E8%AD%B7%E6%89%8B%E9%9C%9C%E6%80%8E%E9%BA%BC%E6%8C%91-8%E6%AC%BE%E9%9B%AA%E6%9D%BE%E6%9C%A8%E8%B3%AA%E9%A6%99%E6%8E%A8%E8%96%A6-%E4%B8%8A%E7%8F%AD%E6%97%8F%E5%BF%85%E6%94%B6%E6%8B%9B%E8%B2%A1%E5%A5%BD%E7%89%A9",
-    "timestamp": "2026-12-20T03:45:20.781Z",
     "strategy": ".content-card__main"
   }
 ];
