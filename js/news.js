@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T11:58:55.159Z
+// Last updated: 2026-12-20T12:21:53.062Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins演唱會｜唱票選No.1《友誼第一》眼濕濕　Elvis著應援服捧場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211414154359869440042563.jpeg/3migoMKUJG82sE22Fe7pb4Qj-tiIAZA-jjPT-44z0_s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423998/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E5%94%B1%E7%A5%A8%E9%81%B8no-1-%E5%8F%8B%E8%AA%BC%E7%AC%AC%E4%B8%80-%E7%9C%BC%E6%BF%95%E6%BF%95-elvis%E8%91%97%E6%87%89%E6%8F%B4%E6%9C%8D%E6%8D%A7%E5%A0%B4",
+    "timestamp": "2026-12-20T12:21:53.062Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "足球︱世界盃決賽周暫不擴充　韓媒諷國足晉級機會如「摘星追月」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211309583843201024659140.jpeg/tY7MxBmKhQ8Dyxq6NW01NVaXi4KzfOvDzDOnr8wzp68?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423873/%E5%A5%BD%E8%81%B2%E9%9F%B3-%E4%BC%8D%E4%BD%B3%E9%BA%97%E4%B9%B3%E7%99%8C%E9%9B%A2%E4%B8%96%E7%B5%82%E5%B9%B440%E6%AD%B2-%E8%87%A8%E7%B5%82%E6%84%8F%E8%AD%98%E6%A8%A1%E7%B3%8A%E4%BB%8D%E5%93%BC%E5%94%B1%E8%87%AA%E5%B7%B1%E6%AD%8C%E6%9B%B2",
     "timestamp": "2026-12-20T05:59:07.347Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紅果短劇大減霸總重生穿越等題材　「現實向爽劇」成出路熱度急升",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207698392390569984258031.jpeg/1M8k_LMMBDOgsDu5LRQ8UwsYXcjRb_qiKhNyCCoTcgg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/60419976/%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87%E5%A4%A7%E6%B8%9B%E9%9C%B8%E7%B8%BD%E9%87%8D%E7%94%9F%E7%A9%BF%E8%B6%8A%E7%AD%89%E9%A1%8C%E6%9D%90-%E7%8F%BE%E5%AF%A6%E5%90%91%E7%88%BD%E5%8A%87-%E6%88%90%E5%87%BA%E8%B7%AF%E7%86%B1%E5%BA%A6%E6%80%A5%E5%8D%87",
-    "timestamp": "2026-12-20T05:45:13.099Z",
     "strategy": ".content-card__main"
   }
 ];
