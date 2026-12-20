@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T22:59:56.960Z
+// Last updated: 2026-12-20T23:20:18.944Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美參院通過管制法案限制AI晶片輸華　點名黃仁勳勿為利潤犧牲國安",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424060/%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E9%99%90%E5%88%B6ai%E6%99%B6%E7%89%87%E8%BC%B8%E8%8F%AF-%E9%BB%9E%E5%90%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8B%BF%E7%82%BA%E5%88%A9%E6%BD%A4%E7%8A%A7%E7%89%B2%E5%9C%8B%E5%AE%89",
+    "timestamp": "2026-12-20T23:20:18.944Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《慈雲山十三太保》陳慎芝踢爆黑幫劈友內幕　揭晚年：幸福到窒息",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998437483384832690537.jpeg/qIds2LlrgagWhLSi3Qf64XF4EOYeRmZH-ZrttPma7bQ",
     "url": "https://www.hk01.com/01TV/60423734/%E6%B2%88%E9%9C%87%E8%BB%92%E5%B0%8D%E5%94%B1%E6%AD%8C%E9%96%8B%E5%A7%8B%E6%9C%89%E7%86%B1%E5%BF%B1-%E9%96%8B%E5%A7%8B%E5%8F%83%E5%8A%A0%E6%AD%8C%E5%94%B1%E6%AF%94%E8%B3%BD",
     "timestamp": "2026-12-20T17:45:50.072Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒對唱歌開始有熱忱：開始參加歌唱比賽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998437483384832690537.jpeg/qIds2LlrgagWhLSi3Qf64XF4EOYeRmZH-ZrttPma7bQ",
-    "url": "https://www.hk01.com/01TV/60423734/%E6%B2%88%E9%9C%87%E8%BB%92%E5%B0%8D%E5%94%B1%E6%AD%8C%E9%96%8B%E5%A7%8B%E6%9C%89%E7%86%B1%E5%BF%B1-%E9%96%8B%E5%A7%8B%E5%8F%83%E5%8A%A0%E6%AD%8C%E5%94%B1%E6%AF%94%E8%B3%BD",
-    "timestamp": "2026-12-20T17:34:13.182Z",
     "strategy": ".content-card__main"
   }
 ];
