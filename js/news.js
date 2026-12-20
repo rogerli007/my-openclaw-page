@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T09:29:26.075Z
+// Last updated: 2026-12-20T09:45:00.222Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "半小時兩宗｜何文田深水埗老人院　兩翁疑鯁喉暈倒　昏迷送院搶救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177191944246398976358470.jpeg/Fj8iD4Clc9goaur5T2503U_vXrb4xUXH50K41udCuNY?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423960/%E5%8D%8A%E5%B0%8F%E6%99%82%E5%85%A9%E5%AE%97-%E4%BD%95%E6%96%87%E7%94%B0%E6%B7%B1%E6%B0%B4%E5%9F%97%E8%80%81%E4%BA%BA%E9%99%A2-%E5%85%A9%E7%BF%81%E7%96%91%E9%AF%81%E5%96%89%E6%9A%88%E5%80%92-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91",
+    "timestamp": "2026-12-20T09:45:00.222Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯大戰阿仙奴前整周加操　普捷天奴指要戰勝槍手全仗信念",
     "summary": "",
@@ -155,14 +163,6 @@ const hk01News = [
     "url": "https://www.hk01.com/latest",
     "timestamp": "2026-12-20T03:32:09.860Z",
     "strategy": "fallback"
-  },
-  {
-    "headline": "2026年女運動員收入榜公布：谷愛凌袋2億　鄭欽文1.9億　列第4及5",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211269621663928320831504.jpeg/eyNAFweLTn0ATvs4t_mqIwLfHaVCozQtbR2US20dlEs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60423865/2026%E5%B9%B4%E5%A5%B3%E9%81%8B%E5%8B%95%E5%93%A1%E6%94%B6%E5%85%A5%E6%A6%9C%E5%85%AC%E5%B8%83-%E8%B0%B7%E6%84%9B%E5%87%8C%E8%A2%8B2%E5%84%84-%E9%84%AD%E6%AC%BD%E6%96%871-9%E5%84%84-%E5%88%97%E7%AC%AC4%E5%8F%8A5",
-    "timestamp": "2026-12-20T02:59:10.765Z",
-    "strategy": ".content-card__main"
   }
 ];
 
