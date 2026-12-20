@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T15:31:03.959Z
+// Last updated: 2026-12-20T15:54:55.928Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大帽山跌穿零度　最低氣溫跌至-0.6度　運輸署宣布封路禁上山",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211466451740266496913706.jpeg/Jrwolz7uBd9D8t4XK8i2btFa8OoBkkqdINmhNSDZoTU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424038/%E5%A4%A7%E5%B8%BD%E5%B1%B1%E8%B7%8C%E7%A9%BF%E9%9B%B6%E5%BA%A6-%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB%E8%B7%8C%E8%87%B3-0-6%E5%BA%A6-%E9%81%8B%E8%BC%B8%E7%BD%B2%E5%AE%A3%E5%B8%83%E5%B0%81%E8%B7%AF%E7%A6%81%E4%B8%8A%E5%B1%B1",
+    "timestamp": "2026-12-20T15:54:55.928Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒警生效　屯門內河碼頭49歲男船員用膳後休息暈倒　送院搶救不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211387115376611328698257.jpeg/_olhbGKk-hAeRGBRANboX4WY2eEHNL81wQTMQdcEzEE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423976/%E8%B7%A8%E5%A2%83%E7%99%BD%E7%89%8C%E8%BB%8A-%E8%A7%80%E5%A1%98%E5%BE%80%E6%83%A0%E5%B7%9E%E7%B4%A2%E5%83%B91500%E4%BA%BA%E6%B0%91%E5%B9%A3-%E8%AD%A6%E6%8B%98%E5%8F%B8%E6%A9%9F%E6%89%A3%E5%85%A9%E5%9C%B0%E7%89%8C%E4%B8%83%E4%BA%BA%E8%BB%8A",
     "timestamp": "2026-12-20T10:44:47.367Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "YMCA長跑賽慶祝成立125周年　楊文蔚傷後復出寄語面對挑戰要堅持",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211386584297902080891360.jpeg/B9UtoEmQjLKN5TSpR8jdZIFRudQRalDdkqH_85Kh__M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423983/ymca%E9%95%B7%E8%B7%91%E8%B3%BD%E6%85%B6%E7%A5%9D%E6%88%90%E7%AB%8B125%E5%91%A8%E5%B9%B4-%E6%A5%8A%E6%96%87%E8%94%9A%E5%82%B7%E5%BE%8C%E5%BE%A9%E5%87%BA%E5%AF%84%E8%AA%9E%E9%9D%A2%E5%B0%8D%E6%8C%91%E6%88%B0%E8%A6%81%E5%A0%85%E6%8C%81",
-    "timestamp": "2026-12-20T10:29:33.690Z",
     "strategy": ".content-card__main"
   }
 ];
