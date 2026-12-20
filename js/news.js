@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T20:59:12.724Z
+// Last updated: 2026-12-20T21:18:59.114Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
+    "timestamp": "2026-12-20T21:18:59.114Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211456404045434880819023.jpeg/oxjytCz6zcOpNR7Qaqhbo7gxD0Dvo4hVvc883KvPPNw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424028/%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%A4%A7%E5%9F%94%E9%81%93%E8%AD%A6%E6%88%AA%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A%E6%8B%98%E5%85%A9%E7%94%B7-%E6%AA%A2%E4%BE%9D%E6%89%98%E5%92%AA%E9%85%AF%E7%85%99%E5%BD%88%E5%8F%8A%E5%8F%AF%E5%8D%A1%E5%9B%A0",
     "timestamp": "2026-12-20T15:17:56.231Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "偶像Melmo搭電車遭鹹豬手　拍12秒蒐證片見色狼左手細節直呼噁心",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211291627620929536954617.png/LaogolAh0-PuSfD31houPKKN5DzIMlsrUfq5UlH6uVI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423880/%E5%81%B6%E5%83%8Fmelmo%E6%90%AD%E9%9B%BB%E8%BB%8A%E9%81%AD%E9%B9%B9%E8%B1%AC%E6%89%8B-%E6%8B%8D12%E7%A7%92%E8%92%90%E8%AD%89%E7%89%87%E8%A6%8B%E8%89%B2%E7%8B%BC%E5%B7%A6%E6%89%8B%E7%B4%B0%E7%AF%80%E7%9B%B4%E5%91%BC%E5%99%81%E5%BF%83",
-    "timestamp": "2026-12-20T14:59:42.053Z",
     "strategy": ".content-card__main"
   }
 ];
