@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T10:44:47.367Z
+// Last updated: 2026-12-20T10:58:56.729Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁朝偉現身日本賽車場重現童真笑臉　親自拆解獨愛山路：石澳好靚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211388642698727424386729.png/NhoJAGGtr7F9VEjGFxjBrFIdDh64ZImFNa67qjWuu6o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423982/%E6%A2%81%E6%9C%9D%E5%81%89%E7%8F%BE%E8%BA%AB%E6%97%A5%E6%9C%AC%E8%B3%BD%E8%BB%8A%E5%A0%B4%E9%87%8D%E7%8F%BE%E7%AB%A5%E7%9C%9F%E7%AC%91%E8%87%89-%E8%A6%AA%E8%87%AA%E6%8B%86%E8%A7%A3%E7%8D%A8%E6%84%9B%E5%B1%B1%E8%B7%AF-%E7%9F%B3%E6%BE%B3%E5%A5%BD%E9%9D%9A",
+    "timestamp": "2026-12-20T10:58:56.729Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跨境白牌車｜觀塘往惠州索價1500人民幣　警拘司機扣兩地牌七人車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211301689231937536249830.jpeg/Ng49gT_b8Nfvbix69Li5S_j7vnMN-ONN-aRagvmkWoI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423896/2026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E7%A7%91%E5%AD%B8%E7%AA%81%E7%A0%B4%E4%B8%AD%E5%9C%8B%E4%BD%94%E5%85%A9%E5%B8%AD-%E5%B0%88%E5%AE%B6-%E4%B8%AD%E5%9C%8B%E5%9C%A8%E7%A7%91%E5%AD%B8%E9%A0%98%E5%9F%9F%E4%BD%8D%E5%B1%85%E7%AC%AC%E4%B8%80",
     "timestamp": "2026-12-20T04:59:02.645Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西貢大網仔路兩私家車迎頭相撞　3人受傷送院　交通一度擠塞",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211283383846440960041689.jpeg/-Umsqj0byUbrNOzX7nBDEm609NAtRw7OZbeyD2W3sg8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423879/%E8%A5%BF%E8%B2%A2%E5%A4%A7%E7%B6%B2%E4%BB%94%E8%B7%AF%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BF%8E%E9%A0%AD%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2-%E4%BA%A4%E9%80%9A%E4%B8%80%E5%BA%A6%E6%93%A0%E5%A1%9E",
-    "timestamp": "2026-12-20T04:29:45.328Z",
     "strategy": ".content-card__main"
   }
 ];
