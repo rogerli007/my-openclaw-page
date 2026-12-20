@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T06:59:00.984Z
+// Last updated: 2026-12-20T07:20:26.410Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "試管嬰兒被當隱瞞缺陷？內地男因身世即遭退婚　專家：無顯著風險",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210920696465592320290785.png/xsWh7Q4RELmxb9OFO7z-8AzUVc6pDoZGaDKcxWgynMU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423628/%E8%A9%A6%E7%AE%A1%E5%AC%B0%E5%85%92%E8%A2%AB%E7%95%B6%E9%9A%B1%E7%9E%9E%E7%BC%BA%E9%99%B7-%E5%85%A7%E5%9C%B0%E7%94%B7%E5%9B%A0%E8%BA%AB%E4%B8%96%E5%8D%B3%E9%81%AD%E9%80%80%E5%A9%9A-%E5%B0%88%E5%AE%B6-%E7%84%A1%E9%A1%AF%E8%91%97%E9%A2%A8%E9%9A%AA",
+    "timestamp": "2026-12-20T07:20:26.410Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《紐時》曝美國FAA密推AI取代空管員　 官方急否認：僅作輔助工具",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209919494323965952501348.png/b3qjwlNPmTetO4RDbevkg7G2qbg3CFAMrNJO06zSTtM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422547/%E5%A5%B3%E8%AD%B7%E7%90%86%E5%93%A1%E8%B6%81%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E6%8F%9B%E8%A1%AB%E5%81%B7%E9%8C%A2-%E6%8A%AC%E9%A0%AD%E8%A6%8Bcctv%E7%88%86%E7%B2%97-sh-t-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
     "timestamp": "2026-12-19T23:44:43.156Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女護理員趁腦退化翁換衫偷錢　抬頭見CCTV爆粗：Sh*t！　判決出爐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209919494323965952501348.png/b3qjwlNPmTetO4RDbevkg7G2qbg3CFAMrNJO06zSTtM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422547/%E5%A5%B3%E8%AD%B7%E7%90%86%E5%93%A1%E8%B6%81%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E6%8F%9B%E8%A1%AB%E5%81%B7%E9%8C%A2-%E6%8A%AC%E9%A0%AD%E8%A6%8Bcctv%E7%88%86%E7%B2%97-sh-t-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
-    "timestamp": "2026-12-19T23:29:19.235Z",
     "strategy": ".content-card__main"
   }
 ];
