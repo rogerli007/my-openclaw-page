@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T04:34:10.307Z
+// Last updated: 2026-12-21T04:46:13.576Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跑馬地晉源街讓線路口2車相撞　嚴重損毀　3人輕傷清醒送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211656459545219072409861.png/cudb-8VXUGdiixkGfnCB-M5Odu_zVchZOcK1DDnCtQw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424160/%E8%B7%91%E9%A6%AC%E5%9C%B0%E6%99%89%E6%BA%90%E8%A1%97%E8%AE%93%E7%B7%9A%E8%B7%AF%E5%8F%A32%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%9A%B4%E9%87%8D%E6%90%8D%E6%AF%80-3%E4%BA%BA%E8%BC%95%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-21T04:46:13.576Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "BTS吉隆坡演唱會疑爆流感！觀眾公開座位追蹤 新冠流感點樣分？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
     "timestamp": "2026-12-20T22:00:08.011Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
-    "timestamp": "2026-12-20T21:46:04.355Z",
     "strategy": ".content-card__main"
   }
 ];
