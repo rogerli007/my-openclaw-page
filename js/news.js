@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T18:58:58.030Z
+// Last updated: 2026-12-21T19:17:40.890Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
+    "timestamp": "2026-12-21T19:17:40.890Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260509/1129754108002045952972581.jpeg/o4GdciZK8TJERBqiee40JGCcMxsjjT_eh1f2YqJX9mI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424425/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E7%AE%A1%E5%88%B6%E7%B5%84-%E5%85%AC%E5%8B%99%E5%93%A1%E4%BA%8B%E5%8B%99%E5%B1%80-%E5%8F%97%E6%9F%A5%E9%9D%9E%E4%B8%80%E5%BE%8B%E5%81%9C%E8%81%B7",
     "timestamp": "2026-12-21T12:59:03.084Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "年產能或達10萬架　中國低成本攻擊無人機考驗美國防空攔截體系",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211654382668484608876351.png/g4KKcmHynUDWBl-VajUEw8TWwPjdLxVqdPC00XTwtNE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424129/%E5%B9%B4%E7%94%A2%E8%83%BD%E6%88%96%E9%81%9410%E8%90%AC%E6%9E%B6-%E4%B8%AD%E5%9C%8B%E4%BD%8E%E6%88%90%E6%9C%AC%E6%94%BB%E6%93%8A%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%80%83%E9%A9%97%E7%BE%8E%E5%9C%8B%E9%98%B2%E7%A9%BA%E6%94%94%E6%88%AA%E9%AB%94%E7%B3%BB",
-    "timestamp": "2026-12-21T12:38:04.793Z",
     "strategy": ".content-card__main"
   }
 ];
