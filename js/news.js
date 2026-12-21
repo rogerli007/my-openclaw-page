@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T14:46:15.311Z
+// Last updated: 2026-12-21T14:59:06.088Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約醫院爆試藥醜聞　46名孕婦淪人體試驗白老鼠",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211804681290911744073426.jpeg/QdJKCKVujyUqCCGA62WiedO0AZQuW2vvAqVN0AKlTdA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424432/%E7%B4%90%E7%B4%84%E9%86%AB%E9%99%A2%E7%88%86%E8%A9%A6%E8%97%A5%E9%86%9C%E8%81%9E-46%E5%90%8D%E5%AD%95%E5%A9%A6%E6%B7%AA%E4%BA%BA%E9%AB%94%E8%A9%A6%E9%A9%97%E7%99%BD%E8%80%81%E9%BC%A0",
+    "timestamp": "2026-12-21T14:59:06.088Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台父母炒股票虧損　竟對女兒說「賣身好過做補習」：供讀大學不易",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211716216096296960386019.jpeg/-sBRXjGokUxEZgdeXh-G5JxUqoWuUJNbaop-A2qKfgM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60424251/%E5%90%8D%E6%9B%B2can-t-take-my-eyes-off-you%E5%8E%9F%E5%94%B1frankie-valli%E9%80%9D%E4%B8%96-%E4%BA%AB%E5%B9%B492%E6%AD%B2",
     "timestamp": "2026-12-21T08:24:29.421Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新加坡擬必要時修法保護美晶片　尚穆根「大象草地論」喻中美夾縫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3253164/org/6f518b4799a0db9d17797c45e6a5eef6.jpg/usSySfIsEZb_UbPGLehssvHTtzw8C464fnmz7H55s-w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424260/%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%93%AC%E5%BF%85%E8%A6%81%E6%99%82%E4%BF%AE%E6%B3%95%E4%BF%9D%E8%AD%B7%E7%BE%8E%E6%99%B6%E7%89%87-%E5%B0%9A%E7%A9%86%E6%A0%B9-%E5%A4%A7%E8%B1%A1%E8%8D%89%E5%9C%B0%E8%AB%96-%E5%96%BB%E4%B8%AD%E7%BE%8E%E5%A4%BE%E7%B8%AB",
-    "timestamp": "2026-12-21T07:58:52.856Z",
     "strategy": ".content-card__main"
   }
 ];
