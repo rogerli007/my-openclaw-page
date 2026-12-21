@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T20:19:04.884Z
+// Last updated: 2026-12-21T20:29:53.783Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
+    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
+    "timestamp": "2026-12-21T20:29:53.783Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210597810127245312362407.jpeg/0GOpBiNnNYsEuP5TC7U9xvy9y6kW1Xi5i8veAovL3gI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423359/%E5%8F%B0%E7%88%B6%E6%AF%8D%E7%82%92%E8%82%A1%E7%A5%A8%E8%99%A7%E6%90%8D-%E7%AB%9F%E5%B0%8D%E5%A5%B3%E5%85%92%E8%AA%AA-%E8%B3%A3%E8%BA%AB%E5%A5%BD%E9%81%8E%E5%81%9A%E8%A3%9C%E7%BF%92-%E4%BE%9B%E8%AE%80%E5%A4%A7%E5%AD%B8%E4%B8%8D%E6%98%93",
     "timestamp": "2026-12-21T14:46:15.311Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尊界V800煞車斷裂　調查證設計缺陷　運輸署叫停相關車型跨境申請",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261009/1185202561947406336609432.png/FY8jydWS9o4hd4f0WgICBxndaiTo-u0POblWSTm5Vkk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424430/%E5%B0%8A%E7%95%8Cv800%E7%85%9E%E8%BB%8A%E6%96%B7%E8%A3%82-%E8%AA%BF%E6%9F%A5%E8%AD%89%E8%A8%AD%E8%A8%88%E7%BC%BA%E9%99%B7-%E9%81%8B%E8%BC%B8%E7%BD%B2%E5%8F%AB%E5%81%9C%E7%9B%B8%E9%97%9C%E8%BB%8A%E5%9E%8B%E8%B7%A8%E5%A2%83%E7%94%B3%E8%AB%8B",
-    "timestamp": "2026-12-21T14:20:03.526Z",
     "strategy": ".content-card__main"
   }
 ];
