@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T14:20:03.526Z
+// Last updated: 2026-12-21T14:46:15.311Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台父母炒股票虧損　竟對女兒說「賣身好過做補習」：供讀大學不易",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210597810127245312362407.jpeg/0GOpBiNnNYsEuP5TC7U9xvy9y6kW1Xi5i8veAovL3gI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423359/%E5%8F%B0%E7%88%B6%E6%AF%8D%E7%82%92%E8%82%A1%E7%A5%A8%E8%99%A7%E6%90%8D-%E7%AB%9F%E5%B0%8D%E5%A5%B3%E5%85%92%E8%AA%AA-%E8%B3%A3%E8%BA%AB%E5%A5%BD%E9%81%8E%E5%81%9A%E8%A3%9C%E7%BF%92-%E4%BE%9B%E8%AE%80%E5%A4%A7%E5%AD%B8%E4%B8%8D%E6%98%93",
+    "timestamp": "2026-12-21T14:46:15.311Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尊界V800煞車斷裂　調查證設計缺陷　運輸署叫停相關車型跨境申請",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3253164/org/6f518b4799a0db9d17797c45e6a5eef6.jpg/usSySfIsEZb_UbPGLehssvHTtzw8C464fnmz7H55s-w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424260/%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%93%AC%E5%BF%85%E8%A6%81%E6%99%82%E4%BF%AE%E6%B3%95%E4%BF%9D%E8%AD%B7%E7%BE%8E%E6%99%B6%E7%89%87-%E5%B0%9A%E7%A9%86%E6%A0%B9-%E5%A4%A7%E8%B1%A1%E8%8D%89%E5%9C%B0%E8%AB%96-%E5%96%BB%E4%B8%AD%E7%BE%8E%E5%A4%BE%E7%B8%AB",
     "timestamp": "2026-12-21T07:58:52.856Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超聖誕排名拆局　曼聯離安全線僅2分　快車期賽程左右榜尾形勢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211687473407594496638945.jpeg/0pH7BaMU0u4eqasvp4Op6tK_mBjBgwoDnhFG8J4RRvA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424125/%E8%8B%B1%E8%B6%85%E8%81%96%E8%AA%95%E6%8E%92%E5%90%8D%E6%8B%86%E5%B1%80-%E6%9B%BC%E8%81%AF%E9%9B%A2%E5%AE%89%E5%85%A8%E7%B7%9A%E5%83%852%E5%88%86-%E5%BF%AB%E8%BB%8A%E6%9C%9F%E8%B3%BD%E7%A8%8B%E5%B7%A6%E5%8F%B3%E6%A6%9C%E5%B0%BE%E5%BD%A2%E5%8B%A2",
-    "timestamp": "2026-12-21T07:45:02.176Z",
     "strategy": ".content-card__main"
   }
 ];
