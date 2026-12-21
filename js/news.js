@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T03:59:13.453Z
+// Last updated: 2026-12-21T04:22:04.355Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宏福苑｜古小平劉嘉敏過檔新管制組　議員批公眾觀感差打擊信心",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202732496136310784854169.jpeg/PCjaxrdQXY5wXV4zepkjf3Kvazp-R0xI5rnYrea52K0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424070/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E6%96%B0%E7%AE%A1%E5%88%B6%E7%B5%84-%E8%AD%B0%E5%93%A1%E6%89%B9%E5%85%AC%E7%9C%BE%E8%A7%80%E6%84%9F%E5%B7%AE%E6%89%93%E6%93%8A%E4%BF%A1%E5%BF%83",
+    "timestamp": "2026-12-21T04:22:04.355Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "湯令山Coliseum演唱會2027｜12.22終極公售搶票攻略｜座位表+連結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
     "timestamp": "2026-12-20T21:29:46.044Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
-    "timestamp": "2026-12-20T21:18:59.114Z",
     "strategy": ".content-card__main"
   }
 ];
