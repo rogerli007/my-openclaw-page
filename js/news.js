@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T13:45:14.511Z
+// Last updated: 2026-12-21T13:58:51.146Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港澳特首述職｜習近平評價李家超、岑浩輝表現全文",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211776229846290432758140.jpeg/AZFdiC12t4FFZSJc_DYBW8lgs4kljX6iDuH33A7h99w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424418/%E6%B8%AF%E6%BE%B3%E7%89%B9%E9%A6%96%E8%BF%B0%E8%81%B7-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%A9%95%E5%83%B9%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%B2%91%E6%B5%A9%E8%BC%9D%E8%A1%A8%E7%8F%BE%E5%85%A8%E6%96%87",
+    "timestamp": "2026-12-21T13:58:51.146Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李家超述職｜向習近平匯報施政重點　包括首五年規劃、宏福苑善後",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204951682773946368468295.jpeg/k_U2wzYigDC8Yv8fhNfg77aGJosfrytW4NezHeDXsx0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424208/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%AD%94260%E6%AC%A1-%E4%B8%8D%E8%A8%98%E5%BE%97%E4%B8%8D%E7%9F%A5%E9%81%93-%E8%8B%B1%E5%81%89%E9%81%94%E6%B3%95%E5%BE%8B%E7%B8%BD%E9%A1%A7%E5%95%8F%E5%8D%BB%E7%9B%9B%E8%AE%9A%E5%A5%BD%E8%A8%98%E6%80%A7",
     "timestamp": "2026-12-21T06:57:49.541Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國軍方追蹤聖誕老人換電動雪橇？PETA因動保建議軍方換下馴鹿",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211687344575352832087932.jpeg/1cWm1tIvbNkg-rWiZPTOlPosksmd1Kv56uZ2vOrmdrw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424191/%E7%BE%8E%E5%9C%8B%E8%BB%8D%E6%96%B9%E8%BF%BD%E8%B9%A4%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA%E6%8F%9B%E9%9B%BB%E5%8B%95%E9%9B%AA%E6%A9%87-peta%E5%9B%A0%E5%8B%95%E4%BF%9D%E5%BB%BA%E8%AD%B0%E8%BB%8D%E6%96%B9%E6%8F%9B%E4%B8%8B%E9%A6%B4%E9%B9%BF",
-    "timestamp": "2026-12-21T06:32:07.356Z",
     "strategy": ".content-card__main"
   }
 ];
