@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T23:29:34.418Z
+// Last updated: 2026-12-21T23:44:57.471Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
+    "timestamp": "2026-12-21T23:44:57.471Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20210417/460183416252403712193458.jpeg/hFPtNjFeM1Vg9xQGC_b0GqsH5WbRMuUgWIilMliIpTI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424446/%E8%B2%9D%E9%AD%AF%E7%89%B9%E5%A4%A7%E7%88%86%E7%82%B8-%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%B3%95%E5%AE%98%E6%8F%90%E8%B5%B7%E8%A8%B4%E6%9B%B8-%E5%90%91%E5%89%8D%E7%B8%BD%E7%90%86%E8%BF%AA%E4%BA%9E%E5%8D%9C%E7%AD%89%E7%B0%BD%E7%99%BC%E9%80%AE%E6%8D%95%E4%BB%A4",
     "timestamp": "2026-12-21T17:59:06.585Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "貝魯特大爆炸｜黎巴嫩法官提起訴書　向前總理迪亞卜等簽發逮捕令",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20210417/460183416252403712193458.jpeg/hFPtNjFeM1Vg9xQGC_b0GqsH5WbRMuUgWIilMliIpTI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424446/%E8%B2%9D%E9%AD%AF%E7%89%B9%E5%A4%A7%E7%88%86%E7%82%B8-%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%B3%95%E5%AE%98%E6%8F%90%E8%B5%B7%E8%A8%B4%E6%9B%B8-%E5%90%91%E5%89%8D%E7%B8%BD%E7%90%86%E8%BF%AA%E4%BA%9E%E5%8D%9C%E7%AD%89%E7%B0%BD%E7%99%BC%E9%80%AE%E6%8D%95%E4%BB%A4",
-    "timestamp": "2026-12-21T17:40:02.832Z",
     "strategy": ".content-card__main"
   }
 ];
