@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T00:01:37.331Z
+// Last updated: 2026-12-21T00:38:49.869Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命｜屯門工廈男子墮樓　當場不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211596069872340992543621.jpeg/5RAx_udVg1m5KpBQW_XMuDu_LZNPP4oF9pNsNPaTbDQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424063/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-21T00:38:49.869Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港讀碩士為何多內地生？港人嫌性價比低難回本　揭兩地不同考量",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211507491515404288829560.jpeg/ch9n_s0-ZedV3Me31bC7Cv9yrGNqasHG-H-PE_h_jxM",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424051/%E6%B8%AF%E9%90%B5%E4%B8%8A%E6%B0%B4%E7%AB%99%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E5%80%92%E6%B0%B4-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%B9%AB%E6%89%8B%E7%8D%B2%E8%AE%9A-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-20T18:46:16.658Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神2｜郭珮文獲ICE求婚晒逾3卡鑽戒　計劃一至兩年內港美擺酒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211504605901361152785213.jpeg/_c9SEh6FT1ZAHXmM9N5yqeG8eYOCHkX3eg2b7XoNm-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424045/%E5%A5%B3%E7%A5%9E2-%E9%83%AD%E7%8F%AE%E6%96%87%E7%8D%B2ice%E6%B1%82%E5%A9%9A%E6%99%92%E9%80%BE3%E5%8D%A1%E9%91%BD%E6%88%92-%E8%A8%88%E5%8A%83%E4%B8%80%E8%87%B3%E5%85%A9%E5%B9%B4%E5%85%A7%E6%B8%AF%E7%BE%8E%E6%93%BA%E9%85%92",
-    "timestamp": "2026-12-20T18:20:55.091Z",
     "strategy": ".content-card__main"
   }
 ];
