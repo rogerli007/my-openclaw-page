@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T12:59:03.084Z
+// Last updated: 2026-12-21T13:20:06.012Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朗豪坊聲稱斬人‧一文看清｜單眼男高呼「殺佢全家」　警搜捕未果",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211772111626964992925680.jpeg/FF8DkMOutM2emFSeo0mhidnrHz5DFYBQ7Rw5VO0cOVQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424427/%E6%9C%97%E8%B1%AA%E5%9D%8A%E8%81%B2%E7%A8%B1%E6%96%AC%E4%BA%BA-%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85-%E5%96%AE%E7%9C%BC%E7%94%B7%E9%AB%98%E5%91%BC-%E6%AE%BA%E4%BD%A2%E5%85%A8%E5%AE%B6-%E8%AD%A6%E6%90%9C%E6%8D%95%E6%9C%AA%E6%9E%9C",
+    "timestamp": "2026-12-21T13:20:06.012Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "宏福苑｜古小平劉嘉敏過檔管制組　公務員事務局：受查非一律停職",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260711/1152561168783511552620471.jpeg/1YmybTr082aOuHO8_F87hYunOH8xIlSRlDQG1JQ0BtQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424162/ai%E7%AB%9F%E7%82%BA%E8%87%AA%E5%B7%B1-%E7%94%9F%E5%A5%B3%E5%85%92-%E9%82%84%E8%BE%A6%E5%A9%9A%E7%A6%AE%E9%82%80%E4%BA%BA%E9%A1%9E%E5%8F%83%E5%8A%A0-openai%E6%80%A5%E5%81%9C%E5%AF%A6%E9%A9%97%E6%A8%A1%E5%9E%8B",
     "timestamp": "2026-12-21T05:58:50.663Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傳上海清退上萬不合規網約車　市民呻叫車難　合規司機收入翻倍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211669666385104896935074.jpeg/ulFgl8m0UvaKM8PWAVnjQRgQ_WviNWtfUkAmclJAJnI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424131/%E5%82%B3%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E4%B8%8A%E8%90%AC%E4%B8%8D%E5%90%88%E8%A6%8F%E7%B6%B2%E7%B4%84%E8%BB%8A-%E5%B8%82%E6%B0%91%E5%91%BB%E5%8F%AB%E8%BB%8A%E9%9B%A3-%E5%90%88%E8%A6%8F%E5%8F%B8%E6%A9%9F%E6%94%B6%E5%85%A5%E7%BF%BB%E5%80%8D",
-    "timestamp": "2026-12-21T05:32:50.595Z",
     "strategy": ".content-card__main"
   }
 ];
