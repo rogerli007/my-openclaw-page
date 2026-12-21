@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T02:59:18.580Z
+// Last updated: 2026-12-21T03:36:11.177Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "她的引力劇情｜最新追劇日曆/更新時間+演員角色簡介",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210630449647325184928531.jpeg/IR-2j-cdgmBpSFnqSyV1upCNuflEzwqHpfRBmqX0QZo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423438/%E5%A5%B9%E7%9A%84%E5%BC%95%E5%8A%9B%E5%8A%87%E6%83%85-%E6%9C%80%E6%96%B0%E8%BF%BD%E5%8A%87%E6%97%A5%E6%9B%86-%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-%E6%BC%94%E5%93%A1%E8%A7%92%E8%89%B2%E7%B0%A1%E4%BB%8B",
+    "timestamp": "2026-12-21T03:36:11.177Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "觀塘翠屏邨老字號茶餐廳結業　網民交代原因　曝新茶記下月接棒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
     "timestamp": "2026-12-20T20:48:21.370Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒落淚談父子冷戰：打工存錢買機票",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998443317661696139540.jpeg/Qoq2NoIPhCJqWbaRp93LrSqhtaX1CmXL95G0CveRtAo",
-    "url": "https://www.hk01.com/01TV/60423737/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0-%E6%89%93%E5%B7%A5%E5%AD%98%E9%8C%A2%E8%B2%B7%E6%A9%9F%E7%A5%A8",
-    "timestamp": "2026-12-20T20:34:37.121Z",
     "strategy": ".content-card__main"
   }
 ];
