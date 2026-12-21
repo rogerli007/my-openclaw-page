@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T15:24:11.907Z
+// Last updated: 2026-12-21T15:58:58.652Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌醫院男病房出現水痘個案組群　3人確診",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260225/1103162237658730496659782.jpeg/bWRV9EcVDR2ocXptgGU6Y4vMOHipvBrvhsd1EZzHdRE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424439/%E8%91%B5%E6%B6%8C%E9%86%AB%E9%99%A2%E7%94%B7%E7%97%85%E6%88%BF%E5%87%BA%E7%8F%BE%E6%B0%B4%E7%97%98%E5%80%8B%E6%A1%88%E7%B5%84%E7%BE%A4-3%E4%BA%BA%E7%A2%BA%E8%A8%BA",
+    "timestamp": "2026-12-21T15:58:58.652Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "林鈺洧做侍應被當野狗呼喝　幫客人加水：好惡咁「咻咻」叫我行開",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211717812494536704758930.jpeg/Poz7VV5jmjImyVBq8QtOGqoshJAgZ3mpxhLvpMYS76Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424249/%E9%83%AD%E7%8F%AE%E6%96%87%E6%9C%AA%E5%A9%9A%E5%A4%ABice%E8%83%8C%E6%99%AF%E6%9B%9D%E5%85%89-35%E6%AD%B2%E7%B4%90%E7%B4%84%E9%AB%98%E5%AF%8C%E5%B8%A5%E5%B9%B4%E8%96%AA300%E8%90%AC%E7%82%BA%E9%9F%B3%E6%A8%82%E6%89%8D%E5%AD%90",
     "timestamp": "2026-12-21T09:23:35.738Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "連鎖台式餐廳「桂花小幸」感性告別　食客留言囑照顧水吧兩公仔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211650176133894144048526.png/0m8D8aYLoRXW7fMP1WeAExgj6kqjovG23gpyet4Kcno?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424152/%E9%80%A3%E9%8E%96%E5%8F%B0%E5%BC%8F%E9%A4%90%E5%BB%B3-%E6%A1%82%E8%8A%B1%E5%B0%8F%E5%B9%B8-%E6%84%9F%E6%80%A7%E5%91%8A%E5%88%A5-%E9%A3%9F%E5%AE%A2%E7%95%99%E8%A8%80%E5%9B%91%E7%85%A7%E9%A1%A7%E6%B0%B4%E5%90%A7%E5%85%A9%E5%85%AC%E4%BB%94",
-    "timestamp": "2026-12-21T08:59:03.524Z",
     "strategy": ".content-card__main"
   }
 ];
