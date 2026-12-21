@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T04:46:13.576Z
+// Last updated: 2026-12-21T04:59:26.968Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天文台料未凍完！周二分區9度　暖爐8大禁忌　放錯地方隨時火災",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211665282053967872860924.jpeg/A1YxvxDAUAeTqxGdsBMVx1ZB6l1dgyUSQMIpFUDCKRU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424135/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E6%9C%AA%E5%87%8D%E5%AE%8C-%E5%91%A8%E4%BA%8C%E5%88%86%E5%8D%809%E5%BA%A6-%E6%9A%96%E7%88%908%E5%A4%A7%E7%A6%81%E5%BF%8C-%E6%94%BE%E9%8C%AF%E5%9C%B0%E6%96%B9%E9%9A%A8%E6%99%82%E7%81%AB%E7%81%BD",
+    "timestamp": "2026-12-21T04:59:26.968Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跑馬地晉源街讓線路口2車相撞　嚴重損毀　3人輕傷清醒送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211563692567564288590364.jpeg/ZTlG9K0z3R_ega0DlKp3La-5fOXyAatkb2Z-fFVmfnw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424059/%E6%B4%AA%E6%B0%B4%E6%A9%8B2%E7%94%B7%E5%A5%B3%E6%8D%B1%E6%96%AC-%E8%B2%A0%E5%82%B7%E8%87%AA%E8%A1%8C%E5%88%B0%E9%86%AB%E9%99%A2%E6%B1%82%E9%86%AB-4%E5%88%80%E6%89%8B%E5%9C%A8%E9%80%83",
     "timestamp": "2026-12-20T22:20:38.161Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
-    "timestamp": "2026-12-20T22:00:08.011Z",
     "strategy": ".content-card__main"
   }
 ];
