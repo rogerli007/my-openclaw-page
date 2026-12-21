@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T06:57:49.541Z
+// Last updated: 2026-12-21T07:45:02.176Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超聖誕排名拆局　曼聯離安全線僅2分　快車期賽程左右榜尾形勢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211687473407594496638945.jpeg/0pH7BaMU0u4eqasvp4Op6tK_mBjBgwoDnhFG8J4RRvA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424125/%E8%8B%B1%E8%B6%85%E8%81%96%E8%AA%95%E6%8E%92%E5%90%8D%E6%8B%86%E5%B1%80-%E6%9B%BC%E8%81%AF%E9%9B%A2%E5%AE%89%E5%85%A8%E7%B7%9A%E5%83%852%E5%88%86-%E5%BF%AB%E8%BB%8A%E6%9C%9F%E8%B3%BD%E7%A8%8B%E5%B7%A6%E5%8F%B3%E6%A6%9C%E5%B0%BE%E5%BD%A2%E5%8B%A2",
+    "timestamp": "2026-12-21T07:45:02.176Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃仁勳答260次「不記得不知道」　英偉達法律總顧問卻盛讚好記性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211596069872340992543621.jpeg/5RAx_udVg1m5KpBQW_XMuDu_LZNPP4oF9pNsNPaTbDQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424063/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-21T00:38:49.869Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港讀碩士為何多內地生？港人嫌性價比低難回本　揭兩地不同考量",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230628/750721660218249216301297.jpeg/EX82leoGyX5_BYNHR8woIB6mwEylq7DO4wg41uMIONY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423234/%E9%A6%99%E6%B8%AF%E8%AE%80%E7%A2%A9%E5%A3%AB%E7%82%BA%E4%BD%95%E5%A4%9A%E5%85%A7%E5%9C%B0%E7%94%9F-%E6%B8%AF%E4%BA%BA%E5%AB%8C%E6%80%A7%E5%83%B9%E6%AF%94%E4%BD%8E%E9%9B%A3%E5%9B%9E%E6%9C%AC-%E6%8F%AD%E5%85%A9%E5%9C%B0%E4%B8%8D%E5%90%8C%E8%80%83%E9%87%8F",
-    "timestamp": "2026-12-21T00:01:37.331Z",
     "strategy": ".content-card__main"
   }
 ];
