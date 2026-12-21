@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T07:58:52.856Z
+// Last updated: 2026-12-21T08:24:29.421Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "名曲Can't Take My Eyes Off You原唱Frankie Valli逝世 享年92歲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211716216096296960386019.jpeg/-sBRXjGokUxEZgdeXh-G5JxUqoWuUJNbaop-A2qKfgM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60424251/%E5%90%8D%E6%9B%B2can-t-take-my-eyes-off-you%E5%8E%9F%E5%94%B1frankie-valli%E9%80%9D%E4%B8%96-%E4%BA%AB%E5%B9%B492%E6%AD%B2",
+    "timestamp": "2026-12-21T08:24:29.421Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新加坡擬必要時修法保護美晶片　尚穆根「大象草地論」喻中美夾縫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211408018516742144872593.png/DNGDszLbqI47SOJPvinNfVLlhhylwcNvQOMAokDjAKI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423887/%E5%86%AC%E6%97%A5%E5%BF%85%E6%8E%A85%E9%83%A8%E6%97%A5%E5%8A%87%E5%90%8D%E5%96%AE-%E5%9B%9B%E9%87%8D%E5%A5%8F-silent-%E7%8F%BE%E9%9B%AA%E6%99%AF%E8%88%87%E6%B2%BB%E7%99%92%E6%97%A5%E5%B8%B8",
     "timestamp": "2026-12-21T01:52:34.818Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬天穿襪睡覺好處多長者更適合　研究指入睡更快更熟　5類人不宜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204387431416074240621358.jpeg/YdepjAksCAuZ3TJWwYsqvFFEvDgeT54lDupfplTqX6Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60416748/%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A5%AA%E7%9D%A1%E8%A6%BA%E5%A5%BD%E8%99%95%E5%A4%9A%E9%95%B7%E8%80%85%E6%9B%B4%E9%81%A9%E5%90%88-%E7%A0%94%E7%A9%B6%E6%8C%87%E5%85%A5%E7%9D%A1%E6%9B%B4%E5%BF%AB%E6%9B%B4%E7%86%9F-5%E9%A1%9E%E4%BA%BA%E4%B8%8D%E5%AE%9C",
-    "timestamp": "2026-12-21T01:05:35.196Z",
     "strategy": ".content-card__main"
   }
 ];
