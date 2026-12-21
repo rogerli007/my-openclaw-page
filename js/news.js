@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T20:29:53.783Z
+// Last updated: 2026-12-21T20:45:15.236Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
+    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
+    "timestamp": "2026-12-21T20:45:15.236Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211804681290911744073426.jpeg/QdJKCKVujyUqCCGA62WiedO0AZQuW2vvAqVN0AKlTdA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424432/%E7%B4%90%E7%B4%84%E9%86%AB%E9%99%A2%E7%88%86%E8%A9%A6%E8%97%A5%E9%86%9C%E8%81%9E-46%E5%90%8D%E5%AD%95%E5%A9%A6%E6%B7%AA%E4%BA%BA%E9%AB%94%E8%A9%A6%E9%A9%97%E7%99%BD%E8%80%81%E9%BC%A0",
     "timestamp": "2026-12-21T14:59:06.088Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台父母炒股票虧損　竟對女兒說「賣身好過做補習」：供讀大學不易",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210597810127245312362407.jpeg/0GOpBiNnNYsEuP5TC7U9xvy9y6kW1Xi5i8veAovL3gI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423359/%E5%8F%B0%E7%88%B6%E6%AF%8D%E7%82%92%E8%82%A1%E7%A5%A8%E8%99%A7%E6%90%8D-%E7%AB%9F%E5%B0%8D%E5%A5%B3%E5%85%92%E8%AA%AA-%E8%B3%A3%E8%BA%AB%E5%A5%BD%E9%81%8E%E5%81%9A%E8%A3%9C%E7%BF%92-%E4%BE%9B%E8%AE%80%E5%A4%A7%E5%AD%B8%E4%B8%8D%E6%98%93",
-    "timestamp": "2026-12-21T14:46:15.311Z",
     "strategy": ".content-card__main"
   }
 ];
