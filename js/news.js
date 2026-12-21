@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T03:47:10.761Z
+// Last updated: 2026-12-21T03:59:13.453Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "湯令山Coliseum演唱會2027｜12.22終極公售搶票攻略｜座位表+連結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261103/1194237505952550912584260.jpeg/wSNu4rdPXjkxp_TBU4x-f3TQ87N3MjSGozkNSaM5DUk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60406465/%E6%B9%AF%E4%BB%A4%E5%B1%B1coliseum%E6%BC%94%E5%94%B1%E6%9C%832027-12-22%E7%B5%82%E6%A5%B5%E5%85%AC%E5%94%AE%E6%90%B6%E7%A5%A8%E6%94%BB%E7%95%A5-%E5%BA%A7%E4%BD%8D%E8%A1%A8-%E9%80%A3%E7%B5%90",
+    "timestamp": "2026-12-21T03:59:13.453Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紅顏薄命！經典87版《紅樓夢》晴雯飾演者安雯乳癌病逝　終年58歲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
     "timestamp": "2026-12-20T21:18:59.114Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "為節約能源　伊朗全國政府機構周二暫停辦公",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261123/1201577789434630144724916.jpeg/oPfck1KYLUvaF5-a_vLEmqsGfnQYve_8X6dZp1-nWac?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424056/%E7%82%BA%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90-%E4%BC%8A%E6%9C%97%E5%85%A8%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%A9%9F%E6%A7%8B%E5%91%A8%E4%BA%8C%E6%9A%AB%E5%81%9C%E8%BE%A6%E5%85%AC",
-    "timestamp": "2026-12-20T20:59:12.724Z",
     "strategy": ".content-card__main"
   }
 ];
