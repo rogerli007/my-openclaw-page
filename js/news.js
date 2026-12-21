@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T22:44:57.320Z
+// Last updated: 2026-12-21T22:59:06.845Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普簽署公告　對進口無煙煤加徵100%關稅",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211933815027535872478506.jpeg/H6dGtBGSQFbTe1_tJsSqEVxKJ8PxWPRcnbvwNJ278DQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424459/%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2%E5%85%AC%E5%91%8A-%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%84%A1%E7%85%99%E7%85%A4%E5%8A%A0%E5%BE%B5100-%E9%97%9C%E7%A8%85",
+    "timestamp": "2026-12-21T22:59:06.845Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華低調娶朱麗蒨廿載終獲大平反　驚揭一大苦衷：低調不是壞事",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000621889490944912086.jpeg/P21ovjsahVzcN8G291lUhWDcGqrysczV0U8GAtFPBgI",
     "url": "https://www.hk01.com/01TV/60423741/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E8%A6%AA%E5%98%B4%E7%A1%AC%E5%BF%83%E8%BB%9F-%E6%98%8E%E7%99%BD%E7%88%B6%E8%A6%AA%E6%98%AF%E5%BF%83%E8%A3%A1%E6%94%AF%E6%8C%81",
     "timestamp": "2026-12-21T17:18:11.368Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳欣健被問郭珮文媽咪係咪前度　急否認曾拍拖：使唔使驗血？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211743886108528640247105.jpeg/snmvNcmfEpm30rB9QWne5kgx1PazDmOayiUeZuwlHmY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424371/%E9%99%B3%E6%AC%A3%E5%81%A5%E8%A2%AB%E5%95%8F%E9%83%AD%E7%8F%AE%E6%96%87%E5%AA%BD%E5%92%AA%E4%BF%82%E5%92%AA%E5%89%8D%E5%BA%A6-%E6%80%A5%E5%90%A6%E8%AA%8D%E6%9B%BE%E6%8B%8D%E6%8B%96-%E4%BD%BF%E5%94%94%E4%BD%BF%E9%A9%97%E8%A1%80",
-    "timestamp": "2026-12-21T16:45:54.263Z",
     "strategy": ".content-card__main"
   }
 ];
