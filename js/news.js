@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T11:18:33.406Z
+// Last updated: 2026-12-21T11:45:24.348Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "想買36元杜拜朱古力遭曖昧男斥：不會過生活　女生瞬間冷卻求斬纜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261028/1192177439376150528714205.jpeg/uzOW8Jb4TijpATR013ebobn_edu2TnP3R7CpEkewqRI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60404553/%E6%83%B3%E8%B2%B736%E5%85%83%E6%9D%9C%E6%8B%9C%E6%9C%B1%E5%8F%A4%E5%8A%9B%E9%81%AD%E6%9B%96%E6%98%A7%E7%94%B7%E6%96%A5-%E4%B8%8D%E6%9C%83%E9%81%8E%E7%94%9F%E6%B4%BB-%E5%A5%B3%E7%94%9F%E7%9E%AC%E9%96%93%E5%86%B7%E5%8D%BB%E6%B1%82%E6%96%AC%E7%BA%9C",
+    "timestamp": "2026-12-21T11:45:24.348Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭珮文力證「最強Body」百分百純天然　不介意靠身材成為賣點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211656895731863552284907.jpeg/eZMaFHjQcoxP2i0FCDi-OpwxXW3oJzgB2GIdK9hiHSs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424121/bts%E5%90%89%E9%9A%86%E5%9D%A1%E6%BC%94%E5%94%B1%E6%9C%83%E7%96%91%E7%88%86%E6%B5%81%E6%84%9F-%E8%A7%80%E7%9C%BE%E5%85%AC%E9%96%8B%E5%BA%A7%E4%BD%8D%E8%BF%BD%E8%B9%A4-%E6%96%B0%E5%86%A0%E6%B5%81%E6%84%9F%E9%BB%9E%E6%A8%A3%E5%88%86",
     "timestamp": "2026-12-21T04:34:10.307Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宏福苑｜古小平劉嘉敏過檔新管制組　議員批公眾觀感差打擊信心",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202732496136310784854169.jpeg/PCjaxrdQXY5wXV4zepkjf3Kvazp-R0xI5rnYrea52K0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424070/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E6%96%B0%E7%AE%A1%E5%88%B6%E7%B5%84-%E8%AD%B0%E5%93%A1%E6%89%B9%E5%85%AC%E7%9C%BE%E8%A7%80%E6%84%9F%E5%B7%AE%E6%89%93%E6%93%8A%E4%BF%A1%E5%BF%83",
-    "timestamp": "2026-12-21T04:22:04.355Z",
     "strategy": ".content-card__main"
   }
 ];
