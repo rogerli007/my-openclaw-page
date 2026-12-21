@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T08:24:29.421Z
+// Last updated: 2026-12-21T08:38:23.362Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "MSI Prestige N16 Flip AI+評測｜128GB RAM　AI創作打機一機包辦",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211659808327864320036194.png/9M5_sGGW8OaJqV-7P6Xr5bECHdrbfT2SsMt8YLDLfGA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60421586/msi-prestige-n16-flip-ai-%E8%A9%95%E6%B8%AC-128gb-ram-ai%E5%89%B5%E4%BD%9C%E6%89%93%E6%A9%9F%E4%B8%80%E6%A9%9F%E5%8C%85%E8%BE%A6",
+    "timestamp": "2026-12-21T08:38:23.362Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "名曲Can't Take My Eyes Off You原唱Frankie Valli逝世 享年92歲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/3843053/org/b75db1f1e16c8a8d653d839248e40fee.jpg/HNBIZX8f0xDnEQG3GmJMA5NrkFkq9ueFwY--hMGPvoQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424065/%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9B%BE%E8%B7%8C%E7%A9%BF%E9%9B%B6%E5%BA%A6-%E8%8C%B6%E6%B0%B4%E4%BA%AD%E9%80%A3%E5%A7%90%E7%85%A7%E9%96%8B%E6%AA%94-%E5%B1%B1%E5%8F%8B%E5%87%8D%E5%88%B0%E6%89%8B%E8%85%AB%E5%80%9F%E9%9B%BB%E9%A3%AF%E7%85%B2%E6%9A%96%E6%89%8B",
     "timestamp": "2026-12-21T02:03:36.227Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬日必推5部日劇名單｜《四重奏》、《silent》現雪景與治癒日常",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211408018516742144872593.png/DNGDszLbqI47SOJPvinNfVLlhhylwcNvQOMAokDjAKI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423887/%E5%86%AC%E6%97%A5%E5%BF%85%E6%8E%A85%E9%83%A8%E6%97%A5%E5%8A%87%E5%90%8D%E5%96%AE-%E5%9B%9B%E9%87%8D%E5%A5%8F-silent-%E7%8F%BE%E9%9B%AA%E6%99%AF%E8%88%87%E6%B2%BB%E7%99%92%E6%97%A5%E5%B8%B8",
-    "timestamp": "2026-12-21T01:52:34.818Z",
     "strategy": ".content-card__main"
   }
 ];
