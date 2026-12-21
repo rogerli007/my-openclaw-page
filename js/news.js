@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T01:05:35.196Z
+// Last updated: 2026-12-21T01:52:34.818Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬日必推5部日劇名單｜《四重奏》、《silent》現雪景與治癒日常",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211408018516742144872593.png/DNGDszLbqI47SOJPvinNfVLlhhylwcNvQOMAokDjAKI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60423887/%E5%86%AC%E6%97%A5%E5%BF%85%E6%8E%A85%E9%83%A8%E6%97%A5%E5%8A%87%E5%90%8D%E5%96%AE-%E5%9B%9B%E9%87%8D%E5%A5%8F-silent-%E7%8F%BE%E9%9B%AA%E6%99%AF%E8%88%87%E6%B2%BB%E7%99%92%E6%97%A5%E5%B8%B8",
+    "timestamp": "2026-12-21T01:52:34.818Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬天穿襪睡覺好處多長者更適合　研究指入睡更快更熟　5類人不宜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
     "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
     "timestamp": "2026-12-20T19:30:19.711Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港鐵上水站垃圾桶起火　多人合力倒水　的士司機幫手獲讚｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211507491515404288829560.jpeg/ch9n_s0-ZedV3Me31bC7Cv9yrGNqasHG-H-PE_h_jxM",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424051/%E6%B8%AF%E9%90%B5%E4%B8%8A%E6%B0%B4%E7%AB%99%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E5%80%92%E6%B0%B4-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%B9%AB%E6%89%8B%E7%8D%B2%E8%AE%9A-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-20T19:01:22.364Z",
     "strategy": ".content-card__main"
   }
 ];
