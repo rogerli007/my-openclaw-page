@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T15:58:58.652Z
+// Last updated: 2026-12-21T16:20:35.513Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門富泰商場酒樓疑爆爭執　經理怒追出店爆粗理論　同事拉住勸阻",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211835312628568064930812.png/i9994jGr38FnfyiGO1G6DV5dRTBu4FDNNYYI_DWGCPw",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424443/%E5%B1%AF%E9%96%80%E5%AF%8C%E6%B3%B0%E5%95%86%E5%A0%B4%E9%85%92%E6%A8%93%E7%96%91%E7%88%86%E7%88%AD%E5%9F%B7-%E7%B6%93%E7%90%86%E6%80%92%E8%BF%BD%E5%87%BA%E5%BA%97%E7%88%86%E7%B2%97%E7%90%86%E8%AB%96-%E5%90%8C%E4%BA%8B%E6%8B%89%E4%BD%8F%E5%8B%B8%E9%98%BB",
+    "timestamp": "2026-12-21T16:20:35.513Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌醫院男病房出現水痘個案組群　3人確診",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211728604233207808864971.jpeg/8ab_d9q6t76BlmE_Vgc_9nTyalxnHVEgGfV4iBn1eIg",
     "url": "https://www.hk01.com/01TV/60424330/%E9%81%95%E6%B3%8A%E5%AF%AB%E7%B4%99%E6%B1%82%E6%83%85%E7%84%A1%E7%94%A8-%E5%8F%B8%E6%A9%9F1%E5%A4%A9%E5%85%A7%E7%A1%AC%E9%A3%9F3%E5%BC%B5%E5%91%8A%E7%A5%A8-%E6%80%92%E8%BD%9F-%E5%BB%BF%E5%88%86%E9%90%98%E6%8A%84%E5%A4%9A%E5%BC%B5",
     "timestamp": "2026-12-21T09:36:28.047Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭珮文未婚夫Ice背景曝光　35歲紐約高富帥年薪300萬為音樂才子",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211717812494536704758930.jpeg/Poz7VV5jmjImyVBq8QtOGqoshJAgZ3mpxhLvpMYS76Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424249/%E9%83%AD%E7%8F%AE%E6%96%87%E6%9C%AA%E5%A9%9A%E5%A4%ABice%E8%83%8C%E6%99%AF%E6%9B%9D%E5%85%89-35%E6%AD%B2%E7%B4%90%E7%B4%84%E9%AB%98%E5%AF%8C%E5%B8%A5%E5%B9%B4%E8%96%AA300%E8%90%AC%E7%82%BA%E9%9F%B3%E6%A8%82%E6%89%8D%E5%AD%90",
-    "timestamp": "2026-12-21T09:23:35.738Z",
     "strategy": ".content-card__main"
   }
 ];
