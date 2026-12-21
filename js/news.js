@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T11:59:15.910Z
+// Last updated: 2026-12-21T12:23:50.276Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins演唱會｜蔡卓妍罕公開放閃主動攬實老公　Elvis晚晚台下撐場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211749206776090624930185.jpeg/duhKnhaxdDFOpwpHDq7MrarJFEvRV-60hdYFgIXWBYA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424315/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E8%94%A1%E5%8D%93%E5%A6%8D%E7%BD%95%E5%85%AC%E9%96%8B%E6%94%BE%E9%96%83%E4%B8%BB%E5%8B%95%E6%94%AC%E5%AF%A6%E8%80%81%E5%85%AC-elvis%E6%99%9A%E6%99%9A%E5%8F%B0%E4%B8%8B%E6%92%90%E5%A0%B4",
+    "timestamp": "2026-12-21T12:23:50.276Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳奕迅同陳康堤合唱《我杯茶》　愛女貼心抹嘴邊麵包碎冧爆全場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211665282053967872860924.jpeg/A1YxvxDAUAeTqxGdsBMVx1ZB6l1dgyUSQMIpFUDCKRU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424135/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E6%9C%AA%E5%87%8D%E5%AE%8C-%E5%91%A8%E4%BA%8C%E5%88%86%E5%8D%809%E5%BA%A6-%E6%9A%96%E7%88%908%E5%A4%A7%E7%A6%81%E5%BF%8C-%E6%94%BE%E9%8C%AF%E5%9C%B0%E6%96%B9%E9%9A%A8%E6%99%82%E7%81%AB%E7%81%BD",
     "timestamp": "2026-12-21T04:59:26.968Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跑馬地晉源街讓線路口2車相撞　嚴重損毀　3人輕傷清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211656459545219072409861.png/cudb-8VXUGdiixkGfnCB-M5Odu_zVchZOcK1DDnCtQw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424160/%E8%B7%91%E9%A6%AC%E5%9C%B0%E6%99%89%E6%BA%90%E8%A1%97%E8%AE%93%E7%B7%9A%E8%B7%AF%E5%8F%A32%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%9A%B4%E9%87%8D%E6%90%8D%E6%AF%80-3%E4%BA%BA%E8%BC%95%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-21T04:46:13.576Z",
     "strategy": ".content-card__main"
   }
 ];
