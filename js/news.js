@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T01:52:34.818Z
+// Last updated: 2026-12-21T02:03:36.227Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大帽山曾跌穿零度　茶水亭連姐照開檔：山友凍到手腫借電飯煲暖手",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3843053/org/b75db1f1e16c8a8d653d839248e40fee.jpg/HNBIZX8f0xDnEQG3GmJMA5NrkFkq9ueFwY--hMGPvoQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424065/%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9B%BE%E8%B7%8C%E7%A9%BF%E9%9B%B6%E5%BA%A6-%E8%8C%B6%E6%B0%B4%E4%BA%AD%E9%80%A3%E5%A7%90%E7%85%A7%E9%96%8B%E6%AA%94-%E5%B1%B1%E5%8F%8B%E5%87%8D%E5%88%B0%E6%89%8B%E8%85%AB%E5%80%9F%E9%9B%BB%E9%A3%AF%E7%85%B2%E6%9A%96%E6%89%8B",
+    "timestamp": "2026-12-21T02:03:36.227Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬日必推5部日劇名單｜《四重奏》、《silent》現雪景與治癒日常",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
     "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
     "timestamp": "2026-12-20T19:44:59.146Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒回港追夢遭爸爸反對：兩父子冷戰一年互較勁",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
-    "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
-    "timestamp": "2026-12-20T19:30:19.711Z",
     "strategy": ".content-card__main"
   }
 ];
