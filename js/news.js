@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T23:18:31.041Z
+// Last updated: 2026-12-21T23:29:34.418Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
+    "timestamp": "2026-12-21T23:29:34.418Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "61歲邵卓堯與愛女團聚激曬餅印樣！長腿大女罕曝光與繼母相處融洽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20210417/460183416252403712193458.jpeg/hFPtNjFeM1Vg9xQGC_b0GqsH5WbRMuUgWIilMliIpTI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424446/%E8%B2%9D%E9%AD%AF%E7%89%B9%E5%A4%A7%E7%88%86%E7%82%B8-%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%B3%95%E5%AE%98%E6%8F%90%E8%B5%B7%E8%A8%B4%E6%9B%B8-%E5%90%91%E5%89%8D%E7%B8%BD%E7%90%86%E8%BF%AA%E4%BA%9E%E5%8D%9C%E7%AD%89%E7%B0%BD%E7%99%BC%E9%80%AE%E6%8D%95%E4%BB%A4",
     "timestamp": "2026-12-21T17:40:02.832Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "小蠔灣O·PARK1火警無人傷　周二恢復接收廚餘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211835237693132800150372.jpeg/rT2UImUF4PqMEmrEK-oeRN_6NbAhNaLvy3LyFMty8hQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424442/%E5%B0%8F%E8%A0%94%E7%81%A3o-park1%E7%81%AB%E8%AD%A6%E7%84%A1%E4%BA%BA%E5%82%B7-%E5%91%A8%E4%BA%8C%E6%81%A2%E5%BE%A9%E6%8E%A5%E6%94%B6%E5%BB%9A%E9%A4%98",
-    "timestamp": "2026-12-21T17:29:34.448Z",
     "strategy": ".content-card__main"
   }
 ];
