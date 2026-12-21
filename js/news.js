@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T04:22:04.355Z
+// Last updated: 2026-12-21T04:34:10.307Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "BTS吉隆坡演唱會疑爆流感！觀眾公開座位追蹤 新冠流感點樣分？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211656895731863552284907.jpeg/eZMaFHjQcoxP2i0FCDi-OpwxXW3oJzgB2GIdK9hiHSs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424121/bts%E5%90%89%E9%9A%86%E5%9D%A1%E6%BC%94%E5%94%B1%E6%9C%83%E7%96%91%E7%88%86%E6%B5%81%E6%84%9F-%E8%A7%80%E7%9C%BE%E5%85%AC%E9%96%8B%E5%BA%A7%E4%BD%8D%E8%BF%BD%E8%B9%A4-%E6%96%B0%E5%86%A0%E6%B5%81%E6%84%9F%E9%BB%9E%E6%A8%A3%E5%88%86",
+    "timestamp": "2026-12-21T04:34:10.307Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "宏福苑｜古小平劉嘉敏過檔新管制組　議員批公眾觀感差打擊信心",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
     "timestamp": "2026-12-20T21:46:04.355Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯2:3負阿仙奴  90年來首包尾過聖誕  普帥深信不會降班",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211549463600959488479683.jpeg/e2jaaoK7kcLjyyKpI6f-5Pjqyz9XoEYVcox9f3KMfX8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424057/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-3%E8%B2%A0%E9%98%BF%E4%BB%99%E5%A5%B4-90%E5%B9%B4%E4%BE%86%E9%A6%96%E5%8C%85%E5%B0%BE%E9%81%8E%E8%81%96%E8%AA%95-%E6%99%AE%E5%B8%A5%E6%B7%B1%E4%BF%A1%E4%B8%8D%E6%9C%83%E9%99%8D%E7%8F%AD",
-    "timestamp": "2026-12-20T21:29:46.044Z",
     "strategy": ".content-card__main"
   }
 ];
