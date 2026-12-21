@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T02:37:04.576Z
+// Last updated: 2026-12-21T02:59:18.580Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "觀塘翠屏邨老字號茶餐廳結業　網民交代原因　曝新茶記下月接棒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211625752361963520369071.jpeg/79cmvqAcQeHu7s9CgdbODO8MWnv3K6aDVcLtNlXC7TY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424090/%E8%A7%80%E5%A1%98%E7%BF%A0%E5%B1%8F%E9%82%A8%E8%80%81%E5%AD%97%E8%99%9F%E8%8C%B6%E9%A4%90%E5%BB%B3%E7%B5%90%E6%A5%AD-%E7%B6%B2%E6%B0%91%E4%BA%A4%E4%BB%A3%E5%8E%9F%E5%9B%A0-%E6%9B%9D%E6%96%B0%E8%8C%B6%E8%A8%98%E4%B8%8B%E6%9C%88%E6%8E%A5%E6%A3%92",
+    "timestamp": "2026-12-21T02:59:18.580Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "洪荒泳將傅園慧轉型教書　講台教蝶泳「Wave」翻紅　課堂一位難求",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998443317661696139540.jpeg/Qoq2NoIPhCJqWbaRp93LrSqhtaX1CmXL95G0CveRtAo",
     "url": "https://www.hk01.com/01TV/60423737/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0-%E6%89%93%E5%B7%A5%E5%AD%98%E9%8C%A2%E8%B2%B7%E6%A9%9F%E7%A5%A8",
     "timestamp": "2026-12-20T20:34:37.121Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒落淚談父子冷戰：打工存錢買機票",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998443317661696139540.jpeg/Qoq2NoIPhCJqWbaRp93LrSqhtaX1CmXL95G0CveRtAo",
-    "url": "https://www.hk01.com/01TV/60423737/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0-%E6%89%93%E5%B7%A5%E5%AD%98%E9%8C%A2%E8%B2%B7%E6%A9%9F%E7%A5%A8",
-    "timestamp": "2026-12-20T20:22:52.245Z",
     "strategy": ".content-card__main"
   }
 ];
