@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T07:45:02.176Z
+// Last updated: 2026-12-21T07:58:52.856Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新加坡擬必要時修法保護美晶片　尚穆根「大象草地論」喻中美夾縫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/3253164/org/6f518b4799a0db9d17797c45e6a5eef6.jpg/usSySfIsEZb_UbPGLehssvHTtzw8C464fnmz7H55s-w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424260/%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%93%AC%E5%BF%85%E8%A6%81%E6%99%82%E4%BF%AE%E6%B3%95%E4%BF%9D%E8%AD%B7%E7%BE%8E%E6%99%B6%E7%89%87-%E5%B0%9A%E7%A9%86%E6%A0%B9-%E5%A4%A7%E8%B1%A1%E8%8D%89%E5%9C%B0%E8%AB%96-%E5%96%BB%E4%B8%AD%E7%BE%8E%E5%A4%BE%E7%B8%AB",
+    "timestamp": "2026-12-21T07:58:52.856Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超聖誕排名拆局　曼聯離安全線僅2分　快車期賽程左右榜尾形勢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204387431416074240621358.jpeg/YdepjAksCAuZ3TJWwYsqvFFEvDgeT54lDupfplTqX6Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60416748/%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A5%AA%E7%9D%A1%E8%A6%BA%E5%A5%BD%E8%99%95%E5%A4%9A%E9%95%B7%E8%80%85%E6%9B%B4%E9%81%A9%E5%90%88-%E7%A0%94%E7%A9%B6%E6%8C%87%E5%85%A5%E7%9D%A1%E6%9B%B4%E5%BF%AB%E6%9B%B4%E7%86%9F-5%E9%A1%9E%E4%BA%BA%E4%B8%8D%E5%AE%9C",
     "timestamp": "2026-12-21T01:05:35.196Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命｜屯門工廈男子墮樓　當場不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211596069872340992543621.jpeg/5RAx_udVg1m5KpBQW_XMuDu_LZNPP4oF9pNsNPaTbDQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424063/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-21T00:38:49.869Z",
     "strategy": ".content-card__main"
   }
 ];
