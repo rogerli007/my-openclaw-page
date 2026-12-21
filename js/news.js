@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T17:59:06.585Z
+// Last updated: 2026-12-21T18:21:27.666Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
+    "timestamp": "2026-12-21T18:21:27.666Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "貝魯特大爆炸｜黎巴嫩法官提起訴書　向前總理迪亞卜等簽發逮捕令",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211766769811722240924651.jpeg/ICdKatpGlCjU5iCnkxs97Wjja3cnMY_lG5mPuhuZj7o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60424384/%E9%99%B3%E5%A5%95%E8%BF%85%E5%90%8C%E9%99%B3%E5%BA%B7%E5%A0%A4%E5%90%88%E5%94%B1-%E6%88%91%E6%9D%AF%E8%8C%B6-%E6%84%9B%E5%A5%B3%E8%B2%BC%E5%BF%83%E6%8A%B9%E5%98%B4%E9%82%8A%E9%BA%B5%E5%8C%85%E7%A2%8E%E5%86%A7%E7%88%86%E5%85%A8%E5%A0%B4",
     "timestamp": "2026-12-21T11:59:15.910Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "想買36元杜拜朱古力遭曖昧男斥：不會過生活　女生瞬間冷卻求斬纜",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261028/1192177439376150528714205.jpeg/uzOW8Jb4TijpATR013ebobn_edu2TnP3R7CpEkewqRI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60404553/%E6%83%B3%E8%B2%B736%E5%85%83%E6%9D%9C%E6%8B%9C%E6%9C%B1%E5%8F%A4%E5%8A%9B%E9%81%AD%E6%9B%96%E6%98%A7%E7%94%B7%E6%96%A5-%E4%B8%8D%E6%9C%83%E9%81%8E%E7%94%9F%E6%B4%BB-%E5%A5%B3%E7%94%9F%E7%9E%AC%E9%96%93%E5%86%B7%E5%8D%BB%E6%B1%82%E6%96%AC%E7%BA%9C",
-    "timestamp": "2026-12-21T11:45:24.348Z",
     "strategy": ".content-card__main"
   }
 ];
