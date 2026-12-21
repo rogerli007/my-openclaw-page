@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T08:38:23.362Z
+// Last updated: 2026-12-21T08:59:03.524Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "連鎖台式餐廳「桂花小幸」感性告別　食客留言囑照顧水吧兩公仔",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211650176133894144048526.png/0m8D8aYLoRXW7fMP1WeAExgj6kqjovG23gpyet4Kcno?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424152/%E9%80%A3%E9%8E%96%E5%8F%B0%E5%BC%8F%E9%A4%90%E5%BB%B3-%E6%A1%82%E8%8A%B1%E5%B0%8F%E5%B9%B8-%E6%84%9F%E6%80%A7%E5%91%8A%E5%88%A5-%E9%A3%9F%E5%AE%A2%E7%95%99%E8%A8%80%E5%9B%91%E7%85%A7%E9%A1%A7%E6%B0%B4%E5%90%A7%E5%85%A9%E5%85%AC%E4%BB%94",
+    "timestamp": "2026-12-21T08:59:03.524Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "MSI Prestige N16 Flip AI+評測｜128GB RAM　AI創作打機一機包辦",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211627840043225088198037.jpeg/ESvFnxxuOQHegOE-6Z3n_NqUG00zZMUQOmWYUDplmFA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424095/%E5%A4%9A%E5%9C%96-%E5%BB%A3%E5%B7%9E%E7%8F%BE-%E5%86%B0%E6%8E%9B%E9%9C%A7%E5%87%87-%E7%B5%95%E7%BE%8E%E6%99%AF%E8%89%B2-%E5%B8%82%E6%B0%91%E4%B8%8D%E5%87%BA%E5%B8%82%E7%9C%8B%E5%88%B0%E9%9B%AA%E5%9C%8B%E9%A2%A8%E5%85%89",
     "timestamp": "2026-12-21T02:23:32.885Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大帽山曾跌穿零度　茶水亭連姐照開檔：山友凍到手腫借電飯煲暖手",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/3843053/org/b75db1f1e16c8a8d653d839248e40fee.jpg/HNBIZX8f0xDnEQG3GmJMA5NrkFkq9ueFwY--hMGPvoQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424065/%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9B%BE%E8%B7%8C%E7%A9%BF%E9%9B%B6%E5%BA%A6-%E8%8C%B6%E6%B0%B4%E4%BA%AD%E9%80%A3%E5%A7%90%E7%85%A7%E9%96%8B%E6%AA%94-%E5%B1%B1%E5%8F%8B%E5%87%8D%E5%88%B0%E6%89%8B%E8%85%AB%E5%80%9F%E9%9B%BB%E9%A3%AF%E7%85%B2%E6%9A%96%E6%89%8B",
-    "timestamp": "2026-12-21T02:03:36.227Z",
     "strategy": ".content-card__main"
   }
 ];
