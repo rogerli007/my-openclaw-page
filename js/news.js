@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-20T23:46:36.207Z
+// Last updated: 2026-12-21T00:01:37.331Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港讀碩士為何多內地生？港人嫌性價比低難回本　揭兩地不同考量",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230628/750721660218249216301297.jpeg/EX82leoGyX5_BYNHR8woIB6mwEylq7DO4wg41uMIONY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423234/%E9%A6%99%E6%B8%AF%E8%AE%80%E7%A2%A9%E5%A3%AB%E7%82%BA%E4%BD%95%E5%A4%9A%E5%85%A7%E5%9C%B0%E7%94%9F-%E6%B8%AF%E4%BA%BA%E5%AB%8C%E6%80%A7%E5%83%B9%E6%AF%94%E4%BD%8E%E9%9B%A3%E5%9B%9E%E6%9C%AC-%E6%8F%AD%E5%85%A9%E5%9C%B0%E4%B8%8D%E5%90%8C%E8%80%83%E9%87%8F",
+    "timestamp": "2026-12-21T00:01:37.331Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "女神配對計劃2｜俞可程再強調一直單身　撰長文交代早前沉默原因",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211504605901361152785213.jpeg/_c9SEh6FT1ZAHXmM9N5yqeG8eYOCHkX3eg2b7XoNm-0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424045/%E5%A5%B3%E7%A5%9E2-%E9%83%AD%E7%8F%AE%E6%96%87%E7%8D%B2ice%E6%B1%82%E5%A9%9A%E6%99%92%E9%80%BE3%E5%8D%A1%E9%91%BD%E6%88%92-%E8%A8%88%E5%8A%83%E4%B8%80%E8%87%B3%E5%85%A9%E5%B9%B4%E5%85%A7%E6%B8%AF%E7%BE%8E%E6%93%BA%E9%85%92",
     "timestamp": "2026-12-20T18:20:55.091Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警拉封鎖線人車禁上大帽山　市民遭勸喻離開　估計：結霜機會不高",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211494622086303744693521.jpeg/E2BVA9KjrzcRHQpY15dDvXRdBNKcDSXcmV-SzKNfksw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424042/%E8%AD%A6%E6%8B%89%E5%B0%81%E9%8E%96%E7%B7%9A%E4%BA%BA%E8%BB%8A%E7%A6%81%E4%B8%8A%E5%A4%A7%E5%B8%BD%E5%B1%B1-%E5%B8%82%E6%B0%91%E9%81%AD%E5%8B%B8%E5%96%BB%E9%9B%A2%E9%96%8B-%E4%BC%B0%E8%A8%88-%E7%B5%90%E9%9C%9C%E6%A9%9F%E6%9C%83%E4%B8%8D%E9%AB%98",
-    "timestamp": "2026-12-20T17:59:01.357Z",
     "strategy": ".content-card__main"
   }
 ];
