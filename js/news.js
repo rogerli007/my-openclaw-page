@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T04:59:26.968Z
+// Last updated: 2026-12-21T05:21:05.082Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "1個月港元拆息升穿4厘　創近20個月新高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211664730620432384619082.jpeg/n_Yz_gtVUj3Ma4I-naG3DhIbZUkPoTsNk9rf3ZPa390?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424168/1%E5%80%8B%E6%9C%88%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E5%8D%87%E7%A9%BF4%E5%8E%98-%E5%89%B5%E8%BF%9120%E5%80%8B%E6%9C%88%E6%96%B0%E9%AB%98",
+    "timestamp": "2026-12-21T05:21:05.082Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天文台料未凍完！周二分區9度　暖爐8大禁忌　放錯地方隨時火災",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211393063511920640637891.jpeg/MdlTDb5qoLQwvGgPZ0DLYQMYoxMW3LbtpYm4EKWJuBA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423981/%E6%85%88%E9%9B%B2%E5%B1%B1%E5%8D%81%E4%B8%89%E5%A4%AA%E4%BF%9D-%E9%99%B3%E6%85%8E%E8%8A%9D%E8%B8%A2%E7%88%86%E5%8A%88%E5%8F%8B%E7%A7%98%E5%B9%95-%E6%8F%AD%E6%99%9A%E5%B9%B4%E7%94%9F%E6%B4%BB-%E5%B9%B8%E7%A6%8F%E5%88%B0%E7%AA%92%E6%81%AF",
     "timestamp": "2026-12-20T22:46:48.752Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "洪水橋2男女捱斬　負傷自行到醫院求醫　4刀手在逃",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211563692567564288590364.jpeg/ZTlG9K0z3R_ega0DlKp3La-5fOXyAatkb2Z-fFVmfnw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424059/%E6%B4%AA%E6%B0%B4%E6%A9%8B2%E7%94%B7%E5%A5%B3%E6%8D%B1%E6%96%AC-%E8%B2%A0%E5%82%B7%E8%87%AA%E8%A1%8C%E5%88%B0%E9%86%AB%E9%99%A2%E6%B1%82%E9%86%AB-4%E5%88%80%E6%89%8B%E5%9C%A8%E9%80%83",
-    "timestamp": "2026-12-20T22:20:38.161Z",
     "strategy": ".content-card__main"
   }
 ];
