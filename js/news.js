@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T05:21:05.082Z
+// Last updated: 2026-12-21T05:32:50.595Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳上海清退上萬不合規網約車　市民呻叫車難　合規司機收入翻倍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211669666385104896935074.jpeg/ulFgl8m0UvaKM8PWAVnjQRgQ_WviNWtfUkAmclJAJnI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424131/%E5%82%B3%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E4%B8%8A%E8%90%AC%E4%B8%8D%E5%90%88%E8%A6%8F%E7%B6%B2%E7%B4%84%E8%BB%8A-%E5%B8%82%E6%B0%91%E5%91%BB%E5%8F%AB%E8%BB%8A%E9%9B%A3-%E5%90%88%E8%A6%8F%E5%8F%B8%E6%A9%9F%E6%94%B6%E5%85%A5%E7%BF%BB%E5%80%8D",
+    "timestamp": "2026-12-21T05:32:50.595Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "1個月港元拆息升穿4厘　創近20個月新高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211393063511920640637891.jpeg/MdlTDb5qoLQwvGgPZ0DLYQMYoxMW3LbtpYm4EKWJuBA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423981/%E6%85%88%E9%9B%B2%E5%B1%B1%E5%8D%81%E4%B8%89%E5%A4%AA%E4%BF%9D-%E9%99%B3%E6%85%8E%E8%8A%9D%E8%B8%A2%E7%88%86%E5%8A%88%E5%8F%8B%E7%A7%98%E5%B9%95-%E6%8F%AD%E6%99%9A%E5%B9%B4%E7%94%9F%E6%B4%BB-%E5%B9%B8%E7%A6%8F%E5%88%B0%E7%AA%92%E6%81%AF",
     "timestamp": "2026-12-20T22:59:56.960Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《慈雲山十三太保》陳慎芝踢爆黑幫劈友內幕　揭晚年：幸福到窒息",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211393063511920640637891.jpeg/MdlTDb5qoLQwvGgPZ0DLYQMYoxMW3LbtpYm4EKWJuBA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423981/%E6%85%88%E9%9B%B2%E5%B1%B1%E5%8D%81%E4%B8%89%E5%A4%AA%E4%BF%9D-%E9%99%B3%E6%85%8E%E8%8A%9D%E8%B8%A2%E7%88%86%E5%8A%88%E5%8F%8B%E7%A7%98%E5%B9%95-%E6%8F%AD%E6%99%9A%E5%B9%B4%E7%94%9F%E6%B4%BB-%E5%B9%B8%E7%A6%8F%E5%88%B0%E7%AA%92%E6%81%AF",
-    "timestamp": "2026-12-20T22:46:48.752Z",
     "strategy": ".content-card__main"
   }
 ];
