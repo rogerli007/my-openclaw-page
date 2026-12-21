@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T22:18:43.814Z
+// Last updated: 2026-12-21T22:44:57.320Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華低調娶朱麗蒨廿載終獲大平反　驚揭一大苦衷：低調不是壞事",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211816599334424576143250.jpeg/n8fKrpmu1LUMz0kIbb2OF4KrKcTPfcnMdK-eFHSvnhQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424298/%E5%8A%89%E5%BE%B7%E8%8F%AF%E4%BD%8E%E8%AA%BF%E5%A8%B6%E6%9C%B1%E9%BA%97%E8%92%A8%E5%BB%BF%E8%BC%89%E7%B5%82%E7%8D%B2%E5%A4%A7%E5%B9%B3%E5%8F%8D-%E9%A9%9A%E6%8F%AD%E4%B8%80%E5%A4%A7%E8%8B%A6%E8%A1%B7-%E4%BD%8E%E8%AA%BF%E4%B8%8D%E6%98%AF%E5%A3%9E%E4%BA%8B",
+    "timestamp": "2026-12-21T22:44:57.320Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜阿士東維拉作客2：0贏車路士　艾利臣梅開二度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211743886108528640247105.jpeg/snmvNcmfEpm30rB9QWne5kgx1PazDmOayiUeZuwlHmY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424371/%E9%99%B3%E6%AC%A3%E5%81%A5%E8%A2%AB%E5%95%8F%E9%83%AD%E7%8F%AE%E6%96%87%E5%AA%BD%E5%92%AA%E4%BF%82%E5%92%AA%E5%89%8D%E5%BA%A6-%E6%80%A5%E5%90%A6%E8%AA%8D%E6%9B%BE%E6%8B%8D%E6%8B%96-%E4%BD%BF%E5%94%94%E4%BD%BF%E9%A9%97%E8%A1%80",
     "timestamp": "2026-12-21T16:45:54.263Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門富泰商場酒樓疑爆爭執　經理怒追出店爆粗理論　同事拉住勸阻",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211835312628568064930812.png/i9994jGr38FnfyiGO1G6DV5dRTBu4FDNNYYI_DWGCPw",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424443/%E5%B1%AF%E9%96%80%E5%AF%8C%E6%B3%B0%E5%95%86%E5%A0%B4%E9%85%92%E6%A8%93%E7%96%91%E7%88%86%E7%88%AD%E5%9F%B7-%E7%B6%93%E7%90%86%E6%80%92%E8%BF%BD%E5%87%BA%E5%BA%97%E7%88%86%E7%B2%97%E7%90%86%E8%AB%96-%E5%90%8C%E4%BA%8B%E6%8B%89%E4%BD%8F%E5%8B%B8%E9%98%BB",
-    "timestamp": "2026-12-21T16:20:35.513Z",
     "strategy": ".content-card__main"
   }
 ];
