@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T19:17:40.890Z
+// Last updated: 2026-12-21T19:29:39.006Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
+    "timestamp": "2026-12-21T19:29:39.006Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211772111626964992925680.jpeg/FF8DkMOutM2emFSeo0mhidnrHz5DFYBQ7Rw5VO0cOVQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424427/%E6%9C%97%E8%B1%AA%E5%9D%8A%E8%81%B2%E7%A8%B1%E6%96%AC%E4%BA%BA-%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85-%E5%96%AE%E7%9C%BC%E7%94%B7%E9%AB%98%E5%91%BC-%E6%AE%BA%E4%BD%A2%E5%85%A8%E5%AE%B6-%E8%AD%A6%E6%90%9C%E6%8D%95%E6%9C%AA%E6%9E%9C",
     "timestamp": "2026-12-21T13:20:06.012Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宏福苑｜古小平劉嘉敏過檔管制組　公務員事務局：受查非一律停職",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260509/1129754108002045952972581.jpeg/o4GdciZK8TJERBqiee40JGCcMxsjjT_eh1f2YqJX9mI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424425/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E7%AE%A1%E5%88%B6%E7%B5%84-%E5%85%AC%E5%8B%99%E5%93%A1%E4%BA%8B%E5%8B%99%E5%B1%80-%E5%8F%97%E6%9F%A5%E9%9D%9E%E4%B8%80%E5%BE%8B%E5%81%9C%E8%81%B7",
-    "timestamp": "2026-12-21T12:59:03.084Z",
     "strategy": ".content-card__main"
   }
 ];
