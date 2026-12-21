@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T19:29:39.006Z
+// Last updated: 2026-12-21T19:45:15.316Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
+    "timestamp": "2026-12-21T19:45:15.316Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211764591093223424724195.png/_UfZQ9ygEDxRH64DLl4-SFZc3sS2VRsUqv8iaKr_Img?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424421/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E5%90%91%E7%BF%92%E8%BF%91%E5%B9%B3%E5%8C%AF%E5%A0%B1%E6%96%BD%E6%94%BF%E9%87%8D%E9%BB%9E-%E5%8C%85%E6%8B%AC%E9%A6%96%E4%BA%94%E5%B9%B4%E8%A6%8F%E5%8A%83-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%96%84%E5%BE%8C",
     "timestamp": "2026-12-21T13:45:14.511Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朗豪坊聲稱斬人‧一文看清｜單眼男高呼「殺佢全家」　警搜捕未果",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211772111626964992925680.jpeg/FF8DkMOutM2emFSeo0mhidnrHz5DFYBQ7Rw5VO0cOVQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424427/%E6%9C%97%E8%B1%AA%E5%9D%8A%E8%81%B2%E7%A8%B1%E6%96%AC%E4%BA%BA-%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85-%E5%96%AE%E7%9C%BC%E7%94%B7%E9%AB%98%E5%91%BC-%E6%AE%BA%E4%BD%A2%E5%85%A8%E5%AE%B6-%E8%AD%A6%E6%90%9C%E6%8D%95%E6%9C%AA%E6%9E%9C",
-    "timestamp": "2026-12-21T13:20:06.012Z",
     "strategy": ".content-card__main"
   }
 ];
