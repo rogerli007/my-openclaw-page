@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T06:32:07.356Z
+// Last updated: 2026-12-21T06:57:49.541Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳答260次「不記得不知道」　英偉達法律總顧問卻盛讚好記性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204951682773946368468295.jpeg/k_U2wzYigDC8Yv8fhNfg77aGJosfrytW4NezHeDXsx0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424208/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%AD%94260%E6%AC%A1-%E4%B8%8D%E8%A8%98%E5%BE%97%E4%B8%8D%E7%9F%A5%E9%81%93-%E8%8B%B1%E5%81%89%E9%81%94%E6%B3%95%E5%BE%8B%E7%B8%BD%E9%A1%A7%E5%95%8F%E5%8D%BB%E7%9B%9B%E8%AE%9A%E5%A5%BD%E8%A8%98%E6%80%A7",
+    "timestamp": "2026-12-21T06:57:49.541Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國軍方追蹤聖誕老人換電動雪橇？PETA因動保建議軍方換下馴鹿",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230628/750721660218249216301297.jpeg/EX82leoGyX5_BYNHR8woIB6mwEylq7DO4wg41uMIONY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60423234/%E9%A6%99%E6%B8%AF%E8%AE%80%E7%A2%A9%E5%A3%AB%E7%82%BA%E4%BD%95%E5%A4%9A%E5%85%A7%E5%9C%B0%E7%94%9F-%E6%B8%AF%E4%BA%BA%E5%AB%8C%E6%80%A7%E5%83%B9%E6%AF%94%E4%BD%8E%E9%9B%A3%E5%9B%9E%E6%9C%AC-%E6%8F%AD%E5%85%A9%E5%9C%B0%E4%B8%8D%E5%90%8C%E8%80%83%E9%87%8F",
     "timestamp": "2026-12-21T00:01:37.331Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女神配對計劃2｜俞可程再強調一直單身　撰長文交代早前沉默原因",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211503957394853888913067.jpeg/i8FmQKoIQKGSL0-ClQ8f2ciJde4jwDqHDOa93Azmvdw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424048/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E4%BF%9E%E5%8F%AF%E7%A8%8B%E5%86%8D%E5%BC%B7%E8%AA%BF%E4%B8%80%E7%9B%B4%E5%96%AE%E8%BA%AB-%E6%92%B0%E9%95%B7%E6%96%87%E4%BA%A4%E4%BB%A3%E6%97%A9%E5%89%8D%E6%B2%89%E9%BB%98%E5%8E%9F%E5%9B%A0",
-    "timestamp": "2026-12-20T23:46:36.207Z",
     "strategy": ".content-card__main"
   }
 ];
