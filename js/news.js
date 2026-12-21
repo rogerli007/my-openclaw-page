@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T09:59:11.282Z
+// Last updated: 2026-12-21T10:19:48.146Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黑客入侵券商｜證監連發3通函　加強金融業網絡安全韌性",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251024/1058442269666840576071384.jpeg/O90aabkL9NaGQfAcapMK-Q9eMgSVZpB1pahAQqWoQEI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424387/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E5%88%B8%E5%95%86-%E8%AD%89%E7%9B%A3%E9%80%A3%E7%99%BC3%E9%80%9A%E5%87%BD-%E5%8A%A0%E5%BC%B7%E9%87%91%E8%9E%8D%E6%A5%AD%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E9%9F%8C%E6%80%A7",
+    "timestamp": "2026-12-21T10:19:48.146Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李家超述職｜談五年規劃將機遇轉化部署　確保一張藍圖「繪到底」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211648309895106560403679.jpeg/I7EWDn3hazIUPGOFqFptd7C5DLFarUCbW69gq1uvYKs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/60424102/%E7%B4%85%E9%A1%8F%E8%96%84%E5%91%BD-%E7%B6%93%E5%85%B887%E7%89%88-%E7%B4%85%E6%A8%93%E5%A4%A2-%E6%99%B4%E9%9B%AF%E9%A3%BE%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E4%B9%B3%E7%99%8C%E7%97%85%E9%80%9D-%E7%B5%82%E5%B9%B458%E6%AD%B2",
     "timestamp": "2026-12-21T03:47:10.761Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "她的引力劇情｜最新追劇日曆/更新時間+演員角色簡介",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210630449647325184928531.jpeg/IR-2j-cdgmBpSFnqSyV1upCNuflEzwqHpfRBmqX0QZo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60423438/%E5%A5%B9%E7%9A%84%E5%BC%95%E5%8A%9B%E5%8A%87%E6%83%85-%E6%9C%80%E6%96%B0%E8%BF%BD%E5%8A%87%E6%97%A5%E6%9B%86-%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-%E6%BC%94%E5%93%A1%E8%A7%92%E8%89%B2%E7%B0%A1%E4%BB%8B",
-    "timestamp": "2026-12-21T03:36:11.177Z",
     "strategy": ".content-card__main"
   }
 ];
