@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T15:18:52.697Z
+// Last updated: 2026-12-21T15:24:11.907Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "林鈺洧做侍應被當野狗呼喝　幫客人加水：好惡咁「咻咻」叫我行開",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211759379146084352478193.jpeg/G3BVJC1WVfkoasSj3TXbej6BkStBlBX-3avmYd2r5mE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424370/%E6%9E%97%E9%88%BA%E6%B4%A7%E5%81%9A%E4%BE%8D%E6%87%89%E6%85%98%E8%A2%AB%E7%95%B6%E9%87%8E%E7%8B%97%E5%96%9D-%E5%B9%AB%E5%AE%A2%E4%BA%BA%E5%8A%A0%E6%B0%B4-%E5%A5%BD%E6%83%A1%E5%92%81-%E5%92%BB%E5%92%BB-%E5%8F%AB%E6%88%91%E8%A1%8C%E9%96%8B",
+    "timestamp": "2026-12-21T15:24:11.907Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "林鈺洧做侍應被當野狗呼喝　幫客人加水：好惡咁「咻咻」叫我行開",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211650176133894144048526.png/0m8D8aYLoRXW7fMP1WeAExgj6kqjovG23gpyet4Kcno?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424152/%E9%80%A3%E9%8E%96%E5%8F%B0%E5%BC%8F%E9%A4%90%E5%BB%B3-%E6%A1%82%E8%8A%B1%E5%B0%8F%E5%B9%B8-%E6%84%9F%E6%80%A7%E5%91%8A%E5%88%A5-%E9%A3%9F%E5%AE%A2%E7%95%99%E8%A8%80%E5%9B%91%E7%85%A7%E9%A1%A7%E6%B0%B4%E5%90%A7%E5%85%A9%E5%85%AC%E4%BB%94",
     "timestamp": "2026-12-21T08:59:03.524Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MSI Prestige N16 Flip AI+評測｜128GB RAM　AI創作打機一機包辦",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211659808327864320036194.png/9M5_sGGW8OaJqV-7P6Xr5bECHdrbfT2SsMt8YLDLfGA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60421586/msi-prestige-n16-flip-ai-%E8%A9%95%E6%B8%AC-128gb-ram-ai%E5%89%B5%E4%BD%9C%E6%89%93%E6%A9%9F%E4%B8%80%E6%A9%9F%E5%8C%85%E8%BE%A6",
-    "timestamp": "2026-12-21T08:38:23.362Z",
     "strategy": ".content-card__main"
   }
 ];
