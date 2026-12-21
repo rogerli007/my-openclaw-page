@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T19:59:00.374Z
+// Last updated: 2026-12-21T20:19:04.884Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
+    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
+    "timestamp": "2026-12-21T20:19:04.884Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261009/1185202561947406336609432.png/FY8jydWS9o4hd4f0WgICBxndaiTo-u0POblWSTm5Vkk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424430/%E5%B0%8A%E7%95%8Cv800%E7%85%9E%E8%BB%8A%E6%96%B7%E8%A3%82-%E8%AA%BF%E6%9F%A5%E8%AD%89%E8%A8%AD%E8%A8%88%E7%BC%BA%E9%99%B7-%E9%81%8B%E8%BC%B8%E7%BD%B2%E5%8F%AB%E5%81%9C%E7%9B%B8%E9%97%9C%E8%BB%8A%E5%9E%8B%E8%B7%A8%E5%A2%83%E7%94%B3%E8%AB%8B",
     "timestamp": "2026-12-21T14:20:03.526Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港澳特首述職｜習近平評價李家超、岑浩輝表現全文",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211776229846290432758140.jpeg/AZFdiC12t4FFZSJc_DYBW8lgs4kljX6iDuH33A7h99w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424418/%E6%B8%AF%E6%BE%B3%E7%89%B9%E9%A6%96%E8%BF%B0%E8%81%B7-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%A9%95%E5%83%B9%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%B2%91%E6%B5%A9%E8%BC%9D%E8%A1%A8%E7%8F%BE%E5%85%A8%E6%96%87",
-    "timestamp": "2026-12-21T13:58:51.146Z",
     "strategy": ".content-card__main"
   }
 ];
