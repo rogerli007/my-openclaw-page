@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T10:19:48.146Z
+// Last updated: 2026-12-21T10:58:59.770Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宏福苑｜古小平劉嘉敏過檔新管制組　房屋局：非負責風險管控工作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260509/1129754108002045952972581.jpeg/o4GdciZK8TJERBqiee40JGCcMxsjjT_eh1f2YqJX9mI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424397/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E6%96%B0%E7%AE%A1%E5%88%B6%E7%B5%84-%E6%88%BF%E5%B1%8B%E5%B1%80-%E9%9D%9E%E8%B2%A0%E8%B2%AC%E9%A2%A8%E9%9A%AA%E7%AE%A1%E6%8E%A7%E5%B7%A5%E4%BD%9C",
+    "timestamp": "2026-12-21T10:58:59.770Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黑客入侵券商｜證監連發3通函　加強金融業網絡安全韌性",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261103/1194237505952550912584260.jpeg/wSNu4rdPXjkxp_TBU4x-f3TQ87N3MjSGozkNSaM5DUk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60406465/%E6%B9%AF%E4%BB%A4%E5%B1%B1coliseum%E6%BC%94%E5%94%B1%E6%9C%832027-12-22%E7%B5%82%E6%A5%B5%E5%85%AC%E5%94%AE%E6%90%B6%E7%A5%A8%E6%94%BB%E7%95%A5-%E5%BA%A7%E4%BD%8D%E8%A1%A8-%E9%80%A3%E7%B5%90",
     "timestamp": "2026-12-21T03:59:13.453Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紅顏薄命！經典87版《紅樓夢》晴雯飾演者安雯乳癌病逝　終年58歲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211648309895106560403679.jpeg/I7EWDn3hazIUPGOFqFptd7C5DLFarUCbW69gq1uvYKs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/60424102/%E7%B4%85%E9%A1%8F%E8%96%84%E5%91%BD-%E7%B6%93%E5%85%B887%E7%89%88-%E7%B4%85%E6%A8%93%E5%A4%A2-%E6%99%B4%E9%9B%AF%E9%A3%BE%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E4%B9%B3%E7%99%8C%E7%97%85%E9%80%9D-%E7%B5%82%E5%B9%B458%E6%AD%B2",
-    "timestamp": "2026-12-21T03:47:10.761Z",
     "strategy": ".content-card__main"
   }
 ];
