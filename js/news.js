@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T13:58:51.146Z
+// Last updated: 2026-12-21T14:20:03.526Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尊界V800煞車斷裂　調查證設計缺陷　運輸署叫停相關車型跨境申請",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261009/1185202561947406336609432.png/FY8jydWS9o4hd4f0WgICBxndaiTo-u0POblWSTm5Vkk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424430/%E5%B0%8A%E7%95%8Cv800%E7%85%9E%E8%BB%8A%E6%96%B7%E8%A3%82-%E8%AA%BF%E6%9F%A5%E8%AD%89%E8%A8%AD%E8%A8%88%E7%BC%BA%E9%99%B7-%E9%81%8B%E8%BC%B8%E7%BD%B2%E5%8F%AB%E5%81%9C%E7%9B%B8%E9%97%9C%E8%BB%8A%E5%9E%8B%E8%B7%A8%E5%A2%83%E7%94%B3%E8%AB%8B",
+    "timestamp": "2026-12-21T14:20:03.526Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港澳特首述職｜習近平評價李家超、岑浩輝表現全文",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211687473407594496638945.jpeg/0pH7BaMU0u4eqasvp4Op6tK_mBjBgwoDnhFG8J4RRvA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424125/%E8%8B%B1%E8%B6%85%E8%81%96%E8%AA%95%E6%8E%92%E5%90%8D%E6%8B%86%E5%B1%80-%E6%9B%BC%E8%81%AF%E9%9B%A2%E5%AE%89%E5%85%A8%E7%B7%9A%E5%83%852%E5%88%86-%E5%BF%AB%E8%BB%8A%E6%9C%9F%E8%B3%BD%E7%A8%8B%E5%B7%A6%E5%8F%B3%E6%A6%9C%E5%B0%BE%E5%BD%A2%E5%8B%A2",
     "timestamp": "2026-12-21T07:45:02.176Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳答260次「不記得不知道」　英偉達法律總顧問卻盛讚好記性",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1204951682773946368468295.jpeg/k_U2wzYigDC8Yv8fhNfg77aGJosfrytW4NezHeDXsx0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424208/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%AD%94260%E6%AC%A1-%E4%B8%8D%E8%A8%98%E5%BE%97%E4%B8%8D%E7%9F%A5%E9%81%93-%E8%8B%B1%E5%81%89%E9%81%94%E6%B3%95%E5%BE%8B%E7%B8%BD%E9%A1%A7%E5%95%8F%E5%8D%BB%E7%9B%9B%E8%AE%9A%E5%A5%BD%E8%A8%98%E6%80%A7",
-    "timestamp": "2026-12-21T06:57:49.541Z",
     "strategy": ".content-card__main"
   }
 ];
