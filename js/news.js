@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T18:21:27.666Z
+// Last updated: 2026-12-21T18:44:55.527Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
+    "timestamp": "2026-12-21T18:44:55.527Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211749206776090624930185.jpeg/duhKnhaxdDFOpwpHDq7MrarJFEvRV-60hdYFgIXWBYA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424315/twins%E6%BC%94%E5%94%B1%E6%9C%83-%E8%94%A1%E5%8D%93%E5%A6%8D%E7%BD%95%E5%85%AC%E9%96%8B%E6%94%BE%E9%96%83%E4%B8%BB%E5%8B%95%E6%94%AC%E5%AF%A6%E8%80%81%E5%85%AC-elvis%E6%99%9A%E6%99%9A%E5%8F%B0%E4%B8%8B%E6%92%90%E5%A0%B4",
     "timestamp": "2026-12-21T12:23:50.276Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳奕迅同陳康堤合唱《我杯茶》　愛女貼心抹嘴邊麵包碎冧爆全場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211766769811722240924651.jpeg/ICdKatpGlCjU5iCnkxs97Wjja3cnMY_lG5mPuhuZj7o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60424384/%E9%99%B3%E5%A5%95%E8%BF%85%E5%90%8C%E9%99%B3%E5%BA%B7%E5%A0%A4%E5%90%88%E5%94%B1-%E6%88%91%E6%9D%AF%E8%8C%B6-%E6%84%9B%E5%A5%B3%E8%B2%BC%E5%BF%83%E6%8A%B9%E5%98%B4%E9%82%8A%E9%BA%B5%E5%8C%85%E7%A2%8E%E5%86%A7%E7%88%86%E5%85%A8%E5%A0%B4",
-    "timestamp": "2026-12-21T11:59:15.910Z",
     "strategy": ".content-card__main"
   }
 ];
