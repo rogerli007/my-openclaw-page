@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T12:23:50.276Z
+// Last updated: 2026-12-21T12:38:04.793Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "年產能或達10萬架　中國低成本攻擊無人機考驗美國防空攔截體系",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211654382668484608876351.png/g4KKcmHynUDWBl-VajUEw8TWwPjdLxVqdPC00XTwtNE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424129/%E5%B9%B4%E7%94%A2%E8%83%BD%E6%88%96%E9%81%9410%E8%90%AC%E6%9E%B6-%E4%B8%AD%E5%9C%8B%E4%BD%8E%E6%88%90%E6%9C%AC%E6%94%BB%E6%93%8A%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%80%83%E9%A9%97%E7%BE%8E%E5%9C%8B%E9%98%B2%E7%A9%BA%E6%94%94%E6%88%AA%E9%AB%94%E7%B3%BB",
+    "timestamp": "2026-12-21T12:38:04.793Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Twins演唱會｜蔡卓妍罕公開放閃主動攬實老公　Elvis晚晚台下撐場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211664730620432384619082.jpeg/n_Yz_gtVUj3Ma4I-naG3DhIbZUkPoTsNk9rf3ZPa390?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424168/1%E5%80%8B%E6%9C%88%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E5%8D%87%E7%A9%BF4%E5%8E%98-%E5%89%B5%E8%BF%9120%E5%80%8B%E6%9C%88%E6%96%B0%E9%AB%98",
     "timestamp": "2026-12-21T05:21:05.082Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天文台料未凍完！周二分區9度　暖爐8大禁忌　放錯地方隨時火災",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211665282053967872860924.jpeg/A1YxvxDAUAeTqxGdsBMVx1ZB6l1dgyUSQMIpFUDCKRU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424135/%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E6%9C%AA%E5%87%8D%E5%AE%8C-%E5%91%A8%E4%BA%8C%E5%88%86%E5%8D%809%E5%BA%A6-%E6%9A%96%E7%88%908%E5%A4%A7%E7%A6%81%E5%BF%8C-%E6%94%BE%E9%8C%AF%E5%9C%B0%E6%96%B9%E9%9A%A8%E6%99%82%E7%81%AB%E7%81%BD",
-    "timestamp": "2026-12-21T04:59:26.968Z",
     "strategy": ".content-card__main"
   }
 ];
