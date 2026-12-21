@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T00:38:49.869Z
+// Last updated: 2026-12-21T01:05:35.196Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬天穿襪睡覺好處多長者更適合　研究指入睡更快更熟　5類人不宜",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204387431416074240621358.jpeg/YdepjAksCAuZ3TJWwYsqvFFEvDgeT54lDupfplTqX6Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A5%BD%E7%94%9F%E6%B4%BB/60416748/%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A5%AA%E7%9D%A1%E8%A6%BA%E5%A5%BD%E8%99%95%E5%A4%9A%E9%95%B7%E8%80%85%E6%9B%B4%E9%81%A9%E5%90%88-%E7%A0%94%E7%A9%B6%E6%8C%87%E5%85%A5%E7%9D%A1%E6%9B%B4%E5%BF%AB%E6%9B%B4%E7%86%9F-5%E9%A1%9E%E4%BA%BA%E4%B8%8D%E5%AE%9C",
+    "timestamp": "2026-12-21T01:05:35.196Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命｜屯門工廈男子墮樓　當場不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211507491515404288829560.jpeg/ch9n_s0-ZedV3Me31bC7Cv9yrGNqasHG-H-PE_h_jxM",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424051/%E6%B8%AF%E9%90%B5%E4%B8%8A%E6%B0%B4%E7%AB%99%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E5%80%92%E6%B0%B4-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%B9%AB%E6%89%8B%E7%8D%B2%E8%AE%9A-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-20T19:01:22.364Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港鐵上水站垃圾桶起火　多人合力倒水　的士司機幫手獲讚｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211507491515404288829560.jpeg/ch9n_s0-ZedV3Me31bC7Cv9yrGNqasHG-H-PE_h_jxM",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424051/%E6%B8%AF%E9%90%B5%E4%B8%8A%E6%B0%B4%E7%AB%99%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%B5%B7%E7%81%AB-%E5%A4%9A%E4%BA%BA%E5%90%88%E5%8A%9B%E5%80%92%E6%B0%B4-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E5%B9%AB%E6%89%8B%E7%8D%B2%E8%AE%9A-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-20T18:46:16.658Z",
     "strategy": ".content-card__main"
   }
 ];
