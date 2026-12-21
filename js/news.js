@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T13:20:06.012Z
+// Last updated: 2026-12-21T13:45:14.511Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李家超述職｜向習近平匯報施政重點　包括首五年規劃、宏福苑善後",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211764591093223424724195.png/_UfZQ9ygEDxRH64DLl4-SFZc3sS2VRsUqv8iaKr_Img?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424421/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E5%90%91%E7%BF%92%E8%BF%91%E5%B9%B3%E5%8C%AF%E5%A0%B1%E6%96%BD%E6%94%BF%E9%87%8D%E9%BB%9E-%E5%8C%85%E6%8B%AC%E9%A6%96%E4%BA%94%E5%B9%B4%E8%A6%8F%E5%8A%83-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%96%84%E5%BE%8C",
+    "timestamp": "2026-12-21T13:45:14.511Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朗豪坊聲稱斬人‧一文看清｜單眼男高呼「殺佢全家」　警搜捕未果",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211687344575352832087932.jpeg/1cWm1tIvbNkg-rWiZPTOlPosksmd1Kv56uZ2vOrmdrw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424191/%E7%BE%8E%E5%9C%8B%E8%BB%8D%E6%96%B9%E8%BF%BD%E8%B9%A4%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA%E6%8F%9B%E9%9B%BB%E5%8B%95%E9%9B%AA%E6%A9%87-peta%E5%9B%A0%E5%8B%95%E4%BF%9D%E5%BB%BA%E8%AD%B0%E8%BB%8D%E6%96%B9%E6%8F%9B%E4%B8%8B%E9%A6%B4%E9%B9%BF",
     "timestamp": "2026-12-21T06:32:07.356Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "AI竟為自己「生女兒」還辦婚禮邀人類參加！OpenAI急停實驗模型",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260711/1152561168783511552620471.jpeg/1YmybTr082aOuHO8_F87hYunOH8xIlSRlDQG1JQ0BtQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424162/ai%E7%AB%9F%E7%82%BA%E8%87%AA%E5%B7%B1-%E7%94%9F%E5%A5%B3%E5%85%92-%E9%82%84%E8%BE%A6%E5%A9%9A%E7%A6%AE%E9%82%80%E4%BA%BA%E9%A1%9E%E5%8F%83%E5%8A%A0-openai%E6%80%A5%E5%81%9C%E5%AF%A6%E9%A9%97%E6%A8%A1%E5%9E%8B",
-    "timestamp": "2026-12-21T05:58:50.663Z",
     "strategy": ".content-card__main"
   }
 ];
