@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T16:45:54.263Z
+// Last updated: 2026-12-21T17:18:11.368Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒落淚談父親嘴硬心軟：明白父親是心裡支持",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000621889490944912086.jpeg/P21ovjsahVzcN8G291lUhWDcGqrysczV0U8GAtFPBgI",
+    "url": "https://www.hk01.com/01TV/60423741/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E8%A6%AA%E5%98%B4%E7%A1%AC%E5%BF%83%E8%BB%9F-%E6%98%8E%E7%99%BD%E7%88%B6%E8%A6%AA%E6%98%AF%E5%BF%83%E8%A3%A1%E6%94%AF%E6%8C%81",
+    "timestamp": "2026-12-21T17:18:11.368Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳欣健被問郭珮文媽咪係咪前度　急否認曾拍拖：使唔使驗血？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251024/1058442269666840576071384.jpeg/O90aabkL9NaGQfAcapMK-Q9eMgSVZpB1pahAQqWoQEI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424387/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E5%88%B8%E5%95%86-%E8%AD%89%E7%9B%A3%E9%80%A3%E7%99%BC3%E9%80%9A%E5%87%BD-%E5%8A%A0%E5%BC%B7%E9%87%91%E8%9E%8D%E6%A5%AD%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E9%9F%8C%E6%80%A7",
     "timestamp": "2026-12-21T10:19:48.146Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李家超述職｜談五年規劃將機遇轉化部署　確保一張藍圖「繪到底」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735105769574400378501.png/lF7Brkzv-AwsVD6zZA1xYyoP4qxcLjcAiTeEsok3hLI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424369/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E8%AB%87%E4%BA%94%E5%B9%B4%E8%A6%8F%E5%8A%83%E5%B0%87%E6%A9%9F%E9%81%87%E8%BD%89%E5%8C%96%E9%83%A8%E7%BD%B2-%E7%A2%BA%E4%BF%9D%E4%B8%80%E5%BC%B5%E8%97%8D%E5%9C%96-%E7%B9%AA%E5%88%B0%E5%BA%95",
-    "timestamp": "2026-12-21T09:59:11.282Z",
     "strategy": ".content-card__main"
   }
 ];
