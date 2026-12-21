@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T16:20:35.513Z
+// Last updated: 2026-12-21T16:45:54.263Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳欣健被問郭珮文媽咪係咪前度　急否認曾拍拖：使唔使驗血？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211743886108528640247105.jpeg/snmvNcmfEpm30rB9QWne5kgx1PazDmOayiUeZuwlHmY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424371/%E9%99%B3%E6%AC%A3%E5%81%A5%E8%A2%AB%E5%95%8F%E9%83%AD%E7%8F%AE%E6%96%87%E5%AA%BD%E5%92%AA%E4%BF%82%E5%92%AA%E5%89%8D%E5%BA%A6-%E6%80%A5%E5%90%A6%E8%AA%8D%E6%9B%BE%E6%8B%8D%E6%8B%96-%E4%BD%BF%E5%94%94%E4%BD%BF%E9%A9%97%E8%A1%80",
+    "timestamp": "2026-12-21T16:45:54.263Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門富泰商場酒樓疑爆爭執　經理怒追出店爆粗理論　同事拉住勸阻",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735105769574400378501.png/lF7Brkzv-AwsVD6zZA1xYyoP4qxcLjcAiTeEsok3hLI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424369/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E8%AB%87%E4%BA%94%E5%B9%B4%E8%A6%8F%E5%8A%83%E5%B0%87%E6%A9%9F%E9%81%87%E8%BD%89%E5%8C%96%E9%83%A8%E7%BD%B2-%E7%A2%BA%E4%BF%9D%E4%B8%80%E5%BC%B5%E8%97%8D%E5%9C%96-%E7%B9%AA%E5%88%B0%E5%BA%95",
     "timestamp": "2026-12-21T09:59:11.282Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "違泊寫紙求情無用！司機1天內硬食3張告票　怒轟：廿分鐘抄多張",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211728604233207808864971.jpeg/8ab_d9q6t76BlmE_Vgc_9nTyalxnHVEgGfV4iBn1eIg",
-    "url": "https://www.hk01.com/01TV/60424330/%E9%81%95%E6%B3%8A%E5%AF%AB%E7%B4%99%E6%B1%82%E6%83%85%E7%84%A1%E7%94%A8-%E5%8F%B8%E6%A9%9F1%E5%A4%A9%E5%85%A7%E7%A1%AC%E9%A3%9F3%E5%BC%B5%E5%91%8A%E7%A5%A8-%E6%80%92%E8%BD%9F-%E5%BB%BF%E5%88%86%E9%90%98%E6%8A%84%E5%A4%9A%E5%BC%B5",
-    "timestamp": "2026-12-21T09:36:28.047Z",
     "strategy": ".content-card__main"
   }
 ];
