@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T02:03:36.227Z
+// Last updated: 2026-12-21T02:23:32.885Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "多圖｜廣州現「冰掛霧凇」絕美景色　市民不出市看到雪國風光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211627840043225088198037.jpeg/ESvFnxxuOQHegOE-6Z3n_NqUG00zZMUQOmWYUDplmFA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424095/%E5%A4%9A%E5%9C%96-%E5%BB%A3%E5%B7%9E%E7%8F%BE-%E5%86%B0%E6%8E%9B%E9%9C%A7%E5%87%87-%E7%B5%95%E7%BE%8E%E6%99%AF%E8%89%B2-%E5%B8%82%E6%B0%91%E4%B8%8D%E5%87%BA%E5%B8%82%E7%9C%8B%E5%88%B0%E9%9B%AA%E5%9C%8B%E9%A2%A8%E5%85%89",
+    "timestamp": "2026-12-21T02:23:32.885Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大帽山曾跌穿零度　茶水亭連姐照開檔：山友凍到手腫借電飯煲暖手",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
     "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
     "timestamp": "2026-12-20T19:58:58.120Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒回港追夢遭爸爸反對：兩父子冷戰一年互較勁",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
-    "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
-    "timestamp": "2026-12-20T19:44:59.146Z",
     "strategy": ".content-card__main"
   }
 ];
