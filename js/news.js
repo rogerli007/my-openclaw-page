@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T17:29:34.448Z
+// Last updated: 2026-12-21T17:40:02.832Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貝魯特大爆炸｜黎巴嫩法官提起訴書　向前總理迪亞卜等簽發逮捕令",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20210417/460183416252403712193458.jpeg/hFPtNjFeM1Vg9xQGC_b0GqsH5WbRMuUgWIilMliIpTI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424446/%E8%B2%9D%E9%AD%AF%E7%89%B9%E5%A4%A7%E7%88%86%E7%82%B8-%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%B3%95%E5%AE%98%E6%8F%90%E8%B5%B7%E8%A8%B4%E6%9B%B8-%E5%90%91%E5%89%8D%E7%B8%BD%E7%90%86%E8%BF%AA%E4%BA%9E%E5%8D%9C%E7%AD%89%E7%B0%BD%E7%99%BC%E9%80%AE%E6%8D%95%E4%BB%A4",
+    "timestamp": "2026-12-21T17:40:02.832Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "小蠔灣O·PARK1火警無人傷　周二恢復接收廚餘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211718668740726784267913.jpeg/aSsd-NNycJQ3CFTv13h5lzbESfznMfnPEw1p9RMNafU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424265/%E9%83%AD%E7%8F%AE%E6%96%87%E5%8A%9B%E8%AD%89-%E6%9C%80%E5%BC%B7body-%E7%99%BE%E5%88%86%E7%99%BE%E7%B4%94%E5%A4%A9%E7%84%B6-%E4%B8%8D%E4%BB%8B%E6%84%8F%E9%9D%A0%E8%BA%AB%E6%9D%90%E6%88%90%E7%82%BA%E8%B3%A3%E9%BB%9E",
     "timestamp": "2026-12-21T11:18:33.406Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宏福苑｜古小平劉嘉敏過檔新管制組　房屋局：非負責風險管控工作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260509/1129754108002045952972581.jpeg/o4GdciZK8TJERBqiee40JGCcMxsjjT_eh1f2YqJX9mI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424397/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E6%96%B0%E7%AE%A1%E5%88%B6%E7%B5%84-%E6%88%BF%E5%B1%8B%E5%B1%80-%E9%9D%9E%E8%B2%A0%E8%B2%AC%E9%A2%A8%E9%9A%AA%E7%AE%A1%E6%8E%A7%E5%B7%A5%E4%BD%9C",
-    "timestamp": "2026-12-21T10:58:59.770Z",
     "strategy": ".content-card__main"
   }
 ];
