@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T02:23:32.885Z
+// Last updated: 2026-12-21T02:37:04.576Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "洪荒泳將傅園慧轉型教書　講台教蝶泳「Wave」翻紅　課堂一位難求",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211631489112870912748306.jpeg/AB9HfShivHxInKQ1w4ENBUNVzFyfiBGbhexmvIXsZrw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424088/%E6%B4%AA%E8%8D%92%E6%B3%B3%E5%B0%87%E5%82%85%E5%9C%92%E6%85%A7%E8%BD%89%E5%9E%8B%E6%95%99%E6%9B%B8-%E8%AC%9B%E5%8F%B0%E6%95%99%E8%9D%B6%E6%B3%B3-wave-%E7%BF%BB%E7%B4%85-%E8%AA%B2%E5%A0%82%E4%B8%80%E4%BD%8D%E9%9B%A3%E6%B1%82",
+    "timestamp": "2026-12-21T02:37:04.576Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "多圖｜廣州現「冰掛霧凇」絕美景色　市民不出市看到雪國風光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998443317661696139540.jpeg/Qoq2NoIPhCJqWbaRp93LrSqhtaX1CmXL95G0CveRtAo",
     "url": "https://www.hk01.com/01TV/60423737/%E6%B2%88%E9%9C%87%E8%BB%92%E8%90%BD%E6%B7%9A%E8%AB%87%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0-%E6%89%93%E5%B7%A5%E5%AD%98%E9%8C%A2%E8%B2%B7%E6%A9%9F%E7%A5%A8",
     "timestamp": "2026-12-20T20:22:52.245Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒回港追夢遭爸爸反對：兩父子冷戰一年互較勁",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210998439479873536293514.jpeg/V9t9XSQ1gKAd8_nfM2Ys9-W2lJTwzCj8dN1qMnTdajI",
-    "url": "https://www.hk01.com/01TV/60423736/%E6%B2%88%E9%9C%87%E8%BB%92%E5%9B%9E%E6%B8%AF%E8%BF%BD%E5%A4%A2%E9%81%AD%E7%88%B8%E7%88%B8%E5%8F%8D%E5%B0%8D-%E5%85%A9%E7%88%B6%E5%AD%90%E5%86%B7%E6%88%B0%E4%B8%80%E5%B9%B4%E4%BA%92%E8%BC%83%E5%8B%81",
-    "timestamp": "2026-12-20T19:58:58.120Z",
     "strategy": ".content-card__main"
   }
 ];
