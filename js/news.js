@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T20:59:13.570Z
+// Last updated: 2026-12-21T21:29:25.884Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英前議員13年間屢迷姦妻子　網招5男參與性侵　判囚終身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211899376482390016248197.jpeg/wLEyqm08lLX1VIe5FhHLUd2O2MhNUIM-lt6qiZbeqok?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424453/%E8%8B%B1%E5%89%8D%E8%AD%B0%E5%93%A113%E5%B9%B4%E9%96%93%E5%B1%A2%E8%BF%B7%E5%A7%A6%E5%A6%BB%E5%AD%90-%E7%B6%B2%E6%8B%9B5%E7%94%B7%E5%8F%83%E8%88%87%E6%80%A7%E4%BE%B5-%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB",
+    "timestamp": "2026-12-21T21:29:25.884Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211759379146084352478193.jpeg/G3BVJC1WVfkoasSj3TXbej6BkStBlBX-3avmYd2r5mE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424370/%E6%9E%97%E9%88%BA%E6%B4%A7%E5%81%9A%E4%BE%8D%E6%87%89%E6%85%98%E8%A2%AB%E7%95%B6%E9%87%8E%E7%8B%97%E5%96%9D-%E5%B9%AB%E5%AE%A2%E4%BA%BA%E5%8A%A0%E6%B0%B4-%E5%A5%BD%E6%83%A1%E5%92%81-%E5%92%BB%E5%92%BB-%E5%8F%AB%E6%88%91%E8%A1%8C%E9%96%8B",
     "timestamp": "2026-12-21T15:24:11.907Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "林鈺洧做侍應被當野狗呼喝　幫客人加水：好惡咁「咻咻」叫我行開",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211759379146084352478193.jpeg/G3BVJC1WVfkoasSj3TXbej6BkStBlBX-3avmYd2r5mE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424370/%E6%9E%97%E9%88%BA%E6%B4%A7%E5%81%9A%E4%BE%8D%E6%87%89%E6%85%98%E8%A2%AB%E7%95%B6%E9%87%8E%E7%8B%97%E5%96%9D-%E5%B9%AB%E5%AE%A2%E4%BA%BA%E5%8A%A0%E6%B0%B4-%E5%A5%BD%E6%83%A1%E5%92%81-%E5%92%BB%E5%92%BB-%E5%8F%AB%E6%88%91%E8%A1%8C%E9%96%8B",
-    "timestamp": "2026-12-21T15:18:52.697Z",
     "strategy": ".content-card__main"
   }
 ];
