@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T17:18:11.368Z
+// Last updated: 2026-12-21T17:29:34.448Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "小蠔灣O·PARK1火警無人傷　周二恢復接收廚餘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211835237693132800150372.jpeg/rT2UImUF4PqMEmrEK-oeRN_6NbAhNaLvy3LyFMty8hQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424442/%E5%B0%8F%E8%A0%94%E7%81%A3o-park1%E7%81%AB%E8%AD%A6%E7%84%A1%E4%BA%BA%E5%82%B7-%E5%91%A8%E4%BA%8C%E6%81%A2%E5%BE%A9%E6%8E%A5%E6%94%B6%E5%BB%9A%E9%A4%98",
+    "timestamp": "2026-12-21T17:29:34.448Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒落淚談父親嘴硬心軟：明白父親是心裡支持",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260509/1129754108002045952972581.jpeg/o4GdciZK8TJERBqiee40JGCcMxsjjT_eh1f2YqJX9mI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424397/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E5%8F%A4%E5%B0%8F%E5%B9%B3%E5%8A%89%E5%98%89%E6%95%8F%E9%81%8E%E6%AA%94%E6%96%B0%E7%AE%A1%E5%88%B6%E7%B5%84-%E6%88%BF%E5%B1%8B%E5%B1%80-%E9%9D%9E%E8%B2%A0%E8%B2%AC%E9%A2%A8%E9%9A%AA%E7%AE%A1%E6%8E%A7%E5%B7%A5%E4%BD%9C",
     "timestamp": "2026-12-21T10:58:59.770Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黑客入侵券商｜證監連發3通函　加強金融業網絡安全韌性",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251024/1058442269666840576071384.jpeg/O90aabkL9NaGQfAcapMK-Q9eMgSVZpB1pahAQqWoQEI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424387/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E5%88%B8%E5%95%86-%E8%AD%89%E7%9B%A3%E9%80%A3%E7%99%BC3%E9%80%9A%E5%87%BD-%E5%8A%A0%E5%BC%B7%E9%87%91%E8%9E%8D%E6%A5%AD%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E9%9F%8C%E6%80%A7",
-    "timestamp": "2026-12-21T10:19:48.146Z",
     "strategy": ".content-card__main"
   }
 ];
