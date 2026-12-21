@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T11:45:24.348Z
+// Last updated: 2026-12-21T11:59:15.910Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳奕迅同陳康堤合唱《我杯茶》　愛女貼心抹嘴邊麵包碎冧爆全場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211766769811722240924651.jpeg/ICdKatpGlCjU5iCnkxs97Wjja3cnMY_lG5mPuhuZj7o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60424384/%E9%99%B3%E5%A5%95%E8%BF%85%E5%90%8C%E9%99%B3%E5%BA%B7%E5%A0%A4%E5%90%88%E5%94%B1-%E6%88%91%E6%9D%AF%E8%8C%B6-%E6%84%9B%E5%A5%B3%E8%B2%BC%E5%BF%83%E6%8A%B9%E5%98%B4%E9%82%8A%E9%BA%B5%E5%8C%85%E7%A2%8E%E5%86%A7%E7%88%86%E5%85%A8%E5%A0%B4",
+    "timestamp": "2026-12-21T11:59:15.910Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "想買36元杜拜朱古力遭曖昧男斥：不會過生活　女生瞬間冷卻求斬纜",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211656459545219072409861.png/cudb-8VXUGdiixkGfnCB-M5Odu_zVchZOcK1DDnCtQw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424160/%E8%B7%91%E9%A6%AC%E5%9C%B0%E6%99%89%E6%BA%90%E8%A1%97%E8%AE%93%E7%B7%9A%E8%B7%AF%E5%8F%A32%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%9A%B4%E9%87%8D%E6%90%8D%E6%AF%80-3%E4%BA%BA%E8%BC%95%E5%82%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-21T04:46:13.576Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "BTS吉隆坡演唱會疑爆流感！觀眾公開座位追蹤 新冠流感點樣分？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211656895731863552284907.jpeg/eZMaFHjQcoxP2i0FCDi-OpwxXW3oJzgB2GIdK9hiHSs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424121/bts%E5%90%89%E9%9A%86%E5%9D%A1%E6%BC%94%E5%94%B1%E6%9C%83%E7%96%91%E7%88%86%E6%B5%81%E6%84%9F-%E8%A7%80%E7%9C%BE%E5%85%AC%E9%96%8B%E5%BA%A7%E4%BD%8D%E8%BF%BD%E8%B9%A4-%E6%96%B0%E5%86%A0%E6%B5%81%E6%84%9F%E9%BB%9E%E6%A8%A3%E5%88%86",
-    "timestamp": "2026-12-21T04:34:10.307Z",
     "strategy": ".content-card__main"
   }
 ];
