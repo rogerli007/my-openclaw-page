@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T05:58:50.663Z
+// Last updated: 2026-12-21T06:32:07.356Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國軍方追蹤聖誕老人換電動雪橇？PETA因動保建議軍方換下馴鹿",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211687344575352832087932.jpeg/1cWm1tIvbNkg-rWiZPTOlPosksmd1Kv56uZ2vOrmdrw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424191/%E7%BE%8E%E5%9C%8B%E8%BB%8D%E6%96%B9%E8%BF%BD%E8%B9%A4%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA%E6%8F%9B%E9%9B%BB%E5%8B%95%E9%9B%AA%E6%A9%87-peta%E5%9B%A0%E5%8B%95%E4%BF%9D%E5%BB%BA%E8%AD%B0%E8%BB%8D%E6%96%B9%E6%8F%9B%E4%B8%8B%E9%A6%B4%E9%B9%BF",
+    "timestamp": "2026-12-21T06:32:07.356Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AI竟為自己「生女兒」還辦婚禮邀人類參加！OpenAI急停實驗模型",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211503957394853888913067.jpeg/i8FmQKoIQKGSL0-ClQ8f2ciJde4jwDqHDOa93Azmvdw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424048/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832-%E4%BF%9E%E5%8F%AF%E7%A8%8B%E5%86%8D%E5%BC%B7%E8%AA%BF%E4%B8%80%E7%9B%B4%E5%96%AE%E8%BA%AB-%E6%92%B0%E9%95%B7%E6%96%87%E4%BA%A4%E4%BB%A3%E6%97%A9%E5%89%8D%E6%B2%89%E9%BB%98%E5%8E%9F%E5%9B%A0",
     "timestamp": "2026-12-20T23:46:36.207Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美參院通過管制法案限制AI晶片輸華　點名黃仁勳勿為利潤犧牲國安",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424060/%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E9%99%90%E5%88%B6ai%E6%99%B6%E7%89%87%E8%BC%B8%E8%8F%AF-%E9%BB%9E%E5%90%8D%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8B%BF%E7%82%BA%E5%88%A9%E6%BD%A4%E7%8A%A7%E7%89%B2%E5%9C%8B%E5%AE%89",
-    "timestamp": "2026-12-20T23:20:18.944Z",
     "strategy": ".content-card__main"
   }
 ];
