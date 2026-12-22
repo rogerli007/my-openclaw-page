@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T16:20:17.156Z
+// Last updated: 2026-12-22T16:31:17.715Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "富豪酒店預訂系統遭入侵　住客資料或外洩　不涉銀行帳戶支付卡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212199182849282048216403.jpeg/eyA43W-avb1tzGb3pMBNB3dkGrMWKwVTjk53LY5Ody0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424871/%E5%AF%8C%E8%B1%AA%E9%85%92%E5%BA%97%E9%A0%90%E8%A8%82%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E4%BD%8F%E5%AE%A2%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-%E4%B8%8D%E6%B6%89%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E6%94%AF%E4%BB%98%E5%8D%A1",
+    "timestamp": "2026-12-22T16:31:17.715Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姜濤代言《明星3缺1》港澳版！Q版阿姜聖誕開枱兼抽親簽即影即有",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212113568669896704847291.jpeg/mbCsW5fYsxSwmTr6ABJ1SQhFR-Z3gVdxtvyejrb8no4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424824/%E5%B1%88%E8%87%A3%E6%B0%8F%E4%B8%AD%E5%9C%8B%E5%93%A1%E5%B7%A5%E6%9B%9D-%E8%B2%BC%E9%8C%A2%E8%BF%94%E5%B7%A5-%E7%82%BA%E8%B0%B7%E6%A5%AD%E7%B8%BE%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E8%B2%B7%E5%86%B7%E9%96%80%E7%94%A2%E5%93%81",
     "timestamp": "2026-12-22T10:45:08.409Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珠海航展｜從航展看內地低空經濟的「立規」與「成勢」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208208337645473792856271.jpeg/siTTdcvg9LchEVawesk76cExoJ_4-h8ufed9zX3nfc0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424818/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%BE%9E%E8%88%AA%E5%B1%95%E7%9C%8B%E5%85%A7%E5%9C%B0%E4%BD%8E%E7%A9%BA%E7%B6%93%E6%BF%9F%E7%9A%84-%E7%AB%8B%E8%A6%8F-%E8%88%87-%E6%88%90%E5%8B%A2",
-    "timestamp": "2026-12-22T10:29:58.122Z",
     "strategy": ".content-card__main"
   }
 ];
