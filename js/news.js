@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T13:30:13.192Z
+// Last updated: 2026-12-22T13:45:27.205Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "斯里蘭卡籍家務工3年日做17小時　區院裁前僱主等4被告賠286萬元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212156026208391168419563.png/hIENpD_vBAO8iiu4FQoBk-tVWkTKPJ79R_jIrEf4yKw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424847/%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1%E7%B1%8D%E5%AE%B6%E5%8B%99%E5%B7%A53%E5%B9%B4%E6%97%A5%E5%81%9A17%E5%B0%8F%E6%99%82-%E5%8D%80%E9%99%A2%E8%A3%81%E5%89%8D%E5%83%B1%E4%B8%BB%E7%AD%894%E8%A2%AB%E5%91%8A%E8%B3%A0286%E8%90%AC%E5%85%83",
+    "timestamp": "2026-12-22T13:45:27.205Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "胡美儀心理輔導博士畢業榮升Dr Wu　逾10年連奪4學位成心理治療師",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212011419130662912654821.jpeg/WHsvkHbCoX7McZ02evzLJNsCNauLT-9DV40c2FeNHNg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424531/%E5%86%AC%E5%AD%A3%E5%AE%B6%E5%B1%85%E7%81%AB%E8%AD%A6%E9%80%A3%E7%92%B0%E7%88%86-%E5%B1%B1%E6%99%AF%E9%82%A8%E5%85%A9%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E6%B6%88%E5%A7%94%E6%9C%83%E6%95%99%E6%8A%BD%E6%BF%95%E6%A9%9F3%E5%A4%A7%E7%A6%81%E5%BF%8C",
     "timestamp": "2026-12-22T08:22:26.176Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬至｜九龍城街市牛肉檔排長龍　市民花千元買餸：唔會慳住過冬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212059792701394944697408.jpeg/Gl0z2yBgOA76KPStcnKSIV68cyQiiPNCP2Xl-xZl5fs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424682/%E5%86%AC%E8%87%B3-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E8%A1%97%E5%B8%82%E7%89%9B%E8%82%89%E6%AA%94%E6%8E%92%E9%95%B7%E9%BE%8D-%E5%B8%82%E6%B0%91%E8%8A%B1%E5%8D%83%E5%85%83%E8%B2%B7%E9%A4%B8-%E5%94%94%E6%9C%83%E6%85%B3%E4%BD%8F%E9%81%8E%E5%86%AC",
-    "timestamp": "2026-12-22T07:45:26.075Z",
     "strategy": ".content-card__main"
   }
 ];
