@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T07:45:26.075Z
+// Last updated: 2026-12-22T08:22:26.176Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬季家居火警連環爆　山景邨兩單位起火　消委會教抽濕機3大禁忌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212011419130662912654821.jpeg/WHsvkHbCoX7McZ02evzLJNsCNauLT-9DV40c2FeNHNg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424531/%E5%86%AC%E5%AD%A3%E5%AE%B6%E5%B1%85%E7%81%AB%E8%AD%A6%E9%80%A3%E7%92%B0%E7%88%86-%E5%B1%B1%E6%99%AF%E9%82%A8%E5%85%A9%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E6%B6%88%E5%A7%94%E6%9C%83%E6%95%99%E6%8A%BD%E6%BF%95%E6%A9%9F3%E5%A4%A7%E7%A6%81%E5%BF%8C",
+    "timestamp": "2026-12-22T08:22:26.176Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬至｜九龍城街市牛肉檔排長龍　市民花千元買餸：唔會慳住過冬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231024/793424181009059840039547.jpeg/_RwLhPfci4ukwvy3ilttsku_UX8-IGJnUqvxTVKr8U0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424458/%E8%8F%AF%E5%BA%9C%E6%92%A4%E9%8A%B7%E6%8B%89%E7%BE%8E9%E4%BA%BA%E7%B0%BD%E8%AD%89-%E6%B6%89%E7%82%BA%E4%B8%AD%E5%9C%8B%E8%A1%8C%E4%BA%8B%E7%A0%B4%E5%A3%9E%E7%BE%8E%E5%9C%8B%E5%9C%A8%E8%A5%BF%E5%8D%8A%E7%90%83%E5%88%A9%E7%9B%8A",
     "timestamp": "2026-12-22T00:54:44.803Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "牛頭角勵業街電單車撞途人　女傷者昏迷送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211959510986395648690358.jpeg/-mmXGoGvMo9ppZohn3pH2neLVsKSQ6-MGtA_VRrQP1U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424466/%E7%89%9B%E9%A0%AD%E8%A7%92%E5%8B%B5%E6%A5%AD%E8%A1%97%E9%9B%BB%E5%96%AE%E8%BB%8A%E6%92%9E%E9%80%94%E4%BA%BA-%E5%A5%B3%E5%82%B7%E8%80%85%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-22T00:33:47.315Z",
     "strategy": ".content-card__main"
   }
 ];
