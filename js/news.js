@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T20:19:20.596Z
+// Last updated: 2026-12-22T20:30:08.064Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "胡塞武裝：也門薩那遭空襲至少18死　已還擊沙特多個目標報復",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212256428065034240174056.jpeg/z6JkR4GPglH6uHMo7KyS2WAHLaQTfug_V7Ulj1e1JY8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424887/%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D-%E4%B9%9F%E9%96%80%E8%96%A9%E9%82%A3%E9%81%AD%E7%A9%BA%E8%A5%B2%E8%87%B3%E5%B0%9118%E6%AD%BB-%E5%B7%B2%E9%82%84%E6%93%8A%E6%B2%99%E7%89%B9%E5%A4%9A%E5%80%8B%E7%9B%AE%E6%A8%99%E5%A0%B1%E5%BE%A9",
+    "timestamp": "2026-12-22T20:30:08.064Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒《畢打自己人》慶功宴坐錯位：被告知要被踢走",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201924229075832832618927.jpeg/VJhAFpc0u4wU-uusP7hqJxk3xybGTqluO8xbJjvMWyY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424860/%E5%AE%89%E8%8F%AF%E6%9A%AB%E7%B7%A9%E5%85%AC%E5%B8%83%E5%85%A7%E9%96%A3%E9%99%A3%E5%AE%B9-%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%9C%8B%E9%99%A3%E6%AD%A3%E5%89%AF%E9%83%A8%E9%95%B7%E6%9A%97%E4%B8%AD%E8%A1%A8%E6%85%8B%E7%95%99%E4%BB%BB",
     "timestamp": "2026-12-22T14:59:00.866Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警新界北厲打酒駕毒駛等交通罪行　拘10人包括通緝犯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212172434069786624492650.jpeg/rY1rx7WZSrCsZvrgqu9OcP0ibrpOtdqAGgw1ARoMNQE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424856/%E8%AD%A6%E6%96%B0%E7%95%8C%E5%8C%97%E5%8E%B2%E6%89%93%E9%85%92%E9%A7%95%E6%AF%92%E9%A7%9B%E7%AD%89%E4%BA%A4%E9%80%9A%E7%BD%AA%E8%A1%8C-%E6%8B%9810%E4%BA%BA%E5%8C%85%E6%8B%AC%E9%80%9A%E7%B7%9D%E7%8A%AF",
-    "timestamp": "2026-12-22T14:45:18.818Z",
     "strategy": ".content-card__main"
   }
 ];
