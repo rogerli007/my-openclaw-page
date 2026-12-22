@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T14:20:07.156Z
+// Last updated: 2026-12-22T14:45:18.818Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警新界北厲打酒駕毒駛等交通罪行　拘10人包括通緝犯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212172434069786624492650.jpeg/rY1rx7WZSrCsZvrgqu9OcP0ibrpOtdqAGgw1ARoMNQE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424856/%E8%AD%A6%E6%96%B0%E7%95%8C%E5%8C%97%E5%8E%B2%E6%89%93%E9%85%92%E9%A7%95%E6%AF%92%E9%A7%9B%E7%AD%89%E4%BA%A4%E9%80%9A%E7%BD%AA%E8%A1%8C-%E6%8B%9810%E4%BA%BA%E5%8C%85%E6%8B%AC%E9%80%9A%E7%B7%9D%E7%8A%AF",
+    "timestamp": "2026-12-22T14:45:18.818Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門公路沙井淤泥驚見人骨　重案組接手跟進",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212049368165650432401375.jpeg/s_LB5tRzSv_R0F04dWKKJfZI6c8eKK1xsc3mr7HN5q8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424658/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%8E%8B%E7%A5%96%E8%97%8D%E6%94%BE%E9%A4%8A%E7%B8%B1%E5%AE%B9%E9%81%AD%E6%9D%8E%E4%BA%9E%E7%94%B7%E8%B8%A2%E7%88%86-%E8%98%87%E5%BF%97%E5%A8%81%E7%9B%B2%E4%BC%B0%E8%80%81%E5%A9%86%E7%89%A9%E4%BB%B6%E8%B6%85%E6%BA%96",
     "timestamp": "2026-12-22T09:20:44.445Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "AIA嘉年華2026｜邊個攤位易贏公仔？6大必玩推介　實測一擲就中",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212072370441818112461280.jpeg/m2i4NkpKsM4-OFWHLxAUrmFKqpI6x7xTtbm8aLW5vGg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424393/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%82%8A%E5%80%8B%E6%94%A4%E4%BD%8D%E6%98%93%E8%B4%8F%E5%85%AC%E4%BB%94-6%E5%A4%A7%E5%BF%85%E7%8E%A9%E6%8E%A8%E4%BB%8B-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%93%B2%E5%B0%B1%E4%B8%AD",
-    "timestamp": "2026-12-22T08:58:58.622Z",
     "strategy": ".content-card__main"
   }
 ];
