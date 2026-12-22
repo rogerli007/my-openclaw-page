@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T23:44:55.351Z
+// Last updated: 2026-12-22T23:58:54.802Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朗豪坊聲稱斬人｜「單眼男」涉在公眾地方擾亂秩序　今早提堂",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211772111626964992925680.jpeg/FF8DkMOutM2emFSeo0mhidnrHz5DFYBQ7Rw5VO0cOVQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424896/%E6%9C%97%E8%B1%AA%E5%9D%8A%E8%81%B2%E7%A8%B1%E6%96%AC%E4%BA%BA-%E5%96%AE%E7%9C%BC%E7%94%B7-%E6%B6%89%E5%9C%A8%E5%85%AC%E7%9C%BE%E5%9C%B0%E6%96%B9%E6%93%BE%E4%BA%82%E7%A7%A9%E5%BA%8F-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
+    "timestamp": "2026-12-22T23:58:54.802Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "庫什納對歐洲下達最後通牒　特朗普政府的限時KPI",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424883/nvidia%E9%81%AD%E6%A8%99%E6%99%AE%E4%B8%8B%E8%AA%BF%E4%BF%A1%E7%94%A8%E8%A9%95%E7%B4%9A-%E8%82%A1%E5%83%B9%E4%B8%80%E5%BA%A6%E8%B7%8C%E9%80%BE5",
     "timestamp": "2026-12-22T18:45:31.749Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Nvidia遭標普下調信用評級　股價一度跌逾5%",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424883/nvidia%E9%81%AD%E6%A8%99%E6%99%AE%E4%B8%8B%E8%AA%BF%E4%BF%A1%E7%94%A8%E8%A9%95%E7%B4%9A-%E8%82%A1%E5%83%B9%E4%B8%80%E5%BA%A6%E8%B7%8C%E9%80%BE5",
-    "timestamp": "2026-12-22T18:32:26.100Z",
     "strategy": ".content-card__main"
   }
 ];
