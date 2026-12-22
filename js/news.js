@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T16:31:17.715Z
+// Last updated: 2026-12-22T16:45:57.529Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "民政事務總署招聘誤泄求職者電郵地址　署方︰按紀律程序嚴肅跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212199023658668032416320.jpeg/qFv7qcnq7fxqAgVmAhLkS7KmMJbDSn3PLWS0dy1ktHc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424872/%E6%B0%91%E6%94%BF%E4%BA%8B%E5%8B%99%E7%B8%BD%E7%BD%B2%E6%8B%9B%E8%81%98%E8%AA%A4%E6%B3%84%E6%B1%82%E8%81%B7%E8%80%85%E9%9B%BB%E9%83%B5%E5%9C%B0%E5%9D%80-%E7%BD%B2%E6%96%B9-%E6%8C%89%E7%B4%80%E5%BE%8B%E7%A8%8B%E5%BA%8F%E5%9A%B4%E8%82%85%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-22T16:45:57.529Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "富豪酒店預訂系統遭入侵　住客資料或外洩　不涉銀行帳戶支付卡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186244017390751744576840.jpeg/NFlF5GJFAA4P7Wfn1WiZmvJ1Fr5Cbu7NZZ6kRUCepEU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424829/%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4-%E5%9F%8E%E5%B7%B4%E4%B9%9D%E5%B7%B4%E7%8F%AD%E6%AC%A1%E6%87%B6%E4%BA%BA%E5%8C%85-%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8b13%E7%B7%9A%E9%A6%96%E8%A8%AD%E6%9D%B1%E5%8D%80%E8%B5%B0%E5%BB%8A%E7%89%B9%E5%BF%AB",
     "timestamp": "2026-12-22T10:58:55.133Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屈臣氏中國員工曝「貼錢返工」　為谷業績自掏腰包買冷門產品",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212113568669896704847291.jpeg/mbCsW5fYsxSwmTr6ABJ1SQhFR-Z3gVdxtvyejrb8no4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424824/%E5%B1%88%E8%87%A3%E6%B0%8F%E4%B8%AD%E5%9C%8B%E5%93%A1%E5%B7%A5%E6%9B%9D-%E8%B2%BC%E9%8C%A2%E8%BF%94%E5%B7%A5-%E7%82%BA%E8%B0%B7%E6%A5%AD%E7%B8%BE%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E8%B2%B7%E5%86%B7%E9%96%80%E7%94%A2%E5%93%81",
-    "timestamp": "2026-12-22T10:45:08.409Z",
     "strategy": ".content-card__main"
   }
 ];
