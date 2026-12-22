@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T15:59:07.895Z
+// Last updated: 2026-12-22T16:20:17.156Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姜濤代言《明星3缺1》港澳版！Q版阿姜聖誕開枱兼抽親簽即影即有",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212088854228504576971542.jpeg/v3t8oTVyo2MyvdJOdFrDchGpuWKGlVBuznPEEc5zxBE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424770/%E5%A7%9C%E6%BF%A4%E4%BB%A3%E8%A8%80-%E6%98%8E%E6%98%9F3%E7%BC%BA1-%E6%B8%AF%E6%BE%B3%E7%89%88-q%E7%89%88%E9%98%BF%E5%A7%9C%E8%81%96%E8%AA%95%E9%96%8B%E6%9E%B1%E5%85%BC%E6%8A%BD%E8%A6%AA%E7%B0%BD%E5%8D%B3%E5%BD%B1%E5%8D%B3%E6%9C%89",
+    "timestamp": "2026-12-22T16:20:17.156Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "eClass死機｜創辦人致歉︰正有序恢復服務　引入防禦級別極高系統",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208208337645473792856271.jpeg/siTTdcvg9LchEVawesk76cExoJ_4-h8ufed9zX3nfc0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424818/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95-%E5%BE%9E%E8%88%AA%E5%B1%95%E7%9C%8B%E5%85%A7%E5%9C%B0%E4%BD%8E%E7%A9%BA%E7%B6%93%E6%BF%9F%E7%9A%84-%E7%AB%8B%E8%A6%8F-%E8%88%87-%E6%88%90%E5%8B%A2",
     "timestamp": "2026-12-22T10:29:58.122Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔡天鳳案｜鄺港智被捕時檢獲現金名錶　就處理方法再通知法庭",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260923/1179510328036298752152097.jpeg/jYxRPdlTZ_IDMSA94ipri2FuFWIiKlYeMWsAAjFrAAI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424741/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E6%99%BA%E8%A2%AB%E6%8D%95%E6%99%82%E6%AA%A2%E7%8D%B2%E7%8F%BE%E9%87%91%E5%90%8D%E9%8C%B6-%E5%B0%B1%E8%99%95%E7%90%86%E6%96%B9%E6%B3%95%E5%86%8D%E9%80%9A%E7%9F%A5%E6%B3%95%E5%BA%AD",
-    "timestamp": "2026-12-22T10:19:12.952Z",
     "strategy": ".content-card__main"
   }
 ];
