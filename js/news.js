@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T11:45:01.765Z
+// Last updated: 2026-12-22T11:58:59.040Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東涌道車禍｜貨van越線撼Tesla　女乘客身亡　司機涉危駕致死被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211995767095431168685297.jpeg/koplfbg9AS89ffIuzmq1r54sm61sb0LKgS1HtYEtR7U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424810/%E6%9D%B1%E6%B6%8C%E9%81%93%E8%BB%8A%E7%A6%8D-%E8%B2%A8van%E8%B6%8A%E7%B7%9A%E6%92%BCtesla-%E5%A5%B3%E4%B9%98%E5%AE%A2%E8%BA%AB%E4%BA%A1-%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%87%B4%E6%AD%BB%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-22T11:58:59.040Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油牆假期｜阿霞遭兆尊悔婚原因終曝光　2年前舊作竟早有伏筆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220724/628003104310169600974851.jpeg/DIbmCHk5RlVq2eE7pmM1Ei7DeoH_NZrDD2XsYA9l7GA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424618/%E9%91%BD%E7%9F%B3%E5%B1%B1%E9%B3%B3%E5%BE%B7%E9%82%A8%E7%88%86%E5%83%AD%E5%BB%BA%E5%9C%B0%E9%99%B7-%E6%B3%95%E5%9C%98%E4%B8%BB%E5%B8%AD%E7%AA%81%E8%BE%AD%E8%81%B7-%E6%A5%AD%E4%B8%BB%E9%9B%86%E9%BD%8A5-%E7%B0%BD%E5%90%8D%E4%BF%83%E9%96%8B%E6%9C%83",
     "timestamp": "2026-12-22T05:31:08.387Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "嫌香港燃油巴士嘈吵廢氣臭　內地女盼全面換電動巴　網民分析難處",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211703544000811008192745.png/qk_5iU4d4OOL2lR6Dw6LKdgGPUCsSE2YBQ0rEwUNKxM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424069/%E5%AB%8C%E9%A6%99%E6%B8%AF%E7%87%83%E6%B2%B9%E5%B7%B4%E5%A3%AB%E5%98%88%E5%90%B5%E5%BB%A2%E6%B0%A3%E8%87%AD-%E5%85%A7%E5%9C%B0%E5%A5%B3%E7%9B%BC%E5%85%A8%E9%9D%A2%E6%8F%9B%E9%9B%BB%E5%8B%95%E5%B7%B4-%E7%B6%B2%E6%B0%91%E5%88%86%E6%9E%90%E9%9B%A3%E8%99%95",
-    "timestamp": "2026-12-22T05:14:39.491Z",
     "strategy": ".content-card__main"
   }
 ];
