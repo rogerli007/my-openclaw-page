@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T05:14:39.491Z
+// Last updated: 2026-12-22T05:31:08.387Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鑽石山鳳德邨爆僭建地陷　法團主席突辭職　業主集齊5%簽名促開會",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220724/628003104310169600974851.jpeg/DIbmCHk5RlVq2eE7pmM1Ei7DeoH_NZrDD2XsYA9l7GA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424618/%E9%91%BD%E7%9F%B3%E5%B1%B1%E9%B3%B3%E5%BE%B7%E9%82%A8%E7%88%86%E5%83%AD%E5%BB%BA%E5%9C%B0%E9%99%B7-%E6%B3%95%E5%9C%98%E4%B8%BB%E5%B8%AD%E7%AA%81%E8%BE%AD%E8%81%B7-%E6%A5%AD%E4%B8%BB%E9%9B%86%E9%BD%8A5-%E7%B0%BD%E5%90%8D%E4%BF%83%E9%96%8B%E6%9C%83",
+    "timestamp": "2026-12-22T05:31:08.387Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "嫌香港燃油巴士嘈吵廢氣臭　內地女盼全面換電動巴　網民分析難處",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735479922200576150873.jpeg/WMmo6Msn_AI5GS3Uuuc3b9OW-YqPGcFgeNzExnjcxMY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424322/61%E6%AD%B2%E9%82%B5%E5%8D%93%E5%A0%AF%E8%88%87%E6%84%9B%E5%A5%B3%E5%9C%98%E8%81%9A%E6%BF%80%E6%9B%AC%E9%A4%85%E5%8D%B0%E6%A8%A3-%E9%95%B7%E8%85%BF%E5%A4%A7%E5%A5%B3%E7%BD%95%E6%9B%9D%E5%85%89%E8%88%87%E7%B9%BC%E6%AF%8D%E7%9B%B8%E8%99%95%E8%9E%8D%E6%B4%BD",
     "timestamp": "2026-12-21T23:18:31.041Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普簽署公告　對進口無煙煤加徵100%關稅",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211933815027535872478506.jpeg/H6dGtBGSQFbTe1_tJsSqEVxKJ8PxWPRcnbvwNJ278DQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424459/%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2%E5%85%AC%E5%91%8A-%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%84%A1%E7%85%99%E7%85%A4%E5%8A%A0%E5%BE%B5100-%E9%97%9C%E7%A8%85",
-    "timestamp": "2026-12-21T22:59:06.845Z",
     "strategy": ".content-card__main"
   }
 ];
