@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T10:45:08.409Z
+// Last updated: 2026-12-22T10:58:55.133Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕新年｜城巴九巴班次懶人包　皇崗口岸B13線首設東區走廊特快",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261012/1186244017390751744576840.jpeg/NFlF5GJFAA4P7Wfn1WiZmvJ1Fr5Cbu7NZZ6kRUCepEU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424829/%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4-%E5%9F%8E%E5%B7%B4%E4%B9%9D%E5%B7%B4%E7%8F%AD%E6%AC%A1%E6%87%B6%E4%BA%BA%E5%8C%85-%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8b13%E7%B7%9A%E9%A6%96%E8%A8%AD%E6%9D%B1%E5%8D%80%E8%B5%B0%E5%BB%8A%E7%89%B9%E5%BF%AB",
+    "timestamp": "2026-12-22T10:58:55.133Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屈臣氏中國員工曝「貼錢返工」　為谷業績自掏腰包買冷門產品",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212000304229257216781564.jpeg/QUlMm68aobbIw7ms7Dt_rQLKsLowPJ0HPzHxOz8x8Ts?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424523/%E5%82%B3%E5%AE%89%E5%BE%BD%E5%A5%B3%E9%81%AD%E6%8B%9020%E5%B9%B4%E7%81%8C%E8%BF%B7%E8%97%A5%E7%94%9F3%E5%AD%90-%E5%AE%98%E6%96%B9%E6%8C%87%E9%9D%9E%E7%A6%81%E9%8C%AE-%E6%99%BA%E9%9A%9C%E8%80%85%E6%B5%81%E6%B5%AA%E8%A2%AB%E5%B8%B6%E8%B5%B0",
     "timestamp": "2026-12-22T03:58:57.993Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傳安徽女遭拐20年灌迷藥生3子　官方指非禁錮：智障者流浪被帶走",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212000304229257216781564.jpeg/QUlMm68aobbIw7ms7Dt_rQLKsLowPJ0HPzHxOz8x8Ts?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424523/%E5%82%B3%E5%AE%89%E5%BE%BD%E5%A5%B3%E9%81%AD%E6%8B%9020%E5%B9%B4%E7%81%8C%E8%BF%B7%E8%97%A5%E7%94%9F3%E5%AD%90-%E5%AE%98%E6%96%B9%E6%8C%87%E9%9D%9E%E7%A6%81%E9%8C%AE-%E6%99%BA%E9%9A%9C%E8%80%85%E6%B5%81%E6%B5%AA%E8%A2%AB%E5%B8%B6%E8%B5%B0",
-    "timestamp": "2026-12-22T03:45:40.234Z",
     "strategy": ".content-card__main"
   }
 ];
