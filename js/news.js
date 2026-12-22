@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T23:18:27.367Z
+// Last updated: 2026-12-22T23:44:55.351Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "庫什納對歐洲下達最後通牒　特朗普政府的限時KPI",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202219721072578560830695.jpeg/YY020TGCopEyp4wQB5bWCu65zK_-sdAtwJcMNMCXDDQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60424825/%E5%BA%AB%E4%BB%80%E7%B4%8D%E5%B0%8D%E6%AD%90%E6%B4%B2%E4%B8%8B%E9%81%94%E6%9C%80%E5%BE%8C%E9%80%9A%E7%89%92-%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E7%9A%84%E9%99%90%E6%99%82kpi",
+    "timestamp": "2026-12-22T23:44:55.351Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李清照夫婦當衣買碑文　南渡仍有15車書　晚年藏品遭盜｜歷史奇趣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424883/nvidia%E9%81%AD%E6%A8%99%E6%99%AE%E4%B8%8B%E8%AA%BF%E4%BF%A1%E7%94%A8%E8%A9%95%E7%B4%9A-%E8%82%A1%E5%83%B9%E4%B8%80%E5%BA%A6%E8%B7%8C%E9%80%BE5",
     "timestamp": "2026-12-22T18:32:26.100Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "機場Tesla司機駕車疑發羊吊失控　3車串燒相撞　2人受傷｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212226042320654336327685.jpeg/9WqZioL2sMWn1at8jUa11f5XHfpAvavSavdy62r3cus",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424881/%E6%A9%9F%E5%A0%B4tesla%E5%8F%B8%E6%A9%9F%E9%A7%95%E8%BB%8A%E7%96%91%E7%99%BC%E7%BE%8A%E5%90%8A%E5%A4%B1%E6%8E%A7-3%E8%BB%8A%E4%B8%B2%E7%87%92%E7%9B%B8%E6%92%9E-2%E4%BA%BA%E5%8F%97%E5%82%B7-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-22T18:21:00.979Z",
     "strategy": ".content-card__main"
   }
 ];
