@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T03:21:10.542Z
+// Last updated: 2026-12-22T03:31:48.313Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本凶宅挖出25年前Pokémon卡　連封膜都沒拆　單盒拍出5.6萬美元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211997708538089472026489.jpeg/EZs_E9NRhePqEd7jhQtJla53xGRCdxigDN0cqgzdHKo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424486/%E6%97%A5%E6%9C%AC%E5%87%B6%E5%AE%85%E6%8C%96%E5%87%BA25%E5%B9%B4%E5%89%8Dpok%C3%A9mon%E5%8D%A1-%E9%80%A3%E5%B0%81%E8%86%9C%E9%83%BD%E6%B2%92%E6%8B%86-%E5%96%AE%E7%9B%92%E6%8B%8D%E5%87%BA5-6%E8%90%AC%E7%BE%8E%E5%85%83",
+    "timestamp": "2026-12-22T03:31:48.313Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "王晶談榮梓杉涉強姦：一些經紀人怕失去搖錢樹　只會遷就流量明星",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
     "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
     "timestamp": "2026-12-21T20:59:13.570Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
-    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
-    "timestamp": "2026-12-21T20:45:15.236Z",
     "strategy": ".content-card__main"
   }
 ];
