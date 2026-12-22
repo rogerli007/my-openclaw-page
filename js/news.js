@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T20:30:08.064Z
+// Last updated: 2026-12-22T20:45:14.798Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東京診所詢問求醫中國少年「會否插隊、鬧事」　法院裁定涉歧視",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261018/1188280209007185920271938.jpeg/ataQextGwA0V5C7zbNP2ezG6vt7enBkXDI1F7gyNRe4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424889/%E6%9D%B1%E4%BA%AC%E8%A8%BA%E6%89%80%E8%A9%A2%E5%95%8F%E6%B1%82%E9%86%AB%E4%B8%AD%E5%9C%8B%E5%B0%91%E5%B9%B4-%E6%9C%83%E5%90%A6%E6%8F%92%E9%9A%8A-%E9%AC%A7%E4%BA%8B-%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%B6%89%E6%AD%A7%E8%A6%96",
+    "timestamp": "2026-12-22T20:45:14.798Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "胡塞武裝：也門薩那遭空襲至少18死　已還擊沙特多個目標報復",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212179792367980544013284.png/22e6e8azEtftdtKi4-hAtizydolJ9ZhenAWGppwFhqY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60424861/%E4%B8%AD%E7%BE%8E%E5%A4%AA%E7%A9%BA%E6%88%B0-%E4%B8%AD%E5%9C%8B%E6%90%B6%E5%85%88%E5%BE%9E%E8%A1%9B%E6%98%9F%E7%99%BC%E5%B0%84%E5%B0%8E%E5%BD%88-%E7%BE%8E%E4%BC%81%E9%AB%98%E5%B1%A4-%E8%BF%8E%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B%E6%99%82%E5%88%BB",
     "timestamp": "2026-12-22T15:19:21.931Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "安華暫緩公布內閣陣容　馬來西亞國陣正副部長暗中表態留任",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201924229075832832618927.jpeg/VJhAFpc0u4wU-uusP7hqJxk3xybGTqluO8xbJjvMWyY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424860/%E5%AE%89%E8%8F%AF%E6%9A%AB%E7%B7%A9%E5%85%AC%E5%B8%83%E5%85%A7%E9%96%A3%E9%99%A3%E5%AE%B9-%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%9C%8B%E9%99%A3%E6%AD%A3%E5%89%AF%E9%83%A8%E9%95%B7%E6%9A%97%E4%B8%AD%E8%A1%A8%E6%85%8B%E7%95%99%E4%BB%BB",
-    "timestamp": "2026-12-22T14:59:00.866Z",
     "strategy": ".content-card__main"
   }
 ];
