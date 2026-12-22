@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T04:59:12.043Z
+// Last updated: 2026-12-22T05:14:39.491Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "嫌香港燃油巴士嘈吵廢氣臭　內地女盼全面換電動巴　網民分析難處",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211703544000811008192745.png/qk_5iU4d4OOL2lR6Dw6LKdgGPUCsSE2YBQ0rEwUNKxM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424069/%E5%AB%8C%E9%A6%99%E6%B8%AF%E7%87%83%E6%B2%B9%E5%B7%B4%E5%A3%AB%E5%98%88%E5%90%B5%E5%BB%A2%E6%B0%A3%E8%87%AD-%E5%85%A7%E5%9C%B0%E5%A5%B3%E7%9B%BC%E5%85%A8%E9%9D%A2%E6%8F%9B%E9%9B%BB%E5%8B%95%E5%B7%B4-%E7%B6%B2%E6%B0%91%E5%88%86%E6%9E%90%E9%9B%A3%E8%99%95",
+    "timestamp": "2026-12-22T05:14:39.491Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜艾拉稱「這隊曼聯配不上般奴」　絕望宣告紅魔降班或可重生",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211933815027535872478506.jpeg/H6dGtBGSQFbTe1_tJsSqEVxKJ8PxWPRcnbvwNJ278DQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424459/%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2%E5%85%AC%E5%91%8A-%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%84%A1%E7%85%99%E7%85%A4%E5%8A%A0%E5%BE%B5100-%E9%97%9C%E7%A8%85",
     "timestamp": "2026-12-21T22:59:06.845Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉德華低調娶朱麗蒨廿載終獲大平反　驚揭一大苦衷：低調不是壞事",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211816599334424576143250.jpeg/n8fKrpmu1LUMz0kIbb2OF4KrKcTPfcnMdK-eFHSvnhQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424298/%E5%8A%89%E5%BE%B7%E8%8F%AF%E4%BD%8E%E8%AA%BF%E5%A8%B6%E6%9C%B1%E9%BA%97%E8%92%A8%E5%BB%BF%E8%BC%89%E7%B5%82%E7%8D%B2%E5%A4%A7%E5%B9%B3%E5%8F%8D-%E9%A9%9A%E6%8F%AD%E4%B8%80%E5%A4%A7%E8%8B%A6%E8%A1%B7-%E4%BD%8E%E8%AA%BF%E4%B8%8D%E6%98%AF%E5%A3%9E%E4%BA%8B",
-    "timestamp": "2026-12-21T22:44:57.320Z",
     "strategy": ".content-card__main"
   }
 ];
