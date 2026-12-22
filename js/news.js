@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T03:45:40.234Z
+// Last updated: 2026-12-22T03:58:57.993Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳安徽女遭拐20年灌迷藥生3子　官方指非禁錮：智障者流浪被帶走",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212000304229257216781564.jpeg/QUlMm68aobbIw7ms7Dt_rQLKsLowPJ0HPzHxOz8x8Ts?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424523/%E5%82%B3%E5%AE%89%E5%BE%BD%E5%A5%B3%E9%81%AD%E6%8B%9020%E5%B9%B4%E7%81%8C%E8%BF%B7%E8%97%A5%E7%94%9F3%E5%AD%90-%E5%AE%98%E6%96%B9%E6%8C%87%E9%9D%9E%E7%A6%81%E9%8C%AE-%E6%99%BA%E9%9A%9C%E8%80%85%E6%B5%81%E6%B5%AA%E8%A2%AB%E5%B8%B6%E8%B5%B0",
+    "timestamp": "2026-12-22T03:58:57.993Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳安徽女遭拐20年灌迷藥生3子　官方指非禁錮：智障者流浪被帶走",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211899376482390016248197.jpeg/wLEyqm08lLX1VIe5FhHLUd2O2MhNUIM-lt6qiZbeqok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424453/%E8%8B%B1%E5%89%8D%E8%AD%B0%E5%93%A113%E5%B9%B4%E9%96%93%E5%B1%A2%E8%BF%B7%E5%A7%A6%E5%A6%BB%E5%AD%90-%E7%B6%B2%E6%8B%9B5%E7%94%B7%E5%8F%83%E8%88%87%E6%80%A7%E4%BE%B5-%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB",
     "timestamp": "2026-12-21T21:45:03.188Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英前議員13年間屢迷姦妻子　網招5男參與性侵　判囚終身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211899376482390016248197.jpeg/wLEyqm08lLX1VIe5FhHLUd2O2MhNUIM-lt6qiZbeqok?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424453/%E8%8B%B1%E5%89%8D%E8%AD%B0%E5%93%A113%E5%B9%B4%E9%96%93%E5%B1%A2%E8%BF%B7%E5%A7%A6%E5%A6%BB%E5%AD%90-%E7%B6%B2%E6%8B%9B5%E7%94%B7%E5%8F%83%E8%88%87%E6%80%A7%E4%BE%B5-%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB",
-    "timestamp": "2026-12-21T21:29:25.884Z",
     "strategy": ".content-card__main"
   }
 ];
