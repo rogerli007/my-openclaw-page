@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T16:59:26.727Z
+// Last updated: 2026-12-22T17:29:35.867Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒日使50元慳錢度日：兩盒叉雞飯分三餐 走路去健身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211014385095413760968573.jpeg/T2Oga8TSDjSFDHv-qlS5KhrGFpBxIAm_vGm6hbxpuoU",
+    "url": "https://www.hk01.com/01TV/60423764/%E6%B2%88%E9%9C%87%E8%BB%92%E6%97%A5%E4%BD%BF50%E5%85%83%E6%85%B3%E9%8C%A2%E5%BA%A6%E6%97%A5-%E5%85%A9%E7%9B%92%E5%8F%89%E9%9B%9E%E9%A3%AF%E5%88%86%E4%B8%89%E9%A4%90-%E8%B5%B0%E8%B7%AF%E5%8E%BB%E5%81%A5%E8%BA%AB",
+    "timestamp": "2026-12-22T17:29:35.867Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "民政事務總署招聘誤泄求職者電郵地址　署方︰按紀律程序嚴肅跟進",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096638919643136857913.jpeg/2CJEo47-RTQtUXePo0AqFtIgE-7wp4-W6yAJ6usgCeo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424797/76%E6%AD%B2%E9%82%B5%E9%9F%B3%E9%9F%B3%E9%8C%84%E5%BD%B1%E5%89%8D%E7%AA%81%E5%A4%B1%E8%81%AF%E6%83%B9%E7%B6%B2%E6%B0%91%E6%86%82%E5%BF%83-%E6%9B%BE%E8%87%AA%E6%9B%9D%E8%85%A6%E8%A1%80%E7%AE%A1%E5%B0%81%E6%AD%BB%E9%9A%A8%E6%99%82%E4%B8%AD%E9%A2%A8",
     "timestamp": "2026-12-22T11:30:05.979Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "背3歲孩守灶20日心血泡湯！四川女逾百斤臘味1夜失竊　警介入調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212035338738864128079318.png/nH-eGQFD8ooiOB29S9HqClX8lc9MKMvr0fCJwNHwicA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424516/%E8%83%8C3%E6%AD%B2%E5%AD%A9%E5%AE%88%E7%81%B620%E6%97%A5%E5%BF%83%E8%A1%80%E6%B3%A1%E6%B9%AF-%E5%9B%9B%E5%B7%9D%E5%A5%B3%E9%80%BE%E7%99%BE%E6%96%A4%E8%87%98%E5%91%B31%E5%A4%9C%E5%A4%B1%E7%AB%8A-%E8%AD%A6%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-22T11:18:33.938Z",
     "strategy": ".content-card__main"
   }
 ];
