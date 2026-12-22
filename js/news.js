@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-21T23:58:59.657Z
+// Last updated: 2026-12-22T00:33:47.315Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "牛頭角勵業街電單車撞途人　女傷者昏迷送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211959510986395648690358.jpeg/-mmXGoGvMo9ppZohn3pH2neLVsKSQ6-MGtA_VRrQP1U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424466/%E7%89%9B%E9%A0%AD%E8%A7%92%E5%8B%B5%E6%A5%AD%E8%A1%97%E9%9B%BB%E5%96%AE%E8%BB%8A%E6%92%9E%E9%80%94%E4%BA%BA-%E5%A5%B3%E5%82%B7%E8%80%85%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-22T00:33:47.315Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
     "timestamp": "2026-12-21T18:44:55.527Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
-    "timestamp": "2026-12-21T18:21:27.666Z",
     "strategy": ".content-card__main"
   }
 ];
