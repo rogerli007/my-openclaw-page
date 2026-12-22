@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T01:47:31.815Z
+// Last updated: 2026-12-22T01:59:02.074Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李家超述職｜唐英年：習近平講話突顯香港優勢與未來機遇",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735107929772032429078.png/Sbt9cyN9otBed41kCfZwgpn1jsliy2NXsXSiBLF0ogQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424481/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E5%94%90%E8%8B%B1%E5%B9%B4-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AC%9B%E8%A9%B1%E7%AA%81%E9%A1%AF%E9%A6%99%E6%B8%AF%E5%84%AA%E5%8B%A2%E8%88%87%E6%9C%AA%E4%BE%86%E6%A9%9F%E9%81%87",
+    "timestamp": "2026-12-22T01:59:02.074Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大嶼山東涌道兩車相撞　其中一人昏迷送院搶救　近伯公坳來回全封",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
     "timestamp": "2026-12-21T19:45:15.316Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
-    "timestamp": "2026-12-21T19:29:39.006Z",
     "strategy": ".content-card__main"
   }
 ];
