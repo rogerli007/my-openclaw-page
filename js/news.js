@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T05:59:17.219Z
+// Last updated: 2026-12-22T06:51:26.890Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "羅便臣道車禍·有片｜電動車焚燒　消防滅火筒撲救後突爆炸急退後",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212049295352532992317240.png/Yl67SudngoJJyPq_xAW3pulfZDAGjCD6WqqxWlqqsVo",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424649/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E6%9C%89%E7%89%87-%E9%9B%BB%E5%8B%95%E8%BB%8A%E7%84%9A%E7%87%92-%E6%B6%88%E9%98%B2%E6%BB%85%E7%81%AB%E7%AD%92%E6%92%B2%E6%95%91%E5%BE%8C%E7%AA%81%E7%88%86%E7%82%B8%E6%80%A5%E9%80%80%E5%BE%8C",
+    "timestamp": "2026-12-22T06:51:26.890Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日圓逼近40年低點反成提款機？渡邊太太靠干預交易狠賺463億日圓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
     "timestamp": "2026-12-21T23:44:57.471Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
-    "timestamp": "2026-12-21T23:29:34.418Z",
     "strategy": ".content-card__main"
   }
 ];
