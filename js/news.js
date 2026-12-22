@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T04:20:38.412Z
+// Last updated: 2026-12-22T04:59:12.043Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜艾拉稱「這隊曼聯配不上般奴」　絕望宣告紅魔降班或可重生",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212029008498135040710289.jpeg/NdHSKp026sBy0QabmrQkkhtS0y6C8vRTS1C6_ktQuv4",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424472/%E8%8B%B1%E8%B6%85-%E8%89%BE%E6%8B%89%E7%A8%B1-%E9%80%99%E9%9A%8A%E6%9B%BC%E8%81%AF%E9%85%8D%E4%B8%8D%E4%B8%8A%E8%88%AC%E5%A5%B4-%E7%B5%95%E6%9C%9B%E5%AE%A3%E5%91%8A%E7%B4%85%E9%AD%94%E9%99%8D%E7%8F%AD%E6%88%96%E5%8F%AF%E9%87%8D%E7%94%9F",
+    "timestamp": "2026-12-22T04:59:12.043Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "荃灣國瑞路跑車剷上行人路　車尾凌空掛鐵欄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211816599334424576143250.jpeg/n8fKrpmu1LUMz0kIbb2OF4KrKcTPfcnMdK-eFHSvnhQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424298/%E5%8A%89%E5%BE%B7%E8%8F%AF%E4%BD%8E%E8%AA%BF%E5%A8%B6%E6%9C%B1%E9%BA%97%E8%92%A8%E5%BB%BF%E8%BC%89%E7%B5%82%E7%8D%B2%E5%A4%A7%E5%B9%B3%E5%8F%8D-%E9%A9%9A%E6%8F%AD%E4%B8%80%E5%A4%A7%E8%8B%A6%E8%A1%B7-%E4%BD%8E%E8%AA%BF%E4%B8%8D%E6%98%AF%E5%A3%9E%E4%BA%8B",
     "timestamp": "2026-12-21T22:44:57.320Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜阿士東維拉作客2：0贏車路士　艾利臣梅開二度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211915740597194752648592.jpeg/7m-cX_i7Vyz-QRhqq32DFZMTRq8cxE2FRBqokEQaqJA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424456/%E8%8B%B1%E8%B6%85-%E9%98%BF%E5%A3%AB%E6%9D%B1%E7%B6%AD%E6%8B%89%E4%BD%9C%E5%AE%A22-0%E8%B4%8F%E8%BB%8A%E8%B7%AF%E5%A3%AB-%E8%89%BE%E5%88%A9%E8%87%A3%E6%A2%85%E9%96%8B%E4%BA%8C%E5%BA%A6",
-    "timestamp": "2026-12-21T22:18:43.814Z",
     "strategy": ".content-card__main"
   }
 ];
