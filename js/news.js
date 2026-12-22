@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T13:59:06.207Z
+// Last updated: 2026-12-22T14:20:07.156Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門公路沙井淤泥驚見人骨　重案組接手跟進",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240805/897126914886471680342961.jpeg/wENq8HNLMkBaFQEyvs6ZvEQL1vqYYA12EysqfzYrKn8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424854/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E6%B2%99%E4%BA%95%E6%B7%A4%E6%B3%A5%E9%A9%9A%E8%A6%8B%E4%BA%BA%E9%AA%A8-%E9%87%8D%E6%A1%88%E7%B5%84%E6%8E%A5%E6%89%8B%E8%B7%9F%E9%80%B2",
+    "timestamp": "2026-12-22T14:20:07.156Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警觀塘掃黃搜多個黑點　拘49歲雙程證內地女",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212072370441818112461280.jpeg/m2i4NkpKsM4-OFWHLxAUrmFKqpI6x7xTtbm8aLW5vGg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424393/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%82%8A%E5%80%8B%E6%94%A4%E4%BD%8D%E6%98%93%E8%B4%8F%E5%85%AC%E4%BB%94-6%E5%A4%A7%E5%BF%85%E7%8E%A9%E6%8E%A8%E4%BB%8B-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%93%B2%E5%B0%B1%E4%B8%AD",
     "timestamp": "2026-12-22T08:58:58.622Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "羅便臣道車禍｜電動車撞穿牆墮樓起火司機亡　一文看事發救援經過",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212080567621783552156032.jpeg/8M1_H8LA7fCmjMWzb8KwMXH-x-YXY8Mg88wR_fPMEf0",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424698/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E9%9B%BB%E5%8B%95%E8%BB%8A%E6%92%9E%E7%A9%BF%E7%89%86%E5%A2%AE%E6%A8%93%E8%B5%B7%E7%81%AB%E5%8F%B8%E6%A9%9F%E4%BA%A1-%E4%B8%80%E6%96%87%E7%9C%8B%E4%BA%8B%E7%99%BC%E6%95%91%E6%8F%B4%E7%B6%93%E9%81%8E",
-    "timestamp": "2026-12-22T08:34:58.661Z",
     "strategy": ".content-card__main"
   }
 ];
