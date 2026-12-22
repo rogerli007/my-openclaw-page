@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T19:29:47.194Z
+// Last updated: 2026-12-22T19:59:03.271Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以新總理艾森科特就任後首訪美　將會晤特朗普　料談伊朗加沙議題",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212241026278756352489627.jpeg/64VLwgoDed1rnbvw97ypGrX2DNxPjCMzBoo84waKPOM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424885/%E4%BB%A5%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E7%BE%8E-%E5%B0%87%E6%9C%83%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE-%E6%96%99%E8%AB%87%E4%BC%8A%E6%9C%97%E5%8A%A0%E6%B2%99%E8%AD%B0%E9%A1%8C",
+    "timestamp": "2026-12-22T19:59:03.271Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以新總理艾森科特就任後首訪美　將會晤特朗普　料談伊朗加沙議題",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240805/897126914886471680342961.jpeg/wENq8HNLMkBaFQEyvs6ZvEQL1vqYYA12EysqfzYrKn8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424854/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E6%B2%99%E4%BA%95%E6%B7%A4%E6%B3%A5%E9%A9%9A%E8%A6%8B%E4%BA%BA%E9%AA%A8-%E9%87%8D%E6%A1%88%E7%B5%84%E6%8E%A5%E6%89%8B%E8%B7%9F%E9%80%B2",
     "timestamp": "2026-12-22T14:20:07.156Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警觀塘掃黃搜多個黑點　拘49歲雙程證內地女",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212162637589123072124970.jpeg/Tg_b14MmZRl1KIvA_p7kghLVhrsSStqMFGdX5BRnV-Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424851/%E8%AD%A6%E8%A7%80%E5%A1%98%E6%8E%83%E9%BB%83%E6%90%9C%E5%A4%9A%E5%80%8B%E9%BB%91%E9%BB%9E-%E6%8B%9849%E6%AD%B2%E9%9B%99%E7%A8%8B%E8%AD%89%E5%85%A7%E5%9C%B0%E5%A5%B3",
-    "timestamp": "2026-12-22T13:59:06.207Z",
     "strategy": ".content-card__main"
   }
 ];
