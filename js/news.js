@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T09:44:59.240Z
+// Last updated: 2026-12-22T09:58:59.421Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "吳若希自爆衰多口被照肺　車婉婉引前輩金句：同枱食飯各自修行",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212102555752992768906524.jpeg/NY4vVjzQUeTdz01DTYbFNYijMgAXsab57PeFcuz3hXI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424815/%E5%90%B3%E8%8B%A5%E5%B8%8C%E8%87%AA%E7%88%86%E8%A1%B0%E5%A4%9A%E5%8F%A3%E8%A2%AB%E7%85%A7%E8%82%BA-%E8%BB%8A%E5%A9%89%E5%A9%89%E5%BC%95%E5%89%8D%E8%BC%A9%E9%87%91%E5%8F%A5-%E5%90%8C%E6%9E%B1%E9%A3%9F%E9%A3%AF%E5%90%84%E8%87%AA%E4%BF%AE%E8%A1%8C",
+    "timestamp": "2026-12-22T09:58:59.421Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "平安夜撞正超級月亮　迎2026年最大滿月　專家教最佳觀賞時間",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211994243984265216547918.jpeg/aKjWYQhuh8S6rnLscXl-XyLpMOMNiNsRpKwnLKSsJyw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424514/%E8%8B%B1%E5%9C%8B%E9%98%BB%E6%92%93%E9%98%BF%E8%81%AF%E9%85%8B%E5%80%99%E9%81%B8%E4%BA%BA%E6%83%B9%E4%BA%A4%E6%83%A1-%E8%81%AF%E5%90%88%E5%9C%8B%E8%A2%AB%E8%BF%AB%E4%BB%BB%E5%91%BD%E7%9C%8B%E5%AE%88%E7%A7%98%E6%9B%B8%E9%95%B7%E5%85%A9%E6%9C%88",
     "timestamp": "2026-12-22T02:59:03.811Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美劇《人在江湖》演員Richard Portnow疑似自殺身亡　享年79歲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211991136718032896083291.jpeg/fEDir1eYctGocwLsx-56D_GPhsuQK045tDPDiLQzw4g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60424508/%E7%BE%8E%E5%8A%87-%E4%BA%BA%E5%9C%A8%E6%B1%9F%E6%B9%96-%E6%BC%94%E5%93%A1richard-portnow%E7%96%91%E4%BC%BC%E8%87%AA%E6%AE%BA%E8%BA%AB%E4%BA%A1-%E4%BA%AB%E5%B9%B479%E6%AD%B2",
-    "timestamp": "2026-12-22T02:35:26.388Z",
     "strategy": ".content-card__main"
   }
 ];
