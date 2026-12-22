@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T09:20:44.445Z
+// Last updated: 2026-12-22T09:31:22.298Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "與香港行反差大！IShowSpeed日本遇冷　粉絲兩極反應引熱議｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212094968844259328425963.png/ewctNeTAz2s2-bOmG2APFjpLNzLKhSaMgp3xs4Kd8bM?v=w1920",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424778/%E8%88%87%E9%A6%99%E6%B8%AF%E8%A1%8C%E5%8F%8D%E5%B7%AE%E5%A4%A7-ishowspeed%E6%97%A5%E6%9C%AC%E9%81%87%E5%86%B7-%E7%B2%89%E7%B5%B2%E5%85%A9%E6%A5%B5%E5%8F%8D%E6%87%89%E5%BC%95%E7%86%B1%E8%AD%B0-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-22T09:31:22.298Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夫妻肺片｜王祖藍放養縱容遭李亞男踢爆　蘇志威盲估老婆物件超準",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211988304111603712245731.png/7KHvSpzmZ13X0lP7R1a_yqJtjlHEFt20AYT4XQGE-F0",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424487/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E5%B0%8F%E5%B7%B4%E8%BB%8Acam%E7%AC%AC%E4%B8%80%E8%A6%96%E8%A6%BA-%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%A6%82%E9%9A%95%E7%9F%B3%E5%A2%AE%E4%B8%8B-%E9%9A%AA%E8%A2%AB%E5%A3%93%E4%B8%AD",
     "timestamp": "2026-12-22T02:22:33.442Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李家超述職｜唐英年：習近平講話突顯香港優勢與未來機遇",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735107929772032429078.png/Sbt9cyN9otBed41kCfZwgpn1jsliy2NXsXSiBLF0ogQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424481/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E5%94%90%E8%8B%B1%E5%B9%B4-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AC%9B%E8%A9%B1%E7%AA%81%E9%A1%AF%E9%A6%99%E6%B8%AF%E5%84%AA%E5%8B%A2%E8%88%87%E6%9C%AA%E4%BE%86%E6%A9%9F%E9%81%87",
-    "timestamp": "2026-12-22T01:59:02.074Z",
     "strategy": ".content-card__main"
   }
 ];
