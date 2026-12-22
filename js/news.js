@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T03:58:57.993Z
+// Last updated: 2026-12-22T04:20:38.412Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "荃灣國瑞路跑車剷上行人路　車尾凌空掛鐵欄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212015484250099712079435.jpeg/9lCv5Xo3vmEJiGJ1gmosPXiRviuUmBQ22H8-aNh_Pmg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424580/%E8%8D%83%E7%81%A3%E5%9C%8B%E7%91%9E%E8%B7%AF%E8%B7%91%E8%BB%8A%E5%89%B7%E4%B8%8A%E8%A1%8C%E4%BA%BA%E8%B7%AF-%E8%BB%8A%E5%B0%BE%E5%87%8C%E7%A9%BA%E6%8E%9B%E9%90%B5%E6%AC%84",
+    "timestamp": "2026-12-22T04:20:38.412Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳安徽女遭拐20年灌迷藥生3子　官方指非禁錮：智障者流浪被帶走",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211915740597194752648592.jpeg/7m-cX_i7Vyz-QRhqq32DFZMTRq8cxE2FRBqokEQaqJA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424456/%E8%8B%B1%E8%B6%85-%E9%98%BF%E5%A3%AB%E6%9D%B1%E7%B6%AD%E6%8B%89%E4%BD%9C%E5%AE%A22-0%E8%B4%8F%E8%BB%8A%E8%B7%AF%E5%A3%AB-%E8%89%BE%E5%88%A9%E8%87%A3%E6%A2%85%E9%96%8B%E4%BA%8C%E5%BA%A6",
     "timestamp": "2026-12-21T22:18:43.814Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英前議員13年間屢迷姦妻子　網招5男參與性侵　判囚終身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211899376482390016248197.jpeg/wLEyqm08lLX1VIe5FhHLUd2O2MhNUIM-lt6qiZbeqok?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424453/%E8%8B%B1%E5%89%8D%E8%AD%B0%E5%93%A113%E5%B9%B4%E9%96%93%E5%B1%A2%E8%BF%B7%E5%A7%A6%E5%A6%BB%E5%AD%90-%E7%B6%B2%E6%8B%9B5%E7%94%B7%E5%8F%83%E8%88%87%E6%80%A7%E4%BE%B5-%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB",
-    "timestamp": "2026-12-21T21:45:03.188Z",
     "strategy": ".content-card__main"
   }
 ];
