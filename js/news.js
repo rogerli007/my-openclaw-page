@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T17:59:07.279Z
+// Last updated: 2026-12-22T18:21:00.979Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "機場Tesla司機駕車疑發羊吊失控　3車串燒相撞　2人受傷｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212226042320654336327685.jpeg/9WqZioL2sMWn1at8jUa11f5XHfpAvavSavdy62r3cus",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424881/%E6%A9%9F%E5%A0%B4tesla%E5%8F%B8%E6%A9%9F%E9%A7%95%E8%BB%8A%E7%96%91%E7%99%BC%E7%BE%8A%E5%90%8A%E5%A4%B1%E6%8E%A7-3%E8%BB%8A%E4%B8%B2%E7%87%92%E7%9B%B8%E6%92%9E-2%E4%BA%BA%E5%8F%97%E5%82%B7-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-22T18:21:00.979Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬勒當拿死亡案｜醫護團隊6成員殺人罪罪成　涉案私人醫生囚10年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212125745980116992650918.png/KtRmDuu9qg_R8nFHeahvmwWMThdJkY-qdL3NmHS9zZg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424828/%E5%B1%B1%E6%9D%B1%E9%BB%91%E6%83%A1%E5%9C%98%E5%A4%A5%E9%96%8B%E7%90%86%E9%AB%AE%E5%BA%97-58%E6%A8%99%E5%83%B9%E7%B5%90%E5%B8%B3%E8%AE%8A-950-%E5%8D%8A%E5%B9%B4%E9%96%8B8%E5%BA%97%E5%B0%88%E5%91%83%E5%A4%A7%E5%AD%B8%E7%94%9F",
     "timestamp": "2026-12-22T12:22:44.511Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東涌道車禍｜貨van越線撼Tesla　女乘客身亡　司機涉危駕致死被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211995767095431168685297.jpeg/koplfbg9AS89ffIuzmq1r54sm61sb0LKgS1HtYEtR7U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424810/%E6%9D%B1%E6%B6%8C%E9%81%93%E8%BB%8A%E7%A6%8D-%E8%B2%A8van%E8%B6%8A%E7%B7%9A%E6%92%BCtesla-%E5%A5%B3%E4%B9%98%E5%AE%A2%E8%BA%AB%E4%BA%A1-%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%87%B4%E6%AD%BB%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-22T11:58:59.040Z",
     "strategy": ".content-card__main"
   }
 ];
