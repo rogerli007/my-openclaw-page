@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T21:29:31.565Z
+// Last updated: 2026-12-22T21:45:07.873Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
+    "timestamp": "2026-12-22T21:45:07.873Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212199182849282048216403.jpeg/eyA43W-avb1tzGb3pMBNB3dkGrMWKwVTjk53LY5Ody0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424871/%E5%AF%8C%E8%B1%AA%E9%85%92%E5%BA%97%E9%A0%90%E8%A8%82%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E4%BD%8F%E5%AE%A2%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-%E4%B8%8D%E6%B6%89%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E6%94%AF%E4%BB%98%E5%8D%A1",
     "timestamp": "2026-12-22T16:31:17.715Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姜濤代言《明星3缺1》港澳版！Q版阿姜聖誕開枱兼抽親簽即影即有",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212088854228504576971542.jpeg/v3t8oTVyo2MyvdJOdFrDchGpuWKGlVBuznPEEc5zxBE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424770/%E5%A7%9C%E6%BF%A4%E4%BB%A3%E8%A8%80-%E6%98%8E%E6%98%9F3%E7%BC%BA1-%E6%B8%AF%E6%BE%B3%E7%89%88-q%E7%89%88%E9%98%BF%E5%A7%9C%E8%81%96%E8%AA%95%E9%96%8B%E6%9E%B1%E5%85%BC%E6%8A%BD%E8%A6%AA%E7%B0%BD%E5%8D%B3%E5%BD%B1%E5%8D%B3%E6%9C%89",
-    "timestamp": "2026-12-22T16:20:17.156Z",
     "strategy": ".content-card__main"
   }
 ];
