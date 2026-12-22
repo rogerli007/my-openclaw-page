@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T03:31:48.313Z
+// Last updated: 2026-12-22T03:45:40.234Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳安徽女遭拐20年灌迷藥生3子　官方指非禁錮：智障者流浪被帶走",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212000304229257216781564.jpeg/QUlMm68aobbIw7ms7Dt_rQLKsLowPJ0HPzHxOz8x8Ts?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424523/%E5%82%B3%E5%AE%89%E5%BE%BD%E5%A5%B3%E9%81%AD%E6%8B%9020%E5%B9%B4%E7%81%8C%E8%BF%B7%E8%97%A5%E7%94%9F3%E5%AD%90-%E5%AE%98%E6%96%B9%E6%8C%87%E9%9D%9E%E7%A6%81%E9%8C%AE-%E6%99%BA%E9%9A%9C%E8%80%85%E6%B5%81%E6%B5%AA%E8%A2%AB%E5%B8%B6%E8%B5%B0",
+    "timestamp": "2026-12-22T03:45:40.234Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本凶宅挖出25年前Pokémon卡　連封膜都沒拆　單盒拍出5.6萬美元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211899376482390016248197.jpeg/wLEyqm08lLX1VIe5FhHLUd2O2MhNUIM-lt6qiZbeqok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424453/%E8%8B%B1%E5%89%8D%E8%AD%B0%E5%93%A113%E5%B9%B4%E9%96%93%E5%B1%A2%E8%BF%B7%E5%A7%A6%E5%A6%BB%E5%AD%90-%E7%B6%B2%E6%8B%9B5%E7%94%B7%E5%8F%83%E8%88%87%E6%80%A7%E4%BE%B5-%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB",
     "timestamp": "2026-12-21T21:29:25.884Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
-    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
-    "timestamp": "2026-12-21T20:59:13.570Z",
     "strategy": ".content-card__main"
   }
 ];
