@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T09:31:22.298Z
+// Last updated: 2026-12-22T09:44:59.240Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "平安夜撞正超級月亮　迎2026年最大滿月　專家教最佳觀賞時間",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212086730220376064135096.jpeg/4BhXDbqvyblPdQ3-n8GXYnC9bgLJqM0CUkKBzlJCgc4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424772/%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%92%9E%E6%AD%A3%E8%B6%85%E7%B4%9A%E6%9C%88%E4%BA%AE-%E8%BF%8E2026%E5%B9%B4%E6%9C%80%E5%A4%A7%E6%BB%BF%E6%9C%88-%E5%B0%88%E5%AE%B6%E6%95%99%E6%9C%80%E4%BD%B3%E8%A7%80%E8%B3%9E%E6%99%82%E9%96%93",
+    "timestamp": "2026-12-22T09:44:59.240Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "與香港行反差大！IShowSpeed日本遇冷　粉絲兩極反應引熱議｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211991136718032896083291.jpeg/fEDir1eYctGocwLsx-56D_GPhsuQK045tDPDiLQzw4g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60424508/%E7%BE%8E%E5%8A%87-%E4%BA%BA%E5%9C%A8%E6%B1%9F%E6%B9%96-%E6%BC%94%E5%93%A1richard-portnow%E7%96%91%E4%BC%BC%E8%87%AA%E6%AE%BA%E8%BA%AB%E4%BA%A1-%E4%BA%AB%E5%B9%B479%E6%AD%B2",
     "timestamp": "2026-12-22T02:35:26.388Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "羅便臣道車禍．小巴車CAM第一視覺｜私家車如隕石墮下　險被壓中",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211988304111603712245731.png/7KHvSpzmZ13X0lP7R1a_yqJtjlHEFt20AYT4XQGE-F0",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424487/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E5%B0%8F%E5%B7%B4%E8%BB%8Acam%E7%AC%AC%E4%B8%80%E8%A6%96%E8%A6%BA-%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%A6%82%E9%9A%95%E7%9F%B3%E5%A2%AE%E4%B8%8B-%E9%9A%AA%E8%A2%AB%E5%A3%93%E4%B8%AD",
-    "timestamp": "2026-12-22T02:22:33.442Z",
     "strategy": ".content-card__main"
   }
 ];
