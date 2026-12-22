@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T22:18:39.995Z
+// Last updated: 2026-12-22T22:29:36.405Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日最高23度　平安夜溫暖　聖誕稍後顯著降溫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212281677259608064084167.jpeg/ach6fMCP5HVJ58cwdhB9loJsMxNioTzBNLjkgDS45IA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424874/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%80%E9%AB%9823%E5%BA%A6-%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%BA%AB%E6%9A%96-%E8%81%96%E8%AA%95%E7%A8%8D%E5%BE%8C%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
+    "timestamp": "2026-12-22T22:29:36.405Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日最高23度　平安夜溫暖　聖誕稍後顯著降溫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211014385095413760968573.jpeg/T2Oga8TSDjSFDHv-qlS5KhrGFpBxIAm_vGm6hbxpuoU",
     "url": "https://www.hk01.com/01TV/60423764/%E6%B2%88%E9%9C%87%E8%BB%92%E6%97%A5%E4%BD%BF50%E5%85%83%E6%85%B3%E9%8C%A2%E5%BA%A6%E6%97%A5-%E5%85%A9%E7%9B%92%E5%8F%89%E9%9B%9E%E9%A3%AF%E5%88%86%E4%B8%89%E9%A4%90-%E8%B5%B0%E8%B7%AF%E5%8E%BB%E5%81%A5%E8%BA%AB",
     "timestamp": "2026-12-22T17:29:35.867Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "民政事務總署招聘誤泄求職者電郵地址　署方︰按紀律程序嚴肅跟進",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212199023658668032416320.jpeg/qFv7qcnq7fxqAgVmAhLkS7KmMJbDSn3PLWS0dy1ktHc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424872/%E6%B0%91%E6%94%BF%E4%BA%8B%E5%8B%99%E7%B8%BD%E7%BD%B2%E6%8B%9B%E8%81%98%E8%AA%A4%E6%B3%84%E6%B1%82%E8%81%B7%E8%80%85%E9%9B%BB%E9%83%B5%E5%9C%B0%E5%9D%80-%E7%BD%B2%E6%96%B9-%E6%8C%89%E7%B4%80%E5%BE%8B%E7%A8%8B%E5%BA%8F%E5%9A%B4%E8%82%85%E8%B7%9F%E9%80%B2",
-    "timestamp": "2026-12-22T16:59:26.727Z",
     "strategy": ".content-card__main"
   }
 ];
