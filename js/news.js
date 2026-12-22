@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T06:51:26.890Z
+// Last updated: 2026-12-22T07:20:06.242Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "無業漢涉和12歲女友性交案　被告稱遭女童脫褲　因拒性交被誣蔑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211693638552129536173480.jpeg/ZaC4ZWFqa4uJ4gHcrn3I4O5hyLjHzD8ziL3JMYi9yTE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424493/%E7%84%A1%E6%A5%AD%E6%BC%A2%E6%B6%89%E5%92%8C12%E6%AD%B2%E5%A5%B3%E5%8F%8B%E6%80%A7%E4%BA%A4%E6%A1%88-%E8%A2%AB%E5%91%8A%E7%A8%B1%E9%81%AD%E5%A5%B3%E7%AB%A5%E8%84%AB%E8%A4%B2-%E5%9B%A0%E6%8B%92%E6%80%A7%E4%BA%A4%E8%A2%AB%E8%AA%A3%E8%94%91",
+    "timestamp": "2026-12-22T07:20:06.242Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "羅便臣道車禍·有片｜電動車焚燒　消防滅火筒撲救後突爆炸急退後",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
     "timestamp": "2026-12-21T23:58:59.657Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
-    "timestamp": "2026-12-21T23:44:57.471Z",
     "strategy": ".content-card__main"
   }
 ];
