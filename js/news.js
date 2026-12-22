@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T00:33:47.315Z
+// Last updated: 2026-12-22T00:54:44.803Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華府撤銷拉美9人簽證　涉為中國行事破壞美國在西半球利益",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231024/793424181009059840039547.jpeg/_RwLhPfci4ukwvy3ilttsku_UX8-IGJnUqvxTVKr8U0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424458/%E8%8F%AF%E5%BA%9C%E6%92%A4%E9%8A%B7%E6%8B%89%E7%BE%8E9%E4%BA%BA%E7%B0%BD%E8%AD%89-%E6%B6%89%E7%82%BA%E4%B8%AD%E5%9C%8B%E8%A1%8C%E4%BA%8B%E7%A0%B4%E5%A3%9E%E7%BE%8E%E5%9C%8B%E5%9C%A8%E8%A5%BF%E5%8D%8A%E7%90%83%E5%88%A9%E7%9B%8A",
+    "timestamp": "2026-12-22T00:54:44.803Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "牛頭角勵業街電單車撞途人　女傷者昏迷送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
     "timestamp": "2026-12-21T18:58:58.030Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
-    "timestamp": "2026-12-21T18:44:55.527Z",
     "strategy": ".content-card__main"
   }
 ];
