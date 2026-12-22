@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T14:45:18.818Z
+// Last updated: 2026-12-22T14:59:00.866Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "安華暫緩公布內閣陣容　馬來西亞國陣正副部長暗中表態留任",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201924229075832832618927.jpeg/VJhAFpc0u4wU-uusP7hqJxk3xybGTqluO8xbJjvMWyY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424860/%E5%AE%89%E8%8F%AF%E6%9A%AB%E7%B7%A9%E5%85%AC%E5%B8%83%E5%85%A7%E9%96%A3%E9%99%A3%E5%AE%B9-%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%9C%8B%E9%99%A3%E6%AD%A3%E5%89%AF%E9%83%A8%E9%95%B7%E6%9A%97%E4%B8%AD%E8%A1%A8%E6%85%8B%E7%95%99%E4%BB%BB",
+    "timestamp": "2026-12-22T14:59:00.866Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警新界北厲打酒駕毒駛等交通罪行　拘10人包括通緝犯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212094968844259328425963.png/ewctNeTAz2s2-bOmG2APFjpLNzLKhSaMgp3xs4Kd8bM?v=w1920",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424778/%E8%88%87%E9%A6%99%E6%B8%AF%E8%A1%8C%E5%8F%8D%E5%B7%AE%E5%A4%A7-ishowspeed%E6%97%A5%E6%9C%AC%E9%81%87%E5%86%B7-%E7%B2%89%E7%B5%B2%E5%85%A9%E6%A5%B5%E5%8F%8D%E6%87%89%E5%BC%95%E7%86%B1%E8%AD%B0-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-22T09:31:22.298Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夫妻肺片｜王祖藍放養縱容遭李亞男踢爆　蘇志威盲估老婆物件超準",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212049368165650432401375.jpeg/s_LB5tRzSv_R0F04dWKKJfZI6c8eKK1xsc3mr7HN5q8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424658/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%8E%8B%E7%A5%96%E8%97%8D%E6%94%BE%E9%A4%8A%E7%B8%B1%E5%AE%B9%E9%81%AD%E6%9D%8E%E4%BA%9E%E7%94%B7%E8%B8%A2%E7%88%86-%E8%98%87%E5%BF%97%E5%A8%81%E7%9B%B2%E4%BC%B0%E8%80%81%E5%A9%86%E7%89%A9%E4%BB%B6%E8%B6%85%E6%BA%96",
-    "timestamp": "2026-12-22T09:20:44.445Z",
     "strategy": ".content-card__main"
   }
 ];
