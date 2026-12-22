@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T22:29:36.405Z
+// Last updated: 2026-12-22T22:45:05.908Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「東張女神」利穎怡新居入伙！　年尾一家三口搬屋嘆一原因勁無奈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212109832207732736136085.jpeg/Tzocg5gf6lINT03vRdqIQ_8im8YPQBaUniMZ_Z4jGf0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424773/%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E-%E5%88%A9%E7%A9%8E%E6%80%A1%E6%96%B0%E5%B1%85%E5%85%A5%E4%BC%99-%E5%B9%B4%E5%B0%BE%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E6%90%AC%E5%B1%8B%E5%98%86%E4%B8%80%E5%8E%9F%E5%9B%A0%E5%8B%81%E7%84%A1%E5%A5%88",
+    "timestamp": "2026-12-22T22:45:05.908Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜天文台：今日最高23度　平安夜溫暖　聖誕稍後顯著降溫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212217341610299392531907.jpeg/9HrS4QQyxhPid3nMoJu2QM89vrtv6_cvKFDOuA1Qzrg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424880/%E5%86%AC%E8%87%B3-%E8%A5%BF%E4%B9%9D%E6%96%87%E5%8C%96%E5%8D%8012%E7%B1%B3%E8%81%96%E8%AA%95%E6%A8%B9%E4%BA%BA%E6%B5%81%E6%97%BA-%E9%95%B7%E8%80%85%E9%99%AA%E6%84%9B%E5%AD%AB%E5%9C%98%E5%9C%93%E9%A3%AF%E5%BE%8C%E6%89%93%E5%8D%A1%E7%95%99%E5%BF%B5",
     "timestamp": "2026-12-22T17:45:23.089Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒日使50元慳錢度日：兩盒叉雞飯分三餐 走路去健身",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211014385095413760968573.jpeg/T2Oga8TSDjSFDHv-qlS5KhrGFpBxIAm_vGm6hbxpuoU",
-    "url": "https://www.hk01.com/01TV/60423764/%E6%B2%88%E9%9C%87%E8%BB%92%E6%97%A5%E4%BD%BF50%E5%85%83%E6%85%B3%E9%8C%A2%E5%BA%A6%E6%97%A5-%E5%85%A9%E7%9B%92%E5%8F%89%E9%9B%9E%E9%A3%AF%E5%88%86%E4%B8%89%E9%A4%90-%E8%B5%B0%E8%B7%AF%E5%8E%BB%E5%81%A5%E8%BA%AB",
-    "timestamp": "2026-12-22T17:29:35.867Z",
     "strategy": ".content-card__main"
   }
 ];
