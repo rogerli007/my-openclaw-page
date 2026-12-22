@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T12:59:14.366Z
+// Last updated: 2026-12-22T13:19:34.006Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "凶宅清屋意外發達！藏未拆絕版寶可夢卡逾25年　首批2盒賣近88萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212016581484220416602895.png/7EZhpHFrx4xHS2dO7o6A5M1gkTwpKoLaLN3dhizd3YY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424530/%E5%87%B6%E5%AE%85%E6%B8%85%E5%B1%8B%E6%84%8F%E5%A4%96%E7%99%BC%E9%81%94-%E8%97%8F%E6%9C%AA%E6%8B%86%E7%B5%95%E7%89%88%E5%AF%B6%E5%8F%AF%E5%A4%A2%E5%8D%A1%E9%80%BE25%E5%B9%B4-%E9%A6%96%E6%89%B92%E7%9B%92%E8%B3%A3%E8%BF%9188%E8%90%AC",
+    "timestamp": "2026-12-22T13:19:34.006Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "花壇藏屍案︱女主嫌二審提賠2百萬和房子　遺孤：2億都換不回我媽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211693638552129536173480.jpeg/ZaC4ZWFqa4uJ4gHcrn3I4O5hyLjHzD8ziL3JMYi9yTE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424493/%E7%84%A1%E6%A5%AD%E6%BC%A2%E6%B6%89%E5%92%8C12%E6%AD%B2%E5%A5%B3%E5%8F%8B%E6%80%A7%E4%BA%A4%E6%A1%88-%E8%A2%AB%E5%91%8A%E7%A8%B1%E9%81%AD%E5%A5%B3%E7%AB%A5%E8%84%AB%E8%A4%B2-%E5%9B%A0%E6%8B%92%E6%80%A7%E4%BA%A4%E8%A2%AB%E8%AA%A3%E8%94%91",
     "timestamp": "2026-12-22T07:20:06.242Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "羅便臣道車禍·有片｜電動車焚燒　消防滅火筒撲救後突爆炸急退後",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212049295352532992317240.png/Yl67SudngoJJyPq_xAW3pulfZDAGjCD6WqqxWlqqsVo",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424649/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E6%9C%89%E7%89%87-%E9%9B%BB%E5%8B%95%E8%BB%8A%E7%84%9A%E7%87%92-%E6%B6%88%E9%98%B2%E6%BB%85%E7%81%AB%E7%AD%92%E6%92%B2%E6%95%91%E5%BE%8C%E7%AA%81%E7%88%86%E7%82%B8%E6%80%A5%E9%80%80%E5%BE%8C",
-    "timestamp": "2026-12-22T06:51:26.890Z",
     "strategy": ".content-card__main"
   }
 ];
