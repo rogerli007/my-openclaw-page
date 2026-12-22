@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T02:59:03.811Z
+// Last updated: 2026-12-22T03:21:10.542Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王晶談榮梓杉涉強姦：一些經紀人怕失去搖錢樹　只會遷就流量明星",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211999941073833984185394.jpeg/f_RBldpONRVBRMQBADM8PZLGwSLRggSPk_kxhZP5MYU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424517/%E7%8E%8B%E6%99%B6%E8%AB%87%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6-%E4%B8%80%E4%BA%9B%E7%B6%93%E7%B4%80%E4%BA%BA%E6%80%95%E5%A4%B1%E5%8E%BB%E6%90%96%E9%8C%A2%E6%A8%B9-%E5%8F%AA%E6%9C%83%E9%81%B7%E5%B0%B1%E6%B5%81%E9%87%8F%E6%98%8E%E6%98%9F",
+    "timestamp": "2026-12-22T03:21:10.542Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國阻撓阿聯酋候選人惹交惡　聯合國被迫任命看守秘書長兩月",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
     "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
     "timestamp": "2026-12-21T20:45:15.236Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
-    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
-    "timestamp": "2026-12-21T20:29:53.783Z",
     "strategy": ".content-card__main"
   }
 ];
