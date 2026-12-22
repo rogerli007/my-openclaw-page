@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T19:59:03.271Z
+// Last updated: 2026-12-22T20:19:20.596Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒《畢打自己人》慶功宴坐錯位：被告知要被踢走",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211014437524213760270568.jpeg/UBD9qAcDvSxBguF8AUeJ9XGceJx5HT_IjVmo141ZqNc",
+    "url": "https://www.hk01.com/01TV/60423767/%E6%B2%88%E9%9C%87%E8%BB%92-%E7%95%A2%E6%89%93%E8%87%AA%E5%B7%B1%E4%BA%BA-%E6%85%B6%E5%8A%9F%E5%AE%B4%E5%9D%90%E9%8C%AF%E4%BD%8D-%E8%A2%AB%E5%91%8A%E7%9F%A5%E8%A6%81%E8%A2%AB%E8%B8%A2%E8%B5%B0",
+    "timestamp": "2026-12-22T20:19:20.596Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以新總理艾森科特就任後首訪美　將會晤特朗普　料談伊朗加沙議題",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212172434069786624492650.jpeg/rY1rx7WZSrCsZvrgqu9OcP0ibrpOtdqAGgw1ARoMNQE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424856/%E8%AD%A6%E6%96%B0%E7%95%8C%E5%8C%97%E5%8E%B2%E6%89%93%E9%85%92%E9%A7%95%E6%AF%92%E9%A7%9B%E7%AD%89%E4%BA%A4%E9%80%9A%E7%BD%AA%E8%A1%8C-%E6%8B%9810%E4%BA%BA%E5%8C%85%E6%8B%AC%E9%80%9A%E7%B7%9D%E7%8A%AF",
     "timestamp": "2026-12-22T14:45:18.818Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門公路沙井淤泥驚見人骨　重案組接手跟進",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240805/897126914886471680342961.jpeg/wENq8HNLMkBaFQEyvs6ZvEQL1vqYYA12EysqfzYrKn8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424854/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E6%B2%99%E4%BA%95%E6%B7%A4%E6%B3%A5%E9%A9%9A%E8%A6%8B%E4%BA%BA%E9%AA%A8-%E9%87%8D%E6%A1%88%E7%B5%84%E6%8E%A5%E6%89%8B%E8%B7%9F%E9%80%B2",
-    "timestamp": "2026-12-22T14:20:07.156Z",
     "strategy": ".content-card__main"
   }
 ];
