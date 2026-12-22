@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T11:58:59.040Z
+// Last updated: 2026-12-22T12:22:44.511Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "山東黑惡團夥開理髮店　¥58標價結帳變¥950　半年開8店專呃大學生",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212125745980116992650918.png/KtRmDuu9qg_R8nFHeahvmwWMThdJkY-qdL3NmHS9zZg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424828/%E5%B1%B1%E6%9D%B1%E9%BB%91%E6%83%A1%E5%9C%98%E5%A4%A5%E9%96%8B%E7%90%86%E9%AB%AE%E5%BA%97-58%E6%A8%99%E5%83%B9%E7%B5%90%E5%B8%B3%E8%AE%8A-950-%E5%8D%8A%E5%B9%B4%E9%96%8B8%E5%BA%97%E5%B0%88%E5%91%83%E5%A4%A7%E5%AD%B8%E7%94%9F",
+    "timestamp": "2026-12-22T12:22:44.511Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東涌道車禍｜貨van越線撼Tesla　女乘客身亡　司機涉危駕致死被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240426/860663139119665152607482.jpeg/vzdo2i15RR8guWhaIuIkW-AzLheSd00k01ETaNNRE2g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424603/%E6%97%A5%E5%9C%93%E9%80%BC%E8%BF%9140%E5%B9%B4%E4%BD%8E%E9%BB%9E%E5%8F%8D%E6%88%90%E6%8F%90%E6%AC%BE%E6%A9%9F-%E6%B8%A1%E9%82%8A%E5%A4%AA%E5%A4%AA%E9%9D%A0%E5%B9%B2%E9%A0%90%E4%BA%A4%E6%98%93%E7%8B%A0%E8%B3%BA463%E5%84%84%E6%97%A5%E5%9C%93",
     "timestamp": "2026-12-22T05:59:17.219Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鑽石山鳳德邨爆僭建地陷　法團主席突辭職　業主集齊5%簽名促開會",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220724/628003104310169600974851.jpeg/DIbmCHk5RlVq2eE7pmM1Ei7DeoH_NZrDD2XsYA9l7GA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424618/%E9%91%BD%E7%9F%B3%E5%B1%B1%E9%B3%B3%E5%BE%B7%E9%82%A8%E7%88%86%E5%83%AD%E5%BB%BA%E5%9C%B0%E9%99%B7-%E6%B3%95%E5%9C%98%E4%B8%BB%E5%B8%AD%E7%AA%81%E8%BE%AD%E8%81%B7-%E6%A5%AD%E4%B8%BB%E9%9B%86%E9%BD%8A5-%E7%B0%BD%E5%90%8D%E4%BF%83%E9%96%8B%E6%9C%83",
-    "timestamp": "2026-12-22T05:31:08.387Z",
     "strategy": ".content-card__main"
   }
 ];
