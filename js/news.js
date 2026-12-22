@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T13:45:27.205Z
+// Last updated: 2026-12-22T13:59:06.207Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警觀塘掃黃搜多個黑點　拘49歲雙程證內地女",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212162637589123072124970.jpeg/Tg_b14MmZRl1KIvA_p7kghLVhrsSStqMFGdX5BRnV-Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424851/%E8%AD%A6%E8%A7%80%E5%A1%98%E6%8E%83%E9%BB%83%E6%90%9C%E5%A4%9A%E5%80%8B%E9%BB%91%E9%BB%9E-%E6%8B%9849%E6%AD%B2%E9%9B%99%E7%A8%8B%E8%AD%89%E5%85%A7%E5%9C%B0%E5%A5%B3",
+    "timestamp": "2026-12-22T13:59:06.207Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "斯里蘭卡籍家務工3年日做17小時　區院裁前僱主等4被告賠286萬元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212080567621783552156032.jpeg/8M1_H8LA7fCmjMWzb8KwMXH-x-YXY8Mg88wR_fPMEf0",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424698/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E9%9B%BB%E5%8B%95%E8%BB%8A%E6%92%9E%E7%A9%BF%E7%89%86%E5%A2%AE%E6%A8%93%E8%B5%B7%E7%81%AB%E5%8F%B8%E6%A9%9F%E4%BA%A1-%E4%B8%80%E6%96%87%E7%9C%8B%E4%BA%8B%E7%99%BC%E6%95%91%E6%8F%B4%E7%B6%93%E9%81%8E",
     "timestamp": "2026-12-22T08:34:58.661Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬季家居火警連環爆　山景邨兩單位起火　消委會教抽濕機3大禁忌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212011419130662912654821.jpeg/WHsvkHbCoX7McZ02evzLJNsCNauLT-9DV40c2FeNHNg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424531/%E5%86%AC%E5%AD%A3%E5%AE%B6%E5%B1%85%E7%81%AB%E8%AD%A6%E9%80%A3%E7%92%B0%E7%88%86-%E5%B1%B1%E6%99%AF%E9%82%A8%E5%85%A9%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E6%B6%88%E5%A7%94%E6%9C%83%E6%95%99%E6%8A%BD%E6%BF%95%E6%A9%9F3%E5%A4%A7%E7%A6%81%E5%BF%8C",
-    "timestamp": "2026-12-22T08:22:26.176Z",
     "strategy": ".content-card__main"
   }
 ];
