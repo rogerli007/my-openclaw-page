@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T09:58:59.421Z
+// Last updated: 2026-12-22T10:19:12.952Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔡天鳳案｜鄺港智被捕時檢獲現金名錶　就處理方法再通知法庭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260923/1179510328036298752152097.jpeg/jYxRPdlTZ_IDMSA94ipri2FuFWIiKlYeMWsAAjFrAAI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424741/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E6%99%BA%E8%A2%AB%E6%8D%95%E6%99%82%E6%AA%A2%E7%8D%B2%E7%8F%BE%E9%87%91%E5%90%8D%E9%8C%B6-%E5%B0%B1%E8%99%95%E7%90%86%E6%96%B9%E6%B3%95%E5%86%8D%E9%80%9A%E7%9F%A5%E6%B3%95%E5%BA%AD",
+    "timestamp": "2026-12-22T10:19:12.952Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吳若希自爆衰多口被照肺　車婉婉引前輩金句：同枱食飯各自修行",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211999941073833984185394.jpeg/f_RBldpONRVBRMQBADM8PZLGwSLRggSPk_kxhZP5MYU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424517/%E7%8E%8B%E6%99%B6%E8%AB%87%E6%A6%AE%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%B7%E5%A7%A6-%E4%B8%80%E4%BA%9B%E7%B6%93%E7%B4%80%E4%BA%BA%E6%80%95%E5%A4%B1%E5%8E%BB%E6%90%96%E9%8C%A2%E6%A8%B9-%E5%8F%AA%E6%9C%83%E9%81%B7%E5%B0%B1%E6%B5%81%E9%87%8F%E6%98%8E%E6%98%9F",
     "timestamp": "2026-12-22T03:21:10.542Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國阻撓阿聯酋候選人惹交惡　聯合國被迫任命看守秘書長兩月",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211994243984265216547918.jpeg/aKjWYQhuh8S6rnLscXl-XyLpMOMNiNsRpKwnLKSsJyw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424514/%E8%8B%B1%E5%9C%8B%E9%98%BB%E6%92%93%E9%98%BF%E8%81%AF%E9%85%8B%E5%80%99%E9%81%B8%E4%BA%BA%E6%83%B9%E4%BA%A4%E6%83%A1-%E8%81%AF%E5%90%88%E5%9C%8B%E8%A2%AB%E8%BF%AB%E4%BB%BB%E5%91%BD%E7%9C%8B%E5%AE%88%E7%A7%98%E6%9B%B8%E9%95%B7%E5%85%A9%E6%9C%88",
-    "timestamp": "2026-12-22T02:59:03.811Z",
     "strategy": ".content-card__main"
   }
 ];
