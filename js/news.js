@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T12:22:44.511Z
+// Last updated: 2026-12-22T12:59:14.366Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "花壇藏屍案︱女主嫌二審提賠2百萬和房子　遺孤：2億都換不回我媽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212148533524697088570241.png/tBI05rRkaCOzQ5RyZh16XCRzvjdgUTmSXBix3FwYsdw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424841/%E8%8A%B1%E5%A3%87%E8%97%8F%E5%B1%8D%E6%A1%88-%E5%A5%B3%E4%B8%BB%E5%AB%8C%E4%BA%8C%E5%AF%A9%E6%8F%90%E8%B3%A02%E7%99%BE%E8%90%AC%E5%92%8C%E6%88%BF%E5%AD%90-%E9%81%BA%E5%AD%A4-2%E5%84%84%E9%83%BD%E6%8F%9B%E4%B8%8D%E5%9B%9E%E6%88%91%E5%AA%BD",
+    "timestamp": "2026-12-22T12:59:14.366Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "山東黑惡團夥開理髮店　¥58標價結帳變¥950　半年開8店專呃大學生",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212049295352532992317240.png/Yl67SudngoJJyPq_xAW3pulfZDAGjCD6WqqxWlqqsVo",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424649/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E6%9C%89%E7%89%87-%E9%9B%BB%E5%8B%95%E8%BB%8A%E7%84%9A%E7%87%92-%E6%B6%88%E9%98%B2%E6%BB%85%E7%81%AB%E7%AD%92%E6%92%B2%E6%95%91%E5%BE%8C%E7%AA%81%E7%88%86%E7%82%B8%E6%80%A5%E9%80%80%E5%BE%8C",
     "timestamp": "2026-12-22T06:51:26.890Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日圓逼近40年低點反成提款機？渡邊太太靠干預交易狠賺463億日圓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240426/860663139119665152607482.jpeg/vzdo2i15RR8guWhaIuIkW-AzLheSd00k01ETaNNRE2g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424603/%E6%97%A5%E5%9C%93%E9%80%BC%E8%BF%9140%E5%B9%B4%E4%BD%8E%E9%BB%9E%E5%8F%8D%E6%88%90%E6%8F%90%E6%AC%BE%E6%A9%9F-%E6%B8%A1%E9%82%8A%E5%A4%AA%E5%A4%AA%E9%9D%A0%E5%B9%B2%E9%A0%90%E4%BA%A4%E6%98%93%E7%8B%A0%E8%B3%BA463%E5%84%84%E6%97%A5%E5%9C%93",
-    "timestamp": "2026-12-22T05:59:17.219Z",
     "strategy": ".content-card__main"
   }
 ];
