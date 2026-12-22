@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T13:19:34.006Z
+// Last updated: 2026-12-22T13:30:13.192Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "胡美儀心理輔導博士畢業榮升Dr Wu　逾10年連奪4學位成心理治療師",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212090832602009600872041.jpeg/-coSRPrknxstSfSryZ9lhgzQ6ErzF_AbH3xcqR98XKk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424782/%E8%83%A1%E7%BE%8E%E5%84%80%E5%BF%83%E7%90%86%E8%BC%94%E5%B0%8E%E5%8D%9A%E5%A3%AB%E7%95%A2%E6%A5%AD%E6%A6%AE%E5%8D%87dr-wu-%E9%80%BE10%E5%B9%B4%E9%80%A3%E5%A5%AA4%E5%AD%B8%E4%BD%8D%E6%88%90%E5%BF%83%E7%90%86%E6%B2%BB%E7%99%82%E5%B8%AB",
+    "timestamp": "2026-12-22T13:30:13.192Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "凶宅清屋意外發達！藏未拆絕版寶可夢卡逾25年　首批2盒賣近88萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212059792701394944697408.jpeg/Gl0z2yBgOA76KPStcnKSIV68cyQiiPNCP2Xl-xZl5fs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424682/%E5%86%AC%E8%87%B3-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E8%A1%97%E5%B8%82%E7%89%9B%E8%82%89%E6%AA%94%E6%8E%92%E9%95%B7%E9%BE%8D-%E5%B8%82%E6%B0%91%E8%8A%B1%E5%8D%83%E5%85%83%E8%B2%B7%E9%A4%B8-%E5%94%94%E6%9C%83%E6%85%B3%E4%BD%8F%E9%81%8E%E5%86%AC",
     "timestamp": "2026-12-22T07:45:26.075Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "無業漢涉和12歲女友性交案　被告稱遭女童脫褲　因拒性交被誣蔑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211693638552129536173480.jpeg/ZaC4ZWFqa4uJ4gHcrn3I4O5hyLjHzD8ziL3JMYi9yTE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424493/%E7%84%A1%E6%A5%AD%E6%BC%A2%E6%B6%89%E5%92%8C12%E6%AD%B2%E5%A5%B3%E5%8F%8B%E6%80%A7%E4%BA%A4%E6%A1%88-%E8%A2%AB%E5%91%8A%E7%A8%B1%E9%81%AD%E5%A5%B3%E7%AB%A5%E8%84%AB%E8%A4%B2-%E5%9B%A0%E6%8B%92%E6%80%A7%E4%BA%A4%E8%A2%AB%E8%AA%A3%E8%94%91",
-    "timestamp": "2026-12-22T07:20:06.242Z",
     "strategy": ".content-card__main"
   }
 ];
