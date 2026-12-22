@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T02:35:26.388Z
+// Last updated: 2026-12-22T02:59:03.811Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國阻撓阿聯酋候選人惹交惡　聯合國被迫任命看守秘書長兩月",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211994243984265216547918.jpeg/aKjWYQhuh8S6rnLscXl-XyLpMOMNiNsRpKwnLKSsJyw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424514/%E8%8B%B1%E5%9C%8B%E9%98%BB%E6%92%93%E9%98%BF%E8%81%AF%E9%85%8B%E5%80%99%E9%81%B8%E4%BA%BA%E6%83%B9%E4%BA%A4%E6%83%A1-%E8%81%AF%E5%90%88%E5%9C%8B%E8%A2%AB%E8%BF%AB%E4%BB%BB%E5%91%BD%E7%9C%8B%E5%AE%88%E7%A7%98%E6%9B%B8%E9%95%B7%E5%85%A9%E6%9C%88",
+    "timestamp": "2026-12-22T02:59:03.811Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美劇《人在江湖》演員Richard Portnow疑似自殺身亡　享年79歲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
     "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
     "timestamp": "2026-12-21T20:29:53.783Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒劏房追歌手夢：買平價電子琴上網自學彈琴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
-    "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
-    "timestamp": "2026-12-21T20:19:04.884Z",
     "strategy": ".content-card__main"
   }
 ];
