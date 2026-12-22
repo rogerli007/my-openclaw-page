@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T14:59:00.866Z
+// Last updated: 2026-12-22T15:19:21.931Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中美太空戰｜中國搶先從衛星發射導彈！美企高層：迎史普尼克時刻",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212179792367980544013284.png/22e6e8azEtftdtKi4-hAtizydolJ9ZhenAWGppwFhqY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60424861/%E4%B8%AD%E7%BE%8E%E5%A4%AA%E7%A9%BA%E6%88%B0-%E4%B8%AD%E5%9C%8B%E6%90%B6%E5%85%88%E5%BE%9E%E8%A1%9B%E6%98%9F%E7%99%BC%E5%B0%84%E5%B0%8E%E5%BD%88-%E7%BE%8E%E4%BC%81%E9%AB%98%E5%B1%A4-%E8%BF%8E%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B%E6%99%82%E5%88%BB",
+    "timestamp": "2026-12-22T15:19:21.931Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "安華暫緩公布內閣陣容　馬來西亞國陣正副部長暗中表態留任",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212086730220376064135096.jpeg/4BhXDbqvyblPdQ3-n8GXYnC9bgLJqM0CUkKBzlJCgc4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424772/%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%92%9E%E6%AD%A3%E8%B6%85%E7%B4%9A%E6%9C%88%E4%BA%AE-%E8%BF%8E2026%E5%B9%B4%E6%9C%80%E5%A4%A7%E6%BB%BF%E6%9C%88-%E5%B0%88%E5%AE%B6%E6%95%99%E6%9C%80%E4%BD%B3%E8%A7%80%E8%B3%9E%E6%99%82%E9%96%93",
     "timestamp": "2026-12-22T09:44:59.240Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "與香港行反差大！IShowSpeed日本遇冷　粉絲兩極反應引熱議｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212094968844259328425963.png/ewctNeTAz2s2-bOmG2APFjpLNzLKhSaMgp3xs4Kd8bM?v=w1920",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424778/%E8%88%87%E9%A6%99%E6%B8%AF%E8%A1%8C%E5%8F%8D%E5%B7%AE%E5%A4%A7-ishowspeed%E6%97%A5%E6%9C%AC%E9%81%87%E5%86%B7-%E7%B2%89%E7%B5%B2%E5%85%A9%E6%A5%B5%E5%8F%8D%E6%87%89%E5%BC%95%E7%86%B1%E8%AD%B0-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-22T09:31:22.298Z",
     "strategy": ".content-card__main"
   }
 ];
