@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T21:45:07.873Z
+// Last updated: 2026-12-22T21:59:05.054Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跑馬地空置地舖外牆起火　一度傳出爆炸聲　消防迅速撲熄無人傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212277329007480832502681.jpeg/HsiGiM2eg-76bFt3IGbO_-pKwfb4zEHmhI_e1a6P3tU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424891/%E8%B7%91%E9%A6%AC%E5%9C%B0%E7%A9%BA%E7%BD%AE%E5%9C%B0%E8%88%96%E5%A4%96%E7%89%86%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E6%B6%88%E9%98%B2%E8%BF%85%E9%80%9F%E6%92%B2%E7%86%84%E7%84%A1%E4%BA%BA%E5%82%B7",
+    "timestamp": "2026-12-22T21:59:05.054Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212199023658668032416320.jpeg/qFv7qcnq7fxqAgVmAhLkS7KmMJbDSn3PLWS0dy1ktHc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424872/%E6%B0%91%E6%94%BF%E4%BA%8B%E5%8B%99%E7%B8%BD%E7%BD%B2%E6%8B%9B%E8%81%98%E8%AA%A4%E6%B3%84%E6%B1%82%E8%81%B7%E8%80%85%E9%9B%BB%E9%83%B5%E5%9C%B0%E5%9D%80-%E7%BD%B2%E6%96%B9-%E6%8C%89%E7%B4%80%E5%BE%8B%E7%A8%8B%E5%BA%8F%E5%9A%B4%E8%82%85%E8%B7%9F%E9%80%B2",
     "timestamp": "2026-12-22T16:45:57.529Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "富豪酒店預訂系統遭入侵　住客資料或外洩　不涉銀行帳戶支付卡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212199182849282048216403.jpeg/eyA43W-avb1tzGb3pMBNB3dkGrMWKwVTjk53LY5Ody0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424871/%E5%AF%8C%E8%B1%AA%E9%85%92%E5%BA%97%E9%A0%90%E8%A8%82%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E4%BD%8F%E5%AE%A2%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-%E4%B8%8D%E6%B6%89%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E6%94%AF%E4%BB%98%E5%8D%A1",
-    "timestamp": "2026-12-22T16:31:17.715Z",
     "strategy": ".content-card__main"
   }
 ];
