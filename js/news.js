@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T00:54:44.803Z
+// Last updated: 2026-12-22T01:21:10.088Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "閩港文化交流促進會成立　施清流任主席冀說好福建故事",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211971422373548032592314.jpeg/OV7v82ahQJTQkKXUHMqCtqtiM15ULm28vU7btL1O27Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424471/%E9%96%A9%E6%B8%AF%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%BF%83%E9%80%B2%E6%9C%83%E6%88%90%E7%AB%8B-%E6%96%BD%E6%B8%85%E6%B5%81%E4%BB%BB%E4%B8%BB%E5%B8%AD%E5%86%80%E8%AA%AA%E5%A5%BD%E7%A6%8F%E5%BB%BA%E6%95%85%E4%BA%8B",
+    "timestamp": "2026-12-22T01:21:10.088Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華府撤銷拉美9人簽證　涉為中國行事破壞美國在西半球利益",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
     "timestamp": "2026-12-21T19:17:40.890Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬來西亞政壇突變｜總理安華改組內閣　公布新成員任命安排",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251217/1077931348590596096132604.jpeg/cwGWUho_eT3Z6tgkMDph5gDz2EL8v16AUpPJiFKTyYg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424449/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%94%BF%E5%A3%87%E7%AA%81%E8%AE%8A-%E7%B8%BD%E7%90%86%E5%AE%89%E8%8F%AF%E6%94%B9%E7%B5%84%E5%85%A7%E9%96%A3-%E5%85%AC%E5%B8%83%E6%96%B0%E6%88%90%E5%93%A1%E4%BB%BB%E5%91%BD%E5%AE%89%E6%8E%92",
-    "timestamp": "2026-12-21T18:58:58.030Z",
     "strategy": ".content-card__main"
   }
 ];
