@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T08:34:58.661Z
+// Last updated: 2026-12-22T08:58:58.622Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "AIA嘉年華2026｜邊個攤位易贏公仔？6大必玩推介　實測一擲就中",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212072370441818112461280.jpeg/m2i4NkpKsM4-OFWHLxAUrmFKqpI6x7xTtbm8aLW5vGg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424393/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%82%8A%E5%80%8B%E6%94%A4%E4%BD%8D%E6%98%93%E8%B4%8F%E5%85%AC%E4%BB%94-6%E5%A4%A7%E5%BF%85%E7%8E%A9%E6%8E%A8%E4%BB%8B-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%93%B2%E5%B0%B1%E4%B8%AD",
+    "timestamp": "2026-12-22T08:58:58.622Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "羅便臣道車禍｜電動車撞穿牆墮樓起火司機亡　一文看事發救援經過",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260520/1133710323270815744068192.jpeg/VMfSvwL9JgxBxV2LaiDrsiGCojcakc_B6slKG-rJShs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424470/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E6%9D%B1%E6%B6%8C%E9%81%93%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%85%B6%E4%B8%AD%E4%B8%80%E4%BA%BA%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E8%BF%91%E4%BC%AF%E5%85%AC%E5%9D%B3%E4%BE%86%E5%9B%9E%E5%85%A8%E5%B0%81",
     "timestamp": "2026-12-22T01:47:31.815Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "閩港文化交流促進會成立　施清流任主席冀說好福建故事",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211971422373548032592314.jpeg/OV7v82ahQJTQkKXUHMqCtqtiM15ULm28vU7btL1O27Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424471/%E9%96%A9%E6%B8%AF%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%BF%83%E9%80%B2%E6%9C%83%E6%88%90%E7%AB%8B-%E6%96%BD%E6%B8%85%E6%B5%81%E4%BB%BB%E4%B8%BB%E5%B8%AD%E5%86%80%E8%AA%AA%E5%A5%BD%E7%A6%8F%E5%BB%BA%E6%95%85%E4%BA%8B",
-    "timestamp": "2026-12-22T01:21:10.088Z",
     "strategy": ".content-card__main"
   }
 ];
