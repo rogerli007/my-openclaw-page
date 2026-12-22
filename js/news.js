@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T17:45:23.089Z
+// Last updated: 2026-12-22T17:59:07.279Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬勒當拿死亡案｜醫護團隊6成員殺人罪罪成　涉案私人醫生囚10年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212220792704602112265891.jpeg/EUNOJ5RA_JmGFnkf5sHAteBBIVWe8OjOY7uvOmO7rzo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424877/%E9%A6%AC%E5%8B%92%E7%95%B6%E6%8B%BF%E6%AD%BB%E4%BA%A1%E6%A1%88-%E9%86%AB%E8%AD%B7%E5%9C%98%E9%9A%8A6%E6%88%90%E5%93%A1%E6%AE%BA%E4%BA%BA%E7%BD%AA%E7%BD%AA%E6%88%90-%E6%B6%89%E6%A1%88%E7%A7%81%E4%BA%BA%E9%86%AB%E7%94%9F%E5%9B%9A10%E5%B9%B4",
+    "timestamp": "2026-12-22T17:59:07.279Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬至｜西九文化區12米聖誕樹人流旺　長者陪愛孫團圓飯後打卡留念",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211995767095431168685297.jpeg/koplfbg9AS89ffIuzmq1r54sm61sb0LKgS1HtYEtR7U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424810/%E6%9D%B1%E6%B6%8C%E9%81%93%E8%BB%8A%E7%A6%8D-%E8%B2%A8van%E8%B6%8A%E7%B7%9A%E6%92%BCtesla-%E5%A5%B3%E4%B9%98%E5%AE%A2%E8%BA%AB%E4%BA%A1-%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%87%B4%E6%AD%BB%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-22T11:58:59.040Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油牆假期｜阿霞遭兆尊悔婚原因終曝光　2年前舊作竟早有伏筆",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212086630844731392402359.jpeg/47K4GgsnH-NkYGUzYZGLF5aep4awipWpVw2MwlcNjMI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424706/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E9%98%BF%E9%9C%9E%E9%81%AD%E5%85%86%E5%B0%8A%E6%82%94%E5%A9%9A%E5%8E%9F%E5%9B%A0%E7%B5%82%E6%9B%9D%E5%85%89-2%E5%B9%B4%E5%89%8D%E8%88%8A%E4%BD%9C%E7%AB%9F%E6%97%A9%E6%9C%89%E4%BC%8F%E7%AD%86",
-    "timestamp": "2026-12-22T11:45:01.765Z",
     "strategy": ".content-card__main"
   }
 ];
