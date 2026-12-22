@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T18:59:15.480Z
+// Last updated: 2026-12-22T19:17:51.283Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以新總理艾森科特就任後首訪美　將會晤特朗普　料談伊朗加沙議題",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212241026278756352489627.jpeg/64VLwgoDed1rnbvw97ypGrX2DNxPjCMzBoo84waKPOM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424885/%E4%BB%A5%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E7%BE%8E-%E5%B0%87%E6%9C%83%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE-%E6%96%99%E8%AB%87%E4%BC%8A%E6%9C%97%E5%8A%A0%E6%B2%99%E8%AD%B0%E9%A1%8C",
+    "timestamp": "2026-12-22T19:17:51.283Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Nvidia遭標普下調信用評級　股價一度跌逾5%",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212156026208391168419563.png/hIENpD_vBAO8iiu4FQoBk-tVWkTKPJ79R_jIrEf4yKw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424847/%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1%E7%B1%8D%E5%AE%B6%E5%8B%99%E5%B7%A53%E5%B9%B4%E6%97%A5%E5%81%9A17%E5%B0%8F%E6%99%82-%E5%8D%80%E9%99%A2%E8%A3%81%E5%89%8D%E5%83%B1%E4%B8%BB%E7%AD%894%E8%A2%AB%E5%91%8A%E8%B3%A0286%E8%90%AC%E5%85%83",
     "timestamp": "2026-12-22T13:45:27.205Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "胡美儀心理輔導博士畢業榮升Dr Wu　逾10年連奪4學位成心理治療師",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212090832602009600872041.jpeg/-coSRPrknxstSfSryZ9lhgzQ6ErzF_AbH3xcqR98XKk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424782/%E8%83%A1%E7%BE%8E%E5%84%80%E5%BF%83%E7%90%86%E8%BC%94%E5%B0%8E%E5%8D%9A%E5%A3%AB%E7%95%A2%E6%A5%AD%E6%A6%AE%E5%8D%87dr-wu-%E9%80%BE10%E5%B9%B4%E9%80%A3%E5%A5%AA4%E5%AD%B8%E4%BD%8D%E6%88%90%E5%BF%83%E7%90%86%E6%B2%BB%E7%99%82%E5%B8%AB",
-    "timestamp": "2026-12-22T13:30:13.192Z",
     "strategy": ".content-card__main"
   }
 ];
