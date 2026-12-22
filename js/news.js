@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T01:21:10.088Z
+// Last updated: 2026-12-22T01:47:31.815Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大嶼山東涌道兩車相撞　其中一人昏迷送院搶救　近伯公坳來回全封",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260520/1133710323270815744068192.jpeg/VMfSvwL9JgxBxV2LaiDrsiGCojcakc_B6slKG-rJShs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424470/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E6%9D%B1%E6%B6%8C%E9%81%93%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%85%B6%E4%B8%AD%E4%B8%80%E4%BA%BA%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E8%BF%91%E4%BC%AF%E5%85%AC%E5%9D%B3%E4%BE%86%E5%9B%9E%E5%85%A8%E5%B0%81",
+    "timestamp": "2026-12-22T01:47:31.815Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "閩港文化交流促進會成立　施清流任主席冀說好福建故事",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
     "timestamp": "2026-12-21T19:29:39.006Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
-    "timestamp": "2026-12-21T19:17:40.890Z",
     "strategy": ".content-card__main"
   }
 ];
