@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T22:58:57.889Z
+// Last updated: 2026-12-22T23:18:27.367Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李清照夫婦當衣買碑文　南渡仍有15車書　晚年藏品遭盜｜歷史奇趣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212098034054205440587603.png/JeXdNJG9ywyOSYpCa4RgLWzpw0c6bentfdBHjn3QR44?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422799/%E6%9D%8E%E6%B8%85%E7%85%A7%E5%A4%AB%E5%A9%A6%E7%95%B6%E8%A1%A3%E8%B2%B7%E7%A2%91%E6%96%87-%E5%8D%97%E6%B8%A1%E4%BB%8D%E6%9C%8915%E8%BB%8A%E6%9B%B8-%E6%99%9A%E5%B9%B4%E8%97%8F%E5%93%81%E9%81%AD%E7%9B%9C-%E6%AD%B7%E5%8F%B2%E5%A5%87%E8%B6%A3",
+    "timestamp": "2026-12-22T23:18:27.367Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「東張女神」利穎怡新居入伙！　年尾一家三口搬屋嘆一原因勁無奈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212226042320654336327685.jpeg/9WqZioL2sMWn1at8jUa11f5XHfpAvavSavdy62r3cus",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424881/%E6%A9%9F%E5%A0%B4tesla%E5%8F%B8%E6%A9%9F%E9%A7%95%E8%BB%8A%E7%96%91%E7%99%BC%E7%BE%8A%E5%90%8A%E5%A4%B1%E6%8E%A7-3%E8%BB%8A%E4%B8%B2%E7%87%92%E7%9B%B8%E6%92%9E-2%E4%BA%BA%E5%8F%97%E5%82%B7-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-22T18:21:00.979Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬勒當拿死亡案｜醫護團隊6成員殺人罪罪成　涉案私人醫生囚10年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212220792704602112265891.jpeg/EUNOJ5RA_JmGFnkf5sHAteBBIVWe8OjOY7uvOmO7rzo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424877/%E9%A6%AC%E5%8B%92%E7%95%B6%E6%8B%BF%E6%AD%BB%E4%BA%A1%E6%A1%88-%E9%86%AB%E8%AD%B7%E5%9C%98%E9%9A%8A6%E6%88%90%E5%93%A1%E6%AE%BA%E4%BA%BA%E7%BD%AA%E7%BD%AA%E6%88%90-%E6%B6%89%E6%A1%88%E7%A7%81%E4%BA%BA%E9%86%AB%E7%94%9F%E5%9B%9A10%E5%B9%B4",
-    "timestamp": "2026-12-22T17:59:07.279Z",
     "strategy": ".content-card__main"
   }
 ];
