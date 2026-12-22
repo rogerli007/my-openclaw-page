@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T15:30:45.555Z
+// Last updated: 2026-12-22T15:59:07.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "eClass死機｜創辦人致歉︰正有序恢復服務　引入防禦級別極高系統",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250224/970725662220357632170849.jpeg/rLJ5wX2DDdkReHJx1DhOKako1HYFjIWOjWvQQY1r0EE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424866/eclass%E6%AD%BB%E6%A9%9F-%E5%89%B5%E8%BE%A6%E4%BA%BA%E8%87%B4%E6%AD%89-%E6%AD%A3%E6%9C%89%E5%BA%8F%E6%81%A2%E5%BE%A9%E6%9C%8D%E5%8B%99-%E5%BC%95%E5%85%A5%E9%98%B2%E7%A6%A6%E7%B4%9A%E5%88%A5%E6%A5%B5%E9%AB%98%E7%B3%BB%E7%B5%B1",
+    "timestamp": "2026-12-22T15:59:07.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "三代同糖丨｢唐芯｣李茵彤成功入屋人氣急升　獲《愛回家》連環慶生",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260923/1179510328036298752152097.jpeg/jYxRPdlTZ_IDMSA94ipri2FuFWIiKlYeMWsAAjFrAAI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424741/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E6%99%BA%E8%A2%AB%E6%8D%95%E6%99%82%E6%AA%A2%E7%8D%B2%E7%8F%BE%E9%87%91%E5%90%8D%E9%8C%B6-%E5%B0%B1%E8%99%95%E7%90%86%E6%96%B9%E6%B3%95%E5%86%8D%E9%80%9A%E7%9F%A5%E6%B3%95%E5%BA%AD",
     "timestamp": "2026-12-22T10:19:12.952Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "吳若希自爆衰多口被照肺　車婉婉引前輩金句：同枱食飯各自修行",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212102555752992768906524.jpeg/NY4vVjzQUeTdz01DTYbFNYijMgAXsab57PeFcuz3hXI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424815/%E5%90%B3%E8%8B%A5%E5%B8%8C%E8%87%AA%E7%88%86%E8%A1%B0%E5%A4%9A%E5%8F%A3%E8%A2%AB%E7%85%A7%E8%82%BA-%E8%BB%8A%E5%A9%89%E5%A9%89%E5%BC%95%E5%89%8D%E8%BC%A9%E9%87%91%E5%8F%A5-%E5%90%8C%E6%9E%B1%E9%A3%9F%E9%A3%AF%E5%90%84%E8%87%AA%E4%BF%AE%E8%A1%8C",
-    "timestamp": "2026-12-22T09:58:59.421Z",
     "strategy": ".content-card__main"
   }
 ];
