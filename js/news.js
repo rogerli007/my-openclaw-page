@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T01:59:02.074Z
+// Last updated: 2026-12-22T02:22:33.442Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "羅便臣道車禍．小巴車CAM第一視覺｜私家車如隕石墮下　險被壓中",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211988304111603712245731.png/7KHvSpzmZ13X0lP7R1a_yqJtjlHEFt20AYT4XQGE-F0",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424487/%E7%BE%85%E4%BE%BF%E8%87%A3%E9%81%93%E8%BB%8A%E7%A6%8D-%E5%B0%8F%E5%B7%B4%E8%BB%8Acam%E7%AC%AC%E4%B8%80%E8%A6%96%E8%A6%BA-%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%A6%82%E9%9A%95%E7%9F%B3%E5%A2%AE%E4%B8%8B-%E9%9A%AA%E8%A2%AB%E5%A3%93%E4%B8%AD",
+    "timestamp": "2026-12-22T02:22:33.442Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李家超述職｜唐英年：習近平講話突顯香港優勢與未來機遇",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
     "timestamp": "2026-12-21T19:59:00.374Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
-    "timestamp": "2026-12-21T19:45:15.316Z",
     "strategy": ".content-card__main"
   }
 ];
