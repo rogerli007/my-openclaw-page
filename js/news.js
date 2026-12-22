@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T02:22:33.442Z
+// Last updated: 2026-12-22T02:35:26.388Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美劇《人在江湖》演員Richard Portnow疑似自殺身亡　享年79歲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211991136718032896083291.jpeg/fEDir1eYctGocwLsx-56D_GPhsuQK045tDPDiLQzw4g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60424508/%E7%BE%8E%E5%8A%87-%E4%BA%BA%E5%9C%A8%E6%B1%9F%E6%B9%96-%E6%BC%94%E5%93%A1richard-portnow%E7%96%91%E4%BC%BC%E8%87%AA%E6%AE%BA%E8%BA%AB%E4%BA%A1-%E4%BA%AB%E5%B9%B479%E6%AD%B2",
+    "timestamp": "2026-12-22T02:35:26.388Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "羅便臣道車禍．小巴車CAM第一視覺｜私家車如隕石墮下　險被壓中",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211000611428896768740239.jpeg/RKwHtepngqqaF3lbBDMIrRF1gYBA72MBu5ttaLubbWg",
     "url": "https://www.hk01.com/01TV/60423744/%E6%B2%88%E9%9C%87%E8%BB%92%E5%8A%8F%E6%88%BF%E8%BF%BD%E6%AD%8C%E6%89%8B%E5%A4%A2-%E8%B2%B7%E5%B9%B3%E5%83%B9%E9%9B%BB%E5%AD%90%E7%90%B4%E4%B8%8A%E7%B6%B2%E8%87%AA%E5%AD%B8%E5%BD%88%E7%90%B4",
     "timestamp": "2026-12-21T20:19:04.884Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油塘油麗邨45歲男子暈倒單位內　朋友揭發惜太遲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1206935658287861760795402.jpeg/KSTZZhlbK9WgQMdu7v6kPwgMbRbVN5unszwywLM8MsA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424452/%E6%B2%B9%E5%A1%98%E6%B2%B9%E9%BA%97%E9%82%A845%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2",
-    "timestamp": "2026-12-21T19:59:00.374Z",
     "strategy": ".content-card__main"
   }
 ];
