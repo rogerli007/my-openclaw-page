@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T10:58:55.133Z
+// Last updated: 2026-12-22T11:18:33.938Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "背3歲孩守灶20日心血泡湯！四川女逾百斤臘味1夜失竊　警介入調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212035338738864128079318.png/nH-eGQFD8ooiOB29S9HqClX8lc9MKMvr0fCJwNHwicA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424516/%E8%83%8C3%E6%AD%B2%E5%AD%A9%E5%AE%88%E7%81%B620%E6%97%A5%E5%BF%83%E8%A1%80%E6%B3%A1%E6%B9%AF-%E5%9B%9B%E5%B7%9D%E5%A5%B3%E9%80%BE%E7%99%BE%E6%96%A4%E8%87%98%E5%91%B31%E5%A4%9C%E5%A4%B1%E7%AB%8A-%E8%AD%A6%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-22T11:18:33.938Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕新年｜城巴九巴班次懶人包　皇崗口岸B13線首設東區走廊特快",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212015484250099712079435.jpeg/9lCv5Xo3vmEJiGJ1gmosPXiRviuUmBQ22H8-aNh_Pmg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424580/%E8%8D%83%E7%81%A3%E5%9C%8B%E7%91%9E%E8%B7%AF%E8%B7%91%E8%BB%8A%E5%89%B7%E4%B8%8A%E8%A1%8C%E4%BA%BA%E8%B7%AF-%E8%BB%8A%E5%B0%BE%E5%87%8C%E7%A9%BA%E6%8E%9B%E9%90%B5%E6%AC%84",
     "timestamp": "2026-12-22T04:20:38.412Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "傳安徽女遭拐20年灌迷藥生3子　官方指非禁錮：智障者流浪被帶走",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212000304229257216781564.jpeg/QUlMm68aobbIw7ms7Dt_rQLKsLowPJ0HPzHxOz8x8Ts?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424523/%E5%82%B3%E5%AE%89%E5%BE%BD%E5%A5%B3%E9%81%AD%E6%8B%9020%E5%B9%B4%E7%81%8C%E8%BF%B7%E8%97%A5%E7%94%9F3%E5%AD%90-%E5%AE%98%E6%96%B9%E6%8C%87%E9%9D%9E%E7%A6%81%E9%8C%AE-%E6%99%BA%E9%9A%9C%E8%80%85%E6%B5%81%E6%B5%AA%E8%A2%AB%E5%B8%B6%E8%B5%B0",
-    "timestamp": "2026-12-22T03:58:57.993Z",
     "strategy": ".content-card__main"
   }
 ];
