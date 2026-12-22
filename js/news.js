@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T11:30:05.979Z
+// Last updated: 2026-12-22T11:45:01.765Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油牆假期｜阿霞遭兆尊悔婚原因終曝光　2年前舊作竟早有伏筆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212086630844731392402359.jpeg/47K4GgsnH-NkYGUzYZGLF5aep4awipWpVw2MwlcNjMI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424706/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E9%98%BF%E9%9C%9E%E9%81%AD%E5%85%86%E5%B0%8A%E6%82%94%E5%A9%9A%E5%8E%9F%E5%9B%A0%E7%B5%82%E6%9B%9D%E5%85%89-2%E5%B9%B4%E5%89%8D%E8%88%8A%E4%BD%9C%E7%AB%9F%E6%97%A9%E6%9C%89%E4%BC%8F%E7%AD%86",
+    "timestamp": "2026-12-22T11:45:01.765Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "76歲邵音音錄影前突失聯惹網民憂心　曾自曝腦血管封死隨時中風",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211703544000811008192745.png/qk_5iU4d4OOL2lR6Dw6LKdgGPUCsSE2YBQ0rEwUNKxM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424069/%E5%AB%8C%E9%A6%99%E6%B8%AF%E7%87%83%E6%B2%B9%E5%B7%B4%E5%A3%AB%E5%98%88%E5%90%B5%E5%BB%A2%E6%B0%A3%E8%87%AD-%E5%85%A7%E5%9C%B0%E5%A5%B3%E7%9B%BC%E5%85%A8%E9%9D%A2%E6%8F%9B%E9%9B%BB%E5%8B%95%E5%B7%B4-%E7%B6%B2%E6%B0%91%E5%88%86%E6%9E%90%E9%9B%A3%E8%99%95",
     "timestamp": "2026-12-22T05:14:39.491Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜艾拉稱「這隊曼聯配不上般奴」　絕望宣告紅魔降班或可重生",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212029008498135040710289.jpeg/NdHSKp026sBy0QabmrQkkhtS0y6C8vRTS1C6_ktQuv4",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424472/%E8%8B%B1%E8%B6%85-%E8%89%BE%E6%8B%89%E7%A8%B1-%E9%80%99%E9%9A%8A%E6%9B%BC%E8%81%AF%E9%85%8D%E4%B8%8D%E4%B8%8A%E8%88%AC%E5%A5%B4-%E7%B5%95%E6%9C%9B%E5%AE%A3%E5%91%8A%E7%B4%85%E9%AD%94%E9%99%8D%E7%8F%AD%E6%88%96%E5%8F%AF%E9%87%8D%E7%94%9F",
-    "timestamp": "2026-12-22T04:59:12.043Z",
     "strategy": ".content-card__main"
   }
 ];
