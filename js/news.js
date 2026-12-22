@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T17:29:35.867Z
+// Last updated: 2026-12-22T17:45:23.089Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬至｜西九文化區12米聖誕樹人流旺　長者陪愛孫團圓飯後打卡留念",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212217341610299392531907.jpeg/9HrS4QQyxhPid3nMoJu2QM89vrtv6_cvKFDOuA1Qzrg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424880/%E5%86%AC%E8%87%B3-%E8%A5%BF%E4%B9%9D%E6%96%87%E5%8C%96%E5%8D%8012%E7%B1%B3%E8%81%96%E8%AA%95%E6%A8%B9%E4%BA%BA%E6%B5%81%E6%97%BA-%E9%95%B7%E8%80%85%E9%99%AA%E6%84%9B%E5%AD%AB%E5%9C%98%E5%9C%93%E9%A3%AF%E5%BE%8C%E6%89%93%E5%8D%A1%E7%95%99%E5%BF%B5",
+    "timestamp": "2026-12-22T17:45:23.089Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒日使50元慳錢度日：兩盒叉雞飯分三餐 走路去健身",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212086630844731392402359.jpeg/47K4GgsnH-NkYGUzYZGLF5aep4awipWpVw2MwlcNjMI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424706/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E9%98%BF%E9%9C%9E%E9%81%AD%E5%85%86%E5%B0%8A%E6%82%94%E5%A9%9A%E5%8E%9F%E5%9B%A0%E7%B5%82%E6%9B%9D%E5%85%89-2%E5%B9%B4%E5%89%8D%E8%88%8A%E4%BD%9C%E7%AB%9F%E6%97%A9%E6%9C%89%E4%BC%8F%E7%AD%86",
     "timestamp": "2026-12-22T11:45:01.765Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "76歲邵音音錄影前突失聯惹網民憂心　曾自曝腦血管封死隨時中風",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096638919643136857913.jpeg/2CJEo47-RTQtUXePo0AqFtIgE-7wp4-W6yAJ6usgCeo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424797/76%E6%AD%B2%E9%82%B5%E9%9F%B3%E9%9F%B3%E9%8C%84%E5%BD%B1%E5%89%8D%E7%AA%81%E5%A4%B1%E8%81%AF%E6%83%B9%E7%B6%B2%E6%B0%91%E6%86%82%E5%BF%83-%E6%9B%BE%E8%87%AA%E6%9B%9D%E8%85%A6%E8%A1%80%E7%AE%A1%E5%B0%81%E6%AD%BB%E9%9A%A8%E6%99%82%E4%B8%AD%E9%A2%A8",
-    "timestamp": "2026-12-22T11:30:05.979Z",
     "strategy": ".content-card__main"
   }
 ];
