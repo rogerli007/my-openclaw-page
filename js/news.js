@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T11:18:33.938Z
+// Last updated: 2026-12-22T11:30:05.979Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "76歲邵音音錄影前突失聯惹網民憂心　曾自曝腦血管封死隨時中風",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096638919643136857913.jpeg/2CJEo47-RTQtUXePo0AqFtIgE-7wp4-W6yAJ6usgCeo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424797/76%E6%AD%B2%E9%82%B5%E9%9F%B3%E9%9F%B3%E9%8C%84%E5%BD%B1%E5%89%8D%E7%AA%81%E5%A4%B1%E8%81%AF%E6%83%B9%E7%B6%B2%E6%B0%91%E6%86%82%E5%BF%83-%E6%9B%BE%E8%87%AA%E6%9B%9D%E8%85%A6%E8%A1%80%E7%AE%A1%E5%B0%81%E6%AD%BB%E9%9A%A8%E6%99%82%E4%B8%AD%E9%A2%A8",
+    "timestamp": "2026-12-22T11:30:05.979Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "背3歲孩守灶20日心血泡湯！四川女逾百斤臘味1夜失竊　警介入調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212029008498135040710289.jpeg/NdHSKp026sBy0QabmrQkkhtS0y6C8vRTS1C6_ktQuv4",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60424472/%E8%8B%B1%E8%B6%85-%E8%89%BE%E6%8B%89%E7%A8%B1-%E9%80%99%E9%9A%8A%E6%9B%BC%E8%81%AF%E9%85%8D%E4%B8%8D%E4%B8%8A%E8%88%AC%E5%A5%B4-%E7%B5%95%E6%9C%9B%E5%AE%A3%E5%91%8A%E7%B4%85%E9%AD%94%E9%99%8D%E7%8F%AD%E6%88%96%E5%8F%AF%E9%87%8D%E7%94%9F",
     "timestamp": "2026-12-22T04:59:12.043Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "荃灣國瑞路跑車剷上行人路　車尾凌空掛鐵欄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212015484250099712079435.jpeg/9lCv5Xo3vmEJiGJ1gmosPXiRviuUmBQ22H8-aNh_Pmg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424580/%E8%8D%83%E7%81%A3%E5%9C%8B%E7%91%9E%E8%B7%AF%E8%B7%91%E8%BB%8A%E5%89%B7%E4%B8%8A%E8%A1%8C%E4%BA%BA%E8%B7%AF-%E8%BB%8A%E5%B0%BE%E5%87%8C%E7%A9%BA%E6%8E%9B%E9%90%B5%E6%AC%84",
-    "timestamp": "2026-12-22T04:20:38.412Z",
     "strategy": ".content-card__main"
   }
 ];
