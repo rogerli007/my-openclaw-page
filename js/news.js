@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T15:19:21.931Z
+// Last updated: 2026-12-22T15:30:45.555Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "三代同糖丨｢唐芯｣李茵彤成功入屋人氣急升　獲《愛回家》連環慶生",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212098143622008832839140.jpeg/JNOzY_6iW-5qvLdBBUzLYkPqDurjqTrBLhX4JS4V-CU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424812/%E4%B8%89%E4%BB%A3%E5%90%8C%E7%B3%96--%E5%94%90%E8%8A%AF-%E6%9D%8E%E8%8C%B5%E5%BD%A4%E6%88%90%E5%8A%9F%E5%85%A5%E5%B1%8B%E4%BA%BA%E6%B0%A3%E6%80%A5%E5%8D%87-%E7%8D%B2-%E6%84%9B%E5%9B%9E%E5%AE%B6-%E9%80%A3%E7%92%B0%E6%85%B6%E7%94%9F",
+    "timestamp": "2026-12-22T15:30:45.555Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中美太空戰｜中國搶先從衛星發射導彈！美企高層：迎史普尼克時刻",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212102555752992768906524.jpeg/NY4vVjzQUeTdz01DTYbFNYijMgAXsab57PeFcuz3hXI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424815/%E5%90%B3%E8%8B%A5%E5%B8%8C%E8%87%AA%E7%88%86%E8%A1%B0%E5%A4%9A%E5%8F%A3%E8%A2%AB%E7%85%A7%E8%82%BA-%E8%BB%8A%E5%A9%89%E5%A9%89%E5%BC%95%E5%89%8D%E8%BC%A9%E9%87%91%E5%8F%A5-%E5%90%8C%E6%9E%B1%E9%A3%9F%E9%A3%AF%E5%90%84%E8%87%AA%E4%BF%AE%E8%A1%8C",
     "timestamp": "2026-12-22T09:58:59.421Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "平安夜撞正超級月亮　迎2026年最大滿月　專家教最佳觀賞時間",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212086730220376064135096.jpeg/4BhXDbqvyblPdQ3-n8GXYnC9bgLJqM0CUkKBzlJCgc4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424772/%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%92%9E%E6%AD%A3%E8%B6%85%E7%B4%9A%E6%9C%88%E4%BA%AE-%E8%BF%8E2026%E5%B9%B4%E6%9C%80%E5%A4%A7%E6%BB%BF%E6%9C%88-%E5%B0%88%E5%AE%B6%E6%95%99%E6%9C%80%E4%BD%B3%E8%A7%80%E8%B3%9E%E6%99%82%E9%96%93",
-    "timestamp": "2026-12-22T09:44:59.240Z",
     "strategy": ".content-card__main"
   }
 ];
