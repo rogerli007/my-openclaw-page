@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T05:31:08.387Z
+// Last updated: 2026-12-22T05:59:17.219Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日圓逼近40年低點反成提款機？渡邊太太靠干預交易狠賺463億日圓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240426/860663139119665152607482.jpeg/vzdo2i15RR8guWhaIuIkW-AzLheSd00k01ETaNNRE2g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424603/%E6%97%A5%E5%9C%93%E9%80%BC%E8%BF%9140%E5%B9%B4%E4%BD%8E%E9%BB%9E%E5%8F%8D%E6%88%90%E6%8F%90%E6%AC%BE%E6%A9%9F-%E6%B8%A1%E9%82%8A%E5%A4%AA%E5%A4%AA%E9%9D%A0%E5%B9%B2%E9%A0%90%E4%BA%A4%E6%98%93%E7%8B%A0%E8%B3%BA463%E5%84%84%E6%97%A5%E5%9C%93",
+    "timestamp": "2026-12-22T05:59:17.219Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鑽石山鳳德邨爆僭建地陷　法團主席突辭職　業主集齊5%簽名促開會",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
     "timestamp": "2026-12-21T23:29:34.418Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "61歲邵卓堯與愛女團聚激曬餅印樣！長腿大女罕曝光與繼母相處融洽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735479922200576150873.jpeg/WMmo6Msn_AI5GS3Uuuc3b9OW-YqPGcFgeNzExnjcxMY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424322/61%E6%AD%B2%E9%82%B5%E5%8D%93%E5%A0%AF%E8%88%87%E6%84%9B%E5%A5%B3%E5%9C%98%E8%81%9A%E6%BF%80%E6%9B%AC%E9%A4%85%E5%8D%B0%E6%A8%A3-%E9%95%B7%E8%85%BF%E5%A4%A7%E5%A5%B3%E7%BD%95%E6%9B%9D%E5%85%89%E8%88%87%E7%B9%BC%E6%AF%8D%E7%9B%B8%E8%99%95%E8%9E%8D%E6%B4%BD",
-    "timestamp": "2026-12-21T23:18:31.041Z",
     "strategy": ".content-card__main"
   }
 ];
