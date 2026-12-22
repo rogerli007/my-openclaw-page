@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T10:29:58.122Z
+// Last updated: 2026-12-22T10:45:08.409Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屈臣氏中國員工曝「貼錢返工」　為谷業績自掏腰包買冷門產品",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212113568669896704847291.jpeg/mbCsW5fYsxSwmTr6ABJ1SQhFR-Z3gVdxtvyejrb8no4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424824/%E5%B1%88%E8%87%A3%E6%B0%8F%E4%B8%AD%E5%9C%8B%E5%93%A1%E5%B7%A5%E6%9B%9D-%E8%B2%BC%E9%8C%A2%E8%BF%94%E5%B7%A5-%E7%82%BA%E8%B0%B7%E6%A5%AD%E7%B8%BE%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E8%B2%B7%E5%86%B7%E9%96%80%E7%94%A2%E5%93%81",
+    "timestamp": "2026-12-22T10:45:08.409Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珠海航展｜從航展看內地低空經濟的「立規」與「成勢」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212000304229257216781564.jpeg/QUlMm68aobbIw7ms7Dt_rQLKsLowPJ0HPzHxOz8x8Ts?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60424523/%E5%82%B3%E5%AE%89%E5%BE%BD%E5%A5%B3%E9%81%AD%E6%8B%9020%E5%B9%B4%E7%81%8C%E8%BF%B7%E8%97%A5%E7%94%9F3%E5%AD%90-%E5%AE%98%E6%96%B9%E6%8C%87%E9%9D%9E%E7%A6%81%E9%8C%AE-%E6%99%BA%E9%9A%9C%E8%80%85%E6%B5%81%E6%B5%AA%E8%A2%AB%E5%B8%B6%E8%B5%B0",
     "timestamp": "2026-12-22T03:45:40.234Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本凶宅挖出25年前Pokémon卡　連封膜都沒拆　單盒拍出5.6萬美元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211997708538089472026489.jpeg/EZs_E9NRhePqEd7jhQtJla53xGRCdxigDN0cqgzdHKo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60424486/%E6%97%A5%E6%9C%AC%E5%87%B6%E5%AE%85%E6%8C%96%E5%87%BA25%E5%B9%B4%E5%89%8Dpok%C3%A9mon%E5%8D%A1-%E9%80%A3%E5%B0%81%E8%86%9C%E9%83%BD%E6%B2%92%E6%8B%86-%E5%96%AE%E7%9B%92%E6%8B%8D%E5%87%BA5-6%E8%90%AC%E7%BE%8E%E5%85%83",
-    "timestamp": "2026-12-22T03:31:48.313Z",
     "strategy": ".content-card__main"
   }
 ];
