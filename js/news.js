@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T08:58:58.622Z
+// Last updated: 2026-12-22T09:20:44.445Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫妻肺片｜王祖藍放養縱容遭李亞男踢爆　蘇志威盲估老婆物件超準",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212049368165650432401375.jpeg/s_LB5tRzSv_R0F04dWKKJfZI6c8eKK1xsc3mr7HN5q8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424658/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%8E%8B%E7%A5%96%E8%97%8D%E6%94%BE%E9%A4%8A%E7%B8%B1%E5%AE%B9%E9%81%AD%E6%9D%8E%E4%BA%9E%E7%94%B7%E8%B8%A2%E7%88%86-%E8%98%87%E5%BF%97%E5%A8%81%E7%9B%B2%E4%BC%B0%E8%80%81%E5%A9%86%E7%89%A9%E4%BB%B6%E8%B6%85%E6%BA%96",
+    "timestamp": "2026-12-22T09:20:44.445Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AIA嘉年華2026｜邊個攤位易贏公仔？6大必玩推介　實測一擲就中",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211735107929772032429078.png/Sbt9cyN9otBed41kCfZwgpn1jsliy2NXsXSiBLF0ogQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60424481/%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%B7-%E5%94%90%E8%8B%B1%E5%B9%B4-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AC%9B%E8%A9%B1%E7%AA%81%E9%A1%AF%E9%A6%99%E6%B8%AF%E5%84%AA%E5%8B%A2%E8%88%87%E6%9C%AA%E4%BE%86%E6%A9%9F%E9%81%87",
     "timestamp": "2026-12-22T01:59:02.074Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大嶼山東涌道兩車相撞　其中一人昏迷送院搶救　近伯公坳來回全封",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260520/1133710323270815744068192.jpeg/VMfSvwL9JgxBxV2LaiDrsiGCojcakc_B6slKG-rJShs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424470/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E6%9D%B1%E6%B6%8C%E9%81%93%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%85%B6%E4%B8%AD%E4%B8%80%E4%BA%BA%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E8%BF%91%E4%BC%AF%E5%85%AC%E5%9D%B3%E4%BE%86%E5%9B%9E%E5%85%A8%E5%B0%81",
-    "timestamp": "2026-12-22T01:47:31.815Z",
     "strategy": ".content-card__main"
   }
 ];
