@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T07:20:06.242Z
+// Last updated: 2026-12-22T07:45:26.075Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬至｜九龍城街市牛肉檔排長龍　市民花千元買餸：唔會慳住過冬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212059792701394944697408.jpeg/Gl0z2yBgOA76KPStcnKSIV68cyQiiPNCP2Xl-xZl5fs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60424682/%E5%86%AC%E8%87%B3-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E8%A1%97%E5%B8%82%E7%89%9B%E8%82%89%E6%AA%94%E6%8E%92%E9%95%B7%E9%BE%8D-%E5%B8%82%E6%B0%91%E8%8A%B1%E5%8D%83%E5%85%83%E8%B2%B7%E9%A4%B8-%E5%94%94%E6%9C%83%E6%85%B3%E4%BD%8F%E9%81%8E%E5%86%AC",
+    "timestamp": "2026-12-22T07:45:26.075Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "無業漢涉和12歲女友性交案　被告稱遭女童脫褲　因拒性交被誣蔑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211959510986395648690358.jpeg/-mmXGoGvMo9ppZohn3pH2neLVsKSQ6-MGtA_VRrQP1U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424466/%E7%89%9B%E9%A0%AD%E8%A7%92%E5%8B%B5%E6%A5%AD%E8%A1%97%E9%9B%BB%E5%96%AE%E8%BB%8A%E6%92%9E%E9%80%94%E4%BA%BA-%E5%A5%B3%E5%82%B7%E8%80%85%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-22T00:33:47.315Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260702/1149370106627756032819650.jpeg/hQyN_Fn3B07-rJR1Gg-8LUKTELF4a9FJH9bPhh_Wz4Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60364245/%E4%B8%89%E9%AB%98%E9%A3%B2%E9%A3%9F-%E9%98%B2%E9%AB%98%E8%A1%80%E5%A3%93%E4%B8%8D%E7%94%A8%E9%A4%90%E9%A4%90%E9%A3%9F%E8%B1%86-%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%BB%83%E9%87%91%E4%BB%BD%E9%87%8F%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1",
-    "timestamp": "2026-12-21T23:58:59.657Z",
     "strategy": ".content-card__main"
   }
 ];
