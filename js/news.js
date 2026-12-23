@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T19:59:05.999Z
+// Last updated: 2026-12-23T20:19:24.302Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "SpaceX詳述烏克蘭星鏈限速經過　路透：為誰下令限速提供新線索",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425289/spacex%E8%A9%B3%E8%BF%B0%E7%83%8F%E5%85%8B%E8%98%AD%E6%98%9F%E9%8F%88%E9%99%90%E9%80%9F%E7%B6%93%E9%81%8E-%E8%B7%AF%E9%80%8F-%E7%82%BA%E8%AA%B0%E4%B8%8B%E4%BB%A4%E9%99%90%E9%80%9F%E6%8F%90%E4%BE%9B%E6%96%B0%E7%B7%9A%E7%B4%A2",
+    "timestamp": "2026-12-23T20:19:24.302Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角51歲印傭屋內暈倒　當場不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260910/1174742432219140096145920.jpeg/mVCU9E0qSWWbpdNLSQ_x5eRLyDV5NnDDR1i3BUdYtwU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425255/%E6%89%93%E7%A0%B4%E7%A6%81%E4%BB%A4-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E5%B1%80%E5%AF%86%E6%9C%83ai%E5%B7%A8%E9%A0%AD%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%9C%8B-%E6%A9%9F%E5%AF%86%E9%A0%85%E7%9B%AE%E7%B4%B0%E7%AF%80%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-23T14:59:06.785Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廣州風雲劇評｜視野比肩《幕府將軍》　拍出封建王朝黃昏下的腐朽",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212433304330964992214039.png/-Qz29H95iriCVq53_lU8qnguQhiBo9SL3YV-g92FfoM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425120/%E5%BB%A3%E5%B7%9E%E9%A2%A8%E9%9B%B2%E5%8A%87%E8%A9%95-%E8%A6%96%E9%87%8E%E6%AF%94%E8%82%A9-%E5%B9%95%E5%BA%9C%E5%B0%87%E8%BB%8D-%E6%8B%8D%E5%87%BA%E5%B0%81%E5%BB%BA%E7%8E%8B%E6%9C%9D%E9%BB%83%E6%98%8F%E4%B8%8B%E7%9A%84%E8%85%90%E6%9C%BD",
-    "timestamp": "2026-12-23T14:45:14.092Z",
     "strategy": ".content-card__main"
   }
 ];
