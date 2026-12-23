@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T08:45:21.703Z
+// Last updated: 2026-12-23T08:59:05.197Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "眾星悼念奇連伊士活　阿諾舒華辛力加憶偶像變老友：深感幸運",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212400341597818880703894.jpeg/9elvGfX7sPfc48W6Ez5mFUTBm-FnYRKV6ED_a-hA_2s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425062/%E7%9C%BE%E6%98%9F%E6%82%BC%E5%BF%B5%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB-%E9%98%BF%E8%AB%BE%E8%88%92%E8%8F%AF%E8%BE%9B%E5%8A%9B%E5%8A%A0%E6%86%B6%E5%81%B6%E5%83%8F%E8%AE%8A%E8%80%81%E5%8F%8B-%E6%B7%B1%E6%84%9F%E5%B9%B8%E9%81%8B",
+    "timestamp": "2026-12-23T08:59:05.197Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本男駕車撞8小學生　首認犯案因想被判死刑　控方求判囚20年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096505003905024458971.png/rWwiI8w2ylujBX4IhJxBi7BSH3txSn7Sg0FmrYNBZq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424790/%E9%9F%93%E6%98%9F%E5%BC%B5%E6%9D%B1%E5%91%A8%E8%83%8C2000%E8%90%AC%E5%B7%A8%E5%82%B5%E9%80%80%E5%9C%88-%E6%B7%AA%E5%B7%A5%E5%9C%B0%E6%89%93%E9%9B%9C%E5%B7%A5%E9%82%84%E5%82%B5-%E4%B8%80%E5%91%A87%E5%A4%A9%E7%84%A1%E4%BC%91",
     "timestamp": "2026-12-23T01:59:07.547Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓星張東周背2000萬巨債退圈　淪工地打雜工還債「一周7天無休」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096505003905024458971.png/rWwiI8w2ylujBX4IhJxBi7BSH3txSn7Sg0FmrYNBZq0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424790/%E9%9F%93%E6%98%9F%E5%BC%B5%E6%9D%B1%E5%91%A8%E8%83%8C2000%E8%90%AC%E5%B7%A8%E5%82%B5%E9%80%80%E5%9C%88-%E6%B7%AA%E5%B7%A5%E5%9C%B0%E6%89%93%E9%9B%9C%E5%B7%A5%E9%82%84%E5%82%B5-%E4%B8%80%E5%91%A87%E5%A4%A9%E7%84%A1%E4%BC%91",
-    "timestamp": "2026-12-23T01:47:48.895Z",
     "strategy": ".content-card__main"
   }
 ];
