@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T17:59:02.449Z
+// Last updated: 2026-12-23T18:20:49.986Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "法國明年總統大選提前一周舉行　4月11日首輪投票",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240630/884035243483336704712463.jpeg/EulD9H5DDOYoqSHTx7XPoF4fDqa_A-9YUyosz1MqLM8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425283/%E6%B3%95%E5%9C%8B%E6%98%8E%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E8%88%89%E8%A1%8C-4%E6%9C%8811%E6%97%A5%E9%A6%96%E8%BC%AA%E6%8A%95%E7%A5%A8",
+    "timestamp": "2026-12-23T18:20:49.986Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "平安夜前夕2000架無人機拼巨型聖誕圖案　大批市民紅磡新海濱圍觀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210189293998313472590326.jpeg/HN5KGwMHtnR4hjvx59FKfSZPvP7PCX7nJfOcYyXznGM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60422564/bape-%E4%B8%89%E5%BA%A6%E8%81%AF%E4%B9%98evolution%E9%AF%8A%E9%AD%9A%E5%B8%BD%E6%B2%BF%E5%8A%A0%E6%B0%B4%E9%91%BD-wgm-%E9%A6%96%E6%94%B9%E7%82%BA-evo-%E5%AD%97%E6%A8%A3",
     "timestamp": "2026-12-23T13:19:18.883Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普倡僅限制頂尖晶片Blackwell輸華　其餘照賣　憂引發貿易戰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212474559651909632182943.jpeg/sHlT6ocLIWKzCvQzJYV1BCmZPj5WrgzRqHeXWKh3l1g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425232/%E7%89%B9%E6%9C%97%E6%99%AE%E5%80%A1%E5%83%85%E9%99%90%E5%88%B6%E9%A0%82%E5%B0%96%E6%99%B6%E7%89%87blackwell%E8%BC%B8%E8%8F%AF-%E5%85%B6%E9%A4%98%E7%85%A7%E8%B3%A3-%E6%86%82%E5%BC%95%E7%99%BC%E8%B2%BF%E6%98%93%E6%88%B0",
-    "timestamp": "2026-12-23T12:59:09.613Z",
     "strategy": ".content-card__main"
   }
 ];
