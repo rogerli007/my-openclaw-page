@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T07:31:03.949Z
+// Last updated: 2026-12-23T07:59:03.628Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭富城啟德跨年演唱會公開排舞影片　號令逾50位超強舞者最後衝刺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212411311451803648365207.jpeg/yhBgUR4X08gFz9EdGA9YjNe0kGEFzfnLIzXOXSM1zl0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425066/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%85%AC%E9%96%8B%E6%8E%92%E8%88%9E%E5%BD%B1%E7%89%87-%E8%99%9F%E4%BB%A4%E9%80%BE50%E4%BD%8D%E8%B6%85%E5%BC%B7%E8%88%9E%E8%80%85%E6%9C%80%E5%BE%8C%E8%A1%9D%E5%88%BA",
+    "timestamp": "2026-12-23T07:59:03.628Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "習特會邁阿密閉門宴落幕　白宮至今零通報遭批外交嚴重失職",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261028/1192110063012024320194320.jpeg/6Lu5F4Z6-gLZniZNc8h4jQ7nBF-yu_4h-otO5fqLTuU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60404095/%E4%BA%82%E5%81%9A%E9%81%8B%E5%8B%95%E5%B0%8F%E5%BF%83%E8%B6%8A%E6%B8%9B%E8%B6%8A%E8%82%A5-%E6%97%A5%E6%9C%AC%E7%B6%B2%E7%B4%85%E7%84%A1%E7%97%9B%E7%98%A6%E8%BA%AB%E5%A4%A7%E5%85%AC%E9%96%8B-12%E5%80%8B%E7%98%A6%E8%BA%AB%E7%A7%98%E8%A8%A3",
     "timestamp": "2026-12-23T00:33:38.514Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朗豪坊聲稱斬人｜「單眼男」涉在公眾地方擾亂秩序　今早提堂",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211772111626964992925680.jpeg/FF8DkMOutM2emFSeo0mhidnrHz5DFYBQ7Rw5VO0cOVQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424896/%E6%9C%97%E8%B1%AA%E5%9D%8A%E8%81%B2%E7%A8%B1%E6%96%AC%E4%BA%BA-%E5%96%AE%E7%9C%BC%E7%94%B7-%E6%B6%89%E5%9C%A8%E5%85%AC%E7%9C%BE%E5%9C%B0%E6%96%B9%E6%93%BE%E4%BA%82%E7%A7%A9%E5%BA%8F-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
-    "timestamp": "2026-12-22T23:58:54.802Z",
     "strategy": ".content-card__main"
   }
 ];
