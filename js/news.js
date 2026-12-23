@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T11:29:43.273Z
+// Last updated: 2026-12-23T11:45:16.583Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "愛爾蘭男網紅赴土耳其植胸肌　醒來變女性乳房：噩夢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212487127061762048520431.png/8wxM79b5Y6m_0fSeoRRMcY2PdU8sn4RueTOVxXkzlcU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425227/%E6%84%9B%E7%88%BE%E8%98%AD%E7%94%B7%E7%B6%B2%E7%B4%85%E8%B5%B4%E5%9C%9F%E8%80%B3%E5%85%B6%E6%A4%8D%E8%83%B8%E8%82%8C-%E9%86%92%E4%BE%86%E8%AE%8A%E5%A5%B3%E6%80%A7%E4%B9%B3%E6%88%BF-%E5%99%A9%E5%A4%A2",
+    "timestamp": "2026-12-23T11:45:16.583Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門公路沙井淤泥驚現人骨　警調查尋獲更多骸骨　今晚交代詳情",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212391008340283392241987.jpeg/kokAIi6w0M-VKahy9RD1uHrHAn0vmRSl-OfTo_jn06M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60425024/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB-%E9%81%BA%E4%BD%9C-%E4%BA%8C%E8%99%9F%E9%99%AA%E5%AF%A9%E5%93%A1-%E6%85%98%E9%81%AD%E5%86%B7%E5%BE%85-%E9%9B%B6%E5%AE%A3%E5%82%B3%E5%85%A8%E7%BE%8E%E5%83%8550%E9%99%A2%E4%B8%8A%E6%98%A0",
     "timestamp": "2026-12-23T05:20:10.754Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東涌Cafe推介｜港版濟州島直擊　咖啡自由定價＋近距離睇飛機起降",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212356796388216832026593.jpeg/3fb7jhbzQXEQgKUU15XgERJLVbw7449f2nT4M9p0-DM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424620/%E6%9D%B1%E6%B6%8Ccafe%E6%8E%A8%E4%BB%8B-%E6%B8%AF%E7%89%88%E6%BF%9F%E5%B7%9E%E5%B3%B6%E7%9B%B4%E6%93%8A-%E5%92%96%E5%95%A1%E8%87%AA%E7%94%B1%E5%AE%9A%E5%83%B9-%E8%BF%91%E8%B7%9D%E9%9B%A2%E7%9D%87%E9%A3%9B%E6%A9%9F%E8%B5%B7%E9%99%8D",
-    "timestamp": "2026-12-23T04:59:09.556Z",
     "strategy": ".content-card__main"
   }
 ];
