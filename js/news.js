@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T10:19:18.646Z
+// Last updated: 2026-12-23T10:30:56.855Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "高島涼CLESSTE聯乘GOOPiMADE！5款機能單品1月2日登陸香港432Hz",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212468331072720896304718.jpeg/DOFHXk8xLsYQo7XbMBpUFxtBP9n83dq2QELlGkBC5Ro?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60424969/%E9%AB%98%E5%B3%B6%E6%B6%BCclesste%E8%81%AF%E4%B9%98goopimade-5%E6%AC%BE%E6%A9%9F%E8%83%BD%E5%96%AE%E5%93%811%E6%9C%882%E6%97%A5%E7%99%BB%E9%99%B8%E9%A6%99%E6%B8%AF432hz",
+    "timestamp": "2026-12-23T10:30:56.855Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《Just Makeup 2》決賽25日震撼上演！李孝利化身「人體畫布」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212382204194197504861320.jpeg/uUVla6ADy1qev4ezKqv30gAz851XSFWJxaDL4cWgy-E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425025/%E8%81%96%E8%AA%95%E7%AF%80%E5%85%83%E6%97%A6%E5%81%87-%E5%85%A5%E5%A2%83%E8%99%95%E6%96%99%E7%B4%841038%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%87%BA%E5%85%A5%E5%A2%83-%E5%91%A8%E4%BA%94%E9%99%B8%E8%B7%AF%E5%87%BA%E5%A2%83%E9%AB%98%E5%B3%B0",
     "timestamp": "2026-12-23T04:32:14.834Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬至前後限定　頤和園十七孔橋現「金光穿洞」奇觀　背後設計奧妙",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212367608674783232290584.jpeg/dEUNtYFmv7htg-myXqvXh62R4AmX_EyGWp9ZO1qfWTs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424958/%E5%86%AC%E8%87%B3%E5%89%8D%E5%BE%8C%E9%99%90%E5%AE%9A-%E9%A0%A4%E5%92%8C%E5%9C%92%E5%8D%81%E4%B8%83%E5%AD%94%E6%A9%8B%E7%8F%BE-%E9%87%91%E5%85%89%E7%A9%BF%E6%B4%9E-%E5%A5%87%E8%A7%80-%E8%83%8C%E5%BE%8C%E8%A8%AD%E8%A8%88%E5%A5%A7%E5%A6%99",
-    "timestamp": "2026-12-23T03:59:08.320Z",
     "strategy": ".content-card__main"
   }
 ];
