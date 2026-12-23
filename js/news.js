@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T21:29:39.886Z
+// Last updated: 2026-12-23T21:59:09.828Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴西警方鎖定15人犯罪網絡　擬盧拉就職典禮前後施襲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212626003461935104739451.jpeg/-PAQuq0r8KbbD3FCBBF1k1skWK-c8hNUxs2gRMbNoEQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425293/%E5%B7%B4%E8%A5%BF%E8%AD%A6%E6%96%B9%E9%8E%96%E5%AE%9A15%E4%BA%BA%E7%8A%AF%E7%BD%AA%E7%B6%B2%E7%B5%A1-%E6%93%AC%E7%9B%A7%E6%8B%89%E5%B0%B1%E8%81%B7%E5%85%B8%E7%A6%AE%E5%89%8D%E5%BE%8C%E6%96%BD%E8%A5%B2",
+    "timestamp": "2026-12-23T21:59:09.828Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏節日停火生效前　俄軍攻擊基輔等地釀至少19死",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212556602175918080843697.jpeg/0dZd9a_q_qt9YCkefu4wvVbNV03ILk8XgCbmaoAm5mo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425272/%E5%B0%87%E8%BB%8D%E6%BE%B3%E7%BF%A0%E6%9E%97%E9%82%A838%E6%AD%B2%E7%94%B7%E8%B2%A9%E6%AF%92-%E5%AE%B6%E4%BA%BA%E5%A4%A7%E7%BE%A9%E6%BB%85%E8%A6%AA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E6%AA%A2-2%E8%90%AC%E5%86%B0%E6%AF%92%E6%8B%89%E4%BA%BA",
     "timestamp": "2026-12-23T16:20:50.836Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "食客光顧連鎖快餐店　外賣煲仔飯突自焚　網民：火候咁足｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212550882818789376538976.jpeg/jaWJPp1IkMKicoqK3DUa8HUhzQ6wdF95ouHCs6LhwrM",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425264/%E9%A3%9F%E5%AE%A2%E5%85%89%E9%A1%A7%E9%80%A3%E9%8E%96%E5%BF%AB%E9%A4%90%E5%BA%97-%E5%A4%96%E8%B3%A3%E7%85%B2%E4%BB%94%E9%A3%AF%E7%AA%81%E8%87%AA%E7%84%9A-%E7%B6%B2%E6%B0%91-%E7%81%AB%E5%80%99%E5%92%81%E8%B6%B3-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-23T15:59:26.548Z",
     "strategy": ".content-card__main"
   }
 ];
