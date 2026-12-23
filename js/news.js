@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T23:29:43.913Z
+// Last updated: 2026-12-23T23:44:49.673Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏的2027：將變200年來為時最長的歐洲戰爭？｜Jack Talk・去片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212472238645710848761805.jpeg/xSjSy0bBkucw6Qp2T7E5wr2KrkMu_CLHoZq_9aGav_U",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60424979/%E4%BF%84%E7%83%8F%E7%9A%842027-%E5%B0%87%E8%AE%8A200%E5%B9%B4%E4%BE%86%E7%82%BA%E6%99%82%E6%9C%80%E9%95%B7%E7%9A%84%E6%AD%90%E6%B4%B2%E6%88%B0%E7%88%AD-jack-talk-%E5%8E%BB%E7%89%87",
+    "timestamp": "2026-12-23T23:44:49.673Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "骨質疏鬆｜只靠補充鈣質不足夠！４大關鍵助你強化吸收",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240630/884035243483336704712463.jpeg/EulD9H5DDOYoqSHTx7XPoF4fDqa_A-9YUyosz1MqLM8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425283/%E6%B3%95%E5%9C%8B%E6%98%8E%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E8%88%89%E8%A1%8C-4%E6%9C%8811%E6%97%A5%E9%A6%96%E8%BC%AA%E6%8A%95%E7%A5%A8",
     "timestamp": "2026-12-23T18:20:49.986Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "平安夜前夕2000架無人機拼巨型聖誕圖案　大批市民紅磡新海濱圍觀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212535097748623360418029.jpeg/641wUccDGQ277ODrE7_J7MjdKmXbcs-sSkFLpW9BS6U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425259/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%89%8D%E5%A4%952000%E6%9E%B6%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8B%BC%E5%B7%A8%E5%9E%8B%E8%81%96%E8%AA%95%E5%9C%96%E6%A1%88-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E7%B4%85%E7%A3%A1%E6%96%B0%E6%B5%B7%E6%BF%B1%E5%9C%8D%E8%A7%80",
-    "timestamp": "2026-12-23T17:59:02.449Z",
     "strategy": ".content-card__main"
   }
 ];
