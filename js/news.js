@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T22:45:09.241Z
+// Last updated: 2026-12-23T22:59:08.977Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華招牌「高帽」戴足數十年　紅館罕有除帽見歌迷揭開神秘面紗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212478805629734912094726.jpeg/MwST42bdRiUGqJRm6NzN5WbWRnPNV9RbY1N33mNTd94?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425128/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%8B%9B%E7%89%8C-%E9%AB%98%E5%B8%BD-%E6%88%B4%E8%B6%B3%E6%95%B8%E5%8D%81%E5%B9%B4-%E7%B4%85%E9%A4%A8%E7%BD%95%E6%9C%89%E9%99%A4%E5%B8%BD%E8%A6%8B%E6%AD%8C%E8%BF%B7%E6%8F%AD%E9%96%8B%E7%A5%9E%E7%A7%98%E9%9D%A2%E7%B4%97",
+    "timestamp": "2026-12-23T22:59:08.977Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華招牌「高帽」戴足數十年　紅館罕有除帽見歌迷揭開神秘面紗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212572178206167040415923.jpeg/ddCwUUe5zggaiuxYWR2P5RWjUCh1ocvrnTyEUJ08hFA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425281/%E8%AD%A6%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%90%97%E7%A0%B42%E5%80%8B%E9%9D%9E%E6%B3%95%E9%87%A3%E9%AD%9A%E6%A9%9F%E8%B3%AD%E5%A0%B4-12%E4%BA%BA%E8%A2%AB%E6%8D%95-%E5%8C%85%E6%8B%AC4%E5%90%8D%E9%80%9A%E7%B7%9D%E7%8A%AF",
     "timestamp": "2026-12-23T17:29:26.207Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警深水埗搗破2個非法釣魚機賭場　12人被捕　包括4名通緝犯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212572178206167040415923.jpeg/ddCwUUe5zggaiuxYWR2P5RWjUCh1ocvrnTyEUJ08hFA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425281/%E8%AD%A6%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%90%97%E7%A0%B42%E5%80%8B%E9%9D%9E%E6%B3%95%E9%87%A3%E9%AD%9A%E6%A9%9F%E8%B3%AD%E5%A0%B4-12%E4%BA%BA%E8%A2%AB%E6%8D%95-%E5%8C%85%E6%8B%AC4%E5%90%8D%E9%80%9A%E7%B7%9D%E7%8A%AF",
-    "timestamp": "2026-12-23T17:18:13.838Z",
     "strategy": ".content-card__main"
   }
 ];
