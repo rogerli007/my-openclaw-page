@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T21:18:10.522Z
+// Last updated: 2026-12-23T21:29:39.886Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏節日停火生效前　俄軍攻擊基輔等地釀至少19死",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212601848771383296768290.jpeg/U8YhDrqUaPFYWHq0Rn37BspmQpbVlSR3QL2NMEC9jTA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425288/%E4%BF%84%E7%83%8F%E7%AF%80%E6%97%A5%E5%81%9C%E7%81%AB%E7%94%9F%E6%95%88%E5%89%8D-%E4%BF%84%E8%BB%8D%E6%94%BB%E6%93%8A%E5%9F%BA%E8%BC%94%E7%AD%89%E5%9C%B0%E9%87%80%E8%87%B3%E5%B0%9119%E6%AD%BB",
+    "timestamp": "2026-12-23T21:29:39.886Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛越南遇機艙老鼠　港女乘客直擊鄰座男摷袋盜竊　失主報案｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212550882818789376538976.jpeg/jaWJPp1IkMKicoqK3DUa8HUhzQ6wdF95ouHCs6LhwrM",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425264/%E9%A3%9F%E5%AE%A2%E5%85%89%E9%A1%A7%E9%80%A3%E9%8E%96%E5%BF%AB%E9%A4%90%E5%BA%97-%E5%A4%96%E8%B3%A3%E7%85%B2%E4%BB%94%E9%A3%AF%E7%AA%81%E8%87%AA%E7%84%9A-%E7%B6%B2%E6%B0%91-%E7%81%AB%E5%80%99%E5%92%81%E8%B6%B3-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-23T15:59:26.548Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "戲劇天王葉青突切割狄鶯　斬斷多年師徒情：30幾年來沒把我當回事",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212459382416084992132597.png/YPsHGCuTHb3LSDCwvKkaliJLukt6H1pyFr8LIBa_CyA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425169/%E6%88%B2%E5%8A%87%E5%A4%A9%E7%8E%8B%E8%91%89%E9%9D%92%E7%AA%81%E5%88%87%E5%89%B2%E7%8B%84%E9%B6%AF-%E6%96%AC%E6%96%B7%E5%A4%9A%E5%B9%B4%E5%B8%AB%E5%BE%92%E6%83%85-30%E5%B9%BE%E5%B9%B4%E4%BE%86%E6%B2%92%E6%8A%8A%E6%88%91%E7%95%B6%E5%9B%9E%E4%BA%8B",
-    "timestamp": "2026-12-23T15:45:16.172Z",
     "strategy": ".content-card__main"
   }
 ];
