@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T05:45:38.404Z
+// Last updated: 2026-12-23T05:58:58.702Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "龍鼓灘拖船工傷　兒子冬至思亡父　資深船員質疑配件不合規",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212392742835982336408267.jpeg/ryTvk-0-x_rvVogUHTuw_ZhSnsEEmAp5ZwHu6WcB7uk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425035/%E9%BE%8D%E9%BC%93%E7%81%98%E6%8B%96%E8%88%B9%E5%B7%A5%E5%82%B7-%E5%85%92%E5%AD%90%E5%86%AC%E8%87%B3%E6%80%9D%E4%BA%A1%E7%88%B6-%E8%B3%87%E6%B7%B1%E8%88%B9%E5%93%A1%E8%B3%AA%E7%96%91%E9%85%8D%E4%BB%B6%E4%B8%8D%E5%90%88%E8%A6%8F",
+    "timestamp": "2026-12-23T05:58:58.702Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台男服裝店打工竟於女更衣室裝針孔偷拍鏡頭　曾在大學偷拍女同學",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212109832207732736136085.jpeg/Tzocg5gf6lINT03vRdqIQ_8im8YPQBaUniMZ_Z4jGf0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424773/%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E-%E5%88%A9%E7%A9%8E%E6%80%A1%E6%96%B0%E5%B1%85%E5%85%A5%E4%BC%99-%E5%B9%B4%E5%B0%BE%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E6%90%AC%E5%B1%8B%E5%98%86%E4%B8%80%E5%8E%9F%E5%9B%A0%E5%8B%81%E7%84%A1%E5%A5%88",
     "timestamp": "2026-12-22T22:45:05.908Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日最高23度　平安夜溫暖　聖誕稍後顯著降溫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212281677259608064084167.jpeg/ach6fMCP5HVJ58cwdhB9loJsMxNioTzBNLjkgDS45IA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424874/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%80%E9%AB%9823%E5%BA%A6-%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%BA%AB%E6%9A%96-%E8%81%96%E8%AA%95%E7%A8%8D%E5%BE%8C%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
-    "timestamp": "2026-12-22T22:29:36.405Z",
     "strategy": ".content-card__main"
   }
 ];
