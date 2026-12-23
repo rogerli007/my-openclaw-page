@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T10:58:56.763Z
+// Last updated: 2026-12-23T11:29:43.273Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門公路沙井淤泥驚現人骨　警調查尋獲更多骸骨　今晚交代詳情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240805/897137602841415680142037.jpeg/1Oh46uosWqCuaWFqZae61IsgWBR13sbh_Tczf9c3M38?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425236/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E6%B2%99%E4%BA%95%E6%B7%A4%E6%B3%A5%E9%A9%9A%E7%8F%BE%E4%BA%BA%E9%AA%A8-%E8%AD%A6%E8%AA%BF%E6%9F%A5%E5%B0%8B%E7%8D%B2%E6%9B%B4%E5%A4%9A%E9%AA%B8%E9%AA%A8-%E4%BB%8A%E6%99%9A%E4%BA%A4%E4%BB%A3%E8%A9%B3%E6%83%85",
+    "timestamp": "2026-12-23T11:29:43.273Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長和：和記港口鹽田港年吞吐量破1700萬標箱　港航線重箱量增17%",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212356796388216832026593.jpeg/3fb7jhbzQXEQgKUU15XgERJLVbw7449f2nT4M9p0-DM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424620/%E6%9D%B1%E6%B6%8Ccafe%E6%8E%A8%E4%BB%8B-%E6%B8%AF%E7%89%88%E6%BF%9F%E5%B7%9E%E5%B3%B6%E7%9B%B4%E6%93%8A-%E5%92%96%E5%95%A1%E8%87%AA%E7%94%B1%E5%AE%9A%E5%83%B9-%E8%BF%91%E8%B7%9D%E9%9B%A2%E7%9D%87%E9%A3%9B%E6%A9%9F%E8%B5%B7%E9%99%8D",
     "timestamp": "2026-12-23T04:59:09.556Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕過關｜官方預測高峰時段　料周日逼爆9小時！記得避這些時段",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212386213982375936503792.jpeg/OD8rW_vFlpiX3JT2diO9G2taDOy28oXH2yUR3tslEd4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424977/%E8%81%96%E8%AA%95%E9%81%8E%E9%97%9C-%E5%AE%98%E6%96%B9%E9%A0%90%E6%B8%AC%E9%AB%98%E5%B3%B0%E6%99%82%E6%AE%B5-%E6%96%99%E5%91%A8%E6%97%A5%E9%80%BC%E7%88%869%E5%B0%8F%E6%99%82-%E8%A8%98%E5%BE%97%E9%81%BF%E9%80%99%E4%BA%9B%E6%99%82%E6%AE%B5",
-    "timestamp": "2026-12-23T04:45:20.748Z",
     "strategy": ".content-card__main"
   }
 ];
