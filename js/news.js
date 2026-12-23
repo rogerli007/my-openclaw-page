@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T11:59:00.271Z
+// Last updated: 2026-12-23T12:59:09.613Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普倡僅限制頂尖晶片Blackwell輸華　其餘照賣　憂引發貿易戰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212474559651909632182943.jpeg/sHlT6ocLIWKzCvQzJYV1BCmZPj5WrgzRqHeXWKh3l1g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425232/%E7%89%B9%E6%9C%97%E6%99%AE%E5%80%A1%E5%83%85%E9%99%90%E5%88%B6%E9%A0%82%E5%B0%96%E6%99%B6%E7%89%87blackwell%E8%BC%B8%E8%8F%AF-%E5%85%B6%E9%A4%98%E7%85%A7%E8%B3%A3-%E6%86%82%E5%BC%95%E7%99%BC%E8%B2%BF%E6%98%93%E6%88%B0",
+    "timestamp": "2026-12-23T12:59:09.613Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "硬朗光面變身立體編織 Supreme x Dr. Martens重塑1461三孔皮鞋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212392742835982336408267.jpeg/ryTvk-0-x_rvVogUHTuw_ZhSnsEEmAp5ZwHu6WcB7uk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425035/%E9%BE%8D%E9%BC%93%E7%81%98%E6%8B%96%E8%88%B9%E5%B7%A5%E5%82%B7-%E5%85%92%E5%AD%90%E5%86%AC%E8%87%B3%E6%80%9D%E4%BA%A1%E7%88%B6-%E8%B3%87%E6%B7%B1%E8%88%B9%E5%93%A1%E8%B3%AA%E7%96%91%E9%85%8D%E4%BB%B6%E4%B8%8D%E5%90%88%E8%A6%8F",
     "timestamp": "2026-12-23T05:58:58.702Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台男服裝店打工竟於女更衣室裝針孔偷拍鏡頭　曾在大學偷拍女同學",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212381348220637184109632.jpeg/Ng5hTkZUFOcMGtQ3ySdcuHyKmt3kZun3lQoQ8JUKEPA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424933/%E5%8F%B0%E7%94%B7%E6%9C%8D%E8%A3%9D%E5%BA%97%E6%89%93%E5%B7%A5%E7%AB%9F%E6%96%BC%E5%A5%B3%E6%9B%B4%E8%A1%A3%E5%AE%A4%E8%A3%9D%E9%87%9D%E5%AD%94%E5%81%B7%E6%8B%8D%E9%8F%A1%E9%A0%AD-%E6%9B%BE%E5%9C%A8%E5%A4%A7%E5%AD%B8%E5%81%B7%E6%8B%8D%E5%A5%B3%E5%90%8C%E5%AD%B8",
-    "timestamp": "2026-12-23T05:45:38.404Z",
     "strategy": ".content-card__main"
   }
 ];
