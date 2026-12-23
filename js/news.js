@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T14:59:06.785Z
+// Last updated: 2026-12-23T15:18:54.327Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "11歲女童突失明確診癔症！控遭老師罵「豬腦子」　索償¥40萬敗訴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212437024938659840075816.png/bqTpjz_h7pF-N2gD5IGQFAlhtRJ83MA2FM397RTN_e0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425056/11%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%AA%81%E5%A4%B1%E6%98%8E%E7%A2%BA%E8%A8%BA%E7%99%94%E7%97%87-%E6%8E%A7%E9%81%AD%E8%80%81%E5%B8%AB%E7%BD%B5-%E8%B1%AC%E8%85%A6%E5%AD%90-%E7%B4%A2%E5%84%9F-40%E8%90%AC%E6%95%97%E8%A8%B4",
+    "timestamp": "2026-12-23T15:18:54.327Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "打破禁令　美國情報局密會AI巨頭抗衡中國　機密項目細節曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212400341597818880703894.jpeg/9elvGfX7sPfc48W6Ez5mFUTBm-FnYRKV6ED_a-hA_2s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425062/%E7%9C%BE%E6%98%9F%E6%82%BC%E5%BF%B5%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB-%E9%98%BF%E8%AB%BE%E8%88%92%E8%8F%AF%E8%BE%9B%E5%8A%9B%E5%8A%A0%E6%86%B6%E5%81%B6%E5%83%8F%E8%AE%8A%E8%80%81%E5%8F%8B-%E6%B7%B1%E6%84%9F%E5%B9%B8%E9%81%8B",
     "timestamp": "2026-12-23T08:59:05.197Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本男駕車撞8小學生　首認犯案因想被判死刑　控方求判囚20年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212430735676280832048769.jpeg/7VBp1fm1C_ST7-DkJwv9j8nqeoftcFWiHRvWGh0b1ho?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425103/%E6%97%A5%E6%9C%AC%E7%94%B7%E9%A7%95%E8%BB%8A%E6%92%9E8%E5%B0%8F%E5%AD%B8%E7%94%9F-%E9%A6%96%E8%AA%8D%E7%8A%AF%E6%A1%88%E5%9B%A0%E6%83%B3%E8%A2%AB%E5%88%A4%E6%AD%BB%E5%88%91-%E6%8E%A7%E6%96%B9%E6%B1%82%E5%88%A4%E5%9B%9A20%E5%B9%B4",
-    "timestamp": "2026-12-23T08:45:21.703Z",
     "strategy": ".content-card__main"
   }
 ];
