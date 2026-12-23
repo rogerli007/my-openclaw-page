@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T22:18:36.779Z
+// Last updated: 2026-12-23T22:29:41.737Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "平安夜天氣｜天文台：今大致天晴溫暖最高23度　明迎冷鋒顯著降溫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212651918048890880340621.jpeg/uhgrZYG_b8t3HF5c1X5-cMqOlvJSHGkWFDYrFBQ2KxQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425279/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%BA%AB%E6%9A%96%E6%9C%80%E9%AB%9823%E5%BA%A6-%E6%98%8E%E8%BF%8E%E5%86%B7%E9%8B%92%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
+    "timestamp": "2026-12-23T22:29:41.737Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夏蘭特聖誕節赴老人院探訪　簽名唔識串Barbara笑死婦人｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212568580856483840398761.jpeg/AohMRiIQroy2n57GsS_zaKz4nP9y72A4TgTzBU4E8wU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425280/%E8%B7%A8%E9%83%A8%E9%96%80%E5%85%83%E6%9C%97%E6%8E%83%E9%BB%83-16%E5%90%8D%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95-%E5%B9%B4%E7%B4%80%E6%9C%80%E7%B4%B016%E6%AD%B2",
     "timestamp": "2026-12-23T16:59:00.436Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本名古屋街頭劫案　男子遭噴不明液體兼毆打　再被搶580萬現金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212566963079876608605421.png/nOlzltGRh5ZrUcwCAFULSCIPBLu6fbtYJhhlFCYYZRQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425274/%E6%97%A5%E6%9C%AC%E5%90%8D%E5%8F%A4%E5%B1%8B%E8%A1%97%E9%A0%AD%E5%8A%AB%E6%A1%88-%E7%94%B7%E5%AD%90%E9%81%AD%E5%99%B4%E4%B8%8D%E6%98%8E%E6%B6%B2%E9%AB%94%E5%85%BC%E6%AF%86%E6%89%93-%E5%86%8D%E8%A2%AB%E6%90%B6580%E8%90%AC%E7%8F%BE%E9%87%91",
-    "timestamp": "2026-12-23T16:45:56.383Z",
     "strategy": ".content-card__main"
   }
 ];
