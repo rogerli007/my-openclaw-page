@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T13:45:25.367Z
+// Last updated: 2026-12-23T13:59:03.249Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "維特健靈資料外泄　私隱公署︰涉14.5萬客戶姓名、電話及消費額等",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212421924483764224071856.png/J-bLkWEMaLIVmKNdYMTP0j1V-kCxbtFZaFjQYmhY0GI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425242/%E7%B6%AD%E7%89%B9%E5%81%A5%E9%9D%88%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2-%E6%B6%8914-5%E8%90%AC%E5%AE%A2%E6%88%B6%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1%E5%8F%8A%E6%B6%88%E8%B2%BB%E9%A1%8D%E7%AD%89",
+    "timestamp": "2026-12-23T13:59:03.249Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕冷鋒襲港　天文台再下調12.28市區氣溫至12度　周末一區僅6度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251030/1060717035064922112318402.jpeg/Oo2YSLUcuhN7GLlwALa9EuPom5Kvbj6Oz08oW89PKFs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425092/%E7%BF%92%E7%89%B9%E6%9C%83%E9%82%81%E9%98%BF%E5%AF%86%E9%96%89%E9%96%80%E5%AE%B4%E8%90%BD%E5%B9%95-%E7%99%BD%E5%AE%AE%E8%87%B3%E4%BB%8A%E9%9B%B6%E9%80%9A%E5%A0%B1%E9%81%AD%E6%89%B9%E5%A4%96%E4%BA%A4%E5%9A%B4%E9%87%8D%E5%A4%B1%E8%81%B7",
     "timestamp": "2026-12-23T07:31:03.949Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "暹羅小貓黏住不放　日本市長宣告做貓奴　由尋找領養變親自收養",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212419338833760256925401.jpeg/KYxMJR62QpjhKVmygK02DM9oc2unbTG-hqUMsoalDLI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425087/%E6%9A%B9%E7%BE%85%E5%B0%8F%E8%B2%93%E9%BB%8F%E4%BD%8F%E4%B8%8D%E6%94%BE-%E6%97%A5%E6%9C%AC%E5%B8%82%E9%95%B7%E5%AE%A3%E5%91%8A%E5%81%9A%E8%B2%93%E5%A5%B4-%E7%94%B1%E5%B0%8B%E6%89%BE%E9%A0%98%E9%A4%8A%E8%AE%8A%E8%A6%AA%E8%87%AA%E6%94%B6%E9%A4%8A",
-    "timestamp": "2026-12-23T07:20:16.531Z",
     "strategy": ".content-card__main"
   }
 ];
