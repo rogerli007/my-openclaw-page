@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T03:45:24.402Z
+// Last updated: 2026-12-23T03:59:08.320Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬至前後限定　頤和園十七孔橋現「金光穿洞」奇觀　背後設計奧妙",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212367608674783232290584.jpeg/dEUNtYFmv7htg-myXqvXh62R4AmX_EyGWp9ZO1qfWTs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424958/%E5%86%AC%E8%87%B3%E5%89%8D%E5%BE%8C%E9%99%90%E5%AE%9A-%E9%A0%A4%E5%92%8C%E5%9C%92%E5%8D%81%E4%B8%83%E5%AD%94%E6%A9%8B%E7%8F%BE-%E9%87%91%E5%85%89%E7%A9%BF%E6%B4%9E-%E5%A5%87%E8%A7%80-%E8%83%8C%E5%BE%8C%E8%A8%AD%E8%A8%88%E5%A5%A7%E5%A6%99",
+    "timestamp": "2026-12-23T03:59:08.320Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "南商觀塘偉業街酒店　傳19.8億轉予母企中國信達　鄧成波曾持有",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-22T21:17:51.606Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-22T20:59:06.942Z",
     "strategy": ".content-card__main"
   }
 ];
