@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-22T23:58:54.802Z
+// Last updated: 2026-12-23T00:33:38.514Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "亂做運動小心越減越肥！日本網紅無痛瘦身大公開：12個瘦身秘訣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261028/1192110063012024320194320.jpeg/6Lu5F4Z6-gLZniZNc8h4jQ7nBF-yu_4h-otO5fqLTuU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60404095/%E4%BA%82%E5%81%9A%E9%81%8B%E5%8B%95%E5%B0%8F%E5%BF%83%E8%B6%8A%E6%B8%9B%E8%B6%8A%E8%82%A5-%E6%97%A5%E6%9C%AC%E7%B6%B2%E7%B4%85%E7%84%A1%E7%97%9B%E7%98%A6%E8%BA%AB%E5%A4%A7%E5%85%AC%E9%96%8B-12%E5%80%8B%E7%98%A6%E8%BA%AB%E7%A7%98%E8%A8%A3",
+    "timestamp": "2026-12-23T00:33:38.514Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "朗豪坊聲稱斬人｜「單眼男」涉在公眾地方擾亂秩序　今早提堂",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424883/nvidia%E9%81%AD%E6%A8%99%E6%99%AE%E4%B8%8B%E8%AA%BF%E4%BF%A1%E7%94%A8%E8%A9%95%E7%B4%9A-%E8%82%A1%E5%83%B9%E4%B8%80%E5%BA%A6%E8%B7%8C%E9%80%BE5",
     "timestamp": "2026-12-22T18:59:15.480Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Nvidia遭標普下調信用評級　股價一度跌逾5%",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424883/nvidia%E9%81%AD%E6%A8%99%E6%99%AE%E4%B8%8B%E8%AA%BF%E4%BF%A1%E7%94%A8%E8%A9%95%E7%B4%9A-%E8%82%A1%E5%83%B9%E4%B8%80%E5%BA%A6%E8%B7%8C%E9%80%BE5",
-    "timestamp": "2026-12-22T18:45:31.749Z",
     "strategy": ".content-card__main"
   }
 ];
