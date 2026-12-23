@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T19:29:32.584Z
+// Last updated: 2026-12-23T19:45:08.559Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒憑《潛行狙擊》同性角色彈起：把角色比喻成愛犬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211017827847245824785931.jpeg/CiP3rlMf0mlz6H7yueiiGCUxbSxqPe8185e4QfOXuEE",
+    "url": "https://www.hk01.com/01TV/60423773/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%91-%E6%BD%9B%E8%A1%8C%E7%8B%99%E6%93%8A-%E5%90%8C%E6%80%A7%E8%A7%92%E8%89%B2%E5%BD%88%E8%B5%B7-%E6%8A%8A%E8%A7%92%E8%89%B2%E6%AF%94%E5%96%BB%E6%88%90%E6%84%9B%E7%8A%AC",
+    "timestamp": "2026-12-23T19:45:08.559Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒憑《潛行狙擊》同性角色彈起：把角色比喻成愛犬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212522765488230400167984.jpeg/KI6rgjtCrr5rdmwt2ndhn8LY6JUwhYOtYcOGjWHDho0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425250/spacex%E6%93%9A%E5%A0%B1%E6%88%90%E8%8B%B1%E5%81%89%E9%81%94%E6%9C%80%E5%A4%A7%E5%AE%A2%E6%88%B6-%E6%93%AC%E6%93%B22500%E5%84%84%E7%BE%8E%E5%85%83%E8%B3%BC%E6%99%B6%E7%89%87",
     "timestamp": "2026-12-23T14:30:52.697Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梅小惠阮兆祥共度冬至　相識40年公認「神級知己」：越簡單越有愛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212468242979753984965248.jpeg/2D2I5JQl8kYcEjxWCbtSfMCusmgPp32MAsSVfwLElX8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425210/%E6%A2%85%E5%B0%8F%E6%83%A0%E9%98%AE%E5%85%86%E7%A5%A5%E5%85%B1%E5%BA%A6%E5%86%AC%E8%87%B3-%E7%9B%B8%E8%AD%9840%E5%B9%B4%E5%85%AC%E8%AA%8D-%E7%A5%9E%E7%B4%9A%E7%9F%A5%E5%B7%B1-%E8%B6%8A%E7%B0%A1%E5%96%AE%E8%B6%8A%E6%9C%89%E6%84%9B",
-    "timestamp": "2026-12-23T14:19:25.425Z",
     "strategy": ".content-card__main"
   }
 ];
