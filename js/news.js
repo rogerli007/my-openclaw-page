@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T04:59:09.556Z
+// Last updated: 2026-12-23T05:20:10.754Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "奇連伊士活｜遺作《二號陪審員》慘遭冷待　零宣傳全美僅50院上映",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212391008340283392241987.jpeg/kokAIi6w0M-VKahy9RD1uHrHAn0vmRSl-OfTo_jn06M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60425024/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB-%E9%81%BA%E4%BD%9C-%E4%BA%8C%E8%99%9F%E9%99%AA%E5%AF%A9%E5%93%A1-%E6%85%98%E9%81%AD%E5%86%B7%E5%BE%85-%E9%9B%B6%E5%AE%A3%E5%82%B3%E5%85%A8%E7%BE%8E%E5%83%8550%E9%99%A2%E4%B8%8A%E6%98%A0",
+    "timestamp": "2026-12-23T05:20:10.754Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東涌Cafe推介｜港版濟州島直擊　咖啡自由定價＋近距離睇飛機起降",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212281677259608064084167.jpeg/ach6fMCP5HVJ58cwdhB9loJsMxNioTzBNLjkgDS45IA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424874/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%80%E9%AB%9823%E5%BA%A6-%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%BA%AB%E6%9A%96-%E8%81%96%E8%AA%95%E7%A8%8D%E5%BE%8C%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
     "timestamp": "2026-12-22T22:18:39.995Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跑馬地空置地舖外牆起火　一度傳出爆炸聲　消防迅速撲熄無人傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212277329007480832502681.jpeg/HsiGiM2eg-76bFt3IGbO_-pKwfb4zEHmhI_e1a6P3tU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424891/%E8%B7%91%E9%A6%AC%E5%9C%B0%E7%A9%BA%E7%BD%AE%E5%9C%B0%E8%88%96%E5%A4%96%E7%89%86%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E6%B6%88%E9%98%B2%E8%BF%85%E9%80%9F%E6%92%B2%E7%86%84%E7%84%A1%E4%BA%BA%E5%82%B7",
-    "timestamp": "2026-12-22T21:59:05.054Z",
     "strategy": ".content-card__main"
   }
 ];
