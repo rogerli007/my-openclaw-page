@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T18:20:49.986Z
+// Last updated: 2026-12-23T18:32:23.304Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜青嶼幹線路面突有車胎　鐵騎士下車搬走　Cam車護航同獲讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212592354549043200287059.jpeg/noCkuLNU3RgjGI-zA15yDz8bjh2wP73q4dU7lOHVO5Q",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425284/%E8%BB%8Acam-%E9%9D%92%E5%B6%BC%E5%B9%B9%E7%B7%9A%E8%B7%AF%E9%9D%A2%E7%AA%81%E6%9C%89%E8%BB%8A%E8%83%8E-%E9%90%B5%E9%A8%8E%E5%A3%AB%E4%B8%8B%E8%BB%8A%E6%90%AC%E8%B5%B0-cam%E8%BB%8A%E8%AD%B7%E8%88%AA%E5%90%8C%E7%8D%B2%E8%AE%9A",
+    "timestamp": "2026-12-23T18:32:23.304Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "法國明年總統大選提前一周舉行　4月11日首輪投票",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212470838201159680416789.png/6ODU_ybExrzJQrrf-NpSzHcKOui12G8vhRRgdoUUYHY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425197/%E8%A1%9B%E6%98%9F%E5%9C%96%E5%83%8F%E9%A1%AF%E7%A4%BA-%E4%B8%AD%E5%9C%8B%E7%89%8851%E5%8D%80-%E6%93%B4%E5%BB%BA48%E5%85%AC%E9%A0%83%E6%A9%9F%E5%BA%AB-50%E5%A4%9A%E6%9E%B6%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%9C%89%E4%BD%95%E7%94%A8",
     "timestamp": "2026-12-23T13:29:59.093Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "BAPE®三度聯乘EVOLUTION鯊魚帽沿加水鑽「WGM」首改為「EVO」字樣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210189293998313472590326.jpeg/HN5KGwMHtnR4hjvx59FKfSZPvP7PCX7nJfOcYyXznGM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60422564/bape-%E4%B8%89%E5%BA%A6%E8%81%AF%E4%B9%98evolution%E9%AF%8A%E9%AD%9A%E5%B8%BD%E6%B2%BF%E5%8A%A0%E6%B0%B4%E9%91%BD-wgm-%E9%A6%96%E6%94%B9%E7%82%BA-evo-%E5%AD%97%E6%A8%A3",
-    "timestamp": "2026-12-23T13:19:18.883Z",
     "strategy": ".content-card__main"
   }
 ];
