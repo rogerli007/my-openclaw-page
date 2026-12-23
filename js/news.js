@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T23:44:49.673Z
+// Last updated: 2026-12-23T23:58:59.704Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "SpaceX曾升6%　傳2500億美元砸向英偉達　馬斯克算力野心有多大？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212284381956280320263495.png/S29elQLQLI7fV6-e4gRi-9oQt5JF53gaoA4q-6AOKvs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60425305/spacex%E6%9B%BE%E5%8D%876-%E5%82%B32500%E5%84%84%E7%BE%8E%E5%85%83%E7%A0%B8%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AE%97%E5%8A%9B%E9%87%8E%E5%BF%83%E6%9C%89%E5%A4%9A%E5%A4%A7",
+    "timestamp": "2026-12-23T23:58:59.704Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏的2027：將變200年來為時最長的歐洲戰爭？｜Jack Talk・去片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212592354549043200287059.jpeg/noCkuLNU3RgjGI-zA15yDz8bjh2wP73q4dU7lOHVO5Q",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425284/%E8%BB%8Acam-%E9%9D%92%E5%B6%BC%E5%B9%B9%E7%B7%9A%E8%B7%AF%E9%9D%A2%E7%AA%81%E6%9C%89%E8%BB%8A%E8%83%8E-%E9%90%B5%E9%A8%8E%E5%A3%AB%E4%B8%8B%E8%BB%8A%E6%90%AC%E8%B5%B0-cam%E8%BB%8A%E8%AD%B7%E8%88%AA%E5%90%8C%E7%8D%B2%E8%AE%9A",
     "timestamp": "2026-12-23T18:32:23.304Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "法國明年總統大選提前一周舉行　4月11日首輪投票",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240630/884035243483336704712463.jpeg/EulD9H5DDOYoqSHTx7XPoF4fDqa_A-9YUyosz1MqLM8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425283/%E6%B3%95%E5%9C%8B%E6%98%8E%E5%B9%B4%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E8%88%89%E8%A1%8C-4%E6%9C%8811%E6%97%A5%E9%A6%96%E8%BC%AA%E6%8A%95%E7%A5%A8",
-    "timestamp": "2026-12-23T18:20:49.986Z",
     "strategy": ".content-card__main"
   }
 ];
