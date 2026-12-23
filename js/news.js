@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T04:32:14.834Z
+// Last updated: 2026-12-23T04:45:20.748Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕過關｜官方預測高峰時段　料周日逼爆9小時！記得避這些時段",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212386213982375936503792.jpeg/OD8rW_vFlpiX3JT2diO9G2taDOy28oXH2yUR3tslEd4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424977/%E8%81%96%E8%AA%95%E9%81%8E%E9%97%9C-%E5%AE%98%E6%96%B9%E9%A0%90%E6%B8%AC%E9%AB%98%E5%B3%B0%E6%99%82%E6%AE%B5-%E6%96%99%E5%91%A8%E6%97%A5%E9%80%BC%E7%88%869%E5%B0%8F%E6%99%82-%E8%A8%98%E5%BE%97%E9%81%BF%E9%80%99%E4%BA%9B%E6%99%82%E6%AE%B5",
+    "timestamp": "2026-12-23T04:45:20.748Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節元旦假　入境處料約1038萬人次出入境　周五陸路出境高峰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-22T21:45:07.873Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-22T21:29:31.565Z",
     "strategy": ".content-card__main"
   }
 ];
