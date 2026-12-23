@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T06:51:30.842Z
+// Last updated: 2026-12-23T07:20:16.531Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "暹羅小貓黏住不放　日本市長宣告做貓奴　由尋找領養變親自收養",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212419338833760256925401.jpeg/KYxMJR62QpjhKVmygK02DM9oc2unbTG-hqUMsoalDLI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425087/%E6%9A%B9%E7%BE%85%E5%B0%8F%E8%B2%93%E9%BB%8F%E4%BD%8F%E4%B8%8D%E6%94%BE-%E6%97%A5%E6%9C%AC%E5%B8%82%E9%95%B7%E5%AE%A3%E5%91%8A%E5%81%9A%E8%B2%93%E5%A5%B4-%E7%94%B1%E5%B0%8B%E6%89%BE%E9%A0%98%E9%A4%8A%E8%AE%8A%E8%A6%AA%E8%87%AA%E6%94%B6%E9%A4%8A",
+    "timestamp": "2026-12-23T07:20:16.531Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "山頂廣場停車場私家車起火　途人揭發　消防趕抵救熄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202219721072578560830695.jpeg/YY020TGCopEyp4wQB5bWCu65zK_-sdAtwJcMNMCXDDQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60424825/%E5%BA%AB%E4%BB%80%E7%B4%8D%E5%B0%8D%E6%AD%90%E6%B4%B2%E4%B8%8B%E9%81%94%E6%9C%80%E5%BE%8C%E9%80%9A%E7%89%92-%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E7%9A%84%E9%99%90%E6%99%82kpi",
     "timestamp": "2026-12-22T23:44:55.351Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李清照夫婦當衣買碑文　南渡仍有15車書　晚年藏品遭盜｜歷史奇趣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212098034054205440587603.png/JeXdNJG9ywyOSYpCa4RgLWzpw0c6bentfdBHjn3QR44?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422799/%E6%9D%8E%E6%B8%85%E7%85%A7%E5%A4%AB%E5%A9%A6%E7%95%B6%E8%A1%A3%E8%B2%B7%E7%A2%91%E6%96%87-%E5%8D%97%E6%B8%A1%E4%BB%8D%E6%9C%8915%E8%BB%8A%E6%9B%B8-%E6%99%9A%E5%B9%B4%E8%97%8F%E5%93%81%E9%81%AD%E7%9B%9C-%E6%AD%B7%E5%8F%B2%E5%A5%87%E8%B6%A3",
-    "timestamp": "2026-12-22T23:18:27.367Z",
     "strategy": ".content-card__main"
   }
 ];
