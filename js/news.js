@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T20:58:57.576Z
+// Last updated: 2026-12-23T21:18:10.522Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飛越南遇機艙老鼠　港女乘客直擊鄰座男摷袋盜竊　失主報案｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212635868074872832517290.jpeg/RjZzP0eTfhkRDYNybnk65ZfQ7cht0JZm8XvJkPF7yZA",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425294/%E9%A3%9B%E8%B6%8A%E5%8D%97%E9%81%87%E6%A9%9F%E8%89%99%E8%80%81%E9%BC%A0-%E6%B8%AF%E5%A5%B3%E4%B9%98%E5%AE%A2%E7%9B%B4%E6%93%8A%E9%84%B0%E5%BA%A7%E7%94%B7%E6%91%B7%E8%A2%8B%E7%9B%9C%E7%AB%8A-%E5%A4%B1%E4%B8%BB%E5%A0%B1%E6%A1%88-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-23T21:18:10.522Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "SpaceX詳述烏克蘭星鏈限速經過　路透：為誰下令限速提供新線索",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212459382416084992132597.png/YPsHGCuTHb3LSDCwvKkaliJLukt6H1pyFr8LIBa_CyA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425169/%E6%88%B2%E5%8A%87%E5%A4%A9%E7%8E%8B%E8%91%89%E9%9D%92%E7%AA%81%E5%88%87%E5%89%B2%E7%8B%84%E9%B6%AF-%E6%96%AC%E6%96%B7%E5%A4%9A%E5%B9%B4%E5%B8%AB%E5%BE%92%E6%83%85-30%E5%B9%BE%E5%B9%B4%E4%BE%86%E6%B2%92%E6%8A%8A%E6%88%91%E7%95%B6%E5%9B%9E%E4%BA%8B",
     "timestamp": "2026-12-23T15:45:16.172Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "11歲女童突失明確診癔症！控遭老師罵「豬腦子」　索償¥40萬敗訴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212437024938659840075816.png/bqTpjz_h7pF-N2gD5IGQFAlhtRJ83MA2FM397RTN_e0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425056/11%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%AA%81%E5%A4%B1%E6%98%8E%E7%A2%BA%E8%A8%BA%E7%99%94%E7%97%87-%E6%8E%A7%E9%81%AD%E8%80%81%E5%B8%AB%E7%BD%B5-%E8%B1%AC%E8%85%A6%E5%AD%90-%E7%B4%A2%E5%84%9F-40%E8%90%AC%E6%95%97%E8%A8%B4",
-    "timestamp": "2026-12-23T15:29:44.487Z",
     "strategy": ".content-card__main"
   }
 ];
