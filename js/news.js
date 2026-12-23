@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T09:20:15.272Z
+// Last updated: 2026-12-23T09:45:25.759Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "演唱會打卡出片怕網絡塞車？網絡商5G黃金頻譜覆蓋六大盛事場地",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212441992429047808846053.png/XLyAyMcKeRjKXO5SF2fXhjKtWNUYekElUTpJAlE6SQI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424166/%E6%BC%94%E5%94%B1%E6%9C%83%E6%89%93%E5%8D%A1%E5%87%BA%E7%89%87%E6%80%95%E7%B6%B2%E7%B5%A1%E5%A1%9E%E8%BB%8A-%E7%B6%B2%E7%B5%A1%E5%95%865g%E9%BB%83%E9%87%91%E9%A0%BB%E8%AD%9C%E8%A6%86%E8%93%8B%E5%85%AD%E5%A4%A7%E7%9B%9B%E4%BA%8B%E5%A0%B4%E5%9C%B0",
+    "timestamp": "2026-12-23T09:45:25.759Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蛋黃大平反！研究揭日吃2隻蛋降膽固醇！4類長者吃蛋指南三高點食",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260729/1159204473038442496428561.png/dfdcGwvT5kP72FGbzWSUCqmRB3GVHh0BGtXntBrV57Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424976/%E8%81%96%E8%AA%95%E5%89%8D%E6%81%92%E6%8C%87%E9%A3%86600%E9%BB%9E%E9%87%8D%E8%B6%8A20%E5%A4%A9%E7%B7%9A-%E9%A8%B0%E8%A8%8A%E9%98%BF%E9%87%8C%E9%BD%8A%E6%BC%B2-%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%88%AA",
     "timestamp": "2026-12-23T03:21:28.090Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本酒店5禁忌｜退房亂棄垃圾最高罰$50萬 舊鞋都唔得！教3招避雷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212076074091941888480739.jpeg/LHearf8y3rG-dcLEgMm2hOrRZMcW0j0X73tZWe97WVk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424736/%E6%97%A5%E6%9C%AC%E9%85%92%E5%BA%975%E7%A6%81%E5%BF%8C-%E9%80%80%E6%88%BF%E4%BA%82%E6%A3%84%E5%9E%83%E5%9C%BE%E6%9C%80%E9%AB%98%E7%BD%B0-50%E8%90%AC-%E8%88%8A%E9%9E%8B%E9%83%BD%E5%94%94%E5%BE%97-%E6%95%993%E6%8B%9B%E9%81%BF%E9%9B%B7",
-    "timestamp": "2026-12-23T02:35:47.989Z",
     "strategy": ".content-card__main"
   }
 ];
