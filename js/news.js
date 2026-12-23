@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T06:25:48.578Z
+// Last updated: 2026-12-23T06:51:30.842Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "山頂廣場停車場私家車起火　途人揭發　消防趕抵救熄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212415719447203840617028.png/qhL_AmyEvs2n7hkfOw0J1K1H2djeTxuTQfhs9EH4bPQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425078/%E5%B1%B1%E9%A0%82%E5%BB%A3%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%B5%B7%E7%81%AB-%E9%80%94%E4%BA%BA%E6%8F%AD%E7%99%BC-%E6%B6%88%E9%98%B2%E8%B6%95%E6%8A%B5%E6%95%91%E7%86%84",
+    "timestamp": "2026-12-23T06:51:30.842Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "蔬菜顏色決定營養？ 日本醫生教路「精明揀菜法」補足抗氧化營養",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212098034054205440587603.png/JeXdNJG9ywyOSYpCa4RgLWzpw0c6bentfdBHjn3QR44?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60422799/%E6%9D%8E%E6%B8%85%E7%85%A7%E5%A4%AB%E5%A9%A6%E7%95%B6%E8%A1%A3%E8%B2%B7%E7%A2%91%E6%96%87-%E5%8D%97%E6%B8%A1%E4%BB%8D%E6%9C%8915%E8%BB%8A%E6%9B%B8-%E6%99%9A%E5%B9%B4%E8%97%8F%E5%93%81%E9%81%AD%E7%9B%9C-%E6%AD%B7%E5%8F%B2%E5%A5%87%E8%B6%A3",
     "timestamp": "2026-12-22T23:18:27.367Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「東張女神」利穎怡新居入伙！　年尾一家三口搬屋嘆一原因勁無奈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212109832207732736136085.jpeg/Tzocg5gf6lINT03vRdqIQ_8im8YPQBaUniMZ_Z4jGf0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424773/%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E-%E5%88%A9%E7%A9%8E%E6%80%A1%E6%96%B0%E5%B1%85%E5%85%A5%E4%BC%99-%E5%B9%B4%E5%B0%BE%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E6%90%AC%E5%B1%8B%E5%98%86%E4%B8%80%E5%8E%9F%E5%9B%A0%E5%8B%81%E7%84%A1%E5%A5%88",
-    "timestamp": "2026-12-22T22:58:57.889Z",
     "strategy": ".content-card__main"
   }
 ];
