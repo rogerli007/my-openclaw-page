@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T09:58:55.211Z
+// Last updated: 2026-12-23T10:19:18.646Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《Just Makeup 2》決賽25日震撼上演！李孝利化身「人體畫布」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212412895179051008287619.jpeg/76j7uPCmGjDLDJAWkkSxtm7gniiMm3kTVybOMlcmzjI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425065/just-makeup-2-%E6%B1%BA%E8%B3%BD25%E6%97%A5%E9%9C%87%E6%92%BC%E4%B8%8A%E6%BC%94-%E6%9D%8E%E5%AD%9D%E5%88%A9%E5%8C%96%E8%BA%AB-%E4%BA%BA%E9%AB%94%E7%95%AB%E5%B8%83",
+    "timestamp": "2026-12-23T10:19:18.646Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "父請人綁31歲女送戒網癮機構　不相親不結婚成｢病｣？多名女子被囚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212367608674783232290584.jpeg/dEUNtYFmv7htg-myXqvXh62R4AmX_EyGWp9ZO1qfWTs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60424958/%E5%86%AC%E8%87%B3%E5%89%8D%E5%BE%8C%E9%99%90%E5%AE%9A-%E9%A0%A4%E5%92%8C%E5%9C%92%E5%8D%81%E4%B8%83%E5%AD%94%E6%A9%8B%E7%8F%BE-%E9%87%91%E5%85%89%E7%A9%BF%E6%B4%9E-%E5%A5%87%E8%A7%80-%E8%83%8C%E5%BE%8C%E8%A8%AD%E8%A8%88%E5%A5%A7%E5%A6%99",
     "timestamp": "2026-12-23T03:59:08.320Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "南商觀塘偉業街酒店　傳19.8億轉予母企中國信達　鄧成波曾持有",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212364257287475200139025.jpeg/XSHwEhaDNzg20TAC5aIgWtMRM8_WfobsfYFgb32BYG8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60424967/%E5%8D%97%E5%95%86%E8%A7%80%E5%A1%98%E5%81%89%E6%A5%AD%E8%A1%97%E9%85%92%E5%BA%97-%E5%82%B319-8%E5%84%84%E8%BD%89%E4%BA%88%E6%AF%8D%E4%BC%81%E4%B8%AD%E5%9C%8B%E4%BF%A1%E9%81%94-%E9%84%A7%E6%88%90%E6%B3%A2%E6%9B%BE%E6%8C%81%E6%9C%89",
-    "timestamp": "2026-12-23T03:45:24.402Z",
     "strategy": ".content-card__main"
   }
 ];
