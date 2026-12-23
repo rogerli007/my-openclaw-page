@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T05:58:58.702Z
+// Last updated: 2026-12-23T06:25:48.578Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蔬菜顏色決定營養？ 日本醫生教路「精明揀菜法」補足抗氧化營養",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196795014110253056590814.jpeg/CHuyPFiczgasqsFLIc3aYpivmNUo7FVFVD1eWFQ9Xlg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60408988/%E8%94%AC%E8%8F%9C%E9%A1%8F%E8%89%B2%E6%B1%BA%E5%AE%9A%E7%87%9F%E9%A4%8A-%E6%97%A5%E6%9C%AC%E9%86%AB%E7%94%9F%E6%95%99%E8%B7%AF-%E7%B2%BE%E6%98%8E%E6%8F%80%E8%8F%9C%E6%B3%95-%E8%A3%9C%E8%B6%B3%E6%8A%97%E6%B0%A7%E5%8C%96%E7%87%9F%E9%A4%8A",
+    "timestamp": "2026-12-23T06:25:48.578Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "龍鼓灘拖船工傷　兒子冬至思亡父　資深船員質疑配件不合規",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212109832207732736136085.jpeg/Tzocg5gf6lINT03vRdqIQ_8im8YPQBaUniMZ_Z4jGf0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424773/%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E-%E5%88%A9%E7%A9%8E%E6%80%A1%E6%96%B0%E5%B1%85%E5%85%A5%E4%BC%99-%E5%B9%B4%E5%B0%BE%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E6%90%AC%E5%B1%8B%E5%98%86%E4%B8%80%E5%8E%9F%E5%9B%A0%E5%8B%81%E7%84%A1%E5%A5%88",
     "timestamp": "2026-12-22T22:58:57.889Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「東張女神」利穎怡新居入伙！　年尾一家三口搬屋嘆一原因勁無奈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212109832207732736136085.jpeg/Tzocg5gf6lINT03vRdqIQ_8im8YPQBaUniMZ_Z4jGf0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424773/%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E-%E5%88%A9%E7%A9%8E%E6%80%A1%E6%96%B0%E5%B1%85%E5%85%A5%E4%BC%99-%E5%B9%B4%E5%B0%BE%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E6%90%AC%E5%B1%8B%E5%98%86%E4%B8%80%E5%8E%9F%E5%9B%A0%E5%8B%81%E7%84%A1%E5%A5%88",
-    "timestamp": "2026-12-22T22:45:05.908Z",
     "strategy": ".content-card__main"
   }
 ];
