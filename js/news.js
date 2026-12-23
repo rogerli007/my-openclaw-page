@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T23:18:34.064Z
+// Last updated: 2026-12-23T23:29:43.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "骨質疏鬆｜只靠補充鈣質不足夠！４大關鍵助你強化吸收",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251015/1055187038485090304987203.jpeg/gzogcRW_Lh33AUjQ62TIQx1QTP0YEBWBrxpz-q8ac_o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%86%AB%E5%B8%ABEasy/60280291/%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86-%E5%8F%AA%E9%9D%A0%E8%A3%9C%E5%85%85%E9%88%A3%E8%B3%AA%E4%B8%8D%E8%B6%B3%E5%A4%A0-%EF%BC%94%E5%A4%A7%E9%97%9C%E9%8D%B5%E5%8A%A9%E4%BD%A0%E5%BC%B7%E5%8C%96%E5%90%B8%E6%94%B6",
+    "timestamp": "2026-12-23T23:29:43.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "自閉症男童聖誕音樂會呆站欲逃　全班改跳手語好友換位引導暖全網",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212535097748623360418029.jpeg/641wUccDGQ277ODrE7_J7MjdKmXbcs-sSkFLpW9BS6U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425259/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%89%8D%E5%A4%952000%E6%9E%B6%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8B%BC%E5%B7%A8%E5%9E%8B%E8%81%96%E8%AA%95%E5%9C%96%E6%A1%88-%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E7%B4%85%E7%A3%A1%E6%96%B0%E6%B5%B7%E6%BF%B1%E5%9C%8D%E8%A7%80",
     "timestamp": "2026-12-23T17:59:02.449Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "山西運城一廠區爆炸至少2死　周邊建築窗戶震碎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212580789544292352326045.jpeg/vrDkjPxb-z1BF6q9QKtnRIoxeQNckBfyw0kq3sNJKt4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425282/%E5%B1%B1%E8%A5%BF%E9%81%8B%E5%9F%8E%E4%B8%80%E5%BB%A0%E5%8D%80%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%912%E6%AD%BB-%E5%91%A8%E9%82%8A%E5%BB%BA%E7%AF%89%E7%AA%97%E6%88%B6%E9%9C%87%E7%A2%8E",
-    "timestamp": "2026-12-23T17:45:11.146Z",
     "strategy": ".content-card__main"
   }
 ];
