@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T07:59:03.628Z
+// Last updated: 2026-12-23T08:22:24.514Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫妻肺片｜王祖藍扮張凌赫冧妻失敗遭狠批　豹嫂笑言當豹哥仔咁湊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212400953404166144679304.jpeg/vvoLka5EnYhTjshZXbMlI0_TeFFSG1MRGq33uxqt97s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424991/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%8E%8B%E7%A5%96%E8%97%8D%E6%89%AE%E5%BC%B5%E5%87%8C%E8%B5%AB%E5%86%A7%E5%A6%BB%E5%A4%B1%E6%95%97%E9%81%AD%E7%8B%A0%E6%89%B9-%E8%B1%B9%E5%AB%82%E7%AC%91%E8%A8%80%E7%95%B6%E8%B1%B9%E5%93%A5%E4%BB%94%E5%92%81%E6%B9%8A",
+    "timestamp": "2026-12-23T08:22:24.514Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭富城啟德跨年演唱會公開排舞影片　號令逾50位超強舞者最後衝刺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231211/810927293294710784167859.jpeg/9tmwqGgFSbfJxlcL9ped7t3WNI50zoes0VQ9JtFUPSY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424897/%E7%BE%8E%E5%9C%8Bai%E8%A8%AD%E5%82%99%E5%A4%B1%E7%AB%8A%E6%A1%88%E6%BF%80%E5%A2%9E34-%E9%80%BE2%E5%84%84%E7%BE%8E%E5%85%83%E6%99%B6%E7%89%87%E9%80%A3%E7%92%B0%E9%81%AD%E5%8A%AB-%E5%8A%A0%E5%B7%9E%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80",
     "timestamp": "2026-12-23T00:55:44.519Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "亂做運動小心越減越肥！日本網紅無痛瘦身大公開：12個瘦身秘訣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261028/1192110063012024320194320.jpeg/6Lu5F4Z6-gLZniZNc8h4jQ7nBF-yu_4h-otO5fqLTuU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%86%AB%E7%BE%8EEasy/60404095/%E4%BA%82%E5%81%9A%E9%81%8B%E5%8B%95%E5%B0%8F%E5%BF%83%E8%B6%8A%E6%B8%9B%E8%B6%8A%E8%82%A5-%E6%97%A5%E6%9C%AC%E7%B6%B2%E7%B4%85%E7%84%A1%E7%97%9B%E7%98%A6%E8%BA%AB%E5%A4%A7%E5%85%AC%E9%96%8B-12%E5%80%8B%E7%98%A6%E8%BA%AB%E7%A7%98%E8%A8%A3",
-    "timestamp": "2026-12-23T00:33:38.514Z",
     "strategy": ".content-card__main"
   }
 ];
