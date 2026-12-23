@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T00:33:38.514Z
+// Last updated: 2026-12-23T00:55:44.519Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國AI設備失竊案激增34%　逾2億美元晶片連環遭劫　加州成重災區",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231211/810927293294710784167859.jpeg/9tmwqGgFSbfJxlcL9ped7t3WNI50zoes0VQ9JtFUPSY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424897/%E7%BE%8E%E5%9C%8Bai%E8%A8%AD%E5%82%99%E5%A4%B1%E7%AB%8A%E6%A1%88%E6%BF%80%E5%A2%9E34-%E9%80%BE2%E5%84%84%E7%BE%8E%E5%85%83%E6%99%B6%E7%89%87%E9%80%A3%E7%92%B0%E9%81%AD%E5%8A%AB-%E5%8A%A0%E5%B7%9E%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80",
+    "timestamp": "2026-12-23T00:55:44.519Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "亂做運動小心越減越肥！日本網紅無痛瘦身大公開：12個瘦身秘訣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212241026278756352489627.jpeg/64VLwgoDed1rnbvw97ypGrX2DNxPjCMzBoo84waKPOM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424885/%E4%BB%A5%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E7%BE%8E-%E5%B0%87%E6%9C%83%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE-%E6%96%99%E8%AB%87%E4%BC%8A%E6%9C%97%E5%8A%A0%E6%B2%99%E8%AD%B0%E9%A1%8C",
     "timestamp": "2026-12-22T19:17:51.283Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Nvidia遭標普下調信用評級　股價一度跌逾5%",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424883/nvidia%E9%81%AD%E6%A8%99%E6%99%AE%E4%B8%8B%E8%AA%BF%E4%BF%A1%E7%94%A8%E8%A9%95%E7%B4%9A-%E8%82%A1%E5%83%B9%E4%B8%80%E5%BA%A6%E8%B7%8C%E9%80%BE5",
-    "timestamp": "2026-12-22T18:59:15.480Z",
     "strategy": ".content-card__main"
   }
 ];
