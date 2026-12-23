@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T00:55:44.519Z
+// Last updated: 2026-12-23T01:20:13.743Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃仁勳：英偉達已制定緊急接班方案　但自己距離卸任尚早",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424900/%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%8B%B1%E5%81%89%E9%81%94%E5%B7%B2%E5%88%B6%E5%AE%9A%E7%B7%8A%E6%80%A5%E6%8E%A5%E7%8F%AD%E6%96%B9%E6%A1%88-%E4%BD%86%E8%87%AA%E5%B7%B1%E8%B7%9D%E9%9B%A2%E5%8D%B8%E4%BB%BB%E5%B0%9A%E6%97%A9",
+    "timestamp": "2026-12-23T01:20:13.743Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國AI設備失竊案激增34%　逾2億美元晶片連環遭劫　加州成重災區",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212241026278756352489627.jpeg/64VLwgoDed1rnbvw97ypGrX2DNxPjCMzBoo84waKPOM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424885/%E4%BB%A5%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E7%BE%8E-%E5%B0%87%E6%9C%83%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE-%E6%96%99%E8%AB%87%E4%BC%8A%E6%9C%97%E5%8A%A0%E6%B2%99%E8%AD%B0%E9%A1%8C",
     "timestamp": "2026-12-22T19:29:47.194Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以新總理艾森科特就任後首訪美　將會晤特朗普　料談伊朗加沙議題",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212241026278756352489627.jpeg/64VLwgoDed1rnbvw97ypGrX2DNxPjCMzBoo84waKPOM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424885/%E4%BB%A5%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E7%BE%8E-%E5%B0%87%E6%9C%83%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE-%E6%96%99%E8%AB%87%E4%BC%8A%E6%9C%97%E5%8A%A0%E6%B2%99%E8%AD%B0%E9%A1%8C",
-    "timestamp": "2026-12-22T19:17:51.283Z",
     "strategy": ".content-card__main"
   }
 ];
