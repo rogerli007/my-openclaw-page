@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T03:59:08.320Z
+// Last updated: 2026-12-23T04:32:14.834Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節元旦假　入境處料約1038萬人次出入境　周五陸路出境高峰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212382204194197504861320.jpeg/uUVla6ADy1qev4ezKqv30gAz851XSFWJxaDL4cWgy-E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425025/%E8%81%96%E8%AA%95%E7%AF%80%E5%85%83%E6%97%A6%E5%81%87-%E5%85%A5%E5%A2%83%E8%99%95%E6%96%99%E7%B4%841038%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%87%BA%E5%85%A5%E5%A2%83-%E5%91%A8%E4%BA%94%E9%99%B8%E8%B7%AF%E5%87%BA%E5%A2%83%E9%AB%98%E5%B3%B0",
+    "timestamp": "2026-12-23T04:32:14.834Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬至前後限定　頤和園十七孔橋現「金光穿洞」奇觀　背後設計奧妙",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-22T21:29:31.565Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冷鋒襲港溫度低於12度　兒童易氣管不適附穴位/湯水食譜/穿衣貼士",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
-    "timestamp": "2026-12-22T21:17:51.606Z",
     "strategy": ".content-card__main"
   }
 ];
