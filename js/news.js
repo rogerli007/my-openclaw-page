@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T16:45:56.383Z
+// Last updated: 2026-12-23T16:59:00.436Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨部門元朗掃黃　16名內地女被捕　年紀最細16歲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212568580856483840398761.jpeg/AohMRiIQroy2n57GsS_zaKz4nP9y72A4TgTzBU4E8wU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425280/%E8%B7%A8%E9%83%A8%E9%96%80%E5%85%83%E6%9C%97%E6%8E%83%E9%BB%83-16%E5%90%8D%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A2%AB%E6%8D%95-%E5%B9%B4%E7%B4%80%E6%9C%80%E7%B4%B016%E6%AD%B2",
+    "timestamp": "2026-12-23T16:59:00.436Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本名古屋街頭劫案　男子遭噴不明液體兼毆打　再被搶580萬現金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212478690529644544016794.jpeg/mo8SCG4JwEG_LgwDlxFWY8VDQoQM47g62u8RWtrvEVo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60425225/%E9%95%B7%E5%92%8C-%E5%92%8C%E8%A8%98%E6%B8%AF%E5%8F%A3%E9%B9%BD%E7%94%B0%E6%B8%AF%E5%B9%B4%E5%90%9E%E5%90%90%E9%87%8F%E7%A0%B41700%E8%90%AC%E6%A8%99%E7%AE%B1-%E6%B8%AF%E8%88%AA%E7%B7%9A%E9%87%8D%E7%AE%B1%E9%87%8F%E5%A2%9E17",
     "timestamp": "2026-12-23T10:58:56.763Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "高島涼CLESSTE聯乘GOOPiMADE！5款機能單品1月2日登陸香港432Hz",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212468331072720896304718.jpeg/DOFHXk8xLsYQo7XbMBpUFxtBP9n83dq2QELlGkBC5Ro?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60424969/%E9%AB%98%E5%B3%B6%E6%B6%BCclesste%E8%81%AF%E4%B9%98goopimade-5%E6%AC%BE%E6%A9%9F%E8%83%BD%E5%96%AE%E5%93%811%E6%9C%882%E6%97%A5%E7%99%BB%E9%99%B8%E9%A6%99%E6%B8%AF432hz",
-    "timestamp": "2026-12-23T10:30:56.855Z",
     "strategy": ".content-card__main"
   }
 ];
