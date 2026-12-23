@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T09:45:25.759Z
+// Last updated: 2026-12-23T09:58:55.211Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "父請人綁31歲女送戒網癮機構　不相親不結婚成｢病｣？多名女子被囚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212440008556810240825719.jpeg/nRmfhnDHKMdg3ce5nQfwbzM6X2GMXKSHVfEwOFXxMDg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425122/%E7%88%B6%E8%AB%8B%E4%BA%BA%E7%B6%8131%E6%AD%B2%E5%A5%B3%E9%80%81%E6%88%92%E7%B6%B2%E7%99%AE%E6%A9%9F%E6%A7%8B-%E4%B8%8D%E7%9B%B8%E8%A6%AA%E4%B8%8D%E7%B5%90%E5%A9%9A%E6%88%90-%E7%97%85-%E5%A4%9A%E5%90%8D%E5%A5%B3%E5%AD%90%E8%A2%AB%E5%9B%9A",
+    "timestamp": "2026-12-23T09:58:55.211Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "演唱會打卡出片怕網絡塞車？網絡商5G黃金頻譜覆蓋六大盛事場地",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212364257287475200139025.jpeg/XSHwEhaDNzg20TAC5aIgWtMRM8_WfobsfYFgb32BYG8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60424967/%E5%8D%97%E5%95%86%E8%A7%80%E5%A1%98%E5%81%89%E6%A5%AD%E8%A1%97%E9%85%92%E5%BA%97-%E5%82%B319-8%E5%84%84%E8%BD%89%E4%BA%88%E6%AF%8D%E4%BC%81%E4%B8%AD%E5%9C%8B%E4%BF%A1%E9%81%94-%E9%84%A7%E6%88%90%E6%B3%A2%E6%9B%BE%E6%8C%81%E6%9C%89",
     "timestamp": "2026-12-23T03:45:24.402Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕前恒指飆600點重越20天線！騰訊阿里齊漲　科技股領航",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260729/1159204473038442496428561.png/dfdcGwvT5kP72FGbzWSUCqmRB3GVHh0BGtXntBrV57Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424976/%E8%81%96%E8%AA%95%E5%89%8D%E6%81%92%E6%8C%87%E9%A3%86600%E9%BB%9E%E9%87%8D%E8%B6%8A20%E5%A4%A9%E7%B7%9A-%E9%A8%B0%E8%A8%8A%E9%98%BF%E9%87%8C%E9%BD%8A%E6%BC%B2-%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%88%AA",
-    "timestamp": "2026-12-23T03:21:28.090Z",
     "strategy": ".content-card__main"
   }
 ];
