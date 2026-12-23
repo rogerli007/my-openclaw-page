@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T01:59:07.547Z
+// Last updated: 2026-12-23T02:35:47.989Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本酒店5禁忌｜退房亂棄垃圾最高罰$50萬 舊鞋都唔得！教3招避雷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212076074091941888480739.jpeg/LHearf8y3rG-dcLEgMm2hOrRZMcW0j0X73tZWe97WVk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424736/%E6%97%A5%E6%9C%AC%E9%85%92%E5%BA%975%E7%A6%81%E5%BF%8C-%E9%80%80%E6%88%BF%E4%BA%82%E6%A3%84%E5%9E%83%E5%9C%BE%E6%9C%80%E9%AB%98%E7%BD%B0-50%E8%90%AC-%E8%88%8A%E9%9E%8B%E9%83%BD%E5%94%94%E5%BE%97-%E6%95%993%E6%8B%9B%E9%81%BF%E9%9B%B7",
+    "timestamp": "2026-12-23T02:35:47.989Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓星張東周背2000萬巨債退圈　淪工地打雜工還債「一周7天無休」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212256428065034240174056.jpeg/z6JkR4GPglH6uHMo7KyS2WAHLaQTfug_V7Ulj1e1JY8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424887/%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D-%E4%B9%9F%E9%96%80%E8%96%A9%E9%82%A3%E9%81%AD%E7%A9%BA%E8%A5%B2%E8%87%B3%E5%B0%9118%E6%AD%BB-%E5%B7%B2%E9%82%84%E6%93%8A%E6%B2%99%E7%89%B9%E5%A4%9A%E5%80%8B%E7%9B%AE%E6%A8%99%E5%A0%B1%E5%BE%A9",
     "timestamp": "2026-12-22T20:30:08.064Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒《畢打自己人》慶功宴坐錯位：被告知要被踢走",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211014437524213760270568.jpeg/UBD9qAcDvSxBguF8AUeJ9XGceJx5HT_IjVmo141ZqNc",
-    "url": "https://www.hk01.com/01TV/60423767/%E6%B2%88%E9%9C%87%E8%BB%92-%E7%95%A2%E6%89%93%E8%87%AA%E5%B7%B1%E4%BA%BA-%E6%85%B6%E5%8A%9F%E5%AE%B4%E5%9D%90%E9%8C%AF%E4%BD%8D-%E8%A2%AB%E5%91%8A%E7%9F%A5%E8%A6%81%E8%A2%AB%E8%B8%A2%E8%B5%B0",
-    "timestamp": "2026-12-22T20:19:20.596Z",
     "strategy": ".content-card__main"
   }
 ];
