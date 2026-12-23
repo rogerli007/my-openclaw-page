@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T10:30:56.855Z
+// Last updated: 2026-12-23T10:58:56.763Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長和：和記港口鹽田港年吞吐量破1700萬標箱　港航線重箱量增17%",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212478690529644544016794.jpeg/mo8SCG4JwEG_LgwDlxFWY8VDQoQM47g62u8RWtrvEVo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60425225/%E9%95%B7%E5%92%8C-%E5%92%8C%E8%A8%98%E6%B8%AF%E5%8F%A3%E9%B9%BD%E7%94%B0%E6%B8%AF%E5%B9%B4%E5%90%9E%E5%90%90%E9%87%8F%E7%A0%B41700%E8%90%AC%E6%A8%99%E7%AE%B1-%E6%B8%AF%E8%88%AA%E7%B7%9A%E9%87%8D%E7%AE%B1%E9%87%8F%E5%A2%9E17",
+    "timestamp": "2026-12-23T10:58:56.763Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "高島涼CLESSTE聯乘GOOPiMADE！5款機能單品1月2日登陸香港432Hz",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212386213982375936503792.jpeg/OD8rW_vFlpiX3JT2diO9G2taDOy28oXH2yUR3tslEd4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424977/%E8%81%96%E8%AA%95%E9%81%8E%E9%97%9C-%E5%AE%98%E6%96%B9%E9%A0%90%E6%B8%AC%E9%AB%98%E5%B3%B0%E6%99%82%E6%AE%B5-%E6%96%99%E5%91%A8%E6%97%A5%E9%80%BC%E7%88%869%E5%B0%8F%E6%99%82-%E8%A8%98%E5%BE%97%E9%81%BF%E9%80%99%E4%BA%9B%E6%99%82%E6%AE%B5",
     "timestamp": "2026-12-23T04:45:20.748Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕節元旦假　入境處料約1038萬人次出入境　周五陸路出境高峰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212382204194197504861320.jpeg/uUVla6ADy1qev4ezKqv30gAz851XSFWJxaDL4cWgy-E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425025/%E8%81%96%E8%AA%95%E7%AF%80%E5%85%83%E6%97%A6%E5%81%87-%E5%85%A5%E5%A2%83%E8%99%95%E6%96%99%E7%B4%841038%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%87%BA%E5%85%A5%E5%A2%83-%E5%91%A8%E4%BA%94%E9%99%B8%E8%B7%AF%E5%87%BA%E5%A2%83%E9%AB%98%E5%B3%B0",
-    "timestamp": "2026-12-23T04:32:14.834Z",
     "strategy": ".content-card__main"
   }
 ];
