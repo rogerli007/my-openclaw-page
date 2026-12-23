@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T13:29:59.093Z
+// Last updated: 2026-12-23T13:45:25.367Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕冷鋒襲港　天文台再下調12.28市區氣溫至12度　周末一區僅6度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212519403204120576395782.jpeg/SlcwdwQhuW2PGDib_LU6WfPOgSGtyapIqked1Y9HndU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425246/%E8%81%96%E8%AA%95%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF-%E5%A4%A9%E6%96%87%E5%8F%B0%E5%86%8D%E4%B8%8B%E8%AA%BF12-28%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B312%E5%BA%A6-%E5%91%A8%E6%9C%AB%E4%B8%80%E5%8D%80%E5%83%856%E5%BA%A6",
+    "timestamp": "2026-12-23T13:45:25.367Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "衛星圖像顯示｢中國版51區｣擴建48公頃機庫　50多架無人機有何用？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212419338833760256925401.jpeg/KYxMJR62QpjhKVmygK02DM9oc2unbTG-hqUMsoalDLI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425087/%E6%9A%B9%E7%BE%85%E5%B0%8F%E8%B2%93%E9%BB%8F%E4%BD%8F%E4%B8%8D%E6%94%BE-%E6%97%A5%E6%9C%AC%E5%B8%82%E9%95%B7%E5%AE%A3%E5%91%8A%E5%81%9A%E8%B2%93%E5%A5%B4-%E7%94%B1%E5%B0%8B%E6%89%BE%E9%A0%98%E9%A4%8A%E8%AE%8A%E8%A6%AA%E8%87%AA%E6%94%B6%E9%A4%8A",
     "timestamp": "2026-12-23T07:20:16.531Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "山頂廣場停車場私家車起火　途人揭發　消防趕抵救熄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212415719447203840617028.png/qhL_AmyEvs2n7hkfOw0J1K1H2djeTxuTQfhs9EH4bPQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425078/%E5%B1%B1%E9%A0%82%E5%BB%A3%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%B5%B7%E7%81%AB-%E9%80%94%E4%BA%BA%E6%8F%AD%E7%99%BC-%E6%B6%88%E9%98%B2%E8%B6%95%E6%8A%B5%E6%95%91%E7%86%84",
-    "timestamp": "2026-12-23T06:51:30.842Z",
     "strategy": ".content-card__main"
   }
 ];
