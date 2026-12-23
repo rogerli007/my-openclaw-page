@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T18:45:31.127Z
+// Last updated: 2026-12-23T19:18:18.696Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒憑《潛行狙擊》同性角色彈起：把角色比喻成愛犬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211017827847245824785931.jpeg/CiP3rlMf0mlz6H7yueiiGCUxbSxqPe8185e4QfOXuEE",
+    "url": "https://www.hk01.com/01TV/60423773/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%91-%E6%BD%9B%E8%A1%8C%E7%8B%99%E6%93%8A-%E5%90%8C%E6%80%A7%E8%A7%92%E8%89%B2%E5%BD%88%E8%B5%B7-%E6%8A%8A%E8%A7%92%E8%89%B2%E6%AF%94%E5%96%BB%E6%88%90%E6%84%9B%E7%8A%AC",
+    "timestamp": "2026-12-23T19:18:18.696Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車Cam｜青嶼幹線路面突有車胎　鐵騎士下車搬走　Cam車護航同獲讚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212421924483764224071856.png/J-bLkWEMaLIVmKNdYMTP0j1V-kCxbtFZaFjQYmhY0GI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425242/%E7%B6%AD%E7%89%B9%E5%81%A5%E9%9D%88%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2-%E6%B6%8914-5%E8%90%AC%E5%AE%A2%E6%88%B6%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1%E5%8F%8A%E6%B6%88%E8%B2%BB%E9%A1%8D%E7%AD%89",
     "timestamp": "2026-12-23T13:59:03.249Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕冷鋒襲港　天文台再下調12.28市區氣溫至12度　周末一區僅6度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212519403204120576395782.jpeg/SlcwdwQhuW2PGDib_LU6WfPOgSGtyapIqked1Y9HndU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425246/%E8%81%96%E8%AA%95%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF-%E5%A4%A9%E6%96%87%E5%8F%B0%E5%86%8D%E4%B8%8B%E8%AA%BF12-28%E5%B8%82%E5%8D%80%E6%B0%A3%E6%BA%AB%E8%87%B312%E5%BA%A6-%E5%91%A8%E6%9C%AB%E4%B8%80%E5%8D%80%E5%83%856%E5%BA%A6",
-    "timestamp": "2026-12-23T13:45:25.367Z",
     "strategy": ".content-card__main"
   }
 ];
