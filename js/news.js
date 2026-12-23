@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T13:59:03.249Z
+// Last updated: 2026-12-23T14:19:25.425Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梅小惠阮兆祥共度冬至　相識40年公認「神級知己」：越簡單越有愛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212468242979753984965248.jpeg/2D2I5JQl8kYcEjxWCbtSfMCusmgPp32MAsSVfwLElX8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425210/%E6%A2%85%E5%B0%8F%E6%83%A0%E9%98%AE%E5%85%86%E7%A5%A5%E5%85%B1%E5%BA%A6%E5%86%AC%E8%87%B3-%E7%9B%B8%E8%AD%9840%E5%B9%B4%E5%85%AC%E8%AA%8D-%E7%A5%9E%E7%B4%9A%E7%9F%A5%E5%B7%B1-%E8%B6%8A%E7%B0%A1%E5%96%AE%E8%B6%8A%E6%9C%89%E6%84%9B",
+    "timestamp": "2026-12-23T14:19:25.425Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "維特健靈資料外泄　私隱公署︰涉14.5萬客戶姓名、電話及消費額等",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212411311451803648365207.jpeg/yhBgUR4X08gFz9EdGA9YjNe0kGEFzfnLIzXOXSM1zl0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425066/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%85%AC%E9%96%8B%E6%8E%92%E8%88%9E%E5%BD%B1%E7%89%87-%E8%99%9F%E4%BB%A4%E9%80%BE50%E4%BD%8D%E8%B6%85%E5%BC%B7%E8%88%9E%E8%80%85%E6%9C%80%E5%BE%8C%E8%A1%9D%E5%88%BA",
     "timestamp": "2026-12-23T07:59:03.628Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "習特會邁阿密閉門宴落幕　白宮至今零通報遭批外交嚴重失職",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251030/1060717035064922112318402.jpeg/Oo2YSLUcuhN7GLlwALa9EuPom5Kvbj6Oz08oW89PKFs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425092/%E7%BF%92%E7%89%B9%E6%9C%83%E9%82%81%E9%98%BF%E5%AF%86%E9%96%89%E9%96%80%E5%AE%B4%E8%90%BD%E5%B9%95-%E7%99%BD%E5%AE%AE%E8%87%B3%E4%BB%8A%E9%9B%B6%E9%80%9A%E5%A0%B1%E9%81%AD%E6%89%B9%E5%A4%96%E4%BA%A4%E5%9A%B4%E9%87%8D%E5%A4%B1%E8%81%B7",
-    "timestamp": "2026-12-23T07:31:03.949Z",
     "strategy": ".content-card__main"
   }
 ];
