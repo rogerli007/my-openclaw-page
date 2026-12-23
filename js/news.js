@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T11:45:16.583Z
+// Last updated: 2026-12-23T11:59:00.271Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "硬朗光面變身立體編織 Supreme x Dr. Martens重塑1461三孔皮鞋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212365159054446592142387.jpeg/EHuH840575K7OBd0KojKLI0VxM-hsGAY5C4Wb-QuFm8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60424509/%E7%A1%AC%E6%9C%97%E5%85%89%E9%9D%A2%E8%AE%8A%E8%BA%AB%E7%AB%8B%E9%AB%94%E7%B7%A8%E7%B9%94-supreme-x-dr-martens%E9%87%8D%E5%A1%911461%E4%B8%89%E5%AD%94%E7%9A%AE%E9%9E%8B",
+    "timestamp": "2026-12-23T11:59:00.271Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "愛爾蘭男網紅赴土耳其植胸肌　醒來變女性乳房：噩夢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212381348220637184109632.jpeg/Ng5hTkZUFOcMGtQ3ySdcuHyKmt3kZun3lQoQ8JUKEPA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424933/%E5%8F%B0%E7%94%B7%E6%9C%8D%E8%A3%9D%E5%BA%97%E6%89%93%E5%B7%A5%E7%AB%9F%E6%96%BC%E5%A5%B3%E6%9B%B4%E8%A1%A3%E5%AE%A4%E8%A3%9D%E9%87%9D%E5%AD%94%E5%81%B7%E6%8B%8D%E9%8F%A1%E9%A0%AD-%E6%9B%BE%E5%9C%A8%E5%A4%A7%E5%AD%B8%E5%81%B7%E6%8B%8D%E5%A5%B3%E5%90%8C%E5%AD%B8",
     "timestamp": "2026-12-23T05:45:38.404Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "奇連伊士活｜遺作《二號陪審員》慘遭冷待　零宣傳全美僅50院上映",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212391008340283392241987.jpeg/kokAIi6w0M-VKahy9RD1uHrHAn0vmRSl-OfTo_jn06M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60425024/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB-%E9%81%BA%E4%BD%9C-%E4%BA%8C%E8%99%9F%E9%99%AA%E5%AF%A9%E5%93%A1-%E6%85%98%E9%81%AD%E5%86%B7%E5%BE%85-%E9%9B%B6%E5%AE%A3%E5%82%B3%E5%85%A8%E7%BE%8E%E5%83%8550%E9%99%A2%E4%B8%8A%E6%98%A0",
-    "timestamp": "2026-12-23T05:20:10.754Z",
     "strategy": ".content-card__main"
   }
 ];
