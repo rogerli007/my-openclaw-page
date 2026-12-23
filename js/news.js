@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T14:30:52.697Z
+// Last updated: 2026-12-23T14:45:14.092Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廣州風雲劇評｜視野比肩《幕府將軍》　拍出封建王朝黃昏下的腐朽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212433304330964992214039.png/-Qz29H95iriCVq53_lU8qnguQhiBo9SL3YV-g92FfoM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425120/%E5%BB%A3%E5%B7%9E%E9%A2%A8%E9%9B%B2%E5%8A%87%E8%A9%95-%E8%A6%96%E9%87%8E%E6%AF%94%E8%82%A9-%E5%B9%95%E5%BA%9C%E5%B0%87%E8%BB%8D-%E6%8B%8D%E5%87%BA%E5%B0%81%E5%BB%BA%E7%8E%8B%E6%9C%9D%E9%BB%83%E6%98%8F%E4%B8%8B%E7%9A%84%E8%85%90%E6%9C%BD",
+    "timestamp": "2026-12-23T14:45:14.092Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "SpaceX據報成英偉達最大客戶　擬擲2500億美元購晶片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212423632739897344926341.jpeg/4lp3UzaBMk4sUPURVuiJl-FNZoahYjqyn6qeAZ-qngE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425073/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB%E9%80%9D%E4%B8%96-%E5%85%A9%E5%B9%B4%E5%89%8D%E7%97%9B%E5%A4%B1%E5%B0%8F33%E6%AD%B2%E5%A5%B3%E5%8F%8B-%E5%8D%81%E5%B9%B4%E4%BD%8E%E8%AA%BF%E7%9B%B8%E4%BC%B4%E4%BB%A4%E4%BA%BA%E9%BC%BB%E9%85%B8",
     "timestamp": "2026-12-23T08:34:24.525Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夫妻肺片｜王祖藍扮張凌赫冧妻失敗遭狠批　豹嫂笑言當豹哥仔咁湊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212400953404166144679304.jpeg/vvoLka5EnYhTjshZXbMlI0_TeFFSG1MRGq33uxqt97s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424991/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%8E%8B%E7%A5%96%E8%97%8D%E6%89%AE%E5%BC%B5%E5%87%8C%E8%B5%AB%E5%86%A7%E5%A6%BB%E5%A4%B1%E6%95%97%E9%81%AD%E7%8B%A0%E6%89%B9-%E8%B1%B9%E5%AB%82%E7%AC%91%E8%A8%80%E7%95%B6%E8%B1%B9%E5%93%A5%E4%BB%94%E5%92%81%E6%B9%8A",
-    "timestamp": "2026-12-23T08:22:24.514Z",
     "strategy": ".content-card__main"
   }
 ];
