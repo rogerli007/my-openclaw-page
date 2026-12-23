@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T17:29:26.207Z
+// Last updated: 2026-12-23T17:45:11.146Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "山西運城一廠區爆炸至少2死　周邊建築窗戶震碎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212580789544292352326045.jpeg/vrDkjPxb-z1BF6q9QKtnRIoxeQNckBfyw0kq3sNJKt4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425282/%E5%B1%B1%E8%A5%BF%E9%81%8B%E5%9F%8E%E4%B8%80%E5%BB%A0%E5%8D%80%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%912%E6%AD%BB-%E5%91%A8%E9%82%8A%E5%BB%BA%E7%AF%89%E7%AA%97%E6%88%B6%E9%9C%87%E7%A2%8E",
+    "timestamp": "2026-12-23T17:45:11.146Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警深水埗搗破2個非法釣魚機賭場　12人被捕　包括4名通緝犯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212365159054446592142387.jpeg/EHuH840575K7OBd0KojKLI0VxM-hsGAY5C4Wb-QuFm8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60424509/%E7%A1%AC%E6%9C%97%E5%85%89%E9%9D%A2%E8%AE%8A%E8%BA%AB%E7%AB%8B%E9%AB%94%E7%B7%A8%E7%B9%94-supreme-x-dr-martens%E9%87%8D%E5%A1%911461%E4%B8%89%E5%AD%94%E7%9A%AE%E9%9E%8B",
     "timestamp": "2026-12-23T11:59:00.271Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "愛爾蘭男網紅赴土耳其植胸肌　醒來變女性乳房：噩夢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212487127061762048520431.png/8wxM79b5Y6m_0fSeoRRMcY2PdU8sn4RueTOVxXkzlcU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425227/%E6%84%9B%E7%88%BE%E8%98%AD%E7%94%B7%E7%B6%B2%E7%B4%85%E8%B5%B4%E5%9C%9F%E8%80%B3%E5%85%B6%E6%A4%8D%E8%83%B8%E8%82%8C-%E9%86%92%E4%BE%86%E8%AE%8A%E5%A5%B3%E6%80%A7%E4%B9%B3%E6%88%BF-%E5%99%A9%E5%A4%A2",
-    "timestamp": "2026-12-23T11:45:16.583Z",
     "strategy": ".content-card__main"
   }
 ];
