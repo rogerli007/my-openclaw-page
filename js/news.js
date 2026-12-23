@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T12:59:09.613Z
+// Last updated: 2026-12-23T13:19:18.883Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "BAPE®三度聯乘EVOLUTION鯊魚帽沿加水鑽「WGM」首改為「EVO」字樣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210189293998313472590326.jpeg/HN5KGwMHtnR4hjvx59FKfSZPvP7PCX7nJfOcYyXznGM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60422564/bape-%E4%B8%89%E5%BA%A6%E8%81%AF%E4%B9%98evolution%E9%AF%8A%E9%AD%9A%E5%B8%BD%E6%B2%BF%E5%8A%A0%E6%B0%B4%E9%91%BD-wgm-%E9%A6%96%E6%94%B9%E7%82%BA-evo-%E5%AD%97%E6%A8%A3",
+    "timestamp": "2026-12-23T13:19:18.883Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普倡僅限制頂尖晶片Blackwell輸華　其餘照賣　憂引發貿易戰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196795014110253056590814.jpeg/CHuyPFiczgasqsFLIc3aYpivmNUo7FVFVD1eWFQ9Xlg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60408988/%E8%94%AC%E8%8F%9C%E9%A1%8F%E8%89%B2%E6%B1%BA%E5%AE%9A%E7%87%9F%E9%A4%8A-%E6%97%A5%E6%9C%AC%E9%86%AB%E7%94%9F%E6%95%99%E8%B7%AF-%E7%B2%BE%E6%98%8E%E6%8F%80%E8%8F%9C%E6%B3%95-%E8%A3%9C%E8%B6%B3%E6%8A%97%E6%B0%A7%E5%8C%96%E7%87%9F%E9%A4%8A",
     "timestamp": "2026-12-23T06:25:48.578Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "龍鼓灘拖船工傷　兒子冬至思亡父　資深船員質疑配件不合規",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212392742835982336408267.jpeg/ryTvk-0-x_rvVogUHTuw_ZhSnsEEmAp5ZwHu6WcB7uk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425035/%E9%BE%8D%E9%BC%93%E7%81%98%E6%8B%96%E8%88%B9%E5%B7%A5%E5%82%B7-%E5%85%92%E5%AD%90%E5%86%AC%E8%87%B3%E6%80%9D%E4%BA%A1%E7%88%B6-%E8%B3%87%E6%B7%B1%E8%88%B9%E5%93%A1%E8%B3%AA%E7%96%91%E9%85%8D%E4%BB%B6%E4%B8%8D%E5%90%88%E8%A6%8F",
-    "timestamp": "2026-12-23T05:58:58.702Z",
     "strategy": ".content-card__main"
   }
 ];
