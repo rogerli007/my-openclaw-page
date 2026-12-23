@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T08:22:24.514Z
+// Last updated: 2026-12-23T08:34:24.525Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "奇連伊士活逝世｜兩年前痛失小33歲女友　十年低調相伴令人鼻酸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212423632739897344926341.jpeg/4lp3UzaBMk4sUPURVuiJl-FNZoahYjqyn6qeAZ-qngE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425073/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB%E9%80%9D%E4%B8%96-%E5%85%A9%E5%B9%B4%E5%89%8D%E7%97%9B%E5%A4%B1%E5%B0%8F33%E6%AD%B2%E5%A5%B3%E5%8F%8B-%E5%8D%81%E5%B9%B4%E4%BD%8E%E8%AA%BF%E7%9B%B8%E4%BC%B4%E4%BB%A4%E4%BA%BA%E9%BC%BB%E9%85%B8",
+    "timestamp": "2026-12-23T08:34:24.525Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夫妻肺片｜王祖藍扮張凌赫冧妻失敗遭狠批　豹嫂笑言當豹哥仔咁湊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424900/%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%8B%B1%E5%81%89%E9%81%94%E5%B7%B2%E5%88%B6%E5%AE%9A%E7%B7%8A%E6%80%A5%E6%8E%A5%E7%8F%AD%E6%96%B9%E6%A1%88-%E4%BD%86%E8%87%AA%E5%B7%B1%E8%B7%9D%E9%9B%A2%E5%8D%B8%E4%BB%BB%E5%B0%9A%E6%97%A9",
     "timestamp": "2026-12-23T01:20:13.743Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國AI設備失竊案激增34%　逾2億美元晶片連環遭劫　加州成重災區",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20231211/810927293294710784167859.jpeg/9tmwqGgFSbfJxlcL9ped7t3WNI50zoes0VQ9JtFUPSY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424897/%E7%BE%8E%E5%9C%8Bai%E8%A8%AD%E5%82%99%E5%A4%B1%E7%AB%8A%E6%A1%88%E6%BF%80%E5%A2%9E34-%E9%80%BE2%E5%84%84%E7%BE%8E%E5%85%83%E6%99%B6%E7%89%87%E9%80%A3%E7%92%B0%E9%81%AD%E5%8A%AB-%E5%8A%A0%E5%B7%9E%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80",
-    "timestamp": "2026-12-23T00:55:44.519Z",
     "strategy": ".content-card__main"
   }
 ];
