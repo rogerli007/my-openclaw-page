@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T14:19:25.425Z
+// Last updated: 2026-12-23T14:30:52.697Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "SpaceX據報成英偉達最大客戶　擬擲2500億美元購晶片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212522765488230400167984.jpeg/KI6rgjtCrr5rdmwt2ndhn8LY6JUwhYOtYcOGjWHDho0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425250/spacex%E6%93%9A%E5%A0%B1%E6%88%90%E8%8B%B1%E5%81%89%E9%81%94%E6%9C%80%E5%A4%A7%E5%AE%A2%E6%88%B6-%E6%93%AC%E6%93%B22500%E5%84%84%E7%BE%8E%E5%85%83%E8%B3%BC%E6%99%B6%E7%89%87",
+    "timestamp": "2026-12-23T14:30:52.697Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梅小惠阮兆祥共度冬至　相識40年公認「神級知己」：越簡單越有愛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212400953404166144679304.jpeg/vvoLka5EnYhTjshZXbMlI0_TeFFSG1MRGq33uxqt97s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424991/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%8E%8B%E7%A5%96%E8%97%8D%E6%89%AE%E5%BC%B5%E5%87%8C%E8%B5%AB%E5%86%A7%E5%A6%BB%E5%A4%B1%E6%95%97%E9%81%AD%E7%8B%A0%E6%89%B9-%E8%B1%B9%E5%AB%82%E7%AC%91%E8%A8%80%E7%95%B6%E8%B1%B9%E5%93%A5%E4%BB%94%E5%92%81%E6%B9%8A",
     "timestamp": "2026-12-23T08:22:24.514Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭富城啟德跨年演唱會公開排舞影片　號令逾50位超強舞者最後衝刺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212411311451803648365207.jpeg/yhBgUR4X08gFz9EdGA9YjNe0kGEFzfnLIzXOXSM1zl0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425066/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%85%AC%E9%96%8B%E6%8E%92%E8%88%9E%E5%BD%B1%E7%89%87-%E8%99%9F%E4%BB%A4%E9%80%BE50%E4%BD%8D%E8%B6%85%E5%BC%B7%E8%88%9E%E8%80%85%E6%9C%80%E5%BE%8C%E8%A1%9D%E5%88%BA",
-    "timestamp": "2026-12-23T07:59:03.628Z",
     "strategy": ".content-card__main"
   }
 ];
