@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T13:19:18.883Z
+// Last updated: 2026-12-23T13:29:59.093Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "衛星圖像顯示｢中國版51區｣擴建48公頃機庫　50多架無人機有何用？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212470838201159680416789.png/6ODU_ybExrzJQrrf-NpSzHcKOui12G8vhRRgdoUUYHY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425197/%E8%A1%9B%E6%98%9F%E5%9C%96%E5%83%8F%E9%A1%AF%E7%A4%BA-%E4%B8%AD%E5%9C%8B%E7%89%8851%E5%8D%80-%E6%93%B4%E5%BB%BA48%E5%85%AC%E9%A0%83%E6%A9%9F%E5%BA%AB-50%E5%A4%9A%E6%9E%B6%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%9C%89%E4%BD%95%E7%94%A8",
+    "timestamp": "2026-12-23T13:29:59.093Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "BAPE®三度聯乘EVOLUTION鯊魚帽沿加水鑽「WGM」首改為「EVO」字樣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212415719447203840617028.png/qhL_AmyEvs2n7hkfOw0J1K1H2djeTxuTQfhs9EH4bPQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425078/%E5%B1%B1%E9%A0%82%E5%BB%A3%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%B5%B7%E7%81%AB-%E9%80%94%E4%BA%BA%E6%8F%AD%E7%99%BC-%E6%B6%88%E9%98%B2%E8%B6%95%E6%8A%B5%E6%95%91%E7%86%84",
     "timestamp": "2026-12-23T06:51:30.842Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蔬菜顏色決定營養？ 日本醫生教路「精明揀菜法」補足抗氧化營養",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196795014110253056590814.jpeg/CHuyPFiczgasqsFLIc3aYpivmNUo7FVFVD1eWFQ9Xlg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60408988/%E8%94%AC%E8%8F%9C%E9%A1%8F%E8%89%B2%E6%B1%BA%E5%AE%9A%E7%87%9F%E9%A4%8A-%E6%97%A5%E6%9C%AC%E9%86%AB%E7%94%9F%E6%95%99%E8%B7%AF-%E7%B2%BE%E6%98%8E%E6%8F%80%E8%8F%9C%E6%B3%95-%E8%A3%9C%E8%B6%B3%E6%8A%97%E6%B0%A7%E5%8C%96%E7%87%9F%E9%A4%8A",
-    "timestamp": "2026-12-23T06:25:48.578Z",
     "strategy": ".content-card__main"
   }
 ];
