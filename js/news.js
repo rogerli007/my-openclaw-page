@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T22:59:08.977Z
+// Last updated: 2026-12-23T23:18:34.064Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "自閉症男童聖誕音樂會呆站欲逃　全班改跳手語好友換位引導暖全網",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212381264909176832793641.png/c5jUQy_jZ47soAg78LrZGJVuyCQg3hXBGZ6poxmeqaM",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424707/%E8%87%AA%E9%96%89%E7%97%87%E7%94%B7%E7%AB%A5%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83%E5%91%86%E7%AB%99%E6%AC%B2%E9%80%83-%E5%85%A8%E7%8F%AD%E6%94%B9%E8%B7%B3%E6%89%8B%E8%AA%9E%E5%A5%BD%E5%8F%8B%E6%8F%9B%E4%BD%8D%E5%BC%95%E5%B0%8E%E6%9A%96%E5%85%A8%E7%B6%B2",
+    "timestamp": "2026-12-23T23:18:34.064Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華招牌「高帽」戴足數十年　紅館罕有除帽見歌迷揭開神秘面紗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212580789544292352326045.jpeg/vrDkjPxb-z1BF6q9QKtnRIoxeQNckBfyw0kq3sNJKt4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425282/%E5%B1%B1%E8%A5%BF%E9%81%8B%E5%9F%8E%E4%B8%80%E5%BB%A0%E5%8D%80%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%912%E6%AD%BB-%E5%91%A8%E9%82%8A%E5%BB%BA%E7%AF%89%E7%AA%97%E6%88%B6%E9%9C%87%E7%A2%8E",
     "timestamp": "2026-12-23T17:45:11.146Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警深水埗搗破2個非法釣魚機賭場　12人被捕　包括4名通緝犯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212572178206167040415923.jpeg/ddCwUUe5zggaiuxYWR2P5RWjUCh1ocvrnTyEUJ08hFA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425281/%E8%AD%A6%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%90%97%E7%A0%B42%E5%80%8B%E9%9D%9E%E6%B3%95%E9%87%A3%E9%AD%9A%E6%A9%9F%E8%B3%AD%E5%A0%B4-12%E4%BA%BA%E8%A2%AB%E6%8D%95-%E5%8C%85%E6%8B%AC4%E5%90%8D%E9%80%9A%E7%B7%9D%E7%8A%AF",
-    "timestamp": "2026-12-23T17:29:26.207Z",
     "strategy": ".content-card__main"
   }
 ];
