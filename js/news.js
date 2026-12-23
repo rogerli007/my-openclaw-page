@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T17:18:13.838Z
+// Last updated: 2026-12-23T17:29:26.207Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警深水埗搗破2個非法釣魚機賭場　12人被捕　包括4名通緝犯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212572178206167040415923.jpeg/ddCwUUe5zggaiuxYWR2P5RWjUCh1ocvrnTyEUJ08hFA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425281/%E8%AD%A6%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%90%97%E7%A0%B42%E5%80%8B%E9%9D%9E%E6%B3%95%E9%87%A3%E9%AD%9A%E6%A9%9F%E8%B3%AD%E5%A0%B4-12%E4%BA%BA%E8%A2%AB%E6%8D%95-%E5%8C%85%E6%8B%AC4%E5%90%8D%E9%80%9A%E7%B7%9D%E7%8A%AF",
+    "timestamp": "2026-12-23T17:29:26.207Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警深水埗搗破2個非法釣魚機賭場　12人被捕　包括4名通緝犯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212487127061762048520431.png/8wxM79b5Y6m_0fSeoRRMcY2PdU8sn4RueTOVxXkzlcU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425227/%E6%84%9B%E7%88%BE%E8%98%AD%E7%94%B7%E7%B6%B2%E7%B4%85%E8%B5%B4%E5%9C%9F%E8%80%B3%E5%85%B6%E6%A4%8D%E8%83%B8%E8%82%8C-%E9%86%92%E4%BE%86%E8%AE%8A%E5%A5%B3%E6%80%A7%E4%B9%B3%E6%88%BF-%E5%99%A9%E5%A4%A2",
     "timestamp": "2026-12-23T11:45:16.583Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門公路沙井淤泥驚現人骨　警調查尋獲更多骸骨　今晚交代詳情",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240805/897137602841415680142037.jpeg/1Oh46uosWqCuaWFqZae61IsgWBR13sbh_Tczf9c3M38?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425236/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E6%B2%99%E4%BA%95%E6%B7%A4%E6%B3%A5%E9%A9%9A%E7%8F%BE%E4%BA%BA%E9%AA%A8-%E8%AD%A6%E8%AA%BF%E6%9F%A5%E5%B0%8B%E7%8D%B2%E6%9B%B4%E5%A4%9A%E9%AA%B8%E9%AA%A8-%E4%BB%8A%E6%99%9A%E4%BA%A4%E4%BB%A3%E8%A9%B3%E6%83%85",
-    "timestamp": "2026-12-23T11:29:43.273Z",
     "strategy": ".content-card__main"
   }
 ];
