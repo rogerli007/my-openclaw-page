@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T15:59:26.548Z
+// Last updated: 2026-12-23T16:20:50.836Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "將軍澳翠林邨38歲男販毒　家人大義滅親報案　警檢$2萬冰毒拉人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212556602175918080843697.jpeg/0dZd9a_q_qt9YCkefu4wvVbNV03ILk8XgCbmaoAm5mo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425272/%E5%B0%87%E8%BB%8D%E6%BE%B3%E7%BF%A0%E6%9E%97%E9%82%A838%E6%AD%B2%E7%94%B7%E8%B2%A9%E6%AF%92-%E5%AE%B6%E4%BA%BA%E5%A4%A7%E7%BE%A9%E6%BB%85%E8%A6%AA%E5%A0%B1%E6%A1%88-%E8%AD%A6%E6%AA%A2-2%E8%90%AC%E5%86%B0%E6%AF%92%E6%8B%89%E4%BA%BA",
+    "timestamp": "2026-12-23T16:20:50.836Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "食客光顧連鎖快餐店　外賣煲仔飯突自焚　網民：火候咁足｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212412895179051008287619.jpeg/76j7uPCmGjDLDJAWkkSxtm7gniiMm3kTVybOMlcmzjI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425065/just-makeup-2-%E6%B1%BA%E8%B3%BD25%E6%97%A5%E9%9C%87%E6%92%BC%E4%B8%8A%E6%BC%94-%E6%9D%8E%E5%AD%9D%E5%88%A9%E5%8C%96%E8%BA%AB-%E4%BA%BA%E9%AB%94%E7%95%AB%E5%B8%83",
     "timestamp": "2026-12-23T10:19:18.646Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "父請人綁31歲女送戒網癮機構　不相親不結婚成｢病｣？多名女子被囚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212440008556810240825719.jpeg/nRmfhnDHKMdg3ce5nQfwbzM6X2GMXKSHVfEwOFXxMDg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425122/%E7%88%B6%E8%AB%8B%E4%BA%BA%E7%B6%8131%E6%AD%B2%E5%A5%B3%E9%80%81%E6%88%92%E7%B6%B2%E7%99%AE%E6%A9%9F%E6%A7%8B-%E4%B8%8D%E7%9B%B8%E8%A6%AA%E4%B8%8D%E7%B5%90%E5%A9%9A%E6%88%90-%E7%97%85-%E5%A4%9A%E5%90%8D%E5%A5%B3%E5%AD%90%E8%A2%AB%E5%9B%9A",
-    "timestamp": "2026-12-23T09:58:55.211Z",
     "strategy": ".content-card__main"
   }
 ];
