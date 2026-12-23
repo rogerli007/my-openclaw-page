@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T16:20:50.836Z
+// Last updated: 2026-12-23T16:45:56.383Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本名古屋街頭劫案　男子遭噴不明液體兼毆打　再被搶580萬現金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212566963079876608605421.png/nOlzltGRh5ZrUcwCAFULSCIPBLu6fbtYJhhlFCYYZRQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425274/%E6%97%A5%E6%9C%AC%E5%90%8D%E5%8F%A4%E5%B1%8B%E8%A1%97%E9%A0%AD%E5%8A%AB%E6%A1%88-%E7%94%B7%E5%AD%90%E9%81%AD%E5%99%B4%E4%B8%8D%E6%98%8E%E6%B6%B2%E9%AB%94%E5%85%BC%E6%AF%86%E6%89%93-%E5%86%8D%E8%A2%AB%E6%90%B6580%E8%90%AC%E7%8F%BE%E9%87%91",
+    "timestamp": "2026-12-23T16:45:56.383Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "將軍澳翠林邨38歲男販毒　家人大義滅親報案　警檢$2萬冰毒拉人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212468331072720896304718.jpeg/DOFHXk8xLsYQo7XbMBpUFxtBP9n83dq2QELlGkBC5Ro?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60424969/%E9%AB%98%E5%B3%B6%E6%B6%BCclesste%E8%81%AF%E4%B9%98goopimade-5%E6%AC%BE%E6%A9%9F%E8%83%BD%E5%96%AE%E5%93%811%E6%9C%882%E6%97%A5%E7%99%BB%E9%99%B8%E9%A6%99%E6%B8%AF432hz",
     "timestamp": "2026-12-23T10:30:56.855Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《Just Makeup 2》決賽25日震撼上演！李孝利化身「人體畫布」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212412895179051008287619.jpeg/76j7uPCmGjDLDJAWkkSxtm7gniiMm3kTVybOMlcmzjI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425065/just-makeup-2-%E6%B1%BA%E8%B3%BD25%E6%97%A5%E9%9C%87%E6%92%BC%E4%B8%8A%E6%BC%94-%E6%9D%8E%E5%AD%9D%E5%88%A9%E5%8C%96%E8%BA%AB-%E4%BA%BA%E9%AB%94%E7%95%AB%E5%B8%83",
-    "timestamp": "2026-12-23T10:19:18.646Z",
     "strategy": ".content-card__main"
   }
 ];
