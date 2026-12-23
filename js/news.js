@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T03:21:28.090Z
+// Last updated: 2026-12-23T03:45:24.402Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "南商觀塘偉業街酒店　傳19.8億轉予母企中國信達　鄧成波曾持有",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212364257287475200139025.jpeg/XSHwEhaDNzg20TAC5aIgWtMRM8_WfobsfYFgb32BYG8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60424967/%E5%8D%97%E5%95%86%E8%A7%80%E5%A1%98%E5%81%89%E6%A5%AD%E8%A1%97%E9%85%92%E5%BA%97-%E5%82%B319-8%E5%84%84%E8%BD%89%E4%BA%88%E6%AF%8D%E4%BC%81%E4%B8%AD%E5%9C%8B%E4%BF%A1%E9%81%94-%E9%84%A7%E6%88%90%E6%B3%A2%E6%9B%BE%E6%8C%81%E6%9C%89",
+    "timestamp": "2026-12-23T03:45:24.402Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕前恒指飆600點重越20天線！騰訊阿里齊漲　科技股領航",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261117/1199346254404915200109276.jpeg/d6GBULIxWb9LR1x33sSKT-__ENSsi7xzjZd6to2XerY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60411520/%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF%E6%BA%AB%E5%BA%A6%E4%BD%8E%E6%96%BC15%E5%BA%A6-%E5%85%92%E7%AB%A5%E6%98%93%E6%B0%A3%E7%AE%A1%E4%B8%8D%E9%81%A9%E9%99%84%E7%A9%B4%E4%BD%8D-%E6%B9%AF%E6%B0%B4%E9%A3%9F%E8%AD%9C-%E7%A9%BF%E8%A1%A3%E8%B2%BC%E5%A3%AB",
     "timestamp": "2026-12-22T20:59:06.942Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東京診所詢問求醫中國少年「會否插隊、鬧事」　法院裁定涉歧視",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261018/1188280209007185920271938.jpeg/ataQextGwA0V5C7zbNP2ezG6vt7enBkXDI1F7gyNRe4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424889/%E6%9D%B1%E4%BA%AC%E8%A8%BA%E6%89%80%E8%A9%A2%E5%95%8F%E6%B1%82%E9%86%AB%E4%B8%AD%E5%9C%8B%E5%B0%91%E5%B9%B4-%E6%9C%83%E5%90%A6%E6%8F%92%E9%9A%8A-%E9%AC%A7%E4%BA%8B-%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%B6%89%E6%AD%A7%E8%A6%96",
-    "timestamp": "2026-12-22T20:45:14.798Z",
     "strategy": ".content-card__main"
   }
 ];
