@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T08:59:05.197Z
+// Last updated: 2026-12-23T09:20:15.272Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "蛋黃大平反！研究揭日吃2隻蛋降膽固醇！4類長者吃蛋指南三高點食",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212433310429483008076495.jpeg/q-NfGVzCgJRX98GQP9rvOKDlbXB9yHlzLOMUXSzjFF0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60424982/%E8%9B%8B%E9%BB%83%E5%A4%A7%E5%B9%B3%E5%8F%8D-%E7%A0%94%E7%A9%B6%E6%8F%AD%E6%97%A5%E5%90%832%E9%9A%BB%E8%9B%8B%E9%99%8D%E8%86%BD%E5%9B%BA%E9%86%87-4%E9%A1%9E%E9%95%B7%E8%80%85%E5%90%83%E8%9B%8B%E6%8C%87%E5%8D%97%E4%B8%89%E9%AB%98%E9%BB%9E%E9%A3%9F",
+    "timestamp": "2026-12-23T09:20:15.272Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "眾星悼念奇連伊士活　阿諾舒華辛力加憶偶像變老友：深感幸運",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212076074091941888480739.jpeg/LHearf8y3rG-dcLEgMm2hOrRZMcW0j0X73tZWe97WVk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424736/%E6%97%A5%E6%9C%AC%E9%85%92%E5%BA%975%E7%A6%81%E5%BF%8C-%E9%80%80%E6%88%BF%E4%BA%82%E6%A3%84%E5%9E%83%E5%9C%BE%E6%9C%80%E9%AB%98%E7%BD%B0-50%E8%90%AC-%E8%88%8A%E9%9E%8B%E9%83%BD%E5%94%94%E5%BE%97-%E6%95%993%E6%8B%9B%E9%81%BF%E9%9B%B7",
     "timestamp": "2026-12-23T02:35:47.989Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓星張東周背2000萬巨債退圈　淪工地打雜工還債「一周7天無休」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096505003905024458971.png/rWwiI8w2ylujBX4IhJxBi7BSH3txSn7Sg0FmrYNBZq0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424790/%E9%9F%93%E6%98%9F%E5%BC%B5%E6%9D%B1%E5%91%A8%E8%83%8C2000%E8%90%AC%E5%B7%A8%E5%82%B5%E9%80%80%E5%9C%88-%E6%B7%AA%E5%B7%A5%E5%9C%B0%E6%89%93%E9%9B%9C%E5%B7%A5%E9%82%84%E5%82%B5-%E4%B8%80%E5%91%A87%E5%A4%A9%E7%84%A1%E4%BC%91",
-    "timestamp": "2026-12-23T01:59:07.547Z",
     "strategy": ".content-card__main"
   }
 ];
