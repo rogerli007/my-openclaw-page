@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T15:29:44.487Z
+// Last updated: 2026-12-23T15:45:16.172Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "戲劇天王葉青突切割狄鶯　斬斷多年師徒情：30幾年來沒把我當回事",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212459382416084992132597.png/YPsHGCuTHb3LSDCwvKkaliJLukt6H1pyFr8LIBa_CyA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425169/%E6%88%B2%E5%8A%87%E5%A4%A9%E7%8E%8B%E8%91%89%E9%9D%92%E7%AA%81%E5%88%87%E5%89%B2%E7%8B%84%E9%B6%AF-%E6%96%AC%E6%96%B7%E5%A4%9A%E5%B9%B4%E5%B8%AB%E5%BE%92%E6%83%85-30%E5%B9%BE%E5%B9%B4%E4%BE%86%E6%B2%92%E6%8A%8A%E6%88%91%E7%95%B6%E5%9B%9E%E4%BA%8B",
+    "timestamp": "2026-12-23T15:45:16.172Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "11歲女童突失明確診癔症！控遭老師罵「豬腦子」　索償¥40萬敗訴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212441992429047808846053.png/XLyAyMcKeRjKXO5SF2fXhjKtWNUYekElUTpJAlE6SQI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424166/%E6%BC%94%E5%94%B1%E6%9C%83%E6%89%93%E5%8D%A1%E5%87%BA%E7%89%87%E6%80%95%E7%B6%B2%E7%B5%A1%E5%A1%9E%E8%BB%8A-%E7%B6%B2%E7%B5%A1%E5%95%865g%E9%BB%83%E9%87%91%E9%A0%BB%E8%AD%9C%E8%A6%86%E8%93%8B%E5%85%AD%E5%A4%A7%E7%9B%9B%E4%BA%8B%E5%A0%B4%E5%9C%B0",
     "timestamp": "2026-12-23T09:45:25.759Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "蛋黃大平反！研究揭日吃2隻蛋降膽固醇！4類長者吃蛋指南三高點食",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212433310429483008076495.jpeg/q-NfGVzCgJRX98GQP9rvOKDlbXB9yHlzLOMUXSzjFF0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%81%A5%E5%BA%B7/60424982/%E8%9B%8B%E9%BB%83%E5%A4%A7%E5%B9%B3%E5%8F%8D-%E7%A0%94%E7%A9%B6%E6%8F%AD%E6%97%A5%E5%90%832%E9%9A%BB%E8%9B%8B%E9%99%8D%E8%86%BD%E5%9B%BA%E9%86%87-4%E9%A1%9E%E9%95%B7%E8%80%85%E5%90%83%E8%9B%8B%E6%8C%87%E5%8D%97%E4%B8%89%E9%AB%98%E9%BB%9E%E9%A3%9F",
-    "timestamp": "2026-12-23T09:20:15.272Z",
     "strategy": ".content-card__main"
   }
 ];
