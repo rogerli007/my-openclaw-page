@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T01:47:48.895Z
+// Last updated: 2026-12-23T01:59:07.547Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓星張東周背2000萬巨債退圈　淪工地打雜工還債「一周7天無休」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096505003905024458971.png/rWwiI8w2ylujBX4IhJxBi7BSH3txSn7Sg0FmrYNBZq0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424790/%E9%9F%93%E6%98%9F%E5%BC%B5%E6%9D%B1%E5%91%A8%E8%83%8C2000%E8%90%AC%E5%B7%A8%E5%82%B5%E9%80%80%E5%9C%88-%E6%B7%AA%E5%B7%A5%E5%9C%B0%E6%89%93%E9%9B%9C%E5%B7%A5%E9%82%84%E5%82%B5-%E4%B8%80%E5%91%A87%E5%A4%A9%E7%84%A1%E4%BC%91",
+    "timestamp": "2026-12-23T01:59:07.547Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓星張東周背2000萬巨債退圈　淪工地打雜工還債「一周7天無休」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211014437524213760270568.jpeg/UBD9qAcDvSxBguF8AUeJ9XGceJx5HT_IjVmo141ZqNc",
     "url": "https://www.hk01.com/01TV/60423767/%E6%B2%88%E9%9C%87%E8%BB%92-%E7%95%A2%E6%89%93%E8%87%AA%E5%B7%B1%E4%BA%BA-%E6%85%B6%E5%8A%9F%E5%AE%B4%E5%9D%90%E9%8C%AF%E4%BD%8D-%E8%A2%AB%E5%91%8A%E7%9F%A5%E8%A6%81%E8%A2%AB%E8%B8%A2%E8%B5%B0",
     "timestamp": "2026-12-22T20:19:20.596Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以新總理艾森科特就任後首訪美　將會晤特朗普　料談伊朗加沙議題",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212241026278756352489627.jpeg/64VLwgoDed1rnbvw97ypGrX2DNxPjCMzBoo84waKPOM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424885/%E4%BB%A5%E6%96%B0%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E7%BE%8E-%E5%B0%87%E6%9C%83%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE-%E6%96%99%E8%AB%87%E4%BC%8A%E6%9C%97%E5%8A%A0%E6%B2%99%E8%AD%B0%E9%A1%8C",
-    "timestamp": "2026-12-22T19:59:03.271Z",
     "strategy": ".content-card__main"
   }
 ];
