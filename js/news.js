@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T15:45:16.172Z
+// Last updated: 2026-12-23T15:59:26.548Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "食客光顧連鎖快餐店　外賣煲仔飯突自焚　網民：火候咁足｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212550882818789376538976.jpeg/jaWJPp1IkMKicoqK3DUa8HUhzQ6wdF95ouHCs6LhwrM",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425264/%E9%A3%9F%E5%AE%A2%E5%85%89%E9%A1%A7%E9%80%A3%E9%8E%96%E5%BF%AB%E9%A4%90%E5%BA%97-%E5%A4%96%E8%B3%A3%E7%85%B2%E4%BB%94%E9%A3%AF%E7%AA%81%E8%87%AA%E7%84%9A-%E7%B6%B2%E6%B0%91-%E7%81%AB%E5%80%99%E5%92%81%E8%B6%B3-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-23T15:59:26.548Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "戲劇天王葉青突切割狄鶯　斬斷多年師徒情：30幾年來沒把我當回事",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212440008556810240825719.jpeg/nRmfhnDHKMdg3ce5nQfwbzM6X2GMXKSHVfEwOFXxMDg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425122/%E7%88%B6%E8%AB%8B%E4%BA%BA%E7%B6%8131%E6%AD%B2%E5%A5%B3%E9%80%81%E6%88%92%E7%B6%B2%E7%99%AE%E6%A9%9F%E6%A7%8B-%E4%B8%8D%E7%9B%B8%E8%A6%AA%E4%B8%8D%E7%B5%90%E5%A9%9A%E6%88%90-%E7%97%85-%E5%A4%9A%E5%90%8D%E5%A5%B3%E5%AD%90%E8%A2%AB%E5%9B%9A",
     "timestamp": "2026-12-23T09:58:55.211Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "演唱會打卡出片怕網絡塞車？網絡商5G黃金頻譜覆蓋六大盛事場地",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212441992429047808846053.png/XLyAyMcKeRjKXO5SF2fXhjKtWNUYekElUTpJAlE6SQI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60424166/%E6%BC%94%E5%94%B1%E6%9C%83%E6%89%93%E5%8D%A1%E5%87%BA%E7%89%87%E6%80%95%E7%B6%B2%E7%B5%A1%E5%A1%9E%E8%BB%8A-%E7%B6%B2%E7%B5%A1%E5%95%865g%E9%BB%83%E9%87%91%E9%A0%BB%E8%AD%9C%E8%A6%86%E8%93%8B%E5%85%AD%E5%A4%A7%E7%9B%9B%E4%BA%8B%E5%A0%B4%E5%9C%B0",
-    "timestamp": "2026-12-23T09:45:25.759Z",
     "strategy": ".content-card__main"
   }
 ];
