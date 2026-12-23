@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T07:20:16.531Z
+// Last updated: 2026-12-23T07:31:03.949Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "習特會邁阿密閉門宴落幕　白宮至今零通報遭批外交嚴重失職",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251030/1060717035064922112318402.jpeg/Oo2YSLUcuhN7GLlwALa9EuPom5Kvbj6Oz08oW89PKFs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425092/%E7%BF%92%E7%89%B9%E6%9C%83%E9%82%81%E9%98%BF%E5%AF%86%E9%96%89%E9%96%80%E5%AE%B4%E8%90%BD%E5%B9%95-%E7%99%BD%E5%AE%AE%E8%87%B3%E4%BB%8A%E9%9B%B6%E9%80%9A%E5%A0%B1%E9%81%AD%E6%89%B9%E5%A4%96%E4%BA%A4%E5%9A%B4%E9%87%8D%E5%A4%B1%E8%81%B7",
+    "timestamp": "2026-12-23T07:31:03.949Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "暹羅小貓黏住不放　日本市長宣告做貓奴　由尋找領養變親自收養",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211772111626964992925680.jpeg/FF8DkMOutM2emFSeo0mhidnrHz5DFYBQ7Rw5VO0cOVQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424896/%E6%9C%97%E8%B1%AA%E5%9D%8A%E8%81%B2%E7%A8%B1%E6%96%AC%E4%BA%BA-%E5%96%AE%E7%9C%BC%E7%94%B7-%E6%B6%89%E5%9C%A8%E5%85%AC%E7%9C%BE%E5%9C%B0%E6%96%B9%E6%93%BE%E4%BA%82%E7%A7%A9%E5%BA%8F-%E4%BB%8A%E6%97%A9%E6%8F%90%E5%A0%82",
     "timestamp": "2026-12-22T23:58:54.802Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "庫什納對歐洲下達最後通牒　特朗普政府的限時KPI",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261125/1202219721072578560830695.jpeg/YY020TGCopEyp4wQB5bWCu65zK_-sdAtwJcMNMCXDDQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60424825/%E5%BA%AB%E4%BB%80%E7%B4%8D%E5%B0%8D%E6%AD%90%E6%B4%B2%E4%B8%8B%E9%81%94%E6%9C%80%E5%BE%8C%E9%80%9A%E7%89%92-%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E7%9A%84%E9%99%90%E6%99%82kpi",
-    "timestamp": "2026-12-22T23:44:55.351Z",
     "strategy": ".content-card__main"
   }
 ];
