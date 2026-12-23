@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T08:34:24.525Z
+// Last updated: 2026-12-23T08:45:21.703Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本男駕車撞8小學生　首認犯案因想被判死刑　控方求判囚20年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212430735676280832048769.jpeg/7VBp1fm1C_ST7-DkJwv9j8nqeoftcFWiHRvWGh0b1ho?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425103/%E6%97%A5%E6%9C%AC%E7%94%B7%E9%A7%95%E8%BB%8A%E6%92%9E8%E5%B0%8F%E5%AD%B8%E7%94%9F-%E9%A6%96%E8%AA%8D%E7%8A%AF%E6%A1%88%E5%9B%A0%E6%83%B3%E8%A2%AB%E5%88%A4%E6%AD%BB%E5%88%91-%E6%8E%A7%E6%96%B9%E6%B1%82%E5%88%A4%E5%9B%9A20%E5%B9%B4",
+    "timestamp": "2026-12-23T08:45:21.703Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "奇連伊士活逝世｜兩年前痛失小33歲女友　十年低調相伴令人鼻酸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212096505003905024458971.png/rWwiI8w2ylujBX4IhJxBi7BSH3txSn7Sg0FmrYNBZq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424790/%E9%9F%93%E6%98%9F%E5%BC%B5%E6%9D%B1%E5%91%A8%E8%83%8C2000%E8%90%AC%E5%B7%A8%E5%82%B5%E9%80%80%E5%9C%88-%E6%B7%AA%E5%B7%A5%E5%9C%B0%E6%89%93%E9%9B%9C%E5%B7%A5%E9%82%84%E5%82%B5-%E4%B8%80%E5%91%A87%E5%A4%A9%E7%84%A1%E4%BC%91",
     "timestamp": "2026-12-23T01:47:48.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃仁勳：英偉達已制定緊急接班方案　但自己距離卸任尚早",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1207887827648385024503127.jpeg/Ws-WxCAe0G-1dhLfoX9XfMwHE73MGxcs4HT3T-B0908?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424900/%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%8B%B1%E5%81%89%E9%81%94%E5%B7%B2%E5%88%B6%E5%AE%9A%E7%B7%8A%E6%80%A5%E6%8E%A5%E7%8F%AD%E6%96%B9%E6%A1%88-%E4%BD%86%E8%87%AA%E5%B7%B1%E8%B7%9D%E9%9B%A2%E5%8D%B8%E4%BB%BB%E5%B0%9A%E6%97%A9",
-    "timestamp": "2026-12-23T01:20:13.743Z",
     "strategy": ".content-card__main"
   }
 ];
