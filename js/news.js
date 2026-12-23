@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T19:45:08.559Z
+// Last updated: 2026-12-23T19:59:05.999Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角51歲印傭屋內暈倒　當場不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212616525106647040917503.jpeg/N-fir_OPOGkCdbt-OXPaFMW5OZrKJnE5MH59aDB-fWg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425291/%E6%97%BA%E8%A7%9251%E6%AD%B2%E5%8D%B0%E5%82%AD%E5%B1%8B%E5%85%A7%E6%9A%88%E5%80%92-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-23T19:59:05.999Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒憑《潛行狙擊》同性角色彈起：把角色比喻成愛犬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212433304330964992214039.png/-Qz29H95iriCVq53_lU8qnguQhiBo9SL3YV-g92FfoM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425120/%E5%BB%A3%E5%B7%9E%E9%A2%A8%E9%9B%B2%E5%8A%87%E8%A9%95-%E8%A6%96%E9%87%8E%E6%AF%94%E8%82%A9-%E5%B9%95%E5%BA%9C%E5%B0%87%E8%BB%8D-%E6%8B%8D%E5%87%BA%E5%B0%81%E5%BB%BA%E7%8E%8B%E6%9C%9D%E9%BB%83%E6%98%8F%E4%B8%8B%E7%9A%84%E8%85%90%E6%9C%BD",
     "timestamp": "2026-12-23T14:45:14.092Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "SpaceX據報成英偉達最大客戶　擬擲2500億美元購晶片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212522765488230400167984.jpeg/KI6rgjtCrr5rdmwt2ndhn8LY6JUwhYOtYcOGjWHDho0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425250/spacex%E6%93%9A%E5%A0%B1%E6%88%90%E8%8B%B1%E5%81%89%E9%81%94%E6%9C%80%E5%A4%A7%E5%AE%A2%E6%88%B6-%E6%93%AC%E6%93%B22500%E5%84%84%E7%BE%8E%E5%85%83%E8%B3%BC%E6%99%B6%E7%89%87",
-    "timestamp": "2026-12-23T14:30:52.697Z",
     "strategy": ".content-card__main"
   }
 ];
