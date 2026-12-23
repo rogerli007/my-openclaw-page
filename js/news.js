@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T02:35:47.989Z
+// Last updated: 2026-12-23T03:21:28.090Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕前恒指飆600點重越20天線！騰訊阿里齊漲　科技股領航",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260729/1159204473038442496428561.png/dfdcGwvT5kP72FGbzWSUCqmRB3GVHh0BGtXntBrV57Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424976/%E8%81%96%E8%AA%95%E5%89%8D%E6%81%92%E6%8C%87%E9%A3%86600%E9%BB%9E%E9%87%8D%E8%B6%8A20%E5%A4%A9%E7%B7%9A-%E9%A8%B0%E8%A8%8A%E9%98%BF%E9%87%8C%E9%BD%8A%E6%BC%B2-%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%88%AA",
+    "timestamp": "2026-12-23T03:21:28.090Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本酒店5禁忌｜退房亂棄垃圾最高罰$50萬 舊鞋都唔得！教3招避雷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261018/1188280209007185920271938.jpeg/ataQextGwA0V5C7zbNP2ezG6vt7enBkXDI1F7gyNRe4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424889/%E6%9D%B1%E4%BA%AC%E8%A8%BA%E6%89%80%E8%A9%A2%E5%95%8F%E6%B1%82%E9%86%AB%E4%B8%AD%E5%9C%8B%E5%B0%91%E5%B9%B4-%E6%9C%83%E5%90%A6%E6%8F%92%E9%9A%8A-%E9%AC%A7%E4%BA%8B-%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%B6%89%E6%AD%A7%E8%A6%96",
     "timestamp": "2026-12-22T20:45:14.798Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "胡塞武裝：也門薩那遭空襲至少18死　已還擊沙特多個目標報復",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212256428065034240174056.jpeg/z6JkR4GPglH6uHMo7KyS2WAHLaQTfug_V7Ulj1e1JY8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424887/%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D-%E4%B9%9F%E9%96%80%E8%96%A9%E9%82%A3%E9%81%AD%E7%A9%BA%E8%A5%B2%E8%87%B3%E5%B0%9118%E6%AD%BB-%E5%B7%B2%E9%82%84%E6%93%8A%E6%B2%99%E7%89%B9%E5%A4%9A%E5%80%8B%E7%9B%AE%E6%A8%99%E5%A0%B1%E5%BE%A9",
-    "timestamp": "2026-12-22T20:30:08.064Z",
     "strategy": ".content-card__main"
   }
 ];
