@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T19:45:09.816Z
+// Last updated: 2026-12-24T19:59:09.073Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
+    "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
+    "timestamp": "2026-12-24T19:59:09.073Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260831/1171109228132175872483092.jpeg/74ilyBTyFenDnNO54bM2a-nqTi3PcChjt1WeLLdVniw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425614/%E9%9F%93%E5%9C%8B%E7%B5%B1%E4%B8%80%E6%95%99%E9%A0%98%E8%A2%96%E9%9F%93%E9%B6%B4%E5%AD%90%E5%88%A4%E5%9B%9A28%E5%80%8B%E6%9C%88-%E6%B6%89%E8%B3%84%E8%B3%82%E9%87%91%E5%BB%BA%E5%B8%8C%E6%94%BF%E6%95%99%E5%8B%BE%E7%B5%90%E7%BD%AA%E6%88%90",
     "timestamp": "2026-12-24T13:45:09.345Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "印尼客機起飛10分鐘機艙起火　撲滅復燃急折返　幸逾百乘客無恙",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212822133818789888085479.jpeg/z4UzcwZuN3Fk9QNW0eaqz-6cr8T1sxFK7n2mce59pnE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425580/%E5%8D%B0%E5%B0%BC%E5%AE%A2%E6%A9%9F%E8%B5%B7%E9%A3%9B10%E5%88%86%E9%90%98%E6%A9%9F%E8%89%99%E8%B5%B7%E7%81%AB-%E6%92%B2%E6%BB%85%E5%BE%A9%E7%87%83%E6%80%A5%E6%8A%98%E8%BF%94-%E5%B9%B8%E9%80%BE%E7%99%BE%E4%B9%98%E5%AE%A2%E7%84%A1%E6%81%99",
-    "timestamp": "2026-12-24T13:19:09.980Z",
     "strategy": ".content-card__main"
   }
 ];
