@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-23T23:58:59.704Z
+// Last updated: 2026-12-24T00:33:57.538Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台北劏房月租6666新台幣被嘲似棺材　網民想約看房　原因全網爆笑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212562380614012928340951.png/3kfosIn4fmIQBsBadfITm5BYl7GsGAYVO3S2fTt0tn0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425257/%E5%8F%B0%E5%8C%97%E5%8A%8F%E6%88%BF%E6%9C%88%E7%A7%9F6666%E6%96%B0%E5%8F%B0%E5%B9%A3%E8%A2%AB%E5%98%B2%E4%BC%BC%E6%A3%BA%E6%9D%90-%E7%B6%B2%E6%B0%91%E6%83%B3%E7%B4%84%E7%9C%8B%E6%88%BF-%E5%8E%9F%E5%9B%A0%E5%85%A8%E7%B6%B2%E7%88%86%E7%AC%91",
+    "timestamp": "2026-12-24T00:33:57.538Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "SpaceX曾升6%　傳2500億美元砸向英偉達　馬斯克算力野心有多大？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212592354549043200287059.jpeg/noCkuLNU3RgjGI-zA15yDz8bjh2wP73q4dU7lOHVO5Q",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425284/%E8%BB%8Acam-%E9%9D%92%E5%B6%BC%E5%B9%B9%E7%B7%9A%E8%B7%AF%E9%9D%A2%E7%AA%81%E6%9C%89%E8%BB%8A%E8%83%8E-%E9%90%B5%E9%A8%8E%E5%A3%AB%E4%B8%8B%E8%BB%8A%E6%90%AC%E8%B5%B0-cam%E8%BB%8A%E8%AD%B7%E8%88%AA%E5%90%8C%E7%8D%B2%E8%AE%9A",
     "timestamp": "2026-12-23T18:45:31.127Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜青嶼幹線路面突有車胎　鐵騎士下車搬走　Cam車護航同獲讚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212592354549043200287059.jpeg/noCkuLNU3RgjGI-zA15yDz8bjh2wP73q4dU7lOHVO5Q",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425284/%E8%BB%8Acam-%E9%9D%92%E5%B6%BC%E5%B9%B9%E7%B7%9A%E8%B7%AF%E9%9D%A2%E7%AA%81%E6%9C%89%E8%BB%8A%E8%83%8E-%E9%90%B5%E9%A8%8E%E5%A3%AB%E4%B8%8B%E8%BB%8A%E6%90%AC%E8%B5%B0-cam%E8%BB%8A%E8%AD%B7%E8%88%AA%E5%90%8C%E7%8D%B2%E8%AE%9A",
-    "timestamp": "2026-12-23T18:32:23.304Z",
     "strategy": ".content-card__main"
   }
 ];
