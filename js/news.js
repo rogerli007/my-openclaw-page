@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T02:22:35.551Z
+// Last updated: 2026-12-24T02:35:15.242Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "移民美國｜持回美證出境不再安全？部分綠卡申請者恐面臨10年禁入",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212503439104282624917854.jpeg/seVXvLDOtmS_yxRH7gnjULlVzVN1xBlvfmadCH5mnQg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425238/%E7%A7%BB%E6%B0%91%E7%BE%8E%E5%9C%8B-%E6%8C%81%E5%9B%9E%E7%BE%8E%E8%AD%89%E5%87%BA%E5%A2%83%E4%B8%8D%E5%86%8D%E5%AE%89%E5%85%A8-%E9%83%A8%E5%88%86%E7%B6%A0%E5%8D%A1%E7%94%B3%E8%AB%8B%E8%80%85%E6%81%90%E9%9D%A2%E8%87%A810%E5%B9%B4%E7%A6%81%E5%85%A5",
+    "timestamp": "2026-12-24T02:35:15.242Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "山西化工廠深夜爆炸釀2死5失聯　逾千人緊急疏散　恐隨時二次爆炸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425289/spacex%E8%A9%B3%E8%BF%B0%E7%83%8F%E5%85%8B%E8%98%AD%E6%98%9F%E9%8F%88%E9%99%90%E9%80%9F%E7%B6%93%E9%81%8E-%E8%B7%AF%E9%80%8F-%E7%82%BA%E8%AA%B0%E4%B8%8B%E4%BB%A4%E9%99%90%E9%80%9F%E6%8F%90%E4%BE%9B%E6%96%B0%E7%B7%9A%E7%B4%A2",
     "timestamp": "2026-12-23T20:19:24.302Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角51歲印傭屋內暈倒　當場不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212616525106647040917503.jpeg/N-fir_OPOGkCdbt-OXPaFMW5OZrKJnE5MH59aDB-fWg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425291/%E6%97%BA%E8%A7%9251%E6%AD%B2%E5%8D%B0%E5%82%AD%E5%B1%8B%E5%85%A7%E6%9A%88%E5%80%92-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-23T19:59:05.999Z",
     "strategy": ".content-card__main"
   }
 ];
