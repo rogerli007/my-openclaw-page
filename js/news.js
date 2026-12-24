@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T10:30:19.368Z
+// Last updated: 2026-12-24T10:46:42.636Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳奕迅錄音騷狂叫釋壓三錄《倒帶人生》　爆冇人畀Demo全畀MIRROR",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212828873968848896340871.jpeg/SAb2Uhbd77u4Uviax1FI6C-YRBR2k5FgUDHBllAxwZY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425567/%E9%99%B3%E5%A5%95%E8%BF%85%E9%8C%84%E9%9F%B3%E9%A8%B7%E7%8B%82%E5%8F%AB%E9%87%8B%E5%A3%93%E4%B8%89%E9%8C%84-%E5%80%92%E5%B8%B6%E4%BA%BA%E7%94%9F-%E7%88%86%E5%86%87%E4%BA%BA%E7%95%80demo%E5%85%A8%E7%95%80mirror",
+    "timestamp": "2026-12-24T10:46:42.636Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "孟加拉前總理逃亡印度2年　預定12.26回國　恐面臨死刑判決",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212609836181622784570893.jpeg/V-GiGeq-CgRX3Ist8CUqDA0PXLo-bhT_FNkkmy7ZJJs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425290/twins%E5%AE%8C%E9%A8%B7%E9%9A%8A%E8%96%AF%E7%89%87%E5%8F%AF%E6%A8%82%E6%9C%80%E6%83%B3%E5%81%9A%E5%BB%A2%E6%9F%B4-%E9%98%BFsa%E7%88%86100%E6%AD%B2%E5%AB%B2%E5%AB%B2%E7%9D%87%E8%B6%B3%E5%85%A8%E5%A0%B4%E5%86%87%E7%9E%93%E8%91%97",
     "timestamp": "2026-12-24T04:21:15.528Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內媒揭吃播暴利內幕：百萬粉絲網紅一條片叫價14萬　直播時薪10萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212726667210919936734501.jpeg/smp9y0xuAlpWPnEQmIniKrfguZ5CjjpTajXkt2o15Lc",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425362/%E5%85%A7%E5%AA%92%E6%8F%AD%E5%90%83%E6%92%AD%E6%9A%B4%E5%88%A9%E5%85%A7%E5%B9%95-%E7%99%BE%E8%90%AC%E7%B2%89%E7%B5%B2%E7%B6%B2%E7%B4%85%E4%B8%80%E6%A2%9D%E7%89%87%E5%8F%AB%E5%83%B914%E8%90%AC-%E7%9B%B4%E6%92%AD%E6%99%82%E8%96%AA10%E8%90%AC",
-    "timestamp": "2026-12-24T03:59:02.136Z",
     "strategy": ".content-card__main"
   }
 ];
