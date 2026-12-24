@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T07:45:19.911Z
+// Last updated: 2026-12-24T07:58:57.529Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "粉嶺安居街汽車充電站冒煙　濃煙湧出馬路　消防趕至救援｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212794813175304192851674.jpeg/lxjoeHJU0i09IWq4r4F0Q63p0O14GrQoFMHKQhTBykI",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425528/%E7%B2%89%E5%B6%BA%E5%AE%89%E5%B1%85%E8%A1%97%E6%B1%BD%E8%BB%8A%E5%85%85%E9%9B%BB%E7%AB%99%E5%86%92%E7%85%99-%E6%BF%83%E7%85%99%E6%B9%A7%E5%87%BA%E9%A6%AC%E8%B7%AF-%E6%B6%88%E9%98%B2%E8%B6%95%E8%87%B3%E6%95%91%E6%8F%B4-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-24T07:58:57.529Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港大學站扶手電梯偷拍少女裙底　工程師認罪被判120小時社服令",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212511021873238016580123.png/LfntRJ-sKxmVfIHC3_t7HdL9Sys2ixv8LY4ROC2OETg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425240/%E4%B8%AD-120%E8%90%AC%E6%B3%A2%E9%A3%9B%E6%85%98%E9%81%AD%E7%85%99%E9%A0%AD%E7%87%92%E6%AF%80-%E6%B8%AF%E7%94%B7%E5%B4%A9%E6%BD%B0%E6%B1%82%E6%95%91-%E7%A8%B1%E5%8F%96%E5%BE%97%E6%B4%BE%E5%BD%A9-%E5%BF%83%E9%83%BD%E5%A5%BD%E6%94%B0",
     "timestamp": "2026-12-24T01:20:17.554Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「退一轉身進三」變退四：萬斯被笑死　背後是美國政治壞死？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211751181966118912683794.jpeg/MFIRvRktbfvkJZ7cLoUmEnrgPrPoNADLimZOn4pmTp8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60425296/%E9%80%80%E4%B8%80%E8%BD%89%E8%BA%AB%E9%80%B2%E4%B8%89-%E8%AE%8A%E9%80%80%E5%9B%9B-%E8%90%AC%E6%96%AF%E8%A2%AB%E7%AC%91%E6%AD%BB-%E8%83%8C%E5%BE%8C%E6%98%AF%E7%BE%8E%E5%9C%8B%E6%94%BF%E6%B2%BB%E5%A3%9E%E6%AD%BB",
-    "timestamp": "2026-12-24T00:55:02.036Z",
     "strategy": ".content-card__main"
   }
 ];
