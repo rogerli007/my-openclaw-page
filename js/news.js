@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T16:20:26.922Z
+// Last updated: 2026-12-24T16:45:08.434Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "平安夜｜中環蘭桂坊人頭湧　酒吧生意按年升30%　延長營業至清晨",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212928563821416448195642.jpeg/EJuO5gj42RFmMJOUYczA2neMqHQbj71rSlu1OW9btTk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425654/%E5%B9%B3%E5%AE%89%E5%A4%9C-%E4%B8%AD%E7%92%B0%E8%98%AD%E6%A1%82%E5%9D%8A%E4%BA%BA%E9%A0%AD%E6%B9%A7-%E9%85%92%E5%90%A7%E7%94%9F%E6%84%8F%E6%8C%89%E5%B9%B4%E5%8D%8730-%E5%BB%B6%E9%95%B7%E7%87%9F%E6%A5%AD%E8%87%B3%E6%B8%85%E6%99%A8",
+    "timestamp": "2026-12-24T16:45:08.434Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "白牌車司機社交平台招客　香港返內地　警平安夜展開行動扣留3車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212841283014365184854267.jpeg/4Kb571tcqh3a83n9dyeiTO__qd5hEgp21bN9o9WzfaM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425619/%E6%97%85%E7%9B%A3%E5%B1%80%E6%B5%B7%E9%97%9C%E5%85%A5%E5%A2%83%E8%99%95%E8%81%96%E8%AA%95%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95-%E5%B7%A1%E6%9F%A5%E5%85%A7%E5%9C%B0%E5%85%A5%E5%A2%83%E6%97%85%E8%A1%8C%E5%9C%98%E7%A2%BA%E4%BF%9D%E6%97%85%E5%AE%A2%E6%AC%8A%E7%9B%8A",
     "timestamp": "2026-12-24T10:59:46.803Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳奕迅錄音騷狂叫釋壓三錄《倒帶人生》　爆冇人畀Demo全畀MIRROR",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212828873968848896340871.jpeg/SAb2Uhbd77u4Uviax1FI6C-YRBR2k5FgUDHBllAxwZY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425567/%E9%99%B3%E5%A5%95%E8%BF%85%E9%8C%84%E9%9F%B3%E9%A8%B7%E7%8B%82%E5%8F%AB%E9%87%8B%E5%A3%93%E4%B8%89%E9%8C%84-%E5%80%92%E5%B8%B6%E4%BA%BA%E7%94%9F-%E7%88%86%E5%86%87%E4%BA%BA%E7%95%80demo%E5%85%A8%E7%95%80mirror",
-    "timestamp": "2026-12-24T10:46:42.636Z",
     "strategy": ".content-card__main"
   }
 ];
