@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T20:58:57.202Z
+// Last updated: 2026-12-24T21:18:07.179Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "剛果民主共和國暴雨成災　至少115人死亡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+    "timestamp": "2026-12-24T21:18:07.179Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212878370178600960602978.jpeg/wx2A_q-rk_bw4WB7IWddfKmySSSZSX1kvet6Wb3relk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425595/%E9%9C%8D%E6%B1%B6%E5%B8%8Cmani%E8%88%87%E5%A5%B3%E5%85%92%E7%9D%87%E6%BC%94%E5%94%B1%E6%9C%83%E4%BA%92%E5%8B%95%E6%9B%9D%E5%85%89-%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B315%E6%AD%B2%E5%B7%B2%E9%AB%98%E9%81%8Etwins",
     "timestamp": "2026-12-24T15:19:23.892Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "南極小島自製薑餅船屋　聖誕籌演耶穌誕生劇給千隻企鵝看",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251206/1074121574132486144102539.jpeg/C2nadd4FDgnd-fJ_fti5DoWZcWqQl0emG0pDohtKQ6I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425634/%E5%8D%97%E6%A5%B5%E5%B0%8F%E5%B3%B6%E8%87%AA%E8%A3%BD%E8%96%91%E9%A4%85%E8%88%B9%E5%B1%8B-%E8%81%96%E8%AA%95%E7%B1%8C%E6%BC%94%E8%80%B6%E7%A9%8C%E8%AA%95%E7%94%9F%E5%8A%87%E7%B5%A6%E5%8D%83%E9%9A%BB%E4%BC%81%E9%B5%9D%E7%9C%8B",
-    "timestamp": "2026-12-24T14:58:57.496Z",
     "strategy": ".content-card__main"
   }
 ];
