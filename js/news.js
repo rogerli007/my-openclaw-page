@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T01:47:42.118Z
+// Last updated: 2026-12-24T02:22:35.551Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "山西化工廠深夜爆炸釀2死5失聯　逾千人緊急疏散　恐隨時二次爆炸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212707404848828416263195.jpeg/JNmZW4748YWyYUgMPwp36O4FtvYx1_0wWEFdplhBXaY",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425313/%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%BB%A0%E6%B7%B1%E5%A4%9C%E7%88%86%E7%82%B8%E9%87%802%E6%AD%BB5%E5%A4%B1%E8%81%AF-%E9%80%BE%E5%8D%83%E4%BA%BA%E7%B7%8A%E6%80%A5%E7%96%8F%E6%95%A3-%E6%81%90%E9%9A%A8%E6%99%82%E4%BA%8C%E6%AC%A1%E7%88%86%E7%82%B8",
+    "timestamp": "2026-12-24T02:22:35.551Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "工展會2026｜12大$1優惠！鮑魚福袋/大閘蟹/牛丸+免費入場方法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212616525106647040917503.jpeg/N-fir_OPOGkCdbt-OXPaFMW5OZrKJnE5MH59aDB-fWg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425291/%E6%97%BA%E8%A7%9251%E6%AD%B2%E5%8D%B0%E5%82%AD%E5%B1%8B%E5%85%A7%E6%9A%88%E5%80%92-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-23T19:59:05.999Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒憑《潛行狙擊》同性角色彈起：把角色比喻成愛犬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211017827847245824785931.jpeg/CiP3rlMf0mlz6H7yueiiGCUxbSxqPe8185e4QfOXuEE",
-    "url": "https://www.hk01.com/01TV/60423773/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%91-%E6%BD%9B%E8%A1%8C%E7%8B%99%E6%93%8A-%E5%90%8C%E6%80%A7%E8%A7%92%E8%89%B2%E5%BD%88%E8%B5%B7-%E6%8A%8A%E8%A7%92%E8%89%B2%E6%AF%94%E5%96%BB%E6%88%90%E6%84%9B%E7%8A%AC",
-    "timestamp": "2026-12-23T19:45:08.559Z",
     "strategy": ".content-card__main"
   }
 ];
