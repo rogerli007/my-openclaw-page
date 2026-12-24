@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T23:18:27.200Z
+// Last updated: 2026-12-24T23:44:57.687Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本神奈川縣4.3級地震　東京等地震感明顯",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213035470175342592863742.png/H-drLT4ZVXHaQU0BZh3DycPpR1fNbriB7fThkO304ZA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425674/%E6%97%A5%E6%9C%AC%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%B8%A34-3%E7%B4%9A%E5%9C%B0%E9%9C%87-%E6%9D%B1%E4%BA%AC%E7%AD%89%E5%9C%B0%E9%9C%87%E6%84%9F%E6%98%8E%E9%A1%AF",
+    "timestamp": "2026-12-24T23:44:57.687Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "現實版《逃》！比利時2男犯鋸鐵欄綁床單越獄　經典方法成功逃脫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207652424718749696760459.jpeg/KNFDshprPLnoFwab7fNmP426E71pFIKmfYaKLn2Gii4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425663/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%81%A5%E4%BF%9D%E9%9B%86%E5%9C%98%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E7%B4%84110%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99%E6%81%90%E5%A4%96%E6%B3%84",
     "timestamp": "2026-12-24T17:45:13.033Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄烏聖誕停火互控違規　澤連斯基倡三輪停火「不間斷」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212936749689344000247506.jpeg/gdY4nlR5u4BxXWUikJEv2X-4SdZlLI1XE0trgBNLa4A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425660/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BC%AA%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%96%93%E6%96%B7",
-    "timestamp": "2026-12-24T17:29:32.295Z",
     "strategy": ".content-card__main"
   }
 ];
