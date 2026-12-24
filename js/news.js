@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T00:33:57.538Z
+// Last updated: 2026-12-24T00:55:02.036Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「退一轉身進三」變退四：萬斯被笑死　背後是美國政治壞死？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211751181966118912683794.jpeg/MFIRvRktbfvkJZ7cLoUmEnrgPrPoNADLimZOn4pmTp8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60425296/%E9%80%80%E4%B8%80%E8%BD%89%E8%BA%AB%E9%80%B2%E4%B8%89-%E8%AE%8A%E9%80%80%E5%9B%9B-%E8%90%AC%E6%96%AF%E8%A2%AB%E7%AC%91%E6%AD%BB-%E8%83%8C%E5%BE%8C%E6%98%AF%E7%BE%8E%E5%9C%8B%E6%94%BF%E6%B2%BB%E5%A3%9E%E6%AD%BB",
+    "timestamp": "2026-12-24T00:55:02.036Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台北劏房月租6666新台幣被嘲似棺材　網民想約看房　原因全網爆笑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211017827847245824785931.jpeg/CiP3rlMf0mlz6H7yueiiGCUxbSxqPe8185e4QfOXuEE",
     "url": "https://www.hk01.com/01TV/60423773/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%91-%E6%BD%9B%E8%A1%8C%E7%8B%99%E6%93%8A-%E5%90%8C%E6%80%A7%E8%A7%92%E8%89%B2%E5%BD%88%E8%B5%B7-%E6%8A%8A%E8%A7%92%E8%89%B2%E6%AF%94%E5%96%BB%E6%88%90%E6%84%9B%E7%8A%AC",
     "timestamp": "2026-12-23T19:18:18.696Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜青嶼幹線路面突有車胎　鐵騎士下車搬走　Cam車護航同獲讚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212592354549043200287059.jpeg/noCkuLNU3RgjGI-zA15yDz8bjh2wP73q4dU7lOHVO5Q",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425284/%E8%BB%8Acam-%E9%9D%92%E5%B6%BC%E5%B9%B9%E7%B7%9A%E8%B7%AF%E9%9D%A2%E7%AA%81%E6%9C%89%E8%BB%8A%E8%83%8E-%E9%90%B5%E9%A8%8E%E5%A3%AB%E4%B8%8B%E8%BB%8A%E6%90%AC%E8%B5%B0-cam%E8%BB%8A%E8%AD%B7%E8%88%AA%E5%90%8C%E7%8D%B2%E8%AE%9A",
-    "timestamp": "2026-12-23T18:45:31.127Z",
     "strategy": ".content-card__main"
   }
 ];
