@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T04:21:15.528Z
+// Last updated: 2026-12-24T04:32:15.031Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Costco三文魚拉絲黏液嚇壞網民！營養師警告吃錯恐中毒+4招辨變質",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212713423326941184673185.jpeg/misW-qFjJcL1HB64_GkwpicfZKoEv4-JdSc2b3UnNm8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60424678/costco%E4%B8%89%E6%96%87%E9%AD%9A%E6%8B%89%E7%B5%B2%E9%BB%8F%E6%B6%B2%E5%9A%87%E5%A3%9E%E7%B6%B2%E6%B0%91-%E7%87%9F%E9%A4%8A%E5%B8%AB%E8%AD%A6%E5%91%8A%E5%90%83%E9%8C%AF%E6%81%90%E4%B8%AD%E6%AF%92-4%E6%8B%9B%E8%BE%A8%E8%AE%8A%E8%B3%AA",
+    "timestamp": "2026-12-24T04:32:15.031Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Twins完騷隊薯片可樂最想做廢柴　阿Sa爆100歲嫲嫲睇足全場冇瞓著",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212651918048890880340621.jpeg/uhgrZYG_b8t3HF5c1X5-cMqOlvJSHGkWFDYrFBQ2KxQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425279/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%BA%AB%E6%9A%96%E6%9C%80%E9%AB%9823%E5%BA%A6-%E6%98%8E%E8%BF%8E%E5%86%B7%E9%8B%92%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
     "timestamp": "2026-12-23T22:29:41.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夏蘭特聖誕節赴老人院探訪　簽名唔識串Barbara笑死婦人｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212563913124614144793621.jpeg/znZLi3uk0oWQIleoynm_rvdnzpjVdCRZWIkl_liJJf4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425273/%E5%A4%8F%E8%98%AD%E7%89%B9%E8%81%96%E8%AA%95%E7%AF%80%E8%B5%B4%E8%80%81%E4%BA%BA%E9%99%A2%E6%8E%A2%E8%A8%AA-%E7%B0%BD%E5%90%8D%E5%94%94%E8%AD%98%E4%B8%B2barbara%E7%AC%91%E6%AD%BB%E5%A9%A6%E4%BA%BA-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-23T22:18:36.779Z",
     "strategy": ".content-card__main"
   }
 ];
