@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T14:58:57.496Z
+// Last updated: 2026-12-24T15:19:23.892Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "霍汶希Mani與女兒睇演唱會互動曝光　星味十足15歲已高過Twins",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212878370178600960602978.jpeg/wx2A_q-rk_bw4WB7IWddfKmySSSZSX1kvet6Wb3relk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425595/%E9%9C%8D%E6%B1%B6%E5%B8%8Cmani%E8%88%87%E5%A5%B3%E5%85%92%E7%9D%87%E6%BC%94%E5%94%B1%E6%9C%83%E4%BA%92%E5%8B%95%E6%9B%9D%E5%85%89-%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B315%E6%AD%B2%E5%B7%B2%E9%AB%98%E9%81%8Etwins",
+    "timestamp": "2026-12-24T15:19:23.892Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "南極小島自製薑餅船屋　聖誕籌演耶穌誕生劇給千隻企鵝看",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212432666956140544415089.jpeg/96nHlzsZteDbFpK3RzOZG1bO42h2ADggZ-ReOGfkXjg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425001/%E6%B8%9B1%E6%96%A4%E7%8D%8E500-%E6%B7%B1%E5%9C%B3%E5%85%AC%E5%8F%B8%E8%BE%A6%E6%B8%9B%E8%82%A5%E5%A4%A7%E8%B3%BD-80%E5%BE%8C%E5%93%A1%E5%B7%A5%E7%8B%82%E6%B8%9B26%E5%85%AC%E6%96%A4%E6%8D%A7%E8%B5%B02-8%E8%90%AC",
     "timestamp": "2026-12-24T09:45:43.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "粉嶺安居街充電站冒煙｜疑電動車充電時冒出濃煙　初步不涉充電樁",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212817461137641472319765.jpeg/aHKJB2bFFxTYBUW__Pr8k2f65Ecv7xof4Cs2V8UrNlc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425575/%E7%B2%89%E5%B6%BA%E5%AE%89%E5%B1%85%E8%A1%97%E5%85%85%E9%9B%BB%E7%AB%99%E5%86%92%E7%85%99-%E7%96%91%E9%9B%BB%E5%8B%95%E8%BB%8A%E5%85%85%E9%9B%BB%E6%99%82%E5%86%92%E5%87%BA%E6%BF%83%E7%85%99-%E5%88%9D%E6%AD%A5%E4%B8%8D%E6%B6%89%E5%85%85%E9%9B%BB%E6%A8%81",
-    "timestamp": "2026-12-24T09:20:15.792Z",
     "strategy": ".content-card__main"
   }
 ];
