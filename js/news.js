@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T15:30:34.483Z
+// Last updated: 2026-12-24T15:45:26.860Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "流感｜東華三院黃大仙醫院再多一名54歲病人染甲流　累計8人中招",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211779542922825728507316.jpeg/drGlzns75hJujdGtvSZUJXNI7RffE6F069OurevTrq0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425636/%E6%B5%81%E6%84%9F-%E6%9D%B1%E8%8F%AF%E4%B8%89%E9%99%A2%E9%BB%83%E5%A4%A7%E4%BB%99%E9%86%AB%E9%99%A2%E5%86%8D%E5%A4%9A%E4%B8%80%E5%90%8D54%E6%AD%B2%E7%97%85%E4%BA%BA%E6%9F%93%E7%94%B2%E6%B5%81-%E7%B4%AF%E8%A8%888%E4%BA%BA%E4%B8%AD%E6%8B%9B",
+    "timestamp": "2026-12-24T15:45:26.860Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "霍汶希Mani與女兒睇演唱會互動曝光　星味十足15歲已高過Twins",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212750991108083712295387.jpeg/Rf4pp2J9dC1hXnwSJn34PSCM5x8JiGZSFi5wdBYucHQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425205/%E6%B8%AF%E9%90%B5%E5%A5%B3%E8%B6%95%E8%80%83%E8%A9%A6%E9%9A%AA%E6%9A%88%E5%80%92-%E6%84%9F%E6%BF%80%E4%B9%98%E5%AE%A2%E4%BC%B8%E6%8F%B4%E6%89%8B%E5%B9%AB%E5%8F%AC%E8%BB%8A%E8%B5%B4%E8%A9%A6%E5%A0%B4-%E6%9C%AC%E5%B0%8A%E7%95%99%E8%A8%80%E8%B6%85%E6%9A%96",
     "timestamp": "2026-12-24T10:19:07.495Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國擬對歐洲出口3527億液化天然氣　搶下俄羅斯能源大單",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250728/1026312978653777920049528.jpeg/QBGYj_bqQlEK3BSg1bhaG1KfJ04TLdUXN-ZJsDfmSbA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425553/%E7%BE%8E%E5%9C%8B%E6%93%AC%E5%B0%8D%E6%AD%90%E6%B4%B2%E5%87%BA%E5%8F%A33527%E5%84%84%E6%B6%B2%E5%8C%96%E5%A4%A9%E7%84%B6%E6%B0%A3-%E6%90%B6%E4%B8%8B%E4%BF%84%E7%BE%85%E6%96%AF%E8%83%BD%E6%BA%90%E5%A4%A7%E5%96%AE",
-    "timestamp": "2026-12-24T09:59:16.730Z",
     "strategy": ".content-card__main"
   }
 ];
