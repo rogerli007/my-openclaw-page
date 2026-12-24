@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T12:23:11.810Z
+// Last updated: 2026-12-24T12:37:36.755Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212866579595792384540198.jpeg/GJZv4KrGi8aP7M7q17XQ-xRr_YuS1Z_RsAaHIrAGhyI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425625/%E9%8D%BE%E5%98%89%E6%AC%A3%E5%90%A6%E8%AA%8D%E5%80%9F%E9%87%8D%E6%8F%90%E8%88%8A%E6%84%9B%E4%BC%8D%E5%85%81%E9%BE%8D%E6%83%85%E5%8F%B2%E8%B0%B7%E9%8A%B7%E9%87%8F-%E9%9C%B8%E6%B0%A3%E5%B0%81%E5%8F%A3-%E4%BB%A5%E5%BE%8C%E5%94%94%E6%9C%83%E5%86%8D%E7%AD%94",
+    "timestamp": "2026-12-24T12:37:36.755Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "平安夜｜啟德郵輪碼頭嘉年華愈夜愈多人　半百狗狗睇住海景慶聖誕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212772696077635584824361.png/96VxOWqD0LtIZwo2Rd4KIyVM-fP3m9RUVZeG01WXhtM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425464/%E5%A4%A7s%E7%94%9F%E5%89%8D%E8%B1%AA%E5%AE%85%E8%B3%A3%E5%87%BA-%E8%B3%BC%E5%85%A510%E5%B9%B4%E8%99%A7500%E8%90%AC%E6%88%90%E4%BA%A4-%E5%85%B7%E4%BF%8A%E6%9B%84%E8%88%872%E5%AD%90%E5%A5%B3%E5%AE%8C%E6%88%90%E8%BD%89%E6%89%8B",
     "timestamp": "2026-12-24T06:51:27.492Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港女生飛越南直擊機艙老鼠　搭機防盜6招　行李拉鏈靠牆擺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212773686977761280512093.jpeg/yl5NxIoxF5mtnUgg3FFHmB8POJdJ-nFITBbuIEwW7iA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60425364/%E9%A6%99%E6%B8%AF%E5%A5%B3%E7%94%9F%E9%A3%9B%E8%B6%8A%E5%8D%97%E7%9B%B4%E6%93%8A%E6%A9%9F%E8%89%99%E8%80%81%E9%BC%A0-%E6%90%AD%E6%A9%9F%E9%98%B2%E7%9B%9C6%E6%8B%9B-%E8%A1%8C%E6%9D%8E%E6%8B%89%E9%8F%88%E9%9D%A0%E7%89%86%E6%93%BA",
-    "timestamp": "2026-12-24T06:26:00.466Z",
     "strategy": ".content-card__main"
   }
 ];
