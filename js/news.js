@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T17:29:32.295Z
+// Last updated: 2026-12-24T17:45:13.033Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新加坡國立健保集團系統遭入侵　約110萬人資料恐外泄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207652424718749696760459.jpeg/KNFDshprPLnoFwab7fNmP426E71pFIKmfYaKLn2Gii4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425663/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%81%A5%E4%BF%9D%E9%9B%86%E5%9C%98%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E7%B4%84110%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99%E6%81%90%E5%A4%96%E6%B3%84",
+    "timestamp": "2026-12-24T17:45:13.033Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏聖誕停火互控違規　澤連斯基倡三輪停火「不間斷」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212835271771426816186937.jpeg/dTWKqLBCT65j8BrP-p-Ck9hSxxXQGGR-z9MTn8_TE58?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425602/coffee%E6%9E%97%E8%8A%8A%E5%A6%A4%E9%98%B2%E5%AF%92%E8%83%8C%E5%B8%B6%E9%81%AD%E7%8B%99%E6%93%8A%E5%BE%8C-kol%E5%86%8D%E5%87%BA%E7%89%87%E8%AA%8D%E5%91%83%E6%B5%81%E9%87%8F-%E6%94%9E%E4%BD%A0%E5%81%9A%E7%82%AE%E7%81%B0",
     "timestamp": "2026-12-24T11:45:11.514Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "江美儀被問《一個好人》「假善心」風波　堅決拒談：要講嘅嘢講晒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212839038868787200487109.jpeg/LUJoSbmqOOBMIcTPXeFTopAIGQsxzroBFNl0ay7ZdGs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425618/%E6%B1%9F%E7%BE%8E%E5%84%80%E8%A2%AB%E5%95%8F-%E4%B8%80%E5%80%8B%E5%A5%BD%E4%BA%BA-%E5%81%87%E5%96%84%E5%BF%83-%E9%A2%A8%E6%B3%A2-%E5%A0%85%E6%B1%BA%E6%8B%92%E8%AB%87-%E8%A6%81%E8%AC%9B%E5%98%85%E5%98%A2%E8%AC%9B%E6%99%92",
-    "timestamp": "2026-12-24T11:29:29.941Z",
     "strategy": ".content-card__main"
   }
 ];
