@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T13:19:09.980Z
+// Last updated: 2026-12-24T13:45:09.345Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓國統一教領袖韓鶴子判囚28個月　涉賄賂金建希政教勾結罪成",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260831/1171109228132175872483092.jpeg/74ilyBTyFenDnNO54bM2a-nqTi3PcChjt1WeLLdVniw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425614/%E9%9F%93%E5%9C%8B%E7%B5%B1%E4%B8%80%E6%95%99%E9%A0%98%E8%A2%96%E9%9F%93%E9%B6%B4%E5%AD%90%E5%88%A4%E5%9B%9A28%E5%80%8B%E6%9C%88-%E6%B6%89%E8%B3%84%E8%B3%82%E9%87%91%E5%BB%BA%E5%B8%8C%E6%94%BF%E6%95%99%E5%8B%BE%E7%B5%90%E7%BD%AA%E6%88%90",
+    "timestamp": "2026-12-24T13:45:09.345Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "印尼客機起飛10分鐘機艙起火　撲滅復燃急折返　幸逾百乘客無恙",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212773500331233280124756.jpeg/clkuNG86_kwchP8bjGxv01xHOvr54eCr3ercpt3q3KY?v=w1920r16_9",
     "url": "https://www.hk01.com/Jumper/60425405/%E6%9D%9C%E8%98%AD%E7%89%B9%E9%81%ADnike%E8%A7%A3%E7%B4%84%E9%A6%96%E6%88%B0%E4%BB%8D%E7%A9%BFkd19-%E8%B3%BD%E5%BE%8C%E6%84%9F%E8%A8%80-%E6%83%B3%E7%B9%BC%E7%BA%8C%E5%90%88%E4%BD%9C-%E7%B1%83%E7%90%83%E7%86%B1%E8%A9%B1",
     "timestamp": "2026-12-24T08:22:26.570Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "粉嶺安居街汽車充電站冒煙　濃煙湧出馬路　消防趕至救援｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212794813175304192851674.jpeg/lxjoeHJU0i09IWq4r4F0Q63p0O14GrQoFMHKQhTBykI",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425528/%E7%B2%89%E5%B6%BA%E5%AE%89%E5%B1%85%E8%A1%97%E6%B1%BD%E8%BB%8A%E5%85%85%E9%9B%BB%E7%AB%99%E5%86%92%E7%85%99-%E6%BF%83%E7%85%99%E6%B9%A7%E5%87%BA%E9%A6%AC%E8%B7%AF-%E6%B6%88%E9%98%B2%E8%B6%95%E8%87%B3%E6%95%91%E6%8F%B4-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-24T07:58:57.529Z",
     "strategy": ".content-card__main"
   }
 ];
