@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T08:35:18.135Z
+// Last updated: 2026-12-24T08:59:02.354Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "乒乓全國錦標賽｜蒯曼單屆4冠成女將首人 感言：今年雖疲憊但充實",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212790718456664064936842.jpeg/4T5kdxpdhQTu4LpsId_OnzdQWI37kiLBCXAkSglwJEo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60425484/%E4%B9%92%E4%B9%93%E5%85%A8%E5%9C%8B%E9%8C%A6%E6%A8%99%E8%B3%BD-%E8%92%AF%E6%9B%BC%E5%96%AE%E5%B1%864%E5%86%A0%E6%88%90%E5%A5%B3%E5%B0%87%E9%A6%96%E4%BA%BA-%E6%84%9F%E8%A8%80-%E4%BB%8A%E5%B9%B4%E9%9B%96%E7%96%B2%E6%86%8A%E4%BD%86%E5%85%85%E5%AF%A6",
+    "timestamp": "2026-12-24T08:59:02.354Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警拘119人涉$1.2億騙款　另揭「紫外光燈驗飛」高仿演唱會門票黨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212503439104282624917854.jpeg/seVXvLDOtmS_yxRH7gnjULlVzVN1xBlvfmadCH5mnQg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425238/%E7%A7%BB%E6%B0%91%E7%BE%8E%E5%9C%8B-%E6%8C%81%E5%9B%9E%E7%BE%8E%E8%AD%89%E5%87%BA%E5%A2%83%E4%B8%8D%E5%86%8D%E5%AE%89%E5%85%A8-%E9%83%A8%E5%88%86%E7%B6%A0%E5%8D%A1%E7%94%B3%E8%AB%8B%E8%80%85%E6%81%90%E9%9D%A2%E8%87%A810%E5%B9%B4%E7%A6%81%E5%85%A5",
     "timestamp": "2026-12-24T02:35:15.242Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "山西化工廠深夜爆炸釀2死5失聯　逾千人緊急疏散　恐隨時二次爆炸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212707404848828416263195.jpeg/JNmZW4748YWyYUgMPwp36O4FtvYx1_0wWEFdplhBXaY",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425313/%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%BB%A0%E6%B7%B1%E5%A4%9C%E7%88%86%E7%82%B8%E9%87%802%E6%AD%BB5%E5%A4%B1%E8%81%AF-%E9%80%BE%E5%8D%83%E4%BA%BA%E7%B7%8A%E6%80%A5%E7%96%8F%E6%95%A3-%E6%81%90%E9%9A%A8%E6%99%82%E4%BA%8C%E6%AC%A1%E7%88%86%E7%82%B8",
-    "timestamp": "2026-12-24T02:22:35.551Z",
     "strategy": ".content-card__main"
   }
 ];
