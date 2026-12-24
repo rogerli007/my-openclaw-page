@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T08:59:02.354Z
+// Last updated: 2026-12-24T09:20:15.792Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "粉嶺安居街充電站冒煙｜疑電動車充電時冒出濃煙　初步不涉充電樁",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212817461137641472319765.jpeg/aHKJB2bFFxTYBUW__Pr8k2f65Ecv7xof4Cs2V8UrNlc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425575/%E7%B2%89%E5%B6%BA%E5%AE%89%E5%B1%85%E8%A1%97%E5%85%85%E9%9B%BB%E7%AB%99%E5%86%92%E7%85%99-%E7%96%91%E9%9B%BB%E5%8B%95%E8%BB%8A%E5%85%85%E9%9B%BB%E6%99%82%E5%86%92%E5%87%BA%E6%BF%83%E7%85%99-%E5%88%9D%E6%AD%A5%E4%B8%8D%E6%B6%89%E5%85%85%E9%9B%BB%E6%A8%81",
+    "timestamp": "2026-12-24T09:20:15.792Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "乒乓全國錦標賽｜蒯曼單屆4冠成女將首人 感言：今年雖疲憊但充實",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212722805452312576954207.jpeg/adp__89NLc_LTuyFk6bVs9z1bNffb9BqkpU2EpKVNhI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425357/%E5%A4%96%E8%B3%A3%E7%85%B2%E4%BB%94%E9%A3%AF%E8%B5%B7%E7%81%AB-%E5%A4%A7%E5%BF%AB%E6%B4%BB-%E5%88%86%E5%BA%97%E6%9C%AA%E6%9C%89%E5%A6%A5%E5%96%84%E9%99%8D%E6%BA%AB-%E8%A6%81%E6%B1%82%E5%85%A8%E7%B7%9A%E5%8A%A0%E5%BC%B7%E6%8A%8A%E9%97%9C",
     "timestamp": "2026-12-24T02:59:00.885Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "移民美國｜持回美證出境不再安全？部分綠卡申請者恐面臨10年禁入",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212503439104282624917854.jpeg/seVXvLDOtmS_yxRH7gnjULlVzVN1xBlvfmadCH5mnQg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425238/%E7%A7%BB%E6%B0%91%E7%BE%8E%E5%9C%8B-%E6%8C%81%E5%9B%9E%E7%BE%8E%E8%AD%89%E5%87%BA%E5%A2%83%E4%B8%8D%E5%86%8D%E5%AE%89%E5%85%A8-%E9%83%A8%E5%88%86%E7%B6%A0%E5%8D%A1%E7%94%B3%E8%AB%8B%E8%80%85%E6%81%90%E9%9D%A2%E8%87%A810%E5%B9%B4%E7%A6%81%E5%85%A5",
-    "timestamp": "2026-12-24T02:35:15.242Z",
     "strategy": ".content-card__main"
   }
 ];
