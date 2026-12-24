@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T03:32:24.453Z
+// Last updated: 2026-12-24T03:45:20.645Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "福岡人氣餐廳爆食安疑雲！疑「工業用矽砂烤魚」　網憂：恐致肺癌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212719783603081216408251.jpeg/GIBR_LwtX9XU3p7QZNSNVAvrhoQMpM3fusvJKrrLySo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425322/%E7%A6%8F%E5%B2%A1%E4%BA%BA%E6%B0%A3%E9%A4%90%E5%BB%B3%E7%88%86%E9%A3%9F%E5%AE%89%E7%96%91%E9%9B%B2-%E7%96%91-%E5%B7%A5%E6%A5%AD%E7%94%A8%E7%9F%BD%E7%A0%82%E7%83%A4%E9%AD%9A-%E7%B6%B2%E6%86%82-%E6%81%90%E8%87%B4%E8%82%BA%E7%99%8C",
+    "timestamp": "2026-12-24T03:45:20.645Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "霸氣打賞¥3萬「榜一大哥」竟是假富商　精心設局倒騙女主播¥122萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212601848771383296768290.jpeg/U8YhDrqUaPFYWHq0Rn37BspmQpbVlSR3QL2NMEC9jTA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425288/%E4%BF%84%E7%83%8F%E7%AF%80%E6%97%A5%E5%81%9C%E7%81%AB%E7%94%9F%E6%95%88%E5%89%8D-%E4%BF%84%E8%BB%8D%E6%94%BB%E6%93%8A%E5%9F%BA%E8%BC%94%E7%AD%89%E5%9C%B0%E9%87%80%E8%87%B3%E5%B0%9119%E6%AD%BB",
     "timestamp": "2026-12-23T21:29:39.886Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛越南遇機艙老鼠　港女乘客直擊鄰座男摷袋盜竊　失主報案｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212635868074872832517290.jpeg/RjZzP0eTfhkRDYNybnk65ZfQ7cht0JZm8XvJkPF7yZA",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425294/%E9%A3%9B%E8%B6%8A%E5%8D%97%E9%81%87%E6%A9%9F%E8%89%99%E8%80%81%E9%BC%A0-%E6%B8%AF%E5%A5%B3%E4%B9%98%E5%AE%A2%E7%9B%B4%E6%93%8A%E9%84%B0%E5%BA%A7%E7%94%B7%E6%91%B7%E8%A2%8B%E7%9B%9C%E7%AB%8A-%E5%A4%B1%E4%B8%BB%E5%A0%B1%E6%A1%88-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-23T21:18:10.522Z",
     "strategy": ".content-card__main"
   }
 ];
