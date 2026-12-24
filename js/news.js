@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T11:45:11.514Z
+// Last updated: 2026-12-24T11:59:57.513Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "星廚｜「港版石原里美」煎蛋驚變美女廚房　關經翰曬麒麟臂勁搶鏡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212814610483122176709536.jpeg/piLBosqhE_V5KVhi6CyIgZCDqsb7WbOjp8447KfOOOw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425546/%E6%98%9F%E5%BB%9A-%E6%B8%AF%E7%89%88%E7%9F%B3%E5%8E%9F%E9%87%8C%E7%BE%8E-%E7%85%8E%E8%9B%8B%E9%A9%9A%E8%AE%8A%E7%BE%8E%E5%A5%B3%E5%BB%9A%E6%88%BF-%E9%97%9C%E7%B6%93%E7%BF%B0%E6%9B%AC%E9%BA%92%E9%BA%9F%E8%87%82%E5%8B%81%E6%90%B6%E9%8F%A1",
+    "timestamp": "2026-12-24T11:59:57.513Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Coffee林芊妤防寒背帶遭狙擊後　KOL再出片認呃流量：攞你做炮灰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260504/1128062011754811392612890.jpeg/8vreOuKTf-iUTQnwJAe9nPzID_1DGrrc59THDP3Uxww?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425423/%E6%94%BF%E5%BA%9C%E5%88%8A%E6%86%B2%E8%A6%8F%E7%AE%A1%E5%A4%BE%E5%85%AC%E4%BB%94%E6%A9%9F-%E6%93%AC%E8%A8%AD18%E5%80%8B%E6%9C%88%E9%81%A9%E6%87%89%E6%9C%9F-%E7%B4%8D%E5%85%A5%E6%9C%89%E7%8D%8E%E5%A8%9B%E6%A8%82%E9%81%8A%E6%88%B2%E7%89%8C%E7%85%A7",
     "timestamp": "2026-12-24T05:59:09.017Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國姊妹花設局掠老翁20萬鎊　閃婚轉手給胞妹接力改遺囑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212726879497228288596380.jpeg/ulQ25lFtFIvi8lLIdPekp-wxLchLU0f-naa5M52muTM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425325/%E8%8B%B1%E5%9C%8B%E5%A7%8A%E5%A6%B9%E8%8A%B1%E8%A8%AD%E5%B1%80%E6%8E%A0%E8%80%81%E7%BF%8120%E8%90%AC%E9%8E%8A-%E9%96%83%E5%A9%9A%E8%BD%89%E6%89%8B%E7%B5%A6%E8%83%9E%E5%A6%B9%E6%8E%A5%E5%8A%9B%E6%94%B9%E9%81%BA%E5%9B%91",
-    "timestamp": "2026-12-24T05:45:38.545Z",
     "strategy": ".content-card__main"
   }
 ];
