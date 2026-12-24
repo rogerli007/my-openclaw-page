@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T12:48:30.816Z
+// Last updated: 2026-12-24T12:59:39.576Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212866579595792384540198.jpeg/GJZv4KrGi8aP7M7q17XQ-xRr_YuS1Z_RsAaHIrAGhyI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425625/%E9%8D%BE%E5%98%89%E6%AC%A3%E5%90%A6%E8%AA%8D%E5%80%9F%E9%87%8D%E6%8F%90%E8%88%8A%E6%84%9B%E4%BC%8D%E5%85%81%E9%BE%8D%E6%83%85%E5%8F%B2%E8%B0%B7%E9%8A%B7%E9%87%8F-%E9%9C%B8%E6%B0%A3%E5%B0%81%E5%8F%A3-%E4%BB%A5%E5%BE%8C%E5%94%94%E6%9C%83%E5%86%8D%E7%AD%94",
+    "timestamp": "2026-12-24T12:59:39.576Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220419/593155636850724864750183.jpeg/F7I1P70DLY2vwmKSSNvA6v_jFweuPQDMq9ZynKvWcpw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425377/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%E7%AB%99%E6%89%B6%E6%89%8B%E9%9B%BB%E6%A2%AF%E5%81%B7%E6%8B%8D%E5%B0%91%E5%A5%B3%E8%A3%99%E5%BA%95-%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%AA%8D%E7%BD%AA%E8%A2%AB%E5%88%A4120%E5%B0%8F%E6%99%82%E7%A4%BE%E6%9C%8D%E4%BB%A4",
     "timestamp": "2026-12-24T07:45:19.911Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "女友嫌經濟艙會生病　網紅HIKARU包私人飛機護愛：羨慕就去賺錢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212733435198574592042163.jpeg/FltDI5FBC19cPfkEjP5eTTu5qFuvzMdm96cRgvenEYI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425358/%E5%A5%B3%E5%8F%8B%E5%AB%8C%E7%B6%93%E6%BF%9F%E8%89%99%E6%9C%83%E7%94%9F%E7%97%85-%E7%B6%B2%E7%B4%85hikaru%E5%8C%85%E7%A7%81%E4%BA%BA%E9%A3%9B%E6%A9%9F%E8%AD%B7%E6%84%9B-%E7%BE%A8%E6%85%95%E5%B0%B1%E5%8E%BB%E8%B3%BA%E9%8C%A2",
-    "timestamp": "2026-12-24T07:20:28.569Z",
     "strategy": ".content-card__main"
   }
 ];
