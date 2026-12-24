@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T18:20:59.245Z
+// Last updated: 2026-12-24T18:59:01.049Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：將盡快簽署AI晶片管制法案　儘管可能引發諸多問題",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425667/%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%87%E7%9B%A1%E5%BF%AB%E7%B0%BD%E7%BD%B2ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%84%98%E7%AE%A1%E5%8F%AF%E8%83%BD%E5%BC%95%E7%99%BC%E8%AB%B8%E5%A4%9A%E5%95%8F%E9%A1%8C",
+    "timestamp": "2026-12-24T18:59:01.049Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "顏仟汶駱克道倒車被困鬧市　謝偉俊路過肉身擋車救駕：日行一善",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212866579595792384540198.jpeg/GJZv4KrGi8aP7M7q17XQ-xRr_YuS1Z_RsAaHIrAGhyI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425625/%E9%8D%BE%E5%98%89%E6%AC%A3%E5%90%A6%E8%AA%8D%E5%80%9F%E9%87%8D%E6%8F%90%E8%88%8A%E6%84%9B%E4%BC%8D%E5%85%81%E9%BE%8D%E6%83%85%E5%8F%B2%E8%B0%B7%E9%8A%B7%E9%87%8F-%E9%9C%B8%E6%B0%A3%E5%B0%81%E5%8F%A3-%E4%BB%A5%E5%BE%8C%E5%94%94%E6%9C%83%E5%86%8D%E7%AD%94",
     "timestamp": "2026-12-24T12:37:36.755Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "平安夜｜啟德郵輪碼頭嘉年華愈夜愈多人　半百狗狗睇住海景慶聖誕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212842947045756928123579.jpeg/HrLGOYUx2H-gR049DDpZuCiG2Q4w8iiPpbmH8qW5h_I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425606/%E5%B9%B3%E5%AE%89%E5%A4%9C-%E5%95%9F%E5%BE%B7%E9%83%B5%E8%BC%AA%E7%A2%BC%E9%A0%AD%E5%98%89%E5%B9%B4%E8%8F%AF%E6%84%88%E5%A4%9C%E6%84%88%E5%A4%9A%E4%BA%BA-%E5%8D%8A%E7%99%BE%E7%8B%97%E7%8B%97%E7%9D%87%E4%BD%8F%E6%B5%B7%E6%99%AF%E6%85%B6%E8%81%96%E8%AA%95",
-    "timestamp": "2026-12-24T12:23:11.810Z",
     "strategy": ".content-card__main"
   }
 ];
