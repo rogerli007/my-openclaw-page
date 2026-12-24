@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T22:59:59.600Z
+// Last updated: 2026-12-24T23:18:27.200Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "現實版《逃》！比利時2男犯鋸鐵欄綁床單越獄　經典方法成功逃脫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212652341052837888178396.jpeg/ZxAZdVx6beIoY6cNnEQ4CyeyMgmB9GrudWmg5XVpoOU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423848/%E7%8F%BE%E5%AF%A6%E7%89%88-%E9%80%83-%E6%AF%94%E5%88%A9%E6%99%822%E7%94%B7%E7%8A%AF%E9%8B%B8%E9%90%B5%E6%AC%84%E7%B6%81%E5%BA%8A%E5%96%AE%E8%B6%8A%E7%8D%84-%E7%B6%93%E5%85%B8%E6%96%B9%E6%B3%95%E6%88%90%E5%8A%9F%E9%80%83%E8%84%AB",
+    "timestamp": "2026-12-24T23:18:27.200Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黑幫男疑過底惹不滿遭家法伺候　步出尖沙咀樓上吧捱斬　右手重創",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212936749689344000247506.jpeg/gdY4nlR5u4BxXWUikJEv2X-4SdZlLI1XE0trgBNLa4A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425660/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BC%AA%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%96%93%E6%96%B7",
     "timestamp": "2026-12-24T17:29:32.295Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄烏聖誕停火互控違規　澤連斯基倡三輪停火「不間斷」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212936749689344000247506.jpeg/gdY4nlR5u4BxXWUikJEv2X-4SdZlLI1XE0trgBNLa4A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425660/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BC%AA%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%96%93%E6%96%B7",
-    "timestamp": "2026-12-24T17:18:12.537Z",
     "strategy": ".content-card__main"
   }
 ];
