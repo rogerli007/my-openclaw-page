@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T11:59:57.513Z
+// Last updated: 2026-12-24T12:23:11.810Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "平安夜｜啟德郵輪碼頭嘉年華愈夜愈多人　半百狗狗睇住海景慶聖誕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212842947045756928123579.jpeg/HrLGOYUx2H-gR049DDpZuCiG2Q4w8iiPpbmH8qW5h_I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425606/%E5%B9%B3%E5%AE%89%E5%A4%9C-%E5%95%9F%E5%BE%B7%E9%83%B5%E8%BC%AA%E7%A2%BC%E9%A0%AD%E5%98%89%E5%B9%B4%E8%8F%AF%E6%84%88%E5%A4%9C%E6%84%88%E5%A4%9A%E4%BA%BA-%E5%8D%8A%E7%99%BE%E7%8B%97%E7%8B%97%E7%9D%87%E4%BD%8F%E6%B5%B7%E6%99%AF%E6%85%B6%E8%81%96%E8%AA%95",
+    "timestamp": "2026-12-24T12:23:11.810Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "星廚｜「港版石原里美」煎蛋驚變美女廚房　關經翰曬麒麟臂勁搶鏡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212773686977761280512093.jpeg/yl5NxIoxF5mtnUgg3FFHmB8POJdJ-nFITBbuIEwW7iA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60425364/%E9%A6%99%E6%B8%AF%E5%A5%B3%E7%94%9F%E9%A3%9B%E8%B6%8A%E5%8D%97%E7%9B%B4%E6%93%8A%E6%A9%9F%E8%89%99%E8%80%81%E9%BC%A0-%E6%90%AD%E6%A9%9F%E9%98%B2%E7%9B%9C6%E6%8B%9B-%E8%A1%8C%E6%9D%8E%E6%8B%89%E9%8F%88%E9%9D%A0%E7%89%86%E6%93%BA",
     "timestamp": "2026-12-24T06:26:00.466Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "政府刊憲規管夾公仔機　擬設18個月適應期　納入有獎娛樂遊戲牌照",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260504/1128062011754811392612890.jpeg/8vreOuKTf-iUTQnwJAe9nPzID_1DGrrc59THDP3Uxww?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425423/%E6%94%BF%E5%BA%9C%E5%88%8A%E6%86%B2%E8%A6%8F%E7%AE%A1%E5%A4%BE%E5%85%AC%E4%BB%94%E6%A9%9F-%E6%93%AC%E8%A8%AD18%E5%80%8B%E6%9C%88%E9%81%A9%E6%87%89%E6%9C%9F-%E7%B4%8D%E5%85%A5%E6%9C%89%E7%8D%8E%E5%A8%9B%E6%A8%82%E9%81%8A%E6%88%B2%E7%89%8C%E7%85%A7",
-    "timestamp": "2026-12-24T05:59:09.017Z",
     "strategy": ".content-card__main"
   }
 ];
