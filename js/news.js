@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T07:58:57.529Z
+// Last updated: 2026-12-24T08:22:26.570Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "杜蘭特遭Nike解約首戰仍穿KD19　賽後感言：想繼續合作︱籃球熱話",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212773500331233280124756.jpeg/clkuNG86_kwchP8bjGxv01xHOvr54eCr3ercpt3q3KY?v=w1920r16_9",
+    "url": "https://www.hk01.com/Jumper/60425405/%E6%9D%9C%E8%98%AD%E7%89%B9%E9%81%ADnike%E8%A7%A3%E7%B4%84%E9%A6%96%E6%88%B0%E4%BB%8D%E7%A9%BFkd19-%E8%B3%BD%E5%BE%8C%E6%84%9F%E8%A8%80-%E6%83%B3%E7%B9%BC%E7%BA%8C%E5%90%88%E4%BD%9C-%E7%B1%83%E7%90%83%E7%86%B1%E8%A9%B1",
+    "timestamp": "2026-12-24T08:22:26.570Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "粉嶺安居街汽車充電站冒煙　濃煙湧出馬路　消防趕至救援｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208079949232082944978406.jpeg/BGsGv9mNqJAYPJ0l-p1lLr5D0UG8sMt475c3ke-XN5E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420690/%E5%B7%A5%E5%B1%95%E6%9C%832026-12%E5%A4%A7-1%E5%84%AA%E6%83%A0-%E9%AE%91%E9%AD%9A%E7%A6%8F%E8%A2%8B-%E5%A4%A7%E9%96%98%E8%9F%B9-%E7%89%9B%E4%B8%B8-%E5%85%8D%E8%B2%BB%E5%85%A5%E5%A0%B4%E6%96%B9%E6%B3%95",
     "timestamp": "2026-12-24T01:47:42.118Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中$120萬波飛慘遭煙頭燒毀！港男崩潰求救　稱取得派彩：心都好攰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212511021873238016580123.png/LfntRJ-sKxmVfIHC3_t7HdL9Sys2ixv8LY4ROC2OETg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425240/%E4%B8%AD-120%E8%90%AC%E6%B3%A2%E9%A3%9B%E6%85%98%E9%81%AD%E7%85%99%E9%A0%AD%E7%87%92%E6%AF%80-%E6%B8%AF%E7%94%B7%E5%B4%A9%E6%BD%B0%E6%B1%82%E6%95%91-%E7%A8%B1%E5%8F%96%E5%BE%97%E6%B4%BE%E5%BD%A9-%E5%BF%83%E9%83%BD%E5%A5%BD%E6%94%B0",
-    "timestamp": "2026-12-24T01:20:17.554Z",
     "strategy": ".content-card__main"
   }
 ];
