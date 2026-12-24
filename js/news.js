@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T19:29:22.496Z
+// Last updated: 2026-12-24T19:45:09.816Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
+    "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
+    "timestamp": "2026-12-24T19:45:09.816Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212822133818789888085479.jpeg/z4UzcwZuN3Fk9QNW0eaqz-6cr8T1sxFK7n2mce59pnE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425580/%E5%8D%B0%E5%B0%BC%E5%AE%A2%E6%A9%9F%E8%B5%B7%E9%A3%9B10%E5%88%86%E9%90%98%E6%A9%9F%E8%89%99%E8%B5%B7%E7%81%AB-%E6%92%B2%E6%BB%85%E5%BE%A9%E7%87%83%E6%80%A5%E6%8A%98%E8%BF%94-%E5%B9%B8%E9%80%BE%E7%99%BE%E4%B9%98%E5%AE%A2%E7%84%A1%E6%81%99",
     "timestamp": "2026-12-24T13:19:09.980Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212866579595792384540198.jpeg/GJZv4KrGi8aP7M7q17XQ-xRr_YuS1Z_RsAaHIrAGhyI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425625/%E9%8D%BE%E5%98%89%E6%AC%A3%E5%90%A6%E8%AA%8D%E5%80%9F%E9%87%8D%E6%8F%90%E8%88%8A%E6%84%9B%E4%BC%8D%E5%85%81%E9%BE%8D%E6%83%85%E5%8F%B2%E8%B0%B7%E9%8A%B7%E9%87%8F-%E9%9C%B8%E6%B0%A3%E5%B0%81%E5%8F%A3-%E4%BB%A5%E5%BE%8C%E5%94%94%E6%9C%83%E5%86%8D%E7%AD%94",
-    "timestamp": "2026-12-24T12:59:39.576Z",
     "strategy": ".content-card__main"
   }
 ];
