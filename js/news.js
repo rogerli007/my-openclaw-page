@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T15:59:12.357Z
+// Last updated: 2026-12-24T16:20:26.922Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "白牌車司機社交平台招客　香港返內地　警平安夜展開行動扣留3車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212920885627850752897235.jpeg/zeLYSaM3QOKjxz9RTHnw2NZOQ1aCPgY87z-Hhu8_h4Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425656/%E7%99%BD%E7%89%8C%E8%BB%8A%E5%8F%B8%E6%A9%9F%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E6%8B%9B%E5%AE%A2-%E9%A6%99%E6%B8%AF%E8%BF%94%E5%85%A7%E5%9C%B0-%E8%AD%A6%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%B1%95%E9%96%8B%E8%A1%8C%E5%8B%95%E6%89%A3%E7%95%993%E8%BB%8A",
+    "timestamp": "2026-12-24T16:20:26.922Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車Cam｜半山堅道兩車越線攝車罅爬頭　小巴險捱撞　網民籲舉報",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212828873968848896340871.jpeg/SAb2Uhbd77u4Uviax1FI6C-YRBR2k5FgUDHBllAxwZY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425567/%E9%99%B3%E5%A5%95%E8%BF%85%E9%8C%84%E9%9F%B3%E9%A8%B7%E7%8B%82%E5%8F%AB%E9%87%8B%E5%A3%93%E4%B8%89%E9%8C%84-%E5%80%92%E5%B8%B6%E4%BA%BA%E7%94%9F-%E7%88%86%E5%86%87%E4%BA%BA%E7%95%80demo%E5%85%A8%E7%95%80mirror",
     "timestamp": "2026-12-24T10:46:42.636Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "孟加拉前總理逃亡印度2年　預定12.26回國　恐面臨死刑判決",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240108/820901615635533824871239.jpeg/jDSMm_s5n4gF4uPQ7XGaPMejDFNXNYuJUSyQ_FEskPw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425524/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%89%8D%E7%B8%BD%E7%90%86%E9%80%83%E4%BA%A1%E5%8D%B0%E5%BA%A62%E5%B9%B4-%E9%A0%90%E5%AE%9A12-26%E5%9B%9E%E5%9C%8B-%E6%81%90%E9%9D%A2%E8%87%A8%E6%AD%BB%E5%88%91%E5%88%A4%E6%B1%BA",
-    "timestamp": "2026-12-24T10:30:19.368Z",
     "strategy": ".content-card__main"
   }
 ];
