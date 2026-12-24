@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T10:59:46.803Z
+// Last updated: 2026-12-24T11:18:34.718Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王傑60歲前妻莫綺雯激罕露面　挨實潘志文合照狀態似足少女",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212787113431404544782605.jpeg/YFTVtvzKC2SiXFWsJXCfBWl5NSHIvLK9NfDLsjXwy7I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425485/%E7%8E%8B%E5%82%9160%E6%AD%B2%E5%89%8D%E5%A6%BB%E8%8E%AB%E7%B6%BA%E9%9B%AF%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%8C%A8%E5%AF%A6%E6%BD%98%E5%BF%97%E6%96%87%E5%90%88%E7%85%A7%E7%8B%80%E6%85%8B%E4%BC%BC%E8%B6%B3%E5%B0%91%E5%A5%B3",
+    "timestamp": "2026-12-24T11:18:34.718Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旅監局海關入境處聖誕元旦前夕　巡查內地入境旅行團確保旅客權益",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212738167438839808420159.jpeg/zCs2kKimoPknyLKBuFt0KEnuvVRJKp7fBToAxQU6AMU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425382/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E8%AC%9D%E9%9C%86%E9%8B%92%E4%BB%BB%E8%A1%A8%E6%BC%94%E5%98%89%E8%B3%93-%E9%87%8D%E5%94%B1-%E5%AD%A4%E6%98%9F%E6%B7%9A-%E6%86%B627%E5%B9%B4%E5%89%8D%E6%8F%90%E6%94%9C%E6%83%85",
     "timestamp": "2026-12-24T04:45:20.583Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Costco三文魚拉絲黏液嚇壞網民！營養師警告吃錯恐中毒+4招辨變質",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212713423326941184673185.jpeg/misW-qFjJcL1HB64_GkwpicfZKoEv4-JdSc2b3UnNm8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60424678/costco%E4%B8%89%E6%96%87%E9%AD%9A%E6%8B%89%E7%B5%B2%E9%BB%8F%E6%B6%B2%E5%9A%87%E5%A3%9E%E7%B6%B2%E6%B0%91-%E7%87%9F%E9%A4%8A%E5%B8%AB%E8%AD%A6%E5%91%8A%E5%90%83%E9%8C%AF%E6%81%90%E4%B8%AD%E6%AF%92-4%E6%8B%9B%E8%BE%A8%E8%AE%8A%E8%B3%AA",
-    "timestamp": "2026-12-24T04:32:15.031Z",
     "strategy": ".content-card__main"
   }
 ];
