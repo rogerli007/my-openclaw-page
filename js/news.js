@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T09:59:16.730Z
+// Last updated: 2026-12-24T10:19:07.495Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港鐵女趕考試險暈倒　感激乘客伸援手幫召車赴試場　本尊留言超暖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212750991108083712295387.jpeg/Rf4pp2J9dC1hXnwSJn34PSCM5x8JiGZSFi5wdBYucHQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425205/%E6%B8%AF%E9%90%B5%E5%A5%B3%E8%B6%95%E8%80%83%E8%A9%A6%E9%9A%AA%E6%9A%88%E5%80%92-%E6%84%9F%E6%BF%80%E4%B9%98%E5%AE%A2%E4%BC%B8%E6%8F%B4%E6%89%8B%E5%B9%AB%E5%8F%AC%E8%BB%8A%E8%B5%B4%E8%A9%A6%E5%A0%B4-%E6%9C%AC%E5%B0%8A%E7%95%99%E8%A8%80%E8%B6%85%E6%9A%96",
+    "timestamp": "2026-12-24T10:19:07.495Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國擬對歐洲出口3527億液化天然氣　搶下俄羅斯能源大單",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212719783603081216408251.jpeg/GIBR_LwtX9XU3p7QZNSNVAvrhoQMpM3fusvJKrrLySo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425322/%E7%A6%8F%E5%B2%A1%E4%BA%BA%E6%B0%A3%E9%A4%90%E5%BB%B3%E7%88%86%E9%A3%9F%E5%AE%89%E7%96%91%E9%9B%B2-%E7%96%91-%E5%B7%A5%E6%A5%AD%E7%94%A8%E7%9F%BD%E7%A0%82%E7%83%A4%E9%AD%9A-%E7%B6%B2%E6%86%82-%E6%81%90%E8%87%B4%E8%82%BA%E7%99%8C",
     "timestamp": "2026-12-24T03:45:20.645Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霸氣打賞¥3萬「榜一大哥」竟是假富商　精心設局倒騙女主播¥122萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212701811350179840864291.jpeg/MHSZ7b7knPUxvsLXT6hwX7P71DO3JKZHdQ1E73UNRO8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425109/%E9%9C%B8%E6%B0%A3%E6%89%93%E8%B3%9E-3%E8%90%AC-%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5-%E7%AB%9F%E6%98%AF%E5%81%87%E5%AF%8C%E5%95%86-%E7%B2%BE%E5%BF%83%E8%A8%AD%E5%B1%80%E5%80%92%E9%A8%99%E5%A5%B3%E4%B8%BB%E6%92%AD-122%E8%90%AC",
-    "timestamp": "2026-12-24T03:32:24.453Z",
     "strategy": ".content-card__main"
   }
 ];
