@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T22:47:17.119Z
+// Last updated: 2026-12-24T22:59:59.600Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黑幫男疑過底惹不滿遭家法伺候　步出尖沙咀樓上吧捱斬　右手重創",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213022268754497536159702.jpeg/kEmEgTJR0VZ-axaLJJpCUN9kdtgKvvc6RhUaWXwVGlk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425672/%E9%BB%91%E5%B9%AB%E7%94%B7%E7%96%91%E9%81%8E%E5%BA%95%E6%83%B9%E4%B8%8D%E6%BB%BF%E9%81%AD%E5%AE%B6%E6%B3%95%E4%BC%BA%E5%80%99-%E6%AD%A5%E5%87%BA%E5%B0%96%E6%B2%99%E5%92%80%E6%A8%93%E4%B8%8A%E5%90%A7%E6%8D%B1%E6%96%AC-%E5%8F%B3%E6%89%8B%E9%87%8D%E5%89%B5",
+    "timestamp": "2026-12-24T22:59:59.600Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕連續3日打擊醉駕　警黃大仙及秀茂坪截查可疑車　3司機被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212936749689344000247506.jpeg/gdY4nlR5u4BxXWUikJEv2X-4SdZlLI1XE0trgBNLa4A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425660/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BC%AA%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%96%93%E6%96%B7",
     "timestamp": "2026-12-24T17:18:12.537Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "平安夜｜中環蘭桂坊人頭湧　酒吧生意按年升30%　延長營業至清晨",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212928563821416448195642.jpeg/EJuO5gj42RFmMJOUYczA2neMqHQbj71rSlu1OW9btTk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425654/%E5%B9%B3%E5%AE%89%E5%A4%9C-%E4%B8%AD%E7%92%B0%E8%98%AD%E6%A1%82%E5%9D%8A%E4%BA%BA%E9%A0%AD%E6%B9%A7-%E9%85%92%E5%90%A7%E7%94%9F%E6%84%8F%E6%8C%89%E5%B9%B4%E5%8D%8730-%E5%BB%B6%E9%95%B7%E7%87%9F%E6%A5%AD%E8%87%B3%E6%B8%85%E6%99%A8",
-    "timestamp": "2026-12-24T16:45:08.434Z",
     "strategy": ".content-card__main"
   }
 ];
