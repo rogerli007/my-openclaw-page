@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T19:59:09.073Z
+// Last updated: 2026-12-24T20:19:01.890Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
+    "timestamp": "2026-12-24T20:19:01.890Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212893829162602496258379.jpeg/OmqXWuybmtslSvSvtLa3hcHcoIg1y3Jgs4ueW7OLnls?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425646/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E8%B6%99%E7%BE%85%E5%B0%BC%E9%98%BF%E9%9C%9E46%E7%A7%92%E6%B5%B7%E5%82%8D%E7%9C%9F%E6%BF%80%E5%92%80-%E7%A1%AC%E6%92%BCedan%E6%9D%8E%E4%BD%B3%E8%8A%AF%E5%88%9D%E5%90%BB",
     "timestamp": "2026-12-24T14:19:42.901Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓國統一教領袖韓鶴子判囚28個月　涉賄賂金建希政教勾結罪成",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260831/1171109228132175872483092.jpeg/74ilyBTyFenDnNO54bM2a-nqTi3PcChjt1WeLLdVniw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425614/%E9%9F%93%E5%9C%8B%E7%B5%B1%E4%B8%80%E6%95%99%E9%A0%98%E8%A2%96%E9%9F%93%E9%B6%B4%E5%AD%90%E5%88%A4%E5%9B%9A28%E5%80%8B%E6%9C%88-%E6%B6%89%E8%B3%84%E8%B3%82%E9%87%91%E5%BB%BA%E5%B8%8C%E6%94%BF%E6%95%99%E5%8B%BE%E7%B5%90%E7%BD%AA%E6%88%90",
-    "timestamp": "2026-12-24T13:45:09.345Z",
     "strategy": ".content-card__main"
   }
 ];
