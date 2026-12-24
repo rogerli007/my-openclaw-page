@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T00:55:02.036Z
+// Last updated: 2026-12-24T01:20:17.554Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中$120萬波飛慘遭煙頭燒毀！港男崩潰求救　稱取得派彩：心都好攰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212511021873238016580123.png/LfntRJ-sKxmVfIHC3_t7HdL9Sys2ixv8LY4ROC2OETg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425240/%E4%B8%AD-120%E8%90%AC%E6%B3%A2%E9%A3%9B%E6%85%98%E9%81%AD%E7%85%99%E9%A0%AD%E7%87%92%E6%AF%80-%E6%B8%AF%E7%94%B7%E5%B4%A9%E6%BD%B0%E6%B1%82%E6%95%91-%E7%A8%B1%E5%8F%96%E5%BE%97%E6%B4%BE%E5%BD%A9-%E5%BF%83%E9%83%BD%E5%A5%BD%E6%94%B0",
+    "timestamp": "2026-12-24T01:20:17.554Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「退一轉身進三」變退四：萬斯被笑死　背後是美國政治壞死？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211017827847245824785931.jpeg/CiP3rlMf0mlz6H7yueiiGCUxbSxqPe8185e4QfOXuEE",
     "url": "https://www.hk01.com/01TV/60423773/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%91-%E6%BD%9B%E8%A1%8C%E7%8B%99%E6%93%8A-%E5%90%8C%E6%80%A7%E8%A7%92%E8%89%B2%E5%BD%88%E8%B5%B7-%E6%8A%8A%E8%A7%92%E8%89%B2%E6%AF%94%E5%96%BB%E6%88%90%E6%84%9B%E7%8A%AC",
     "timestamp": "2026-12-23T19:29:32.584Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒憑《潛行狙擊》同性角色彈起：把角色比喻成愛犬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211017827847245824785931.jpeg/CiP3rlMf0mlz6H7yueiiGCUxbSxqPe8185e4QfOXuEE",
-    "url": "https://www.hk01.com/01TV/60423773/%E6%B2%88%E9%9C%87%E8%BB%92%E6%86%91-%E6%BD%9B%E8%A1%8C%E7%8B%99%E6%93%8A-%E5%90%8C%E6%80%A7%E8%A7%92%E8%89%B2%E5%BD%88%E8%B5%B7-%E6%8A%8A%E8%A7%92%E8%89%B2%E6%AF%94%E5%96%BB%E6%88%90%E6%84%9B%E7%8A%AC",
-    "timestamp": "2026-12-23T19:18:18.696Z",
     "strategy": ".content-card__main"
   }
 ];
