@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T13:45:09.345Z
+// Last updated: 2026-12-24T14:19:42.901Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油牆假期｜趙羅尼阿霞46秒海傍真激咀　硬撼Edan李佳芯初吻",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212893829162602496258379.jpeg/OmqXWuybmtslSvSvtLa3hcHcoIg1y3Jgs4ueW7OLnls?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425646/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E8%B6%99%E7%BE%85%E5%B0%BC%E9%98%BF%E9%9C%9E46%E7%A7%92%E6%B5%B7%E5%82%8D%E7%9C%9F%E6%BF%80%E5%92%80-%E7%A1%AC%E6%92%BCedan%E6%9D%8E%E4%BD%B3%E8%8A%AF%E5%88%9D%E5%90%BB",
+    "timestamp": "2026-12-24T14:19:42.901Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "韓國統一教領袖韓鶴子判囚28個月　涉賄賂金建希政教勾結罪成",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212801568387108864542867.jpeg/gFycVp_gTKwyw5DAswWtB1FQnigUR_KH1xGSYvIRkmI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425539/%E8%AD%A6%E6%8B%98119%E4%BA%BA%E6%B6%89-1-2%E5%84%84%E9%A8%99%E6%AC%BE-%E5%8F%A6%E6%8F%AD-%E7%B4%AB%E5%A4%96%E5%85%89%E7%87%88%E9%A9%97%E9%A3%9B-%E9%AB%98%E4%BB%BF%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8%E9%BB%A8",
     "timestamp": "2026-12-24T08:35:18.135Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "杜蘭特遭Nike解約首戰仍穿KD19　賽後感言：想繼續合作︱籃球熱話",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212773500331233280124756.jpeg/clkuNG86_kwchP8bjGxv01xHOvr54eCr3ercpt3q3KY?v=w1920r16_9",
-    "url": "https://www.hk01.com/Jumper/60425405/%E6%9D%9C%E8%98%AD%E7%89%B9%E9%81%ADnike%E8%A7%A3%E7%B4%84%E9%A6%96%E6%88%B0%E4%BB%8D%E7%A9%BFkd19-%E8%B3%BD%E5%BE%8C%E6%84%9F%E8%A8%80-%E6%83%B3%E7%B9%BC%E7%BA%8C%E5%90%88%E4%BD%9C-%E7%B1%83%E7%90%83%E7%86%B1%E8%A9%B1",
-    "timestamp": "2026-12-24T08:22:26.570Z",
     "strategy": ".content-card__main"
   }
 ];
