@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T15:19:23.892Z
+// Last updated: 2026-12-24T15:30:34.483Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "霍汶希Mani與女兒睇演唱會互動曝光　星味十足15歲已高過Twins",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212878370178600960602978.jpeg/wx2A_q-rk_bw4WB7IWddfKmySSSZSX1kvet6Wb3relk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425595/%E9%9C%8D%E6%B1%B6%E5%B8%8Cmani%E8%88%87%E5%A5%B3%E5%85%92%E7%9D%87%E6%BC%94%E5%94%B1%E6%9C%83%E4%BA%92%E5%8B%95%E6%9B%9D%E5%85%89-%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B315%E6%AD%B2%E5%B7%B2%E9%AB%98%E9%81%8Etwins",
+    "timestamp": "2026-12-24T15:30:34.483Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "霍汶希Mani與女兒睇演唱會互動曝光　星味十足15歲已高過Twins",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250728/1026312978653777920049528.jpeg/QBGYj_bqQlEK3BSg1bhaG1KfJ04TLdUXN-ZJsDfmSbA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425553/%E7%BE%8E%E5%9C%8B%E6%93%AC%E5%B0%8D%E6%AD%90%E6%B4%B2%E5%87%BA%E5%8F%A33527%E5%84%84%E6%B6%B2%E5%8C%96%E5%A4%A9%E7%84%B6%E6%B0%A3-%E6%90%B6%E4%B8%8B%E4%BF%84%E7%BE%85%E6%96%AF%E8%83%BD%E6%BA%90%E5%A4%A7%E5%96%AE",
     "timestamp": "2026-12-24T09:59:16.730Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "減1斤獎500¥　深圳公司辦減肥大賽　80後員工狂減26公斤捧走2.8萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212432666956140544415089.jpeg/96nHlzsZteDbFpK3RzOZG1bO42h2ADggZ-ReOGfkXjg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425001/%E6%B8%9B1%E6%96%A4%E7%8D%8E500-%E6%B7%B1%E5%9C%B3%E5%85%AC%E5%8F%B8%E8%BE%A6%E6%B8%9B%E8%82%A5%E5%A4%A7%E8%B3%BD-80%E5%BE%8C%E5%93%A1%E5%B7%A5%E7%8B%82%E6%B8%9B26%E5%85%AC%E6%96%A4%E6%8D%A7%E8%B5%B02-8%E8%90%AC",
-    "timestamp": "2026-12-24T09:45:43.638Z",
     "strategy": ".content-card__main"
   }
 ];
