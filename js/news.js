@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T17:18:12.537Z
+// Last updated: 2026-12-24T17:29:32.295Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏聖誕停火互控違規　澤連斯基倡三輪停火「不間斷」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212936749689344000247506.jpeg/gdY4nlR5u4BxXWUikJEv2X-4SdZlLI1XE0trgBNLa4A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425660/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BC%AA%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%96%93%E6%96%B7",
+    "timestamp": "2026-12-24T17:29:32.295Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏聖誕停火互控違規　澤連斯基倡三輪停火「不間斷」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212839038868787200487109.jpeg/LUJoSbmqOOBMIcTPXeFTopAIGQsxzroBFNl0ay7ZdGs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425618/%E6%B1%9F%E7%BE%8E%E5%84%80%E8%A2%AB%E5%95%8F-%E4%B8%80%E5%80%8B%E5%A5%BD%E4%BA%BA-%E5%81%87%E5%96%84%E5%BF%83-%E9%A2%A8%E6%B3%A2-%E5%A0%85%E6%B1%BA%E6%8B%92%E8%AB%87-%E8%A6%81%E8%AC%9B%E5%98%85%E5%98%A2%E8%AC%9B%E6%99%92",
     "timestamp": "2026-12-24T11:29:29.941Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "王傑60歲前妻莫綺雯激罕露面　挨實潘志文合照狀態似足少女",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212787113431404544782605.jpeg/YFTVtvzKC2SiXFWsJXCfBWl5NSHIvLK9NfDLsjXwy7I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425485/%E7%8E%8B%E5%82%9160%E6%AD%B2%E5%89%8D%E5%A6%BB%E8%8E%AB%E7%B6%BA%E9%9B%AF%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%8C%A8%E5%AF%A6%E6%BD%98%E5%BF%97%E6%96%87%E5%90%88%E7%85%A7%E7%8B%80%E6%85%8B%E4%BC%BC%E8%B6%B3%E5%B0%91%E5%A5%B3",
-    "timestamp": "2026-12-24T11:18:34.718Z",
     "strategy": ".content-card__main"
   }
 ];
