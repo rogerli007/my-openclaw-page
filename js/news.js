@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T21:44:52.553Z
+// Last updated: 2026-12-24T21:59:08.014Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "剛果民主共和國暴雨成災　至少115人死亡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+    "timestamp": "2026-12-24T21:59:08.014Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "剛果民主共和國暴雨成災　至少115人死亡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211779542922825728507316.jpeg/drGlzns75hJujdGtvSZUJXNI7RffE6F069OurevTrq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425636/%E6%B5%81%E6%84%9F-%E6%9D%B1%E8%8F%AF%E4%B8%89%E9%99%A2%E9%BB%83%E5%A4%A7%E4%BB%99%E9%86%AB%E9%99%A2%E5%86%8D%E5%A4%9A%E4%B8%80%E5%90%8D54%E6%AD%B2%E7%97%85%E4%BA%BA%E6%9F%93%E7%94%B2%E6%B5%81-%E7%B4%AF%E8%A8%888%E4%BA%BA%E4%B8%AD%E6%8B%9B",
     "timestamp": "2026-12-24T15:45:26.860Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霍汶希Mani與女兒睇演唱會互動曝光　星味十足15歲已高過Twins",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212878370178600960602978.jpeg/wx2A_q-rk_bw4WB7IWddfKmySSSZSX1kvet6Wb3relk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425595/%E9%9C%8D%E6%B1%B6%E5%B8%8Cmani%E8%88%87%E5%A5%B3%E5%85%92%E7%9D%87%E6%BC%94%E5%94%B1%E6%9C%83%E4%BA%92%E5%8B%95%E6%9B%9D%E5%85%89-%E6%98%9F%E5%91%B3%E5%8D%81%E8%B6%B315%E6%AD%B2%E5%B7%B2%E9%AB%98%E9%81%8Etwins",
-    "timestamp": "2026-12-24T15:30:34.483Z",
     "strategy": ".content-card__main"
   }
 ];
