@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T14:19:42.901Z
+// Last updated: 2026-12-24T14:45:15.081Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "清遠長隆雌象遭發情公象攻擊亡　網民炮轟園方雄雌象群混養釀禍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212793994140979200478253.jpeg/9fXyP05yLjxZxLi-WbtrokU_XfVLgp-o_WVyGf1lchk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425517/%E6%B8%85%E9%81%A0%E9%95%B7%E9%9A%86%E9%9B%8C%E8%B1%A1%E9%81%AD%E7%99%BC%E6%83%85%E5%85%AC%E8%B1%A1%E6%94%BB%E6%93%8A%E4%BA%A1-%E7%B6%B2%E6%B0%91%E7%82%AE%E8%BD%9F%E5%9C%92%E6%96%B9%E9%9B%84%E9%9B%8C%E8%B1%A1%E7%BE%A4%E6%B7%B7%E9%A4%8A%E9%87%80%E7%A6%8D",
+    "timestamp": "2026-12-24T14:45:15.081Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "油牆假期｜趙羅尼阿霞46秒海傍真激咀　硬撼Edan李佳芯初吻",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212790718456664064936842.jpeg/4T5kdxpdhQTu4LpsId_OnzdQWI37kiLBCXAkSglwJEo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60425484/%E4%B9%92%E4%B9%93%E5%85%A8%E5%9C%8B%E9%8C%A6%E6%A8%99%E8%B3%BD-%E8%92%AF%E6%9B%BC%E5%96%AE%E5%B1%864%E5%86%A0%E6%88%90%E5%A5%B3%E5%B0%87%E9%A6%96%E4%BA%BA-%E6%84%9F%E8%A8%80-%E4%BB%8A%E5%B9%B4%E9%9B%96%E7%96%B2%E6%86%8A%E4%BD%86%E5%85%85%E5%AF%A6",
     "timestamp": "2026-12-24T08:59:02.354Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警拘119人涉$1.2億騙款　另揭「紫外光燈驗飛」高仿演唱會門票黨",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212801568387108864542867.jpeg/gFycVp_gTKwyw5DAswWtB1FQnigUR_KH1xGSYvIRkmI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425539/%E8%AD%A6%E6%8B%98119%E4%BA%BA%E6%B6%89-1-2%E5%84%84%E9%A8%99%E6%AC%BE-%E5%8F%A6%E6%8F%AD-%E7%B4%AB%E5%A4%96%E5%85%89%E7%87%88%E9%A9%97%E9%A3%9B-%E9%AB%98%E4%BB%BF%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8%E9%BB%A8",
-    "timestamp": "2026-12-24T08:35:18.135Z",
     "strategy": ".content-card__main"
   }
 ];
