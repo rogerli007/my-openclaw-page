@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T05:59:09.017Z
+// Last updated: 2026-12-24T06:26:00.466Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港女生飛越南直擊機艙老鼠　搭機防盜6招　行李拉鏈靠牆擺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212773686977761280512093.jpeg/yl5NxIoxF5mtnUgg3FFHmB8POJdJ-nFITBbuIEwW7iA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60425364/%E9%A6%99%E6%B8%AF%E5%A5%B3%E7%94%9F%E9%A3%9B%E8%B6%8A%E5%8D%97%E7%9B%B4%E6%93%8A%E6%A9%9F%E8%89%99%E8%80%81%E9%BC%A0-%E6%90%AD%E6%A9%9F%E9%98%B2%E7%9B%9C6%E6%8B%9B-%E8%A1%8C%E6%9D%8E%E6%8B%89%E9%8F%88%E9%9D%A0%E7%89%86%E6%93%BA",
+    "timestamp": "2026-12-24T06:26:00.466Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "政府刊憲規管夾公仔機　擬設18個月適應期　納入有獎娛樂遊戲牌照",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212472238645710848761805.jpeg/xSjSy0bBkucw6Qp2T7E5wr2KrkMu_CLHoZq_9aGav_U",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60424979/%E4%BF%84%E7%83%8F%E7%9A%842027-%E5%B0%87%E8%AE%8A200%E5%B9%B4%E4%BE%86%E7%82%BA%E6%99%82%E6%9C%80%E9%95%B7%E7%9A%84%E6%AD%90%E6%B4%B2%E6%88%B0%E7%88%AD-jack-talk-%E5%8E%BB%E7%89%87",
     "timestamp": "2026-12-23T23:44:49.673Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "骨質疏鬆｜只靠補充鈣質不足夠！４大關鍵助你強化吸收",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251015/1055187038485090304987203.jpeg/gzogcRW_Lh33AUjQ62TIQx1QTP0YEBWBrxpz-q8ac_o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%86%AB%E5%B8%ABEasy/60280291/%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86-%E5%8F%AA%E9%9D%A0%E8%A3%9C%E5%85%85%E9%88%A3%E8%B3%AA%E4%B8%8D%E8%B6%B3%E5%A4%A0-%EF%BC%94%E5%A4%A7%E9%97%9C%E9%8D%B5%E5%8A%A9%E4%BD%A0%E5%BC%B7%E5%8C%96%E5%90%B8%E6%94%B6",
-    "timestamp": "2026-12-23T23:29:43.913Z",
     "strategy": ".content-card__main"
   }
 ];
