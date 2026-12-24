@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T10:46:42.636Z
+// Last updated: 2026-12-24T10:59:46.803Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旅監局海關入境處聖誕元旦前夕　巡查內地入境旅行團確保旅客權益",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212841283014365184854267.jpeg/4Kb571tcqh3a83n9dyeiTO__qd5hEgp21bN9o9WzfaM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425619/%E6%97%85%E7%9B%A3%E5%B1%80%E6%B5%B7%E9%97%9C%E5%85%A5%E5%A2%83%E8%99%95%E8%81%96%E8%AA%95%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95-%E5%B7%A1%E6%9F%A5%E5%85%A7%E5%9C%B0%E5%85%A5%E5%A2%83%E6%97%85%E8%A1%8C%E5%9C%98%E7%A2%BA%E4%BF%9D%E6%97%85%E5%AE%A2%E6%AC%8A%E7%9B%8A",
+    "timestamp": "2026-12-24T10:59:46.803Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳奕迅錄音騷狂叫釋壓三錄《倒帶人生》　爆冇人畀Demo全畀MIRROR",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212713423326941184673185.jpeg/misW-qFjJcL1HB64_GkwpicfZKoEv4-JdSc2b3UnNm8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60424678/costco%E4%B8%89%E6%96%87%E9%AD%9A%E6%8B%89%E7%B5%B2%E9%BB%8F%E6%B6%B2%E5%9A%87%E5%A3%9E%E7%B6%B2%E6%B0%91-%E7%87%9F%E9%A4%8A%E5%B8%AB%E8%AD%A6%E5%91%8A%E5%90%83%E9%8C%AF%E6%81%90%E4%B8%AD%E6%AF%92-4%E6%8B%9B%E8%BE%A8%E8%AE%8A%E8%B3%AA",
     "timestamp": "2026-12-24T04:32:15.031Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Twins完騷隊薯片可樂最想做廢柴　阿Sa爆100歲嫲嫲睇足全場冇瞓著",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212609836181622784570893.jpeg/V-GiGeq-CgRX3Ist8CUqDA0PXLo-bhT_FNkkmy7ZJJs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425290/twins%E5%AE%8C%E9%A8%B7%E9%9A%8A%E8%96%AF%E7%89%87%E5%8F%AF%E6%A8%82%E6%9C%80%E6%83%B3%E5%81%9A%E5%BB%A2%E6%9F%B4-%E9%98%BFsa%E7%88%86100%E6%AD%B2%E5%AB%B2%E5%AB%B2%E7%9D%87%E8%B6%B3%E5%85%A8%E5%A0%B4%E5%86%87%E7%9E%93%E8%91%97",
-    "timestamp": "2026-12-24T04:21:15.528Z",
     "strategy": ".content-card__main"
   }
 ];
