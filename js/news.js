@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T05:19:58.855Z
+// Last updated: 2026-12-24T05:45:38.545Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國姊妹花設局掠老翁20萬鎊　閃婚轉手給胞妹接力改遺囑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212726879497228288596380.jpeg/ulQ25lFtFIvi8lLIdPekp-wxLchLU0f-naa5M52muTM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425325/%E8%8B%B1%E5%9C%8B%E5%A7%8A%E5%A6%B9%E8%8A%B1%E8%A8%AD%E5%B1%80%E6%8E%A0%E8%80%81%E7%BF%8120%E8%90%AC%E9%8E%8A-%E9%96%83%E5%A9%9A%E8%BD%89%E6%89%8B%E7%B5%A6%E8%83%9E%E5%A6%B9%E6%8E%A5%E5%8A%9B%E6%94%B9%E9%81%BA%E5%9B%91",
+    "timestamp": "2026-12-24T05:45:38.545Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐約地鐵最新襲擊案　疑兇同日先傷華裔孕婦　致其左眼失明",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212381264909176832793641.png/c5jUQy_jZ47soAg78LrZGJVuyCQg3hXBGZ6poxmeqaM",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424707/%E8%87%AA%E9%96%89%E7%97%87%E7%94%B7%E7%AB%A5%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83%E5%91%86%E7%AB%99%E6%AC%B2%E9%80%83-%E5%85%A8%E7%8F%AD%E6%94%B9%E8%B7%B3%E6%89%8B%E8%AA%9E%E5%A5%BD%E5%8F%8B%E6%8F%9B%E4%BD%8D%E5%BC%95%E5%B0%8E%E6%9A%96%E5%85%A8%E7%B6%B2",
     "timestamp": "2026-12-23T23:18:34.064Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉德華招牌「高帽」戴足數十年　紅館罕有除帽見歌迷揭開神秘面紗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212478805629734912094726.jpeg/MwST42bdRiUGqJRm6NzN5WbWRnPNV9RbY1N33mNTd94?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425128/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%8B%9B%E7%89%8C-%E9%AB%98%E5%B8%BD-%E6%88%B4%E8%B6%B3%E6%95%B8%E5%8D%81%E5%B9%B4-%E7%B4%85%E9%A4%A8%E7%BD%95%E6%9C%89%E9%99%A4%E5%B8%BD%E8%A6%8B%E6%AD%8C%E8%BF%B7%E6%8F%AD%E9%96%8B%E7%A5%9E%E7%A7%98%E9%9D%A2%E7%B4%97",
-    "timestamp": "2026-12-23T22:59:08.977Z",
     "strategy": ".content-card__main"
   }
 ];
