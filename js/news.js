@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T16:45:08.434Z
+// Last updated: 2026-12-24T17:18:12.537Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏聖誕停火互控違規　澤連斯基倡三輪停火「不間斷」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212936749689344000247506.jpeg/gdY4nlR5u4BxXWUikJEv2X-4SdZlLI1XE0trgBNLa4A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425660/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BC%AA%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%96%93%E6%96%B7",
+    "timestamp": "2026-12-24T17:18:12.537Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "平安夜｜中環蘭桂坊人頭湧　酒吧生意按年升30%　延長營業至清晨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212787113431404544782605.jpeg/YFTVtvzKC2SiXFWsJXCfBWl5NSHIvLK9NfDLsjXwy7I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425485/%E7%8E%8B%E5%82%9160%E6%AD%B2%E5%89%8D%E5%A6%BB%E8%8E%AB%E7%B6%BA%E9%9B%AF%E6%BF%80%E7%BD%95%E9%9C%B2%E9%9D%A2-%E6%8C%A8%E5%AF%A6%E6%BD%98%E5%BF%97%E6%96%87%E5%90%88%E7%85%A7%E7%8B%80%E6%85%8B%E4%BC%BC%E8%B6%B3%E5%B0%91%E5%A5%B3",
     "timestamp": "2026-12-24T11:18:34.718Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旅監局海關入境處聖誕元旦前夕　巡查內地入境旅行團確保旅客權益",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212841283014365184854267.jpeg/4Kb571tcqh3a83n9dyeiTO__qd5hEgp21bN9o9WzfaM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425619/%E6%97%85%E7%9B%A3%E5%B1%80%E6%B5%B7%E9%97%9C%E5%85%A5%E5%A2%83%E8%99%95%E8%81%96%E8%AA%95%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95-%E5%B7%A1%E6%9F%A5%E5%85%A7%E5%9C%B0%E5%85%A5%E5%A2%83%E6%97%85%E8%A1%8C%E5%9C%98%E7%A2%BA%E4%BF%9D%E6%97%85%E5%AE%A2%E6%AC%8A%E7%9B%8A",
-    "timestamp": "2026-12-24T10:59:46.803Z",
     "strategy": ".content-card__main"
   }
 ];
