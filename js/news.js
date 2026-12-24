@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T02:59:00.885Z
+// Last updated: 2026-12-24T03:21:11.148Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins尾場演唱會勁寵粉二度Encore　徇眾要求即時加碼唱多4首遺珠",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212622285366628352076893.jpeg/AOtvUW5N3CcMhkT7JLNDNuv-EAvCgnA9rH6BvJZ-gbw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425292/twins%E5%B0%BE%E5%A0%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%8B%81%E5%AF%B5%E7%B2%89%E4%BA%8C%E5%BA%A6encore-%E5%BE%87%E7%9C%BE%E8%A6%81%E6%B1%82%E5%8D%B3%E6%99%82%E5%8A%A0%E7%A2%BC%E5%94%B1%E5%A4%9A4%E9%A6%96%E9%81%BA%E7%8F%A0",
+    "timestamp": "2026-12-24T03:21:11.148Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "外賣煲仔飯起火｜大快活：分店未有妥善降溫　要求全線加強把關",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425289/spacex%E8%A9%B3%E8%BF%B0%E7%83%8F%E5%85%8B%E8%98%AD%E6%98%9F%E9%8F%88%E9%99%90%E9%80%9F%E7%B6%93%E9%81%8E-%E8%B7%AF%E9%80%8F-%E7%82%BA%E8%AA%B0%E4%B8%8B%E4%BB%A4%E9%99%90%E9%80%9F%E6%8F%90%E4%BE%9B%E6%96%B0%E7%B7%9A%E7%B4%A2",
     "timestamp": "2026-12-23T20:58:57.576Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "SpaceX詳述烏克蘭星鏈限速經過　路透：為誰下令限速提供新線索",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187251354356158464176859.jpeg/s4CtoUGEGGxntB3ItDmRWC2Sg5_Wh9A68RHY3fER2N0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425289/spacex%E8%A9%B3%E8%BF%B0%E7%83%8F%E5%85%8B%E8%98%AD%E6%98%9F%E9%8F%88%E9%99%90%E9%80%9F%E7%B6%93%E9%81%8E-%E8%B7%AF%E9%80%8F-%E7%82%BA%E8%AA%B0%E4%B8%8B%E4%BB%A4%E9%99%90%E9%80%9F%E6%8F%90%E4%BE%9B%E6%96%B0%E7%B7%9A%E7%B4%A2",
-    "timestamp": "2026-12-23T20:45:22.737Z",
     "strategy": ".content-card__main"
   }
 ];
