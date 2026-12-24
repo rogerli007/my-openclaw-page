@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T22:18:23.047Z
+// Last updated: 2026-12-24T22:29:32.220Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕天氣｜天文台：冷鋒橫過今晚跌至14度　周日市區低見9度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213010872646242304905816.jpeg/jUB43sICucFYYG6X0zn3Rg_pNTOS6njXAFTFywBUxcs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425657/%E8%81%96%E8%AA%95%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E%E4%BB%8A%E6%99%9A%E8%B7%8C%E8%87%B314%E5%BA%A6-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B9%E5%BA%A6",
+    "timestamp": "2026-12-24T22:29:32.220Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕天氣｜天文台：冷鋒橫過今晚跌至14度　周日市區低見9度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212920885627850752897235.jpeg/zeLYSaM3QOKjxz9RTHnw2NZOQ1aCPgY87z-Hhu8_h4Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425656/%E7%99%BD%E7%89%8C%E8%BB%8A%E5%8F%B8%E6%A9%9F%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E6%8B%9B%E5%AE%A2-%E9%A6%99%E6%B8%AF%E8%BF%94%E5%85%A7%E5%9C%B0-%E8%AD%A6%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%B1%95%E9%96%8B%E8%A1%8C%E5%8B%95%E6%89%A3%E7%95%993%E8%BB%8A",
     "timestamp": "2026-12-24T16:20:26.922Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜半山堅道兩車越線攝車罅爬頭　小巴險捱撞　網民籲舉報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212914118592303104740586.jpeg/SGZX5ybvRBQ1kkykblmxu08_qu-MvE7L0Tv2RdE79kU",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425653/%E8%BB%8Acam-%E5%8D%8A%E5%B1%B1%E5%A0%85%E9%81%93%E5%85%A9%E8%BB%8A%E8%B6%8A%E7%B7%9A%E6%94%9D%E8%BB%8A%E7%BD%85%E7%88%AC%E9%A0%AD-%E5%B0%8F%E5%B7%B4%E9%9A%AA%E6%8D%B1%E6%92%9E-%E7%B6%B2%E6%B0%91%E7%B1%B2%E8%88%89%E5%A0%B1",
-    "timestamp": "2026-12-24T15:59:12.357Z",
     "strategy": ".content-card__main"
   }
 ];
