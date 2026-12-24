@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T20:45:18.676Z
+// Last updated: 2026-12-24T20:58:57.202Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
+    "timestamp": "2026-12-24T20:58:57.202Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251206/1074121574132486144102539.jpeg/C2nadd4FDgnd-fJ_fti5DoWZcWqQl0emG0pDohtKQ6I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425634/%E5%8D%97%E6%A5%B5%E5%B0%8F%E5%B3%B6%E8%87%AA%E8%A3%BD%E8%96%91%E9%A4%85%E8%88%B9%E5%B1%8B-%E8%81%96%E8%AA%95%E7%B1%8C%E6%BC%94%E8%80%B6%E7%A9%8C%E8%AA%95%E7%94%9F%E5%8A%87%E7%B5%A6%E5%8D%83%E9%9A%BB%E4%BC%81%E9%B5%9D%E7%9C%8B",
     "timestamp": "2026-12-24T14:58:57.496Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "清遠長隆雌象遭發情公象攻擊亡　網民炮轟園方雄雌象群混養釀禍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212793994140979200478253.jpeg/9fXyP05yLjxZxLi-WbtrokU_XfVLgp-o_WVyGf1lchk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425517/%E6%B8%85%E9%81%A0%E9%95%B7%E9%9A%86%E9%9B%8C%E8%B1%A1%E9%81%AD%E7%99%BC%E6%83%85%E5%85%AC%E8%B1%A1%E6%94%BB%E6%93%8A%E4%BA%A1-%E7%B6%B2%E6%B0%91%E7%82%AE%E8%BD%9F%E5%9C%92%E6%96%B9%E9%9B%84%E9%9B%8C%E8%B1%A1%E7%BE%A4%E6%B7%B7%E9%A4%8A%E9%87%80%E7%A6%8D",
-    "timestamp": "2026-12-24T14:45:15.081Z",
     "strategy": ".content-card__main"
   }
 ];
