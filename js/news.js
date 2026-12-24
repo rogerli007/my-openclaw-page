@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T22:29:32.220Z
+// Last updated: 2026-12-24T22:47:17.119Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕連續3日打擊醉駕　警黃大仙及秀茂坪截查可疑車　3司機被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213014128289910784928431.jpeg/dDrmejzg2RPszo15OEnVT3XpoiwISNeEIzbeHCM23hw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425671/%E8%81%96%E8%AA%95%E9%80%A3%E7%BA%8C3%E6%97%A5%E6%89%93%E6%93%8A%E9%86%89%E9%A7%95-%E8%AD%A6%E9%BB%83%E5%A4%A7%E4%BB%99%E5%8F%8A%E7%A7%80%E8%8C%82%E5%9D%AA%E6%88%AA%E6%9F%A5%E5%8F%AF%E7%96%91%E8%BB%8A-3%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-24T22:47:17.119Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕天氣｜天文台：冷鋒橫過今晚跌至14度　周日市區低見9度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212928563821416448195642.jpeg/EJuO5gj42RFmMJOUYczA2neMqHQbj71rSlu1OW9btTk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425654/%E5%B9%B3%E5%AE%89%E5%A4%9C-%E4%B8%AD%E7%92%B0%E8%98%AD%E6%A1%82%E5%9D%8A%E4%BA%BA%E9%A0%AD%E6%B9%A7-%E9%85%92%E5%90%A7%E7%94%9F%E6%84%8F%E6%8C%89%E5%B9%B4%E5%8D%8730-%E5%BB%B6%E9%95%B7%E7%87%9F%E6%A5%AD%E8%87%B3%E6%B8%85%E6%99%A8",
     "timestamp": "2026-12-24T16:45:08.434Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "白牌車司機社交平台招客　香港返內地　警平安夜展開行動扣留3車",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212920885627850752897235.jpeg/zeLYSaM3QOKjxz9RTHnw2NZOQ1aCPgY87z-Hhu8_h4Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425656/%E7%99%BD%E7%89%8C%E8%BB%8A%E5%8F%B8%E6%A9%9F%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E6%8B%9B%E5%AE%A2-%E9%A6%99%E6%B8%AF%E8%BF%94%E5%85%A7%E5%9C%B0-%E8%AD%A6%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%B1%95%E9%96%8B%E8%A1%8C%E5%8B%95%E6%89%A3%E7%95%993%E8%BB%8A",
-    "timestamp": "2026-12-24T16:20:26.922Z",
     "strategy": ".content-card__main"
   }
 ];
