@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T04:32:15.031Z
+// Last updated: 2026-12-24T04:45:20.583Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華演唱會｜謝霆鋒任表演嘉賓　重唱《孤星淚》憶27年前提攜情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212738167438839808420159.jpeg/zCs2kKimoPknyLKBuFt0KEnuvVRJKp7fBToAxQU6AMU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60425382/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E8%AC%9D%E9%9C%86%E9%8B%92%E4%BB%BB%E8%A1%A8%E6%BC%94%E5%98%89%E8%B3%93-%E9%87%8D%E5%94%B1-%E5%AD%A4%E6%98%9F%E6%B7%9A-%E6%86%B627%E5%B9%B4%E5%89%8D%E6%8F%90%E6%94%9C%E6%83%85",
+    "timestamp": "2026-12-24T04:45:20.583Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Costco三文魚拉絲黏液嚇壞網民！營養師警告吃錯恐中毒+4招辨變質",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212478805629734912094726.jpeg/MwST42bdRiUGqJRm6NzN5WbWRnPNV9RbY1N33mNTd94?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425128/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%8B%9B%E7%89%8C-%E9%AB%98%E5%B8%BD-%E6%88%B4%E8%B6%B3%E6%95%B8%E5%8D%81%E5%B9%B4-%E7%B4%85%E9%A4%A8%E7%BD%95%E6%9C%89%E9%99%A4%E5%B8%BD%E8%A6%8B%E6%AD%8C%E8%BF%B7%E6%8F%AD%E9%96%8B%E7%A5%9E%E7%A7%98%E9%9D%A2%E7%B4%97",
     "timestamp": "2026-12-23T22:45:09.241Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "平安夜天氣｜天文台：今大致天晴溫暖最高23度　明迎冷鋒顯著降溫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212651918048890880340621.jpeg/uhgrZYG_b8t3HF5c1X5-cMqOlvJSHGkWFDYrFBQ2KxQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425279/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4%E6%BA%AB%E6%9A%96%E6%9C%80%E9%AB%9823%E5%BA%A6-%E6%98%8E%E8%BF%8E%E5%86%B7%E9%8B%92%E9%A1%AF%E8%91%97%E9%99%8D%E6%BA%AB",
-    "timestamp": "2026-12-23T22:29:41.737Z",
     "strategy": ".content-card__main"
   }
 ];
