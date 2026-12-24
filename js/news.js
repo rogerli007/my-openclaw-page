@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T05:45:38.545Z
+// Last updated: 2026-12-24T05:59:09.017Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "政府刊憲規管夾公仔機　擬設18個月適應期　納入有獎娛樂遊戲牌照",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260504/1128062011754811392612890.jpeg/8vreOuKTf-iUTQnwJAe9nPzID_1DGrrc59THDP3Uxww?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425423/%E6%94%BF%E5%BA%9C%E5%88%8A%E6%86%B2%E8%A6%8F%E7%AE%A1%E5%A4%BE%E5%85%AC%E4%BB%94%E6%A9%9F-%E6%93%AC%E8%A8%AD18%E5%80%8B%E6%9C%88%E9%81%A9%E6%87%89%E6%9C%9F-%E7%B4%8D%E5%85%A5%E6%9C%89%E7%8D%8E%E5%A8%9B%E6%A8%82%E9%81%8A%E6%88%B2%E7%89%8C%E7%85%A7",
+    "timestamp": "2026-12-24T05:59:09.017Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國姊妹花設局掠老翁20萬鎊　閃婚轉手給胞妹接力改遺囑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251015/1055187038485090304987203.jpeg/gzogcRW_Lh33AUjQ62TIQx1QTP0YEBWBrxpz-q8ac_o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%86%AB%E5%B8%ABEasy/60280291/%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86-%E5%8F%AA%E9%9D%A0%E8%A3%9C%E5%85%85%E9%88%A3%E8%B3%AA%E4%B8%8D%E8%B6%B3%E5%A4%A0-%EF%BC%94%E5%A4%A7%E9%97%9C%E9%8D%B5%E5%8A%A9%E4%BD%A0%E5%BC%B7%E5%8C%96%E5%90%B8%E6%94%B6",
     "timestamp": "2026-12-23T23:29:43.913Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "自閉症男童聖誕音樂會呆站欲逃　全班改跳手語好友換位引導暖全網",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212381264909176832793641.png/c5jUQy_jZ47soAg78LrZGJVuyCQg3hXBGZ6poxmeqaM",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424707/%E8%87%AA%E9%96%89%E7%97%87%E7%94%B7%E7%AB%A5%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E6%9C%83%E5%91%86%E7%AB%99%E6%AC%B2%E9%80%83-%E5%85%A8%E7%8F%AD%E6%94%B9%E8%B7%B3%E6%89%8B%E8%AA%9E%E5%A5%BD%E5%8F%8B%E6%8F%9B%E4%BD%8D%E5%BC%95%E5%B0%8E%E6%9A%96%E5%85%A8%E7%B6%B2",
-    "timestamp": "2026-12-23T23:18:34.064Z",
     "strategy": ".content-card__main"
   }
 ];
