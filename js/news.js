@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T03:45:20.645Z
+// Last updated: 2026-12-24T03:59:02.136Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內媒揭吃播暴利內幕：百萬粉絲網紅一條片叫價14萬　直播時薪10萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212726667210919936734501.jpeg/smp9y0xuAlpWPnEQmIniKrfguZ5CjjpTajXkt2o15Lc",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425362/%E5%85%A7%E5%AA%92%E6%8F%AD%E5%90%83%E6%92%AD%E6%9A%B4%E5%88%A9%E5%85%A7%E5%B9%95-%E7%99%BE%E8%90%AC%E7%B2%89%E7%B5%B2%E7%B6%B2%E7%B4%85%E4%B8%80%E6%A2%9D%E7%89%87%E5%8F%AB%E5%83%B914%E8%90%AC-%E7%9B%B4%E6%92%AD%E6%99%82%E8%96%AA10%E8%90%AC",
+    "timestamp": "2026-12-24T03:59:02.136Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "福岡人氣餐廳爆食安疑雲！疑「工業用矽砂烤魚」　網憂：恐致肺癌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212626003461935104739451.jpeg/-PAQuq0r8KbbD3FCBBF1k1skWK-c8hNUxs2gRMbNoEQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425293/%E5%B7%B4%E8%A5%BF%E8%AD%A6%E6%96%B9%E9%8E%96%E5%AE%9A15%E4%BA%BA%E7%8A%AF%E7%BD%AA%E7%B6%B2%E7%B5%A1-%E6%93%AC%E7%9B%A7%E6%8B%89%E5%B0%B1%E8%81%B7%E5%85%B8%E7%A6%AE%E5%89%8D%E5%BE%8C%E6%96%BD%E8%A5%B2",
     "timestamp": "2026-12-23T21:59:09.828Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄烏節日停火生效前　俄軍攻擊基輔等地釀至少19死",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212601848771383296768290.jpeg/U8YhDrqUaPFYWHq0Rn37BspmQpbVlSR3QL2NMEC9jTA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425288/%E4%BF%84%E7%83%8F%E7%AF%80%E6%97%A5%E5%81%9C%E7%81%AB%E7%94%9F%E6%95%88%E5%89%8D-%E4%BF%84%E8%BB%8D%E6%94%BB%E6%93%8A%E5%9F%BA%E8%BC%94%E7%AD%89%E5%9C%B0%E9%87%80%E8%87%B3%E5%B0%9119%E6%AD%BB",
-    "timestamp": "2026-12-23T21:29:39.886Z",
     "strategy": ".content-card__main"
   }
 ];
