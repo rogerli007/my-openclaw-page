@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T09:20:15.792Z
+// Last updated: 2026-12-24T09:45:43.638Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "減1斤獎500¥　深圳公司辦減肥大賽　80後員工狂減26公斤捧走2.8萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212432666956140544415089.jpeg/96nHlzsZteDbFpK3RzOZG1bO42h2ADggZ-ReOGfkXjg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425001/%E6%B8%9B1%E6%96%A4%E7%8D%8E500-%E6%B7%B1%E5%9C%B3%E5%85%AC%E5%8F%B8%E8%BE%A6%E6%B8%9B%E8%82%A5%E5%A4%A7%E8%B3%BD-80%E5%BE%8C%E5%93%A1%E5%B7%A5%E7%8B%82%E6%B8%9B26%E5%85%AC%E6%96%A4%E6%8D%A7%E8%B5%B02-8%E8%90%AC",
+    "timestamp": "2026-12-24T09:45:43.638Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "粉嶺安居街充電站冒煙｜疑電動車充電時冒出濃煙　初步不涉充電樁",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212622285366628352076893.jpeg/AOtvUW5N3CcMhkT7JLNDNuv-EAvCgnA9rH6BvJZ-gbw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425292/twins%E5%B0%BE%E5%A0%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%8B%81%E5%AF%B5%E7%B2%89%E4%BA%8C%E5%BA%A6encore-%E5%BE%87%E7%9C%BE%E8%A6%81%E6%B1%82%E5%8D%B3%E6%99%82%E5%8A%A0%E7%A2%BC%E5%94%B1%E5%A4%9A4%E9%A6%96%E9%81%BA%E7%8F%A0",
     "timestamp": "2026-12-24T03:21:11.148Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "外賣煲仔飯起火｜大快活：分店未有妥善降溫　要求全線加強把關",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212722805452312576954207.jpeg/adp__89NLc_LTuyFk6bVs9z1bNffb9BqkpU2EpKVNhI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425357/%E5%A4%96%E8%B3%A3%E7%85%B2%E4%BB%94%E9%A3%AF%E8%B5%B7%E7%81%AB-%E5%A4%A7%E5%BF%AB%E6%B4%BB-%E5%88%86%E5%BA%97%E6%9C%AA%E6%9C%89%E5%A6%A5%E5%96%84%E9%99%8D%E6%BA%AB-%E8%A6%81%E6%B1%82%E5%85%A8%E7%B7%9A%E5%8A%A0%E5%BC%B7%E6%8A%8A%E9%97%9C",
-    "timestamp": "2026-12-24T02:59:00.885Z",
     "strategy": ".content-card__main"
   }
 ];
