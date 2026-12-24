@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T09:45:43.638Z
+// Last updated: 2026-12-24T09:59:16.730Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國擬對歐洲出口3527億液化天然氣　搶下俄羅斯能源大單",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250728/1026312978653777920049528.jpeg/QBGYj_bqQlEK3BSg1bhaG1KfJ04TLdUXN-ZJsDfmSbA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425553/%E7%BE%8E%E5%9C%8B%E6%93%AC%E5%B0%8D%E6%AD%90%E6%B4%B2%E5%87%BA%E5%8F%A33527%E5%84%84%E6%B6%B2%E5%8C%96%E5%A4%A9%E7%84%B6%E6%B0%A3-%E6%90%B6%E4%B8%8B%E4%BF%84%E7%BE%85%E6%96%AF%E8%83%BD%E6%BA%90%E5%A4%A7%E5%96%AE",
+    "timestamp": "2026-12-24T09:59:16.730Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "減1斤獎500¥　深圳公司辦減肥大賽　80後員工狂減26公斤捧走2.8萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212701811350179840864291.jpeg/MHSZ7b7knPUxvsLXT6hwX7P71DO3JKZHdQ1E73UNRO8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425109/%E9%9C%B8%E6%B0%A3%E6%89%93%E8%B3%9E-3%E8%90%AC-%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5-%E7%AB%9F%E6%98%AF%E5%81%87%E5%AF%8C%E5%95%86-%E7%B2%BE%E5%BF%83%E8%A8%AD%E5%B1%80%E5%80%92%E9%A8%99%E5%A5%B3%E4%B8%BB%E6%92%AD-122%E8%90%AC",
     "timestamp": "2026-12-24T03:32:24.453Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Twins尾場演唱會勁寵粉二度Encore　徇眾要求即時加碼唱多4首遺珠",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212622285366628352076893.jpeg/AOtvUW5N3CcMhkT7JLNDNuv-EAvCgnA9rH6BvJZ-gbw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425292/twins%E5%B0%BE%E5%A0%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%8B%81%E5%AF%B5%E7%B2%89%E4%BA%8C%E5%BA%A6encore-%E5%BE%87%E7%9C%BE%E8%A6%81%E6%B1%82%E5%8D%B3%E6%99%82%E5%8A%A0%E7%A2%BC%E5%94%B1%E5%A4%9A4%E9%A6%96%E9%81%BA%E7%8F%A0",
-    "timestamp": "2026-12-24T03:21:11.148Z",
     "strategy": ".content-card__main"
   }
 ];
