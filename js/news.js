@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T17:45:13.033Z
+// Last updated: 2026-12-24T17:58:55.735Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "八鄉兩車相撞　長髮女又跌又跪理論　一司機吹波波超標｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212947560881197056386107.jpeg/vrEaj0K-0H_FquH4qQkcx-SDlfVCcipoLnGgRS5xoEU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425662/%E5%85%AB%E9%84%89%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E9%95%B7%E9%AB%AE%E5%A5%B3%E5%8F%88%E8%B7%8C%E5%8F%88%E8%B7%AA%E7%90%86%E8%AB%96-%E4%B8%80%E5%8F%B8%E6%A9%9F%E5%90%B9%E6%B3%A2%E6%B3%A2%E8%B6%85%E6%A8%99-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-24T17:58:55.735Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新加坡國立健保集團系統遭入侵　約110萬人資料恐外泄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212814610483122176709536.jpeg/piLBosqhE_V5KVhi6CyIgZCDqsb7WbOjp8447KfOOOw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425546/%E6%98%9F%E5%BB%9A-%E6%B8%AF%E7%89%88%E7%9F%B3%E5%8E%9F%E9%87%8C%E7%BE%8E-%E7%85%8E%E8%9B%8B%E9%A9%9A%E8%AE%8A%E7%BE%8E%E5%A5%B3%E5%BB%9A%E6%88%BF-%E9%97%9C%E7%B6%93%E7%BF%B0%E6%9B%AC%E9%BA%92%E9%BA%9F%E8%87%82%E5%8B%81%E6%90%B6%E9%8F%A1",
     "timestamp": "2026-12-24T11:59:57.513Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Coffee林芊妤防寒背帶遭狙擊後　KOL再出片認呃流量：攞你做炮灰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212835271771426816186937.jpeg/dTWKqLBCT65j8BrP-p-Ck9hSxxXQGGR-z9MTn8_TE58?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425602/coffee%E6%9E%97%E8%8A%8A%E5%A6%A4%E9%98%B2%E5%AF%92%E8%83%8C%E5%B8%B6%E9%81%AD%E7%8B%99%E6%93%8A%E5%BE%8C-kol%E5%86%8D%E5%87%BA%E7%89%87%E8%AA%8D%E5%91%83%E6%B5%81%E9%87%8F-%E6%94%9E%E4%BD%A0%E5%81%9A%E7%82%AE%E7%81%B0",
-    "timestamp": "2026-12-24T11:45:11.514Z",
     "strategy": ".content-card__main"
   }
 ];
