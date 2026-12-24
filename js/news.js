@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T10:19:07.495Z
+// Last updated: 2026-12-24T10:30:19.368Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "孟加拉前總理逃亡印度2年　預定12.26回國　恐面臨死刑判決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240108/820901615635533824871239.jpeg/jDSMm_s5n4gF4uPQ7XGaPMejDFNXNYuJUSyQ_FEskPw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425524/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%89%8D%E7%B8%BD%E7%90%86%E9%80%83%E4%BA%A1%E5%8D%B0%E5%BA%A62%E5%B9%B4-%E9%A0%90%E5%AE%9A12-26%E5%9B%9E%E5%9C%8B-%E6%81%90%E9%9D%A2%E8%87%A8%E6%AD%BB%E5%88%91%E5%88%A4%E6%B1%BA",
+    "timestamp": "2026-12-24T10:30:19.368Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港鐵女趕考試險暈倒　感激乘客伸援手幫召車赴試場　本尊留言超暖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212726667210919936734501.jpeg/smp9y0xuAlpWPnEQmIniKrfguZ5CjjpTajXkt2o15Lc",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425362/%E5%85%A7%E5%AA%92%E6%8F%AD%E5%90%83%E6%92%AD%E6%9A%B4%E5%88%A9%E5%85%A7%E5%B9%95-%E7%99%BE%E8%90%AC%E7%B2%89%E7%B5%B2%E7%B6%B2%E7%B4%85%E4%B8%80%E6%A2%9D%E7%89%87%E5%8F%AB%E5%83%B914%E8%90%AC-%E7%9B%B4%E6%92%AD%E6%99%82%E8%96%AA10%E8%90%AC",
     "timestamp": "2026-12-24T03:59:02.136Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "福岡人氣餐廳爆食安疑雲！疑「工業用矽砂烤魚」　網憂：恐致肺癌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212719783603081216408251.jpeg/GIBR_LwtX9XU3p7QZNSNVAvrhoQMpM3fusvJKrrLySo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425322/%E7%A6%8F%E5%B2%A1%E4%BA%BA%E6%B0%A3%E9%A4%90%E5%BB%B3%E7%88%86%E9%A3%9F%E5%AE%89%E7%96%91%E9%9B%B2-%E7%96%91-%E5%B7%A5%E6%A5%AD%E7%94%A8%E7%9F%BD%E7%A0%82%E7%83%A4%E9%AD%9A-%E7%B6%B2%E6%86%82-%E6%81%90%E8%87%B4%E8%82%BA%E7%99%8C",
-    "timestamp": "2026-12-24T03:45:20.645Z",
     "strategy": ".content-card__main"
   }
 ];
