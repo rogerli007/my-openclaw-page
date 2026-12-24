@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T08:22:26.570Z
+// Last updated: 2026-12-24T08:35:18.135Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警拘119人涉$1.2億騙款　另揭「紫外光燈驗飛」高仿演唱會門票黨",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212801568387108864542867.jpeg/gFycVp_gTKwyw5DAswWtB1FQnigUR_KH1xGSYvIRkmI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425539/%E8%AD%A6%E6%8B%98119%E4%BA%BA%E6%B6%89-1-2%E5%84%84%E9%A8%99%E6%AC%BE-%E5%8F%A6%E6%8F%AD-%E7%B4%AB%E5%A4%96%E5%85%89%E7%87%88%E9%A9%97%E9%A3%9B-%E9%AB%98%E4%BB%BF%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8%E9%BB%A8",
+    "timestamp": "2026-12-24T08:35:18.135Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "杜蘭特遭Nike解約首戰仍穿KD19　賽後感言：想繼續合作︱籃球熱話",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212707404848828416263195.jpeg/JNmZW4748YWyYUgMPwp36O4FtvYx1_0wWEFdplhBXaY",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60425313/%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%BB%A0%E6%B7%B1%E5%A4%9C%E7%88%86%E7%82%B8%E9%87%802%E6%AD%BB5%E5%A4%B1%E8%81%AF-%E9%80%BE%E5%8D%83%E4%BA%BA%E7%B7%8A%E6%80%A5%E7%96%8F%E6%95%A3-%E6%81%90%E9%9A%A8%E6%99%82%E4%BA%8C%E6%AC%A1%E7%88%86%E7%82%B8",
     "timestamp": "2026-12-24T02:22:35.551Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "工展會2026｜12大$1優惠！鮑魚福袋/大閘蟹/牛丸+免費入場方法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261211/1208079949232082944978406.jpeg/BGsGv9mNqJAYPJ0l-p1lLr5D0UG8sMt475c3ke-XN5E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60420690/%E5%B7%A5%E5%B1%95%E6%9C%832026-12%E5%A4%A7-1%E5%84%AA%E6%83%A0-%E9%AE%91%E9%AD%9A%E7%A6%8F%E8%A2%8B-%E5%A4%A7%E9%96%98%E8%9F%B9-%E7%89%9B%E4%B8%B8-%E5%85%8D%E8%B2%BB%E5%85%A5%E5%A0%B4%E6%96%B9%E6%B3%95",
-    "timestamp": "2026-12-24T01:47:42.118Z",
     "strategy": ".content-card__main"
   }
 ];
