@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T17:58:55.735Z
+// Last updated: 2026-12-24T18:20:59.245Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "顏仟汶駱克道倒車被困鬧市　謝偉俊路過肉身擋車救駕：日行一善",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212941346478755840146705.jpeg/X91QvEbgCbL1aay-9jzZob9SaqHwb2xOVcKYplXCmKY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425661/%E9%A1%8F%E4%BB%9F%E6%B1%B6%E9%A7%B1%E5%85%8B%E9%81%93%E5%80%92%E8%BB%8A%E8%A2%AB%E5%9B%B0%E9%AC%A7%E5%B8%82-%E8%AC%9D%E5%81%89%E4%BF%8A%E8%B7%AF%E9%81%8E%E8%82%89%E8%BA%AB%E6%93%8B%E8%BB%8A%E6%95%91%E9%A7%95-%E6%97%A5%E8%A1%8C%E4%B8%80%E5%96%84",
+    "timestamp": "2026-12-24T18:20:59.245Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "八鄉兩車相撞　長髮女又跌又跪理論　一司機吹波波超標｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212842947045756928123579.jpeg/HrLGOYUx2H-gR049DDpZuCiG2Q4w8iiPpbmH8qW5h_I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425606/%E5%B9%B3%E5%AE%89%E5%A4%9C-%E5%95%9F%E5%BE%B7%E9%83%B5%E8%BC%AA%E7%A2%BC%E9%A0%AD%E5%98%89%E5%B9%B4%E8%8F%AF%E6%84%88%E5%A4%9C%E6%84%88%E5%A4%9A%E4%BA%BA-%E5%8D%8A%E7%99%BE%E7%8B%97%E7%8B%97%E7%9D%87%E4%BD%8F%E6%B5%B7%E6%99%AF%E6%85%B6%E8%81%96%E8%AA%95",
     "timestamp": "2026-12-24T12:23:11.810Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "星廚｜「港版石原里美」煎蛋驚變美女廚房　關經翰曬麒麟臂勁搶鏡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212814610483122176709536.jpeg/piLBosqhE_V5KVhi6CyIgZCDqsb7WbOjp8447KfOOOw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425546/%E6%98%9F%E5%BB%9A-%E6%B8%AF%E7%89%88%E7%9F%B3%E5%8E%9F%E9%87%8C%E7%BE%8E-%E7%85%8E%E8%9B%8B%E9%A9%9A%E8%AE%8A%E7%BE%8E%E5%A5%B3%E5%BB%9A%E6%88%BF-%E9%97%9C%E7%B6%93%E7%BF%B0%E6%9B%AC%E9%BA%92%E9%BA%9F%E8%87%82%E5%8B%81%E6%90%B6%E9%8F%A1",
-    "timestamp": "2026-12-24T11:59:57.513Z",
     "strategy": ".content-card__main"
   }
 ];
