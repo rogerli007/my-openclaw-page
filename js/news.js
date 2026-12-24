@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T03:59:02.136Z
+// Last updated: 2026-12-24T04:21:15.528Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Twins完騷隊薯片可樂最想做廢柴　阿Sa爆100歲嫲嫲睇足全場冇瞓著",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212609836181622784570893.jpeg/V-GiGeq-CgRX3Ist8CUqDA0PXLo-bhT_FNkkmy7ZJJs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425290/twins%E5%AE%8C%E9%A8%B7%E9%9A%8A%E8%96%AF%E7%89%87%E5%8F%AF%E6%A8%82%E6%9C%80%E6%83%B3%E5%81%9A%E5%BB%A2%E6%9F%B4-%E9%98%BFsa%E7%88%86100%E6%AD%B2%E5%AB%B2%E5%AB%B2%E7%9D%87%E8%B6%B3%E5%85%A8%E5%A0%B4%E5%86%87%E7%9E%93%E8%91%97",
+    "timestamp": "2026-12-24T04:21:15.528Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內媒揭吃播暴利內幕：百萬粉絲網紅一條片叫價14萬　直播時薪10萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212563913124614144793621.jpeg/znZLi3uk0oWQIleoynm_rvdnzpjVdCRZWIkl_liJJf4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425273/%E5%A4%8F%E8%98%AD%E7%89%B9%E8%81%96%E8%AA%95%E7%AF%80%E8%B5%B4%E8%80%81%E4%BA%BA%E9%99%A2%E6%8E%A2%E8%A8%AA-%E7%B0%BD%E5%90%8D%E5%94%94%E8%AD%98%E4%B8%B2barbara%E7%AC%91%E6%AD%BB%E5%A9%A6%E4%BA%BA-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-23T22:18:36.779Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴西警方鎖定15人犯罪網絡　擬盧拉就職典禮前後施襲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212626003461935104739451.jpeg/-PAQuq0r8KbbD3FCBBF1k1skWK-c8hNUxs2gRMbNoEQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425293/%E5%B7%B4%E8%A5%BF%E8%AD%A6%E6%96%B9%E9%8E%96%E5%AE%9A15%E4%BA%BA%E7%8A%AF%E7%BD%AA%E7%B6%B2%E7%B5%A1-%E6%93%AC%E7%9B%A7%E6%8B%89%E5%B0%B1%E8%81%B7%E5%85%B8%E7%A6%AE%E5%89%8D%E5%BE%8C%E6%96%BD%E8%A5%B2",
-    "timestamp": "2026-12-23T21:59:09.828Z",
     "strategy": ".content-card__main"
   }
 ];
