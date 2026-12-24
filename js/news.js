@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T06:26:00.466Z
+// Last updated: 2026-12-24T06:51:27.492Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大S生前豪宅賣出　購入10年虧500萬成交　具俊曄與2子女完成轉手",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212772696077635584824361.png/96VxOWqD0LtIZwo2Rd4KIyVM-fP3m9RUVZeG01WXhtM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425464/%E5%A4%A7s%E7%94%9F%E5%89%8D%E8%B1%AA%E5%AE%85%E8%B3%A3%E5%87%BA-%E8%B3%BC%E5%85%A510%E5%B9%B4%E8%99%A7500%E8%90%AC%E6%88%90%E4%BA%A4-%E5%85%B7%E4%BF%8A%E6%9B%84%E8%88%872%E5%AD%90%E5%A5%B3%E5%AE%8C%E6%88%90%E8%BD%89%E6%89%8B",
+    "timestamp": "2026-12-24T06:51:27.492Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港女生飛越南直擊機艙老鼠　搭機防盜6招　行李拉鏈靠牆擺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212284381956280320263495.png/S29elQLQLI7fV6-e4gRi-9oQt5JF53gaoA4q-6AOKvs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60425305/spacex%E6%9B%BE%E5%8D%876-%E5%82%B32500%E5%84%84%E7%BE%8E%E5%85%83%E7%A0%B8%E5%90%91%E8%8B%B1%E5%81%89%E9%81%94-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AE%97%E5%8A%9B%E9%87%8E%E5%BF%83%E6%9C%89%E5%A4%9A%E5%A4%A7",
     "timestamp": "2026-12-23T23:58:59.704Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄烏的2027：將變200年來為時最長的歐洲戰爭？｜Jack Talk・去片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212472238645710848761805.jpeg/xSjSy0bBkucw6Qp2T7E5wr2KrkMu_CLHoZq_9aGav_U",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60424979/%E4%BF%84%E7%83%8F%E7%9A%842027-%E5%B0%87%E8%AE%8A200%E5%B9%B4%E4%BE%86%E7%82%BA%E6%99%82%E6%9C%80%E9%95%B7%E7%9A%84%E6%AD%90%E6%B4%B2%E6%88%B0%E7%88%AD-jack-talk-%E5%8E%BB%E7%89%87",
-    "timestamp": "2026-12-23T23:44:49.673Z",
     "strategy": ".content-card__main"
   }
 ];
