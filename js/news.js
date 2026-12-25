@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T23:29:42.669Z
+// Last updated: 2026-12-25T23:59:07.203Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "每日飲食限時縮至9小時　美國研究：或能改善長者記憶與認知表現",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261217/1210221003355983872543096.jpeg/COe9T4j-plZBEPByUV1xEYx-6UgyE_AxGQA9jRkAPY0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60375575/%E6%AF%8F%E6%97%A5%E9%A3%B2%E9%A3%9F%E9%99%90%E6%99%82%E7%B8%AE%E8%87%B39%E5%B0%8F%E6%99%82-%E7%BE%8E%E5%9C%8B%E7%A0%94%E7%A9%B6-%E6%88%96%E8%83%BD%E6%94%B9%E5%96%84%E9%95%B7%E8%80%85%E8%A8%98%E6%86%B6%E8%88%87%E8%AA%8D%E7%9F%A5%E8%A1%A8%E7%8F%BE",
+    "timestamp": "2026-12-25T23:59:07.203Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "每日飲食限時縮至9小時　美國研究：或能改善長者記憶與認知表現",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022129374433280361897.jpeg/YJ2XUPU9weo4YiD2qUfkC-I09NKkXsToh1haIIdYWiA",
     "url": "https://www.hk01.com/01TV/60423785/%E6%B2%88%E9%9C%87%E8%BB%92%E8%AB%87%E8%88%87%E9%99%B3%E6%AC%A3%E5%A6%8D%E7%9B%B8%E8%99%95-%E5%AD%B8%E6%9C%83%E6%94%BE%E9%AC%86%E6%94%BE%E4%B8%8B%E4%B8%80%E4%BA%9B%E6%9D%B1%E8%A5%BF",
     "timestamp": "2026-12-25T18:20:54.975Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "旺角瑞幸咖啡招牌遭嘲似「殯儀風」　今凌晨急用紅帆布包起招牌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213307259866583040970584.jpeg/YJxvg5yLjWs_PVnwYjWsnBJ2M7NeWFz1FU80gj9PNII?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425920/%E6%97%BA%E8%A7%92%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%8B%9B%E7%89%8C%E9%81%AD%E5%98%B2%E4%BC%BC-%E6%AE%AF%E5%84%80%E9%A2%A8-%E4%BB%8A%E5%87%8C%E6%99%A8%E6%80%A5%E7%94%A8%E7%B4%85%E5%B8%86%E5%B8%83%E5%8C%85%E8%B5%B7%E6%8B%9B%E7%89%8C",
-    "timestamp": "2026-12-25T17:59:44.414Z",
     "strategy": ".content-card__main"
   }
 ];
