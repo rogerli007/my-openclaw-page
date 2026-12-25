@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T00:33:33.281Z
+// Last updated: 2026-12-25T00:55:56.284Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Meta智能眼鏡被指威脅私隱　荷蘭法院下令停止銷售",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261006/1184180985923637248614752.jpeg/1M1DUOscQqeFbwMiGpnFqlUK2YRk4T0khFjBzYRYwc0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425677/meta%E6%99%BA%E8%83%BD%E7%9C%BC%E9%8F%A1%E8%A2%AB%E6%8C%87%E5%A8%81%E8%84%85%E7%A7%81%E9%9A%B1-%E8%8D%B7%E8%98%AD%E6%B3%95%E9%99%A2%E4%B8%8B%E4%BB%A4%E5%81%9C%E6%AD%A2%E9%8A%B7%E5%94%AE",
+    "timestamp": "2026-12-25T00:55:56.284Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "每日一杯「這飲品」能護心？研究證實：日飲一杯增10種癌症風險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212941346478755840146705.jpeg/X91QvEbgCbL1aay-9jzZob9SaqHwb2xOVcKYplXCmKY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425661/%E9%A1%8F%E4%BB%9F%E6%B1%B6%E9%A7%B1%E5%85%8B%E9%81%93%E5%80%92%E8%BB%8A%E8%A2%AB%E5%9B%B0%E9%AC%A7%E5%B8%82-%E8%AC%9D%E5%81%89%E4%BF%8A%E8%B7%AF%E9%81%8E%E8%82%89%E8%BA%AB%E6%93%8B%E8%BB%8A%E6%95%91%E9%A7%95-%E6%97%A5%E8%A1%8C%E4%B8%80%E5%96%84",
     "timestamp": "2026-12-24T18:20:59.245Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "八鄉兩車相撞　長髮女又跌又跪理論　一司機吹波波超標｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212947560881197056386107.jpeg/vrEaj0K-0H_FquH4qQkcx-SDlfVCcipoLnGgRS5xoEU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425662/%E5%85%AB%E9%84%89%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E9%95%B7%E9%AB%AE%E5%A5%B3%E5%8F%88%E8%B7%8C%E5%8F%88%E8%B7%AA%E7%90%86%E8%AB%96-%E4%B8%80%E5%8F%B8%E6%A9%9F%E5%90%B9%E6%B3%A2%E6%B3%A2%E8%B6%85%E6%A8%99-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-24T17:58:55.735Z",
     "strategy": ".content-card__main"
   }
 ];
