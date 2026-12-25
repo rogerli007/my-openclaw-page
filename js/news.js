@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T12:23:22.469Z
+// Last updated: 2026-12-25T12:37:15.292Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚樂怡11歲女兒生日五官標緻似足媽咪　商人老公罕同框合照切蛋糕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213138624791449600608241.jpeg/zC1s9BjIuvDKt_ipXqqZJZRRYvGmFpI4IcEvNCHBLzQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425783/%E5%A7%9A%E6%A8%82%E6%80%A111%E6%AD%B2%E5%A5%B3%E5%85%92%E7%94%9F%E6%97%A5%E4%BA%94%E5%AE%98%E6%A8%99%E7%B7%BB%E4%BC%BC%E8%B6%B3%E5%AA%BD%E5%92%AA-%E5%95%86%E4%BA%BA%E8%80%81%E5%85%AC%E7%BD%95%E5%90%8C%E6%A1%86%E5%90%88%E7%85%A7%E5%88%87%E8%9B%8B%E7%B3%95",
+    "timestamp": "2026-12-25T12:37:15.292Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警是個大佬線上看結局11-15劇情丨羅子溢臥底身份敗露+林盛斌病危",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260403/1116876981116342272453186.jpeg/1VK8uuo_F_yu2e93SQoVXKapKvFX7WMRkLwyGLW8Mhg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425748/%E8%81%96%E8%AA%95%E7%AF%80-%E8%87%B3%E4%B8%8A%E5%8D%8810%E6%99%82%E9%80%BE22-6%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%9B%A2%E6%B8%AF-%E5%85%A5%E5%A2%836-2%E8%90%AC-15%E8%90%AC%E6%B8%AF%E4%BA%BA%E5%8C%97%E4%B8%8A",
     "timestamp": "2026-12-25T04:59:13.160Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "紐約地鐵再添命案　發生在梁傑財案前一天　友人悲慟促增派警力",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213095233479249920165487.png/DQKkRSDXeR9jGGiZK_XuMrmMkHetaUd5Azx2lAM8dpQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425699/%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E5%86%8D%E6%B7%BB%E5%91%BD%E6%A1%88-%E7%99%BC%E7%94%9F%E5%9C%A8%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%89%8D%E4%B8%80%E5%A4%A9-%E5%8F%8B%E4%BA%BA%E6%82%B2%E6%85%9F%E4%BF%83%E5%A2%9E%E6%B4%BE%E8%AD%A6%E5%8A%9B",
-    "timestamp": "2026-12-25T04:45:32.665Z",
     "strategy": ".content-card__main"
   }
 ];
