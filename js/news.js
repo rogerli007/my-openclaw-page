@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T16:45:04.434Z
+// Last updated: 2026-12-25T16:58:58.978Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "利物浦前球星法明奴來香港過聖誕　尖沙咀被01｢捕獲｣感受冬日氣氛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213295388732166144910643.jpeg/84fvwFKD8jygrASV3fCVjcfKEK8X2BeZB9gvhQfYL4U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425913/%E5%88%A9%E7%89%A9%E6%B5%A6%E5%89%8D%E7%90%83%E6%98%9F%E6%B3%95%E6%98%8E%E5%A5%B4%E4%BE%86%E9%A6%99%E6%B8%AF%E9%81%8E%E8%81%96%E8%AA%95-%E5%B0%96%E6%B2%99%E5%92%80%E8%A2%AB01-%E6%8D%95%E7%8D%B2-%E6%84%9F%E5%8F%97%E5%86%AC%E6%97%A5%E6%B0%A3%E6%B0%9B",
+    "timestamp": "2026-12-25T16:58:58.978Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節平安夜一連兩晚愈夜愈多人　多圖看清尖沙咀蘭桂坊各區逼爆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213195102306963456418570.jpeg/2At1n-z9HBS1qcG06KSeUcKFa0b_p3lGZidLvEMnS7w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425875/%E6%97%BA%E8%A7%92%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%88%90%E8%81%96%E8%AA%95%E6%96%B0%E6%89%93%E5%8D%A1%E9%BB%9E-%E5%B7%A8%E5%9E%8B%E8%97%8D%E7%99%BD%E6%8B%9B%E7%89%8C%E6%83%B9%E8%AD%B0-%E5%B8%82%E6%B0%91%E7%AC%91%E4%BC%BC%E6%AE%AF%E5%84%80%E9%A4%A8",
     "timestamp": "2026-12-25T11:29:33.574Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國王室齊聚聖誕禮拜　查理斯威廉料現身　哈里卡米拉將缺席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213205765460856832890623.jpeg/bOuouhZXEp41OVt5rCmzwEaHcESAs0FHr12v_q9dr_4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425871/%E8%8B%B1%E5%9C%8B%E7%8E%8B%E5%AE%A4%E9%BD%8A%E8%81%9A%E8%81%96%E8%AA%95%E7%A6%AE%E6%8B%9C-%E6%9F%A5%E7%90%86%E6%96%AF%E5%A8%81%E5%BB%89%E6%96%99%E7%8F%BE%E8%BA%AB-%E5%93%88%E9%87%8C%E5%8D%A1%E7%B1%B3%E6%8B%89%E5%B0%87%E7%BC%BA%E5%B8%AD",
-    "timestamp": "2026-12-25T11:00:32.666Z",
     "strategy": ".content-card__main"
   }
 ];
