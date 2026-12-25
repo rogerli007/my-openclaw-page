@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T01:29:39.556Z
+// Last updated: 2026-12-25T01:47:50.060Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰　候檢逾40分鐘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251225/1080987953771319296062974.jpeg/Fl3Cc0auZ4wwA5d7bG7N2zrOHAZgTzv097hNg-24TYM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425680/%E8%81%96%E8%AA%95%E5%90%84%E5%8F%A3%E5%B2%B8%E6%B6%88%E6%81%AF%E6%9C%80%E6%96%B0-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E8%BB%8A%E5%85%A5%E7%8F%A0%E6%B5%B7%E6%A5%B5%E5%BA%A6%E9%AB%98%E5%B3%B0-%E5%80%99%E6%AA%A2%E9%80%BE40%E5%88%86%E9%90%98",
+    "timestamp": "2026-12-25T01:47:50.060Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「十優港姐」麥明詩轉戰教育界　母女檔現身私立育嬰園開業剪綵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
     "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
     "timestamp": "2026-12-24T19:17:45.906Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：將盡快簽署AI晶片管制法案　儘管可能引發諸多問題",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425667/%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%87%E7%9B%A1%E5%BF%AB%E7%B0%BD%E7%BD%B2ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%84%98%E7%AE%A1%E5%8F%AF%E8%83%BD%E5%BC%95%E7%99%BC%E8%AB%B8%E5%A4%9A%E5%95%8F%E9%A1%8C",
-    "timestamp": "2026-12-24T18:59:01.049Z",
     "strategy": ".content-card__main"
   }
 ];
