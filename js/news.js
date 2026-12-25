@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T02:59:01.557Z
+// Last updated: 2026-12-25T03:21:15.950Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節北上｜深圳灣口岸早上逼爆　那邊實測新皇崗口岸5分鐘過關",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213089655314976768267504.jpeg/g_ri1rN3gq8OH_6daHpouNdLU74Q4AdB27aEddu2hHU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425726/%E8%81%96%E8%AA%95%E7%AF%80%E5%8C%97%E4%B8%8A-%E6%B7%B1%E5%9C%B3%E7%81%A3%E5%8F%A3%E5%B2%B8%E6%97%A9%E4%B8%8A%E9%80%BC%E7%88%86-%E9%82%A3%E9%82%8A%E5%AF%A6%E6%B8%AC%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B85%E5%88%86%E9%90%98%E9%81%8E%E9%97%9C",
+    "timestamp": "2026-12-25T03:21:15.950Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普追蹤聖誕老人通話　8歲童竟不認識梅拉尼婭場面搞笑｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
     "timestamp": "2026-12-24T20:45:18.676Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
-    "timestamp": "2026-12-24T20:19:01.890Z",
     "strategy": ".content-card__main"
   }
 ];
