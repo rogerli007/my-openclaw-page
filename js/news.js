@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T13:18:49.633Z
+// Last updated: 2026-12-25T13:29:29.414Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜28歲港男遊泰失聯疑陷KK園　假扮速遞3秒暗中求救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213240479643078656651408.jpeg/sJdZ4G_GFlLcMBHSReN8GJ4-ZxGlWJwRHYhhcB2IYXA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425900/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-28%E6%AD%B2%E6%B8%AF%E7%94%B7%E9%81%8A%E6%B3%B0%E5%A4%B1%E8%81%AF%E7%96%91%E9%99%B7kk%E5%9C%92-%E5%81%87%E6%89%AE%E9%80%9F%E9%81%9E3%E7%A7%92%E6%9A%97%E4%B8%AD%E6%B1%82%E6%95%91",
+    "timestamp": "2026-12-25T13:29:29.414Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃曉明機場急扶跌倒9歲小海綿　網民對比Angelababy湊仔嘆反差大",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213121890730643456857493.png/2jXmo8wdeUCehPQPcIHR8DUnlwTQFMNhSTemWkk3plo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60425761/%E8%81%96%E8%AA%95%E7%AF%80-%E9%BB%83%E5%81%89%E7%B6%B8%E6%8E%A2%E5%95%9F%E5%BE%B7%E7%B0%A1%E7%B4%84%E5%85%AC%E5%B1%8B%E5%B1%85%E6%B0%91-%E4%BD%8F%E6%88%B6%E8%AE%9A%E7%92%B0%E5%A2%83%E6%94%B9%E5%96%84%E5%91%8A%E5%88%A5-%E7%94%A9%E7%81%B0",
     "timestamp": "2026-12-25T06:26:10.383Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕節特別天氣提示｜天文台：預料香港吹偏北強風　提防海面大浪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212519403204120576395782.jpeg/SlcwdwQhuW2PGDib_LU6WfPOgSGtyapIqked1Y9HndU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425770/%E8%81%96%E8%AA%95%E7%AF%80%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0-%E9%A0%90%E6%96%99%E9%A6%99%E6%B8%AF%E5%90%B9%E5%81%8F%E5%8C%97%E5%BC%B7%E9%A2%A8-%E6%8F%90%E9%98%B2%E6%B5%B7%E9%9D%A2%E5%A4%A7%E6%B5%AA",
-    "timestamp": "2026-12-25T05:58:58.060Z",
     "strategy": ".content-card__main"
   }
 ];
