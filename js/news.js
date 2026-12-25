@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T18:20:54.975Z
+// Last updated: 2026-12-25T18:45:16.413Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒談與陳欣妍相處：學會放鬆放下一些東西",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022129374433280361897.jpeg/YJ2XUPU9weo4YiD2qUfkC-I09NKkXsToh1haIIdYWiA",
+    "url": "https://www.hk01.com/01TV/60423785/%E6%B2%88%E9%9C%87%E8%BB%92%E8%AB%87%E8%88%87%E9%99%B3%E6%AC%A3%E5%A6%8D%E7%9B%B8%E8%99%95-%E5%AD%B8%E6%9C%83%E6%94%BE%E9%AC%86%E6%94%BE%E4%B8%8B%E4%B8%80%E4%BA%9B%E6%9D%B1%E8%A5%BF",
+    "timestamp": "2026-12-25T18:45:16.413Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒談與陳欣妍相處：學會放鬆放下一些東西",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213153673648017408614852.jpeg/J373thWG4gUCYxLwFIhFDFGgMz71KHYMTWyEfE1shHw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425800/45%E6%AD%B2%E5%A9%A6%E6%8B%BF%E5%A5%B3%E5%85%92%E8%AD%89%E4%BB%B6%E9%80%9A%E9%97%9C%E6%A9%AB%E7%90%B4-%E8%87%AA%E8%AA%8D%E8%B7%9F%E5%A5%B3%E5%85%92%E9%95%B7%E4%B8%80%E6%A8%A3%E5%8F%AB%E8%AD%A6%E5%AF%9F-%E5%8F%94%E5%8F%94-%E4%B8%8B%E5%A0%B4%E6%9B%9D",
     "timestamp": "2026-12-25T12:59:07.853Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚樂怡11歲女兒生日五官標緻似足媽咪　商人老公罕同框合照切蛋糕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213138624791449600608241.jpeg/zC1s9BjIuvDKt_ipXqqZJZRRYvGmFpI4IcEvNCHBLzQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425783/%E5%A7%9A%E6%A8%82%E6%80%A111%E6%AD%B2%E5%A5%B3%E5%85%92%E7%94%9F%E6%97%A5%E4%BA%94%E5%AE%98%E6%A8%99%E7%B7%BB%E4%BC%BC%E8%B6%B3%E5%AA%BD%E5%92%AA-%E5%95%86%E4%BA%BA%E8%80%81%E5%85%AC%E7%BD%95%E5%90%8C%E6%A1%86%E5%90%88%E7%85%A7%E5%88%87%E8%9B%8B%E7%B3%95",
-    "timestamp": "2026-12-25T12:37:15.292Z",
     "strategy": ".content-card__main"
   }
 ];
