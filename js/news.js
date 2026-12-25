@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T11:59:17.300Z
+// Last updated: 2026-12-25T12:23:22.469Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警是個大佬線上看結局11-15劇情丨羅子溢臥底身份敗露+林盛斌病危",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209199047592644608645219.jpeg/waQaUzhQBQ3Fpsf4yNan2kxgtjM0VmaDvFVfE7xVXxM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425880/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC%E7%B7%9A%E4%B8%8A%E7%9C%8B%E7%B5%90%E5%B1%8011-15%E5%8A%87%E6%83%85-%E7%BE%85%E5%AD%90%E6%BA%A2%E8%87%A5%E5%BA%95%E8%BA%AB%E4%BB%BD%E6%95%97%E9%9C%B2-%E6%9E%97%E7%9B%9B%E6%96%8C%E7%97%85%E5%8D%B1",
+    "timestamp": "2026-12-25T12:23:22.469Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港鐵2阿伯車廂「聖誕大戰」　多名乘客勸架　大叔肉身阻擋被大讚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213095233479249920165487.png/DQKkRSDXeR9jGGiZK_XuMrmMkHetaUd5Azx2lAM8dpQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425699/%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E5%86%8D%E6%B7%BB%E5%91%BD%E6%A1%88-%E7%99%BC%E7%94%9F%E5%9C%A8%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%89%8D%E4%B8%80%E5%A4%A9-%E5%8F%8B%E4%BA%BA%E6%82%B2%E6%85%9F%E4%BF%83%E5%A2%9E%E6%B4%BE%E8%AD%A6%E5%8A%9B",
     "timestamp": "2026-12-25T04:45:32.665Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何文田護老院七旬翁　疑食橙時鯁喉昏迷　留醫4日不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177191944246398976358470.jpeg/Fj8iD4Clc9goaur5T2503U_vXrb4xUXH50K41udCuNY?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425746/%E4%BD%95%E6%96%87%E7%94%B0%E8%AD%B7%E8%80%81%E9%99%A2%E4%B8%83%E6%97%AC%E7%BF%81-%E7%96%91%E9%A3%9F%E6%A9%99%E6%99%82%E9%AF%81%E5%96%89%E6%98%8F%E8%BF%B7-%E7%95%99%E9%86%AB4%E6%97%A5%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-25T04:32:58.466Z",
     "strategy": ".content-card__main"
   }
 ];
