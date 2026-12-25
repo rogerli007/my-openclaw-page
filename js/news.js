@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T16:20:01.619Z
+// Last updated: 2026-12-25T16:45:04.434Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節平安夜一連兩晚愈夜愈多人　多圖看清尖沙咀蘭桂坊各區逼爆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213277625322049536516704.jpeg/ir088-XeleFTeN3DJ90wR1KvFXbDkbtB__LBFf_ywRU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425874/%E8%81%96%E8%AA%95%E7%AF%80%E5%B9%B3%E5%AE%89%E5%A4%9C%E4%B8%80%E9%80%A3%E5%85%A9%E6%99%9A%E6%84%88%E5%A4%9C%E6%84%88%E5%A4%9A%E4%BA%BA-%E5%A4%9A%E5%9C%96%E7%9C%8B%E6%B8%85%E5%B0%96%E6%B2%99%E5%92%80%E8%98%AD%E6%A1%82%E5%9D%8A%E5%90%84%E5%8D%80%E9%80%BC%E7%88%86",
+    "timestamp": "2026-12-25T16:45:04.434Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AIA嘉年華2026｜門票代幣減$100攻略＋5大攤位必玩｜附開放時間",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213205765460856832890623.jpeg/bOuouhZXEp41OVt5rCmzwEaHcESAs0FHr12v_q9dr_4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425871/%E8%8B%B1%E5%9C%8B%E7%8E%8B%E5%AE%A4%E9%BD%8A%E8%81%9A%E8%81%96%E8%AA%95%E7%A6%AE%E6%8B%9C-%E6%9F%A5%E7%90%86%E6%96%AF%E5%A8%81%E5%BB%89%E6%96%99%E7%8F%BE%E8%BA%AB-%E5%93%88%E9%87%8C%E5%8D%A1%E7%B1%B3%E6%8B%89%E5%B0%87%E7%BC%BA%E5%B8%AD",
     "timestamp": "2026-12-25T11:00:32.666Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "秀智透露與宋慧喬及Jennie私交　一句問候破冰成好友靠化妝師結緣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213132576210817024432680.png/4I2ZrAgkUsOa1GhosuhZXIAg7lW_3M5FS4UXIUuFFyE",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425778/%E7%A7%80%E6%99%BA%E9%80%8F%E9%9C%B2%E8%88%87%E5%AE%8B%E6%85%A7%E5%96%AC%E5%8F%8Ajennie%E7%A7%81%E4%BA%A4-%E4%B8%80%E5%8F%A5%E5%95%8F%E5%80%99%E7%A0%B4%E5%86%B0%E6%88%90%E5%A5%BD%E5%8F%8B%E9%9D%A0%E5%8C%96%E5%A6%9D%E5%B8%AB%E7%B5%90%E7%B7%A3",
-    "timestamp": "2026-12-25T10:46:20.718Z",
     "strategy": ".content-card__main"
   }
 ];
