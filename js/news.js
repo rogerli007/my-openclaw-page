@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T04:21:23.553Z
+// Last updated: 2026-12-25T04:32:58.466Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何文田護老院七旬翁　疑食橙時鯁喉昏迷　留醫4日不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177191944246398976358470.jpeg/Fj8iD4Clc9goaur5T2503U_vXrb4xUXH50K41udCuNY?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425746/%E4%BD%95%E6%96%87%E7%94%B0%E8%AD%B7%E8%80%81%E9%99%A2%E4%B8%83%E6%97%AC%E7%BF%81-%E7%96%91%E9%A3%9F%E6%A9%99%E6%99%82%E9%AF%81%E5%96%89%E6%98%8F%E8%BF%B7-%E7%95%99%E9%86%AB4%E6%97%A5%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-25T04:32:58.466Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕天文台天氣提示｜周日市區最低9度新界嚴寒　今明兩晚水位高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
     "timestamp": "2026-12-24T21:59:08.014Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "剛果民主共和國暴雨成災　至少115人死亡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-    "timestamp": "2026-12-24T21:44:52.553Z",
     "strategy": ".content-card__main"
   }
 ];
