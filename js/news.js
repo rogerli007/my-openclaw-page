@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T22:45:09.446Z
+// Last updated: 2026-12-25T23:18:05.570Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫婦靠退休金包10萬日圓賀孫升學　女隔1月才送臨期糕點令其心寒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213160774000709632839274.png/-k6-tzNspEzHhGJt6bz1ps3vlB47pF8P2xKb8dsSm_E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425724/%E5%A4%AB%E5%A9%A6%E9%9D%A0%E9%80%80%E4%BC%91%E9%87%91%E5%8C%8510%E8%90%AC%E6%97%A5%E5%9C%93%E8%B3%80%E5%AD%AB%E5%8D%87%E5%AD%B8-%E5%A5%B3%E9%9A%941%E6%9C%88%E6%89%8D%E9%80%81%E8%87%A8%E6%9C%9F%E7%B3%95%E9%BB%9E%E4%BB%A4%E5%85%B6%E5%BF%83%E5%AF%92",
+    "timestamp": "2026-12-25T23:18:05.570Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213298065071411200650713.jpeg/3bt6Q5JiEKCq3dEAWM9QkKpGE_9bFk7TjbN_P42zfz8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425918/%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E8%AA%AA-%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84-%E7%96%91%E5%AF%B8%E7%8E%8B%E6%A5%9A%E7%84%B6-%E9%80%A3%E7%B4%AF%E6%B5%B7%E5%BA%95%E6%92%88%E5%AE%A2%E6%9C%8D%E8%A6%81%E5%9B%9E%E6%87%89",
     "timestamp": "2026-12-25T17:45:19.993Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金晨直播說「午餐肉像假的」疑寸王楚然   連累海底撈客服要回應",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213298065071411200650713.jpeg/3bt6Q5JiEKCq3dEAWM9QkKpGE_9bFk7TjbN_P42zfz8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425918/%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E8%AA%AA-%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84-%E7%96%91%E5%AF%B8%E7%8E%8B%E6%A5%9A%E7%84%B6-%E9%80%A3%E7%B4%AF%E6%B5%B7%E5%BA%95%E6%92%88%E5%AE%A2%E6%9C%8D%E8%A6%81%E5%9B%9E%E6%87%89",
-    "timestamp": "2026-12-25T17:29:28.671Z",
     "strategy": ".content-card__main"
   }
 ];
