@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T13:45:13.817Z
+// Last updated: 2026-12-25T13:59:08.548Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節｜中環開篷觀光巴士人龍過百米長　佛山旅客等90分鐘讚值得",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213244909205590016208739.jpeg/vC-Lgt4CkZG7LbV5CP6DDFU9DCtMrxbTyAxuxO0MbsQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425903/%E8%81%96%E8%AA%95%E7%AF%80-%E4%B8%AD%E7%92%B0%E9%96%8B%E7%AF%B7%E8%A7%80%E5%85%89%E5%B7%B4%E5%A3%AB%E4%BA%BA%E9%BE%8D%E9%81%8E%E7%99%BE%E7%B1%B3%E9%95%B7-%E4%BD%9B%E5%B1%B1%E6%97%85%E5%AE%A2%E7%AD%8990%E5%88%86%E9%90%98%E8%AE%9A%E5%80%BC%E5%BE%97",
+    "timestamp": "2026-12-25T13:59:08.548Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "造一台高端光刻機有多難？中國目前走到哪一步了",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213147898049466368560981.jpeg/C0JL5_BFhwfdF87gsC48yQ6ju681v4YsJ2VjpCdlY6Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425779/ai%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%A0%BB%E7%94%9F%E7%AB%9F%E5%B8%B6%E6%97%BA%E6%89%93%E5%8D%B0%E6%A9%9F-xerox%E8%82%A1%E5%83%B9%E4%B8%80%E5%91%A8%E7%BF%BB%E5%80%8D-hp%E6%9F%AF%E9%81%94%E9%BD%8A%E5%A4%A7%E6%BC%B2",
     "timestamp": "2026-12-25T07:20:20.531Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中環蘭桂坊平安夜產3公噸垃圾滿12大桶　食環署清潔團隊通宵洗街",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213139300896477184863529.jpeg/nJdci2bazN5Ne3u_2N9TETbkJPQlN-aPXL0hl1y9IZc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425769/%E4%B8%AD%E7%92%B0%E8%98%AD%E6%A1%82%E5%9D%8A%E5%B9%B3%E5%AE%89%E5%A4%9C%E7%94%A23%E5%85%AC%E5%99%B8%E5%9E%83%E5%9C%BE%E6%BB%BF12%E5%A4%A7%E6%A1%B6-%E9%A3%9F%E7%92%B0%E7%BD%B2%E6%B8%85%E6%BD%94%E5%9C%98%E9%9A%8A%E9%80%9A%E5%AE%B5%E6%B4%97%E8%A1%97",
-    "timestamp": "2026-12-25T06:51:52.491Z",
     "strategy": ".content-card__main"
   }
 ];
