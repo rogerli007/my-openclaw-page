@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T21:45:57.613Z
+// Last updated: 2026-12-25T21:58:58.048Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
+    "timestamp": "2026-12-25T21:58:58.048Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211739279546388480473081.jpeg/QRJunRlZaHJEyI8t8w1aXGskXuS5Xnu3LjEJwy4xCcM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60423440/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%96%80%E7%A5%A8%E4%BB%A3%E5%B9%A3%E6%B8%9B-100%E6%94%BB%E7%95%A5-5%E5%A4%A7%E6%94%A4%E4%BD%8D%E5%BF%85%E7%8E%A9-%E9%99%84%E9%96%8B%E6%94%BE%E6%99%82%E9%96%93",
     "timestamp": "2026-12-25T16:20:01.619Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本政府行政服務網站遭未經授權訪問　約30萬人個人資料或外泄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213281741737824256510679.png/vhObn7jEOB-tQ777QNOPj416Vn5dJcEbp0IoSadCKEk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425912/%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E8%A1%8C%E6%94%BF%E6%9C%8D%E5%8B%99%E7%B6%B2%E7%AB%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E8%A8%AA%E5%95%8F-%E7%B4%8430%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B3%84",
-    "timestamp": "2026-12-25T15:58:54.611Z",
     "strategy": ".content-card__main"
   }
 ];
