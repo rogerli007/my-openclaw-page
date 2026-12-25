@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T14:58:56.114Z
+// Last updated: 2026-12-25T15:18:24.021Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "61歲韋家雄綠葉終出頭　打入十強獲封「民選視帝」：不敢期望過大",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213215638584037376618543.png/-ayIBBfmAgJdgQGfJijv1JgH-4Z7LUC2creaqHK3mqg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425893/61%E6%AD%B2%E9%9F%8B%E5%AE%B6%E9%9B%84%E7%B6%A0%E8%91%89%E7%B5%82%E5%87%BA%E9%A0%AD-%E6%89%93%E5%85%A5%E5%8D%81%E5%BC%B7%E7%8D%B2%E5%B0%81-%E6%B0%91%E9%81%B8%E8%A6%96%E5%B8%9D-%E4%B8%8D%E6%95%A2%E6%9C%9F%E6%9C%9B%E9%81%8E%E5%A4%A7",
+    "timestamp": "2026-12-25T15:18:24.021Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "「浸大E神」楊焉聖誕節報喜順利誕8磅二胎　曾因頸椎開刀險致癱瘓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213171923706449920504123.jpeg/kk8qJw2cl2mQseUZ8wkiTylIxMKIPSQbjANTIYwDUyE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425832/%E8%81%96%E8%AA%95-%E6%96%B9%E5%8A%9B%E7%94%B3%E7%8F%BE%E8%BA%AB%E5%A4%A7%E5%8F%A3%E7%92%B0%E5%85%92%E7%AB%A5%E9%86%AB%E9%99%A2%E6%8E%A2%E7%97%85%E7%AB%A5-%E9%A6%99%E6%B8%AF%E5%85%92%E7%AB%A5%E9%86%AB%E9%99%A2%E8%AE%8A%E8%81%96%E8%AA%95%E6%9D%91%E8%8E%8A",
     "timestamp": "2026-12-25T08:45:09.722Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "38歲白雲維也納激吻小16歲德國機師　火辣聖誕兔女郎派福利",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213154521115529216785102.jpeg/1Wsvj81Fnz0nhJ0mSrB-jMoVcb4uj0Lpttlx8rbZcfI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425808/38%E6%AD%B2%E7%99%BD%E9%9B%B2%E7%B6%AD%E4%B9%9F%E7%B4%8D%E6%BF%80%E5%90%BB%E5%B0%8F16%E6%AD%B2%E5%BE%B7%E5%9C%8B%E6%A9%9F%E5%B8%AB-%E7%81%AB%E8%BE%A3%E8%81%96%E8%AA%95%E5%85%94%E5%A5%B3%E9%83%8E%E6%B4%BE%E7%A6%8F%E5%88%A9",
-    "timestamp": "2026-12-25T08:27:53.678Z",
     "strategy": ".content-card__main"
   }
 ];
