@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T02:35:58.026Z
+// Last updated: 2026-12-25T02:59:01.557Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普追蹤聖誕老人通話　8歲童竟不認識梅拉尼婭場面搞笑｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213082516760563712065487.jpeg/xTyWnGWFo2123qhFYWDiC6KIVJzzrSybc0B7WHNAe1g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60425704/%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%BD%E8%B9%A4%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA%E9%80%9A%E8%A9%B1-8%E6%AD%B2%E7%AB%A5%E7%AB%9F%E4%B8%8D%E8%AA%8D%E8%AD%98%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A9%AD%E5%A0%B4%E9%9D%A2%E6%90%9E%E7%AC%91-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-25T02:59:01.557Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天津幼兒園疑爆虐童　男童滿身逾40針眼　警方以「被虐待案」立案",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
     "timestamp": "2026-12-24T20:19:01.890Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
-    "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
-    "timestamp": "2026-12-24T19:59:09.073Z",
     "strategy": ".content-card__main"
   }
 ];
