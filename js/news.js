@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T18:58:57.499Z
+// Last updated: 2026-12-25T19:17:53.559Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本入冬最強寒流　21都道府縣料現警報級大雪　東京今午後或飄雪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213324883392466944612380.jpeg/wRwYjmoUNBQe_Co9nqTk-LSLIU-29U-uf-KKSX_iikk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425919/%E6%97%A5%E6%9C%AC%E5%85%A5%E5%86%AC%E6%9C%80%E5%BC%B7%E5%AF%92%E6%B5%81-21%E9%83%BD%E9%81%93%E5%BA%9C%E7%B8%A3%E6%96%99%E7%8F%BE%E8%AD%A6%E5%A0%B1%E7%B4%9A%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC%E4%BB%8A%E5%8D%88%E5%BE%8C%E6%88%96%E9%A3%84%E9%9B%AA",
+    "timestamp": "2026-12-25T19:17:53.559Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本入冬最強寒流　21都道府縣料現警報級大雪　東京今午後或飄雪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213240479643078656651408.jpeg/sJdZ4G_GFlLcMBHSReN8GJ4-ZxGlWJwRHYhhcB2IYXA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425900/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-28%E6%AD%B2%E6%B8%AF%E7%94%B7%E9%81%8A%E6%B3%B0%E5%A4%B1%E8%81%AF%E7%96%91%E9%99%B7kk%E5%9C%92-%E5%81%87%E6%89%AE%E9%80%9F%E9%81%9E3%E7%A7%92%E6%9A%97%E4%B8%AD%E6%B1%82%E6%95%91",
     "timestamp": "2026-12-25T13:29:29.414Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃曉明機場急扶跌倒9歲小海綿　網民對比Angelababy湊仔嘆反差大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213174035043586048109275.jpeg/hL-tCnadinYEMWcqSgKpyemXSpiNmG10hEXT24RF09s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425838/%E9%BB%83%E6%9B%89%E6%98%8E%E6%A9%9F%E5%A0%B4%E6%80%A5%E6%89%B6%E8%B7%8C%E5%80%929%E6%AD%B2%E5%B0%8F%E6%B5%B7%E7%B6%BF-%E7%B6%B2%E6%B0%91%E5%B0%8D%E6%AF%94angelababy%E6%B9%8A%E4%BB%94%E5%98%86%E5%8F%8D%E5%B7%AE%E5%A4%A7",
-    "timestamp": "2026-12-25T13:18:49.633Z",
     "strategy": ".content-card__main"
   }
 ];
