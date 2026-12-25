@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T03:45:22.176Z
+// Last updated: 2026-12-25T03:59:12.478Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "哈爾濱冰雪大世界巧遇小米雷軍冰雕打卡　N90七車疊羅漢成焦點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213085231230226432069872.jpeg/k7GmQcvdSGjASkikicH9Prt9J6WqgBMl5RpVueUaVbk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60425679/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E5%B7%A7%E9%81%87%E5%B0%8F%E7%B1%B3%E9%9B%B7%E8%BB%8D%E5%86%B0%E9%9B%95%E6%89%93%E5%8D%A1-n90%E4%B8%83%E8%BB%8A%E7%96%8A%E7%BE%85%E6%BC%A2%E6%88%90%E7%84%A6%E9%BB%9E",
+    "timestamp": "2026-12-25T03:59:12.478Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2027女裝錶推薦｜預算3700到26萬　5款腕錶兼顧顏值與日常佩戴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
     "timestamp": "2026-12-24T21:18:07.179Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
-    "timestamp": "2026-12-24T20:58:57.202Z",
     "strategy": ".content-card__main"
   }
 ];
