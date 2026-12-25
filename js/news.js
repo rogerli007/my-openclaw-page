@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T04:45:32.665Z
+// Last updated: 2026-12-25T04:59:13.160Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節｜至上午10時逾22.6萬人次離港　入境6.2萬　15萬港人北上",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260403/1116876981116342272453186.jpeg/1VK8uuo_F_yu2e93SQoVXKapKvFX7WMRkLwyGLW8Mhg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425748/%E8%81%96%E8%AA%95%E7%AF%80-%E8%87%B3%E4%B8%8A%E5%8D%8810%E6%99%82%E9%80%BE22-6%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%9B%A2%E6%B8%AF-%E5%85%A5%E5%A2%836-2%E8%90%AC-15%E8%90%AC%E6%B8%AF%E4%BA%BA%E5%8C%97%E4%B8%8A",
+    "timestamp": "2026-12-25T04:59:13.160Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紐約地鐵再添命案　發生在梁傑財案前一天　友人悲慟促增派警力",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213010872646242304905816.jpeg/jUB43sICucFYYG6X0zn3Rg_pNTOS6njXAFTFywBUxcs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425657/%E8%81%96%E8%AA%95%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E%E4%BB%8A%E6%99%9A%E8%B7%8C%E8%87%B314%E5%BA%A6-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B9%E5%BA%A6",
     "timestamp": "2026-12-24T22:29:32.220Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕天氣｜天文台：冷鋒橫過今晚跌至14度　周日市區低見9度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213010872646242304905816.jpeg/jUB43sICucFYYG6X0zn3Rg_pNTOS6njXAFTFywBUxcs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425657/%E8%81%96%E8%AA%95%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E%E4%BB%8A%E6%99%9A%E8%B7%8C%E8%87%B314%E5%BA%A6-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B9%E5%BA%A6",
-    "timestamp": "2026-12-24T22:18:23.047Z",
     "strategy": ".content-card__main"
   }
 ];
