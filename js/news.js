@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T18:45:16.413Z
+// Last updated: 2026-12-25T18:58:57.499Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本入冬最強寒流　21都道府縣料現警報級大雪　東京今午後或飄雪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213324883392466944612380.jpeg/wRwYjmoUNBQe_Co9nqTk-LSLIU-29U-uf-KKSX_iikk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425919/%E6%97%A5%E6%9C%AC%E5%85%A5%E5%86%AC%E6%9C%80%E5%BC%B7%E5%AF%92%E6%B5%81-21%E9%83%BD%E9%81%93%E5%BA%9C%E7%B8%A3%E6%96%99%E7%8F%BE%E8%AD%A6%E5%A0%B1%E7%B4%9A%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC%E4%BB%8A%E5%8D%88%E5%BE%8C%E6%88%96%E9%A3%84%E9%9B%AA",
+    "timestamp": "2026-12-25T18:58:57.499Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沈震軒談與陳欣妍相處：學會放鬆放下一些東西",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213174035043586048109275.jpeg/hL-tCnadinYEMWcqSgKpyemXSpiNmG10hEXT24RF09s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425838/%E9%BB%83%E6%9B%89%E6%98%8E%E6%A9%9F%E5%A0%B4%E6%80%A5%E6%89%B6%E8%B7%8C%E5%80%929%E6%AD%B2%E5%B0%8F%E6%B5%B7%E7%B6%BF-%E7%B6%B2%E6%B0%91%E5%B0%8D%E6%AF%94angelababy%E6%B9%8A%E4%BB%94%E5%98%86%E5%8F%8D%E5%B7%AE%E5%A4%A7",
     "timestamp": "2026-12-25T13:18:49.633Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "45歲婦拿女兒證件通關橫琴　自認跟女兒長一樣叫警察｢叔叔｣下場曝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213153673648017408614852.jpeg/J373thWG4gUCYxLwFIhFDFGgMz71KHYMTWyEfE1shHw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425800/45%E6%AD%B2%E5%A9%A6%E6%8B%BF%E5%A5%B3%E5%85%92%E8%AD%89%E4%BB%B6%E9%80%9A%E9%97%9C%E6%A9%AB%E7%90%B4-%E8%87%AA%E8%AA%8D%E8%B7%9F%E5%A5%B3%E5%85%92%E9%95%B7%E4%B8%80%E6%A8%A3%E5%8F%AB%E8%AD%A6%E5%AF%9F-%E5%8F%94%E5%8F%94-%E4%B8%8B%E5%A0%B4%E6%9B%9D",
-    "timestamp": "2026-12-25T12:59:07.853Z",
     "strategy": ".content-card__main"
   }
 ];
