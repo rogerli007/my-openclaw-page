@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T12:37:15.292Z
+// Last updated: 2026-12-25T12:59:07.853Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "45歲婦拿女兒證件通關橫琴　自認跟女兒長一樣叫警察｢叔叔｣下場曝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213153673648017408614852.jpeg/J373thWG4gUCYxLwFIhFDFGgMz71KHYMTWyEfE1shHw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425800/45%E6%AD%B2%E5%A9%A6%E6%8B%BF%E5%A5%B3%E5%85%92%E8%AD%89%E4%BB%B6%E9%80%9A%E9%97%9C%E6%A9%AB%E7%90%B4-%E8%87%AA%E8%AA%8D%E8%B7%9F%E5%A5%B3%E5%85%92%E9%95%B7%E4%B8%80%E6%A8%A3%E5%8F%AB%E8%AD%A6%E5%AF%9F-%E5%8F%94%E5%8F%94-%E4%B8%8B%E5%A0%B4%E6%9B%9D",
+    "timestamp": "2026-12-25T12:59:07.853Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚樂怡11歲女兒生日五官標緻似足媽咪　商人老公罕同框合照切蛋糕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230612/744999932473118720287901.jpeg/n3ko3VfdjAh-x_Z4qBVIf5qDxqFAWnlOu-n-AIHp_gA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425749/%E9%A6%99%E6%B8%AF%E6%95%85%E5%AE%AE%E9%A4%A8%E9%95%B7%E5%90%B3%E5%BF%97%E8%8F%AF%E5%B0%87%E5%8D%B8%E4%BB%BB%E7%A8%B1%E6%9C%89%E5%8A%A0%E5%83%B9%E7%A9%BA%E9%96%93-%E5%8F%A4%E5%9F%83%E5%8F%8A%E6%96%87%E6%98%8E%E5%B1%95%E8%B3%BA%E7%B4%846000%E8%90%AC",
     "timestamp": "2026-12-25T05:20:08.453Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕節｜至上午10時逾22.6萬人次離港　入境6.2萬　15萬港人北上",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260403/1116876981116342272453186.jpeg/1VK8uuo_F_yu2e93SQoVXKapKvFX7WMRkLwyGLW8Mhg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425748/%E8%81%96%E8%AA%95%E7%AF%80-%E8%87%B3%E4%B8%8A%E5%8D%8810%E6%99%82%E9%80%BE22-6%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%9B%A2%E6%B8%AF-%E5%85%A5%E5%A2%836-2%E8%90%AC-15%E8%90%AC%E6%B8%AF%E4%BA%BA%E5%8C%97%E4%B8%8A",
-    "timestamp": "2026-12-25T04:59:13.160Z",
     "strategy": ".content-card__main"
   }
 ];
