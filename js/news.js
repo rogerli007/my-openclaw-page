@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T05:58:58.060Z
+// Last updated: 2026-12-25T06:26:10.383Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節｜黃偉綸探啟德簡約公屋居民　住戶讚環境改善告別「甩灰」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213121890730643456857493.png/2jXmo8wdeUCehPQPcIHR8DUnlwTQFMNhSTemWkk3plo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60425761/%E8%81%96%E8%AA%95%E7%AF%80-%E9%BB%83%E5%81%89%E7%B6%B8%E6%8E%A2%E5%95%9F%E5%BE%B7%E7%B0%A1%E7%B4%84%E5%85%AC%E5%B1%8B%E5%B1%85%E6%B0%91-%E4%BD%8F%E6%88%B6%E8%AE%9A%E7%92%B0%E5%A2%83%E6%94%B9%E5%96%84%E5%91%8A%E5%88%A5-%E7%94%A9%E7%81%B0",
+    "timestamp": "2026-12-25T06:26:10.383Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節特別天氣提示｜天文台：預料香港吹偏北強風　提防海面大浪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212652341052837888178396.jpeg/ZxAZdVx6beIoY6cNnEQ4CyeyMgmB9GrudWmg5XVpoOU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423848/%E7%8F%BE%E5%AF%A6%E7%89%88-%E9%80%83-%E6%AF%94%E5%88%A9%E6%99%822%E7%94%B7%E7%8A%AF%E9%8B%B8%E9%90%B5%E6%AC%84%E7%B6%81%E5%BA%8A%E5%96%AE%E8%B6%8A%E7%8D%84-%E7%B6%93%E5%85%B8%E6%96%B9%E6%B3%95%E6%88%90%E5%8A%9F%E9%80%83%E8%84%AB",
     "timestamp": "2026-12-24T23:18:27.200Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黑幫男疑過底惹不滿遭家法伺候　步出尖沙咀樓上吧捱斬　右手重創",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213022268754497536159702.jpeg/kEmEgTJR0VZ-axaLJJpCUN9kdtgKvvc6RhUaWXwVGlk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425672/%E9%BB%91%E5%B9%AB%E7%94%B7%E7%96%91%E9%81%8E%E5%BA%95%E6%83%B9%E4%B8%8D%E6%BB%BF%E9%81%AD%E5%AE%B6%E6%B3%95%E4%BC%BA%E5%80%99-%E6%AD%A5%E5%87%BA%E5%B0%96%E6%B2%99%E5%92%80%E6%A8%93%E4%B8%8A%E5%90%A7%E6%8D%B1%E6%96%AC-%E5%8F%B3%E6%89%8B%E9%87%8D%E5%89%B5",
-    "timestamp": "2026-12-24T22:59:59.600Z",
     "strategy": ".content-card__main"
   }
 ];
