@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T07:45:20.588Z
+// Last updated: 2026-12-25T07:59:05.616Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "當台灣開始害怕美國總統打來的電話",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209926187464265728753829.jpeg/s-rxgleZydlXiBY4LOzzOS8qNtx-PcP2eMqjQHjKo0A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60425754/%E7%95%B6%E5%8F%B0%E7%81%A3%E9%96%8B%E5%A7%8B%E5%AE%B3%E6%80%95%E7%BE%8E%E5%9C%8B%E7%B8%BD%E7%B5%B1%E6%89%93%E4%BE%86%E7%9A%84%E9%9B%BB%E8%A9%B1",
+    "timestamp": "2026-12-25T07:59:05.616Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "世衛：烏魯木齊3宗MERS病例無流行病學關聯　感染源待查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212807885872959488048751.jpeg/uZh0G-n2pphEjom-KDHsMnH6eJ7D9gB4pCexPKQnsTw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424793/%E5%8D%81%E5%84%AA%E6%B8%AF%E5%A7%90-%E9%BA%A5%E6%98%8E%E8%A9%A9%E8%BD%89%E6%88%B0%E6%95%99%E8%82%B2%E7%95%8C-%E6%AF%8D%E5%A5%B3%E6%AA%94%E7%8F%BE%E8%BA%AB%E7%A7%81%E7%AB%8B%E8%82%B2%E5%AC%B0%E5%9C%92%E9%96%8B%E6%A5%AD%E5%89%AA%E7%B6%B5",
     "timestamp": "2026-12-25T01:29:39.556Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Meta智能眼鏡被指威脅私隱　荷蘭法院下令停止銷售",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261006/1184180985923637248614752.jpeg/1M1DUOscQqeFbwMiGpnFqlUK2YRk4T0khFjBzYRYwc0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425677/meta%E6%99%BA%E8%83%BD%E7%9C%BC%E9%8F%A1%E8%A2%AB%E6%8C%87%E5%A8%81%E8%84%85%E7%A7%81%E9%9A%B1-%E8%8D%B7%E8%98%AD%E6%B3%95%E9%99%A2%E4%B8%8B%E4%BB%A4%E5%81%9C%E6%AD%A2%E9%8A%B7%E5%94%AE",
-    "timestamp": "2026-12-25T00:55:56.284Z",
     "strategy": ".content-card__main"
   }
 ];
