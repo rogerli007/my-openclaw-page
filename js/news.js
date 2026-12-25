@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T17:59:44.414Z
+// Last updated: 2026-12-25T18:20:54.975Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沈震軒談與陳欣妍相處：學會放鬆放下一些東西",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022129374433280361897.jpeg/YJ2XUPU9weo4YiD2qUfkC-I09NKkXsToh1haIIdYWiA",
+    "url": "https://www.hk01.com/01TV/60423785/%E6%B2%88%E9%9C%87%E8%BB%92%E8%AB%87%E8%88%87%E9%99%B3%E6%AC%A3%E5%A6%8D%E7%9B%B8%E8%99%95-%E5%AD%B8%E6%9C%83%E6%94%BE%E9%AC%86%E6%94%BE%E4%B8%8B%E4%B8%80%E4%BA%9B%E6%9D%B1%E8%A5%BF",
+    "timestamp": "2026-12-25T18:20:54.975Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角瑞幸咖啡招牌遭嘲似「殯儀風」　今凌晨急用紅帆布包起招牌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213138624791449600608241.jpeg/zC1s9BjIuvDKt_ipXqqZJZRRYvGmFpI4IcEvNCHBLzQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425783/%E5%A7%9A%E6%A8%82%E6%80%A111%E6%AD%B2%E5%A5%B3%E5%85%92%E7%94%9F%E6%97%A5%E4%BA%94%E5%AE%98%E6%A8%99%E7%B7%BB%E4%BC%BC%E8%B6%B3%E5%AA%BD%E5%92%AA-%E5%95%86%E4%BA%BA%E8%80%81%E5%85%AC%E7%BD%95%E5%90%8C%E6%A1%86%E5%90%88%E7%85%A7%E5%88%87%E8%9B%8B%E7%B3%95",
     "timestamp": "2026-12-25T12:37:15.292Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警是個大佬線上看結局11-15劇情丨羅子溢臥底身份敗露+林盛斌病危",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209199047592644608645219.jpeg/waQaUzhQBQ3Fpsf4yNan2kxgtjM0VmaDvFVfE7xVXxM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425880/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC%E7%B7%9A%E4%B8%8A%E7%9C%8B%E7%B5%90%E5%B1%8011-15%E5%8A%87%E6%83%85-%E7%BE%85%E5%AD%90%E6%BA%A2%E8%87%A5%E5%BA%95%E8%BA%AB%E4%BB%BD%E6%95%97%E9%9C%B2-%E6%9E%97%E7%9B%9B%E6%96%8C%E7%97%85%E5%8D%B1",
-    "timestamp": "2026-12-25T12:23:22.469Z",
     "strategy": ".content-card__main"
   }
 ];
