@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T00:55:56.284Z
+// Last updated: 2026-12-25T01:29:39.556Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「十優港姐」麥明詩轉戰教育界　母女檔現身私立育嬰園開業剪綵",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212807885872959488048751.jpeg/uZh0G-n2pphEjom-KDHsMnH6eJ7D9gB4pCexPKQnsTw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424793/%E5%8D%81%E5%84%AA%E6%B8%AF%E5%A7%90-%E9%BA%A5%E6%98%8E%E8%A9%A9%E8%BD%89%E6%88%B0%E6%95%99%E8%82%B2%E7%95%8C-%E6%AF%8D%E5%A5%B3%E6%AA%94%E7%8F%BE%E8%BA%AB%E7%A7%81%E7%AB%8B%E8%82%B2%E5%AC%B0%E5%9C%92%E9%96%8B%E6%A5%AD%E5%89%AA%E7%B6%B5",
+    "timestamp": "2026-12-25T01:29:39.556Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Meta智能眼鏡被指威脅私隱　荷蘭法院下令停止銷售",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425667/%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%87%E7%9B%A1%E5%BF%AB%E7%B0%BD%E7%BD%B2ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%84%98%E7%AE%A1%E5%8F%AF%E8%83%BD%E5%BC%95%E7%99%BC%E8%AB%B8%E5%A4%9A%E5%95%8F%E9%A1%8C",
     "timestamp": "2026-12-24T18:59:01.049Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "顏仟汶駱克道倒車被困鬧市　謝偉俊路過肉身擋車救駕：日行一善",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212941346478755840146705.jpeg/X91QvEbgCbL1aay-9jzZob9SaqHwb2xOVcKYplXCmKY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425661/%E9%A1%8F%E4%BB%9F%E6%B1%B6%E9%A7%B1%E5%85%8B%E9%81%93%E5%80%92%E8%BB%8A%E8%A2%AB%E5%9B%B0%E9%AC%A7%E5%B8%82-%E8%AC%9D%E5%81%89%E4%BF%8A%E8%B7%AF%E9%81%8E%E8%82%89%E8%BA%AB%E6%93%8B%E8%BB%8A%E6%95%91%E9%A7%95-%E6%97%A5%E8%A1%8C%E4%B8%80%E5%96%84",
-    "timestamp": "2026-12-24T18:20:59.245Z",
     "strategy": ".content-card__main"
   }
 ];
