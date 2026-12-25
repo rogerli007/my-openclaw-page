@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T12:59:07.853Z
+// Last updated: 2026-12-25T13:18:49.633Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃曉明機場急扶跌倒9歲小海綿　網民對比Angelababy湊仔嘆反差大",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213174035043586048109275.jpeg/hL-tCnadinYEMWcqSgKpyemXSpiNmG10hEXT24RF09s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425838/%E9%BB%83%E6%9B%89%E6%98%8E%E6%A9%9F%E5%A0%B4%E6%80%A5%E6%89%B6%E8%B7%8C%E5%80%929%E6%AD%B2%E5%B0%8F%E6%B5%B7%E7%B6%BF-%E7%B6%B2%E6%B0%91%E5%B0%8D%E6%AF%94angelababy%E6%B9%8A%E4%BB%94%E5%98%86%E5%8F%8D%E5%B7%AE%E5%A4%A7",
+    "timestamp": "2026-12-25T13:18:49.633Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "45歲婦拿女兒證件通關橫琴　自認跟女兒長一樣叫警察｢叔叔｣下場曝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212519403204120576395782.jpeg/SlcwdwQhuW2PGDib_LU6WfPOgSGtyapIqked1Y9HndU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425770/%E8%81%96%E8%AA%95%E7%AF%80%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0-%E9%A0%90%E6%96%99%E9%A6%99%E6%B8%AF%E5%90%B9%E5%81%8F%E5%8C%97%E5%BC%B7%E9%A2%A8-%E6%8F%90%E9%98%B2%E6%B5%B7%E9%9D%A2%E5%A4%A7%E6%B5%AA",
     "timestamp": "2026-12-25T05:58:58.060Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港故宮館長吳志華將卸任稱有加價空間　古埃及文明展賺約6000萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230612/744999932473118720287901.jpeg/n3ko3VfdjAh-x_Z4qBVIf5qDxqFAWnlOu-n-AIHp_gA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425749/%E9%A6%99%E6%B8%AF%E6%95%85%E5%AE%AE%E9%A4%A8%E9%95%B7%E5%90%B3%E5%BF%97%E8%8F%AF%E5%B0%87%E5%8D%B8%E4%BB%BB%E7%A8%B1%E6%9C%89%E5%8A%A0%E5%83%B9%E7%A9%BA%E9%96%93-%E5%8F%A4%E5%9F%83%E5%8F%8A%E6%96%87%E6%98%8E%E5%B1%95%E8%B3%BA%E7%B4%846000%E8%90%AC",
-    "timestamp": "2026-12-25T05:20:08.453Z",
     "strategy": ".content-card__main"
   }
 ];
