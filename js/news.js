@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T14:45:07.539Z
+// Last updated: 2026-12-25T14:58:56.114Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "「浸大E神」楊焉聖誕節報喜順利誕8磅二胎　曾因頸椎開刀險致癱瘓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213253760655036416296541.jpeg/-angRWm4mfsiTLqQ942_IbySlypczrNXB2_JHwdvyR8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425906/%E6%B5%B8%E5%A4%A7e%E7%A5%9E-%E6%A5%8A%E7%84%89%E8%81%96%E8%AA%95%E7%AF%80%E5%A0%B1%E5%96%9C%E9%A0%86%E5%88%A9%E8%AA%958%E7%A3%85%E4%BA%8C%E8%83%8E-%E6%9B%BE%E5%9B%A0%E9%A0%B8%E6%A4%8E%E9%96%8B%E5%88%80%E9%9A%AA%E8%87%B4%E7%99%B1%E7%98%93",
+    "timestamp": "2026-12-25T14:58:56.114Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213154521115529216785102.jpeg/1Wsvj81Fnz0nhJ0mSrB-jMoVcb4uj0Lpttlx8rbZcfI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425808/38%E6%AD%B2%E7%99%BD%E9%9B%B2%E7%B6%AD%E4%B9%9F%E7%B4%8D%E6%BF%80%E5%90%BB%E5%B0%8F16%E6%AD%B2%E5%BE%B7%E5%9C%8B%E6%A9%9F%E5%B8%AB-%E7%81%AB%E8%BE%A3%E8%81%96%E8%AA%95%E5%85%94%E5%A5%B3%E9%83%8E%E6%B4%BE%E7%A6%8F%E5%88%A9",
     "timestamp": "2026-12-25T08:27:53.678Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "當台灣開始害怕美國總統打來的電話",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209926187464265728753829.jpeg/s-rxgleZydlXiBY4LOzzOS8qNtx-PcP2eMqjQHjKo0A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60425754/%E7%95%B6%E5%8F%B0%E7%81%A3%E9%96%8B%E5%A7%8B%E5%AE%B3%E6%80%95%E7%BE%8E%E5%9C%8B%E7%B8%BD%E7%B5%B1%E6%89%93%E4%BE%86%E7%9A%84%E9%9B%BB%E8%A9%B1",
-    "timestamp": "2026-12-25T07:59:05.616Z",
     "strategy": ".content-card__main"
   }
 ];
