@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T03:21:15.950Z
+// Last updated: 2026-12-25T03:45:22.176Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2027女裝錶推薦｜預算3700到26萬　5款腕錶兼顧顏值與日常佩戴",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210620067591491584502749.jpeg/wmojFkiGCQ3Jrr6aclT3pgcfvXy9wQ-jSoHi5EqB4uQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60423356/2027%E5%A5%B3%E8%A3%9D%E9%8C%B6%E6%8E%A8%E8%96%A6-%E9%A0%90%E7%AE%973700%E5%88%B026%E8%90%AC-5%E6%AC%BE%E8%85%95%E9%8C%B6%E5%85%BC%E9%A1%A7%E9%A1%8F%E5%80%BC%E8%88%87%E6%97%A5%E5%B8%B8%E4%BD%A9%E6%88%B4",
+    "timestamp": "2026-12-25T03:45:22.176Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節北上｜深圳灣口岸早上逼爆　那邊實測新皇崗口岸5分鐘過關",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
     "timestamp": "2026-12-24T20:58:57.202Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：未來幾周評估是否對古巴採取軍事行動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209092254271016960205734.jpeg/SZLmgk80DGDj77TjAJGGwyuKc9l3crsSuDAWJrgwFiY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425668/%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%AA%E4%BE%86%E5%B9%BE%E5%91%A8%E8%A9%95%E4%BC%B0%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E6%8E%A1%E5%8F%96%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
-    "timestamp": "2026-12-24T20:45:18.676Z",
     "strategy": ".content-card__main"
   }
 ];
