@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T19:17:53.559Z
+// Last updated: 2026-12-25T19:29:25.170Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本入冬最強寒流　21都道府縣料現警報級大雪　東京今午後或飄雪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213324883392466944612380.jpeg/wRwYjmoUNBQe_Co9nqTk-LSLIU-29U-uf-KKSX_iikk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425919/%E6%97%A5%E6%9C%AC%E5%85%A5%E5%86%AC%E6%9C%80%E5%BC%B7%E5%AF%92%E6%B5%81-21%E9%83%BD%E9%81%93%E5%BA%9C%E7%B8%A3%E6%96%99%E7%8F%BE%E8%AD%A6%E5%A0%B1%E7%B4%9A%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC%E4%BB%8A%E5%8D%88%E5%BE%8C%E6%88%96%E9%A3%84%E9%9B%AA",
+    "timestamp": "2026-12-25T19:29:25.170Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本入冬最強寒流　21都道府縣料現警報級大雪　東京今午後或飄雪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196889729967067136397051.png/1QYCtj8R6NeTR_eMcm2mgvCFjMOu9nZUzpz3y86c98s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60425828/%E9%80%A0%E4%B8%80%E5%8F%B0%E9%AB%98%E7%AB%AF%E5%85%89%E5%88%BB%E6%A9%9F%E6%9C%89%E5%A4%9A%E9%9B%A3-%E4%B8%AD%E5%9C%8B%E7%9B%AE%E5%89%8D%E8%B5%B0%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%E4%BA%86",
     "timestamp": "2026-12-25T13:45:13.817Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東張西望｜28歲港男遊泰失聯疑陷KK園　假扮速遞3秒暗中求救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213240479643078656651408.jpeg/sJdZ4G_GFlLcMBHSReN8GJ4-ZxGlWJwRHYhhcB2IYXA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425900/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-28%E6%AD%B2%E6%B8%AF%E7%94%B7%E9%81%8A%E6%B3%B0%E5%A4%B1%E8%81%AF%E7%96%91%E9%99%B7kk%E5%9C%92-%E5%81%87%E6%89%AE%E9%80%9F%E9%81%9E3%E7%A7%92%E6%9A%97%E4%B8%AD%E6%B1%82%E6%95%91",
-    "timestamp": "2026-12-25T13:29:29.414Z",
     "strategy": ".content-card__main"
   }
 ];
