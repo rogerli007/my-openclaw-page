@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T20:29:37.153Z
+// Last updated: 2026-12-25T20:45:00.718Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "芬蘭領空內擊落飛行物　總統斯圖布：極有可能是俄羅斯巡航導彈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213347205646127104174095.jpeg/w1qlxqtZmh67xFD1ijLWiAMRfCXk8vYwiNA1oYjQNaE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425923/%E8%8A%AC%E8%98%AD%E9%A0%98%E7%A9%BA%E5%85%A7%E6%93%8A%E8%90%BD%E9%A3%9B%E8%A1%8C%E7%89%A9-%E7%B8%BD%E7%B5%B1%E6%96%AF%E5%9C%96%E5%B8%83-%E6%A5%B5%E6%9C%89%E5%8F%AF%E8%83%BD%E6%98%AF%E4%BF%84%E7%BE%85%E6%96%AF%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88",
+    "timestamp": "2026-12-25T20:45:00.718Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "芬蘭領空內擊落飛行物　總統斯圖布：極有可能是俄羅斯巡航導彈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213253760655036416296541.jpeg/-angRWm4mfsiTLqQ942_IbySlypczrNXB2_JHwdvyR8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425906/%E6%B5%B8%E5%A4%A7e%E7%A5%9E-%E6%A5%8A%E7%84%89%E8%81%96%E8%AA%95%E7%AF%80%E5%A0%B1%E5%96%9C%E9%A0%86%E5%88%A9%E8%AA%958%E7%A3%85%E4%BA%8C%E8%83%8E-%E6%9B%BE%E5%9B%A0%E9%A0%B8%E6%A4%8E%E9%96%8B%E5%88%80%E9%9A%AA%E8%87%B4%E7%99%B1%E7%98%93",
     "timestamp": "2026-12-25T14:58:56.114Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213096911767080960427918.jpeg/Itl2EZzbj1ZOfc_MOXM1pqYeRkTZODJ7j5B4JI-QeCQ",
-    "url": "https://www.hk01.com/01TV/60425737/%E9%8D%BE%E5%98%89%E6%AC%A3%E5%90%A6%E8%AA%8D%E5%80%9F%E9%87%8D%E6%8F%90%E8%88%8A%E6%84%9B%E4%BC%8D%E5%85%81%E9%BE%8D%E6%83%85%E5%8F%B2%E8%B0%B7%E9%8A%B7%E9%87%8F-%E9%9C%B8%E6%B0%A3%E5%B0%81%E5%8F%A3-%E4%BB%A5%E5%BE%8C%E5%94%94%E6%9C%83%E5%86%8D%E7%AD%94",
-    "timestamp": "2026-12-25T14:45:07.539Z",
     "strategy": ".content-card__main"
   }
 ];
