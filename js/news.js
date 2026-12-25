@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T13:29:29.414Z
+// Last updated: 2026-12-25T13:45:13.817Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "造一台高端光刻機有多難？中國目前走到哪一步了",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261110/1196889729967067136397051.png/1QYCtj8R6NeTR_eMcm2mgvCFjMOu9nZUzpz3y86c98s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60425828/%E9%80%A0%E4%B8%80%E5%8F%B0%E9%AB%98%E7%AB%AF%E5%85%89%E5%88%BB%E6%A9%9F%E6%9C%89%E5%A4%9A%E9%9B%A3-%E4%B8%AD%E5%9C%8B%E7%9B%AE%E5%89%8D%E8%B5%B0%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%E4%BA%86",
+    "timestamp": "2026-12-25T13:45:13.817Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜28歲港男遊泰失聯疑陷KK園　假扮速遞3秒暗中求救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213139300896477184863529.jpeg/nJdci2bazN5Ne3u_2N9TETbkJPQlN-aPXL0hl1y9IZc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425769/%E4%B8%AD%E7%92%B0%E8%98%AD%E6%A1%82%E5%9D%8A%E5%B9%B3%E5%AE%89%E5%A4%9C%E7%94%A23%E5%85%AC%E5%99%B8%E5%9E%83%E5%9C%BE%E6%BB%BF12%E5%A4%A7%E6%A1%B6-%E9%A3%9F%E7%92%B0%E7%BD%B2%E6%B8%85%E6%BD%94%E5%9C%98%E9%9A%8A%E9%80%9A%E5%AE%B5%E6%B4%97%E8%A1%97",
     "timestamp": "2026-12-25T06:51:52.491Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕節｜黃偉綸探啟德簡約公屋居民　住戶讚環境改善告別「甩灰」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213121890730643456857493.png/2jXmo8wdeUCehPQPcIHR8DUnlwTQFMNhSTemWkk3plo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60425761/%E8%81%96%E8%AA%95%E7%AF%80-%E9%BB%83%E5%81%89%E7%B6%B8%E6%8E%A2%E5%95%9F%E5%BE%B7%E7%B0%A1%E7%B4%84%E5%85%AC%E5%B1%8B%E5%B1%85%E6%B0%91-%E4%BD%8F%E6%88%B6%E8%AE%9A%E7%92%B0%E5%A2%83%E6%94%B9%E5%96%84%E5%91%8A%E5%88%A5-%E7%94%A9%E7%81%B0",
-    "timestamp": "2026-12-25T06:26:10.383Z",
     "strategy": ".content-card__main"
   }
 ];
