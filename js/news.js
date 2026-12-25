@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T04:32:58.466Z
+// Last updated: 2026-12-25T04:45:32.665Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紐約地鐵再添命案　發生在梁傑財案前一天　友人悲慟促增派警力",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213095233479249920165487.png/DQKkRSDXeR9jGGiZK_XuMrmMkHetaUd5Azx2lAM8dpQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425699/%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E5%86%8D%E6%B7%BB%E5%91%BD%E6%A1%88-%E7%99%BC%E7%94%9F%E5%9C%A8%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%89%8D%E4%B8%80%E5%A4%A9-%E5%8F%8B%E4%BA%BA%E6%82%B2%E6%85%9F%E4%BF%83%E5%A2%9E%E6%B4%BE%E8%AD%A6%E5%8A%9B",
+    "timestamp": "2026-12-25T04:45:32.665Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何文田護老院七旬翁　疑食橙時鯁喉昏迷　留醫4日不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213010872646242304905816.jpeg/jUB43sICucFYYG6X0zn3Rg_pNTOS6njXAFTFywBUxcs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425657/%E8%81%96%E8%AA%95%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E5%86%B7%E9%8B%92%E6%A9%AB%E9%81%8E%E4%BB%8A%E6%99%9A%E8%B7%8C%E8%87%B314%E5%BA%A6-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E4%BD%8E%E8%A6%8B9%E5%BA%A6",
     "timestamp": "2026-12-24T22:18:23.047Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "剛果民主共和國暴雨成災　至少115人死亡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-    "timestamp": "2026-12-24T21:59:08.014Z",
     "strategy": ".content-card__main"
   }
 ];
