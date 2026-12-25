@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T11:45:15.282Z
+// Last updated: 2026-12-25T11:59:17.300Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港鐵2阿伯車廂「聖誕大戰」　多名乘客勸架　大叔肉身阻擋被大讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213216402295492608496812.jpeg/7AeKwkVu-qg6GbbcISe3s3noDPGPvfOcrVwI1K1cCNQ",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60425869/%E6%B8%AF%E9%90%B52%E9%98%BF%E4%BC%AF%E8%BB%8A%E5%BB%82-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0-%E5%A4%9A%E5%90%8D%E4%B9%98%E5%AE%A2%E5%8B%B8%E6%9E%B6-%E5%A4%A7%E5%8F%94%E8%82%89%E8%BA%AB%E9%98%BB%E6%93%8B%E8%A2%AB%E5%A4%A7%E8%AE%9A",
+    "timestamp": "2026-12-25T11:59:17.300Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港鐵2阿伯車廂「聖誕大戰」　多名乘客勸架　大叔肉身阻擋被大讚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260917/1177191944246398976358470.jpeg/Fj8iD4Clc9goaur5T2503U_vXrb4xUXH50K41udCuNY?v=w1920",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425746/%E4%BD%95%E6%96%87%E7%94%B0%E8%AD%B7%E8%80%81%E9%99%A2%E4%B8%83%E6%97%AC%E7%BF%81-%E7%96%91%E9%A3%9F%E6%A9%99%E6%99%82%E9%AF%81%E5%96%89%E6%98%8F%E8%BF%B7-%E7%95%99%E9%86%AB4%E6%97%A5%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-25T04:32:58.466Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕天文台天氣提示｜周日市區最低9度新界嚴寒　今明兩晚水位高",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213105209052499968531680.jpeg/cGMARoXONzx6scNAdTdXkjiqMODoVdUybIcR42yHEeM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425743/%E8%81%96%E8%AA%95%E5%A4%A9%E6%96%87%E5%8F%B0%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E9%E5%BA%A6%E6%96%B0%E7%95%8C%E5%9A%B4%E5%AF%92-%E4%BB%8A%E6%98%8E%E5%85%A9%E6%99%9A%E6%B0%B4%E4%BD%8D%E9%AB%98",
-    "timestamp": "2026-12-25T04:21:23.553Z",
     "strategy": ".content-card__main"
   }
 ];
