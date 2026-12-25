@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T22:29:30.336Z
+// Last updated: 2026-12-25T22:45:09.446Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
+    "timestamp": "2026-12-25T22:45:09.446Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213298065071411200650713.jpeg/3bt6Q5JiEKCq3dEAWM9QkKpGE_9bFk7TjbN_P42zfz8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425918/%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E8%AA%AA-%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84-%E7%96%91%E5%AF%B8%E7%8E%8B%E6%A5%9A%E7%84%B6-%E9%80%A3%E7%B4%AF%E6%B5%B7%E5%BA%95%E6%92%88%E5%AE%A2%E6%9C%8D%E8%A6%81%E5%9B%9E%E6%87%89",
     "timestamp": "2026-12-25T17:29:28.671Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "利物浦前球星法明奴來香港過聖誕　尖沙咀被01｢捕獲｣感受冬日氣氛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213295388732166144910643.jpeg/84fvwFKD8jygrASV3fCVjcfKEK8X2BeZB9gvhQfYL4U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425913/%E5%88%A9%E7%89%A9%E6%B5%A6%E5%89%8D%E7%90%83%E6%98%9F%E6%B3%95%E6%98%8E%E5%A5%B4%E4%BE%86%E9%A6%99%E6%B8%AF%E9%81%8E%E8%81%96%E8%AA%95-%E5%B0%96%E6%B2%99%E5%92%80%E8%A2%AB01-%E6%8D%95%E7%8D%B2-%E6%84%9F%E5%8F%97%E5%86%AC%E6%97%A5%E6%B0%A3%E6%B0%9B",
-    "timestamp": "2026-12-25T16:58:58.978Z",
     "strategy": ".content-card__main"
   }
 ];
