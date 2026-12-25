@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T14:19:28.765Z
+// Last updated: 2026-12-25T14:45:07.539Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鍾嘉欣否認借重提舊愛伍允龍情史谷銷量　霸氣封口：以後唔會再答",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213096911767080960427918.jpeg/Itl2EZzbj1ZOfc_MOXM1pqYeRkTZODJ7j5B4JI-QeCQ",
+    "url": "https://www.hk01.com/01TV/60425737/%E9%8D%BE%E5%98%89%E6%AC%A3%E5%90%A6%E8%AA%8D%E5%80%9F%E9%87%8D%E6%8F%90%E8%88%8A%E6%84%9B%E4%BC%8D%E5%85%81%E9%BE%8D%E6%83%85%E5%8F%B2%E8%B0%B7%E9%8A%B7%E9%87%8F-%E9%9C%B8%E6%B0%A3%E5%B0%81%E5%8F%A3-%E4%BB%A5%E5%BE%8C%E5%94%94%E6%9C%83%E5%86%8D%E7%AD%94",
+    "timestamp": "2026-12-25T14:45:07.539Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天水圍天恒邨36歲男暈倒單位內　父發現報案惜當場不治　死因待查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209926187464265728753829.jpeg/s-rxgleZydlXiBY4LOzzOS8qNtx-PcP2eMqjQHjKo0A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60425754/%E7%95%B6%E5%8F%B0%E7%81%A3%E9%96%8B%E5%A7%8B%E5%AE%B3%E6%80%95%E7%BE%8E%E5%9C%8B%E7%B8%BD%E7%B5%B1%E6%89%93%E4%BE%86%E7%9A%84%E9%9B%BB%E8%A9%B1",
     "timestamp": "2026-12-25T07:59:05.616Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "世衛：烏魯木齊3宗MERS病例無流行病學關聯　感染源待查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213156400784478208971083.jpeg/f98U-F9XmHrxhPyvQt7bSQVFe5a2W9RjN6Dxzzeg8c8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425811/%E4%B8%96%E8%A1%9B-%E7%83%8F%E9%AD%AF%E6%9C%A8%E9%BD%8A3%E5%AE%97mers%E7%97%85%E4%BE%8B%E7%84%A1%E6%B5%81%E8%A1%8C%E7%97%85%E5%AD%B8%E9%97%9C%E8%81%AF-%E6%84%9F%E6%9F%93%E6%BA%90%E5%BE%85%E6%9F%A5",
-    "timestamp": "2026-12-25T07:45:20.588Z",
     "strategy": ".content-card__main"
   }
 ];
