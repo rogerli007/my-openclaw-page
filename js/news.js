@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T01:47:50.060Z
+// Last updated: 2026-12-25T01:59:04.184Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰　候檢逾40分鐘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251225/1080987953771319296062974.jpeg/Fl3Cc0auZ4wwA5d7bG7N2zrOHAZgTzv097hNg-24TYM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425680/%E5%90%84%E5%8F%A3%E5%B2%B8%E6%B6%88%E6%81%AF%E6%9C%80%E6%96%B0-%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8-%E7%BE%85%E6%B9%96%E5%8F%A3%E5%B2%B8-%E7%A6%8F%E7%94%B0-%E8%93%AE%E5%A1%98-%E6%B7%B1%E5%9C%B3%E7%81%A3%E5%8F%A3%E5%B2%B8%E7%AD%89",
+    "timestamp": "2026-12-25T01:59:04.184Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰　候檢逾40分鐘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
     "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
     "timestamp": "2026-12-24T19:29:22.496Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
-    "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
-    "timestamp": "2026-12-24T19:17:45.906Z",
     "strategy": ".content-card__main"
   }
 ];
