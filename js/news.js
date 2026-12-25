@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T15:29:37.825Z
+// Last updated: 2026-12-25T15:45:05.852Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "脫鈎中國供應鏈獲美軍准入　越南押注無人機推進軍事現代化",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213262054161387520570294.jpeg/BuiNvuzZEjjEPsUAH-SIiQaekW1UxYBDb6yjHG-soxw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425908/%E8%84%AB%E9%88%8E%E4%B8%AD%E5%9C%8B%E4%BE%9B%E6%87%89%E9%8F%88%E7%8D%B2%E7%BE%8E%E8%BB%8D%E5%87%86%E5%85%A5-%E8%B6%8A%E5%8D%97%E6%8A%BC%E6%B3%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8E%A8%E9%80%B2%E8%BB%8D%E4%BA%8B%E7%8F%BE%E4%BB%A3%E5%8C%96",
+    "timestamp": "2026-12-25T15:45:05.852Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "61歲韋家雄綠葉終出頭　打入十強獲封「民選視帝」：不敢期望過大",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212808277490929664243691.jpeg/GEIalLQiC2zNvbuzK0LW4G_S8PtTH4geNTszATU7MwE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425538/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%BE%85%E5%AD%90%E6%BA%A2%E8%A2%AB%E7%88%86%E8%B1%AA%E5%AE%85%E5%A4%A7%E5%88%B0%E8%A6%81%E5%B0%8E%E8%88%AA-%E9%81%AD%E8%80%81%E5%A9%86%E8%B8%A2%E7%88%86%E9%A6%96%E6%AC%A1%E7%B4%84%E6%9C%83%E5%86%87%E9%8C%A2%E7%95%80",
     "timestamp": "2026-12-25T09:45:22.713Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黑客使用AI入侵韓國關稅廳　86萬人個人資料或遭外洩",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260122/1091069916250902528730984.jpeg/2pA9jXCVMhntGz9VDgPFkvAkN3RD8bzQiiPTk4oj05M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425851/%E9%BB%91%E5%AE%A2%E4%BD%BF%E7%94%A8ai%E5%85%A5%E4%BE%B5%E9%9F%93%E5%9C%8B%E9%97%9C%E7%A8%85%E5%BB%B3-86%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E9%81%AD%E5%A4%96%E6%B4%A9",
-    "timestamp": "2026-12-25T09:30:12.749Z",
     "strategy": ".content-card__main"
   }
 ];
