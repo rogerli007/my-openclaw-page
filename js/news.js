@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T07:59:05.616Z
+// Last updated: 2026-12-25T08:27:53.678Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "38歲白雲維也納激吻小16歲德國機師　火辣聖誕兔女郎派福利",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213154521115529216785102.jpeg/1Wsvj81Fnz0nhJ0mSrB-jMoVcb4uj0Lpttlx8rbZcfI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425808/38%E6%AD%B2%E7%99%BD%E9%9B%B2%E7%B6%AD%E4%B9%9F%E7%B4%8D%E6%BF%80%E5%90%BB%E5%B0%8F16%E6%AD%B2%E5%BE%B7%E5%9C%8B%E6%A9%9F%E5%B8%AB-%E7%81%AB%E8%BE%A3%E8%81%96%E8%AA%95%E5%85%94%E5%A5%B3%E9%83%8E%E6%B4%BE%E7%A6%8F%E5%88%A9",
+    "timestamp": "2026-12-25T08:27:53.678Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "當台灣開始害怕美國總統打來的電話",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251225/1080987953771319296062974.jpeg/Fl3Cc0auZ4wwA5d7bG7N2zrOHAZgTzv097hNg-24TYM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425680/%E8%81%96%E8%AA%95%E5%90%84%E5%8F%A3%E5%B2%B8%E6%B6%88%E6%81%AF%E6%9C%80%E6%96%B0-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E8%BB%8A%E5%85%A5%E7%8F%A0%E6%B5%B7%E6%A5%B5%E5%BA%A6%E9%AB%98%E5%B3%B0-%E5%80%99%E6%AA%A2%E9%80%BE40%E5%88%86%E9%90%98",
     "timestamp": "2026-12-25T01:47:50.060Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "「十優港姐」麥明詩轉戰教育界　母女檔現身私立育嬰園開業剪綵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212807885872959488048751.jpeg/uZh0G-n2pphEjom-KDHsMnH6eJ7D9gB4pCexPKQnsTw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424793/%E5%8D%81%E5%84%AA%E6%B8%AF%E5%A7%90-%E9%BA%A5%E6%98%8E%E8%A9%A9%E8%BD%89%E6%88%B0%E6%95%99%E8%82%B2%E7%95%8C-%E6%AF%8D%E5%A5%B3%E6%AA%94%E7%8F%BE%E8%BA%AB%E7%A7%81%E7%AB%8B%E8%82%B2%E5%AC%B0%E5%9C%92%E9%96%8B%E6%A5%AD%E5%89%AA%E7%B6%B5",
-    "timestamp": "2026-12-25T01:29:39.556Z",
     "strategy": ".content-card__main"
   }
 ];
