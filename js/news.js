@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T15:58:54.611Z
+// Last updated: 2026-12-25T16:20:01.619Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "AIA嘉年華2026｜門票代幣減$100攻略＋5大攤位必玩｜附開放時間",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211739279546388480473081.jpeg/QRJunRlZaHJEyI8t8w1aXGskXuS5Xnu3LjEJwy4xCcM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60423440/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%96%80%E7%A5%A8%E4%BB%A3%E5%B9%A3%E6%B8%9B-100%E6%94%BB%E7%95%A5-5%E5%A4%A7%E6%94%A4%E4%BD%8D%E5%BF%85%E7%8E%A9-%E9%99%84%E9%96%8B%E6%94%BE%E6%99%82%E9%96%93",
+    "timestamp": "2026-12-25T16:20:01.619Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本政府行政服務網站遭未經授權訪問　約30萬人個人資料或外泄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213132576210817024432680.png/4I2ZrAgkUsOa1GhosuhZXIAg7lW_3M5FS4UXIUuFFyE",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425778/%E7%A7%80%E6%99%BA%E9%80%8F%E9%9C%B2%E8%88%87%E5%AE%8B%E6%85%A7%E5%96%AC%E5%8F%8Ajennie%E7%A7%81%E4%BA%A4-%E4%B8%80%E5%8F%A5%E5%95%8F%E5%80%99%E7%A0%B4%E5%86%B0%E6%88%90%E5%A5%BD%E5%8F%8B%E9%9D%A0%E5%8C%96%E5%A6%9D%E5%B8%AB%E7%B5%90%E7%B7%A3",
     "timestamp": "2026-12-25T10:46:20.718Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "平安夜聖誕節海關連破3宗曼谷抵港毒案　檢$390萬大麻花拘3內地客",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213197054931636224062458.jpeg/IAp0M7oOMN0y6BwJqoYgbDWTzYWvBA3_Y8apXWPGqV0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425878/%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%81%96%E8%AA%95%E7%AF%80%E6%B5%B7%E9%97%9C%E9%80%A3%E7%A0%B43%E5%AE%97%E6%9B%BC%E8%B0%B7%E6%8A%B5%E6%B8%AF%E6%AF%92%E6%A1%88-%E6%AA%A2-390%E8%90%AC%E5%A4%A7%E9%BA%BB%E8%8A%B1%E6%8B%983%E5%85%A7%E5%9C%B0%E5%AE%A2",
-    "timestamp": "2026-12-25T10:29:32.065Z",
     "strategy": ".content-card__main"
   }
 ];
