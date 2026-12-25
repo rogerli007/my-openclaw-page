@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T11:29:33.574Z
+// Last updated: 2026-12-25T11:45:15.282Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港鐵2阿伯車廂「聖誕大戰」　多名乘客勸架　大叔肉身阻擋被大讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213216402295492608496812.jpeg/7AeKwkVu-qg6GbbcISe3s3noDPGPvfOcrVwI1K1cCNQ",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60425869/%E6%B8%AF%E9%90%B52%E9%98%BF%E4%BC%AF%E8%BB%8A%E5%BB%82-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0-%E5%A4%9A%E5%90%8D%E4%B9%98%E5%AE%A2%E5%8B%B8%E6%9E%B6-%E5%A4%A7%E5%8F%94%E8%82%89%E8%BA%AB%E9%98%BB%E6%93%8B%E8%A2%AB%E5%A4%A7%E8%AE%9A",
+    "timestamp": "2026-12-25T11:45:15.282Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "旺角瑞幸咖啡成聖誕新打卡點？巨型藍白招牌惹議　市民笑似殯儀館",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213105209052499968531680.jpeg/cGMARoXONzx6scNAdTdXkjiqMODoVdUybIcR42yHEeM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425743/%E8%81%96%E8%AA%95%E5%A4%A9%E6%96%87%E5%8F%B0%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E9%E5%BA%A6%E6%96%B0%E7%95%8C%E5%9A%B4%E5%AF%92-%E4%BB%8A%E6%98%8E%E5%85%A9%E6%99%9A%E6%B0%B4%E4%BD%8D%E9%AB%98",
     "timestamp": "2026-12-25T04:21:23.553Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "哈爾濱冰雪大世界巧遇小米雷軍冰雕打卡　N90七車疊羅漢成焦點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213085231230226432069872.jpeg/k7GmQcvdSGjASkikicH9Prt9J6WqgBMl5RpVueUaVbk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60425679/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E5%B7%A7%E9%81%87%E5%B0%8F%E7%B1%B3%E9%9B%B7%E8%BB%8D%E5%86%B0%E9%9B%95%E6%89%93%E5%8D%A1-n90%E4%B8%83%E8%BB%8A%E7%96%8A%E7%BE%85%E6%BC%A2%E6%88%90%E7%84%A6%E9%BB%9E",
-    "timestamp": "2026-12-25T03:59:12.478Z",
     "strategy": ".content-card__main"
   }
 ];
