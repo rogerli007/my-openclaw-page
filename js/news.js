@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T07:20:20.531Z
+// Last updated: 2026-12-25T07:45:20.588Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "世衛：烏魯木齊3宗MERS病例無流行病學關聯　感染源待查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213156400784478208971083.jpeg/f98U-F9XmHrxhPyvQt7bSQVFe5a2W9RjN6Dxzzeg8c8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425811/%E4%B8%96%E8%A1%9B-%E7%83%8F%E9%AD%AF%E6%9C%A8%E9%BD%8A3%E5%AE%97mers%E7%97%85%E4%BE%8B%E7%84%A1%E6%B5%81%E8%A1%8C%E7%97%85%E5%AD%B8%E9%97%9C%E8%81%AF-%E6%84%9F%E6%9F%93%E6%BA%90%E5%BE%85%E6%9F%A5",
+    "timestamp": "2026-12-25T07:45:20.588Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AI網絡攻擊頻生竟帶旺打印機　Xerox股價一周翻倍　HP柯達齊大漲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261006/1184180985923637248614752.jpeg/1M1DUOscQqeFbwMiGpnFqlUK2YRk4T0khFjBzYRYwc0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425677/meta%E6%99%BA%E8%83%BD%E7%9C%BC%E9%8F%A1%E8%A2%AB%E6%8C%87%E5%A8%81%E8%84%85%E7%A7%81%E9%9A%B1-%E8%8D%B7%E8%98%AD%E6%B3%95%E9%99%A2%E4%B8%8B%E4%BB%A4%E5%81%9C%E6%AD%A2%E9%8A%B7%E5%94%AE",
     "timestamp": "2026-12-25T00:55:56.284Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "每日一杯「這飲品」能護心？研究證實：日飲一杯增10種癌症風險",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260715/1154113933175427072986540.jpeg/CzFSBS__llT4uTTEYPHYK9EMnq71ZJz9T8guU0_ILlM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60370250/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%9D%AF-%E9%80%99%E9%A3%B2%E5%93%81-%E8%83%BD%E8%AD%B7%E5%BF%83-%E7%A0%94%E7%A9%B6%E8%AD%89%E5%AF%A6-%E6%97%A5%E9%A3%B2%E4%B8%80%E6%9D%AF%E5%A2%9E10%E7%A8%AE%E7%99%8C%E7%97%87%E9%A2%A8%E9%9A%AA",
-    "timestamp": "2026-12-25T00:33:33.281Z",
     "strategy": ".content-card__main"
   }
 ];
