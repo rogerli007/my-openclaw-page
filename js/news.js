@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T03:59:12.478Z
+// Last updated: 2026-12-25T04:21:23.553Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕天文台天氣提示｜周日市區最低9度新界嚴寒　今明兩晚水位高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213105209052499968531680.jpeg/cGMARoXONzx6scNAdTdXkjiqMODoVdUybIcR42yHEeM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425743/%E8%81%96%E8%AA%95%E5%A4%A9%E6%96%87%E5%8F%B0%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E9%E5%BA%A6%E6%96%B0%E7%95%8C%E5%9A%B4%E5%AF%92-%E4%BB%8A%E6%98%8E%E5%85%A9%E6%99%9A%E6%B0%B4%E4%BD%8D%E9%AB%98",
+    "timestamp": "2026-12-25T04:21:23.553Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "哈爾濱冰雪大世界巧遇小米雷軍冰雕打卡　N90七車疊羅漢成焦點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
     "timestamp": "2026-12-24T21:44:52.553Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "剛果民主共和國暴雨成災　至少115人死亡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212997620633440256940573.png/b7bGK2Fa1Eth3wX9dNE1AOjNOTKTB_VsfloEm35aBJs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425669/%E5%89%9B%E6%9E%9C%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-    "timestamp": "2026-12-24T21:18:07.179Z",
     "strategy": ".content-card__main"
   }
 ];
