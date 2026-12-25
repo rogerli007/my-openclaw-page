@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T13:59:08.548Z
+// Last updated: 2026-12-25T14:19:28.765Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天水圍天恒邨36歲男暈倒單位內　父發現報案惜當場不治　死因待查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213256781254365184263157.jpeg/rV1MhCs8pwOdQbknppyjtVtHYwjnKToA7RC83u0QvN4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425907/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%A4%A9%E6%81%92%E9%82%A836%E6%AD%B2%E7%94%B7%E6%9A%88%E5%80%92%E5%96%AE%E4%BD%8D%E5%85%A7-%E7%88%B6%E7%99%BC%E7%8F%BE%E5%A0%B1%E6%A1%88%E6%83%9C%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB-%E6%AD%BB%E5%9B%A0%E5%BE%85%E6%9F%A5",
+    "timestamp": "2026-12-25T14:19:28.765Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節｜中環開篷觀光巴士人龍過百米長　佛山旅客等90分鐘讚值得",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213156400784478208971083.jpeg/f98U-F9XmHrxhPyvQt7bSQVFe5a2W9RjN6Dxzzeg8c8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425811/%E4%B8%96%E8%A1%9B-%E7%83%8F%E9%AD%AF%E6%9C%A8%E9%BD%8A3%E5%AE%97mers%E7%97%85%E4%BE%8B%E7%84%A1%E6%B5%81%E8%A1%8C%E7%97%85%E5%AD%B8%E9%97%9C%E8%81%AF-%E6%84%9F%E6%9F%93%E6%BA%90%E5%BE%85%E6%9F%A5",
     "timestamp": "2026-12-25T07:45:20.588Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "AI網絡攻擊頻生竟帶旺打印機　Xerox股價一周翻倍　HP柯達齊大漲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213147898049466368560981.jpeg/C0JL5_BFhwfdF87gsC48yQ6ju681v4YsJ2VjpCdlY6Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425779/ai%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%A0%BB%E7%94%9F%E7%AB%9F%E5%B8%B6%E6%97%BA%E6%89%93%E5%8D%B0%E6%A9%9F-xerox%E8%82%A1%E5%83%B9%E4%B8%80%E5%91%A8%E7%BF%BB%E5%80%8D-hp%E6%9F%AF%E9%81%94%E9%BD%8A%E5%A4%A7%E6%BC%B2",
-    "timestamp": "2026-12-25T07:20:20.531Z",
     "strategy": ".content-card__main"
   }
 ];
