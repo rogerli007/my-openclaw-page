@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T05:20:08.453Z
+// Last updated: 2026-12-25T05:58:58.060Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕節特別天氣提示｜天文台：預料香港吹偏北強風　提防海面大浪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212519403204120576395782.jpeg/SlcwdwQhuW2PGDib_LU6WfPOgSGtyapIqked1Y9HndU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425770/%E8%81%96%E8%AA%95%E7%AF%80%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0-%E9%A0%90%E6%96%99%E9%A6%99%E6%B8%AF%E5%90%B9%E5%81%8F%E5%8C%97%E5%BC%B7%E9%A2%A8-%E6%8F%90%E9%98%B2%E6%B5%B7%E9%9D%A2%E5%A4%A7%E6%B5%AA",
+    "timestamp": "2026-12-25T05:58:58.060Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港故宮館長吳志華將卸任稱有加價空間　古埃及文明展賺約6000萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213022268754497536159702.jpeg/kEmEgTJR0VZ-axaLJJpCUN9kdtgKvvc6RhUaWXwVGlk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425672/%E9%BB%91%E5%B9%AB%E7%94%B7%E7%96%91%E9%81%8E%E5%BA%95%E6%83%B9%E4%B8%8D%E6%BB%BF%E9%81%AD%E5%AE%B6%E6%B3%95%E4%BC%BA%E5%80%99-%E6%AD%A5%E5%87%BA%E5%B0%96%E6%B2%99%E5%92%80%E6%A8%93%E4%B8%8A%E5%90%A7%E6%8D%B1%E6%96%AC-%E5%8F%B3%E6%89%8B%E9%87%8D%E5%89%B5",
     "timestamp": "2026-12-24T22:59:59.600Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕連續3日打擊醉駕　警黃大仙及秀茂坪截查可疑車　3司機被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213014128289910784928431.jpeg/dDrmejzg2RPszo15OEnVT3XpoiwISNeEIzbeHCM23hw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425671/%E8%81%96%E8%AA%95%E9%80%A3%E7%BA%8C3%E6%97%A5%E6%89%93%E6%93%8A%E9%86%89%E9%A7%95-%E8%AD%A6%E9%BB%83%E5%A4%A7%E4%BB%99%E5%8F%8A%E7%A7%80%E8%8C%82%E5%9D%AA%E6%88%AA%E6%9F%A5%E5%8F%AF%E7%96%91%E8%BB%8A-3%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-24T22:47:17.119Z",
     "strategy": ".content-card__main"
   }
 ];
