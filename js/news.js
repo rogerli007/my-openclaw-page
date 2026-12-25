@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T17:29:28.671Z
+// Last updated: 2026-12-25T17:45:19.993Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金晨直播說「午餐肉像假的」疑寸王楚然   連累海底撈客服要回應",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213298065071411200650713.jpeg/3bt6Q5JiEKCq3dEAWM9QkKpGE_9bFk7TjbN_P42zfz8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425918/%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E8%AA%AA-%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84-%E7%96%91%E5%AF%B8%E7%8E%8B%E6%A5%9A%E7%84%B6-%E9%80%A3%E7%B4%AF%E6%B5%B7%E5%BA%95%E6%92%88%E5%AE%A2%E6%9C%8D%E8%A6%81%E5%9B%9E%E6%87%89",
+    "timestamp": "2026-12-25T17:45:19.993Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金晨直播說「午餐肉像假的」疑寸王楚然   連累海底撈客服要回應",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213216402295492608496812.jpeg/7AeKwkVu-qg6GbbcISe3s3noDPGPvfOcrVwI1K1cCNQ",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60425869/%E6%B8%AF%E9%90%B52%E9%98%BF%E4%BC%AF%E8%BB%8A%E5%BB%82-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0-%E5%A4%9A%E5%90%8D%E4%B9%98%E5%AE%A2%E5%8B%B8%E6%9E%B6-%E5%A4%A7%E5%8F%94%E8%82%89%E8%BA%AB%E9%98%BB%E6%93%8B%E8%A2%AB%E5%A4%A7%E8%AE%9A",
     "timestamp": "2026-12-25T11:59:17.300Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港鐵2阿伯車廂「聖誕大戰」　多名乘客勸架　大叔肉身阻擋被大讚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213216402295492608496812.jpeg/7AeKwkVu-qg6GbbcISe3s3noDPGPvfOcrVwI1K1cCNQ",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/60425869/%E6%B8%AF%E9%90%B52%E9%98%BF%E4%BC%AF%E8%BB%8A%E5%BB%82-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0-%E5%A4%9A%E5%90%8D%E4%B9%98%E5%AE%A2%E5%8B%B8%E6%9E%B6-%E5%A4%A7%E5%8F%94%E8%82%89%E8%BA%AB%E9%98%BB%E6%93%8B%E8%A2%AB%E5%A4%A7%E8%AE%9A",
-    "timestamp": "2026-12-25T11:45:15.282Z",
     "strategy": ".content-card__main"
   }
 ];
