@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T09:30:12.749Z
+// Last updated: 2026-12-25T09:45:22.713Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫妻肺片丨羅子溢被爆豪宅大到要導航　遭老婆踢爆首次約會冇錢畀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212808277490929664243691.jpeg/GEIalLQiC2zNvbuzK0LW4G_S8PtTH4geNTszATU7MwE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425538/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E7%BE%85%E5%AD%90%E6%BA%A2%E8%A2%AB%E7%88%86%E8%B1%AA%E5%AE%85%E5%A4%A7%E5%88%B0%E8%A6%81%E5%B0%8E%E8%88%AA-%E9%81%AD%E8%80%81%E5%A9%86%E8%B8%A2%E7%88%86%E9%A6%96%E6%AC%A1%E7%B4%84%E6%9C%83%E5%86%87%E9%8C%A2%E7%95%80",
+    "timestamp": "2026-12-25T09:45:22.713Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黑客使用AI入侵韓國關稅廳　86萬人個人資料或遭外洩",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213076393479376896691725.jpeg/XR5XC7jxy7yJZAqVy-xnRFgszKNN713hQCHJZ0AhyWc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425695/%E5%A4%A9%E6%B4%A5%E5%B9%BC%E5%85%92%E5%9C%92%E7%96%91%E7%88%86%E8%99%90%E7%AB%A5-%E7%94%B7%E7%AB%A5%E6%BB%BF%E8%BA%AB%E9%80%BE40%E9%87%9D%E7%9C%BC-%E8%AD%A6%E6%96%B9%E4%BB%A5-%E8%A2%AB%E8%99%90%E5%BE%85%E6%A1%88-%E7%AB%8B%E6%A1%88",
     "timestamp": "2026-12-25T02:35:58.026Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "教宗良十四世平安夜舉行彌撒　呼籲世人謙卑　喻今時如冷戰高峰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213071581819965440857369.jpeg/wALT1OdbDoQ3AljcNKAxvQeV54kQIxFLOsYFpjrGBaY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425681/%E6%95%99%E5%AE%97%E8%89%AF%E5%8D%81%E5%9B%9B%E4%B8%96%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%88%89%E8%A1%8C%E5%BD%8C%E6%92%92-%E5%91%BC%E7%B1%B2%E4%B8%96%E4%BA%BA%E8%AC%99%E5%8D%91-%E5%96%BB%E4%BB%8A%E6%99%82%E5%A6%82%E5%86%B7%E6%88%B0%E9%AB%98%E5%B3%B0",
-    "timestamp": "2026-12-25T02:17:37.292Z",
     "strategy": ".content-card__main"
   }
 ];
