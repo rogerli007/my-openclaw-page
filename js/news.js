@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T06:51:52.491Z
+// Last updated: 2026-12-25T07:20:20.531Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "AI網絡攻擊頻生竟帶旺打印機　Xerox股價一周翻倍　HP柯達齊大漲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213147898049466368560981.jpeg/C0JL5_BFhwfdF87gsC48yQ6ju681v4YsJ2VjpCdlY6Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425779/ai%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%A0%BB%E7%94%9F%E7%AB%9F%E5%B8%B6%E6%97%BA%E6%89%93%E5%8D%B0%E6%A9%9F-xerox%E8%82%A1%E5%83%B9%E4%B8%80%E5%91%A8%E7%BF%BB%E5%80%8D-hp%E6%9F%AF%E9%81%94%E9%BD%8A%E5%A4%A7%E6%BC%B2",
+    "timestamp": "2026-12-25T07:20:20.531Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中環蘭桂坊平安夜產3公噸垃圾滿12大桶　食環署清潔團隊通宵洗街",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260715/1154113933175427072986540.jpeg/CzFSBS__llT4uTTEYPHYK9EMnq71ZJz9T8guU0_ILlM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60370250/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%9D%AF-%E9%80%99%E9%A3%B2%E5%93%81-%E8%83%BD%E8%AD%B7%E5%BF%83-%E7%A0%94%E7%A9%B6%E8%AD%89%E5%AF%A6-%E6%97%A5%E9%A3%B2%E4%B8%80%E6%9D%AF%E5%A2%9E10%E7%A8%AE%E7%99%8C%E7%97%87%E9%A2%A8%E9%9A%AA",
     "timestamp": "2026-12-25T00:33:33.281Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本神奈川縣4.3級地震　東京等地震感明顯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213035470175342592863742.png/H-drLT4ZVXHaQU0BZh3DycPpR1fNbriB7fThkO304ZA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425674/%E6%97%A5%E6%9C%AC%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%B8%A34-3%E7%B4%9A%E5%9C%B0%E9%9C%87-%E6%9D%B1%E4%BA%AC%E7%AD%89%E5%9C%B0%E9%9C%87%E6%84%9F%E6%98%8E%E9%A1%AF",
-    "timestamp": "2026-12-24T23:44:57.687Z",
     "strategy": ".content-card__main"
   }
 ];
