@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T10:46:20.718Z
+// Last updated: 2026-12-25T11:00:32.666Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國王室齊聚聖誕禮拜　查理斯威廉料現身　哈里卡米拉將缺席",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213205765460856832890623.jpeg/bOuouhZXEp41OVt5rCmzwEaHcESAs0FHr12v_q9dr_4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425871/%E8%8B%B1%E5%9C%8B%E7%8E%8B%E5%AE%A4%E9%BD%8A%E8%81%9A%E8%81%96%E8%AA%95%E7%A6%AE%E6%8B%9C-%E6%9F%A5%E7%90%86%E6%96%AF%E5%A8%81%E5%BB%89%E6%96%99%E7%8F%BE%E8%BA%AB-%E5%93%88%E9%87%8C%E5%8D%A1%E7%B1%B3%E6%8B%89%E5%B0%87%E7%BC%BA%E5%B8%AD",
+    "timestamp": "2026-12-25T11:00:32.666Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "秀智透露與宋慧喬及Jennie私交　一句問候破冰成好友靠化妝師結緣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210620067591491584502749.jpeg/wmojFkiGCQ3Jrr6aclT3pgcfvXy9wQ-jSoHi5EqB4uQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60423356/2027%E5%A5%B3%E8%A3%9D%E9%8C%B6%E6%8E%A8%E8%96%A6-%E9%A0%90%E7%AE%973700%E5%88%B026%E8%90%AC-5%E6%AC%BE%E8%85%95%E9%8C%B6%E5%85%BC%E9%A1%A7%E9%A1%8F%E5%80%BC%E8%88%87%E6%97%A5%E5%B8%B8%E4%BD%A9%E6%88%B4",
     "timestamp": "2026-12-25T03:45:22.176Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕節北上｜深圳灣口岸早上逼爆　那邊實測新皇崗口岸5分鐘過關",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213089655314976768267504.jpeg/g_ri1rN3gq8OH_6daHpouNdLU74Q4AdB27aEddu2hHU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425726/%E8%81%96%E8%AA%95%E7%AF%80%E5%8C%97%E4%B8%8A-%E6%B7%B1%E5%9C%B3%E7%81%A3%E5%8F%A3%E5%B2%B8%E6%97%A9%E4%B8%8A%E9%80%BC%E7%88%86-%E9%82%A3%E9%82%8A%E5%AF%A6%E6%B8%AC%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B85%E5%88%86%E9%90%98%E9%81%8E%E9%97%9C",
-    "timestamp": "2026-12-25T03:21:15.950Z",
     "strategy": ".content-card__main"
   }
 ];
