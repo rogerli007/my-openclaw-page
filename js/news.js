@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T08:45:09.722Z
+// Last updated: 2026-12-25T09:30:12.749Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黑客使用AI入侵韓國關稅廳　86萬人個人資料或遭外洩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260122/1091069916250902528730984.jpeg/2pA9jXCVMhntGz9VDgPFkvAkN3RD8bzQiiPTk4oj05M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425851/%E9%BB%91%E5%AE%A2%E4%BD%BF%E7%94%A8ai%E5%85%A5%E4%BE%B5%E9%9F%93%E5%9C%8B%E9%97%9C%E7%A8%85%E5%BB%B3-86%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E9%81%AD%E5%A4%96%E6%B4%A9",
+    "timestamp": "2026-12-25T09:30:12.749Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕｜方力申現身大口環兒童醫院探病童　香港兒童醫院變聖誕村莊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213071581819965440857369.jpeg/wALT1OdbDoQ3AljcNKAxvQeV54kQIxFLOsYFpjrGBaY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425681/%E6%95%99%E5%AE%97%E8%89%AF%E5%8D%81%E5%9B%9B%E4%B8%96%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%88%89%E8%A1%8C%E5%BD%8C%E6%92%92-%E5%91%BC%E7%B1%B2%E4%B8%96%E4%BA%BA%E8%AC%99%E5%8D%91-%E5%96%BB%E4%BB%8A%E6%99%82%E5%A6%82%E5%86%B7%E6%88%B0%E9%AB%98%E5%B3%B0",
     "timestamp": "2026-12-25T02:17:37.292Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰　候檢逾40分鐘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251225/1080987953771319296062974.jpeg/Fl3Cc0auZ4wwA5d7bG7N2zrOHAZgTzv097hNg-24TYM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425680/%E5%90%84%E5%8F%A3%E5%B2%B8%E6%B6%88%E6%81%AF%E6%9C%80%E6%96%B0-%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8-%E7%BE%85%E6%B9%96%E5%8F%A3%E5%B2%B8-%E7%A6%8F%E7%94%B0-%E8%93%AE%E5%A1%98-%E6%B7%B1%E5%9C%B3%E7%81%A3%E5%8F%A3%E5%B2%B8%E7%AD%89",
-    "timestamp": "2026-12-25T01:59:04.184Z",
     "strategy": ".content-card__main"
   }
 ];
