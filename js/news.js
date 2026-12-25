@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T02:17:37.292Z
+// Last updated: 2026-12-25T02:35:58.026Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天津幼兒園疑爆虐童　男童滿身逾40針眼　警方以「被虐待案」立案",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213076393479376896691725.jpeg/XR5XC7jxy7yJZAqVy-xnRFgszKNN713hQCHJZ0AhyWc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425695/%E5%A4%A9%E6%B4%A5%E5%B9%BC%E5%85%92%E5%9C%92%E7%96%91%E7%88%86%E8%99%90%E7%AB%A5-%E7%94%B7%E7%AB%A5%E6%BB%BF%E8%BA%AB%E9%80%BE40%E9%87%9D%E7%9C%BC-%E8%AD%A6%E6%96%B9%E4%BB%A5-%E8%A2%AB%E8%99%90%E5%BE%85%E6%A1%88-%E7%AB%8B%E6%A1%88",
+    "timestamp": "2026-12-25T02:35:58.026Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "教宗良十四世平安夜舉行彌撒　呼籲世人謙卑　喻今時如冷戰高峰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
     "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
     "timestamp": "2026-12-24T19:59:09.073Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒與朋友上兒童節目唱歌：獲黃柏高相中圓歌手夢",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211020763281231872987125.jpeg/0IQNKGDItXV5Y9Hbmlp-HKVyvBc5nRXJuQuQlrkLkJY",
-    "url": "https://www.hk01.com/01TV/60423779/%E6%B2%88%E9%9C%87%E8%BB%92%E8%88%87%E6%9C%8B%E5%8F%8B%E4%B8%8A%E5%85%92%E7%AB%A5%E7%AF%80%E7%9B%AE%E5%94%B1%E6%AD%8C-%E7%8D%B2%E9%BB%83%E6%9F%8F%E9%AB%98%E7%9B%B8%E4%B8%AD%E5%9C%93%E6%AD%8C%E6%89%8B%E5%A4%A2",
-    "timestamp": "2026-12-24T19:45:09.816Z",
     "strategy": ".content-card__main"
   }
 ];
