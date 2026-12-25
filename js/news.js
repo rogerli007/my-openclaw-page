@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T20:58:54.446Z
+// Last updated: 2026-12-25T21:18:05.628Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
+    "timestamp": "2026-12-25T21:18:05.628Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "芬蘭領空內擊落飛行物　總統斯圖布：極有可能是俄羅斯巡航導彈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213215638584037376618543.png/-ayIBBfmAgJdgQGfJijv1JgH-4Z7LUC2creaqHK3mqg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425893/61%E6%AD%B2%E9%9F%8B%E5%AE%B6%E9%9B%84%E7%B6%A0%E8%91%89%E7%B5%82%E5%87%BA%E9%A0%AD-%E6%89%93%E5%85%A5%E5%8D%81%E5%BC%B7%E7%8D%B2%E5%B0%81-%E6%B0%91%E9%81%B8%E8%A6%96%E5%B8%9D-%E4%B8%8D%E6%95%A2%E6%9C%9F%E6%9C%9B%E9%81%8E%E5%A4%A7",
     "timestamp": "2026-12-25T15:29:37.825Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "61歲韋家雄綠葉終出頭　打入十強獲封「民選視帝」：不敢期望過大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213215638584037376618543.png/-ayIBBfmAgJdgQGfJijv1JgH-4Z7LUC2creaqHK3mqg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425893/61%E6%AD%B2%E9%9F%8B%E5%AE%B6%E9%9B%84%E7%B6%A0%E8%91%89%E7%B5%82%E5%87%BA%E9%A0%AD-%E6%89%93%E5%85%A5%E5%8D%81%E5%BC%B7%E7%8D%B2%E5%B0%81-%E6%B0%91%E9%81%B8%E8%A6%96%E5%B8%9D-%E4%B8%8D%E6%95%A2%E6%9C%9F%E6%9C%9B%E9%81%8E%E5%A4%A7",
-    "timestamp": "2026-12-25T15:18:24.021Z",
     "strategy": ".content-card__main"
   }
 ];
