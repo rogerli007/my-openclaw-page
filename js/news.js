@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T08:27:53.678Z
+// Last updated: 2026-12-25T08:45:09.722Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕｜方力申現身大口環兒童醫院探病童　香港兒童醫院變聖誕村莊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213171923706449920504123.jpeg/kk8qJw2cl2mQseUZ8wkiTylIxMKIPSQbjANTIYwDUyE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425832/%E8%81%96%E8%AA%95-%E6%96%B9%E5%8A%9B%E7%94%B3%E7%8F%BE%E8%BA%AB%E5%A4%A7%E5%8F%A3%E7%92%B0%E5%85%92%E7%AB%A5%E9%86%AB%E9%99%A2%E6%8E%A2%E7%97%85%E7%AB%A5-%E9%A6%99%E6%B8%AF%E5%85%92%E7%AB%A5%E9%86%AB%E9%99%A2%E8%AE%8A%E8%81%96%E8%AA%95%E6%9D%91%E8%8E%8A",
+    "timestamp": "2026-12-25T08:45:09.722Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "38歲白雲維也納激吻小16歲德國機師　火辣聖誕兔女郎派福利",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251225/1080987953771319296062974.jpeg/Fl3Cc0auZ4wwA5d7bG7N2zrOHAZgTzv097hNg-24TYM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425680/%E5%90%84%E5%8F%A3%E5%B2%B8%E6%B6%88%E6%81%AF%E6%9C%80%E6%96%B0-%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8-%E7%BE%85%E6%B9%96%E5%8F%A3%E5%B2%B8-%E7%A6%8F%E7%94%B0-%E8%93%AE%E5%A1%98-%E6%B7%B1%E5%9C%B3%E7%81%A3%E5%8F%A3%E5%B2%B8%E7%AD%89",
     "timestamp": "2026-12-25T01:59:04.184Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰　候檢逾40分鐘",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251225/1080987953771319296062974.jpeg/Fl3Cc0auZ4wwA5d7bG7N2zrOHAZgTzv097hNg-24TYM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425680/%E8%81%96%E8%AA%95%E5%90%84%E5%8F%A3%E5%B2%B8%E6%B6%88%E6%81%AF%E6%9C%80%E6%96%B0-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E8%BB%8A%E5%85%A5%E7%8F%A0%E6%B5%B7%E6%A5%B5%E5%BA%A6%E9%AB%98%E5%B3%B0-%E5%80%99%E6%AA%A2%E9%80%BE40%E5%88%86%E9%90%98",
-    "timestamp": "2026-12-25T01:47:50.060Z",
     "strategy": ".content-card__main"
   }
 ];
