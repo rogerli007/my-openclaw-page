@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-24T23:44:57.687Z
+// Last updated: 2026-12-25T00:33:33.281Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "每日一杯「這飲品」能護心？研究證實：日飲一杯增10種癌症風險",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260715/1154113933175427072986540.jpeg/CzFSBS__llT4uTTEYPHYK9EMnq71ZJz9T8guU0_ILlM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60370250/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%9D%AF-%E9%80%99%E9%A3%B2%E5%93%81-%E8%83%BD%E8%AD%B7%E5%BF%83-%E7%A0%94%E7%A9%B6%E8%AD%89%E5%AF%A6-%E6%97%A5%E9%A3%B2%E4%B8%80%E6%9D%AF%E5%A2%9E10%E7%A8%AE%E7%99%8C%E7%97%87%E9%A2%A8%E9%9A%AA",
+    "timestamp": "2026-12-25T00:33:33.281Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本神奈川縣4.3級地震　東京等地震感明顯",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1212947560881197056386107.jpeg/vrEaj0K-0H_FquH4qQkcx-SDlfVCcipoLnGgRS5xoEU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425662/%E5%85%AB%E9%84%89%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E9%95%B7%E9%AB%AE%E5%A5%B3%E5%8F%88%E8%B7%8C%E5%8F%88%E8%B7%AA%E7%90%86%E8%AB%96-%E4%B8%80%E5%8F%B8%E6%A9%9F%E5%90%B9%E6%B3%A2%E6%B3%A2%E8%B6%85%E6%A8%99-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-24T17:58:55.735Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新加坡國立健保集團系統遭入侵　約110萬人資料恐外泄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261210/1207652424718749696760459.jpeg/KNFDshprPLnoFwab7fNmP426E71pFIKmfYaKLn2Gii4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425663/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%81%A5%E4%BF%9D%E9%9B%86%E5%9C%98%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E7%B4%84110%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99%E6%81%90%E5%A4%96%E6%B3%84",
-    "timestamp": "2026-12-24T17:45:13.033Z",
     "strategy": ".content-card__main"
   }
 ];
