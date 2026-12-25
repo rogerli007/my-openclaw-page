@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T06:26:10.383Z
+// Last updated: 2026-12-25T06:51:52.491Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中環蘭桂坊平安夜產3公噸垃圾滿12大桶　食環署清潔團隊通宵洗街",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213139300896477184863529.jpeg/nJdci2bazN5Ne3u_2N9TETbkJPQlN-aPXL0hl1y9IZc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425769/%E4%B8%AD%E7%92%B0%E8%98%AD%E6%A1%82%E5%9D%8A%E5%B9%B3%E5%AE%89%E5%A4%9C%E7%94%A23%E5%85%AC%E5%99%B8%E5%9E%83%E5%9C%BE%E6%BB%BF12%E5%A4%A7%E6%A1%B6-%E9%A3%9F%E7%92%B0%E7%BD%B2%E6%B8%85%E6%BD%94%E5%9C%98%E9%9A%8A%E9%80%9A%E5%AE%B5%E6%B4%97%E8%A1%97",
+    "timestamp": "2026-12-25T06:51:52.491Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕節｜黃偉綸探啟德簡約公屋居民　住戶讚環境改善告別「甩灰」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213035470175342592863742.png/H-drLT4ZVXHaQU0BZh3DycPpR1fNbriB7fThkO304ZA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425674/%E6%97%A5%E6%9C%AC%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%B8%A34-3%E7%B4%9A%E5%9C%B0%E9%9C%87-%E6%9D%B1%E4%BA%AC%E7%AD%89%E5%9C%B0%E9%9C%87%E6%84%9F%E6%98%8E%E9%A1%AF",
     "timestamp": "2026-12-24T23:44:57.687Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "現實版《逃》！比利時2男犯鋸鐵欄綁床單越獄　經典方法成功逃脫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212652341052837888178396.jpeg/ZxAZdVx6beIoY6cNnEQ4CyeyMgmB9GrudWmg5XVpoOU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423848/%E7%8F%BE%E5%AF%A6%E7%89%88-%E9%80%83-%E6%AF%94%E5%88%A9%E6%99%822%E7%94%B7%E7%8A%AF%E9%8B%B8%E9%90%B5%E6%AC%84%E7%B6%81%E5%BA%8A%E5%96%AE%E8%B6%8A%E7%8D%84-%E7%B6%93%E5%85%B8%E6%96%B9%E6%B3%95%E6%88%90%E5%8A%9F%E9%80%83%E8%84%AB",
-    "timestamp": "2026-12-24T23:18:27.200Z",
     "strategy": ".content-card__main"
   }
 ];
