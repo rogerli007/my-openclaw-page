@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T11:00:32.666Z
+// Last updated: 2026-12-25T11:29:33.574Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "旺角瑞幸咖啡成聖誕新打卡點？巨型藍白招牌惹議　市民笑似殯儀館",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213195102306963456418570.jpeg/2At1n-z9HBS1qcG06KSeUcKFa0b_p3lGZidLvEMnS7w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425875/%E6%97%BA%E8%A7%92%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%88%90%E8%81%96%E8%AA%95%E6%96%B0%E6%89%93%E5%8D%A1%E9%BB%9E-%E5%B7%A8%E5%9E%8B%E8%97%8D%E7%99%BD%E6%8B%9B%E7%89%8C%E6%83%B9%E8%AD%B0-%E5%B8%82%E6%B0%91%E7%AC%91%E4%BC%BC%E6%AE%AF%E5%84%80%E9%A4%A8",
+    "timestamp": "2026-12-25T11:29:33.574Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國王室齊聚聖誕禮拜　查理斯威廉料現身　哈里卡米拉將缺席",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213085231230226432069872.jpeg/k7GmQcvdSGjASkikicH9Prt9J6WqgBMl5RpVueUaVbk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60425679/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E5%B7%A7%E9%81%87%E5%B0%8F%E7%B1%B3%E9%9B%B7%E8%BB%8D%E5%86%B0%E9%9B%95%E6%89%93%E5%8D%A1-n90%E4%B8%83%E8%BB%8A%E7%96%8A%E7%BE%85%E6%BC%A2%E6%88%90%E7%84%A6%E9%BB%9E",
     "timestamp": "2026-12-25T03:59:12.478Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2027女裝錶推薦｜預算3700到26萬　5款腕錶兼顧顏值與日常佩戴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210620067591491584502749.jpeg/wmojFkiGCQ3Jrr6aclT3pgcfvXy9wQ-jSoHi5EqB4uQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A9%BF%E6%90%AD%E7%AD%86%E8%A8%98/60423356/2027%E5%A5%B3%E8%A3%9D%E9%8C%B6%E6%8E%A8%E8%96%A6-%E9%A0%90%E7%AE%973700%E5%88%B026%E8%90%AC-5%E6%AC%BE%E8%85%95%E9%8C%B6%E5%85%BC%E9%A1%A7%E9%A1%8F%E5%80%BC%E8%88%87%E6%97%A5%E5%B8%B8%E4%BD%A9%E6%88%B4",
-    "timestamp": "2026-12-25T03:45:22.176Z",
     "strategy": ".content-card__main"
   }
 ];
