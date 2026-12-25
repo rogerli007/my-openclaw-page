@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T21:29:30.321Z
+// Last updated: 2026-12-25T21:45:57.613Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
+    "timestamp": "2026-12-25T21:45:57.613Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213281741737824256510679.png/vhObn7jEOB-tQ777QNOPj416Vn5dJcEbp0IoSadCKEk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425912/%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E8%A1%8C%E6%94%BF%E6%9C%8D%E5%8B%99%E7%B6%B2%E7%AB%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E8%A8%AA%E5%95%8F-%E7%B4%8430%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B3%84",
     "timestamp": "2026-12-25T15:58:54.611Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "脫鈎中國供應鏈獲美軍准入　越南押注無人機推進軍事現代化",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213262054161387520570294.jpeg/BuiNvuzZEjjEPsUAH-SIiQaekW1UxYBDb6yjHG-soxw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425908/%E8%84%AB%E9%88%8E%E4%B8%AD%E5%9C%8B%E4%BE%9B%E6%87%89%E9%8F%88%E7%8D%B2%E7%BE%8E%E8%BB%8D%E5%87%86%E5%85%A5-%E8%B6%8A%E5%8D%97%E6%8A%BC%E6%B3%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8E%A8%E9%80%B2%E8%BB%8D%E4%BA%8B%E7%8F%BE%E4%BB%A3%E5%8C%96",
-    "timestamp": "2026-12-25T15:45:05.852Z",
     "strategy": ".content-card__main"
   }
 ];
