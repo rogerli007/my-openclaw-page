@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T12:59:02.451Z
+// Last updated: 2026-12-26T13:17:45.478Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣｜淘多多元朗店$99暖爐沽清　服裝店推促銷外傭$120掃6件",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213582494742745088379015.jpeg/ZHt4gJtkQhBL2aoi4djcW23toAEIS9PYePclTl33JU4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426095/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E6%B7%98%E5%A4%9A%E5%A4%9A%E5%85%83%E6%9C%97%E5%BA%97-99%E6%9A%96%E7%88%90%E6%B2%BD%E6%B8%85-%E6%9C%8D%E8%A3%9D%E5%BA%97%E6%8E%A8%E4%BF%83%E9%8A%B7%E5%A4%96%E5%82%AD-120%E6%8E%836%E4%BB%B6",
+    "timestamp": "2026-12-26T13:17:45.478Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "唐詩詠曬「鐵馬家族」聖誕歡聚照　鄭嘉穎再缺席偕陳凱琳草地慶祝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213500572330627072167205.jpeg/aEv4JBE-0aSqhOSbRJD0u-tF7hKdlm9aAc-URAHPlEQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425978/%E6%9C%80%E6%85%98%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A9-%E7%94%B7%E7%AB%A5%E6%94%B6%E6%B0%B4%E6%B3%A5%E7%A3%9A-%E5%A5%B3%E8%A3%9D%E5%93%AD%E5%B4%A9-%E7%B6%B2%E6%B0%91%E7%A5%9E%E6%94%B9%E6%88%90pokemon%E7%B2%BE%E5%93%81",
     "timestamp": "2026-12-26T07:45:10.416Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜馬己仙峽道的士疑失控撞路邊石壆　司機清醒送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213505355791732736279036.png/t0c3vfI4Uae4-OERnof4KoXQmxXi4VBu80UaR_NFGkc",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425994/%E6%9C%89%E7%89%87-%E9%A6%AC%E5%B7%B1%E4%BB%99%E5%B3%BD%E9%81%93%E7%9A%84%E5%A3%AB%E7%96%91%E5%A4%B1%E6%8E%A7%E6%92%9E%E8%B7%AF%E9%82%8A%E7%9F%B3%E5%A3%86-%E5%8F%B8%E6%A9%9F%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-26T07:29:36.214Z",
     "strategy": ".content-card__main"
   }
 ];
