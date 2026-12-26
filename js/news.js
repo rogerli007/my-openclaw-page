@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T11:17:30.249Z
+// Last updated: 2026-12-26T11:29:28.350Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "梁傑財案｜家屬籌設基金會　委託律師評估追究民事責任",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558251149332480361845.jpeg/9aWealNv5zDtJVx95M8z-pK_AhiukoS53oY5Vd6GOVU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426067/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%AE%B6%E5%B1%AC%E7%B1%8C%E8%A8%AD%E5%9F%BA%E9%87%91%E6%9C%83-%E5%A7%94%E8%A8%97%E5%BE%8B%E5%B8%AB%E8%A9%95%E4%BC%B0%E8%BF%BD%E7%A9%B6%E6%B0%91%E4%BA%8B%E8%B2%AC%E4%BB%BB",
+    "timestamp": "2026-12-26T11:29:28.350Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩家日企被罰逾5億人民幣　中國這次出手　向日本傳遞什麼訊號？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210946225323380736538620.jpeg/SulsBzPcMUc3VvTp7Z_eAK-xFtbh_NVPS0lef0tJXn8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425967/%E8%81%96%E8%AA%95%E9%95%B7%E5%81%87-boxing-day%E8%87%B3%E4%B8%8A%E5%8D%8810%E6%99%82%E9%80%BE21%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%81%8E%E9%97%9C-%E9%80%BE10%E8%90%AC%E6%B8%AF%E4%BA%BA%E9%9B%A2%E5%A2%83",
     "timestamp": "2026-12-26T04:59:13.493Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本自衛隊員虐死案揭通報機制失靈　防相下令病故外一律直接匯報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213470056441188352783194.jpeg/7aXVW1a5N5ICU9oAUcB3f-HetYQc6ZDrHwvJqx8Lyas?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425966/%E6%97%A5%E6%9C%AC%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%93%A1%E8%99%90%E6%AD%BB%E6%A1%88%E6%8F%AD%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6%E5%A4%B1%E9%9D%88-%E9%98%B2%E7%9B%B8%E4%B8%8B%E4%BB%A4%E7%97%85%E6%95%85%E5%A4%96%E4%B8%80%E5%BE%8B%E7%9B%B4%E6%8E%A5%E5%8C%AF%E5%A0%B1",
-    "timestamp": "2026-12-26T04:45:24.682Z",
     "strategy": ".content-card__main"
   }
 ];
