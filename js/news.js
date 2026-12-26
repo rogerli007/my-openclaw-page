@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T07:45:10.416Z
+// Last updated: 2026-12-26T08:20:54.915Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "AIA嘉年華2026｜邊個攤位易贏公仔？6大必玩推介　實測一擲就中",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212072370441818112461280.jpeg/m2i4NkpKsM4-OFWHLxAUrmFKqpI6x7xTtbm8aLW5vGg",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424393/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%82%8A%E5%80%8B%E6%94%A4%E4%BD%8D%E6%98%93%E8%B4%8F%E5%85%AC%E4%BB%94-6%E5%A4%A7%E5%BF%85%E7%8E%A9%E6%8E%A8%E4%BB%8B-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%93%B2%E5%B0%B1%E4%B8%AD",
+    "timestamp": "2026-12-26T08:20:54.915Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【最慘聖誕禮物】男童收水泥磚+女裝哭崩　網民神改成Pokemon精品",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213184869190864896587639.png/r0dsWQzDjuISaPzRwVKR3tFQ1y8gVcNinEcO5PlHDuQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425867/%E4%BD%A0%E8%83%BD%E7%AD%94%E5%B0%8D%E5%97%8E-%E6%9C%9F%E6%9C%AB%E8%80%83%E5%83%85%E8%80%835%E5%AD%97%E5%A1%AB%E5%85%85%E9%A1%8C%E4%BD%94100%E5%88%86-%E7%B6%B2%E6%B0%91%E7%AC%91%E5%87%BA%E9%81%B8%E6%93%87%E9%A1%8C%E9%83%BD%E8%83%BD%E9%8C%AF",
     "timestamp": "2026-12-26T01:47:32.806Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "今年過得不好　不代表你做得不好｜蔚觀全局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209830326734426112614950.jpeg/ZSXu5fVDUpiyViEHNeRUG3wSScin6YtbA8DTZgPA02Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60421977/%E4%BB%8A%E5%B9%B4%E9%81%8E%E5%BE%97%E4%B8%8D%E5%A5%BD-%E4%B8%8D%E4%BB%A3%E8%A1%A8%E4%BD%A0%E5%81%9A%E5%BE%97%E4%B8%8D%E5%A5%BD-%E8%94%9A%E8%A7%80%E5%85%A8%E5%B1%80",
-    "timestamp": "2026-12-26T01:19:43.349Z",
     "strategy": ".content-card__main"
   }
 ];
