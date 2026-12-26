@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T04:59:13.493Z
+// Last updated: 2026-12-26T05:19:01.251Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李嘉欣一家三口北海道度假曬全家福　15歲獨子暴風抽高直迫190cm",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213205126290870272450317.jpeg/0L23Y-c8DwF_6W88V7OUCH6mW01A-RCSOZ8V_zmfFf8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425882/%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%A6%E5%81%87%E6%9B%AC%E5%85%A8%E5%AE%B6%E7%A6%8F-15%E6%AD%B2%E7%8D%A8%E5%AD%90%E6%9A%B4%E9%A2%A8%E6%8A%BD%E9%AB%98%E7%9B%B4%E8%BF%AB190cm",
+    "timestamp": "2026-12-26T05:19:01.251Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕長假｜Boxing Day至上午10時逾21萬人次過關　逾10萬港人離境",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
     "timestamp": "2026-12-25T22:29:30.336Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
-    "timestamp": "2026-12-25T22:18:17.526Z",
     "strategy": ".content-card__main"
   }
 ];
