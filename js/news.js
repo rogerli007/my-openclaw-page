@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T09:58:56.481Z
+// Last updated: 2026-12-26T10:29:28.127Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普2026年諸事不順　從伊朗泥沼到選舉慘敗　未來2年更難過？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213552519666470912647231.jpeg/akQQBW6JxwbLBQ8YsoR-a70MG-URMz6fVIfa0VSH2tE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426008/%E7%89%B9%E6%9C%97%E6%99%AE2026%E5%B9%B4%E8%AB%B8%E4%BA%8B%E4%B8%8D%E9%A0%86-%E5%BE%9E%E4%BC%8A%E6%9C%97%E6%B3%A5%E6%B2%BC%E5%88%B0%E9%81%B8%E8%88%89%E6%85%98%E6%95%97-%E6%9C%AA%E4%BE%862%E5%B9%B4%E6%9B%B4%E9%9B%A3%E9%81%8E",
+    "timestamp": "2026-12-26T10:29:28.127Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "貴婦狗闖新田公路快線亂竄　多車急停險象環生　警與司機合力救起",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213458860476469248956274.jpeg/5e33fBBbLu3eVDhR5lO5C2014pAL39ICw8Iz8sPCM_I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60425962/oppo-a7-pro-5g%E9%A6%99%E6%B8%AF%E7%99%BC%E5%94%AE-%E4%B8%89%E5%8D%83%E6%9C%89%E6%89%BE%E9%85%8D8-000mah%E5%A4%A7%E9%9B%BB%E5%8F%8Aip69k%E9%98%B2%E6%B0%B4",
     "timestamp": "2026-12-26T03:45:27.333Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "00後男子凌晨獨闖蒼山被困3700米懸崖　55人出動救25小時終罰2萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213455922270048256935681.jpeg/pk9E-0NIw9NXifJ40UFkvnAjHR5kzcvrP2yw-z9ssPs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425960/00%E5%BE%8C%E7%94%B7%E5%AD%90%E5%87%8C%E6%99%A8%E7%8D%A8%E9%97%96%E8%92%BC%E5%B1%B1%E8%A2%AB%E5%9B%B03700%E7%B1%B3%E6%87%B8%E5%B4%96-55%E4%BA%BA%E5%87%BA%E5%8B%95%E6%95%9125%E5%B0%8F%E6%99%82%E7%B5%82%E7%BD%B02%E8%90%AC",
-    "timestamp": "2026-12-26T03:30:39.902Z",
     "strategy": ".content-card__main"
   }
 ];
