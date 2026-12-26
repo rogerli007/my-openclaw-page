@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T22:29:36.647Z
+// Last updated: 2026-12-26T22:45:07.165Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佛羅里達州兇殺案4婦孺遭刺斃　涉案男自行報警稱「殺死了家人」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213743761461350400135647.jpeg/xj-LxONDEsborBljDRLgNFurnrgEc_l-JBFL7SQRS-0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426140/%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E5%85%87%E6%AE%BA%E6%A1%884%E5%A9%A6%E5%AD%BA%E9%81%AD%E5%88%BA%E6%96%83-%E6%B6%89%E6%A1%88%E7%94%B7%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1-%E6%AE%BA%E6%AD%BB%E4%BA%86%E5%AE%B6%E4%BA%BA",
+    "timestamp": "2026-12-26T22:45:07.165Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澤連斯基：俄軍以朝鮮製導彈襲基輔能源基建　擬再發動大規模攻擊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213636265816100864504321.jpeg/rAOTbqw1uLsYZsTTntVMmXBp4NW2gKdBj-HXy4_h18s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426126/livibank%E7%99%BC%E7%8F%BEapp%E6%9C%89%E7%95%B0%E5%B8%B8%E6%B4%BB%E5%8B%95-%E5%8D%B3%E5%81%9C%E8%BD%89%E6%95%B8%E5%BF%AB%E5%8A%9F%E8%83%BD-%E7%A8%B1%E7%84%A1%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E4%BA%A4%E6%98%93",
     "timestamp": "2026-12-26T15:44:41.661Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宋雨琦煙嗓炸裂新編《燕尾蝶》　竇靖童空靈氣音重塑《擁抱》MV",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213607990314143744573841.jpeg/QxmoOKvx9T_Q1WxHxFNCM8Ha-WaPeLYdYGGa0GBhmtA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426114/%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%85%99%E5%97%93%E7%82%B8%E8%A3%82%E6%96%B0%E7%B7%A8-%E7%87%95%E5%B0%BE%E8%9D%B6-%E7%AB%87%E9%9D%96%E7%AB%A5%E7%A9%BA%E9%9D%88%E6%B0%A3%E9%9F%B3%E9%87%8D%E5%A1%91-%E6%93%81%E6%8A%B1-mv",
-    "timestamp": "2026-12-26T15:17:31.764Z",
     "strategy": ".content-card__main"
   }
 ];
