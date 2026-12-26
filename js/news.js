@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T18:45:15.219Z
+// Last updated: 2026-12-26T18:59:08.582Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美媒：梁傑財家屬已啟程回中國　抵恩平後將告知75歲母親兒子死訊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210792667072434176823147.jpeg/vhIOzdlzBEtsuOWlFy5dqD9tZN1TgXyA-fdff_n3X38?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426133/%E7%BE%8E%E5%AA%92-%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E5%B1%AC%E5%B7%B2%E5%95%9F%E7%A8%8B%E5%9B%9E%E4%B8%AD%E5%9C%8B-%E6%8A%B5%E6%81%A9%E5%B9%B3%E5%BE%8C%E5%B0%87%E5%91%8A%E7%9F%A575%E6%AD%B2%E6%AF%8D%E8%A6%AA%E5%85%92%E5%AD%90%E6%AD%BB%E8%A8%8A",
+    "timestamp": "2026-12-26T18:59:08.582Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美媒：梁傑財家屬已啟程回中國　抵恩平後將告知75歲母親兒子死訊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213541421747802112052418.jpeg/EJZ4OQ0Csdw5NKTRIwuCqVLXMidpZtTXQPUa3kD1Gt4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426024/%E8%83%A1%E6%9D%8F%E5%85%92%E7%8D%B2%E8%AE%9A-%E7%9C%9F%E4%BA%BA%E9%9D%9A%E9%81%8E%E4%B8%8A%E9%8F%A1-%E7%8F%BE%E8%BA%AB%E6%89%BE%E6%95%B8-%E8%B1%AA%E6%B0%A3%E5%8C%85%E5%A0%B4%E8%AB%8B%E7%9D%87%E6%88%B2-%E9%96%8B%E5%A7%8B%E6%B8%9B%E8%82%A5",
     "timestamp": "2026-12-26T12:45:07.590Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "謝安琪緊扶母親睇劉德華個唱　宏福苑大火痛失街坊走過重病陰霾",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213575456125620224813905.jpeg/Dzxma0CZD1KBmFsxXmhXtlAQXxO8nMsKW6qajFuqmow?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426088/%E8%AC%9D%E5%AE%89%E7%90%AA%E7%B7%8A%E6%89%B6%E6%AF%8D%E8%A6%AA%E7%9D%87%E5%8A%89%E5%BE%B7%E8%8F%AF%E5%80%8B%E5%94%B1-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A4%A7%E7%81%AB%E7%97%9B%E5%A4%B1%E8%A1%97%E5%9D%8A%E8%B5%B0%E9%81%8E%E9%87%8D%E7%97%85%E9%99%B0%E9%9C%BE",
-    "timestamp": "2026-12-26T12:33:53.616Z",
     "strategy": ".content-card__main"
   }
 ];
