@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T14:44:45.439Z
+// Last updated: 2026-12-26T14:53:21.175Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "胡定欣豪宅開聖誕派對罕放閃　醫生老公抱洪永城女兒手勢熟惹催生",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213601171785125888794853.jpeg/x0VSYngdh3mFL7yQTcG9aCB6_loY7WFCOx-58jsfufI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426102/%E8%83%A1%E5%AE%9A%E6%AC%A3%E8%B1%AA%E5%AE%85%E9%96%8B%E8%81%96%E8%AA%95%E6%B4%BE%E5%B0%8D%E7%BD%95%E6%94%BE%E9%96%83-%E9%86%AB%E7%94%9F%E8%80%81%E5%85%AC%E6%8A%B1%E6%B4%AA%E6%B0%B8%E5%9F%8E%E5%A5%B3%E5%85%92%E6%89%8B%E5%8B%A2%E7%86%9F%E6%83%B9%E5%82%AC%E7%94%9F",
+    "timestamp": "2026-12-26T14:53:21.175Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣｜九龍城火鍋店生意額按年升20%　毗鄰熟食市場全層爆滿",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212450271569907712967831.jpeg/Jwiikazq6TxM1VfFsIwTJa67ltpbZCn8M2wO7TNsDu0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60425006/chanel%E9%BB%91%E7%99%BD%E7%BE%8E%E5%AD%B8%E7%9A%84%E8%B5%B7%E6%BA%90-%E6%96%B0%E9%A6%99%E6%B0%B4aubazine%E5%B0%87%E4%BF%AE%E9%81%93%E9%99%A2%E5%85%89%E5%BD%B1%E5%8C%96%E9%AB%98%E7%B4%9A%E9%AB%94%E9%A6%99",
     "timestamp": "2026-12-26T09:44:59.624Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "黃百鳴演唱會2027香港｜門票最平$280起＋購票連結＋座位表",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213539984024276992789263.jpeg/DsPion9QeA4PWlCAZnk4iFvdWPO2Ss6Wo14KGKNeChg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426045/%E9%BB%83%E7%99%BE%E9%B3%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF-%E9%96%80%E7%A5%A8%E6%9C%80%E5%B9%B3-280%E8%B5%B7-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
-    "timestamp": "2026-12-26T09:29:37.125Z",
     "strategy": ".content-card__main"
   }
 ];
