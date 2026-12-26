@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T18:59:08.582Z
+// Last updated: 2026-12-26T19:16:58.970Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁小時候把西瓜掉進井裡 遭媽咪責備",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518444733927424081932.jpeg/MntytEnaXcMYdbYgDr-t-S4aq--X-oOI4fHUA-Hx1AM",
+    "url": "https://www.hk01.com/01TV/60426019/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%B0%8F%E6%99%82%E5%80%99%E6%8A%8A%E8%A5%BF%E7%93%9C%E6%8E%89%E9%80%B2%E4%BA%95%E8%A3%A1-%E9%81%AD%E5%AA%BD%E5%92%AA%E8%B2%AC%E5%82%99",
+    "timestamp": "2026-12-26T19:16:58.970Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美媒：梁傑財家屬已啟程回中國　抵恩平後將告知75歲母親兒子死訊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213570175043899392027635.png/-hrtAF1R3AF3LzN0Pb6K65VXuHp2d32IJZIgtCWSILQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426083/%E5%94%90%E8%A9%A9%E8%A9%A0%E6%9B%AC-%E9%90%B5%E9%A6%AC%E5%AE%B6%E6%97%8F-%E8%81%96%E8%AA%95%E6%AD%A1%E8%81%9A%E7%85%A7-%E9%84%AD%E5%98%89%E7%A9%8E%E5%86%8D%E7%BC%BA%E5%B8%AD%E5%81%95%E9%99%B3%E5%87%B1%E7%90%B3%E8%8D%89%E5%9C%B0%E6%85%B6%E7%A5%9D",
     "timestamp": "2026-12-26T12:59:02.451Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "胡杏兒獲讚「真人靚過上鏡」現身找數　豪氣包場請睇戲：開始減肥",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213541421747802112052418.jpeg/EJZ4OQ0Csdw5NKTRIwuCqVLXMidpZtTXQPUa3kD1Gt4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426024/%E8%83%A1%E6%9D%8F%E5%85%92%E7%8D%B2%E8%AE%9A-%E7%9C%9F%E4%BA%BA%E9%9D%9A%E9%81%8E%E4%B8%8A%E9%8F%A1-%E7%8F%BE%E8%BA%AB%E6%89%BE%E6%95%B8-%E8%B1%AA%E6%B0%A3%E5%8C%85%E5%A0%B4%E8%AB%8B%E7%9D%87%E6%88%B2-%E9%96%8B%E5%A7%8B%E6%B8%9B%E8%82%A5",
-    "timestamp": "2026-12-26T12:45:07.590Z",
     "strategy": ".content-card__main"
   }
 ];
