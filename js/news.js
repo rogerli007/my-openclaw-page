@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T16:59:03.065Z
+// Last updated: 2026-12-26T17:17:13.935Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁童年為喝鮮奶入體操隊：壓腿逼汗辛苦仍撐住",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518369064488960129435.jpeg/yy_dMJ1vUz8lve4SUENOSf7bWESnQAbnXjTsmV407Jk",
+    "url": "https://www.hk01.com/01TV/60426017/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%AB%A5%E5%B9%B4%E7%82%BA%E5%96%9D%E9%AE%AE%E5%A5%B6%E5%85%A5%E9%AB%94%E6%93%8D%E9%9A%8A-%E5%A3%93%E8%85%BF%E9%80%BC%E6%B1%97%E8%BE%9B%E8%8B%A6%E4%BB%8D%E6%92%90%E4%BD%8F",
+    "timestamp": "2026-12-26T17:17:13.935Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國對古巴動武風險增　外媒：近20美國軍機赴佛羅里達州集結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558251149332480361845.jpeg/9aWealNv5zDtJVx95M8z-pK_AhiukoS53oY5Vd6GOVU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426067/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%AE%B6%E5%B1%AC%E7%B1%8C%E8%A8%AD%E5%9F%BA%E9%87%91%E6%9C%83-%E5%A7%94%E8%A8%97%E5%BE%8B%E5%B8%AB%E8%A9%95%E4%BC%B0%E8%BF%BD%E7%A9%B6%E6%B0%91%E4%BA%8B%E8%B2%AC%E4%BB%BB",
     "timestamp": "2026-12-26T11:29:28.350Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩家日企被罰逾5億人民幣　中國這次出手　向日本傳遞什麼訊號？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240519/868890219212967936107623.jpeg/m7Vpuqb4kyz01UPtrV5S5IeXPs-ruSNXBIZQOASGUDg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426087/%E5%85%A9%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BD%B0%E9%80%BE5%E5%84%84%E4%BA%BA%E6%B0%91%E5%B9%A3-%E4%B8%AD%E5%9C%8B%E9%80%99%E6%AC%A1%E5%87%BA%E6%89%8B-%E5%90%91%E6%97%A5%E6%9C%AC%E5%82%B3%E9%81%9E%E4%BB%80%E9%BA%BC%E8%A8%8A%E8%99%9F",
-    "timestamp": "2026-12-26T11:17:30.249Z",
     "strategy": ".content-card__main"
   }
 ];
