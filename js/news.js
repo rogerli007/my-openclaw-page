@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T09:29:37.125Z
+// Last updated: 2026-12-26T09:44:59.624Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "CHANEL黑白美學的起源！ 新香水AUBAZINE將修道院光影化高級體香",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212450271569907712967831.jpeg/Jwiikazq6TxM1VfFsIwTJa67ltpbZCn8M2wO7TNsDu0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60425006/chanel%E9%BB%91%E7%99%BD%E7%BE%8E%E5%AD%B8%E7%9A%84%E8%B5%B7%E6%BA%90-%E6%96%B0%E9%A6%99%E6%B0%B4aubazine%E5%B0%87%E4%BF%AE%E9%81%93%E9%99%A2%E5%85%89%E5%BD%B1%E5%8C%96%E9%AB%98%E7%B4%9A%E9%AB%94%E9%A6%99",
+    "timestamp": "2026-12-26T09:44:59.624Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃百鳴演唱會2027香港｜門票最平$280起＋購票連結＋座位表",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212785571416510464187436.jpeg/QoFvLFmmKE47AJqWfROQbcmDsMzh-ZXUg_aV8oP2lfI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425315/%E6%B8%AF%E6%BC%82%E5%A5%B3%E4%BE%86%E6%B8%AF3%E6%9C%88%E6%B1%BA%E5%AE%9A%E6%90%AC%E5%9B%9E%E6%B7%B1%E5%9C%B3-%E5%91%BB%E9%A6%99%E6%B8%AF4%E5%A4%A7%E5%95%8F%E9%A1%8C%E9%9B%A3%E9%81%A9%E6%87%89-%E8%AE%8A%E5%BE%97%E4%B8%8D%E5%83%8F%E8%87%AA%E5%B7%B1",
     "timestamp": "2026-12-26T03:14:55.956Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕好去處2026｜香港100+推薦！AIA嘉年華/啟德氣球市集/Pixar展",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212787856762736640075819.jpeg/BKIFfprGho6BOYbTSXs3bdhxkRhXTqyRs9Rj3rPUY94",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60407904/%E8%81%96%E8%AA%95%E5%A5%BD%E5%8E%BB%E8%99%952026-%E9%A6%99%E6%B8%AF100-%E6%8E%A8%E8%96%A6-aia%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%95%9F%E5%BE%B7%E6%B0%A3%E7%90%83%E5%B8%82%E9%9B%86-pixar%E5%B1%95",
-    "timestamp": "2026-12-26T02:59:05.819Z",
     "strategy": ".content-card__main"
   }
 ];
