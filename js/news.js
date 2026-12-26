@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T03:59:09.847Z
+// Last updated: 2026-12-26T04:20:41.904Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "廠商會盧金榮：人幣升值減北上意欲　惟市民消費審慎　籲商界創新",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204859065033822208035816.jpeg/wXn94ktsjPGfQGWadFS3Sn9QweyidxBbTR1XkU0dV5E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425954/%E5%BB%A0%E5%95%86%E6%9C%83%E7%9B%A7%E9%87%91%E6%A6%AE-%E4%BA%BA%E5%B9%A3%E5%8D%87%E5%80%BC%E6%B8%9B%E5%8C%97%E4%B8%8A%E6%84%8F%E6%AC%B2-%E6%83%9F%E5%B8%82%E6%B0%91%E6%B6%88%E8%B2%BB%E5%AF%A9%E6%85%8E-%E7%B1%B2%E5%95%86%E7%95%8C%E5%89%B5%E6%96%B0",
+    "timestamp": "2026-12-26T04:20:41.904Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "資料外泄擬強制48小時通報　邱達根稱合適　邵家輝關注中小企能力",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
     "timestamp": "2026-12-25T21:45:57.613Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
-    "timestamp": "2026-12-25T21:29:30.321Z",
     "strategy": ".content-card__main"
   }
 ];
