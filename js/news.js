@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T09:18:50.673Z
+// Last updated: 2026-12-26T09:29:37.125Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃百鳴演唱會2027香港｜門票最平$280起＋購票連結＋座位表",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213539984024276992789263.jpeg/DsPion9QeA4PWlCAZnk4iFvdWPO2Ss6Wo14KGKNeChg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426045/%E9%BB%83%E7%99%BE%E9%B3%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF-%E9%96%80%E7%A5%A8%E6%9C%80%E5%B9%B3-280%E8%B5%B7-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
+    "timestamp": "2026-12-26T09:29:37.125Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴塞球星古迪大宅3度遭爆竊！坐咖啡室直擊自家上新聞　後續爆笑",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212787856762736640075819.jpeg/BKIFfprGho6BOYbTSXs3bdhxkRhXTqyRs9Rj3rPUY94",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60407904/%E8%81%96%E8%AA%95%E5%A5%BD%E5%8E%BB%E8%99%952026-%E9%A6%99%E6%B8%AF100-%E6%8E%A8%E8%96%A6-aia%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%95%9F%E5%BE%B7%E6%B0%A3%E7%90%83%E5%B8%82%E9%9B%86-pixar%E5%B1%95",
     "timestamp": "2026-12-26T02:59:05.819Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕夜元朗村屋遭撬門爆竊　住戶損失$13萬珠寶及現金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213417936262270976056283.jpeg/DA5WiLV28mR5VA6vXeTkrAE_qAoNcC8aoJwLcaCcC3E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425932/%E8%81%96%E8%AA%95%E5%A4%9C%E5%85%83%E6%9C%97%E6%9D%91%E5%B1%8B%E9%81%AD%E6%92%AC%E9%96%80%E7%88%86%E7%AB%8A-%E4%BD%8F%E6%88%B6%E6%90%8D%E5%A4%B1-13%E8%90%AC%E7%8F%A0%E5%AF%B6%E5%8F%8A%E7%8F%BE%E9%87%91",
-    "timestamp": "2026-12-26T02:45:13.570Z",
     "strategy": ".content-card__main"
   }
 ];
