@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T10:29:28.127Z
+// Last updated: 2026-12-26T10:45:43.184Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "土瓜灣道大廈起火　高層冒濃煙竄烈焰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213562927404027904014982.png/a6hj4dnhAW6OqZQqC1pM8S71AeOGpzfHiu6Wf4ruln8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426079/%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%A4%A7%E5%BB%88%E8%B5%B7%E7%81%AB-%E9%AB%98%E5%B1%A4%E5%86%92%E6%BF%83%E7%85%99%E7%AB%84%E7%83%88%E7%84%B0",
+    "timestamp": "2026-12-26T10:45:43.184Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普2026年諸事不順　從伊朗泥沼到選舉慘敗　未來2年更難過？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201890633946501120743910.jpeg/cjvvKIP341jV-G0Si7ro-z7dbGuhnoqY3zswU987MFM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425943/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%93%AC%E5%BC%B7%E5%88%B648%E5%B0%8F%E6%99%82%E9%80%9A%E5%A0%B1-%E9%82%B1%E9%81%94%E6%A0%B9%E7%A8%B1%E5%90%88%E9%81%A9-%E9%82%B5%E5%AE%B6%E8%BC%9D%E9%97%9C%E6%B3%A8%E4%B8%AD%E5%B0%8F%E4%BC%81%E8%83%BD%E5%8A%9B",
     "timestamp": "2026-12-26T03:59:09.847Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "OPPO A7 Pro 5G香港發售 三千有找配8,000mAh大電及IP69K防水",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213458860476469248956274.jpeg/5e33fBBbLu3eVDhR5lO5C2014pAL39ICw8Iz8sPCM_I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60425962/oppo-a7-pro-5g%E9%A6%99%E6%B8%AF%E7%99%BC%E5%94%AE-%E4%B8%89%E5%8D%83%E6%9C%89%E6%89%BE%E9%85%8D8-000mah%E5%A4%A7%E9%9B%BB%E5%8F%8Aip69k%E9%98%B2%E6%B0%B4",
-    "timestamp": "2026-12-26T03:45:27.333Z",
     "strategy": ".content-card__main"
   }
 ];
