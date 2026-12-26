@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T20:13:14.582Z
+// Last updated: 2026-12-26T20:29:49.375Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213704455904563200958207.png/t8kq5TJz3Q3TfZsQ_FIUJo_-Cd_8XsRoxXoOqMV6Dqg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426137/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%87%B4%E5%A4%A7%E9%87%8F%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88%E6%88%96%E5%BB%B6%E8%AA%A4-%E6%95%B8%E7%99%BE%E4%B9%98%E5%AE%A2%E9%80%9A%E5%AE%B5%E6%BB%AF%E7%95%99%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
+    "timestamp": "2026-12-26T20:29:49.375Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213604371120525312869173.jpeg/RoLxSDahzqpHi-gLT9Dg0ArMFTKEvUhjK3zHnit8x54?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426106/81%E6%AD%B2%E5%A1%94%E6%91%A9%E5%88%A9%E7%AA%81%E5%AE%A3%E5%B8%83%E5%8D%B8%E4%BB%BB-music-station-%E4%B8%BB%E6%8C%8140%E5%B9%B4%E5%89%B5%E5%81%A5%E5%8A%9B%E5%A3%AB%E7%B4%80%E9%8C%84",
     "timestamp": "2026-12-26T13:59:18.050Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "吃自助餐見大叔偷偷打包魚生等食物回家手法純熟　店員應制止嗎？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213479842989740032765012.jpeg/PXpSUgvbDsaNo-xFDCp6Fv03jG2ByLoJlC7bxc4u28U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60333535/%E5%90%83%E8%87%AA%E5%8A%A9%E9%A4%90%E8%A6%8B%E5%A4%A7%E5%8F%94%E5%81%B7%E5%81%B7%E6%89%93%E5%8C%85%E9%AD%9A%E7%94%9F%E7%AD%89%E9%A3%9F%E7%89%A9%E5%9B%9E%E5%AE%B6%E6%89%8B%E6%B3%95%E7%B4%94%E7%86%9F-%E5%BA%97%E5%93%A1%E6%87%89%E5%88%B6%E6%AD%A2%E5%97%8E",
-    "timestamp": "2026-12-26T13:45:04.700Z",
     "strategy": ".content-card__main"
   }
 ];
