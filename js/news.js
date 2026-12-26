@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T12:22:05.952Z
+// Last updated: 2026-12-26T12:33:53.616Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "謝安琪緊扶母親睇劉德華個唱　宏福苑大火痛失街坊走過重病陰霾",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213575456125620224813905.jpeg/Dzxma0CZD1KBmFsxXmhXtlAQXxO8nMsKW6qajFuqmow?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426088/%E8%AC%9D%E5%AE%89%E7%90%AA%E7%B7%8A%E6%89%B6%E6%AF%8D%E8%A6%AA%E7%9D%87%E5%8A%89%E5%BE%B7%E8%8F%AF%E5%80%8B%E5%94%B1-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A4%A7%E7%81%AB%E7%97%9B%E5%A4%B1%E8%A1%97%E5%9D%8A%E8%B5%B0%E9%81%8E%E9%87%8D%E7%97%85%E9%99%B0%E9%9C%BE",
+    "timestamp": "2026-12-26T12:33:53.616Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "黃曉明自爆因「鬧太套」患抑鬱兩年　一度想輕生：有點想跳下去",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213493243002490880719654.jpeg/VuQkfwEqIglcnVmr4IYRjTUzHvKkiMQbaxqr3Wsaq90?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425979/mariah-carey%E8%81%96%E8%AA%95%E9%87%91%E6%9B%B2%E5%86%8D%E7%99%BB%E9%A0%82-spotify%E6%92%AD28%E5%84%84%E6%AC%A1%E6%AF%8F%E5%B9%B4%E7%88%BD%E8%A2%8B2%E5%8D%83%E8%90%AC%E7%89%88%E7%A8%85",
     "timestamp": "2026-12-26T06:24:24.310Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "湖南22歲女教師廁所燒炭亡　母疑遭職場欺凌盼查清真相　校方否認",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213489568754438144458236.jpeg/uK860CRVL-DCY7SPwIEAHwOcDhWRewhkawhaPWsIWj0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425983/%E6%B9%96%E5%8D%9722%E6%AD%B2%E5%A5%B3%E6%95%99%E5%B8%AB%E5%BB%81%E6%89%80%E7%87%92%E7%82%AD%E4%BA%A1-%E6%AF%8D%E7%96%91%E9%81%AD%E8%81%B7%E5%A0%B4%E6%AC%BA%E5%87%8C%E7%9B%BC%E6%9F%A5%E6%B8%85%E7%9C%9F%E7%9B%B8-%E6%A0%A1%E6%96%B9%E5%90%A6%E8%AA%8D",
-    "timestamp": "2026-12-26T05:58:57.666Z",
     "strategy": ".content-card__main"
   }
 ];
