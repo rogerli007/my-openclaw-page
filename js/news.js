@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T17:17:13.935Z
+// Last updated: 2026-12-26T17:44:43.004Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙特攔截胡塞武裝巡航導彈　碎片墜落首都利雅得2死24傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261011/1185911348278595584487265.jpeg/Z0e9kY9Do4SmWo6f4QY2vbtwDXa62fN4Ewv0fBML9Hw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7",
+    "timestamp": "2026-12-26T17:44:43.004Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁童年為喝鮮奶入體操隊：壓腿逼汗辛苦仍撐住",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495594299592704039678.jpeg/7EYRGJD_K-xIm6jC45ZDXLvtSc3YhBoR-tSoyPrUqMg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60417010/%E5%BF%83%E6%B8%AC-%E6%86%91%E7%9B%B4%E8%A6%BA%E9%81%B8%E4%B8%80%E6%AC%BE%E9%8D%BE%E6%84%8F%E7%9A%84%E6%9C%B1%E5%8F%A4%E5%8A%9B-%E6%B8%AC%E4%BD%A0%E8%BF%91%E6%9C%9F%E6%84%9B%E6%83%85%E8%8B%A6%E7%94%9C%E5%BA%A6%E5%8F%8A%E6%A1%83%E8%8A%B1%E8%B5%B0%E5%90%91",
     "timestamp": "2026-12-26T11:44:58.039Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "梁傑財案｜家屬籌設基金會　委託律師評估追究民事責任",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558251149332480361845.jpeg/9aWealNv5zDtJVx95M8z-pK_AhiukoS53oY5Vd6GOVU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426067/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E5%AE%B6%E5%B1%AC%E7%B1%8C%E8%A8%AD%E5%9F%BA%E9%87%91%E6%9C%83-%E5%A7%94%E8%A8%97%E5%BE%8B%E5%B8%AB%E8%A9%95%E4%BC%B0%E8%BF%BD%E7%A9%B6%E6%B0%91%E4%BA%8B%E8%B2%AC%E4%BB%BB",
-    "timestamp": "2026-12-26T11:29:28.350Z",
     "strategy": ".content-card__main"
   }
 ];
