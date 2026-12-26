@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T15:44:41.661Z
+// Last updated: 2026-12-26T15:59:04.560Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴基斯坦被指因不滿半島電視台對礦場恐襲報道　下令關閉當地業務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213643333402890240375691.jpeg/rm3pvSdcBS32qmvK2H2PX84AN1nj236MgHH0zoBx9M4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426127/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%A2%AB%E6%8C%87%E5%9B%A0%E4%B8%8D%E6%BB%BF%E5%8D%8A%E5%B3%B6%E9%9B%BB%E8%A6%96%E5%8F%B0%E5%B0%8D%E7%A4%A6%E5%A0%B4%E6%81%90%E8%A5%B2%E5%A0%B1%E9%81%93-%E4%B8%8B%E4%BB%A4%E9%97%9C%E9%96%89%E7%95%B6%E5%9C%B0%E6%A5%AD%E5%8B%99",
+    "timestamp": "2026-12-26T15:59:04.560Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "LiviBank發現App有異常活動　即停轉數快功能　稱無未經授權交易",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213562927404027904014982.png/a6hj4dnhAW6OqZQqC1pM8S71AeOGpzfHiu6Wf4ruln8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426079/%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%A4%A7%E5%BB%88%E8%B5%B7%E7%81%AB-%E9%AB%98%E5%B1%A4%E5%86%92%E6%BF%83%E7%85%99%E7%AB%84%E7%83%88%E7%84%B0",
     "timestamp": "2026-12-26T10:45:43.184Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普2026年諸事不順　從伊朗泥沼到選舉慘敗　未來2年更難過？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213552519666470912647231.jpeg/akQQBW6JxwbLBQ8YsoR-a70MG-URMz6fVIfa0VSH2tE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426008/%E7%89%B9%E6%9C%97%E6%99%AE2026%E5%B9%B4%E8%AB%B8%E4%BA%8B%E4%B8%8D%E9%A0%86-%E5%BE%9E%E4%BC%8A%E6%9C%97%E6%B3%A5%E6%B2%BC%E5%88%B0%E9%81%B8%E8%88%89%E6%85%98%E6%95%97-%E6%9C%AA%E4%BE%862%E5%B9%B4%E6%9B%B4%E9%9B%A3%E9%81%8E",
-    "timestamp": "2026-12-26T10:29:28.127Z",
     "strategy": ".content-card__main"
   }
 ];
