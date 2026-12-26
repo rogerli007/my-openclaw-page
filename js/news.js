@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T09:44:59.624Z
+// Last updated: 2026-12-26T09:58:56.481Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貴婦狗闖新田公路快線亂竄　多車急停險象環生　警與司機合力救起",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213548062929063936120785.png/jlsQuBds0skF6MJszBA5R5-tqBskiDx0fC0Ed3wtBHc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426056/%E8%B2%B4%E5%A9%A6%E7%8B%97%E9%97%96%E6%96%B0%E7%94%B0%E5%85%AC%E8%B7%AF%E5%BF%AB%E7%B7%9A%E4%BA%82%E7%AB%84-%E5%A4%9A%E8%BB%8A%E6%80%A5%E5%81%9C%E9%9A%AA%E8%B1%A1%E7%92%B0%E7%94%9F-%E8%AD%A6%E8%88%87%E5%8F%B8%E6%A9%9F%E5%90%88%E5%8A%9B%E6%95%91%E8%B5%B7",
+    "timestamp": "2026-12-26T09:58:56.481Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "CHANEL黑白美學的起源！ 新香水AUBAZINE將修道院光影化高級體香",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213455922270048256935681.jpeg/pk9E-0NIw9NXifJ40UFkvnAjHR5kzcvrP2yw-z9ssPs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425960/00%E5%BE%8C%E7%94%B7%E5%AD%90%E5%87%8C%E6%99%A8%E7%8D%A8%E9%97%96%E8%92%BC%E5%B1%B1%E8%A2%AB%E5%9B%B03700%E7%B1%B3%E6%87%B8%E5%B4%96-55%E4%BA%BA%E5%87%BA%E5%8B%95%E6%95%9125%E5%B0%8F%E6%99%82%E7%B5%82%E7%BD%B02%E8%90%AC",
     "timestamp": "2026-12-26T03:30:39.902Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港漂女來港3月決定搬回深圳！呻香港4大問題難適應：變得不像自己",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212785571416510464187436.jpeg/QoFvLFmmKE47AJqWfROQbcmDsMzh-ZXUg_aV8oP2lfI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425315/%E6%B8%AF%E6%BC%82%E5%A5%B3%E4%BE%86%E6%B8%AF3%E6%9C%88%E6%B1%BA%E5%AE%9A%E6%90%AC%E5%9B%9E%E6%B7%B1%E5%9C%B3-%E5%91%BB%E9%A6%99%E6%B8%AF4%E5%A4%A7%E5%95%8F%E9%A1%8C%E9%9B%A3%E9%81%A9%E6%87%89-%E8%AE%8A%E5%BE%97%E4%B8%8D%E5%83%8F%E8%87%AA%E5%B7%B1",
-    "timestamp": "2026-12-26T03:14:55.956Z",
     "strategy": ".content-card__main"
   }
 ];
