@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T04:45:24.682Z
+// Last updated: 2026-12-26T04:59:13.493Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕長假｜Boxing Day至上午10時逾21萬人次過關　逾10萬港人離境",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210946225323380736538620.jpeg/SulsBzPcMUc3VvTp7Z_eAK-xFtbh_NVPS0lef0tJXn8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425967/%E8%81%96%E8%AA%95%E9%95%B7%E5%81%87-boxing-day%E8%87%B3%E4%B8%8A%E5%8D%8810%E6%99%82%E9%80%BE21%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%81%8E%E9%97%9C-%E9%80%BE10%E8%90%AC%E6%B8%AF%E4%BA%BA%E9%9B%A2%E5%A2%83",
+    "timestamp": "2026-12-26T04:59:13.493Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本自衛隊員虐死案揭通報機制失靈　防相下令病故外一律直接匯報",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
     "timestamp": "2026-12-25T22:18:17.526Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
-    "timestamp": "2026-12-25T21:58:58.048Z",
     "strategy": ".content-card__main"
   }
 ];
