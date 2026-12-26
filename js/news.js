@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T10:58:59.482Z
+// Last updated: 2026-12-26T11:17:30.249Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩家日企被罰逾5億人民幣　中國這次出手　向日本傳遞什麼訊號？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240519/868890219212967936107623.jpeg/m7Vpuqb4kyz01UPtrV5S5IeXPs-ruSNXBIZQOASGUDg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426087/%E5%85%A9%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BD%B0%E9%80%BE5%E5%84%84%E4%BA%BA%E6%B0%91%E5%B9%A3-%E4%B8%AD%E5%9C%8B%E9%80%99%E6%AC%A1%E5%87%BA%E6%89%8B-%E5%90%91%E6%97%A5%E6%9C%AC%E5%82%B3%E9%81%9E%E4%BB%80%E9%BA%BC%E8%A8%8A%E8%99%9F",
+    "timestamp": "2026-12-26T11:17:30.249Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華演唱會｜鍾鎮濤任嘉賓　繞場跑唱《Sha-La-La-La》共度聖誕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213470056441188352783194.jpeg/7aXVW1a5N5ICU9oAUcB3f-HetYQc6ZDrHwvJqx8Lyas?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425966/%E6%97%A5%E6%9C%AC%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%93%A1%E8%99%90%E6%AD%BB%E6%A1%88%E6%8F%AD%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6%E5%A4%B1%E9%9D%88-%E9%98%B2%E7%9B%B8%E4%B8%8B%E4%BB%A4%E7%97%85%E6%95%85%E5%A4%96%E4%B8%80%E5%BE%8B%E7%9B%B4%E6%8E%A5%E5%8C%AF%E5%A0%B1",
     "timestamp": "2026-12-26T04:45:24.682Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "廠商會盧金榮：人幣升值減北上意欲　惟市民消費審慎　籲商界創新",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261202/1204859065033822208035816.jpeg/wXn94ktsjPGfQGWadFS3Sn9QweyidxBbTR1XkU0dV5E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425954/%E5%BB%A0%E5%95%86%E6%9C%83%E7%9B%A7%E9%87%91%E6%A6%AE-%E4%BA%BA%E5%B9%A3%E5%8D%87%E5%80%BC%E6%B8%9B%E5%8C%97%E4%B8%8A%E6%84%8F%E6%AC%B2-%E6%83%9F%E5%B8%82%E6%B0%91%E6%B6%88%E8%B2%BB%E5%AF%A9%E6%85%8E-%E7%B1%B2%E5%95%86%E7%95%8C%E5%89%B5%E6%96%B0",
-    "timestamp": "2026-12-26T04:20:41.904Z",
     "strategy": ".content-card__main"
   }
 ];
