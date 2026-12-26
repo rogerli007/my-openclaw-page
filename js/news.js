@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T22:59:04.861Z
+// Last updated: 2026-12-26T23:29:29.786Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜侯城主場1：1逼和利物浦　曼城作客2：1勝紐卡素",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213754658481246208830169.jpeg/jP-9ySC1QdMYuYn32E2vCaMSPOCegbJXpwe5IqcHuSI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426142/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E5%88%A9%E7%89%A9%E6%B5%A6-%E6%9B%BC%E5%9F%8E%E4%BD%9C%E5%AE%A22-1%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0",
+    "timestamp": "2026-12-26T23:29:29.786Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佛羅里達州兇殺案4婦孺遭刺斃　涉案男自行報警稱「殺死了家人」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213644032366874624310752.jpeg/HlJ9fI44FoHWdpOFpr1THspWoJYcGTdjFIiF2hSIhdo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426128/39%E6%AD%B2%E5%BC%B5%E7%A7%80%E6%96%87%E6%8C%BA%E5%B7%A8%E8%82%9A%E5%AE%A3%E5%B8%83%E6%87%B7%E5%AD%95-%E6%9B%BE%E4%BD%8F%E5%8A%8F%E6%88%BF%E8%AE%8A%E8%B1%AA%E9%96%80%E6%BA%96%E5%AA%BD%E5%AA%BD",
     "timestamp": "2026-12-26T16:18:58.033Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴基斯坦被指因不滿半島電視台對礦場恐襲報道　下令關閉當地業務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213643333402890240375691.jpeg/rm3pvSdcBS32qmvK2H2PX84AN1nj236MgHH0zoBx9M4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426127/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%A2%AB%E6%8C%87%E5%9B%A0%E4%B8%8D%E6%BB%BF%E5%8D%8A%E5%B3%B6%E9%9B%BB%E8%A6%96%E5%8F%B0%E5%B0%8D%E7%A4%A6%E5%A0%B4%E6%81%90%E8%A5%B2%E5%A0%B1%E9%81%93-%E4%B8%8B%E4%BB%A4%E9%97%9C%E9%96%89%E7%95%B6%E5%9C%B0%E6%A5%AD%E5%8B%99",
-    "timestamp": "2026-12-26T15:59:04.560Z",
     "strategy": ".content-card__main"
   }
 ];
