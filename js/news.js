@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T12:45:07.590Z
+// Last updated: 2026-12-26T12:59:02.451Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "唐詩詠曬「鐵馬家族」聖誕歡聚照　鄭嘉穎再缺席偕陳凱琳草地慶祝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213570175043899392027635.png/-hrtAF1R3AF3LzN0Pb6K65VXuHp2d32IJZIgtCWSILQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426083/%E5%94%90%E8%A9%A9%E8%A9%A0%E6%9B%AC-%E9%90%B5%E9%A6%AC%E5%AE%B6%E6%97%8F-%E8%81%96%E8%AA%95%E6%AD%A1%E8%81%9A%E7%85%A7-%E9%84%AD%E5%98%89%E7%A9%8E%E5%86%8D%E7%BC%BA%E5%B8%AD%E5%81%95%E9%99%B3%E5%87%B1%E7%90%B3%E8%8D%89%E5%9C%B0%E6%85%B6%E7%A5%9D",
+    "timestamp": "2026-12-26T12:59:02.451Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "胡杏兒獲讚「真人靚過上鏡」現身找數　豪氣包場請睇戲：開始減肥",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213505355791732736279036.png/t0c3vfI4Uae4-OERnof4KoXQmxXi4VBu80UaR_NFGkc",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425994/%E6%9C%89%E7%89%87-%E9%A6%AC%E5%B7%B1%E4%BB%99%E5%B3%BD%E9%81%93%E7%9A%84%E5%A3%AB%E7%96%91%E5%A4%B1%E6%8E%A7%E6%92%9E%E8%B7%AF%E9%82%8A%E7%9F%B3%E5%A3%86-%E5%8F%B8%E6%A9%9F%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-26T07:29:36.214Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "比特幣企近5萬美元關　Anthropic研探討數字錢包如何抵禦量子威脅",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251202/1072587371309961216854972.jpeg/mIcVaBOJVTjWSnMDWq_6EQO7ai2PAbaEYb9qf2G_an8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60425998/%E6%AF%94%E7%89%B9%E5%B9%A3%E4%BC%81%E8%BF%915%E8%90%AC%E7%BE%8E%E5%85%83%E9%97%9C-anthropic%E7%A0%94%E6%8E%A2%E8%A8%8E%E6%95%B8%E5%AD%97%E9%8C%A2%E5%8C%85%E5%A6%82%E4%BD%95%E6%8A%B5%E7%A6%A6%E9%87%8F%E5%AD%90%E5%A8%81%E8%84%85",
-    "timestamp": "2026-12-26T06:59:07.583Z",
     "strategy": ".content-card__main"
   }
 ];
