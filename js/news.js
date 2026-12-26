@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T20:59:04.153Z
+// Last updated: 2026-12-26T21:17:18.344Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷霜凍警告雙生效　大帽山最低跌至-0.2度　市民凌晨冒寒追冰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213713852827439104382765.jpeg/n-W9M_b_S5LR8xvTwYeGP_aF90xgtWjjag0ucEANLnA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%87%8D%E8%AD%A6%E5%91%8A%E9%9B%99%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
+    "timestamp": "2026-12-26T21:17:18.344Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213603438043074560549836.jpeg/C-0zm2ikFh6uEd4nIXBUOL1XZDX1pOxCVjcDWHM3A1g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426111/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%81%AB%E9%8D%8B%E5%BA%97%E7%94%9F%E6%84%8F%E9%A1%8D%E6%8C%89%E5%B9%B4%E5%8D%8720-%E6%AF%97%E9%84%B0%E7%86%9F%E9%A3%9F%E5%B8%82%E5%A0%B4%E5%85%A8%E5%B1%A4%E7%88%86%E6%BB%BF",
     "timestamp": "2026-12-26T14:44:45.439Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "95歲方太方任利莎精神奕奕拍片賀聖誕　預告重出江湖網上教煮餸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213616302262849536427310.jpeg/rJsiyA8A1lImUKFUDoZd0-YLtbI94n9ETJ9e_UyfXv0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426117/95%E6%AD%B2%E6%96%B9%E5%A4%AA%E6%96%B9%E4%BB%BB%E5%88%A9%E8%8E%8E%E7%B2%BE%E7%A5%9E%E5%A5%95%E5%A5%95%E6%8B%8D%E7%89%87%E8%B3%80%E8%81%96%E8%AA%95-%E9%A0%90%E5%91%8A%E9%87%8D%E5%87%BA%E6%B1%9F%E6%B9%96%E7%B6%B2%E4%B8%8A%E6%95%99%E7%85%AE%E9%A4%B8",
-    "timestamp": "2026-12-26T14:18:04.802Z",
     "strategy": ".content-card__main"
   }
 ];
