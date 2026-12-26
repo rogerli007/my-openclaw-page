@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T14:53:21.175Z
+// Last updated: 2026-12-26T15:17:31.764Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宋雨琦煙嗓炸裂新編《燕尾蝶》　竇靖童空靈氣音重塑《擁抱》MV",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213607990314143744573841.jpeg/QxmoOKvx9T_Q1WxHxFNCM8Ha-WaPeLYdYGGa0GBhmtA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426114/%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%85%99%E5%97%93%E7%82%B8%E8%A3%82%E6%96%B0%E7%B7%A8-%E7%87%95%E5%B0%BE%E8%9D%B6-%E7%AB%87%E9%9D%96%E7%AB%A5%E7%A9%BA%E9%9D%88%E6%B0%A3%E9%9F%B3%E9%87%8D%E5%A1%91-%E6%93%81%E6%8A%B1-mv",
+    "timestamp": "2026-12-26T15:17:31.764Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "胡定欣豪宅開聖誕派對罕放閃　醫生老公抱洪永城女兒手勢熟惹催生",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213548062929063936120785.png/jlsQuBds0skF6MJszBA5R5-tqBskiDx0fC0Ed3wtBHc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426056/%E8%B2%B4%E5%A9%A6%E7%8B%97%E9%97%96%E6%96%B0%E7%94%B0%E5%85%AC%E8%B7%AF%E5%BF%AB%E7%B7%9A%E4%BA%82%E7%AB%84-%E5%A4%9A%E8%BB%8A%E6%80%A5%E5%81%9C%E9%9A%AA%E8%B1%A1%E7%92%B0%E7%94%9F-%E8%AD%A6%E8%88%87%E5%8F%B8%E6%A9%9F%E5%90%88%E5%8A%9B%E6%95%91%E8%B5%B7",
     "timestamp": "2026-12-26T09:58:56.481Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "CHANEL黑白美學的起源！ 新香水AUBAZINE將修道院光影化高級體香",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212450271569907712967831.jpeg/Jwiikazq6TxM1VfFsIwTJa67ltpbZCn8M2wO7TNsDu0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60425006/chanel%E9%BB%91%E7%99%BD%E7%BE%8E%E5%AD%B8%E7%9A%84%E8%B5%B7%E6%BA%90-%E6%96%B0%E9%A6%99%E6%B0%B4aubazine%E5%B0%87%E4%BF%AE%E9%81%93%E9%99%A2%E5%85%89%E5%BD%B1%E5%8C%96%E9%AB%98%E7%B4%9A%E9%AB%94%E9%A6%99",
-    "timestamp": "2026-12-26T09:44:59.624Z",
     "strategy": ".content-card__main"
   }
 ];
