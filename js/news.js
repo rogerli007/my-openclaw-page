@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T03:45:27.333Z
+// Last updated: 2026-12-26T03:59:09.847Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "資料外泄擬強制48小時通報　邱達根稱合適　邵家輝關注中小企能力",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261124/1201890633946501120743910.jpeg/cjvvKIP341jV-G0Si7ro-z7dbGuhnoqY3zswU987MFM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425943/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%93%AC%E5%BC%B7%E5%88%B648%E5%B0%8F%E6%99%82%E9%80%9A%E5%A0%B1-%E9%82%B1%E9%81%94%E6%A0%B9%E7%A8%B1%E5%90%88%E9%81%A9-%E9%82%B5%E5%AE%B6%E8%BC%9D%E9%97%9C%E6%B3%A8%E4%B8%AD%E5%B0%8F%E4%BC%81%E8%83%BD%E5%8A%9B",
+    "timestamp": "2026-12-26T03:59:09.847Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "OPPO A7 Pro 5G香港發售 三千有找配8,000mAh大電及IP69K防水",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
     "timestamp": "2026-12-25T21:29:30.321Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
-    "timestamp": "2026-12-25T21:18:05.628Z",
     "strategy": ".content-card__main"
   }
 ];
