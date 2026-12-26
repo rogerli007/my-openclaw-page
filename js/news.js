@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T05:29:46.493Z
+// Last updated: 2026-12-26T05:58:57.666Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "湖南22歲女教師廁所燒炭亡　母疑遭職場欺凌盼查清真相　校方否認",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213489568754438144458236.jpeg/uK860CRVL-DCY7SPwIEAHwOcDhWRewhkawhaPWsIWj0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425983/%E6%B9%96%E5%8D%9722%E6%AD%B2%E5%A5%B3%E6%95%99%E5%B8%AB%E5%BB%81%E6%89%80%E7%87%92%E7%82%AD%E4%BA%A1-%E6%AF%8D%E7%96%91%E9%81%AD%E8%81%B7%E5%A0%B4%E6%AC%BA%E5%87%8C%E7%9B%BC%E6%9F%A5%E6%B8%85%E7%9C%9F%E7%9B%B8-%E6%A0%A1%E6%96%B9%E5%90%A6%E8%AA%8D",
+    "timestamp": "2026-12-26T05:58:57.666Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕天氣｜明早跌至9度高地或結冰　天文台料除夕回暖至最高23度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213160774000709632839274.png/-k6-tzNspEzHhGJt6bz1ps3vlB47pF8P2xKb8dsSm_E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425724/%E5%A4%AB%E5%A9%A6%E9%9D%A0%E9%80%80%E4%BC%91%E9%87%91%E5%8C%8510%E8%90%AC%E6%97%A5%E5%9C%93%E8%B3%80%E5%AD%AB%E5%8D%87%E5%AD%B8-%E5%A5%B3%E9%9A%941%E6%9C%88%E6%89%8D%E9%80%81%E8%87%A8%E6%9C%9F%E7%B3%95%E9%BB%9E%E4%BB%A4%E5%85%B6%E5%BF%83%E5%AF%92",
     "timestamp": "2026-12-25T23:18:05.570Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
-    "timestamp": "2026-12-25T22:45:09.446Z",
     "strategy": ".content-card__main"
   }
 ];
