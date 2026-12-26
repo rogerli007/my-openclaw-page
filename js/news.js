@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T08:58:58.936Z
+// Last updated: 2026-12-26T09:18:50.673Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴塞球星古迪大宅3度遭爆竊！坐咖啡室直擊自家上新聞　後續爆笑",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211353299794530304958237.png/XmxO29sXL_p9nRAfb1EHBfY5-1qAaf6f5hfWveYX1r0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423853/%E5%B7%B4%E5%A1%9E%E7%90%83%E6%98%9F%E5%8F%A4%E8%BF%AA%E5%A4%A7%E5%AE%853%E5%BA%A6%E9%81%AD%E7%88%86%E7%AB%8A-%E5%9D%90%E5%92%96%E5%95%A1%E5%AE%A4%E7%9B%B4%E6%93%8A%E8%87%AA%E5%AE%B6%E4%B8%8A%E6%96%B0%E8%81%9E-%E5%BE%8C%E7%BA%8C%E7%88%86%E7%AC%91",
+    "timestamp": "2026-12-26T09:18:50.673Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕特別天氣提示｜天文台發出霜凍警告　明高地氣溫逼近0度冰點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213417936262270976056283.jpeg/DA5WiLV28mR5VA6vXeTkrAE_qAoNcC8aoJwLcaCcC3E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425932/%E8%81%96%E8%AA%95%E5%A4%9C%E5%85%83%E6%9C%97%E6%9D%91%E5%B1%8B%E9%81%AD%E6%92%AC%E9%96%80%E7%88%86%E7%AB%8A-%E4%BD%8F%E6%88%B6%E6%90%8D%E5%A4%B1-13%E8%90%AC%E7%8F%A0%E5%AF%B6%E5%8F%8A%E7%8F%BE%E9%87%91",
     "timestamp": "2026-12-26T02:45:13.570Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北上買家電入港恐犯法？消委會提示：重犯最高罰款10萬元　囚半年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212803246771408896425397.jpeg/2Apn9iCmAbbQlfWIet9F1BRJbOf2aVlQJ3pR8Cd6UfA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60425514/%E5%8C%97%E4%B8%8A%E8%B2%B7%E5%AE%B6%E9%9B%BB%E5%85%A5%E6%B8%AF%E6%81%90%E7%8A%AF%E6%B3%95-%E6%B6%88%E5%A7%94%E6%9C%83%E6%8F%90%E7%A4%BA-%E9%87%8D%E7%8A%AF%E6%9C%80%E9%AB%98%E7%BD%B0%E6%AC%BE10%E8%90%AC%E5%85%83-%E5%9B%9A%E5%8D%8A%E5%B9%B4",
-    "timestamp": "2026-12-26T02:33:45.022Z",
     "strategy": ".content-card__main"
   }
 ];
