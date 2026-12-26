@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T22:45:07.165Z
+// Last updated: 2026-12-26T22:59:04.861Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佛羅里達州兇殺案4婦孺遭刺斃　涉案男自行報警稱「殺死了家人」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213743761461350400135647.jpeg/xj-LxONDEsborBljDRLgNFurnrgEc_l-JBFL7SQRS-0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426140/%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E5%85%87%E6%AE%BA%E6%A1%884%E5%A9%A6%E5%AD%BA%E9%81%AD%E5%88%BA%E6%96%83-%E6%B6%89%E6%A1%88%E7%94%B7%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1-%E6%AE%BA%E6%AD%BB%E4%BA%86%E5%AE%B6%E4%BA%BA",
+    "timestamp": "2026-12-26T22:59:04.861Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佛羅里達州兇殺案4婦孺遭刺斃　涉案男自行報警稱「殺死了家人」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213643333402890240375691.jpeg/rm3pvSdcBS32qmvK2H2PX84AN1nj236MgHH0zoBx9M4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426127/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%A2%AB%E6%8C%87%E5%9B%A0%E4%B8%8D%E6%BB%BF%E5%8D%8A%E5%B3%B6%E9%9B%BB%E8%A6%96%E5%8F%B0%E5%B0%8D%E7%A4%A6%E5%A0%B4%E6%81%90%E8%A5%B2%E5%A0%B1%E9%81%93-%E4%B8%8B%E4%BB%A4%E9%97%9C%E9%96%89%E7%95%B6%E5%9C%B0%E6%A5%AD%E5%8B%99",
     "timestamp": "2026-12-26T15:59:04.560Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "LiviBank發現App有異常活動　即停轉數快功能　稱無未經授權交易",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213636265816100864504321.jpeg/rAOTbqw1uLsYZsTTntVMmXBp4NW2gKdBj-HXy4_h18s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426126/livibank%E7%99%BC%E7%8F%BEapp%E6%9C%89%E7%95%B0%E5%B8%B8%E6%B4%BB%E5%8B%95-%E5%8D%B3%E5%81%9C%E8%BD%89%E6%95%B8%E5%BF%AB%E5%8A%9F%E8%83%BD-%E7%A8%B1%E7%84%A1%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E4%BA%A4%E6%98%93",
-    "timestamp": "2026-12-26T15:44:41.661Z",
     "strategy": ".content-card__main"
   }
 ];
