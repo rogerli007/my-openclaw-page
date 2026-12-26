@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T04:20:41.904Z
+// Last updated: 2026-12-26T04:45:24.682Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本自衛隊員虐死案揭通報機制失靈　防相下令病故外一律直接匯報",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213470056441188352783194.jpeg/7aXVW1a5N5ICU9oAUcB3f-HetYQc6ZDrHwvJqx8Lyas?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425966/%E6%97%A5%E6%9C%AC%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%93%A1%E8%99%90%E6%AD%BB%E6%A1%88%E6%8F%AD%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6%E5%A4%B1%E9%9D%88-%E9%98%B2%E7%9B%B8%E4%B8%8B%E4%BB%A4%E7%97%85%E6%95%85%E5%A4%96%E4%B8%80%E5%BE%8B%E7%9B%B4%E6%8E%A5%E5%8C%AF%E5%A0%B1",
+    "timestamp": "2026-12-26T04:45:24.682Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "廠商會盧金榮：人幣升值減北上意欲　惟市民消費審慎　籲商界創新",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
     "timestamp": "2026-12-25T21:58:58.048Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尼日利亞南部聖誕節慈善活動人踩人　至少19死12傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213357122734002176348659.jpeg/JTdQIjrYi4eH5xDGe7jdzmwrM_bUn3Xg3SRSyd0kUsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425924/%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9E%E5%8D%97%E9%83%A8%E8%81%96%E8%AA%95%E7%AF%80%E6%85%88%E5%96%84%E6%B4%BB%E5%8B%95%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%9119%E6%AD%BB12%E5%82%B7",
-    "timestamp": "2026-12-25T21:45:57.613Z",
     "strategy": ".content-card__main"
   }
 ];
