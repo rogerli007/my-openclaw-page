@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T13:17:45.478Z
+// Last updated: 2026-12-26T13:29:35.436Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "發明倉頡輸入法免費供人使用　｢中文電腦之父｣朱邦復辭世享壽89歲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213603756864704512798503.png/35xdU7lQ6vTYZsNW_tTJ7t8g98yycjM9gBGIDoARiA4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426108/%E7%99%BC%E6%98%8E%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95%E5%85%8D%E8%B2%BB%E4%BE%9B%E4%BA%BA%E4%BD%BF%E7%94%A8-%E4%B8%AD%E6%96%87%E9%9B%BB%E8%85%A6%E4%B9%8B%E7%88%B6-%E6%9C%B1%E9%82%A6%E5%BE%A9%E8%BE%AD%E4%B8%96%E4%BA%AB%E5%A3%BD89%E6%AD%B2",
+    "timestamp": "2026-12-26T13:29:35.436Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒冷天氣｜淘多多元朗店$99暖爐沽清　服裝店推促銷外傭$120掃6件",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212072370441818112461280.jpeg/m2i4NkpKsM4-OFWHLxAUrmFKqpI6x7xTtbm8aLW5vGg",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60424393/aia%E5%98%89%E5%B9%B4%E8%8F%AF2026-%E9%82%8A%E5%80%8B%E6%94%A4%E4%BD%8D%E6%98%93%E8%B4%8F%E5%85%AC%E4%BB%94-6%E5%A4%A7%E5%BF%85%E7%8E%A9%E6%8E%A8%E4%BB%8B-%E5%AF%A6%E6%B8%AC%E4%B8%80%E6%93%B2%E5%B0%B1%E4%B8%AD",
     "timestamp": "2026-12-26T08:20:54.915Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "【最慘聖誕禮物】男童收水泥磚+女裝哭崩　網民神改成Pokemon精品",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213500572330627072167205.jpeg/aEv4JBE-0aSqhOSbRJD0u-tF7hKdlm9aAc-URAHPlEQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425978/%E6%9C%80%E6%85%98%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A9-%E7%94%B7%E7%AB%A5%E6%94%B6%E6%B0%B4%E6%B3%A5%E7%A3%9A-%E5%A5%B3%E8%A3%9D%E5%93%AD%E5%B4%A9-%E7%B6%B2%E6%B0%91%E7%A5%9E%E6%94%B9%E6%88%90pokemon%E7%B2%BE%E5%93%81",
-    "timestamp": "2026-12-26T07:45:10.416Z",
     "strategy": ".content-card__main"
   }
 ];
