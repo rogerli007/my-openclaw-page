@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T19:16:58.970Z
+// Last updated: 2026-12-26T19:44:56.672Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中環商廈會所疑遭爆竊　職員揭雪茄不翼而飛　重案組追緝4至5男",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426136/%E4%B8%AD%E7%92%B0%E5%95%86%E5%BB%88%E6%9C%83%E6%89%80%E7%96%91%E9%81%AD%E7%88%86%E7%AB%8A-%E8%81%B7%E5%93%A1%E6%8F%AD%E9%9B%AA%E8%8C%84%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B-%E9%87%8D%E6%A1%88%E7%B5%84%E8%BF%BD%E7%B7%9D4%E8%87%B35%E7%94%B7",
+    "timestamp": "2026-12-26T19:44:56.672Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁小時候把西瓜掉進井裡 遭媽咪責備",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213582494742745088379015.jpeg/ZHt4gJtkQhBL2aoi4djcW23toAEIS9PYePclTl33JU4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426095/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E6%B7%98%E5%A4%9A%E5%A4%9A%E5%85%83%E6%9C%97%E5%BA%97-99%E6%9A%96%E7%88%90%E6%B2%BD%E6%B8%85-%E6%9C%8D%E8%A3%9D%E5%BA%97%E6%8E%A8%E4%BF%83%E9%8A%B7%E5%A4%96%E5%82%AD-120%E6%8E%836%E4%BB%B6",
     "timestamp": "2026-12-26T13:17:45.478Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "唐詩詠曬「鐵馬家族」聖誕歡聚照　鄭嘉穎再缺席偕陳凱琳草地慶祝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213570175043899392027635.png/-hrtAF1R3AF3LzN0Pb6K65VXuHp2d32IJZIgtCWSILQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426083/%E5%94%90%E8%A9%A9%E8%A9%A0%E6%9B%AC-%E9%90%B5%E9%A6%AC%E5%AE%B6%E6%97%8F-%E8%81%96%E8%AA%95%E6%AD%A1%E8%81%9A%E7%85%A7-%E9%84%AD%E5%98%89%E7%A9%8E%E5%86%8D%E7%BC%BA%E5%B8%AD%E5%81%95%E9%99%B3%E5%87%B1%E7%90%B3%E8%8D%89%E5%9C%B0%E6%85%B6%E7%A5%9D",
-    "timestamp": "2026-12-26T12:59:02.451Z",
     "strategy": ".content-card__main"
   }
 ];
