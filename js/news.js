@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T13:59:18.050Z
+// Last updated: 2026-12-26T14:18:04.802Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "95歲方太方任利莎精神奕奕拍片賀聖誕　預告重出江湖網上教煮餸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213616302262849536427310.jpeg/rJsiyA8A1lImUKFUDoZd0-YLtbI94n9ETJ9e_UyfXv0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426117/95%E6%AD%B2%E6%96%B9%E5%A4%AA%E6%96%B9%E4%BB%BB%E5%88%A9%E8%8E%8E%E7%B2%BE%E7%A5%9E%E5%A5%95%E5%A5%95%E6%8B%8D%E7%89%87%E8%B3%80%E8%81%96%E8%AA%95-%E9%A0%90%E5%91%8A%E9%87%8D%E5%87%BA%E6%B1%9F%E6%B9%96%E7%B6%B2%E4%B8%8A%E6%95%99%E7%85%AE%E9%A4%B8",
+    "timestamp": "2026-12-26T14:18:04.802Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "81歲塔摩利突宣布卸任《Music Station》　主持40年創健力士紀錄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211353299794530304958237.png/XmxO29sXL_p9nRAfb1EHBfY5-1qAaf6f5hfWveYX1r0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423853/%E5%B7%B4%E5%A1%9E%E7%90%83%E6%98%9F%E5%8F%A4%E8%BF%AA%E5%A4%A7%E5%AE%853%E5%BA%A6%E9%81%AD%E7%88%86%E7%AB%8A-%E5%9D%90%E5%92%96%E5%95%A1%E5%AE%A4%E7%9B%B4%E6%93%8A%E8%87%AA%E5%AE%B6%E4%B8%8A%E6%96%B0%E8%81%9E-%E5%BE%8C%E7%BA%8C%E7%88%86%E7%AC%91",
     "timestamp": "2026-12-26T09:18:50.673Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕特別天氣提示｜天文台發出霜凍警告　明高地氣溫逼近0度冰點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212846453047693312706143.jpeg/xNYutv1lkuaCXSqdy5eHg9wXik4x3vWyRhBPAWMQTwE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60426041/%E8%81%96%E8%AA%95%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%99%BC%E5%87%BA%E9%9C%9C%E5%87%8D%E8%AD%A6%E5%91%8A-%E6%98%8E%E9%AB%98%E5%9C%B0%E6%B0%A3%E6%BA%AB%E9%80%BC%E8%BF%910%E5%BA%A6%E5%86%B0%E9%BB%9E",
-    "timestamp": "2026-12-26T08:58:58.936Z",
     "strategy": ".content-card__main"
   }
 ];
