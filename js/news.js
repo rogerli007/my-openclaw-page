@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T14:18:04.802Z
+// Last updated: 2026-12-26T14:44:45.439Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒冷天氣｜九龍城火鍋店生意額按年升20%　毗鄰熟食市場全層爆滿",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213603438043074560549836.jpeg/C-0zm2ikFh6uEd4nIXBUOL1XZDX1pOxCVjcDWHM3A1g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426111/%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E7%81%AB%E9%8D%8B%E5%BA%97%E7%94%9F%E6%84%8F%E9%A1%8D%E6%8C%89%E5%B9%B4%E5%8D%8720-%E6%AF%97%E9%84%B0%E7%86%9F%E9%A3%9F%E5%B8%82%E5%A0%B4%E5%85%A8%E5%B1%A4%E7%88%86%E6%BB%BF",
+    "timestamp": "2026-12-26T14:44:45.439Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "95歲方太方任利莎精神奕奕拍片賀聖誕　預告重出江湖網上教煮餸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213539984024276992789263.jpeg/DsPion9QeA4PWlCAZnk4iFvdWPO2Ss6Wo14KGKNeChg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426045/%E9%BB%83%E7%99%BE%E9%B3%B4%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF-%E9%96%80%E7%A5%A8%E6%9C%80%E5%B9%B3-280%E8%B5%B7-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
     "timestamp": "2026-12-26T09:29:37.125Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴塞球星古迪大宅3度遭爆竊！坐咖啡室直擊自家上新聞　後續爆笑",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211353299794530304958237.png/XmxO29sXL_p9nRAfb1EHBfY5-1qAaf6f5hfWveYX1r0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60423853/%E5%B7%B4%E5%A1%9E%E7%90%83%E6%98%9F%E5%8F%A4%E8%BF%AA%E5%A4%A7%E5%AE%853%E5%BA%A6%E9%81%AD%E7%88%86%E7%AB%8A-%E5%9D%90%E5%92%96%E5%95%A1%E5%AE%A4%E7%9B%B4%E6%93%8A%E8%87%AA%E5%AE%B6%E4%B8%8A%E6%96%B0%E8%81%9E-%E5%BE%8C%E7%BA%8C%E7%88%86%E7%AC%91",
-    "timestamp": "2026-12-26T09:18:50.673Z",
     "strategy": ".content-card__main"
   }
 ];
