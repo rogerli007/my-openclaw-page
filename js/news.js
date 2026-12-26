@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T21:58:55.779Z
+// Last updated: 2026-12-26T22:29:36.647Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "澤連斯基：俄軍以朝鮮製導彈襲基輔能源基建　擬再發動大規模攻擊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187946064368373760197604.jpeg/kIcNz8yO4rQYq6luvGZ2iuhCkf5ok7Mljtsb9o7bG_Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426139/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E4%BF%84%E8%BB%8D%E4%BB%A5%E6%9C%9D%E9%AE%AE%E8%A3%BD%E5%B0%8E%E5%BD%88%E8%A5%B2%E5%9F%BA%E8%BC%94%E8%83%BD%E6%BA%90%E5%9F%BA%E5%BB%BA-%E6%93%AC%E5%86%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%94%BB%E6%93%8A",
+    "timestamp": "2026-12-26T22:29:36.647Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澤連斯基：俄軍以朝鮮製導彈襲基輔能源基建　擬再發動大規模攻擊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213607990314143744573841.jpeg/QxmoOKvx9T_Q1WxHxFNCM8Ha-WaPeLYdYGGa0GBhmtA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426114/%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%85%99%E5%97%93%E7%82%B8%E8%A3%82%E6%96%B0%E7%B7%A8-%E7%87%95%E5%B0%BE%E8%9D%B6-%E7%AB%87%E9%9D%96%E7%AB%A5%E7%A9%BA%E9%9D%88%E6%B0%A3%E9%9F%B3%E9%87%8D%E5%A1%91-%E6%93%81%E6%8A%B1-mv",
     "timestamp": "2026-12-26T15:17:31.764Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "胡定欣豪宅開聖誕派對罕放閃　醫生老公抱洪永城女兒手勢熟惹催生",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213601171785125888794853.jpeg/x0VSYngdh3mFL7yQTcG9aCB6_loY7WFCOx-58jsfufI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426102/%E8%83%A1%E5%AE%9A%E6%AC%A3%E8%B1%AA%E5%AE%85%E9%96%8B%E8%81%96%E8%AA%95%E6%B4%BE%E5%B0%8D%E7%BD%95%E6%94%BE%E9%96%83-%E9%86%AB%E7%94%9F%E8%80%81%E5%85%AC%E6%8A%B1%E6%B4%AA%E6%B0%B8%E5%9F%8E%E5%A5%B3%E5%85%92%E6%89%8B%E5%8B%A2%E7%86%9F%E6%83%B9%E5%82%AC%E7%94%9F",
-    "timestamp": "2026-12-26T14:53:21.175Z",
     "strategy": ".content-card__main"
   }
 ];
