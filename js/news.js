@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T08:20:54.915Z
+// Last updated: 2026-12-26T08:45:04.295Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕北海道暴風雪　國泰飛札幌航班轉降東京　縱橫遊50團友受影響",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531943203770368706283.jpeg/NkWw2J-3oAGcDJ-C_WgWkgsAiGx9qjV_ZDQFiGQ0BYg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426022/%E8%81%96%E8%AA%95%E5%8C%97%E6%B5%B7%E9%81%93%E6%9A%B4%E9%A2%A8%E9%9B%AA-%E5%9C%8B%E6%B3%B0%E9%A3%9B%E6%9C%AD%E5%B9%8C%E8%88%AA%E7%8F%AD%E8%BD%89%E9%99%8D%E6%9D%B1%E4%BA%AC-%E7%B8%B1%E6%A9%AB%E9%81%8A50%E5%9C%98%E5%8F%8B%E5%8F%97%E5%BD%B1%E9%9F%BF",
+    "timestamp": "2026-12-26T08:45:04.295Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AIA嘉年華2026｜邊個攤位易贏公仔？6大必玩推介　實測一擲就中",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213184869190864896587639.png/r0dsWQzDjuISaPzRwVKR3tFQ1y8gVcNinEcO5PlHDuQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425867/%E4%BD%A0%E8%83%BD%E7%AD%94%E5%B0%8D%E5%97%8E-%E6%9C%9F%E6%9C%AB%E8%80%83%E5%83%85%E8%80%835%E5%AD%97%E5%A1%AB%E5%85%85%E9%A1%8C%E4%BD%94100%E5%88%86-%E7%B6%B2%E6%B0%91%E7%AC%91%E5%87%BA%E9%81%B8%E6%93%87%E9%A1%8C%E9%83%BD%E8%83%BD%E9%8C%AF",
     "timestamp": "2026-12-26T01:59:07.265Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "你能答對嗎？期末考僅考5字填充題佔100分　網民笑出選擇題都能錯",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213184869190864896587639.png/r0dsWQzDjuISaPzRwVKR3tFQ1y8gVcNinEcO5PlHDuQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425867/%E4%BD%A0%E8%83%BD%E7%AD%94%E5%B0%8D%E5%97%8E-%E6%9C%9F%E6%9C%AB%E8%80%83%E5%83%85%E8%80%835%E5%AD%97%E5%A1%AB%E5%85%85%E9%A1%8C%E4%BD%94100%E5%88%86-%E7%B6%B2%E6%B0%91%E7%AC%91%E5%87%BA%E9%81%B8%E6%93%87%E9%A1%8C%E9%83%BD%E8%83%BD%E9%8C%AF",
-    "timestamp": "2026-12-26T01:47:32.806Z",
     "strategy": ".content-card__main"
   }
 ];
