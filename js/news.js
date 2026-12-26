@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T11:44:58.039Z
+// Last updated: 2026-12-26T12:00:42.891Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕氣溫急降　香港迪士尼$79毛氈成救命稻草遭瘋搶　日售3千多條",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213582858094907392572480.jpeg/Ga4f5trC1ARrzM3e1CDJTw5OsfzfF-2MZJMeMmSTHjI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426093/%E8%81%96%E8%AA%95%E6%B0%A3%E6%BA%AB%E6%80%A5%E9%99%8D-%E9%A6%99%E6%B8%AF%E8%BF%AA%E5%A3%AB%E5%B0%BC-79%E6%AF%9B%E6%B0%88%E6%88%90%E6%95%91%E5%91%BD%E7%A8%BB%E8%8D%89%E9%81%AD%E7%98%8B%E6%90%B6-%E6%97%A5%E5%94%AE3%E5%8D%83%E5%A4%9A%E6%A2%9D",
+    "timestamp": "2026-12-26T12:00:42.891Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "心測｜憑直覺選一款鍾意的朱古力　測你近期愛情苦甜度及桃花走向",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213384002698743808037821.jpeg/Yzgm5zund9z8mu7dW7XnqP9rDZ1IoVJ9uuC34JDgt-A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425973/%E8%81%96%E8%AA%95%E5%A4%A9%E6%B0%A3-%E6%98%8E%E6%97%A9%E8%B7%8C%E8%87%B39%E5%BA%A6%E9%AB%98%E5%9C%B0%E6%88%96%E7%B5%90%E5%86%B0-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E9%99%A4%E5%A4%95%E5%9B%9E%E6%9A%96%E8%87%B3%E6%9C%80%E9%AB%9823%E5%BA%A6",
     "timestamp": "2026-12-26T05:29:46.493Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李嘉欣一家三口北海道度假曬全家福　15歲獨子暴風抽高直迫190cm",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213205126290870272450317.jpeg/0L23Y-c8DwF_6W88V7OUCH6mW01A-RCSOZ8V_zmfFf8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425882/%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%A6%E5%81%87%E6%9B%AC%E5%85%A8%E5%AE%B6%E7%A6%8F-15%E6%AD%B2%E7%8D%A8%E5%AD%90%E6%9A%B4%E9%A2%A8%E6%8A%BD%E9%AB%98%E7%9B%B4%E8%BF%AB190cm",
-    "timestamp": "2026-12-26T05:19:01.251Z",
     "strategy": ".content-card__main"
   }
 ];
