@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T17:59:01.081Z
+// Last updated: 2026-12-26T18:20:05.837Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁談家中掌上明珠：糧票留好料 鄰里串門零距離",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518365784543232738619.jpeg/Yfb41yZfji3e_14Et2dUHWPaGK2ioR43TO1RM0ztUTM",
+    "url": "https://www.hk01.com/01TV/60426018/%E5%A7%9A%E6%AD%A3%E8%8F%81%E8%AB%87%E5%AE%B6%E4%B8%AD%E6%8E%8C%E4%B8%8A%E6%98%8E%E7%8F%A0-%E7%B3%A7%E7%A5%A8%E7%95%99%E5%A5%BD%E6%96%99-%E9%84%B0%E9%87%8C%E4%B8%B2%E9%96%80%E9%9B%B6%E8%B7%9D%E9%9B%A2",
+    "timestamp": "2026-12-26T18:20:05.837Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙特攔截胡塞武裝巡航導彈　碎片墜落首都利雅得2死24傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213569130737700864162948.jpeg/HNHi050uzNshQGDEooG6_KDkSWveAPr7AnuaPgJ7mj4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426068/%E9%BB%83%E6%9B%89%E6%98%8E%E5%9B%A0-%E9%AC%A7%E5%A4%AA%E5%A5%97-%E9%99%B7%E6%8A%91%E9%AC%B1%E6%9B%BE%E6%83%B3%E8%BC%95%E7%94%9F-%E8%87%AA%E7%88%86-%E8%A6%BA%E5%BE%97%E9%80%A3%E7%8B%97%E9%83%BD%E5%9C%A8%E5%98%B2%E7%AC%91%E6%88%91",
     "timestamp": "2026-12-26T12:22:05.952Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕氣溫急降　香港迪士尼$79毛氈成救命稻草遭瘋搶　日售3千多條",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213582858094907392572480.jpeg/Ga4f5trC1ARrzM3e1CDJTw5OsfzfF-2MZJMeMmSTHjI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426093/%E8%81%96%E8%AA%95%E6%B0%A3%E6%BA%AB%E6%80%A5%E9%99%8D-%E9%A6%99%E6%B8%AF%E8%BF%AA%E5%A3%AB%E5%B0%BC-79%E6%AF%9B%E6%B0%88%E6%88%90%E6%95%91%E5%91%BD%E7%A8%BB%E8%8D%89%E9%81%AD%E7%98%8B%E6%90%B6-%E6%97%A5%E5%94%AE3%E5%8D%83%E5%A4%9A%E6%A2%9D",
-    "timestamp": "2026-12-26T12:00:42.891Z",
     "strategy": ".content-card__main"
   }
 ];
