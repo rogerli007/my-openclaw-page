@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T16:18:58.033Z
+// Last updated: 2026-12-26T16:59:03.065Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國對古巴動武風險增　外媒：近20美國軍機赴佛羅里達州集結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213655698894753792728463.jpeg/NOwSsjcIZEMqbHI0CBD5GAupcflM2UzU8zi1A_M4tQM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426129/%E7%BE%8E%E5%9C%8B%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6%E9%A2%A8%E9%9A%AA%E5%A2%9E-%E5%A4%96%E5%AA%92-%E8%BF%9120%E7%BE%8E%E5%9C%8B%E8%BB%8D%E6%A9%9F%E8%B5%B4%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90",
+    "timestamp": "2026-12-26T16:59:03.065Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "39歲張秀文挺巨肚宣布懷孕 曾住劏房變豪門準媽媽",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240519/868890219212967936107623.jpeg/m7Vpuqb4kyz01UPtrV5S5IeXPs-ruSNXBIZQOASGUDg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426087/%E5%85%A9%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BD%B0%E9%80%BE5%E5%84%84%E4%BA%BA%E6%B0%91%E5%B9%A3-%E4%B8%AD%E5%9C%8B%E9%80%99%E6%AC%A1%E5%87%BA%E6%89%8B-%E5%90%91%E6%97%A5%E6%9C%AC%E5%82%B3%E9%81%9E%E4%BB%80%E9%BA%BC%E8%A8%8A%E8%99%9F",
     "timestamp": "2026-12-26T11:17:30.249Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉德華演唱會｜鍾鎮濤任嘉賓　繞場跑唱《Sha-La-La-La》共度聖誕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213553202230726656845127.jpeg/mvzZrib5JppE04zz-Us5xbLRuwDz6arlxUO7BMVDuwQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426055/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E9%8D%BE%E9%8E%AE%E6%BF%A4%E4%BB%BB%E5%98%89%E8%B3%93-%E7%B9%9E%E5%A0%B4%E8%B7%91%E5%94%B1-sha-la-la-la-%E5%85%B1%E5%BA%A6%E8%81%96%E8%AA%95",
-    "timestamp": "2026-12-26T10:58:59.482Z",
     "strategy": ".content-card__main"
   }
 ];
