@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T17:44:43.004Z
+// Last updated: 2026-12-26T17:59:01.081Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙特攔截胡塞武裝巡航導彈　碎片墜落首都利雅得2死24傷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261011/1185911348278595584487265.jpeg/Z0e9kY9Do4SmWo6f4QY2vbtwDXa62fN4Ewv0fBML9Hw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7",
+    "timestamp": "2026-12-26T17:59:01.081Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙特攔截胡塞武裝巡航導彈　碎片墜落首都利雅得2死24傷",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213582858094907392572480.jpeg/Ga4f5trC1ARrzM3e1CDJTw5OsfzfF-2MZJMeMmSTHjI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426093/%E8%81%96%E8%AA%95%E6%B0%A3%E6%BA%AB%E6%80%A5%E9%99%8D-%E9%A6%99%E6%B8%AF%E8%BF%AA%E5%A3%AB%E5%B0%BC-79%E6%AF%9B%E6%B0%88%E6%88%90%E6%95%91%E5%91%BD%E7%A8%BB%E8%8D%89%E9%81%AD%E7%98%8B%E6%90%B6-%E6%97%A5%E5%94%AE3%E5%8D%83%E5%A4%9A%E6%A2%9D",
     "timestamp": "2026-12-26T12:00:42.891Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "心測｜憑直覺選一款鍾意的朱古力　測你近期愛情苦甜度及桃花走向",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495594299592704039678.jpeg/7EYRGJD_K-xIm6jC45ZDXLvtSc3YhBoR-tSoyPrUqMg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60417010/%E5%BF%83%E6%B8%AC-%E6%86%91%E7%9B%B4%E8%A6%BA%E9%81%B8%E4%B8%80%E6%AC%BE%E9%8D%BE%E6%84%8F%E7%9A%84%E6%9C%B1%E5%8F%A4%E5%8A%9B-%E6%B8%AC%E4%BD%A0%E8%BF%91%E6%9C%9F%E6%84%9B%E6%83%85%E8%8B%A6%E7%94%9C%E5%BA%A6%E5%8F%8A%E6%A1%83%E8%8A%B1%E8%B5%B0%E5%90%91",
-    "timestamp": "2026-12-26T11:44:58.039Z",
     "strategy": ".content-card__main"
   }
 ];
