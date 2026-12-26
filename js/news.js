@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T11:29:28.350Z
+// Last updated: 2026-12-26T11:44:58.039Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "心測｜憑直覺選一款鍾意的朱古力　測你近期愛情苦甜度及桃花走向",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261201/1204495594299592704039678.jpeg/7EYRGJD_K-xIm6jC45ZDXLvtSc3YhBoR-tSoyPrUqMg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60417010/%E5%BF%83%E6%B8%AC-%E6%86%91%E7%9B%B4%E8%A6%BA%E9%81%B8%E4%B8%80%E6%AC%BE%E9%8D%BE%E6%84%8F%E7%9A%84%E6%9C%B1%E5%8F%A4%E5%8A%9B-%E6%B8%AC%E4%BD%A0%E8%BF%91%E6%9C%9F%E6%84%9B%E6%83%85%E8%8B%A6%E7%94%9C%E5%BA%A6%E5%8F%8A%E6%A1%83%E8%8A%B1%E8%B5%B0%E5%90%91",
+    "timestamp": "2026-12-26T11:44:58.039Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "梁傑財案｜家屬籌設基金會　委託律師評估追究民事責任",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213205126290870272450317.jpeg/0L23Y-c8DwF_6W88V7OUCH6mW01A-RCSOZ8V_zmfFf8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425882/%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%A6%E5%81%87%E6%9B%AC%E5%85%A8%E5%AE%B6%E7%A6%8F-15%E6%AD%B2%E7%8D%A8%E5%AD%90%E6%9A%B4%E9%A2%A8%E6%8A%BD%E9%AB%98%E7%9B%B4%E8%BF%AB190cm",
     "timestamp": "2026-12-26T05:19:01.251Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕長假｜Boxing Day至上午10時逾21萬人次過關　逾10萬港人離境",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210946225323380736538620.jpeg/SulsBzPcMUc3VvTp7Z_eAK-xFtbh_NVPS0lef0tJXn8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425967/%E8%81%96%E8%AA%95%E9%95%B7%E5%81%87-boxing-day%E8%87%B3%E4%B8%8A%E5%8D%8810%E6%99%82%E9%80%BE21%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%81%8E%E9%97%9C-%E9%80%BE10%E8%90%AC%E6%B8%AF%E4%BA%BA%E9%9B%A2%E5%A2%83",
-    "timestamp": "2026-12-26T04:59:13.493Z",
     "strategy": ".content-card__main"
   }
 ];
