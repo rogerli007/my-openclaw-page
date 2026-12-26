@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T13:45:04.700Z
+// Last updated: 2026-12-26T13:59:18.050Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "81歲塔摩利突宣布卸任《Music Station》　主持40年創健力士紀錄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213604371120525312869173.jpeg/RoLxSDahzqpHi-gLT9Dg0ArMFTKEvUhjK3zHnit8x54?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426106/81%E6%AD%B2%E5%A1%94%E6%91%A9%E5%88%A9%E7%AA%81%E5%AE%A3%E5%B8%83%E5%8D%B8%E4%BB%BB-music-station-%E4%B8%BB%E6%8C%8140%E5%B9%B4%E5%89%B5%E5%81%A5%E5%8A%9B%E5%A3%AB%E7%B4%80%E9%8C%84",
+    "timestamp": "2026-12-26T13:59:18.050Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吃自助餐見大叔偷偷打包魚生等食物回家手法純熟　店員應制止嗎？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212846453047693312706143.jpeg/xNYutv1lkuaCXSqdy5eHg9wXik4x3vWyRhBPAWMQTwE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60426041/%E8%81%96%E8%AA%95%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0%E7%99%BC%E5%87%BA%E9%9C%9C%E5%87%8D%E8%AD%A6%E5%91%8A-%E6%98%8E%E9%AB%98%E5%9C%B0%E6%B0%A3%E6%BA%AB%E9%80%BC%E8%BF%910%E5%BA%A6%E5%86%B0%E9%BB%9E",
     "timestamp": "2026-12-26T08:58:58.936Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕北海道暴風雪　國泰飛札幌航班轉降東京　縱橫遊50團友受影響",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531943203770368706283.jpeg/NkWw2J-3oAGcDJ-C_WgWkgsAiGx9qjV_ZDQFiGQ0BYg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426022/%E8%81%96%E8%AA%95%E5%8C%97%E6%B5%B7%E9%81%93%E6%9A%B4%E9%A2%A8%E9%9B%AA-%E5%9C%8B%E6%B3%B0%E9%A3%9B%E6%9C%AD%E5%B9%8C%E8%88%AA%E7%8F%AD%E8%BD%89%E9%99%8D%E6%9D%B1%E4%BA%AC-%E7%B8%B1%E6%A9%AB%E9%81%8A50%E5%9C%98%E5%8F%8B%E5%8F%97%E5%BD%B1%E9%9F%BF",
-    "timestamp": "2026-12-26T08:45:04.295Z",
     "strategy": ".content-card__main"
   }
 ];
