@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T15:59:04.560Z
+// Last updated: 2026-12-26T16:18:58.033Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "39歲張秀文挺巨肚宣布懷孕 曾住劏房變豪門準媽媽",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213644032366874624310752.jpeg/HlJ9fI44FoHWdpOFpr1THspWoJYcGTdjFIiF2hSIhdo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426128/39%E6%AD%B2%E5%BC%B5%E7%A7%80%E6%96%87%E6%8C%BA%E5%B7%A8%E8%82%9A%E5%AE%A3%E5%B8%83%E6%87%B7%E5%AD%95-%E6%9B%BE%E4%BD%8F%E5%8A%8F%E6%88%BF%E8%AE%8A%E8%B1%AA%E9%96%80%E6%BA%96%E5%AA%BD%E5%AA%BD",
+    "timestamp": "2026-12-26T16:18:58.033Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴基斯坦被指因不滿半島電視台對礦場恐襲報道　下令關閉當地業務",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213553202230726656845127.jpeg/mvzZrib5JppE04zz-Us5xbLRuwDz6arlxUO7BMVDuwQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426055/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E9%8D%BE%E9%8E%AE%E6%BF%A4%E4%BB%BB%E5%98%89%E8%B3%93-%E7%B9%9E%E5%A0%B4%E8%B7%91%E5%94%B1-sha-la-la-la-%E5%85%B1%E5%BA%A6%E8%81%96%E8%AA%95",
     "timestamp": "2026-12-26T10:58:59.482Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "土瓜灣道大廈起火　高層冒濃煙竄烈焰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213562927404027904014982.png/a6hj4dnhAW6OqZQqC1pM8S71AeOGpzfHiu6Wf4ruln8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426079/%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%A4%A7%E5%BB%88%E8%B5%B7%E7%81%AB-%E9%AB%98%E5%B1%A4%E5%86%92%E6%BF%83%E7%85%99%E7%AB%84%E7%83%88%E7%84%B0",
-    "timestamp": "2026-12-26T10:45:43.184Z",
     "strategy": ".content-card__main"
   }
 ];
