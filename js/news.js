@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T02:33:45.022Z
+// Last updated: 2026-12-26T02:45:13.570Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕夜元朗村屋遭撬門爆竊　住戶損失$13萬珠寶及現金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213417936262270976056283.jpeg/DA5WiLV28mR5VA6vXeTkrAE_qAoNcC8aoJwLcaCcC3E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425932/%E8%81%96%E8%AA%95%E5%A4%9C%E5%85%83%E6%9C%97%E6%9D%91%E5%B1%8B%E9%81%AD%E6%92%AC%E9%96%80%E7%88%86%E7%AB%8A-%E4%BD%8F%E6%88%B6%E6%90%8D%E5%A4%B1-13%E8%90%AC%E7%8F%A0%E5%AF%B6%E5%8F%8A%E7%8F%BE%E9%87%91",
+    "timestamp": "2026-12-26T02:45:13.570Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北上買家電入港恐犯法？消委會提示：重犯最高罰款10萬元　囚半年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213324883392466944612380.jpeg/wRwYjmoUNBQe_Co9nqTk-LSLIU-29U-uf-KKSX_iikk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425919/%E6%97%A5%E6%9C%AC%E5%85%A5%E5%86%AC%E6%9C%80%E5%BC%B7%E5%AF%92%E6%B5%81-21%E9%83%BD%E9%81%93%E5%BA%9C%E7%B8%A3%E6%96%99%E7%8F%BE%E8%AD%A6%E5%A0%B1%E7%B4%9A%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC%E4%BB%8A%E5%8D%88%E5%BE%8C%E6%88%96%E9%A3%84%E9%9B%AA",
     "timestamp": "2026-12-25T19:58:58.091Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本入冬最強寒流　21都道府縣料現警報級大雪　東京今午後或飄雪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213324883392466944612380.jpeg/wRwYjmoUNBQe_Co9nqTk-LSLIU-29U-uf-KKSX_iikk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425919/%E6%97%A5%E6%9C%AC%E5%85%A5%E5%86%AC%E6%9C%80%E5%BC%B7%E5%AF%92%E6%B5%81-21%E9%83%BD%E9%81%93%E5%BA%9C%E7%B8%A3%E6%96%99%E7%8F%BE%E8%AD%A6%E5%A0%B1%E7%B4%9A%E5%A4%A7%E9%9B%AA-%E6%9D%B1%E4%BA%AC%E4%BB%8A%E5%8D%88%E5%BE%8C%E6%88%96%E9%A3%84%E9%9B%AA",
-    "timestamp": "2026-12-25T19:45:03.766Z",
     "strategy": ".content-card__main"
   }
 ];
