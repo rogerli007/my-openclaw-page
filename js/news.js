@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-25T23:59:07.203Z
+// Last updated: 2026-12-26T01:04:06.220Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "今年過得不好　不代表你做得不好｜蔚觀全局",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209830326734426112614950.jpeg/ZSXu5fVDUpiyViEHNeRUG3wSScin6YtbA8DTZgPA02Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60421977/%E4%BB%8A%E5%B9%B4%E9%81%8E%E5%BE%97%E4%B8%8D%E5%A5%BD-%E4%B8%8D%E4%BB%A3%E8%A1%A8%E4%BD%A0%E5%81%9A%E5%BE%97%E4%B8%8D%E5%A5%BD-%E8%94%9A%E8%A7%80%E5%85%A8%E5%B1%80",
+    "timestamp": "2026-12-26T01:04:06.220Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "每日飲食限時縮至9小時　美國研究：或能改善長者記憶與認知表現",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022129374433280361897.jpeg/YJ2XUPU9weo4YiD2qUfkC-I09NKkXsToh1haIIdYWiA",
     "url": "https://www.hk01.com/01TV/60423785/%E6%B2%88%E9%9C%87%E8%BB%92%E8%AB%87%E8%88%87%E9%99%B3%E6%AC%A3%E5%A6%8D%E7%9B%B8%E8%99%95-%E5%AD%B8%E6%9C%83%E6%94%BE%E9%AC%86%E6%94%BE%E4%B8%8B%E4%B8%80%E4%BA%9B%E6%9D%B1%E8%A5%BF",
     "timestamp": "2026-12-25T18:45:16.413Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沈震軒談與陳欣妍相處：學會放鬆放下一些東西",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1211022129374433280361897.jpeg/YJ2XUPU9weo4YiD2qUfkC-I09NKkXsToh1haIIdYWiA",
-    "url": "https://www.hk01.com/01TV/60423785/%E6%B2%88%E9%9C%87%E8%BB%92%E8%AB%87%E8%88%87%E9%99%B3%E6%AC%A3%E5%A6%8D%E7%9B%B8%E8%99%95-%E5%AD%B8%E6%9C%83%E6%94%BE%E9%AC%86%E6%94%BE%E4%B8%8B%E4%B8%80%E4%BA%9B%E6%9D%B1%E8%A5%BF",
-    "timestamp": "2026-12-25T18:20:54.975Z",
     "strategy": ".content-card__main"
   }
 ];
