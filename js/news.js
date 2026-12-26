@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T20:29:49.375Z
+// Last updated: 2026-12-26T20:59:04.153Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213704455904563200958207.png/t8kq5TJz3Q3TfZsQ_FIUJo_-Cd_8XsRoxXoOqMV6Dqg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426137/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%87%B4%E5%A4%A7%E9%87%8F%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88%E6%88%96%E5%BB%B6%E8%AA%A4-%E6%95%B8%E7%99%BE%E4%B9%98%E5%AE%A2%E9%80%9A%E5%AE%B5%E6%BB%AF%E7%95%99%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
+    "timestamp": "2026-12-26T20:59:04.153Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213616302262849536427310.jpeg/rJsiyA8A1lImUKFUDoZd0-YLtbI94n9ETJ9e_UyfXv0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426117/95%E6%AD%B2%E6%96%B9%E5%A4%AA%E6%96%B9%E4%BB%BB%E5%88%A9%E8%8E%8E%E7%B2%BE%E7%A5%9E%E5%A5%95%E5%A5%95%E6%8B%8D%E7%89%87%E8%B3%80%E8%81%96%E8%AA%95-%E9%A0%90%E5%91%8A%E9%87%8D%E5%87%BA%E6%B1%9F%E6%B9%96%E7%B6%B2%E4%B8%8A%E6%95%99%E7%85%AE%E9%A4%B8",
     "timestamp": "2026-12-26T14:18:04.802Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "81歲塔摩利突宣布卸任《Music Station》　主持40年創健力士紀錄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213604371120525312869173.jpeg/RoLxSDahzqpHi-gLT9Dg0ArMFTKEvUhjK3zHnit8x54?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426106/81%E6%AD%B2%E5%A1%94%E6%91%A9%E5%88%A9%E7%AA%81%E5%AE%A3%E5%B8%83%E5%8D%B8%E4%BB%BB-music-station-%E4%B8%BB%E6%8C%8140%E5%B9%B4%E5%89%B5%E5%81%A5%E5%8A%9B%E5%A3%AB%E7%B4%80%E9%8C%84",
-    "timestamp": "2026-12-26T13:59:18.050Z",
     "strategy": ".content-card__main"
   }
 ];
