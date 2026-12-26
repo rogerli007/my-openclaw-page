@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T12:00:42.891Z
+// Last updated: 2026-12-26T12:22:05.952Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "黃曉明自爆因「鬧太套」患抑鬱兩年　一度想輕生：有點想跳下去",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213569130737700864162948.jpeg/HNHi050uzNshQGDEooG6_KDkSWveAPr7AnuaPgJ7mj4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426068/%E9%BB%83%E6%9B%89%E6%98%8E%E5%9B%A0-%E9%AC%A7%E5%A4%AA%E5%A5%97-%E9%99%B7%E6%8A%91%E9%AC%B1%E6%9B%BE%E6%83%B3%E8%BC%95%E7%94%9F-%E8%87%AA%E7%88%86-%E8%A6%BA%E5%BE%97%E9%80%A3%E7%8B%97%E9%83%BD%E5%9C%A8%E5%98%B2%E7%AC%91%E6%88%91",
+    "timestamp": "2026-12-26T12:22:05.952Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕氣溫急降　香港迪士尼$79毛氈成救命稻草遭瘋搶　日售3千多條",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213489568754438144458236.jpeg/uK860CRVL-DCY7SPwIEAHwOcDhWRewhkawhaPWsIWj0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60425983/%E6%B9%96%E5%8D%9722%E6%AD%B2%E5%A5%B3%E6%95%99%E5%B8%AB%E5%BB%81%E6%89%80%E7%87%92%E7%82%AD%E4%BA%A1-%E6%AF%8D%E7%96%91%E9%81%AD%E8%81%B7%E5%A0%B4%E6%AC%BA%E5%87%8C%E7%9B%BC%E6%9F%A5%E6%B8%85%E7%9C%9F%E7%9B%B8-%E6%A0%A1%E6%96%B9%E5%90%A6%E8%AA%8D",
     "timestamp": "2026-12-26T05:58:57.666Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕天氣｜明早跌至9度高地或結冰　天文台料除夕回暖至最高23度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213384002698743808037821.jpeg/Yzgm5zund9z8mu7dW7XnqP9rDZ1IoVJ9uuC34JDgt-A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60425973/%E8%81%96%E8%AA%95%E5%A4%A9%E6%B0%A3-%E6%98%8E%E6%97%A9%E8%B7%8C%E8%87%B39%E5%BA%A6%E9%AB%98%E5%9C%B0%E6%88%96%E7%B5%90%E5%86%B0-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E9%99%A4%E5%A4%95%E5%9B%9E%E6%9A%96%E8%87%B3%E6%9C%80%E9%AB%9823%E5%BA%A6",
-    "timestamp": "2026-12-26T05:29:46.493Z",
     "strategy": ".content-card__main"
   }
 ];
