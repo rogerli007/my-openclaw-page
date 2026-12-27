@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T05:59:00.751Z
+// Last updated: 2026-12-27T06:24:47.080Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華演唱會丨林俊傑未企穩升降台突急降　華仔緊拖防跌當場黑面",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213853993038516224206713.png/varilpTXZpOddNKZtfuMrfK4xGC9xt_8Zk02DWZNNg0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426200/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E6%9E%97%E4%BF%8A%E5%82%91%E6%9C%AA%E4%BC%81%E7%A9%A9%E5%8D%87%E9%99%8D%E5%8F%B0%E7%AA%81%E6%80%A5%E9%99%8D-%E8%8F%AF%E4%BB%94%E7%B7%8A%E6%8B%96%E9%98%B2%E8%B7%8C%E7%95%B6%E5%A0%B4%E9%BB%91%E9%9D%A2",
+    "timestamp": "2026-12-27T06:24:47.080Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211110849498845184219437.jpeg/I-AdUuUnudaN1loWOpOXwGuAeAAilhSE5K6NxeSujcU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426143/%E4%B8%AD%E7%92%B0%E8%A1%97%E9%A0%AD%E6%83%85%E4%BE%B6%E5%AC%89%E6%88%B2%E5%A5%B3%E6%96%B9%E7%AA%81%E5%97%8C%E6%95%91%E5%91%BD-%E7%94%B7%E5%AD%90%E4%BB%8B%E5%85%A5%E9%81%AD%E5%92%AC%E5%82%B7-29%E6%AD%B2%E7%94%B7%E5%8F%8B%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-27T00:35:49.467Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜侯城主場1：1逼和利物浦　曼城作客2：1勝紐卡素",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213754658481246208830169.jpeg/jP-9ySC1QdMYuYn32E2vCaMSPOCegbJXpwe5IqcHuSI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426142/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E5%88%A9%E7%89%A9%E6%B5%A6-%E6%9B%BC%E5%9F%8E%E4%BD%9C%E5%AE%A22-1%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0",
-    "timestamp": "2026-12-26T23:58:53.029Z",
     "strategy": ".content-card__main"
   }
 ];
