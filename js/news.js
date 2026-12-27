@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T11:29:56.823Z
+// Last updated: 2026-12-27T11:45:03.868Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "擁抱超20秒能帶來幸福？研究揭每日擁抱7大身心奇效　可瞬間減壓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212442844199915520975246.jpeg/5IVWAsgxY59RjRMX_um8dpZ0xs3usiNIO-_FUDvvxVA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60425106/%E6%93%81%E6%8A%B1%E8%B6%8520%E7%A7%92%E8%83%BD%E5%B8%B6%E4%BE%86%E5%B9%B8%E7%A6%8F-%E7%A0%94%E7%A9%B6%E6%8F%AD%E6%AF%8F%E6%97%A5%E6%93%81%E6%8A%B17%E5%A4%A7%E8%BA%AB%E5%BF%83%E5%A5%87%E6%95%88-%E5%8F%AF%E7%9E%AC%E9%96%93%E6%B8%9B%E5%A3%93",
+    "timestamp": "2026-12-27T11:45:03.868Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "哥倫比亞總統下令削官僚40%　效仿阿根廷總統「電鋸」模式",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205231876151709696259076.jpeg/4v3TJQ4EcVEm7lMaqzGuhg0xUuN1jMYRR1239mJdt_Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426198/%E8%81%96%E8%AA%95%E9%95%B7%E5%81%87-%E6%88%AA%E8%87%B3%E6%97%A9%E4%B8%8A%E5%8D%81%E6%99%8218%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%81%8E%E9%97%9C-%E6%A9%9F%E5%A0%B4-%E7%9A%87%E5%B4%97-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E6%9C%80%E7%B9%81%E5%BF%99",
     "timestamp": "2026-12-27T05:45:15.327Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "粵京津多家電訊商關閉境外來電短信　附廣東移動等重新開通方法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213843536651227136270983.jpeg/gg2O32Op5Ax-Y_E7vXsAPbAaQ_ztaajAVFPEtFRTxLQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426187/%E7%B2%B5%E4%BA%AC%E6%B4%A5%E5%A4%9A%E5%AE%B6%E9%9B%BB%E8%A8%8A%E5%95%86%E9%97%9C%E9%96%89%E5%A2%83%E5%A4%96%E4%BE%86%E9%9B%BB%E7%9F%AD%E4%BF%A1-%E9%99%84%E5%BB%A3%E6%9D%B1%E7%A7%BB%E5%8B%95%E7%AD%89%E9%87%8D%E6%96%B0%E9%96%8B%E9%80%9A%E6%96%B9%E6%B3%95",
-    "timestamp": "2026-12-27T05:29:44.256Z",
     "strategy": ".content-card__main"
   }
 ];
