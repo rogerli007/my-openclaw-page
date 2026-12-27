@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T10:59:08.691Z
+// Last updated: 2026-12-27T11:18:04.883Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "秀茂坪邨48歲婦疑食麵期間鯁喉　一度昏迷　送院後恢復清醒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208647873336446976862704.jpeg/g9hA458-j7JZvh8Yw_foLnVwLO0tJowvZfNVUWXzVVE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426276/%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A848%E6%AD%B2%E5%A9%A6%E7%96%91%E9%A3%9F%E9%BA%B5%E6%9C%9F%E9%96%93%E9%AF%81%E5%96%89-%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E5%BE%8C%E6%81%A2%E5%BE%A9%E6%B8%85%E9%86%92",
+    "timestamp": "2026-12-27T11:18:04.883Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "元朗大棠紅葉2026直擊｜楓香林葉開始紅　8.8度寒流無礙賞楓人潮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213843536651227136270983.jpeg/gg2O32Op5Ax-Y_E7vXsAPbAaQ_ztaajAVFPEtFRTxLQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426187/%E7%B2%B5%E4%BA%AC%E6%B4%A5%E5%A4%9A%E5%AE%B6%E9%9B%BB%E8%A8%8A%E5%95%86%E9%97%9C%E9%96%89%E5%A2%83%E5%A4%96%E4%BE%86%E9%9B%BB%E7%9F%AD%E4%BF%A1-%E9%99%84%E5%BB%A3%E6%9D%B1%E7%A7%BB%E5%8B%95%E7%AD%89%E9%87%8D%E6%96%B0%E9%96%8B%E9%80%9A%E6%96%B9%E6%B3%95",
     "timestamp": "2026-12-27T05:19:07.067Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "朱邦復辭世中文電腦之父享年89歲｜倉頡輸入法陪香港人打字半世紀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213837637748527104419570.jpeg/7Jgs1_fJQ5vK8Ezw-56HJhkMSpnc2B0_Dz6C_w8-gv8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426181/%E6%9C%B1%E9%82%A6%E5%BE%A9%E8%BE%AD%E4%B8%96%E4%B8%AD%E6%96%87%E9%9B%BB%E8%85%A6%E4%B9%8B%E7%88%B6%E4%BA%AB%E5%B9%B489%E6%AD%B2-%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95%E9%99%AA%E9%A6%99%E6%B8%AF%E4%BA%BA%E6%89%93%E5%AD%97%E5%8D%8A%E4%B8%96%E7%B4%80",
-    "timestamp": "2026-12-27T04:59:06.623Z",
     "strategy": ".content-card__main"
   }
 ];
