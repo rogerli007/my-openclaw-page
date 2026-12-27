@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T15:29:29.292Z
+// Last updated: 2026-12-27T15:44:48.747Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "王敏奕演技獲讚是90後女演員頭兩位　林盛斌激讚冇瑕疵：未來視后",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213928627415027712793458.jpeg/kMCe879c5jF_-tUc1ZlCBxlHI_Sw4umuz42JQM-NiUA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426270/%E7%8E%8B%E6%95%8F%E5%A5%95%E6%BC%94%E6%8A%80%E7%8D%B2%E8%AE%9A%E6%98%AF90%E5%BE%8C%E5%A5%B3%E6%BC%94%E5%93%A1%E9%A0%AD%E5%85%A9%E4%BD%8D-%E6%9E%97%E7%9B%9B%E6%96%8C%E6%BF%80%E8%AE%9A%E5%86%87%E7%91%95%E7%96%B5-%E6%9C%AA%E4%BE%86%E8%A6%96%E5%90%8E",
+    "timestamp": "2026-12-27T15:44:48.747Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跑馬地遊樂場更衣室提早鎖門　女子無法取物險露宿　康文署致歉",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213919166763896832061849.png/wP5qNnkw9JSTbZUvD6Hca3lhhVabA2okxmUVFsZlFRY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426263/%E6%9E%97%E6%B5%B7%E5%B3%B08-8%E5%BA%A6%E4%BD%8E%E6%BA%AB%E8%B7%9115k%E5%86%8D%E6%B8%B8%E5%86%AC%E6%B3%B3-%E5%B0%87%E8%BF%8E60%E6%AD%B2%E9%AB%94%E8%83%BD%E4%B9%8B%E5%B7%94-%E5%94%94%E4%BF%82%E5%A5%BD%E5%87%8D%E5%92%8B%E5%98%9B",
     "timestamp": "2026-12-27T10:29:43.608Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寒流襲台｜4日有228人心肺功能停止送院　醫生：致命的是瞬間溫差",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213917840520777728239418.png/uCABK01U0GlIspy9AehhCxp7k1TZcQvtl81WdZfNVnU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60426266/%E5%AF%92%E6%B5%81%E8%A5%B2%E5%8F%B0-4%E6%97%A5%E6%9C%89228%E4%BA%BA%E5%BF%83%E8%82%BA%E5%8A%9F%E8%83%BD%E5%81%9C%E6%AD%A2%E9%80%81%E9%99%A2-%E9%86%AB%E7%94%9F-%E8%87%B4%E5%91%BD%E7%9A%84%E6%98%AF%E7%9E%AC%E9%96%93%E6%BA%AB%E5%B7%AE",
-    "timestamp": "2026-12-27T10:18:09.993Z",
     "strategy": ".content-card__main"
   }
 ];
