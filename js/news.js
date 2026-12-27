@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T21:17:46.690Z
+// Last updated: 2026-12-27T21:29:36.105Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜榜首阿仙奴作客遭逼和1：1　水晶宮排尾二",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214081063920340992940631.jpeg/hI96wpxD0vasCugk3h7yV6Fc_SIASr3NYzrOXmM6zl4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426326/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E9%A6%96%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E9%80%BC%E5%92%8C1-1-%E6%B0%B4%E6%99%B6%E5%AE%AE%E6%8E%92%E5%B0%BE%E4%BA%8C",
+    "timestamp": "2026-12-27T21:29:36.105Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜榜首阿仙奴作客遭逼和1：1　水晶宮排尾二",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260809/1163196223495344128276045.jpeg/iUOOfNsNb0pXej5UO9Vb3qvoUa-nvDSfntm_JITZvyQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426296/%E8%B7%91%E9%A6%AC%E5%9C%B0%E9%81%8A%E6%A8%82%E5%A0%B4%E6%9B%B4%E8%A1%A3%E5%AE%A4%E6%8F%90%E6%97%A9%E9%8E%96%E9%96%80-%E5%A5%B3%E5%AD%90%E7%84%A1%E6%B3%95%E5%8F%96%E7%89%A9%E9%9A%AA%E9%9C%B2%E5%AE%BF-%E5%BA%B7%E6%96%87%E7%BD%B2%E8%87%B4%E6%AD%89",
     "timestamp": "2026-12-27T15:29:29.292Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "山東女拾獲¥2.7萬華為三摺機稱損壞已丟棄！涉重大過失法判賠¥1萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213812747188310016034281.png/MBgJPWvnx882IDVZFgOENfmC2bRfRf86IEjWsCBI1rA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426119/%E5%B1%B1%E6%9D%B1%E5%A5%B3%E6%8B%BE%E7%8D%B2-2-7%E8%90%AC%E8%8F%AF%E7%82%BA%E4%B8%89%E6%91%BA%E6%A9%9F%E7%A8%B1%E6%90%8D%E5%A3%9E%E5%B7%B2%E4%B8%9F%E6%A3%84-%E6%B6%89%E9%87%8D%E5%A4%A7%E9%81%8E%E5%A4%B1%E6%B3%95%E5%88%A4%E8%B3%A0-1%E8%90%AC",
-    "timestamp": "2026-12-27T15:17:45.761Z",
     "strategy": ".content-card__main"
   }
 ];
