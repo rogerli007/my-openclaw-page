@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T04:45:09.800Z
+// Last updated: 2026-12-27T04:59:06.623Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "朱邦復辭世中文電腦之父享年89歲｜倉頡輸入法陪香港人打字半世紀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213837637748527104419570.jpeg/7Jgs1_fJQ5vK8Ezw-56HJhkMSpnc2B0_Dz6C_w8-gv8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426181/%E6%9C%B1%E9%82%A6%E5%BE%A9%E8%BE%AD%E4%B8%96%E4%B8%AD%E6%96%87%E9%9B%BB%E8%85%A6%E4%B9%8B%E7%88%B6%E4%BA%AB%E5%B9%B489%E6%AD%B2-%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95%E9%99%AA%E9%A6%99%E6%B8%AF%E4%BA%BA%E6%89%93%E5%AD%97%E5%8D%8A%E4%B8%96%E7%B4%80",
+    "timestamp": "2026-12-27T04:59:06.623Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "譚俊彥任祉妍一家四口北京歡度聖誕　兩姊弟就讀私立名校品學兼優",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187946064368373760197604.jpeg/kIcNz8yO4rQYq6luvGZ2iuhCkf5ok7Mljtsb9o7bG_Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426139/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E4%BF%84%E8%BB%8D%E4%BB%A5%E6%9C%9D%E9%AE%AE%E8%A3%BD%E5%B0%8E%E5%BD%88%E8%A5%B2%E5%9F%BA%E8%BC%94%E8%83%BD%E6%BA%90%E5%9F%BA%E5%BB%BA-%E6%93%AC%E5%86%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%94%BB%E6%93%8A",
     "timestamp": "2026-12-26T22:29:36.647Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澤連斯基：俄軍以朝鮮製導彈襲基輔能源基建　擬再發動大規模攻擊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187946064368373760197604.jpeg/kIcNz8yO4rQYq6luvGZ2iuhCkf5ok7Mljtsb9o7bG_Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426139/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E4%BF%84%E8%BB%8D%E4%BB%A5%E6%9C%9D%E9%AE%AE%E8%A3%BD%E5%B0%8E%E5%BD%88%E8%A5%B2%E5%9F%BA%E8%BC%94%E8%83%BD%E6%BA%90%E5%9F%BA%E5%BB%BA-%E6%93%AC%E5%86%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%94%BB%E6%93%8A",
-    "timestamp": "2026-12-26T21:58:55.779Z",
     "strategy": ".content-card__main"
   }
 ];
