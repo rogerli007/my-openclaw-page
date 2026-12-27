@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T02:35:57.473Z
+// Last updated: 2026-12-27T02:59:00.957Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "高盛︰今年存儲晶片價格已暴漲300%　預計2028年轉跌︱投行觀點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230523/737687183598555136875314.jpeg/KJiMkJmFqBdCiHGZY73uiTsmKuIkh8nG1kAT2dZAE9k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426157/%E9%AB%98%E7%9B%9B-%E4%BB%8A%E5%B9%B4%E5%AD%98%E5%84%B2%E6%99%B6%E7%89%87%E5%83%B9%E6%A0%BC%E5%B7%B2%E6%9A%B4%E6%BC%B2300-%E9%A0%90%E8%A8%882028%E5%B9%B4%E8%BD%89%E8%B7%8C-%E6%8A%95%E8%A1%8C%E8%A7%80%E9%BB%9E",
+    "timestamp": "2026-12-27T02:59:00.957Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "AV女優橫宮七海傳死訊3年大逆轉　報喪人改口坦承揭假死退圈原因",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426136/%E4%B8%AD%E7%92%B0%E5%95%86%E5%BB%88%E6%9C%83%E6%89%80%E7%96%91%E9%81%AD%E7%88%86%E7%AB%8A-%E8%81%B7%E5%93%A1%E6%8F%AD%E9%9B%AA%E8%8C%84%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B-%E9%87%8D%E6%A1%88%E7%B5%84%E8%BF%BD%E7%B7%9D4%E8%87%B35%E7%94%B7",
     "timestamp": "2026-12-26T19:44:56.672Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁小時候把西瓜掉進井裡 遭媽咪責備",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518444733927424081932.jpeg/MntytEnaXcMYdbYgDr-t-S4aq--X-oOI4fHUA-Hx1AM",
-    "url": "https://www.hk01.com/01TV/60426019/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%B0%8F%E6%99%82%E5%80%99%E6%8A%8A%E8%A5%BF%E7%93%9C%E6%8E%89%E9%80%B2%E4%BA%95%E8%A3%A1-%E9%81%AD%E5%AA%BD%E5%92%AA%E8%B2%AC%E5%82%99",
-    "timestamp": "2026-12-26T19:16:58.970Z",
     "strategy": ".content-card__main"
   }
 ];
