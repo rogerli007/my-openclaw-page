@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T14:59:02.334Z
+// Last updated: 2026-12-27T15:17:45.761Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "山東女拾獲¥2.7萬華為三摺機稱損壞已丟棄！涉重大過失法判賠¥1萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213812747188310016034281.png/MBgJPWvnx882IDVZFgOENfmC2bRfRf86IEjWsCBI1rA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426119/%E5%B1%B1%E6%9D%B1%E5%A5%B3%E6%8B%BE%E7%8D%B2-2-7%E8%90%AC%E8%8F%AF%E7%82%BA%E4%B8%89%E6%91%BA%E6%A9%9F%E7%A8%B1%E6%90%8D%E5%A3%9E%E5%B7%B2%E4%B8%9F%E6%A3%84-%E6%B6%89%E9%87%8D%E5%A4%A7%E9%81%8E%E5%A4%B1%E6%B3%95%E5%88%A4%E8%B3%A0-1%E8%90%AC",
+    "timestamp": "2026-12-27T15:17:45.761Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新蒲崗公司被指虐畜　店方澄清誤會正為狗換大籠　承諾善待天竺鼠",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213883161059004416832196.jpeg/2nlwzZhpQV23Hx8mP8Q66uFdqNp8Xo5g-Cq4BPgquAQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426217/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E4%BD%9C%E5%AE%A2%E4%BE%AF%E5%9F%8E%E5%A4%B1%E5%88%86-%E7%90%83%E8%AD%89%E9%9B%A2%E5%A5%87%E5%88%A4%E6%B1%BA%E7%B4%85%E8%BB%8D%E5%8D%B3%E5%A4%B1%E7%90%83%E4%BC%8A%E6%8B%89%E5%A5%A7%E6%8B%BF%E7%82%AE%E8%BD%9F",
     "timestamp": "2026-12-27T09:58:58.770Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大埔半馬2026｜3000人沿吐露港林村河跑步　體育會冀明年擴大規模",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213910403705737216964102.jpeg/St0xsiJlw4d4CNvOKWMmLHYlgdlm-2oM9Z9y5vWfcuY?v=w1920r16_9",
-    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60426257/%E5%A4%A7%E5%9F%94%E5%8D%8A%E9%A6%AC2026-3000%E4%BA%BA%E6%B2%BF%E5%90%90%E9%9C%B2%E6%B8%AF%E6%9E%97%E6%9D%91%E6%B2%B3%E8%B7%91%E6%AD%A5-%E9%AB%94%E8%82%B2%E6%9C%83%E5%86%80%E6%98%8E%E5%B9%B4%E6%93%B4%E5%A4%A7%E8%A6%8F%E6%A8%A1",
-    "timestamp": "2026-12-27T09:45:06.427Z",
     "strategy": ".content-card__main"
   }
 ];
