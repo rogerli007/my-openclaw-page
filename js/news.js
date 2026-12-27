@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T20:29:32.917Z
+// Last updated: 2026-12-27T20:44:52.716Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁16歲誤打誤撞選《電視小姐》：純粹去玩沒鬥心",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531465929723904798140.jpeg/9WjvXpCDCOADyvIRnahCJXk7nH2S9r-rUyC9cVMgvXE",
+    "url": "https://www.hk01.com/01TV/60426032/%E5%A7%9A%E6%AD%A3%E8%8F%8116%E6%AD%B2%E8%AA%A4%E6%89%93%E8%AA%A4%E6%92%9E%E9%81%B8-%E9%9B%BB%E8%A6%96%E5%B0%8F%E5%A7%90-%E7%B4%94%E7%B2%B9%E5%8E%BB%E7%8E%A9%E6%B2%92%E9%AC%A5%E5%BF%83",
+    "timestamp": "2026-12-27T20:44:52.716Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁16歲誤打誤撞選《電視小姐》：純粹去玩沒鬥心",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213988061264744448091756.jpeg/vcSzSH944aK2AaP_xATVlB0ALlN8RYweWbXRZlm10WY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426299/%E6%96%B0%E8%92%B2%E5%B4%97%E5%85%AC%E5%8F%B8%E8%A2%AB%E6%8C%87%E8%99%90%E7%95%9C-%E5%BA%97%E6%96%B9%E6%BE%84%E6%B8%85%E8%AA%A4%E6%9C%83%E6%AD%A3%E7%82%BA%E7%8B%97%E6%8F%9B%E5%A4%A7%E7%B1%A0-%E6%89%BF%E8%AB%BE%E5%96%84%E5%BE%85%E5%A4%A9%E7%AB%BA%E9%BC%A0",
     "timestamp": "2026-12-27T14:59:02.334Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葛飾北齋《神奈川沖浪裏》拍賣2,743萬歐元　創日版畫紀錄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213984123757006848973158.jpeg/SA4iAzoec4pMTmMZIwIZI1FFdkC1hNKVUTH2dlEx9nY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426297/%E8%91%9B%E9%A3%BE%E5%8C%97%E9%BD%8B-%E7%A5%9E%E5%A5%88%E5%B7%9D%E6%B2%96%E6%B5%AA%E8%A3%8F-%E6%8B%8D%E8%B3%A32-743%E8%90%AC%E6%AD%90%E5%85%83-%E5%89%B5%E6%97%A5%E7%89%88%E7%95%AB%E7%B4%80%E9%8C%84",
-    "timestamp": "2026-12-27T14:29:34.241Z",
     "strategy": ".content-card__main"
   }
 ];
