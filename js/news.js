@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T08:45:03.604Z
+// Last updated: 2026-12-27T08:59:02.511Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "尖沙咀墮樓｜死者為AI公司創辦人曾獲華人傑青　疑投資蝕過億尋短",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213888583610404864139520.jpeg/dI_-AJggai8uuHHyo4fmNGW9L7YSnUEygovNqIKLzag?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426229/%E5%B0%96%E6%B2%99%E5%92%80%E5%A2%AE%E6%A8%93-%E6%AD%BB%E8%80%85%E7%82%BAai%E5%85%AC%E5%8F%B8%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%9B%BE%E7%8D%B2%E8%8F%AF%E4%BA%BA%E5%82%91%E9%9D%92-%E7%96%91%E6%8A%95%E8%B3%87%E8%9D%95%E9%81%8E%E5%84%84%E5%B0%8B%E7%9F%AD",
+    "timestamp": "2026-12-27T08:59:02.511Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "宋祖兒改名孫凡清復出《新聊齋》　演「樹妖姥姥」退場哭戲獲激讚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230523/737687183598555136875314.jpeg/KJiMkJmFqBdCiHGZY73uiTsmKuIkh8nG1kAT2dZAE9k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426157/%E9%AB%98%E7%9B%9B-%E4%BB%8A%E5%B9%B4%E5%AD%98%E5%84%B2%E6%99%B6%E7%89%87%E5%83%B9%E6%A0%BC%E5%B7%B2%E6%9A%B4%E6%BC%B2300-%E9%A0%90%E8%A8%882028%E5%B9%B4%E8%BD%89%E8%B7%8C-%E6%8A%95%E8%A1%8C%E8%A7%80%E9%BB%9E",
     "timestamp": "2026-12-27T02:59:00.957Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "AV女優橫宮七海傳死訊3年大逆轉　報喪人改口坦承揭假死退圈原因",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213797196273553408190827.png/t0a4GEstlqY9mK1lS0TXEnJZssplo3F6HIalUByGpVA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60426153/av%E5%A5%B3%E5%84%AA%E6%A9%AB%E5%AE%AE%E4%B8%83%E6%B5%B7%E5%82%B3%E6%AD%BB%E8%A8%8A3%E5%B9%B4%E5%A4%A7%E9%80%86%E8%BD%89-%E5%A0%B1%E5%96%AA%E4%BA%BA%E6%94%B9%E5%8F%A3%E5%9D%A6%E6%89%BF%E6%8F%AD%E5%81%87%E6%AD%BB%E9%80%80%E5%9C%88%E5%8E%9F%E5%9B%A0",
-    "timestamp": "2026-12-27T02:35:57.473Z",
     "strategy": ".content-card__main"
   }
 ];
