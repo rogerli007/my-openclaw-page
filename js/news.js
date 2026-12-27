@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T18:45:07.854Z
+// Last updated: 2026-12-27T18:59:11.205Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯2：0贏諾定咸森林　脫離降班區",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214046514389716992493256.jpeg/K4b2xi4BunqWe4qqDcpmXhxdFlrz0Pcg0lX-MdJV_jE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426320/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-0%E8%B4%8F%E8%AB%BE%E5%AE%9A%E5%92%B8%E6%A3%AE%E6%9E%97-%E8%84%AB%E9%9B%A2%E9%99%8D%E7%8F%AD%E5%8D%80",
+    "timestamp": "2026-12-27T18:59:11.205Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬來西亞原副首相扎希德：遵元首諭令率國陣所有正副部長重返內閣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426292/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-27%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
     "timestamp": "2026-12-27T13:29:36.636Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩結果｜今期12.27頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426292/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-27%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
-    "timestamp": "2026-12-27T13:17:48.292Z",
     "strategy": ".content-card__main"
   }
 ];
