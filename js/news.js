@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T22:18:07.664Z
+// Last updated: 2026-12-27T22:29:32.251Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：不會簽署AI晶片管制法案　因將嚴重損害美中關係",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426334/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E6%9C%83%E7%B0%BD%E7%BD%B2ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%9B%A0%E5%B0%87%E5%9A%B4%E9%87%8D%E6%90%8D%E5%AE%B3%E7%BE%8E%E4%B8%AD%E9%97%9C%E4%BF%82",
+    "timestamp": "2026-12-27T22:29:32.251Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英國Vodafone曾遭網絡攻擊　部份客戶資料外泄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214011794226417664095861.png/td90mUN8EPd4GlQcxxeBmMlrTMyHltoFd6hnvneoZ74?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426313/%E4%B8%8A%E6%B5%B7%E5%8B%95%E6%BC%AB%E5%B1%95%E5%82%B7%E4%BA%BA%E6%A1%88-%E6%BC%AB%E7%95%AB%E5%AE%B6%E9%81%AD%E7%BE%8E%E5%B7%A5%E5%88%80%E5%89%B2%E5%82%B7-16%E6%AD%B2%E5%B0%91%E5%A5%B3%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-27T16:44:59.563Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "油牆假期｜趙羅尼同阿霞嘴咀賣關子  世上得4人知：拍時候清晒場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214009978931646464503671.jpeg/PkZ_URFHkpm2Lj_BaztQ0O2bQ0VqFasU6yo2rc4qNq0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426312/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E8%B6%99%E7%BE%85%E5%B0%BC%E5%90%8C%E9%98%BF%E9%9C%9E%E5%98%B4%E5%92%80%E8%B3%A3%E9%97%9C%E5%AD%90-%E4%B8%96%E4%B8%8A%E5%BE%974%E4%BA%BA%E7%9F%A5-%E6%8B%8D%E6%99%82%E5%80%99%E6%B8%85%E6%99%92%E5%A0%B4",
-    "timestamp": "2026-12-27T16:19:10.918Z",
     "strategy": ".content-card__main"
   }
 ];
