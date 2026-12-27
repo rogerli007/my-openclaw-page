@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T09:45:06.427Z
+// Last updated: 2026-12-27T09:58:58.770Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超︱利物浦作客侯城失分　球證離奇判決紅軍即失球伊拉奧拿炮轟",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213883161059004416832196.jpeg/2nlwzZhpQV23Hx8mP8Q66uFdqNp8Xo5g-Cq4BPgquAQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426217/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E4%BD%9C%E5%AE%A2%E4%BE%AF%E5%9F%8E%E5%A4%B1%E5%88%86-%E7%90%83%E8%AD%89%E9%9B%A2%E5%A5%87%E5%88%A4%E6%B1%BA%E7%B4%85%E8%BB%8D%E5%8D%B3%E5%A4%B1%E7%90%83%E4%BC%8A%E6%8B%89%E5%A5%A7%E6%8B%BF%E7%82%AE%E8%BD%9F",
+    "timestamp": "2026-12-27T09:58:58.770Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大埔半馬2026｜3000人沿吐露港林村河跑步　體育會冀明年擴大規模",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197609100448370688029156.jpeg/EqJy4cHWBkKrZ0oCiBLAx9FpH96R28A5UEAMu1BADLs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60410112/%E6%9F%93%E9%AB%AE-2026%E7%A7%8B%E5%86%AC%E9%AB%AE%E8%89%B2%E6%8E%A8%E8%96%A6-4%E6%AC%BE%E7%A5%9E%E7%B4%9A%E8%89%B2%E8%AA%BF%E6%90%B6%E7%9C%BC%E9%A1%AF%E7%99%BD-%E6%89%93%E9%80%A0%E6%97%A5%E7%B3%BB%E6%99%82%E5%B0%9A",
     "timestamp": "2026-12-27T03:45:40.921Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕BoxingDay｜訪港內地客增逾倍　外國客多10%　留港過節港人增",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213815648426135552768395.jpeg/kooAJ2KKeUHPfezjbAW5MWjIUQv71ZffgUs5i4FLOYs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426162/%E8%81%96%E8%AA%95boxingday-%E8%A8%AA%E6%B8%AF%E5%85%A7%E5%9C%B0%E5%AE%A2%E5%A2%9E%E9%80%BE%E5%80%8D-%E5%A4%96%E5%9C%8B%E5%AE%A2%E5%A4%9A10-%E7%95%99%E6%B8%AF%E9%81%8E%E7%AF%80%E6%B8%AF%E4%BA%BA%E5%A2%9E",
-    "timestamp": "2026-12-27T03:34:41.140Z",
     "strategy": ".content-card__main"
   }
 ];
