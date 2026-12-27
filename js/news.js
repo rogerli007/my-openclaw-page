@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T22:29:32.251Z
+// Last updated: 2026-12-27T22:59:04.334Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "許惠菁同框大21歲劉浩龍慶聖誕　貼頭親密合照曝光網民驚呼非一般",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213962866428743680725138.jpeg/PWFFzemDx3KtUBcFJ-81K1Q-oPwRmcct1DJ_6tQyf-o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426245/%E8%A8%B1%E6%83%A0%E8%8F%81%E5%90%8C%E6%A1%86%E5%A4%A721%E6%AD%B2%E5%8A%89%E6%B5%A9%E9%BE%8D%E6%85%B6%E8%81%96%E8%AA%95-%E8%B2%BC%E9%A0%AD%E8%A6%AA%E5%AF%86%E5%90%88%E7%85%A7%E6%9B%9D%E5%85%89%E7%B6%B2%E6%B0%91%E9%A9%9A%E5%91%BC%E9%9D%9E%E4%B8%80%E8%88%AC",
+    "timestamp": "2026-12-27T22:59:04.334Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普：不會簽署AI晶片管制法案　因將嚴重損害美中關係",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214011794226417664095861.png/td90mUN8EPd4GlQcxxeBmMlrTMyHltoFd6hnvneoZ74?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426313/%E4%B8%8A%E6%B5%B7%E5%8B%95%E6%BC%AB%E5%B1%95%E5%82%B7%E4%BA%BA%E6%A1%88-%E6%BC%AB%E7%95%AB%E5%AE%B6%E9%81%AD%E7%BE%8E%E5%B7%A5%E5%88%80%E5%89%B2%E5%82%B7-16%E6%AD%B2%E5%B0%91%E5%A5%B3%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-27T16:59:07.753Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "上海動漫展傷人案　漫畫家遭美工刀割傷　16歲少女被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214011794226417664095861.png/td90mUN8EPd4GlQcxxeBmMlrTMyHltoFd6hnvneoZ74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426313/%E4%B8%8A%E6%B5%B7%E5%8B%95%E6%BC%AB%E5%B1%95%E5%82%B7%E4%BA%BA%E6%A1%88-%E6%BC%AB%E7%95%AB%E5%AE%B6%E9%81%AD%E7%BE%8E%E5%B7%A5%E5%88%80%E5%89%B2%E5%82%B7-16%E6%AD%B2%E5%B0%91%E5%A5%B3%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-27T16:44:59.563Z",
     "strategy": ".content-card__main"
   }
 ];
