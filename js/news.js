@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T03:59:02.280Z
+// Last updated: 2026-12-27T04:30:56.875Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "外勞搶飯碗？勞工處長兩原因談餐飲失業率高：資深中廚可考慮轉行",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260827/1169661636752314368163045.jpeg/VajsB6M9SlN_XFv0r9Azjhfq3oGrh4qQRZZ9SWCWfUk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60426176/%E5%A4%96%E5%8B%9E%E6%90%B6%E9%A3%AF%E7%A2%97-%E5%8B%9E%E5%B7%A5%E8%99%95%E9%95%B7%E5%85%A9%E5%8E%9F%E5%9B%A0%E8%AB%87%E9%A4%90%E9%A3%B2%E5%A4%B1%E6%A5%AD%E7%8E%87%E9%AB%98-%E8%B3%87%E6%B7%B1%E4%B8%AD%E5%BB%9A%E5%8F%AF%E8%80%83%E6%85%AE%E8%BD%89%E8%A1%8C",
+    "timestamp": "2026-12-27T04:30:56.875Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳茂波：2027年外圍環境充滿變數　以底線思維管理好風險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213713852827439104382765.jpeg/n-W9M_b_S5LR8xvTwYeGP_aF90xgtWjjag0ucEANLnA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%87%8D%E8%AD%A6%E5%91%8A%E9%9B%99%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
     "timestamp": "2026-12-26T21:17:18.344Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213704455904563200958207.png/t8kq5TJz3Q3TfZsQ_FIUJo_-Cd_8XsRoxXoOqMV6Dqg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426137/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%87%B4%E5%A4%A7%E9%87%8F%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88%E6%88%96%E5%BB%B6%E8%AA%A4-%E6%95%B8%E7%99%BE%E4%B9%98%E5%AE%A2%E9%80%9A%E5%AE%B5%E6%BB%AF%E7%95%99%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
-    "timestamp": "2026-12-26T20:59:04.153Z",
     "strategy": ".content-card__main"
   }
 ];
