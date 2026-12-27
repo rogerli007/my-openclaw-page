@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T11:18:04.883Z
+// Last updated: 2026-12-27T11:29:56.823Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "哥倫比亞總統下令削官僚40%　效仿阿根廷總統「電鋸」模式",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260811/1163675482432999424964703.jpeg/UcQ-eHdqKYu--xuOhTIF1-Bm2hBa5fEQV6cqrlenKq4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426265/%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E7%B8%BD%E7%B5%B1%E4%B8%8B%E4%BB%A4%E5%89%8A%E5%AE%98%E5%83%9A40-%E6%95%88%E4%BB%BF%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%B8%BD%E7%B5%B1-%E9%9B%BB%E9%8B%B8-%E6%A8%A1%E5%BC%8F",
+    "timestamp": "2026-12-27T11:29:56.823Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "秀茂坪邨48歲婦疑食麵期間鯁喉　一度昏迷　送院後恢復清醒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213843536651227136270983.jpeg/gg2O32Op5Ax-Y_E7vXsAPbAaQ_ztaajAVFPEtFRTxLQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426187/%E7%B2%B5%E4%BA%AC%E6%B4%A5%E5%A4%9A%E5%AE%B6%E9%9B%BB%E8%A8%8A%E5%95%86%E9%97%9C%E9%96%89%E5%A2%83%E5%A4%96%E4%BE%86%E9%9B%BB%E7%9F%AD%E4%BF%A1-%E9%99%84%E5%BB%A3%E6%9D%B1%E7%A7%BB%E5%8B%95%E7%AD%89%E9%87%8D%E6%96%B0%E9%96%8B%E9%80%9A%E6%96%B9%E6%B3%95",
     "timestamp": "2026-12-27T05:29:44.256Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "粵京津多家電訊商關閉境外來電短信　附廣東移動等重新開通方法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213843536651227136270983.jpeg/gg2O32Op5Ax-Y_E7vXsAPbAaQ_ztaajAVFPEtFRTxLQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426187/%E7%B2%B5%E4%BA%AC%E6%B4%A5%E5%A4%9A%E5%AE%B6%E9%9B%BB%E8%A8%8A%E5%95%86%E9%97%9C%E9%96%89%E5%A2%83%E5%A4%96%E4%BE%86%E9%9B%BB%E7%9F%AD%E4%BF%A1-%E9%99%84%E5%BB%A3%E6%9D%B1%E7%A7%BB%E5%8B%95%E7%AD%89%E9%87%8D%E6%96%B0%E9%96%8B%E9%80%9A%E6%96%B9%E6%B3%95",
-    "timestamp": "2026-12-27T05:19:07.067Z",
     "strategy": ".content-card__main"
   }
 ];
