@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T05:19:07.067Z
+// Last updated: 2026-12-27T05:29:44.256Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "粵京津多家電訊商關閉境外來電短信　附廣東移動等重新開通方法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213843536651227136270983.jpeg/gg2O32Op5Ax-Y_E7vXsAPbAaQ_ztaajAVFPEtFRTxLQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426187/%E7%B2%B5%E4%BA%AC%E6%B4%A5%E5%A4%9A%E5%AE%B6%E9%9B%BB%E8%A8%8A%E5%95%86%E9%97%9C%E9%96%89%E5%A2%83%E5%A4%96%E4%BE%86%E9%9B%BB%E7%9F%AD%E4%BF%A1-%E9%99%84%E5%BB%A3%E6%9D%B1%E7%A7%BB%E5%8B%95%E7%AD%89%E9%87%8D%E6%96%B0%E9%96%8B%E9%80%9A%E6%96%B9%E6%B3%95",
+    "timestamp": "2026-12-27T05:29:44.256Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "粵京津多家電訊商關閉境外來電短信　附廣東移動等重新開通方法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213743761461350400135647.jpeg/xj-LxONDEsborBljDRLgNFurnrgEc_l-JBFL7SQRS-0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426140/%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E5%85%87%E6%AE%BA%E6%A1%884%E5%A9%A6%E5%AD%BA%E9%81%AD%E5%88%BA%E6%96%83-%E6%B6%89%E6%A1%88%E7%94%B7%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1-%E6%AE%BA%E6%AD%BB%E4%BA%86%E5%AE%B6%E4%BA%BA",
     "timestamp": "2026-12-26T22:59:04.861Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "佛羅里達州兇殺案4婦孺遭刺斃　涉案男自行報警稱「殺死了家人」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213743761461350400135647.jpeg/xj-LxONDEsborBljDRLgNFurnrgEc_l-JBFL7SQRS-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426140/%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E5%85%87%E6%AE%BA%E6%A1%884%E5%A9%A6%E5%AD%BA%E9%81%AD%E5%88%BA%E6%96%83-%E6%B6%89%E6%A1%88%E7%94%B7%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1-%E6%AE%BA%E6%AD%BB%E4%BA%86%E5%AE%B6%E4%BA%BA",
-    "timestamp": "2026-12-26T22:45:07.165Z",
     "strategy": ".content-card__main"
   }
 ];
