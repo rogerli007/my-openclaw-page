@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T13:29:36.636Z
+// Last updated: 2026-12-27T13:44:50.169Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《哈利波特》HBO版聖誕播出｜正反口碑一文睇　爛番茄81%仍掀爭議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426232/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E7%89%88%E8%81%96%E8%AA%95%E6%92%AD%E5%87%BA-%E6%AD%A3%E5%8F%8D%E5%8F%A3%E7%A2%91%E4%B8%80%E6%96%87%E7%9D%87-%E7%88%9B%E7%95%AA%E8%8C%8481-%E4%BB%8D%E6%8E%80%E7%88%AD%E8%AD%B0",
+    "timestamp": "2026-12-27T13:44:50.169Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期12.27頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213888633098997760690375.png/ojWRnxYbJs7j5gG0GItJdhpJqv-ShXxw2zs30Ns7N9A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426228/%E5%96%80%E9%BA%A5%E9%9A%86%E9%AB%94%E8%82%B2%E5%A0%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%89%8D%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%919%E6%AD%BB%E5%A4%9A%E7%82%BA%E5%B9%B4%E8%BC%95%E5%A5%B3%E6%80%A7-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-27T08:21:38.875Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳地鐵10號線車廂濃煙密布乘客紛掩口鼻　官方：尿袋冒煙｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879329285476352642378.jpeg/eMKR0NSW1iLsEXXBdb_QRua59SoxIGZ2aac_kmmnP5I",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426224/%E6%B7%B1%E5%9C%B3%E5%9C%B0%E9%90%B510%E8%99%9F%E7%B7%9A%E8%BB%8A%E5%BB%82%E6%BF%83%E7%85%99%E5%AF%86%E5%B8%83%E4%B9%98%E5%AE%A2%E7%B4%9B%E6%8E%A9%E5%8F%A3%E9%BC%BB-%E5%AE%98%E6%96%B9-%E5%B0%BF%E8%A2%8B%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-27T07:59:04.153Z",
     "strategy": ".content-card__main"
   }
 ];
