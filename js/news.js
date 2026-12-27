@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T01:19:43.242Z
+// Last updated: 2026-12-27T01:47:47.705Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地經紀稱單位極安靜　她租屋後卻被鳥鳴吵醒怒告詐騙　判決出爐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211734654260875264208937.jpeg/aKvrchN5G1lGUieNGDZDtkQjTKKyMYkzk1BRd5NQUXc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424076/%E5%85%A7%E5%9C%B0%E7%B6%93%E7%B4%80%E7%A8%B1%E5%96%AE%E4%BD%8D%E6%A5%B5%E5%AE%89%E9%9D%9C-%E5%A5%B9%E7%A7%9F%E5%B1%8B%E5%BE%8C%E5%8D%BB%E8%A2%AB%E9%B3%A5%E9%B3%B4%E5%90%B5%E9%86%92%E6%80%92%E5%91%8A%E8%A9%90%E9%A8%99-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
+    "timestamp": "2026-12-27T01:47:47.705Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "狂擠粉瘤噴出「爆臭乳酪」！弄扁長回無限輪迴　醫生警告：勿亂擠",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518365784543232738619.jpeg/Yfb41yZfji3e_14Et2dUHWPaGK2ioR43TO1RM0ztUTM",
     "url": "https://www.hk01.com/01TV/60426018/%E5%A7%9A%E6%AD%A3%E8%8F%81%E8%AB%87%E5%AE%B6%E4%B8%AD%E6%8E%8C%E4%B8%8A%E6%98%8E%E7%8F%A0-%E7%B3%A7%E7%A5%A8%E7%95%99%E5%A5%BD%E6%96%99-%E9%84%B0%E9%87%8C%E4%B8%B2%E9%96%80%E9%9B%B6%E8%B7%9D%E9%9B%A2",
     "timestamp": "2026-12-26T18:20:05.837Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙特攔截胡塞武裝巡航導彈　碎片墜落首都利雅得2死24傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261011/1185911348278595584487265.jpeg/Z0e9kY9Do4SmWo6f4QY2vbtwDXa62fN4Ewv0fBML9Hw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7",
-    "timestamp": "2026-12-26T17:59:01.081Z",
     "strategy": ".content-card__main"
   }
 ];
