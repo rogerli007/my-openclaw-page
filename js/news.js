@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T03:34:41.140Z
+// Last updated: 2026-12-27T03:45:40.921Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "染髮｜2026秋冬髮色推薦：4款神級色調搶眼顯白　打造日系時尚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197609100448370688029156.jpeg/EqJy4cHWBkKrZ0oCiBLAx9FpH96R28A5UEAMu1BADLs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60410112/%E6%9F%93%E9%AB%AE-2026%E7%A7%8B%E5%86%AC%E9%AB%AE%E8%89%B2%E6%8E%A8%E8%96%A6-4%E6%AC%BE%E7%A5%9E%E7%B4%9A%E8%89%B2%E8%AA%BF%E6%90%B6%E7%9C%BC%E9%A1%AF%E7%99%BD-%E6%89%93%E9%80%A0%E6%97%A5%E7%B3%BB%E6%99%82%E5%B0%9A",
+    "timestamp": "2026-12-27T03:45:40.921Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕BoxingDay｜訪港內地客增逾倍　外國客多10%　留港過節港人增",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213704455904563200958207.png/t8kq5TJz3Q3TfZsQ_FIUJo_-Cd_8XsRoxXoOqMV6Dqg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426137/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%87%B4%E5%A4%A7%E9%87%8F%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88%E6%88%96%E5%BB%B6%E8%AA%A4-%E6%95%B8%E7%99%BE%E4%B9%98%E5%AE%A2%E9%80%9A%E5%AE%B5%E6%BB%AF%E7%95%99%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
     "timestamp": "2026-12-26T20:29:49.375Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本暴雪致大量航班取消或延誤　數百乘客通宵滯留新千歲機場",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213704455904563200958207.png/t8kq5TJz3Q3TfZsQ_FIUJo_-Cd_8XsRoxXoOqMV6Dqg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426137/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%87%B4%E5%A4%A7%E9%87%8F%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88%E6%88%96%E5%BB%B6%E8%AA%A4-%E6%95%B8%E7%99%BE%E4%B9%98%E5%AE%A2%E9%80%9A%E5%AE%B5%E6%BB%AF%E7%95%99%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
-    "timestamp": "2026-12-26T20:13:14.582Z",
     "strategy": ".content-card__main"
   }
 ];
