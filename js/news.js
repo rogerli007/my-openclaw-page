@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T17:17:06.564Z
+// Last updated: 2026-12-27T17:29:15.114Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-27T17:29:15.114Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁來港三個月學識廣東話：第一句學「有冇搞錯」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240514/867078637353046016495106.jpeg/zpJ451EYfcxLMaQ-pUcDFXWOW4bTzV1MLm8H_QtvB_0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426282/%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%AD%A6%E7%BD%B2%E9%81%8E%E5%A4%9C-%E9%96%B1%E5%A0%B1%E9%81%93%E6%96%B9%E7%9F%A5%E5%A4%B1%E7%89%A9%E5%B1%AC%E5%85%A9%E5%B0%91%E5%A5%B3-%E7%9A%84%E5%A3%AB%E8%BB%8A%E8%A1%8C%E4%BA%A4%E8%AD%A6%E7%BD%B2%E6%AD%B8%E5%8E%9F%E4%B8%BB",
     "timestamp": "2026-12-27T11:59:00.372Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "擁抱超20秒能帶來幸福？研究揭每日擁抱7大身心奇效　可瞬間減壓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212442844199915520975246.jpeg/5IVWAsgxY59RjRMX_um8dpZ0xs3usiNIO-_FUDvvxVA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60425106/%E6%93%81%E6%8A%B1%E8%B6%8520%E7%A7%92%E8%83%BD%E5%B8%B6%E4%BE%86%E5%B9%B8%E7%A6%8F-%E7%A0%94%E7%A9%B6%E6%8F%AD%E6%AF%8F%E6%97%A5%E6%93%81%E6%8A%B17%E5%A4%A7%E8%BA%AB%E5%BF%83%E5%A5%87%E6%95%88-%E5%8F%AF%E7%9E%AC%E9%96%93%E6%B8%9B%E5%A3%93",
-    "timestamp": "2026-12-27T11:45:03.868Z",
     "strategy": ".content-card__main"
   }
 ];
