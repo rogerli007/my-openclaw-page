@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T19:29:33.782Z
+// Last updated: 2026-12-27T19:45:03.416Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "喀麥隆演唱會前人踩人　增至21死31人傷　總理促部門通報最新情況",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214020600821977088438260.jpeg/8kAcDXF_AgAAzvBX6pSzhxsdGNaX_LfO5-RdL-fkXS8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426315/%E5%96%80%E9%BA%A5%E9%9A%86%E6%BC%94%E5%94%B1%E6%9C%83%E5%89%8D%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E5%A2%9E%E8%87%B321%E6%AD%BB31%E4%BA%BA%E5%82%B7-%E7%B8%BD%E7%90%86%E4%BF%83%E9%83%A8%E9%96%80%E9%80%9A%E5%A0%B1%E6%9C%80%E6%96%B0%E6%83%85%E6%B3%81",
+    "timestamp": "2026-12-27T19:45:03.416Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁13歲被星探發掘拍廣告：海洋公園通宵拍攝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213980030242131968296354.png/-zobgiePXmS9gCnCL4Lqv3MFnwyFgdgF-z5euvs-Xro?v=w1920",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426295/%E5%82%B3%E8%A5%BF%E5%AE%89%E7%9A%84%E5%A3%AB%E7%8B%82%E6%92%9E%E4%BA%BA%E7%BE%A4%E5%A4%9A%E4%BA%BA%E5%80%92%E8%87%A5%E8%A1%80%E6%B3%8A-%E6%AD%BB%E8%80%85%E5%AE%B6%E5%B1%AC%E7%99%BC%E5%B8%96%E6%B1%82%E9%82%84%E5%8E%9F%E7%9C%9F%E7%9B%B8-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-27T14:18:07.601Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《哈利波特》HBO版聖誕播出｜正反口碑一文睇　爛番茄81%仍掀爭議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426232/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E7%89%88%E8%81%96%E8%AA%95%E6%92%AD%E5%87%BA-%E6%AD%A3%E5%8F%8D%E5%8F%A3%E7%A2%91%E4%B8%80%E6%96%87%E7%9D%87-%E7%88%9B%E7%95%AA%E8%8C%8481-%E4%BB%8D%E6%8E%80%E7%88%AD%E8%AD%B0",
-    "timestamp": "2026-12-27T13:58:59.592Z",
     "strategy": ".content-card__main"
   }
 ];
