@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T06:59:01.700Z
+// Last updated: 2026-12-27T07:19:13.520Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "鄭合惠子任宥綸上真人騷認戀情兼閃婚？《十二封信》戲外修成正果",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213830973154660352057831.png/kdn86cXpdDmYJ_ksbBfvMQAnUXzB-mVVb9QKy2_UCss?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426161/%E9%84%AD%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%B6%B8%E4%B8%8A%E7%9C%9F%E4%BA%BA%E9%A8%B7%E8%AA%8D%E6%88%80%E6%83%85%E5%85%BC%E9%96%83%E5%A9%9A-%E5%8D%81%E4%BA%8C%E5%B0%81%E4%BF%A1-%E6%88%B2%E5%A4%96%E4%BF%AE%E6%88%90%E6%AD%A3%E6%9E%9C",
+    "timestamp": "2026-12-27T07:19:13.520Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "許樹昌指氣溫較暖不代表流感消失　料爆發期或持續至農曆新年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260815/1165215914149285888910864.png/45iemijkK0Zd_MFUA3xVa4s4qZc1nPGHHIhzfhyIc34?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60380153/%E7%8B%82%E6%93%A0%E7%B2%89%E7%98%A4%E5%99%B4%E5%87%BA-%E7%88%86%E8%87%AD%E4%B9%B3%E9%85%AA-%E5%BC%84%E6%89%81%E9%95%B7%E5%9B%9E%E7%84%A1%E9%99%90%E8%BC%AA%E8%BF%B4-%E9%86%AB%E7%94%9F%E8%AD%A6%E5%91%8A-%E5%8B%BF%E4%BA%82%E6%93%A0",
     "timestamp": "2026-12-27T01:19:43.242Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬爾代夫聖誕禁令惹議　當局急改口准辦派對　宗教部啟動內部審查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213777760971919360325604.jpeg/LzMjuXXLj9Ga69sOIjj5KEkvIsnEQM2OxoK0j8aCtI8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426144/%E9%A6%AC%E7%88%BE%E4%BB%A3%E5%A4%AB%E8%81%96%E8%AA%95%E7%A6%81%E4%BB%A4%E6%83%B9%E8%AD%B0-%E7%95%B6%E5%B1%80%E6%80%A5%E6%94%B9%E5%8F%A3%E5%87%86%E8%BE%A6%E6%B4%BE%E5%B0%8D-%E5%AE%97%E6%95%99%E9%83%A8%E5%95%9F%E5%8B%95%E5%85%A7%E9%83%A8%E5%AF%A9%E6%9F%A5",
-    "timestamp": "2026-12-27T00:57:47.136Z",
     "strategy": ".content-card__main"
   }
 ];
