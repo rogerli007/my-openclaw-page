@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T01:47:47.705Z
+// Last updated: 2026-12-27T01:59:02.358Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地經紀稱單位極安靜　她租屋後卻被鳥鳴吵醒怒告詐騙　判決出爐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211734654260875264208937.jpeg/aKvrchN5G1lGUieNGDZDtkQjTKKyMYkzk1BRd5NQUXc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424076/%E5%85%A7%E5%9C%B0%E7%B6%93%E7%B4%80%E7%A8%B1%E5%96%AE%E4%BD%8D%E6%A5%B5%E5%AE%89%E9%9D%9C-%E5%A5%B9%E7%A7%9F%E5%B1%8B%E5%BE%8C%E5%8D%BB%E8%A2%AB%E9%B3%A5%E9%B3%B4%E5%90%B5%E9%86%92%E6%80%92%E5%91%8A%E8%A9%90%E9%A8%99-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
+    "timestamp": "2026-12-27T01:59:02.358Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地經紀稱單位極安靜　她租屋後卻被鳥鳴吵醒怒告詐騙　判決出爐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210792667072434176823147.jpeg/vhIOzdlzBEtsuOWlFy5dqD9tZN1TgXyA-fdff_n3X38?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426133/%E7%BE%8E%E5%AA%92-%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E5%B1%AC%E5%B7%B2%E5%95%9F%E7%A8%8B%E5%9B%9E%E4%B8%AD%E5%9C%8B-%E6%8A%B5%E6%81%A9%E5%B9%B3%E5%BE%8C%E5%B0%87%E5%91%8A%E7%9F%A575%E6%AD%B2%E6%AF%8D%E8%A6%AA%E5%85%92%E5%AD%90%E6%AD%BB%E8%A8%8A",
     "timestamp": "2026-12-26T18:45:15.219Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁談家中掌上明珠：糧票留好料 鄰里串門零距離",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518365784543232738619.jpeg/Yfb41yZfji3e_14Et2dUHWPaGK2ioR43TO1RM0ztUTM",
-    "url": "https://www.hk01.com/01TV/60426018/%E5%A7%9A%E6%AD%A3%E8%8F%81%E8%AB%87%E5%AE%B6%E4%B8%AD%E6%8E%8C%E4%B8%8A%E6%98%8E%E7%8F%A0-%E7%B3%A7%E7%A5%A8%E7%95%99%E5%A5%BD%E6%96%99-%E9%84%B0%E9%87%8C%E4%B8%B2%E9%96%80%E9%9B%B6%E8%B7%9D%E9%9B%A2",
-    "timestamp": "2026-12-26T18:20:05.837Z",
     "strategy": ".content-card__main"
   }
 ];
