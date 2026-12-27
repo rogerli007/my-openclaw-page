@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T16:59:07.753Z
+// Last updated: 2026-12-27T17:17:06.564Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁來港三個月學識廣東話：第一句學「有冇搞錯」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531080322191360398750.jpeg/vi6VhWvl9RnydyXo9KTExKZtOSo0_D389QxGw_UMRsM",
+    "url": "https://www.hk01.com/01TV/60426029/%E5%A7%9A%E6%AD%A3%E8%8F%81%E4%BE%86%E6%B8%AF%E4%B8%89%E5%80%8B%E6%9C%88%E5%AD%B8%E8%AD%98%E5%BB%A3%E6%9D%B1%E8%A9%B1-%E7%AC%AC%E4%B8%80%E5%8F%A5%E5%AD%B8-%E6%9C%89%E5%86%87%E6%90%9E%E9%8C%AF",
+    "timestamp": "2026-12-27T17:17:06.564Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "上海動漫展傷人案　漫畫家遭美工刀割傷　16歲少女被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212442844199915520975246.jpeg/5IVWAsgxY59RjRMX_um8dpZ0xs3usiNIO-_FUDvvxVA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60425106/%E6%93%81%E6%8A%B1%E8%B6%8520%E7%A7%92%E8%83%BD%E5%B8%B6%E4%BE%86%E5%B9%B8%E7%A6%8F-%E7%A0%94%E7%A9%B6%E6%8F%AD%E6%AF%8F%E6%97%A5%E6%93%81%E6%8A%B17%E5%A4%A7%E8%BA%AB%E5%BF%83%E5%A5%87%E6%95%88-%E5%8F%AF%E7%9E%AC%E9%96%93%E6%B8%9B%E5%A3%93",
     "timestamp": "2026-12-27T11:45:03.868Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "哥倫比亞總統下令削官僚40%　效仿阿根廷總統「電鋸」模式",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260811/1163675482432999424964703.jpeg/UcQ-eHdqKYu--xuOhTIF1-Bm2hBa5fEQV6cqrlenKq4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426265/%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E7%B8%BD%E7%B5%B1%E4%B8%8B%E4%BB%A4%E5%89%8A%E5%AE%98%E5%83%9A40-%E6%95%88%E4%BB%BF%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%B8%BD%E7%B5%B1-%E9%9B%BB%E9%8B%B8-%E6%A8%A1%E5%BC%8F",
-    "timestamp": "2026-12-27T11:29:56.823Z",
     "strategy": ".content-card__main"
   }
 ];
