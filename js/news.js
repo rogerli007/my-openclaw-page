@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T17:59:06.457Z
+// Last updated: 2026-12-27T18:20:17.422Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁遭同學排擠不介意：五年班跟著同學自主轉校",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531196533772288394076.jpeg/YY137JC2sFtyFkoZfJZwLW0zEMLzPE8eSjCEz0owhM8",
+    "url": "https://www.hk01.com/01TV/60426030/%E5%A7%9A%E6%AD%A3%E8%8F%81%E9%81%AD%E5%90%8C%E5%AD%B8%E6%8E%92%E6%93%A0%E4%B8%8D%E4%BB%8B%E6%84%8F-%E4%BA%94%E5%B9%B4%E7%8F%AD%E8%B7%9F%E8%91%97%E5%90%8C%E5%AD%B8%E8%87%AA%E4%B8%BB%E8%BD%89%E6%A0%A1",
+    "timestamp": "2026-12-27T18:20:17.422Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213935835578109952189647.jpeg/RJc9AwkiiQVpr2krgHODVJ9baJAAiZryI6oc-yOqHPs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426273/%E8%A8%B1%E5%86%A0%E5%82%91%E5%B0%8B60%E5%B9%B4%E5%8F%A4%E8%91%A3%E7%B5%90%E4%BB%96%E5%82%B3%E6%8D%B7%E5%A0%B1-%E6%AD%8C%E8%BF%B7%E5%8A%A9%E8%B3%BC%E5%90%8C%E6%89%B9%E8%B2%A8-%E6%9C%80%E5%A4%A7%E5%98%85%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A9",
     "timestamp": "2026-12-27T12:59:11.079Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《中4》鄭家聲晒三代同堂全家福　胞兄似足餅印網民驚呼基因強大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213905334582644736817435.jpeg/hIinAXhswizQRyZzt_DWEmGvQyc1IRvWKWJR3CliUdw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426234/%E4%B8%AD4-%E9%84%AD%E5%AE%B6%E8%81%B2%E6%99%92%E4%B8%89%E4%BB%A3%E5%90%8C%E5%A0%82%E5%85%A8%E5%AE%B6%E7%A6%8F-%E8%83%9E%E5%85%84%E4%BC%BC%E8%B6%B3%E9%A4%85%E5%8D%B0%E7%B6%B2%E6%B0%91%E9%A9%9A%E5%91%BC%E5%9F%BA%E5%9B%A0%E5%BC%B7%E5%A4%A7",
-    "timestamp": "2026-12-27T12:35:57.607Z",
     "strategy": ".content-card__main"
   }
 ];
