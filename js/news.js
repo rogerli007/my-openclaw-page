@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T06:24:47.080Z
+// Last updated: 2026-12-27T06:59:01.700Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "許樹昌指氣溫較暖不代表流感消失　料爆發期或持續至農曆新年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230314/712128460943790080815942.jpeg/3a6L-vZ727PrMeAwFaqRa6XgsDvBgsNgpIBUiKSAVIg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426211/%E8%A8%B1%E6%A8%B9%E6%98%8C%E6%8C%87%E6%B0%A3%E6%BA%AB%E8%BC%83%E6%9A%96%E4%B8%8D%E4%BB%A3%E8%A1%A8%E6%B5%81%E6%84%9F%E6%B6%88%E5%A4%B1-%E6%96%99%E7%88%86%E7%99%BC%E6%9C%9F%E6%88%96%E6%8C%81%E7%BA%8C%E8%87%B3%E8%BE%B2%E6%9B%86%E6%96%B0%E5%B9%B4",
+    "timestamp": "2026-12-27T06:59:01.700Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華演唱會丨林俊傑未企穩升降台突急降　華仔緊拖防跌當場黑面",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213777760971919360325604.jpeg/LzMjuXXLj9Ga69sOIjj5KEkvIsnEQM2OxoK0j8aCtI8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426144/%E9%A6%AC%E7%88%BE%E4%BB%A3%E5%A4%AB%E8%81%96%E8%AA%95%E7%A6%81%E4%BB%A4%E6%83%B9%E8%AD%B0-%E7%95%B6%E5%B1%80%E6%80%A5%E6%94%B9%E5%8F%A3%E5%87%86%E8%BE%A6%E6%B4%BE%E5%B0%8D-%E5%AE%97%E6%95%99%E9%83%A8%E5%95%9F%E5%8B%95%E5%85%A7%E9%83%A8%E5%AF%A9%E6%9F%A5",
     "timestamp": "2026-12-27T00:57:47.136Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中環街頭情侶嬉戲女方突嗌救命　男子介入遭咬傷　29歲男友被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211110849498845184219437.jpeg/I-AdUuUnudaN1loWOpOXwGuAeAAilhSE5K6NxeSujcU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426143/%E4%B8%AD%E7%92%B0%E8%A1%97%E9%A0%AD%E6%83%85%E4%BE%B6%E5%AC%89%E6%88%B2%E5%A5%B3%E6%96%B9%E7%AA%81%E5%97%8C%E6%95%91%E5%91%BD-%E7%94%B7%E5%AD%90%E4%BB%8B%E5%85%A5%E9%81%AD%E5%92%AC%E5%82%B7-29%E6%AD%B2%E7%94%B7%E5%8F%8B%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-27T00:35:49.467Z",
     "strategy": ".content-card__main"
   }
 ];
