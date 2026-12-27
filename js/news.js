@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T08:59:02.511Z
+// Last updated: 2026-12-27T09:19:03.633Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佘詩曼喪母後首過聖誕IG發聲　送心卡悼亡母盼天堂重逢：我想念你",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904313022156800730685.png/KpwgEMne0pusFn_VKEUk-mKBrl87-5jrb0_bsW9P27E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426248/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%96%AA%E6%AF%8D%E5%BE%8C%E9%A6%96%E9%81%8E%E8%81%96%E8%AA%95ig%E7%99%BC%E8%81%B2-%E9%80%81%E5%BF%83%E5%8D%A1%E6%82%BC%E4%BA%A1%E6%AF%8D%E7%9B%BC%E5%A4%A9%E5%A0%82%E9%87%8D%E9%80%A2-%E6%88%91%E6%83%B3%E5%BF%B5%E4%BD%A0",
+    "timestamp": "2026-12-27T09:19:03.633Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "尖沙咀墮樓｜死者為AI公司創辦人曾獲華人傑青　疑投資蝕過億尋短",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213813715791515648536210.jpeg/GloL_FG22-hObHJz1F0DYRWhGHZR37zemS1UCpktVAo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426165/%E6%B3%B0%E5%AA%92-%E4%B8%AD%E5%9C%8B%E7%B1%8D%E5%AD%B8%E7%94%9F%E5%9C%A8%E6%B8%AF%E8%A2%AB%E9%A8%99200%E8%90%AC-%E8%A2%AB%E8%AA%98%E9%A8%99%E8%87%B3%E6%B3%B0%E5%BE%8C%E7%88%B6%E6%AF%8D%E8%A2%AB%E5%8B%92%E7%B4%A23500%E8%90%AC",
     "timestamp": "2026-12-27T03:21:56.047Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "高盛︰今年存儲晶片價格已暴漲300%　預計2028年轉跌︱投行觀點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20230523/737687183598555136875314.jpeg/KJiMkJmFqBdCiHGZY73uiTsmKuIkh8nG1kAT2dZAE9k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426157/%E9%AB%98%E7%9B%9B-%E4%BB%8A%E5%B9%B4%E5%AD%98%E5%84%B2%E6%99%B6%E7%89%87%E5%83%B9%E6%A0%BC%E5%B7%B2%E6%9A%B4%E6%BC%B2300-%E9%A0%90%E8%A8%882028%E5%B9%B4%E8%BD%89%E8%B7%8C-%E6%8A%95%E8%A1%8C%E8%A7%80%E9%BB%9E",
-    "timestamp": "2026-12-27T02:59:00.957Z",
     "strategy": ".content-card__main"
   }
 ];
