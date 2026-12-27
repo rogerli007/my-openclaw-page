@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T18:20:17.422Z
+// Last updated: 2026-12-27T18:45:07.854Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬來西亞原副首相扎希德：遵元首諭令率國陣所有正副部長重返內閣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211864963627356160359872.jpeg/NpSWUkvhKLPHNu70vSanc53i0gl_yOhfE8upExPLqRM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426317/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%8E%9F%E5%89%AF%E9%A6%96%E7%9B%B8%E6%89%8E%E5%B8%8C%E5%BE%B7-%E9%81%B5%E5%85%83%E9%A6%96%E8%AB%AD%E4%BB%A4%E7%8E%87%E5%9C%8B%E9%99%A3%E6%89%80%E6%9C%89%E6%AD%A3%E5%89%AF%E9%83%A8%E9%95%B7%E9%87%8D%E8%BF%94%E5%85%A7%E9%96%A3",
+    "timestamp": "2026-12-27T18:45:07.854Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁遭同學排擠不介意：五年班跟著同學自主轉校",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426292/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-27%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
     "timestamp": "2026-12-27T13:17:48.292Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "許冠傑尋60年古董結他傳捷報　歌迷助購同批貨：最大嘅聖誕禮物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213935835578109952189647.jpeg/RJc9AwkiiQVpr2krgHODVJ9baJAAiZryI6oc-yOqHPs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426273/%E8%A8%B1%E5%86%A0%E5%82%91%E5%B0%8B60%E5%B9%B4%E5%8F%A4%E8%91%A3%E7%B5%90%E4%BB%96%E5%82%B3%E6%8D%B7%E5%A0%B1-%E6%AD%8C%E8%BF%B7%E5%8A%A9%E8%B3%BC%E5%90%8C%E6%89%B9%E8%B2%A8-%E6%9C%80%E5%A4%A7%E5%98%85%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A9",
-    "timestamp": "2026-12-27T12:59:11.079Z",
     "strategy": ".content-card__main"
   }
 ];
