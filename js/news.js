@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T17:44:55.922Z
+// Last updated: 2026-12-27T17:59:06.457Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-27T17:59:06.457Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213905334582644736817435.jpeg/hIinAXhswizQRyZzt_DWEmGvQyc1IRvWKWJR3CliUdw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426234/%E4%B8%AD4-%E9%84%AD%E5%AE%B6%E8%81%B2%E6%99%92%E4%B8%89%E4%BB%A3%E5%90%8C%E5%A0%82%E5%85%A8%E5%AE%B6%E7%A6%8F-%E8%83%9E%E5%85%84%E4%BC%BC%E8%B6%B3%E9%A4%85%E5%8D%B0%E7%B6%B2%E6%B0%91%E9%A9%9A%E5%91%BC%E5%9F%BA%E5%9B%A0%E5%BC%B7%E5%A4%A7",
     "timestamp": "2026-12-27T12:35:57.607Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "破邊洲第二階段預約制｜漁護署：第三日共2180人預約　約28%甩底",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213945521144598528804123.jpeg/LOvgrKlvjKLZYFCc6bJrO--P1JyC7ZlkeQ_-6nkP_uo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426284/%E7%A0%B4%E9%82%8A%E6%B4%B2%E7%AC%AC%E4%BA%8C%E9%9A%8E%E6%AE%B5%E9%A0%90%E7%B4%84%E5%88%B6-%E6%BC%81%E8%AD%B7%E7%BD%B2-%E7%AC%AC%E4%B8%89%E6%97%A5%E5%85%B12180%E4%BA%BA%E9%A0%90%E7%B4%84-%E7%B4%8428-%E7%94%A9%E5%BA%95",
-    "timestamp": "2026-12-27T12:22:40.200Z",
     "strategy": ".content-card__main"
   }
 ];
