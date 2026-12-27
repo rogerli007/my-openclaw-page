@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T09:58:58.770Z
+// Last updated: 2026-12-27T10:18:09.993Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寒流襲台｜4日有228人心肺功能停止送院　醫生：致命的是瞬間溫差",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213917840520777728239418.png/uCABK01U0GlIspy9AehhCxp7k1TZcQvtl81WdZfNVnU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60426266/%E5%AF%92%E6%B5%81%E8%A5%B2%E5%8F%B0-4%E6%97%A5%E6%9C%89228%E4%BA%BA%E5%BF%83%E8%82%BA%E5%8A%9F%E8%83%BD%E5%81%9C%E6%AD%A2%E9%80%81%E9%99%A2-%E9%86%AB%E7%94%9F-%E8%87%B4%E5%91%BD%E7%9A%84%E6%98%AF%E7%9E%AC%E9%96%93%E6%BA%AB%E5%B7%AE",
+    "timestamp": "2026-12-27T10:18:09.993Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超︱利物浦作客侯城失分　球證離奇判決紅軍即失球伊拉奧拿炮轟",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213817741899730944381047.jpeg/ocHRifIZ1M-lRZmCGuVfTUjKQDPFe3dQJ8HtqgLB7ao?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60426174/%E9%99%B3%E8%8C%82%E6%B3%A2-2027%E5%B9%B4%E5%A4%96%E5%9C%8D%E7%92%B0%E5%A2%83%E5%85%85%E6%BB%BF%E8%AE%8A%E6%95%B8-%E4%BB%A5%E5%BA%95%E7%B7%9A%E6%80%9D%E7%B6%AD%E7%AE%A1%E7%90%86%E5%A5%BD%E9%A2%A8%E9%9A%AA",
     "timestamp": "2026-12-27T03:59:02.280Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "染髮｜2026秋冬髮色推薦：4款神級色調搶眼顯白　打造日系時尚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261112/1197609100448370688029156.jpeg/EqJy4cHWBkKrZ0oCiBLAx9FpH96R28A5UEAMu1BADLs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%BE%8E%E5%AE%B9%E6%89%8B%E5%B8%B3/60410112/%E6%9F%93%E9%AB%AE-2026%E7%A7%8B%E5%86%AC%E9%AB%AE%E8%89%B2%E6%8E%A8%E8%96%A6-4%E6%AC%BE%E7%A5%9E%E7%B4%9A%E8%89%B2%E8%AA%BF%E6%90%B6%E7%9C%BC%E9%A1%AF%E7%99%BD-%E6%89%93%E9%80%A0%E6%97%A5%E7%B3%BB%E6%99%82%E5%B0%9A",
-    "timestamp": "2026-12-27T03:45:40.921Z",
     "strategy": ".content-card__main"
   }
 ];
