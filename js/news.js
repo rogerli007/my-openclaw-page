@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T00:57:47.136Z
+// Last updated: 2026-12-27T01:19:43.242Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "狂擠粉瘤噴出「爆臭乳酪」！弄扁長回無限輪迴　醫生警告：勿亂擠",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260815/1165215914149285888910864.png/45iemijkK0Zd_MFUA3xVa4s4qZc1nPGHHIhzfhyIc34?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60380153/%E7%8B%82%E6%93%A0%E7%B2%89%E7%98%A4%E5%99%B4%E5%87%BA-%E7%88%86%E8%87%AD%E4%B9%B3%E9%85%AA-%E5%BC%84%E6%89%81%E9%95%B7%E5%9B%9E%E7%84%A1%E9%99%90%E8%BC%AA%E8%BF%B4-%E9%86%AB%E7%94%9F%E8%AD%A6%E5%91%8A-%E5%8B%BF%E4%BA%82%E6%93%A0",
+    "timestamp": "2026-12-27T01:19:43.242Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "馬爾代夫聖誕禁令惹議　當局急改口准辦派對　宗教部啟動內部審查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261011/1185911348278595584487265.jpeg/Z0e9kY9Do4SmWo6f4QY2vbtwDXa62fN4Ewv0fBML9Hw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7",
     "timestamp": "2026-12-26T17:59:01.081Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙特攔截胡塞武裝巡航導彈　碎片墜落首都利雅得2死24傷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261011/1185911348278595584487265.jpeg/Z0e9kY9Do4SmWo6f4QY2vbtwDXa62fN4Ewv0fBML9Hw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7",
-    "timestamp": "2026-12-26T17:44:43.004Z",
     "strategy": ".content-card__main"
   }
 ];
