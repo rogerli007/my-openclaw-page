@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T14:18:07.601Z
+// Last updated: 2026-12-27T14:29:34.241Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葛飾北齋《神奈川沖浪裏》拍賣2,743萬歐元　創日版畫紀錄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213984123757006848973158.jpeg/SA4iAzoec4pMTmMZIwIZI1FFdkC1hNKVUTH2dlEx9nY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426297/%E8%91%9B%E9%A3%BE%E5%8C%97%E9%BD%8B-%E7%A5%9E%E5%A5%88%E5%B7%9D%E6%B2%96%E6%B5%AA%E8%A3%8F-%E6%8B%8D%E8%B3%A32-743%E8%90%AC%E6%AD%90%E5%85%83-%E5%89%B5%E6%97%A5%E7%89%88%E7%95%AB%E7%B4%80%E9%8C%84",
+    "timestamp": "2026-12-27T14:29:34.241Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳西安的士狂撞人群多人倒臥血泊　死者家屬發帖求還原真相｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904313022156800730685.png/KpwgEMne0pusFn_VKEUk-mKBrl87-5jrb0_bsW9P27E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426248/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%96%AA%E6%AF%8D%E5%BE%8C%E9%A6%96%E9%81%8E%E8%81%96%E8%AA%95ig%E7%99%BC%E8%81%B2-%E9%80%81%E5%BF%83%E5%8D%A1%E6%82%BC%E4%BA%A1%E6%AF%8D%E7%9B%BC%E5%A4%A9%E5%A0%82%E9%87%8D%E9%80%A2-%E6%88%91%E6%83%B3%E5%BF%B5%E4%BD%A0",
     "timestamp": "2026-12-27T09:19:03.633Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "尖沙咀墮樓｜死者為AI公司創辦人曾獲華人傑青　疑投資蝕過億尋短",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213888583610404864139520.jpeg/dI_-AJggai8uuHHyo4fmNGW9L7YSnUEygovNqIKLzag?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426229/%E5%B0%96%E6%B2%99%E5%92%80%E5%A2%AE%E6%A8%93-%E6%AD%BB%E8%80%85%E7%82%BAai%E5%85%AC%E5%8F%B8%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%9B%BE%E7%8D%B2%E8%8F%AF%E4%BA%BA%E5%82%91%E9%9D%92-%E7%96%91%E6%8A%95%E8%B3%87%E8%9D%95%E9%81%8E%E5%84%84%E5%B0%8B%E7%9F%AD",
-    "timestamp": "2026-12-27T08:59:02.511Z",
     "strategy": ".content-card__main"
   }
 ];
