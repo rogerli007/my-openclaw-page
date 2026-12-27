@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T07:45:03.638Z
+// Last updated: 2026-12-27T07:59:04.153Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳地鐵10號線車廂濃煙密布乘客紛掩口鼻　官方：尿袋冒煙｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879329285476352642378.jpeg/eMKR0NSW1iLsEXXBdb_QRua59SoxIGZ2aac_kmmnP5I",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426224/%E6%B7%B1%E5%9C%B3%E5%9C%B0%E9%90%B510%E8%99%9F%E7%B7%9A%E8%BB%8A%E5%BB%82%E6%BF%83%E7%85%99%E5%AF%86%E5%B8%83%E4%B9%98%E5%AE%A2%E7%B4%9B%E6%8E%A9%E5%8F%A3%E9%BC%BB-%E5%AE%98%E6%96%B9-%E5%B0%BF%E8%A2%8B%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-27T07:59:04.153Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳地鐵10號線車廂濃煙密布乘客掩口鼻　官方：充電寶冒煙│有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211734654260875264208937.jpeg/aKvrchN5G1lGUieNGDZDtkQjTKKyMYkzk1BRd5NQUXc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424076/%E5%85%A7%E5%9C%B0%E7%B6%93%E7%B4%80%E7%A8%B1%E5%96%AE%E4%BD%8D%E6%A5%B5%E5%AE%89%E9%9D%9C-%E5%A5%B9%E7%A7%9F%E5%B1%8B%E5%BE%8C%E5%8D%BB%E8%A2%AB%E9%B3%A5%E9%B3%B4%E5%90%B5%E9%86%92%E6%80%92%E5%91%8A%E8%A9%90%E9%A8%99-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
     "timestamp": "2026-12-27T01:59:02.358Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地經紀稱單位極安靜　她租屋後卻被鳥鳴吵醒怒告詐騙　判決出爐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261221/1211734654260875264208937.jpeg/aKvrchN5G1lGUieNGDZDtkQjTKKyMYkzk1BRd5NQUXc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424076/%E5%85%A7%E5%9C%B0%E7%B6%93%E7%B4%80%E7%A8%B1%E5%96%AE%E4%BD%8D%E6%A5%B5%E5%AE%89%E9%9D%9C-%E5%A5%B9%E7%A7%9F%E5%B1%8B%E5%BE%8C%E5%8D%BB%E8%A2%AB%E9%B3%A5%E9%B3%B4%E5%90%B5%E9%86%92%E6%80%92%E5%91%8A%E8%A9%90%E9%A8%99-%E5%88%A4%E6%B1%BA%E5%87%BA%E7%88%90",
-    "timestamp": "2026-12-27T01:47:47.705Z",
     "strategy": ".content-card__main"
   }
 ];
