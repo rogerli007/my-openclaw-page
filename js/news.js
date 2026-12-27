@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T12:22:40.200Z
+// Last updated: 2026-12-27T12:35:57.607Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《中4》鄭家聲晒三代同堂全家福　胞兄似足餅印網民驚呼基因強大",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213905334582644736817435.jpeg/hIinAXhswizQRyZzt_DWEmGvQyc1IRvWKWJR3CliUdw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426234/%E4%B8%AD4-%E9%84%AD%E5%AE%B6%E8%81%B2%E6%99%92%E4%B8%89%E4%BB%A3%E5%90%8C%E5%A0%82%E5%85%A8%E5%AE%B6%E7%A6%8F-%E8%83%9E%E5%85%84%E4%BC%BC%E8%B6%B3%E9%A4%85%E5%8D%B0%E7%B6%B2%E6%B0%91%E9%A9%9A%E5%91%BC%E5%9F%BA%E5%9B%A0%E5%BC%B7%E5%A4%A7",
+    "timestamp": "2026-12-27T12:35:57.607Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "破邊洲第二階段預約制｜漁護署：第三日共2180人預約　約28%甩底",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20230314/712128460943790080815942.jpeg/3a6L-vZ727PrMeAwFaqRa6XgsDvBgsNgpIBUiKSAVIg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426211/%E8%A8%B1%E6%A8%B9%E6%98%8C%E6%8C%87%E6%B0%A3%E6%BA%AB%E8%BC%83%E6%9A%96%E4%B8%8D%E4%BB%A3%E8%A1%A8%E6%B5%81%E6%84%9F%E6%B6%88%E5%A4%B1-%E6%96%99%E7%88%86%E7%99%BC%E6%9C%9F%E6%88%96%E6%8C%81%E7%BA%8C%E8%87%B3%E8%BE%B2%E6%9B%86%E6%96%B0%E5%B9%B4",
     "timestamp": "2026-12-27T06:59:01.700Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劉德華演唱會丨林俊傑未企穩升降台突急降　華仔緊拖防跌當場黑面",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213853993038516224206713.png/varilpTXZpOddNKZtfuMrfK4xGC9xt_8Zk02DWZNNg0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426200/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E6%9E%97%E4%BF%8A%E5%82%91%E6%9C%AA%E4%BC%81%E7%A9%A9%E5%8D%87%E9%99%8D%E5%8F%B0%E7%AA%81%E6%80%A5%E9%99%8D-%E8%8F%AF%E4%BB%94%E7%B7%8A%E6%8B%96%E9%98%B2%E8%B7%8C%E7%95%B6%E5%A0%B4%E9%BB%91%E9%9D%A2",
-    "timestamp": "2026-12-27T06:24:47.080Z",
     "strategy": ".content-card__main"
   }
 ];
