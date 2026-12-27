@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T21:59:09.119Z
+// Last updated: 2026-12-27T22:18:07.664Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英國Vodafone曾遭網絡攻擊　部份客戶資料外泄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214058382965608448423157.jpeg/eTt1OaC10m3CkJML99PYr-bWri_4WZ8XipBFZIqQRWQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426322/%E8%8B%B1%E5%9C%8Bvodafone%E6%9B%BE%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E9%83%A8%E4%BB%BD%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84",
+    "timestamp": "2026-12-27T22:18:07.664Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "澤連斯基：首次用烏製彈道導彈擊中俄境目標　普京：冀烏實現和平",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214009978931646464503671.jpeg/PkZ_URFHkpm2Lj_BaztQ0O2bQ0VqFasU6yo2rc4qNq0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426312/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E8%B6%99%E7%BE%85%E5%B0%BC%E5%90%8C%E9%98%BF%E9%9C%9E%E5%98%B4%E5%92%80%E8%B3%A3%E9%97%9C%E5%AD%90-%E4%B8%96%E4%B8%8A%E5%BE%974%E4%BA%BA%E7%9F%A5-%E6%8B%8D%E6%99%82%E5%80%99%E6%B8%85%E6%99%92%E5%A0%B4",
     "timestamp": "2026-12-27T16:19:10.918Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國泰：飛英客機技術問題改降成都　與7月曾羅馬尼亞上空失聯無關",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260708/1151548571246399488430268.jpeg/dnlCu3WhiTYecB6qZ5qvftUl6FbXDkTpqOoM4qjqDOI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426306/%E5%9C%8B%E6%B3%B0-%E9%A3%9B%E8%8B%B1%E5%AE%A2%E6%A9%9F%E6%8A%80%E8%A1%93%E5%95%8F%E9%A1%8C%E6%94%B9%E9%99%8D%E6%88%90%E9%83%BD-%E8%88%877%E6%9C%88%E6%9B%BE%E7%BE%85%E9%A6%AC%E5%B0%BC%E4%BA%9E%E4%B8%8A%E7%A9%BA%E5%A4%B1%E8%81%AF%E7%84%A1%E9%97%9C",
-    "timestamp": "2026-12-27T15:59:04.734Z",
     "strategy": ".content-card__main"
   }
 ];
