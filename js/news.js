@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T00:35:49.467Z
+// Last updated: 2026-12-27T00:57:47.136Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "馬爾代夫聖誕禁令惹議　當局急改口准辦派對　宗教部啟動內部審查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213777760971919360325604.jpeg/LzMjuXXLj9Ga69sOIjj5KEkvIsnEQM2OxoK0j8aCtI8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426144/%E9%A6%AC%E7%88%BE%E4%BB%A3%E5%A4%AB%E8%81%96%E8%AA%95%E7%A6%81%E4%BB%A4%E6%83%B9%E8%AD%B0-%E7%95%B6%E5%B1%80%E6%80%A5%E6%94%B9%E5%8F%A3%E5%87%86%E8%BE%A6%E6%B4%BE%E5%B0%8D-%E5%AE%97%E6%95%99%E9%83%A8%E5%95%9F%E5%8B%95%E5%85%A7%E9%83%A8%E5%AF%A9%E6%9F%A5",
+    "timestamp": "2026-12-27T00:57:47.136Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中環街頭情侶嬉戲女方突嗌救命　男子介入遭咬傷　29歲男友被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261011/1185911348278595584487265.jpeg/Z0e9kY9Do4SmWo6f4QY2vbtwDXa62fN4Ewv0fBML9Hw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7",
     "timestamp": "2026-12-26T17:44:43.004Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁童年為喝鮮奶入體操隊：壓腿逼汗辛苦仍撐住",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518369064488960129435.jpeg/yy_dMJ1vUz8lve4SUENOSf7bWESnQAbnXjTsmV407Jk",
-    "url": "https://www.hk01.com/01TV/60426017/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%AB%A5%E5%B9%B4%E7%82%BA%E5%96%9D%E9%AE%AE%E5%A5%B6%E5%85%A5%E9%AB%94%E6%93%8D%E9%9A%8A-%E5%A3%93%E8%85%BF%E9%80%BC%E6%B1%97%E8%BE%9B%E8%8B%A6%E4%BB%8D%E6%92%90%E4%BD%8F",
-    "timestamp": "2026-12-26T17:17:13.935Z",
     "strategy": ".content-card__main"
   }
 ];
