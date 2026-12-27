@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T13:17:48.292Z
+// Last updated: 2026-12-27T13:29:36.636Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期12.27頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426292/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-27%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
+    "timestamp": "2026-12-27T13:29:36.636Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期12.27頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879329285476352642378.jpeg/eMKR0NSW1iLsEXXBdb_QRua59SoxIGZ2aac_kmmnP5I",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426224/%E6%B7%B1%E5%9C%B3%E5%9C%B0%E9%90%B510%E8%99%9F%E7%B7%9A%E8%BB%8A%E5%BB%82%E6%BF%83%E7%85%99%E5%AF%86%E5%B8%83%E4%B9%98%E5%AE%A2%E7%B4%9B%E6%8E%A9%E5%8F%A3%E9%BC%BB-%E5%AE%98%E6%96%B9-%E5%B0%BF%E8%A2%8B%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-27T07:59:04.153Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "深圳地鐵10號線車廂濃煙密布乘客掩口鼻　官方：充電寶冒煙│有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879329285476352642378.jpeg/eMKR0NSW1iLsEXXBdb_QRua59SoxIGZ2aac_kmmnP5I",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426224/%E6%B7%B1%E5%9C%B3%E5%9C%B0%E9%90%B510%E8%99%9F%E7%B7%9A%E8%BB%8A%E5%BB%82%E6%BF%83%E7%85%99%E5%AF%86%E5%B8%83%E4%B9%98%E5%AE%A2%E6%8E%A9%E5%8F%A3%E9%BC%BB-%E5%AE%98%E6%96%B9-%E5%85%85%E9%9B%BB%E5%AF%B6%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-27T07:45:03.638Z",
     "strategy": ".content-card__main"
   }
 ];
