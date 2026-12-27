@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T08:21:38.875Z
+// Last updated: 2026-12-27T08:45:03.604Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宋祖兒改名孫凡清復出《新聊齋》　演「樹妖姥姥」退場哭戲獲激讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213871738765447168145082.png/VCEr0QUxVzTO-Fyn3y-npotUes3ZZ8KLMaYRPTGmET0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426180/%E5%AE%8B%E7%A5%96%E5%85%92%E6%94%B9%E5%90%8D%E5%AD%AB%E5%87%A1%E6%B8%85%E5%BE%A9%E5%87%BA-%E6%96%B0%E8%81%8A%E9%BD%8B-%E6%BC%94-%E6%A8%B9%E5%A6%96%E5%A7%A5%E5%A7%A5-%E9%80%80%E5%A0%B4%E5%93%AD%E6%88%B2%E7%8D%B2%E6%BF%80%E8%AE%9A",
+    "timestamp": "2026-12-27T08:45:03.604Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "喀麥隆體育場演唱會前人踩人　至少9死多為年輕女性｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213797196273553408190827.png/t0a4GEstlqY9mK1lS0TXEnJZssplo3F6HIalUByGpVA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60426153/av%E5%A5%B3%E5%84%AA%E6%A9%AB%E5%AE%AE%E4%B8%83%E6%B5%B7%E5%82%B3%E6%AD%BB%E8%A8%8A3%E5%B9%B4%E5%A4%A7%E9%80%86%E8%BD%89-%E5%A0%B1%E5%96%AA%E4%BA%BA%E6%94%B9%E5%8F%A3%E5%9D%A6%E6%89%BF%E6%8F%AD%E5%81%87%E6%AD%BB%E9%80%80%E5%9C%88%E5%8E%9F%E5%9B%A0",
     "timestamp": "2026-12-27T02:35:57.473Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "【每日星座】佳節購物山羊座掃貨都講紀律　水瓶座最愛古怪小物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213167260688977920208451.jpeg/Tl6OOLwdnjo43YduMiTqjY0uSyTnM60fPvPbYj7z22I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425817/%E6%AF%8F%E6%97%A5%E6%98%9F%E5%BA%A7-%E4%BD%B3%E7%AF%80%E8%B3%BC%E7%89%A9%E5%B1%B1%E7%BE%8A%E5%BA%A7%E6%8E%83%E8%B2%A8%E9%83%BD%E8%AC%9B%E7%B4%80%E5%BE%8B-%E6%B0%B4%E7%93%B6%E5%BA%A7%E6%9C%80%E6%84%9B%E5%8F%A4%E6%80%AA%E5%B0%8F%E7%89%A9",
-    "timestamp": "2026-12-27T02:23:26.199Z",
     "strategy": ".content-card__main"
   }
 ];
