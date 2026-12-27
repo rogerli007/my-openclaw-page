@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T02:59:00.957Z
+// Last updated: 2026-12-27T03:21:56.047Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "泰媒：中國籍學生在港被騙200萬　被誘騙至泰後父母被勒索3500萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213813715791515648536210.jpeg/GloL_FG22-hObHJz1F0DYRWhGHZR37zemS1UCpktVAo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426165/%E6%B3%B0%E5%AA%92-%E4%B8%AD%E5%9C%8B%E7%B1%8D%E5%AD%B8%E7%94%9F%E5%9C%A8%E6%B8%AF%E8%A2%AB%E9%A8%99200%E8%90%AC-%E8%A2%AB%E8%AA%98%E9%A8%99%E8%87%B3%E6%B3%B0%E5%BE%8C%E7%88%B6%E6%AF%8D%E8%A2%AB%E5%8B%92%E7%B4%A23500%E8%90%AC",
+    "timestamp": "2026-12-27T03:21:56.047Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "高盛︰今年存儲晶片價格已暴漲300%　預計2028年轉跌︱投行觀點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426136/%E4%B8%AD%E7%92%B0%E5%95%86%E5%BB%88%E6%9C%83%E6%89%80%E7%96%91%E9%81%AD%E7%88%86%E7%AB%8A-%E8%81%B7%E5%93%A1%E6%8F%AD%E9%9B%AA%E8%8C%84%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B-%E9%87%8D%E6%A1%88%E7%B5%84%E8%BF%BD%E7%B7%9D4%E8%87%B35%E7%94%B7",
     "timestamp": "2026-12-26T19:59:03.086Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中環商廈會所疑遭爆竊　職員揭雪茄不翼而飛　重案組追緝4至5男",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250122/958720576547983360972416.jpeg/BgKyKlAUfnS1yMOgSUgz3_XAHVSeXx3aHC3lVBwt5VQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426136/%E4%B8%AD%E7%92%B0%E5%95%86%E5%BB%88%E6%9C%83%E6%89%80%E7%96%91%E9%81%AD%E7%88%86%E7%AB%8A-%E8%81%B7%E5%93%A1%E6%8F%AD%E9%9B%AA%E8%8C%84%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B-%E9%87%8D%E6%A1%88%E7%B5%84%E8%BF%BD%E7%B7%9D4%E8%87%B35%E7%94%B7",
-    "timestamp": "2026-12-26T19:44:56.672Z",
     "strategy": ".content-card__main"
   }
 ];
