@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T14:29:34.241Z
+// Last updated: 2026-12-27T14:59:02.334Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新蒲崗公司被指虐畜　店方澄清誤會正為狗換大籠　承諾善待天竺鼠",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213988061264744448091756.jpeg/vcSzSH944aK2AaP_xATVlB0ALlN8RYweWbXRZlm10WY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426299/%E6%96%B0%E8%92%B2%E5%B4%97%E5%85%AC%E5%8F%B8%E8%A2%AB%E6%8C%87%E8%99%90%E7%95%9C-%E5%BA%97%E6%96%B9%E6%BE%84%E6%B8%85%E8%AA%A4%E6%9C%83%E6%AD%A3%E7%82%BA%E7%8B%97%E6%8F%9B%E5%A4%A7%E7%B1%A0-%E6%89%BF%E8%AB%BE%E5%96%84%E5%BE%85%E5%A4%A9%E7%AB%BA%E9%BC%A0",
+    "timestamp": "2026-12-27T14:59:02.334Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葛飾北齋《神奈川沖浪裏》拍賣2,743萬歐元　創日版畫紀錄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213910403705737216964102.jpeg/St0xsiJlw4d4CNvOKWMmLHYlgdlm-2oM9Z9y5vWfcuY?v=w1920r16_9",
     "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60426257/%E5%A4%A7%E5%9F%94%E5%8D%8A%E9%A6%AC2026-3000%E4%BA%BA%E6%B2%BF%E5%90%90%E9%9C%B2%E6%B8%AF%E6%9E%97%E6%9D%91%E6%B2%B3%E8%B7%91%E6%AD%A5-%E9%AB%94%E8%82%B2%E6%9C%83%E5%86%80%E6%98%8E%E5%B9%B4%E6%93%B4%E5%A4%A7%E8%A6%8F%E6%A8%A1",
     "timestamp": "2026-12-27T09:45:06.427Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "佘詩曼喪母後首過聖誕IG發聲　送心卡悼亡母盼天堂重逢：我想念你",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904313022156800730685.png/KpwgEMne0pusFn_VKEUk-mKBrl87-5jrb0_bsW9P27E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426248/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%96%AA%E6%AF%8D%E5%BE%8C%E9%A6%96%E9%81%8E%E8%81%96%E8%AA%95ig%E7%99%BC%E8%81%B2-%E9%80%81%E5%BF%83%E5%8D%A1%E6%82%BC%E4%BA%A1%E6%AF%8D%E7%9B%BC%E5%A4%A9%E5%A0%82%E9%87%8D%E9%80%A2-%E6%88%91%E6%83%B3%E5%BF%B5%E4%BD%A0",
-    "timestamp": "2026-12-27T09:19:03.633Z",
     "strategy": ".content-card__main"
   }
 ];
