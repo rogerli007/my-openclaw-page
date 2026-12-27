@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T23:18:06.333Z
+// Last updated: 2026-12-27T23:29:24.181Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "糖尿足｜腳跟擦傷以為小事？六旬翁自行塗藥 傷口潰爛險截肢！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187384487655247872273516.jpeg/kHw8jBc5GbXhU6KeijZOXLxmAqmQSjuCrgyK6q4Miuo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60399903/%E7%B3%96%E5%B0%BF%E8%B6%B3-%E8%85%B3%E8%B7%9F%E6%93%A6%E5%82%B7%E4%BB%A5%E7%82%BA%E5%B0%8F%E4%BA%8B-%E5%85%AD%E6%97%AC%E7%BF%81%E8%87%AA%E8%A1%8C%E5%A1%97%E8%97%A5-%E5%82%B7%E5%8F%A3%E6%BD%B0%E7%88%9B%E9%9A%AA%E6%88%AA%E8%82%A2",
+    "timestamp": "2026-12-27T23:29:24.181Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美大學「懸案課」破3年失蹤案　師生分析資料僅90分鐘即尋獲遺骸",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-27T17:29:15.114Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁來港三個月學識廣東話：第一句學「有冇搞錯」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531080322191360398750.jpeg/vi6VhWvl9RnydyXo9KTExKZtOSo0_D389QxGw_UMRsM",
-    "url": "https://www.hk01.com/01TV/60426029/%E5%A7%9A%E6%AD%A3%E8%8F%81%E4%BE%86%E6%B8%AF%E4%B8%89%E5%80%8B%E6%9C%88%E5%AD%B8%E8%AD%98%E5%BB%A3%E6%9D%B1%E8%A9%B1-%E7%AC%AC%E4%B8%80%E5%8F%A5%E5%AD%B8-%E6%9C%89%E5%86%87%E6%90%9E%E9%8C%AF",
-    "timestamp": "2026-12-27T17:17:06.564Z",
     "strategy": ".content-card__main"
   }
 ];
