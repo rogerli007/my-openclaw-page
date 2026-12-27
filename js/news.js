@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T05:45:15.327Z
+// Last updated: 2026-12-27T05:59:00.751Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213852660097093632420731.jpeg/4wSTC2svNFCtU1K7GkuBpan-L8jv_zDsf5Ke6n-Snuo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426191/%E4%BD%95%E6%96%87%E7%94%B0%E5%9C%B0%E7%94%A2%E8%88%96%E5%B0%BF%E8%A2%8B%E7%96%91%E9%81%8E%E7%86%B1%E8%B5%B7%E7%81%AB-%E7%87%92%E7%9D%80%E9%9B%9C%E7%89%A9-%E7%94%B7%E8%81%B7%E5%93%A1%E5%90%B8%E5%85%A5%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2",
+    "timestamp": "2026-12-27T05:59:00.751Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕長假｜截至早上十時18萬人次過關　機場、皇崗、港珠澳最繁忙",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213754658481246208830169.jpeg/jP-9ySC1QdMYuYn32E2vCaMSPOCegbJXpwe5IqcHuSI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426142/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E5%88%A9%E7%89%A9%E6%B5%A6-%E6%9B%BC%E5%9F%8E%E4%BD%9C%E5%AE%A22-1%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0",
     "timestamp": "2026-12-26T23:58:53.029Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜侯城主場1：1逼和利物浦　曼城作客2：1勝紐卡素",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213754658481246208830169.jpeg/jP-9ySC1QdMYuYn32E2vCaMSPOCegbJXpwe5IqcHuSI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426142/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E5%88%A9%E7%89%A9%E6%B5%A6-%E6%9B%BC%E5%9F%8E%E4%BD%9C%E5%AE%A22-1%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0",
-    "timestamp": "2026-12-26T23:29:29.786Z",
     "strategy": ".content-card__main"
   }
 ];
