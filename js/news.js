@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T05:29:44.256Z
+// Last updated: 2026-12-27T05:45:15.327Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕長假｜截至早上十時18萬人次過關　機場、皇崗、港珠澳最繁忙",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205231876151709696259076.jpeg/4v3TJQ4EcVEm7lMaqzGuhg0xUuN1jMYRR1239mJdt_Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426198/%E8%81%96%E8%AA%95%E9%95%B7%E5%81%87-%E6%88%AA%E8%87%B3%E6%97%A9%E4%B8%8A%E5%8D%81%E6%99%8218%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%81%8E%E9%97%9C-%E6%A9%9F%E5%A0%B4-%E7%9A%87%E5%B4%97-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E6%9C%80%E7%B9%81%E5%BF%99",
+    "timestamp": "2026-12-27T05:45:15.327Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "粵京津多家電訊商關閉境外來電短信　附廣東移動等重新開通方法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213754658481246208830169.jpeg/jP-9ySC1QdMYuYn32E2vCaMSPOCegbJXpwe5IqcHuSI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426142/%E8%8B%B1%E8%B6%85-%E4%BE%AF%E5%9F%8E%E4%B8%BB%E5%A0%B41-1%E9%80%BC%E5%92%8C%E5%88%A9%E7%89%A9%E6%B5%A6-%E6%9B%BC%E5%9F%8E%E4%BD%9C%E5%AE%A22-1%E5%8B%9D%E7%B4%90%E5%8D%A1%E7%B4%A0",
     "timestamp": "2026-12-26T23:29:29.786Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "佛羅里達州兇殺案4婦孺遭刺斃　涉案男自行報警稱「殺死了家人」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213743761461350400135647.jpeg/xj-LxONDEsborBljDRLgNFurnrgEc_l-JBFL7SQRS-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426140/%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E5%85%87%E6%AE%BA%E6%A1%884%E5%A9%A6%E5%AD%BA%E9%81%AD%E5%88%BA%E6%96%83-%E6%B6%89%E6%A1%88%E7%94%B7%E8%87%AA%E8%A1%8C%E5%A0%B1%E8%AD%A6%E7%A8%B1-%E6%AE%BA%E6%AD%BB%E4%BA%86%E5%AE%B6%E4%BA%BA",
-    "timestamp": "2026-12-26T22:59:04.861Z",
     "strategy": ".content-card__main"
   }
 ];
