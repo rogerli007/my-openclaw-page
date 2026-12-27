@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T19:17:13.222Z
+// Last updated: 2026-12-27T19:29:33.782Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁13歲被星探發掘拍廣告：海洋公園通宵拍攝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531460410019840289153.jpeg/xgJPmeuCOYpXJ3yS3dLCEQty0DQZIgRn4ZE0D-GRNA8",
+    "url": "https://www.hk01.com/01TV/60426031/%E5%A7%9A%E6%AD%A3%E8%8F%8113%E6%AD%B2%E8%A2%AB%E6%98%9F%E6%8E%A2%E7%99%BC%E6%8E%98%E6%8B%8D%E5%BB%A3%E5%91%8A-%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E9%80%9A%E5%AE%B5%E6%8B%8D%E6%94%9D",
+    "timestamp": "2026-12-27T19:29:33.782Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁13歲被星探發掘拍廣告：海洋公園通宵拍攝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426232/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E7%89%88%E8%81%96%E8%AA%95%E6%92%AD%E5%87%BA-%E6%AD%A3%E5%8F%8D%E5%8F%A3%E7%A2%91%E4%B8%80%E6%96%87%E7%9D%87-%E7%88%9B%E7%95%AA%E8%8C%8481-%E4%BB%8D%E6%8E%80%E7%88%AD%E8%AD%B0",
     "timestamp": "2026-12-27T13:58:59.592Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《哈利波特》HBO版聖誕播出｜正反口碑一文睇　爛番茄81%仍掀爭議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426232/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E7%89%88%E8%81%96%E8%AA%95%E6%92%AD%E5%87%BA-%E6%AD%A3%E5%8F%8D%E5%8F%A3%E7%A2%91%E4%B8%80%E6%96%87%E7%9D%87-%E7%88%9B%E7%95%AA%E8%8C%8481-%E4%BB%8D%E6%8E%80%E7%88%AD%E8%AD%B0",
-    "timestamp": "2026-12-27T13:44:50.169Z",
     "strategy": ".content-card__main"
   }
 ];
