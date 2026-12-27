@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-26T23:58:53.029Z
+// Last updated: 2026-12-27T00:35:49.467Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中環街頭情侶嬉戲女方突嗌救命　男子介入遭咬傷　29歲男友被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261220/1211110849498845184219437.jpeg/I-AdUuUnudaN1loWOpOXwGuAeAAilhSE5K6NxeSujcU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426143/%E4%B8%AD%E7%92%B0%E8%A1%97%E9%A0%AD%E6%83%85%E4%BE%B6%E5%AC%89%E6%88%B2%E5%A5%B3%E6%96%B9%E7%AA%81%E5%97%8C%E6%95%91%E5%91%BD-%E7%94%B7%E5%AD%90%E4%BB%8B%E5%85%A5%E9%81%AD%E5%92%AC%E5%82%B7-29%E6%AD%B2%E7%94%B7%E5%8F%8B%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-27T00:35:49.467Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜侯城主場1：1逼和利物浦　曼城作客2：1勝紐卡素",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518369064488960129435.jpeg/yy_dMJ1vUz8lve4SUENOSf7bWESnQAbnXjTsmV407Jk",
     "url": "https://www.hk01.com/01TV/60426017/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%AB%A5%E5%B9%B4%E7%82%BA%E5%96%9D%E9%AE%AE%E5%A5%B6%E5%85%A5%E9%AB%94%E6%93%8D%E9%9A%8A-%E5%A3%93%E8%85%BF%E9%80%BC%E6%B1%97%E8%BE%9B%E8%8B%A6%E4%BB%8D%E6%92%90%E4%BD%8F",
     "timestamp": "2026-12-26T17:17:13.935Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國對古巴動武風險增　外媒：近20美國軍機赴佛羅里達州集結",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213655698894753792728463.jpeg/NOwSsjcIZEMqbHI0CBD5GAupcflM2UzU8zi1A_M4tQM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426129/%E7%BE%8E%E5%9C%8B%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6%E9%A2%A8%E9%9A%AA%E5%A2%9E-%E5%A4%96%E5%AA%92-%E8%BF%9120%E7%BE%8E%E5%9C%8B%E8%BB%8D%E6%A9%9F%E8%B5%B4%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90",
-    "timestamp": "2026-12-26T16:59:03.065Z",
     "strategy": ".content-card__main"
   }
 ];
