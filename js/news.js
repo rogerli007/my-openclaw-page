@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T22:59:04.334Z
+// Last updated: 2026-12-27T23:18:06.333Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美大學「懸案課」破3年失蹤案　師生分析資料僅90分鐘即尋獲遺骸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212063509978812416784013.png/6LS52Azu6w1NLJ38pnoeZWphy7T_NobpCBGxGggRsRo",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424572/%E7%BE%8E%E5%A4%A7%E5%AD%B8-%E6%87%B8%E6%A1%88%E8%AA%B2-%E7%A0%B43%E5%B9%B4%E5%A4%B1%E8%B9%A4%E6%A1%88-%E5%B8%AB%E7%94%9F%E5%88%86%E6%9E%90%E8%B3%87%E6%96%99%E5%83%8590%E5%88%86%E9%90%98%E5%8D%B3%E5%B0%8B%E7%8D%B2%E9%81%BA%E9%AA%B8",
+    "timestamp": "2026-12-27T23:18:06.333Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "許惠菁同框大21歲劉浩龍慶聖誕　貼頭親密合照曝光網民驚呼非一般",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531080322191360398750.jpeg/vi6VhWvl9RnydyXo9KTExKZtOSo0_D389QxGw_UMRsM",
     "url": "https://www.hk01.com/01TV/60426029/%E5%A7%9A%E6%AD%A3%E8%8F%81%E4%BE%86%E6%B8%AF%E4%B8%89%E5%80%8B%E6%9C%88%E5%AD%B8%E8%AD%98%E5%BB%A3%E6%9D%B1%E8%A9%B1-%E7%AC%AC%E4%B8%80%E5%8F%A5%E5%AD%B8-%E6%9C%89%E5%86%87%E6%90%9E%E9%8C%AF",
     "timestamp": "2026-12-27T17:17:06.564Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "上海動漫展傷人案　漫畫家遭美工刀割傷　16歲少女被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214011794226417664095861.png/td90mUN8EPd4GlQcxxeBmMlrTMyHltoFd6hnvneoZ74?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426313/%E4%B8%8A%E6%B5%B7%E5%8B%95%E6%BC%AB%E5%B1%95%E5%82%B7%E4%BA%BA%E6%A1%88-%E6%BC%AB%E7%95%AB%E5%AE%B6%E9%81%AD%E7%BE%8E%E5%B7%A5%E5%88%80%E5%89%B2%E5%82%B7-16%E6%AD%B2%E5%B0%91%E5%A5%B3%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-27T16:59:07.753Z",
     "strategy": ".content-card__main"
   }
 ];
