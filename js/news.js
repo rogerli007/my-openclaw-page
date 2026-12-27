@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T16:44:59.563Z
+// Last updated: 2026-12-27T16:59:07.753Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "上海動漫展傷人案　漫畫家遭美工刀割傷　16歲少女被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214011794226417664095861.png/td90mUN8EPd4GlQcxxeBmMlrTMyHltoFd6hnvneoZ74?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426313/%E4%B8%8A%E6%B5%B7%E5%8B%95%E6%BC%AB%E5%B1%95%E5%82%B7%E4%BA%BA%E6%A1%88-%E6%BC%AB%E7%95%AB%E5%AE%B6%E9%81%AD%E7%BE%8E%E5%B7%A5%E5%88%80%E5%89%B2%E5%82%B7-16%E6%AD%B2%E5%B0%91%E5%A5%B3%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-27T16:59:07.753Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "上海動漫展傷人案　漫畫家遭美工刀割傷　16歲少女被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260811/1163675482432999424964703.jpeg/UcQ-eHdqKYu--xuOhTIF1-Bm2hBa5fEQV6cqrlenKq4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426265/%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E7%B8%BD%E7%B5%B1%E4%B8%8B%E4%BB%A4%E5%89%8A%E5%AE%98%E5%83%9A40-%E6%95%88%E4%BB%BF%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%B8%BD%E7%B5%B1-%E9%9B%BB%E9%8B%B8-%E6%A8%A1%E5%BC%8F",
     "timestamp": "2026-12-27T11:29:56.823Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "秀茂坪邨48歲婦疑食麵期間鯁喉　一度昏迷　送院後恢復清醒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208647873336446976862704.jpeg/g9hA458-j7JZvh8Yw_foLnVwLO0tJowvZfNVUWXzVVE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426276/%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A848%E6%AD%B2%E5%A9%A6%E7%96%91%E9%A3%9F%E9%BA%B5%E6%9C%9F%E9%96%93%E9%AF%81%E5%96%89-%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E5%BE%8C%E6%81%A2%E5%BE%A9%E6%B8%85%E9%86%92",
-    "timestamp": "2026-12-27T11:18:04.883Z",
     "strategy": ".content-card__main"
   }
 ];
