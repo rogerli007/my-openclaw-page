@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T15:59:04.734Z
+// Last updated: 2026-12-27T16:19:10.918Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "油牆假期｜趙羅尼同阿霞嘴咀賣關子  世上得4人知：拍時候清晒場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214009978931646464503671.jpeg/PkZ_URFHkpm2Lj_BaztQ0O2bQ0VqFasU6yo2rc4qNq0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426312/%E6%B2%B9%E7%89%86%E5%81%87%E6%9C%9F-%E8%B6%99%E7%BE%85%E5%B0%BC%E5%90%8C%E9%98%BF%E9%9C%9E%E5%98%B4%E5%92%80%E8%B3%A3%E9%97%9C%E5%AD%90-%E4%B8%96%E4%B8%8A%E5%BE%974%E4%BA%BA%E7%9F%A5-%E6%8B%8D%E6%99%82%E5%80%99%E6%B8%85%E6%99%92%E5%A0%B4",
+    "timestamp": "2026-12-27T16:19:10.918Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國泰：飛英客機技術問題改降成都　與7月曾羅馬尼亞上空失聯無關",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213925916212989952897540.jpeg/_S4bQAP3cmNNPc9lauKaO6SZIgkGACp1zpOue86Trns?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426267/%E5%85%83%E6%9C%97%E5%A4%A7%E6%A3%A0%E7%B4%85%E8%91%892026%E7%9B%B4%E6%93%8A-%E6%A5%93%E9%A6%99%E6%9E%97%E8%91%89%E9%96%8B%E5%A7%8B%E7%B4%85-8-8%E5%BA%A6%E5%AF%92%E6%B5%81%E7%84%A1%E7%A4%99%E8%B3%9E%E6%A5%93%E4%BA%BA%E6%BD%AE",
     "timestamp": "2026-12-27T10:59:08.691Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "林海峰8.8度低溫跑15K再游冬泳　將迎60歲體能之巔：唔係好凍咋嘛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213919166763896832061849.png/wP5qNnkw9JSTbZUvD6Hca3lhhVabA2okxmUVFsZlFRY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426263/%E6%9E%97%E6%B5%B7%E5%B3%B08-8%E5%BA%A6%E4%BD%8E%E6%BA%AB%E8%B7%9115k%E5%86%8D%E6%B8%B8%E5%86%AC%E6%B3%B3-%E5%B0%87%E8%BF%8E60%E6%AD%B2%E9%AB%94%E8%83%BD%E4%B9%8B%E5%B7%94-%E5%94%94%E4%BF%82%E5%A5%BD%E5%87%8D%E5%92%8B%E5%98%9B",
-    "timestamp": "2026-12-27T10:44:53.516Z",
     "strategy": ".content-card__main"
   }
 ];
