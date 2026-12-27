@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T13:44:50.169Z
+// Last updated: 2026-12-27T13:58:59.592Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《哈利波特》HBO版聖誕播出｜正反口碑一文睇　爛番茄81%仍掀爭議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426232/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E7%89%88%E8%81%96%E8%AA%95%E6%92%AD%E5%87%BA-%E6%AD%A3%E5%8F%8D%E5%8F%A3%E7%A2%91%E4%B8%80%E6%96%87%E7%9D%87-%E7%88%9B%E7%95%AA%E8%8C%8481-%E4%BB%8D%E6%8E%80%E7%88%AD%E8%AD%B0",
+    "timestamp": "2026-12-27T13:58:59.592Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《哈利波特》HBO版聖誕播出｜正反口碑一文睇　爛番茄81%仍掀爭議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213871738765447168145082.png/VCEr0QUxVzTO-Fyn3y-npotUes3ZZ8KLMaYRPTGmET0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426180/%E5%AE%8B%E7%A5%96%E5%85%92%E6%94%B9%E5%90%8D%E5%AD%AB%E5%87%A1%E6%B8%85%E5%BE%A9%E5%87%BA-%E6%96%B0%E8%81%8A%E9%BD%8B-%E6%BC%94-%E6%A8%B9%E5%A6%96%E5%A7%A5%E5%A7%A5-%E9%80%80%E5%A0%B4%E5%93%AD%E6%88%B2%E7%8D%B2%E6%BF%80%E8%AE%9A",
     "timestamp": "2026-12-27T08:45:03.604Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "喀麥隆體育場演唱會前人踩人　至少9死多為年輕女性｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213888633098997760690375.png/ojWRnxYbJs7j5gG0GItJdhpJqv-ShXxw2zs30Ns7N9A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426228/%E5%96%80%E9%BA%A5%E9%9A%86%E9%AB%94%E8%82%B2%E5%A0%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%89%8D%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E8%87%B3%E5%B0%919%E6%AD%BB%E5%A4%9A%E7%82%BA%E5%B9%B4%E8%BC%95%E5%A5%B3%E6%80%A7-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-27T08:21:38.875Z",
     "strategy": ".content-card__main"
   }
 ];
