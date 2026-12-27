@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T10:44:53.516Z
+// Last updated: 2026-12-27T10:59:08.691Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元朗大棠紅葉2026直擊｜楓香林葉開始紅　8.8度寒流無礙賞楓人潮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213925916212989952897540.jpeg/_S4bQAP3cmNNPc9lauKaO6SZIgkGACp1zpOue86Trns?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426267/%E5%85%83%E6%9C%97%E5%A4%A7%E6%A3%A0%E7%B4%85%E8%91%892026%E7%9B%B4%E6%93%8A-%E6%A5%93%E9%A6%99%E6%9E%97%E8%91%89%E9%96%8B%E5%A7%8B%E7%B4%85-8-8%E5%BA%A6%E5%AF%92%E6%B5%81%E7%84%A1%E7%A4%99%E8%B3%9E%E6%A5%93%E4%BA%BA%E6%BD%AE",
+    "timestamp": "2026-12-27T10:59:08.691Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "林海峰8.8度低溫跑15K再游冬泳　將迎60歲體能之巔：唔係好凍咋嘛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213837637748527104419570.jpeg/7Jgs1_fJQ5vK8Ezw-56HJhkMSpnc2B0_Dz6C_w8-gv8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426181/%E6%9C%B1%E9%82%A6%E5%BE%A9%E8%BE%AD%E4%B8%96%E4%B8%AD%E6%96%87%E9%9B%BB%E8%85%A6%E4%B9%8B%E7%88%B6%E4%BA%AB%E5%B9%B489%E6%AD%B2-%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95%E9%99%AA%E9%A6%99%E6%B8%AF%E4%BA%BA%E6%89%93%E5%AD%97%E5%8D%8A%E4%B8%96%E7%B4%80",
     "timestamp": "2026-12-27T04:59:06.623Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "譚俊彥任祉妍一家四口北京歡度聖誕　兩姊弟就讀私立名校品學兼優",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213808816345321472302458.jpeg/yqUzdKYZctMV8KfzRIJSfHKMGPpeWwvtbdfVJ23X1Sc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426152/%E8%AD%9A%E4%BF%8A%E5%BD%A5%E4%BB%BB%E7%A5%89%E5%A6%8D%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E5%8C%97%E4%BA%AC%E6%AD%A1%E5%BA%A6%E8%81%96%E8%AA%95-%E5%85%A9%E5%A7%8A%E5%BC%9F%E5%B0%B1%E8%AE%80%E7%A7%81%E7%AB%8B%E5%90%8D%E6%A0%A1%E5%93%81%E5%AD%B8%E5%85%BC%E5%84%AA",
-    "timestamp": "2026-12-27T04:45:09.800Z",
     "strategy": ".content-card__main"
   }
 ];
