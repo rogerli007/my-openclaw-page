@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T11:45:03.868Z
+// Last updated: 2026-12-27T11:59:00.372Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "平安夜警署過夜｜閱報道方知失物屬兩少女　的士車行交警署歸原主",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240514/867078637353046016495106.jpeg/zpJ451EYfcxLMaQ-pUcDFXWOW4bTzV1MLm8H_QtvB_0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426282/%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%AD%A6%E7%BD%B2%E9%81%8E%E5%A4%9C-%E9%96%B1%E5%A0%B1%E9%81%93%E6%96%B9%E7%9F%A5%E5%A4%B1%E7%89%A9%E5%B1%AC%E5%85%A9%E5%B0%91%E5%A5%B3-%E7%9A%84%E5%A3%AB%E8%BB%8A%E8%A1%8C%E4%BA%A4%E8%AD%A6%E7%BD%B2%E6%AD%B8%E5%8E%9F%E4%B8%BB",
+    "timestamp": "2026-12-27T11:59:00.372Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "擁抱超20秒能帶來幸福？研究揭每日擁抱7大身心奇效　可瞬間減壓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213852660097093632420731.jpeg/4wSTC2svNFCtU1K7GkuBpan-L8jv_zDsf5Ke6n-Snuo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426191/%E4%BD%95%E6%96%87%E7%94%B0%E5%9C%B0%E7%94%A2%E8%88%96%E5%B0%BF%E8%A2%8B%E7%96%91%E9%81%8E%E7%86%B1%E8%B5%B7%E7%81%AB-%E7%87%92%E7%9D%80%E9%9B%9C%E7%89%A9-%E7%94%B7%E8%81%B7%E5%93%A1%E5%90%B8%E5%85%A5%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2",
     "timestamp": "2026-12-27T05:59:00.751Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "聖誕長假｜截至早上十時18萬人次過關　機場、皇崗、港珠澳最繁忙",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261203/1205231876151709696259076.jpeg/4v3TJQ4EcVEm7lMaqzGuhg0xUuN1jMYRR1239mJdt_Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426198/%E8%81%96%E8%AA%95%E9%95%B7%E5%81%87-%E6%88%AA%E8%87%B3%E6%97%A9%E4%B8%8A%E5%8D%81%E6%99%8218%E8%90%AC%E4%BA%BA%E6%AC%A1%E9%81%8E%E9%97%9C-%E6%A9%9F%E5%A0%B4-%E7%9A%87%E5%B4%97-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E6%9C%80%E7%B9%81%E5%BF%99",
-    "timestamp": "2026-12-27T05:45:15.327Z",
     "strategy": ".content-card__main"
   }
 ];
