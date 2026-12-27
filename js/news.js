@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T09:19:03.633Z
+// Last updated: 2026-12-27T09:45:06.427Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大埔半馬2026｜3000人沿吐露港林村河跑步　體育會冀明年擴大規模",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213910403705737216964102.jpeg/St0xsiJlw4d4CNvOKWMmLHYlgdlm-2oM9Z9y5vWfcuY?v=w1920r16_9",
+    "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60426257/%E5%A4%A7%E5%9F%94%E5%8D%8A%E9%A6%AC2026-3000%E4%BA%BA%E6%B2%BF%E5%90%90%E9%9C%B2%E6%B8%AF%E6%9E%97%E6%9D%91%E6%B2%B3%E8%B7%91%E6%AD%A5-%E9%AB%94%E8%82%B2%E6%9C%83%E5%86%80%E6%98%8E%E5%B9%B4%E6%93%B4%E5%A4%A7%E8%A6%8F%E6%A8%A1",
+    "timestamp": "2026-12-27T09:45:06.427Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佘詩曼喪母後首過聖誕IG發聲　送心卡悼亡母盼天堂重逢：我想念你",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213815648426135552768395.jpeg/kooAJ2KKeUHPfezjbAW5MWjIUQv71ZffgUs5i4FLOYs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426162/%E8%81%96%E8%AA%95boxingday-%E8%A8%AA%E6%B8%AF%E5%85%A7%E5%9C%B0%E5%AE%A2%E5%A2%9E%E9%80%BE%E5%80%8D-%E5%A4%96%E5%9C%8B%E5%AE%A2%E5%A4%9A10-%E7%95%99%E6%B8%AF%E9%81%8E%E7%AF%80%E6%B8%AF%E4%BA%BA%E5%A2%9E",
     "timestamp": "2026-12-27T03:34:41.140Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "泰媒：中國籍學生在港被騙200萬　被誘騙至泰後父母被勒索3500萬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213813715791515648536210.jpeg/GloL_FG22-hObHJz1F0DYRWhGHZR37zemS1UCpktVAo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426165/%E6%B3%B0%E5%AA%92-%E4%B8%AD%E5%9C%8B%E7%B1%8D%E5%AD%B8%E7%94%9F%E5%9C%A8%E6%B8%AF%E8%A2%AB%E9%A8%99200%E8%90%AC-%E8%A2%AB%E8%AA%98%E9%A8%99%E8%87%B3%E6%B3%B0%E5%BE%8C%E7%88%B6%E6%AF%8D%E8%A2%AB%E5%8B%92%E7%B4%A23500%E8%90%AC",
-    "timestamp": "2026-12-27T03:21:56.047Z",
     "strategy": ".content-card__main"
   }
 ];
