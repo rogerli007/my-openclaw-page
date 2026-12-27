@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T11:59:00.372Z
+// Last updated: 2026-12-27T12:22:40.200Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "破邊洲第二階段預約制｜漁護署：第三日共2180人預約　約28%甩底",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213945521144598528804123.jpeg/LOvgrKlvjKLZYFCc6bJrO--P1JyC7ZlkeQ_-6nkP_uo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426284/%E7%A0%B4%E9%82%8A%E6%B4%B2%E7%AC%AC%E4%BA%8C%E9%9A%8E%E6%AE%B5%E9%A0%90%E7%B4%84%E5%88%B6-%E6%BC%81%E8%AD%B7%E7%BD%B2-%E7%AC%AC%E4%B8%89%E6%97%A5%E5%85%B12180%E4%BA%BA%E9%A0%90%E7%B4%84-%E7%B4%8428-%E7%94%A9%E5%BA%95",
+    "timestamp": "2026-12-27T12:22:40.200Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "平安夜警署過夜｜閱報道方知失物屬兩少女　的士車行交警署歸原主",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213853993038516224206713.png/varilpTXZpOddNKZtfuMrfK4xGC9xt_8Zk02DWZNNg0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426200/%E5%8A%89%E5%BE%B7%E8%8F%AF%E6%BC%94%E5%94%B1%E6%9C%83-%E6%9E%97%E4%BF%8A%E5%82%91%E6%9C%AA%E4%BC%81%E7%A9%A9%E5%8D%87%E9%99%8D%E5%8F%B0%E7%AA%81%E6%80%A5%E9%99%8D-%E8%8F%AF%E4%BB%94%E7%B7%8A%E6%8B%96%E9%98%B2%E8%B7%8C%E7%95%B6%E5%A0%B4%E9%BB%91%E9%9D%A2",
     "timestamp": "2026-12-27T06:24:47.080Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213852660097093632420731.jpeg/4wSTC2svNFCtU1K7GkuBpan-L8jv_zDsf5Ke6n-Snuo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426191/%E4%BD%95%E6%96%87%E7%94%B0%E5%9C%B0%E7%94%A2%E8%88%96%E5%B0%BF%E8%A2%8B%E7%96%91%E9%81%8E%E7%86%B1%E8%B5%B7%E7%81%AB-%E7%87%92%E7%9D%80%E9%9B%9C%E7%89%A9-%E7%94%B7%E8%81%B7%E5%93%A1%E5%90%B8%E5%85%A5%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2",
-    "timestamp": "2026-12-27T05:59:00.751Z",
     "strategy": ".content-card__main"
   }
 ];
