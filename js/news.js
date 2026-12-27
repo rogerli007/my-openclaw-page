@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T04:30:56.875Z
+// Last updated: 2026-12-27T04:45:09.800Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "譚俊彥任祉妍一家四口北京歡度聖誕　兩姊弟就讀私立名校品學兼優",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213808816345321472302458.jpeg/yqUzdKYZctMV8KfzRIJSfHKMGPpeWwvtbdfVJ23X1Sc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426152/%E8%AD%9A%E4%BF%8A%E5%BD%A5%E4%BB%BB%E7%A5%89%E5%A6%8D%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E5%8C%97%E4%BA%AC%E6%AD%A1%E5%BA%A6%E8%81%96%E8%AA%95-%E5%85%A9%E5%A7%8A%E5%BC%9F%E5%B0%B1%E8%AE%80%E7%A7%81%E7%AB%8B%E5%90%8D%E6%A0%A1%E5%93%81%E5%AD%B8%E5%85%BC%E5%84%AA",
+    "timestamp": "2026-12-27T04:45:09.800Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "外勞搶飯碗？勞工處長兩原因談餐飲失業率高：資深中廚可考慮轉行",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1187946064368373760197604.jpeg/kIcNz8yO4rQYq6luvGZ2iuhCkf5ok7Mljtsb9o7bG_Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426139/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E4%BF%84%E8%BB%8D%E4%BB%A5%E6%9C%9D%E9%AE%AE%E8%A3%BD%E5%B0%8E%E5%BD%88%E8%A5%B2%E5%9F%BA%E8%BC%94%E8%83%BD%E6%BA%90%E5%9F%BA%E5%BB%BA-%E6%93%AC%E5%86%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%94%BB%E6%93%8A",
     "timestamp": "2026-12-26T21:58:55.779Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "寒冷霜凍警告雙生效　大帽山最低跌至-0.2度　市民凌晨冒寒追冰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213713852827439104382765.jpeg/n-W9M_b_S5LR8xvTwYeGP_aF90xgtWjjag0ucEANLnA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%87%8D%E8%AD%A6%E5%91%8A%E9%9B%99%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
-    "timestamp": "2026-12-26T21:17:18.344Z",
     "strategy": ".content-card__main"
   }
 ];
