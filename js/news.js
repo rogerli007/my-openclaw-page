@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T02:23:26.199Z
+// Last updated: 2026-12-27T02:35:57.473Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "AV女優橫宮七海傳死訊3年大逆轉　報喪人改口坦承揭假死退圈原因",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213797196273553408190827.png/t0a4GEstlqY9mK1lS0TXEnJZssplo3F6HIalUByGpVA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60426153/av%E5%A5%B3%E5%84%AA%E6%A9%AB%E5%AE%AE%E4%B8%83%E6%B5%B7%E5%82%B3%E6%AD%BB%E8%A8%8A3%E5%B9%B4%E5%A4%A7%E9%80%86%E8%BD%89-%E5%A0%B1%E5%96%AA%E4%BA%BA%E6%94%B9%E5%8F%A3%E5%9D%A6%E6%89%BF%E6%8F%AD%E5%81%87%E6%AD%BB%E9%80%80%E5%9C%88%E5%8E%9F%E5%9B%A0",
+    "timestamp": "2026-12-27T02:35:57.473Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【每日星座】佳節購物山羊座掃貨都講紀律　水瓶座最愛古怪小物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213518444733927424081932.jpeg/MntytEnaXcMYdbYgDr-t-S4aq--X-oOI4fHUA-Hx1AM",
     "url": "https://www.hk01.com/01TV/60426019/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%B0%8F%E6%99%82%E5%80%99%E6%8A%8A%E8%A5%BF%E7%93%9C%E6%8E%89%E9%80%B2%E4%BA%95%E8%A3%A1-%E9%81%AD%E5%AA%BD%E5%92%AA%E8%B2%AC%E5%82%99",
     "timestamp": "2026-12-26T19:16:58.970Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美媒：梁傑財家屬已啟程回中國　抵恩平後將告知75歲母親兒子死訊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210792667072434176823147.jpeg/vhIOzdlzBEtsuOWlFy5dqD9tZN1TgXyA-fdff_n3X38?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426133/%E7%BE%8E%E5%AA%92-%E6%A2%81%E5%82%91%E8%B2%A1%E5%AE%B6%E5%B1%AC%E5%B7%B2%E5%95%9F%E7%A8%8B%E5%9B%9E%E4%B8%AD%E5%9C%8B-%E6%8A%B5%E6%81%A9%E5%B9%B3%E5%BE%8C%E5%B0%87%E5%91%8A%E7%9F%A575%E6%AD%B2%E6%AF%8D%E8%A6%AA%E5%85%92%E5%AD%90%E6%AD%BB%E8%A8%8A",
-    "timestamp": "2026-12-26T18:59:08.582Z",
     "strategy": ".content-card__main"
   }
 ];
