@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T13:58:59.592Z
+// Last updated: 2026-12-27T14:18:07.601Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "傳西安的士狂撞人群多人倒臥血泊　死者家屬發帖求還原真相｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213980030242131968296354.png/-zobgiePXmS9gCnCL4Lqv3MFnwyFgdgF-z5euvs-Xro?v=w1920",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426295/%E5%82%B3%E8%A5%BF%E5%AE%89%E7%9A%84%E5%A3%AB%E7%8B%82%E6%92%9E%E4%BA%BA%E7%BE%A4%E5%A4%9A%E4%BA%BA%E5%80%92%E8%87%A5%E8%A1%80%E6%B3%8A-%E6%AD%BB%E8%80%85%E5%AE%B6%E5%B1%AC%E7%99%BC%E5%B8%96%E6%B1%82%E9%82%84%E5%8E%9F%E7%9C%9F%E7%9B%B8-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-27T14:18:07.601Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《哈利波特》HBO版聖誕播出｜正反口碑一文睇　爛番茄81%仍掀爭議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213888583610404864139520.jpeg/dI_-AJggai8uuHHyo4fmNGW9L7YSnUEygovNqIKLzag?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426229/%E5%B0%96%E6%B2%99%E5%92%80%E5%A2%AE%E6%A8%93-%E6%AD%BB%E8%80%85%E7%82%BAai%E5%85%AC%E5%8F%B8%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%9B%BE%E7%8D%B2%E8%8F%AF%E4%BA%BA%E5%82%91%E9%9D%92-%E7%96%91%E6%8A%95%E8%B3%87%E8%9D%95%E9%81%8E%E5%84%84%E5%B0%8B%E7%9F%AD",
     "timestamp": "2026-12-27T08:59:02.511Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宋祖兒改名孫凡清復出《新聊齋》　演「樹妖姥姥」退場哭戲獲激讚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213871738765447168145082.png/VCEr0QUxVzTO-Fyn3y-npotUes3ZZ8KLMaYRPTGmET0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426180/%E5%AE%8B%E7%A5%96%E5%85%92%E6%94%B9%E5%90%8D%E5%AD%AB%E5%87%A1%E6%B8%85%E5%BE%A9%E5%87%BA-%E6%96%B0%E8%81%8A%E9%BD%8B-%E6%BC%94-%E6%A8%B9%E5%A6%96%E5%A7%A5%E5%A7%A5-%E9%80%80%E5%A0%B4%E5%93%AD%E6%88%B2%E7%8D%B2%E6%BF%80%E8%AE%9A",
-    "timestamp": "2026-12-27T08:45:03.604Z",
     "strategy": ".content-card__main"
   }
 ];
