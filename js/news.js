@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T12:59:11.079Z
+// Last updated: 2026-12-27T13:17:48.292Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期12.27頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426292/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F12-27%E9%A0%AD%E7%8D%8E800%E8%90%AC%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
+    "timestamp": "2026-12-27T13:17:48.292Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "許冠傑尋60年古董結他傳捷報　歌迷助購同批貨：最大嘅聖誕禮物",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879329285476352642378.jpeg/eMKR0NSW1iLsEXXBdb_QRua59SoxIGZ2aac_kmmnP5I",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426224/%E6%B7%B1%E5%9C%B3%E5%9C%B0%E9%90%B510%E8%99%9F%E7%B7%9A%E8%BB%8A%E5%BB%82%E6%BF%83%E7%85%99%E5%AF%86%E5%B8%83%E4%B9%98%E5%AE%A2%E6%8E%A9%E5%8F%A3%E9%BC%BB-%E5%AE%98%E6%96%B9-%E5%85%85%E9%9B%BB%E5%AF%B6%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-27T07:45:03.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "鄭合惠子任宥綸上真人騷認戀情兼閃婚？《十二封信》戲外修成正果",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213830973154660352057831.png/kdn86cXpdDmYJ_ksbBfvMQAnUXzB-mVVb9QKy2_UCss?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426161/%E9%84%AD%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%B6%B8%E4%B8%8A%E7%9C%9F%E4%BA%BA%E9%A8%B7%E8%AA%8D%E6%88%80%E6%83%85%E5%85%BC%E9%96%83%E5%A9%9A-%E5%8D%81%E4%BA%8C%E5%B0%81%E4%BF%A1-%E6%88%B2%E5%A4%96%E4%BF%AE%E6%88%90%E6%AD%A3%E6%9E%9C",
-    "timestamp": "2026-12-27T07:19:13.520Z",
     "strategy": ".content-card__main"
   }
 ];
