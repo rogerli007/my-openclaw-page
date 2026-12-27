@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T10:18:09.993Z
+// Last updated: 2026-12-27T10:29:43.608Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "林海峰8.8度低溫跑15K再游冬泳　將迎60歲體能之巔：唔係好凍咋嘛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213919166763896832061849.png/wP5qNnkw9JSTbZUvD6Hca3lhhVabA2okxmUVFsZlFRY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426263/%E6%9E%97%E6%B5%B7%E5%B3%B08-8%E5%BA%A6%E4%BD%8E%E6%BA%AB%E8%B7%9115k%E5%86%8D%E6%B8%B8%E5%86%AC%E6%B3%B3-%E5%B0%87%E8%BF%8E60%E6%AD%B2%E9%AB%94%E8%83%BD%E4%B9%8B%E5%B7%94-%E5%94%94%E4%BF%82%E5%A5%BD%E5%87%8D%E5%92%8B%E5%98%9B",
+    "timestamp": "2026-12-27T10:29:43.608Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寒流襲台｜4日有228人心肺功能停止送院　醫生：致命的是瞬間溫差",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260827/1169661636752314368163045.jpeg/VajsB6M9SlN_XFv0r9Azjhfq3oGrh4qQRZZ9SWCWfUk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60426176/%E5%A4%96%E5%8B%9E%E6%90%B6%E9%A3%AF%E7%A2%97-%E5%8B%9E%E5%B7%A5%E8%99%95%E9%95%B7%E5%85%A9%E5%8E%9F%E5%9B%A0%E8%AB%87%E9%A4%90%E9%A3%B2%E5%A4%B1%E6%A5%AD%E7%8E%87%E9%AB%98-%E8%B3%87%E6%B7%B1%E4%B8%AD%E5%BB%9A%E5%8F%AF%E8%80%83%E6%85%AE%E8%BD%89%E8%A1%8C",
     "timestamp": "2026-12-27T04:30:56.875Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳茂波：2027年外圍環境充滿變數　以底線思維管理好風險",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213817741899730944381047.jpeg/ocHRifIZ1M-lRZmCGuVfTUjKQDPFe3dQJ8HtqgLB7ao?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60426174/%E9%99%B3%E8%8C%82%E6%B3%A2-2027%E5%B9%B4%E5%A4%96%E5%9C%8D%E7%92%B0%E5%A2%83%E5%85%85%E6%BB%BF%E8%AE%8A%E6%95%B8-%E4%BB%A5%E5%BA%95%E7%B7%9A%E6%80%9D%E7%B6%AD%E7%AE%A1%E7%90%86%E5%A5%BD%E9%A2%A8%E9%9A%AA",
-    "timestamp": "2026-12-27T03:59:02.280Z",
     "strategy": ".content-card__main"
   }
 ];
