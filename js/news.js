@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T14:45:07.353Z
+// Last updated: 2026-12-28T14:59:23.438Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "四女神優旺角開「微醺派對」JULIA孖小花暖、本庄鈴孖天神羽衣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214352507078184960476893.jpeg/DrJ5eRDJ6_Ctd9Sg7QmBmzJ1V_XwQDzOh_AHVYfwB1U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60426674/%E5%9B%9B%E5%A5%B3%E7%A5%9E%E5%84%AA%E6%97%BA%E8%A7%92%E9%96%8B-%E5%BE%AE%E9%86%BA%E6%B4%BE%E5%B0%8D-julia%E5%AD%96%E5%B0%8F%E8%8A%B1%E6%9A%96-%E6%9C%AC%E5%BA%84%E9%88%B4%E5%AD%96%E5%A4%A9%E7%A5%9E%E7%BE%BD%E8%A1%A3",
+    "timestamp": "2026-12-28T14:59:23.438Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜李保安遭對面屋嘲戴綠帽　對方激動澄清：我冇精神病",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214254268127645696735806.jpeg/RKCTEGjlStYPiGX99a3Vz-wW46qbFzN2Uspin1LKYp8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60426513/rg34%E5%90%8C%E4%BA%BA%E7%A5%AD%E7%88%86%E4%B8%8D%E9%9B%85%E9%A2%A8%E6%B3%A2-%E5%A5%B3coser%E8%B6%B4%E5%9C%B0%E9%96%8B%E8%85%BF%E9%81%AD%E5%9C%8D%E6%8B%8D-%E5%A4%A7%E6%9C%83-%E6%B0%B8%E4%B9%85%E7%A6%81%E8%B6%B3",
     "timestamp": "2026-12-28T08:38:24.720Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國襲古巴｜兩黨議員警告行動違法　民主黨人誓阻止戰爭",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250315/977452764831420416398514.jpeg/qSfhudjn48WntSvOom5VNoM9UpTwbMjn3cQjMt3EIzI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426561/%E7%BE%8E%E5%9C%8B%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%85%A9%E9%BB%A8%E8%AD%B0%E5%93%A1%E8%AD%A6%E5%91%8A%E8%A1%8C%E5%8B%95%E9%81%95%E6%B3%95-%E6%B0%91%E4%B8%BB%E9%BB%A8%E4%BA%BA%E8%AA%93%E9%98%BB%E6%AD%A2%E6%88%B0%E7%88%AD",
-    "timestamp": "2026-12-28T08:24:10.233Z",
     "strategy": ".content-card__main"
   }
 ];
