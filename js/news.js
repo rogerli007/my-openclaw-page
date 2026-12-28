@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T20:29:46.586Z
+// Last updated: 2026-12-28T20:59:04.756Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁換衫不連戲被訓話：拍劇過勞暈倒入瑪麗醫院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
+    "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
+    "timestamp": "2026-12-28T20:59:04.756Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁換衫不連戲被訓話：拍劇過勞暈倒入瑪麗醫院",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214296854775205888043896.jpeg/Cp74pRxxKYVT0lNuY_6lsnP4O-3xoi7ppsigRabIoEU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426670/%E8%8B%B1%E7%9A%87%E5%A8%9B%E6%A8%82%E9%81%AD%E5%81%87%E7%B6%B2%E7%AB%99%E5%86%92%E5%90%8D%E8%B3%A3%E6%BC%94%E5%94%B1%E6%9C%83%E9%A3%9B-%E5%AE%98%E6%96%B9%E6%80%A5%E7%99%BC%E8%81%B2%E6%98%8E%E5%89%B2%E5%B8%AD%E4%BF%9D%E7%95%99%E8%BF%BD%E7%A9%B6%E6%AC%8A%E5%88%A9",
     "timestamp": "2026-12-28T14:20:36.559Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警聯入境處深水埗掃黃　拘17雙程證內地女　年紀最大64歲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214336900131721216902183.jpeg/i3QqIU69hjHnFhkZHDp46xVDkTbORhXHe85h7XvOYe0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426695/%E8%AD%A6%E8%81%AF%E5%85%A5%E5%A2%83%E8%99%95%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%8E%83%E9%BB%83-%E6%8B%9817%E9%9B%99%E7%A8%8B%E8%AD%89%E5%85%A7%E5%9C%B0%E5%A5%B3-%E5%B9%B4%E7%B4%80%E6%9C%80%E5%A4%A764%E6%AD%B2",
-    "timestamp": "2026-12-28T13:59:11.253Z",
     "strategy": ".content-card__main"
   }
 ];
