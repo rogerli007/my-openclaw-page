@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T11:53:18.605Z
+// Last updated: 2026-12-28T12:23:50.480Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普下令美軍空襲古巴軍事設施　邁阿密數百古巴人聚集街頭慶祝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214308264511016960583192.jpeg/rScVsDVAdSbV5BklutyRxXnmv-n6sm26IzDigSMw4oE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426678/%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8B%E4%BB%A4%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD-%E9%82%81%E9%98%BF%E5%AF%86%E6%95%B8%E7%99%BE%E5%8F%A4%E5%B7%B4%E4%BA%BA%E8%81%9A%E9%9B%86%E8%A1%97%E9%A0%AD%E6%85%B6%E7%A5%9D",
+    "timestamp": "2026-12-28T12:23:50.480Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "哈里梅根缺席8年王室聖誕！返英破冰失敗　傳威廉、凱特如釋重負",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214213043391565824214853.jpeg/JQ-c7D1hz-OcX1M6GEOOY1ASObk-8MCkNJicFjSYnBY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426470/%E6%96%B0%E4%B8%96%E7%95%8Ck11-musea-k11-art-mall%E7%94%9F%E6%84%8F%E9%A3%863%E6%88%90%E9%BB%83%E5%B0%91%E5%AA%9A%E5%B7%AE%E7%95%B0%E5%8C%96%E4%BD%88%E5%B1%80%E5%85%B7%E6%88%90%E6%95%88",
     "timestamp": "2026-12-28T05:45:55.444Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "小紅書熱議港人性格兩極：99%都好mean？本地人親解相處潛規則",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214195564195876864850792.jpeg/gkdqVAfoJZfJwEh7XV7VuY6MJNmQUJnGCzsg1As7INQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60426371/%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%86%B1%E8%AD%B0%E6%B8%AF%E4%BA%BA%E6%80%A7%E6%A0%BC%E5%85%A9%E6%A5%B5-99-%E9%83%BD%E5%A5%BDmean-%E6%9C%AC%E5%9C%B0%E4%BA%BA%E8%A6%AA%E8%A7%A3%E7%9B%B8%E8%99%95%E6%BD%9B%E8%A6%8F%E5%89%87",
-    "timestamp": "2026-12-28T05:32:37.262Z",
     "strategy": ".content-card__main"
   }
 ];
