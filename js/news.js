@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T13:59:11.253Z
+// Last updated: 2026-12-28T14:20:36.559Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英皇娛樂遭假網站冒名賣演唱會飛　官方急發聲明割席保留追究權利",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214296854775205888043896.jpeg/Cp74pRxxKYVT0lNuY_6lsnP4O-3xoi7ppsigRabIoEU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426670/%E8%8B%B1%E7%9A%87%E5%A8%9B%E6%A8%82%E9%81%AD%E5%81%87%E7%B6%B2%E7%AB%99%E5%86%92%E5%90%8D%E8%B3%A3%E6%BC%94%E5%94%B1%E6%9C%83%E9%A3%9B-%E5%AE%98%E6%96%B9%E6%80%A5%E7%99%BC%E8%81%B2%E6%98%8E%E5%89%B2%E5%B8%AD%E4%BF%9D%E7%95%99%E8%BF%BD%E7%A9%B6%E6%AC%8A%E5%88%A9",
+    "timestamp": "2026-12-28T14:20:36.559Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警聯入境處深水埗掃黃　拘17雙程證內地女　年紀最大64歲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214244978155327488560417.jpeg/S2iiG_3Pm45L6RX7GS9HiPduFfbOgXXjq7PQrquz0K4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426543/%E5%B1%AF%E9%96%80%E9%9D%92%E5%B1%B1%E5%85%AC%E8%B7%AF%E7%88%86%E9%B9%B9%E6%B0%B4%E7%AE%A1-%E6%B3%A5%E6%B0%B4%E6%B7%B9%E9%A6%AC%E8%B7%AF-%E5%BD%B1%E9%9F%BF%E4%B8%89%E8%81%96%E9%82%A8%E8%87%B3%E6%A8%82%E5%AE%89%E6%8E%92%E4%B8%80%E5%B8%B6%E4%BE%9B%E6%B0%B4",
     "timestamp": "2026-12-28T07:59:09.178Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "全美第二大商場「美國夢」爆槍擊　疑三男合影爭執拔槍　顧客驚逃",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214231868413579264314209.jpeg/qo92ciOgNVDRmgNF4qk3NSjk12tWx5wkuV0RXbldEV0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426511/%E5%85%A8%E7%BE%8E%E7%AC%AC%E4%BA%8C%E5%A4%A7%E5%95%86%E5%A0%B4-%E7%BE%8E%E5%9C%8B%E5%A4%A2-%E7%88%86%E6%A7%8D%E6%93%8A-%E7%96%91%E4%B8%89%E7%94%B7%E5%90%88%E5%BD%B1%E7%88%AD%E5%9F%B7%E6%8B%94%E6%A7%8D-%E9%A1%A7%E5%AE%A2%E9%A9%9A%E9%80%83",
-    "timestamp": "2026-12-28T07:35:17.057Z",
     "strategy": ".content-card__main"
   }
 ];
