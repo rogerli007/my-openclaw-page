@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T23:17:58.149Z
+// Last updated: 2026-12-28T23:29:56.001Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜聯合國安理會應中俄要求　29日召開緊急會議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211994243984265216547918.jpeg/aKjWYQhuh8S6rnLscXl-XyLpMOMNiNsRpKwnLKSsJyw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426726/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83%E6%87%89%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82-29%E6%97%A5%E5%8F%AC%E9%96%8B%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0",
+    "timestamp": "2026-12-28T23:29:56.001Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "冬天抽濕機乾衣電費點計？實測電費低至3元 黃金濕度去噏味全攻略",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214383100973289472086514.jpeg/NwobLsTXa9pVFD0sASB62yZ1hmqvrGoaqm1vfqptb34?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426714/%E8%AD%A6%E8%8D%83%E7%81%A3%E5%8D%80%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%B6%89-%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6-%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-28T17:29:34.037Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警荃灣區掃黃　6內地女涉「違反逗留條件」被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214383100973289472086514.jpeg/NwobLsTXa9pVFD0sASB62yZ1hmqvrGoaqm1vfqptb34?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426714/%E8%AD%A6%E8%8D%83%E7%81%A3%E5%8D%80%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%B6%89-%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6-%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-28T17:18:31.870Z",
     "strategy": ".content-card__main"
   }
 ];
