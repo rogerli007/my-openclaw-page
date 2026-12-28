@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T10:45:19.895Z
+// Last updated: 2026-12-28T10:59:00.346Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "逆境轉跑道｜從日賣百萬名牌到紅磡「行街」殯儀師：唔係發死人財",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214239302192467968796152.jpeg/1nLPUGvKq3s2u17FVpbeNaJKTqa8H2sY1RZgWdUWYFk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9A%B1%E5%BD%A2%E9%A6%99%E6%B8%AF/60426530/%E9%80%86%E5%A2%83%E8%BD%89%E8%B7%91%E9%81%93-%E5%BE%9E%E6%97%A5%E8%B3%A3%E7%99%BE%E8%90%AC%E5%90%8D%E7%89%8C%E5%88%B0%E7%B4%85%E7%A3%A1-%E8%A1%8C%E8%A1%97-%E6%AE%AF%E5%84%80%E5%B8%AB-%E5%94%94%E4%BF%82%E7%99%BC%E6%AD%BB%E4%BA%BA%E8%B2%A1",
+    "timestamp": "2026-12-28T10:59:00.346Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普「精準打擊」古巴：是「委內瑞拉2.0」還是「以進為退」？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214188388958081024891253.jpeg/nq292ENpNzFKvuIHRY9G0M30ZGG2l0zQgzbM-IM2zPg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426421/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89-%E5%8C%96%E5%AD%B8%E6%95%99%E6%8E%88%E7%8D%B2%E5%AD%B8%E7%94%9F%E9%81%8B%E5%8B%95%E6%94%AF%E6%8C%81%E9%AB%98%E7%A5%A8%E7%95%B6%E9%81%B8",
     "timestamp": "2026-12-28T04:22:48.205Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普罕稱「台灣是中國一部分」　批晶片管制法案引三戰卻不否決",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/2279748/org/a4747b2998ce3afa9c78c614a3006531.jpg/aPDSwuo2rFls5bRQD_qMkU3jZnCrddpcPcJBXT3CQV0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426404/%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E7%A8%B1-%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%AD%E5%9C%8B%E4%B8%80%E9%83%A8%E5%88%86-%E6%89%B9%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%BC%95%E4%B8%89%E6%88%B0%E5%8D%BB%E4%B8%8D%E5%90%A6%E6%B1%BA",
-    "timestamp": "2026-12-28T03:49:32.333Z",
     "strategy": ".content-card__main"
   }
 ];
