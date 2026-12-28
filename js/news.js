@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T07:59:09.178Z
+// Last updated: 2026-12-28T08:24:10.233Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國襲古巴｜兩黨議員警告行動違法　民主黨人誓阻止戰爭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250315/977452764831420416398514.jpeg/qSfhudjn48WntSvOom5VNoM9UpTwbMjn3cQjMt3EIzI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426561/%E7%BE%8E%E5%9C%8B%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%85%A9%E9%BB%A8%E8%AD%B0%E5%93%A1%E8%AD%A6%E5%91%8A%E8%A1%8C%E5%8B%95%E9%81%95%E6%B3%95-%E6%B0%91%E4%B8%BB%E9%BB%A8%E4%BA%BA%E8%AA%93%E9%98%BB%E6%AD%A2%E6%88%B0%E7%88%AD",
+    "timestamp": "2026-12-28T08:24:10.233Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門青山公路爆鹹水管　泥水淹馬路　影響三聖邨至樂安排一帶供水",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879604415041536980367.png/SOrRlcGxdSe4BWGRtHFsXkUiw9eyQq5pI0y9eyNMvXs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426151/%E5%B0%8F%E7%8B%97%E8%AA%A4%E5%90%9E%E9%AA%A8%E9%A0%AD%E7%99%B1%E8%BB%9F%E9%80%81%E9%99%A2-%E5%A5%B3%E4%B8%BB%E6%8B%92%E5%90%8A%E6%B0%B4%E6%8F%9A%E8%A8%80%E6%A3%84%E7%8B%97-%E6%8B%92%E7%B0%BD%E6%A3%84%E9%A4%8A%E9%80%BC%E9%99%A2%E5%85%8D%E8%B2%BB%E9%86%AB",
     "timestamp": "2026-12-28T01:20:20.841Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭明錤︰AI出口新管制　特朗普可借行政權影響政策執行強度與節奏",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209679910012981248895302.jpeg/SNyLFk1-qXoFpM3_CQPfBkJf3DwcDR2ActR8e3LUfHs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426342/%E9%83%AD%E6%98%8E%E9%8C%A4-ai%E5%87%BA%E5%8F%A3%E6%96%B0%E7%AE%A1%E5%88%B6-%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%AF%E5%80%9F%E8%A1%8C%E6%94%BF%E6%AC%8A%E5%BD%B1%E9%9F%BF%E6%94%BF%E7%AD%96%E5%9F%B7%E8%A1%8C%E5%BC%B7%E5%BA%A6%E8%88%87%E7%AF%80%E5%A5%8F",
-    "timestamp": "2026-12-28T00:59:20.224Z",
     "strategy": ".content-card__main"
   }
 ];
