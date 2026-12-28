@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T04:49:07.519Z
+// Last updated: 2026-12-28T05:21:13.435Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "36%長者考慮內地養老關注跨境醫療　消委會倡推跨境投訴處理指南",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196512509146697728780256.jpeg/ZZeEayIgsFXwT-jv2O_Gz0I5TCRZ3slFg_m7FYP5uxU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426441/36-%E9%95%B7%E8%80%85%E8%80%83%E6%85%AE%E5%85%A7%E5%9C%B0%E9%A4%8A%E8%80%81%E9%97%9C%E6%B3%A8%E8%B7%A8%E5%A2%83%E9%86%AB%E7%99%82-%E6%B6%88%E5%A7%94%E6%9C%83%E5%80%A1%E6%8E%A8%E8%B7%A8%E5%A2%83%E6%8A%95%E8%A8%B4%E8%99%95%E7%90%86%E6%8C%87%E5%8D%97",
+    "timestamp": "2026-12-28T05:21:13.435Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "adidas香港｜指定產品低至5折+免運! 必買推介$600入手SambaJane",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200035494965022720964582.jpeg/bu4MwFL_QTR6le81hz9MRtLaHXZTlchKREMwskRDMLI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426318/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E9%A6%96%E6%AC%A1%E7%94%A8%E7%83%8F%E8%A3%BD%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88%E6%93%8A%E4%B8%AD%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99-%E6%99%AE%E4%BA%AC-%E5%86%80%E7%83%8F%E5%AF%A6%E7%8F%BE%E5%92%8C%E5%B9%B3",
     "timestamp": "2026-12-27T21:44:44.763Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜榜首阿仙奴作客遭逼和1：1　水晶宮排尾二",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214081063920340992940631.jpeg/hI96wpxD0vasCugk3h7yV6Fc_SIASr3NYzrOXmM6zl4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426326/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E9%A6%96%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E9%80%BC%E5%92%8C1-1-%E6%B0%B4%E6%99%B6%E5%AE%AE%E6%8E%92%E5%B0%BE%E4%BA%8C",
-    "timestamp": "2026-12-27T21:29:36.105Z",
     "strategy": ".content-card__main"
   }
 ];
