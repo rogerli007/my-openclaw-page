@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T10:59:00.346Z
+// Last updated: 2026-12-28T11:19:10.012Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "孟加拉流亡前總理哈西娜回國被拒入境：會於下個月再嘗試",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214280790657994752235406.jpeg/PvxVM5FJ70fqoTyiJ6D6nSFTPfyYyuAzOkLoJTpC6CU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426632/%E5%AD%9F%E5%8A%A0%E6%8B%89%E6%B5%81%E4%BA%A1%E5%89%8D%E7%B8%BD%E7%90%86%E5%93%88%E8%A5%BF%E5%A8%9C%E5%9B%9E%E5%9C%8B%E8%A2%AB%E6%8B%92%E5%85%A5%E5%A2%83-%E6%9C%83%E6%96%BC%E4%B8%8B%E5%80%8B%E6%9C%88%E5%86%8D%E5%98%97%E8%A9%A6",
+    "timestamp": "2026-12-28T11:19:10.012Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "逆境轉跑道｜從日賣百萬名牌到紅磡「行街」殯儀師：唔係發死人財",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209167589645750272089647.jpeg/NYEP0LqKSQ2ik7arzWdbFCRE1I0VYjfjXDGTtlwxk7Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60421564/adidas%E9%A6%99%E6%B8%AF%E5%84%AA%E6%83%A0-%E6%8C%87%E5%AE%9A%E7%94%A2%E5%93%815%E6%8A%98-%E5%85%8D%E9%81%8B-%E5%BF%85%E8%B2%B7%E6%8E%A8%E4%BB%8B-600%E5%85%A5%E6%89%8Bsambajane",
     "timestamp": "2026-12-28T04:49:07.519Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "塞爾維亞總統選舉　化學教授獲學生運動支持高票當選",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214188388958081024891253.jpeg/nq292ENpNzFKvuIHRY9G0M30ZGG2l0zQgzbM-IM2zPg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426421/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89-%E5%8C%96%E5%AD%B8%E6%95%99%E6%8E%88%E7%8D%B2%E5%AD%B8%E7%94%9F%E9%81%8B%E5%8B%95%E6%94%AF%E6%8C%81%E9%AB%98%E7%A5%A8%E7%95%B6%E9%81%B8",
-    "timestamp": "2026-12-28T04:22:48.205Z",
     "strategy": ".content-card__main"
   }
 ];
