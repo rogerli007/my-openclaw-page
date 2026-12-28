@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T14:20:36.559Z
+// Last updated: 2026-12-28T14:45:07.353Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "東張西望｜李保安遭對面屋嘲戴綠帽　對方激動澄清：我冇精神病",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214321002989752320142378.jpeg/KFj805xhMf9MVnUS9A9hg2AbfarcDTgbIz4anyM-Gp8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426688/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E6%9D%8E%E4%BF%9D%E5%AE%89%E9%81%AD%E5%B0%8D%E9%9D%A2%E5%B1%8B%E5%98%B2%E6%88%B4%E7%B6%A0%E5%B8%BD-%E5%B0%8D%E6%96%B9%E6%BF%80%E5%8B%95%E6%BE%84%E6%B8%85-%E6%88%91%E5%86%87%E7%B2%BE%E7%A5%9E%E7%97%85",
+    "timestamp": "2026-12-28T14:45:07.353Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英皇娛樂遭假網站冒名賣演唱會飛　官方急發聲明割席保留追究權利",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250315/977452764831420416398514.jpeg/qSfhudjn48WntSvOom5VNoM9UpTwbMjn3cQjMt3EIzI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426561/%E7%BE%8E%E5%9C%8B%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%85%A9%E9%BB%A8%E8%AD%B0%E5%93%A1%E8%AD%A6%E5%91%8A%E8%A1%8C%E5%8B%95%E9%81%95%E6%B3%95-%E6%B0%91%E4%B8%BB%E9%BB%A8%E4%BA%BA%E8%AA%93%E9%98%BB%E6%AD%A2%E6%88%B0%E7%88%AD",
     "timestamp": "2026-12-28T08:24:10.233Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "屯門青山公路爆鹹水管　泥水淹馬路　影響三聖邨至樂安排一帶供水",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214244978155327488560417.jpeg/S2iiG_3Pm45L6RX7GS9HiPduFfbOgXXjq7PQrquz0K4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426543/%E5%B1%AF%E9%96%80%E9%9D%92%E5%B1%B1%E5%85%AC%E8%B7%AF%E7%88%86%E9%B9%B9%E6%B0%B4%E7%AE%A1-%E6%B3%A5%E6%B0%B4%E6%B7%B9%E9%A6%AC%E8%B7%AF-%E5%BD%B1%E9%9F%BF%E4%B8%89%E8%81%96%E9%82%A8%E8%87%B3%E6%A8%82%E5%AE%89%E6%8E%92%E4%B8%80%E5%B8%B6%E4%BE%9B%E6%B0%B4",
-    "timestamp": "2026-12-28T07:59:09.178Z",
     "strategy": ".content-card__main"
   }
 ];
