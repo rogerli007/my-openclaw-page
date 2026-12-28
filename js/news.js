@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T01:20:20.841Z
+// Last updated: 2026-12-28T01:47:54.051Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本2016年殘障中心19死斬殺案　兇手植松聖已被處決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/165488/org/6ea306654bedf54376f3f19be71f8c7b.jpg/NjK93JIB8TzxyZCPRupUL0AjUjq5d-H6wv0PjML9D4w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426348/%E6%97%A5%E6%9C%AC2016%E5%B9%B4%E6%AE%98%E9%9A%9C%E4%B8%AD%E5%BF%8319%E6%AD%BB%E6%96%AC%E6%AE%BA%E6%A1%88-%E5%85%87%E6%89%8B%E6%A4%8D%E6%9D%BE%E8%81%96%E5%B7%B2%E8%A2%AB%E8%99%95%E6%B1%BA",
+    "timestamp": "2026-12-28T01:47:54.051Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "小狗誤吞骨頭癱軟送院　女主拒吊水揚言棄狗！拒簽棄養逼院免費醫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211864963627356160359872.jpeg/NpSWUkvhKLPHNu70vSanc53i0gl_yOhfE8upExPLqRM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426317/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%8E%9F%E5%89%AF%E9%A6%96%E7%9B%B8%E6%89%8E%E5%B8%8C%E5%BE%B7-%E9%81%B5%E5%85%83%E9%A6%96%E8%AB%AD%E4%BB%A4%E7%8E%87%E5%9C%8B%E9%99%A3%E6%89%80%E6%9C%89%E6%AD%A3%E5%89%AF%E9%83%A8%E9%95%B7%E9%87%8D%E8%BF%94%E5%85%A7%E9%96%A3",
     "timestamp": "2026-12-27T18:45:07.854Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁遭同學排擠不介意：五年班跟著同學自主轉校",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531196533772288394076.jpeg/YY137JC2sFtyFkoZfJZwLW0zEMLzPE8eSjCEz0owhM8",
-    "url": "https://www.hk01.com/01TV/60426030/%E5%A7%9A%E6%AD%A3%E8%8F%81%E9%81%AD%E5%90%8C%E5%AD%B8%E6%8E%92%E6%93%A0%E4%B8%8D%E4%BB%8B%E6%84%8F-%E4%BA%94%E5%B9%B4%E7%8F%AD%E8%B7%9F%E8%91%97%E5%90%8C%E5%AD%B8%E8%87%AA%E4%B8%BB%E8%BD%89%E6%A0%A1",
-    "timestamp": "2026-12-27T18:20:17.422Z",
     "strategy": ".content-card__main"
   }
 ];
