@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T21:39:28.927Z
+// Last updated: 2026-12-28T21:59:09.231Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜FAA延長對哈瓦那禁飛令　美多家航空公司取消班機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214414698074607616187560.jpeg/kqantWbJTJfzC1_J_cyQ80jhBmvvi_iJFW-VHRVvlR0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426721/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-faa%E5%BB%B6%E9%95%B7%E5%B0%8D%E5%93%88%E7%93%A6%E9%82%A3%E7%A6%81%E9%A3%9B%E4%BB%A4-%E7%BE%8E%E5%A4%9A%E5%AE%B6%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E5%8F%96%E6%B6%88%E7%8F%AD%E6%A9%9F",
+    "timestamp": "2026-12-28T21:59:09.231Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜FAA延長對哈瓦那禁飛令　美多家航空公司取消班機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214331136168169472953407.jpeg/CFxGSc8-afDjoyq1SJb1kvqyIpxuMCvdfzEwwH8xMMA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426692/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC-%E4%BB%A520-4%E9%BB%9E%E6%96%BC%E4%B8%89%E7%B7%9A%E5%8A%87%E9%9B%86%E7%A8%B1%E5%86%A0-%E5%A5%B3%E7%A5%9E2-%E6%92%AD%E5%AE%8C%E5%8D%B3%E8%B7%8C1-6%E9%BB%9E",
     "timestamp": "2026-12-28T15:30:06.421Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "四女神優旺角開「微醺派對」JULIA孖小花暖、本庄鈴孖天神羽衣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214352507078184960476893.jpeg/DrJ5eRDJ6_Ctd9Sg7QmBmzJ1V_XwQDzOh_AHVYfwB1U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%BA%BA%E6%B0%A3%E5%A8%9B%E6%A8%82/60426674/%E5%9B%9B%E5%A5%B3%E7%A5%9E%E5%84%AA%E6%97%BA%E8%A7%92%E9%96%8B-%E5%BE%AE%E9%86%BA%E6%B4%BE%E5%B0%8D-julia%E5%AD%96%E5%B0%8F%E8%8A%B1%E6%9A%96-%E6%9C%AC%E5%BA%84%E9%88%B4%E5%AD%96%E5%A4%A9%E7%A5%9E%E7%BE%BD%E8%A1%A3",
-    "timestamp": "2026-12-28T14:59:23.438Z",
     "strategy": ".content-card__main"
   }
 ];
