@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-27T23:29:24.181Z
+// Last updated: 2026-12-28T00:36:21.722Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "回顧2026｜宏福苑報告揭多部門失職　何永賢下台　公務員受查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212110519981314048704829.jpeg/n2o2jmHnox91HTbaDqjsJ2PLtgT9WJOEdv7dBnb-3QY",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422555/%E5%9B%9E%E9%A1%A72026-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A0%B1%E5%91%8A%E6%8F%AD%E5%A4%9A%E9%83%A8%E9%96%80%E5%A4%B1%E8%81%B7-%E4%BD%95%E6%B0%B8%E8%B3%A2%E4%B8%8B%E5%8F%B0-%E5%85%AC%E5%8B%99%E5%93%A1%E5%8F%97%E6%9F%A5",
+    "timestamp": "2026-12-28T00:36:21.722Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "糖尿足｜腳跟擦傷以為小事？六旬翁自行塗藥 傷口潰爛險截肢！",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-27T17:44:55.922Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-27T17:29:15.114Z",
     "strategy": ".content-card__main"
   }
 ];
