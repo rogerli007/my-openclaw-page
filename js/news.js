@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T08:59:05.075Z
+// Last updated: 2026-12-28T09:23:41.551Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港珠澳大橋「智通行」1月4日啟用　司機乘客毋須下車20秒可通關",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214267143407800320320754.jpeg/RJVO5I5CcRv5OoQQuEbxBfQ8gg7kyLZOOyKa2x4imts?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426601/%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B-%E6%99%BA%E9%80%9A%E8%A1%8C-1%E6%9C%884%E6%97%A5%E5%95%9F%E7%94%A8-%E5%8F%B8%E6%A9%9F%E4%B9%98%E5%AE%A2%E6%AF%8B%E9%A0%88%E4%B8%8B%E8%BB%8A20%E7%A7%92%E5%8F%AF%E9%80%9A%E9%97%9C",
+    "timestamp": "2026-12-28T09:23:41.551Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜阿仙奴連續7場失球　榜首僅領先4分　阿迪達直指防守須反省",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214010021117956096678520.png/fWAez4PNOdYFC3a7JcHoGSbRyul575aUIkMp7iJDKe4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426309/%E6%96%B0%E5%9F%8E%E5%8B%81%E7%88%86%E9%A0%92%E7%8D%8E%E7%A6%AE%E5%BE%97%E7%8D%8E%E5%90%8D%E5%96%AE-%E5%AE%B9%E7%A5%96%E5%85%92%E5%A5%AA2%E5%A4%A7%E7%8D%8E-mc%E5%BC%B5%E5%A4%A9%E8%B3%A6%E6%B3%B3%E5%85%92%E5%A5%AA%E7%94%B7%E5%A5%B3%E9%87%91%E7%8D%8E",
     "timestamp": "2026-12-28T02:48:18.888Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國家出入境管理局：往來港澳人才簽注實施範圍即日起擴大至全國",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260420/1122864987388252160927435.jpeg/Nb4z3GbcXwBANgUPW-fiEeBCA61Q9QNuBN3VewTd1Xs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426381/%E5%9C%8B%E5%AE%B6%E5%87%BA%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E5%B1%80-%E5%BE%80%E4%BE%86%E6%B8%AF%E6%BE%B3%E4%BA%BA%E6%89%8D%E7%B0%BD%E6%B3%A8%E5%AF%A6%E6%96%BD%E7%AF%84%E5%9C%8D%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%93%B4%E5%A4%A7%E8%87%B3%E5%85%A8%E5%9C%8B",
-    "timestamp": "2026-12-28T02:37:38.075Z",
     "strategy": ".content-card__main"
   }
 ];
