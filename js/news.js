@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T02:59:23.188Z
+// Last updated: 2026-12-28T03:23:05.532Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車淑梅曾嘆柏傲莊難抽　幼女現245萬買2期車位　更持有一伙三房！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260415/1121103406761906176721538.jpeg/AOPSFEOaFFMEdz7n5BpYSLYL-shkBcwd9D34gvQ9-II?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426397/%E8%BB%8A%E6%B7%91%E6%A2%85%E6%9B%BE%E5%98%86%E6%9F%8F%E5%82%B2%E8%8E%8A%E9%9B%A3%E6%8A%BD-%E5%B9%BC%E5%A5%B3%E7%8F%BE245%E8%90%AC%E8%B2%B72%E6%9C%9F%E8%BB%8A%E4%BD%8D-%E6%9B%B4%E6%8C%81%E6%9C%89%E4%B8%80%E4%BC%99%E4%B8%89%E6%88%BF",
+    "timestamp": "2026-12-28T03:23:05.532Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "西九龍警聖誕期間打擊醉駕藥駕　5人被捕　扣查6車",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214020600821977088438260.jpeg/8kAcDXF_AgAAzvBX6pSzhxsdGNaX_LfO5-RdL-fkXS8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426315/%E5%96%80%E9%BA%A5%E9%9A%86%E6%BC%94%E5%94%B1%E6%9C%83%E5%89%8D%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E5%A2%9E%E8%87%B321%E6%AD%BB31%E4%BA%BA%E5%82%B7-%E7%B8%BD%E7%90%86%E4%BF%83%E9%83%A8%E9%96%80%E9%80%9A%E5%A0%B1%E6%9C%80%E6%96%B0%E6%83%85%E6%B3%81",
     "timestamp": "2026-12-27T19:45:03.416Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁13歲被星探發掘拍廣告：海洋公園通宵拍攝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531460410019840289153.jpeg/xgJPmeuCOYpXJ3yS3dLCEQty0DQZIgRn4ZE0D-GRNA8",
-    "url": "https://www.hk01.com/01TV/60426031/%E5%A7%9A%E6%AD%A3%E8%8F%8113%E6%AD%B2%E8%A2%AB%E6%98%9F%E6%8E%A2%E7%99%BC%E6%8E%98%E6%8B%8D%E5%BB%A3%E5%91%8A-%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E9%80%9A%E5%AE%B5%E6%8B%8D%E6%94%9D",
-    "timestamp": "2026-12-27T19:29:33.782Z",
     "strategy": ".content-card__main"
   }
 ];
