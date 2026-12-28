@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T09:23:41.551Z
+// Last updated: 2026-12-28T09:37:00.176Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "喜馬拉雅破紀錄暴雪　克什米爾爆雪崩及山泥傾瀉　至少12死",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260830/1170760518122737664245037.jpeg/FTD9L3FMlq0nUnPWaDyve2kxOG7VWrPpJL5qGSS-ahk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426541/%E5%96%9C%E9%A6%AC%E6%8B%89%E9%9B%85%E7%A0%B4%E7%B4%80%E9%8C%84%E6%9A%B4%E9%9B%AA-%E5%85%8B%E4%BB%80%E7%B1%B3%E7%88%BE%E7%88%86%E9%9B%AA%E5%B4%A9%E5%8F%8A%E5%B1%B1%E6%B3%A5%E5%82%BE%E7%80%89-%E8%87%B3%E5%B0%9112%E6%AD%BB",
+    "timestamp": "2026-12-28T09:37:00.176Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港珠澳大橋「智通行」1月4日啟用　司機乘客毋須下車20秒可通關",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214172016513388544541970.jpeg/JjSQ9OTYySZfRppHkBqX0Y5Vd_t2F5jDLwlwji8JcI4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426393/%E8%A5%BF%E4%B9%9D%E9%BE%8D%E8%AD%A6%E8%81%96%E8%AA%95%E6%9C%9F%E9%96%93%E6%89%93%E6%93%8A%E9%86%89%E9%A7%95%E8%97%A5%E9%A7%95-5%E4%BA%BA%E8%A2%AB%E6%8D%95-%E6%89%A3%E6%9F%A56%E8%BB%8A",
     "timestamp": "2026-12-28T02:59:23.188Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "新城勁爆頒獎禮得獎名單｜容祖兒奪2大獎+MC張天賦泳兒奪男女金獎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214010021117956096678520.png/fWAez4PNOdYFC3a7JcHoGSbRyul575aUIkMp7iJDKe4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426309/%E6%96%B0%E5%9F%8E%E5%8B%81%E7%88%86%E9%A0%92%E7%8D%8E%E7%A6%AE%E5%BE%97%E7%8D%8E%E5%90%8D%E5%96%AE-%E5%AE%B9%E7%A5%96%E5%85%92%E5%A5%AA2%E5%A4%A7%E7%8D%8E-mc%E5%BC%B5%E5%A4%A9%E8%B3%A6%E6%B3%B3%E5%85%92%E5%A5%AA%E7%94%B7%E5%A5%B3%E9%87%91%E7%8D%8E",
-    "timestamp": "2026-12-28T02:48:18.888Z",
     "strategy": ".content-card__main"
   }
 ];
