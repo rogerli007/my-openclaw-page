@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T13:45:45.950Z
+// Last updated: 2026-12-28T13:59:11.253Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警聯入境處深水埗掃黃　拘17雙程證內地女　年紀最大64歲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214336900131721216902183.jpeg/i3QqIU69hjHnFhkZHDp46xVDkTbORhXHe85h7XvOYe0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426695/%E8%AD%A6%E8%81%AF%E5%85%A5%E5%A2%83%E8%99%95%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%8E%83%E9%BB%83-%E6%8B%9817%E9%9B%99%E7%A8%8B%E8%AD%89%E5%85%A7%E5%9C%B0%E5%A5%B3-%E5%B9%B4%E7%B4%80%E6%9C%80%E5%A4%A764%E6%AD%B2",
+    "timestamp": "2026-12-28T13:59:11.253Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "萬斯據報提議與伊朗直接談判　伊朗拒絕：除非解除制裁否則不談",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214231868413579264314209.jpeg/qo92ciOgNVDRmgNF4qk3NSjk12tWx5wkuV0RXbldEV0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426511/%E5%85%A8%E7%BE%8E%E7%AC%AC%E4%BA%8C%E5%A4%A7%E5%95%86%E5%A0%B4-%E7%BE%8E%E5%9C%8B%E5%A4%A2-%E7%88%86%E6%A7%8D%E6%93%8A-%E7%96%91%E4%B8%89%E7%94%B7%E5%90%88%E5%BD%B1%E7%88%AD%E5%9F%B7%E6%8B%94%E6%A7%8D-%E9%A1%A7%E5%AE%A2%E9%A9%9A%E9%80%83",
     "timestamp": "2026-12-28T07:35:17.057Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普：美軍空襲古巴軍事設施",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214172846192857088248017.jpeg/DJbSHiy3kqMEEPL1yC3afdmYD8hyzASb6tSlL-rUpS8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426527/%E7%89%B9%E6%9C%97%E6%99%AE-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD",
-    "timestamp": "2026-12-28T07:22:32.451Z",
     "strategy": ".content-card__main"
   }
 ];
