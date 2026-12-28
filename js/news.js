@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T17:45:20.606Z
+// Last updated: 2026-12-28T17:58:54.518Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜特朗普承認：無情報顯示古巴即將發動襲擊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214363343989510144824390.jpeg/cKlUz0E5JVBkCN_VhXfNf223LkmiTcubQnhU40J4VOM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426716/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%BF%E8%AA%8D-%E7%84%A1%E6%83%85%E5%A0%B1%E9%A1%AF%E7%A4%BA%E5%8F%A4%E5%B7%B4%E5%8D%B3%E5%B0%87%E7%99%BC%E5%8B%95%E8%A5%B2%E6%93%8A",
+    "timestamp": "2026-12-28T17:58:54.518Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜特朗普承認：無情報顯示古巴即將發動襲擊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214280790657994752235406.jpeg/PvxVM5FJ70fqoTyiJ6D6nSFTPfyYyuAzOkLoJTpC6CU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426632/%E5%AD%9F%E5%8A%A0%E6%8B%89%E6%B5%81%E4%BA%A1%E5%89%8D%E7%B8%BD%E7%90%86%E5%93%88%E8%A5%BF%E5%A8%9C%E5%9B%9E%E5%9C%8B%E8%A2%AB%E6%8B%92%E5%85%A5%E5%A2%83-%E6%9C%83%E6%96%BC%E4%B8%8B%E5%80%8B%E6%9C%88%E5%86%8D%E5%98%97%E8%A9%A6",
     "timestamp": "2026-12-28T11:19:10.012Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "逆境轉跑道｜從日賣百萬名牌到紅磡「行街」殯儀師：唔係發死人財",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214239302192467968796152.jpeg/1nLPUGvKq3s2u17FVpbeNaJKTqa8H2sY1RZgWdUWYFk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9A%B1%E5%BD%A2%E9%A6%99%E6%B8%AF/60426530/%E9%80%86%E5%A2%83%E8%BD%89%E8%B7%91%E9%81%93-%E5%BE%9E%E6%97%A5%E8%B3%A3%E7%99%BE%E8%90%AC%E5%90%8D%E7%89%8C%E5%88%B0%E7%B4%85%E7%A3%A1-%E8%A1%8C%E8%A1%97-%E6%AE%AF%E5%84%80%E5%B8%AB-%E5%94%94%E4%BF%82%E7%99%BC%E6%AD%BB%E4%BA%BA%E8%B2%A1",
-    "timestamp": "2026-12-28T10:59:00.346Z",
     "strategy": ".content-card__main"
   }
 ];
