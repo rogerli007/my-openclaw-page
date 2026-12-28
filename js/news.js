@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T12:23:50.480Z
+// Last updated: 2026-12-28T12:39:26.930Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "台底｜羅子溢拉票嗌到聲沙　陳展鵬提出奪視帝要同阿Bob咀對咀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214290675730747392836504.jpeg/GfdGRmLHEj9pa2RXsnw70UhIdz3lPmiho4b-y5mG_ss?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426660/%E5%8F%B0%E5%BA%95-%E7%BE%85%E5%AD%90%E6%BA%A2%E6%8B%89%E7%A5%A8%E5%97%8C%E5%88%B0%E8%81%B2%E6%B2%99-%E9%99%B3%E5%B1%95%E9%B5%AC%E6%8F%90%E5%87%BA%E5%A5%AA%E8%A6%96%E5%B8%9D%E8%A6%81%E5%90%8C%E9%98%BFbob%E5%92%80%E5%B0%8D%E5%92%80",
+    "timestamp": "2026-12-28T12:39:26.930Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普下令美軍空襲古巴軍事設施　邁阿密數百古巴人聚集街頭慶祝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250330/983076015674757120576493.jpeg/Q2GtVAW4g0WZXy11J5rZ3ojlwM9z2O7fUp_QklKf0JI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426482/%E7%B7%AC%E7%94%B8%E7%B8%BD%E7%B5%B112-29%E8%A8%AA%E6%B8%AF-%E5%B0%87%E6%99%A4%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85",
     "timestamp": "2026-12-28T05:59:11.459Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "K11 MUSEA、K11 Art Mall生意飆3成　黃少媚：差異化佈局成效顯著",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214213043391565824214853.jpeg/JQ-c7D1hz-OcX1M6GEOOY1ASObk-8MCkNJicFjSYnBY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426470/%E6%96%B0%E4%B8%96%E7%95%8Ck11-musea-k11-art-mall%E7%94%9F%E6%84%8F%E9%A3%863%E6%88%90%E9%BB%83%E5%B0%91%E5%AA%9A%E5%B7%AE%E7%95%B0%E5%8C%96%E4%BD%88%E5%B1%80%E5%85%B7%E6%88%90%E6%95%88",
-    "timestamp": "2026-12-28T05:45:55.444Z",
     "strategy": ".content-card__main"
   }
 ];
