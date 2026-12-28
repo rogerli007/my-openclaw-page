@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T16:20:28.603Z
+// Last updated: 2026-12-28T16:59:22.029Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北角單位32歲男昏迷　警檢毒品、壯陽藥　報案德籍男子涉兩罪被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/236614/org/d370efb2e5df130d315f7aa5a37429fd.jpg/ToQiMUZicV4IG1K9D7FH7s3D4PD8HLQqHG_3thxv97Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426712/%E5%8C%97%E8%A7%92%E5%96%AE%E4%BD%8D32%E6%AD%B2%E7%94%B7%E6%98%8F%E8%BF%B7-%E8%AD%A6%E6%AA%A2%E6%AF%92%E5%93%81-%E5%A3%AF%E9%99%BD%E8%97%A5-%E5%A0%B1%E6%A1%88%E5%BE%B7%E7%B1%8D%E7%94%B7%E5%AD%90%E6%B6%89%E5%85%A9%E7%BD%AA%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-28T16:59:22.029Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "寶可夢Kids 30周年記念編開賣！復刻1996初代附收藏卡+透明比卡超",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214271958170996736836945.jpeg/rQo1OcX6SyLxK5m6ykaSIhqpZVBZ9khKz3zWUc981lE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426614/01%E6%99%BA%E5%8B%9D%E6%8A%95%E8%B3%87%E8%AC%9B%E5%BA%A7-%E9%96%8B%E5%B1%80%E7%AF%87-%E8%BF%8E%E6%88%B0%E7%BE%8A%E5%B9%B4-%E5%85%88%E6%8B%94%E9%A0%AD%E7%B1%8C-%E6%9C%80%E6%96%B0%E8%82%A1%E8%BC%AA%E8%AD%89%E6%94%BB%E9%98%B2",
     "timestamp": "2026-12-28T09:53:21.364Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "喜馬拉雅破紀錄暴雪　克什米爾爆雪崩及山泥傾瀉　至少12死",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260830/1170760518122737664245037.jpeg/FTD9L3FMlq0nUnPWaDyve2kxOG7VWrPpJL5qGSS-ahk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426541/%E5%96%9C%E9%A6%AC%E6%8B%89%E9%9B%85%E7%A0%B4%E7%B4%80%E9%8C%84%E6%9A%B4%E9%9B%AA-%E5%85%8B%E4%BB%80%E7%B1%B3%E7%88%BE%E7%88%86%E9%9B%AA%E5%B4%A9%E5%8F%8A%E5%B1%B1%E6%B3%A5%E5%82%BE%E7%80%89-%E8%87%B3%E5%B0%9112%E6%AD%BB",
-    "timestamp": "2026-12-28T09:37:00.176Z",
     "strategy": ".content-card__main"
   }
 ];
