@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T09:37:00.176Z
+// Last updated: 2026-12-28T09:53:21.364Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "【01智勝投資講座 - 開局篇】迎戰羊年　先拔頭籌 最新股輪證攻防",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214271958170996736836945.jpeg/rQo1OcX6SyLxK5m6ykaSIhqpZVBZ9khKz3zWUc981lE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426614/01%E6%99%BA%E5%8B%9D%E6%8A%95%E8%B3%87%E8%AC%9B%E5%BA%A7-%E9%96%8B%E5%B1%80%E7%AF%87-%E8%BF%8E%E6%88%B0%E7%BE%8A%E5%B9%B4-%E5%85%88%E6%8B%94%E9%A0%AD%E7%B1%8C-%E6%9C%80%E6%96%B0%E8%82%A1%E8%BC%AA%E8%AD%89%E6%94%BB%E9%98%B2",
+    "timestamp": "2026-12-28T09:53:21.364Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "喜馬拉雅破紀錄暴雪　克什米爾爆雪崩及山泥傾瀉　至少12死",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260415/1121103406761906176721538.jpeg/AOPSFEOaFFMEdz7n5BpYSLYL-shkBcwd9D34gvQ9-II?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426397/%E8%BB%8A%E6%B7%91%E6%A2%85%E6%9B%BE%E5%98%86%E6%9F%8F%E5%82%B2%E8%8E%8A%E9%9B%A3%E6%8A%BD-%E5%B9%BC%E5%A5%B3%E7%8F%BE245%E8%90%AC%E8%B2%B72%E6%9C%9F%E8%BB%8A%E4%BD%8D-%E6%9B%B4%E6%8C%81%E6%9C%89%E4%B8%80%E4%BC%99%E4%B8%89%E6%88%BF",
     "timestamp": "2026-12-28T03:23:05.532Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "西九龍警聖誕期間打擊醉駕藥駕　5人被捕　扣查6車",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214172016513388544541970.jpeg/JjSQ9OTYySZfRppHkBqX0Y5Vd_t2F5jDLwlwji8JcI4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426393/%E8%A5%BF%E4%B9%9D%E9%BE%8D%E8%AD%A6%E8%81%96%E8%AA%95%E6%9C%9F%E9%96%93%E6%89%93%E6%93%8A%E9%86%89%E9%A7%95%E8%97%A5%E9%A7%95-5%E4%BA%BA%E8%A2%AB%E6%8D%95-%E6%89%A3%E6%9F%A56%E8%BB%8A",
-    "timestamp": "2026-12-28T02:59:23.188Z",
     "strategy": ".content-card__main"
   }
 ];
