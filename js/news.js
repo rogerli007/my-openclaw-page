@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T08:38:24.720Z
+// Last updated: 2026-12-28T08:59:05.075Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜阿仙奴連續7場失球　榜首僅領先4分　阿迪達直指防守須反省",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214233677601443840245981.jpeg/twUYqJQb1fGfeRSOQKKtMQt2shc2O41vZlPVA2ZT1QM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426478/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E9%80%A3%E7%BA%8C7%E5%A0%B4%E5%A4%B1%E7%90%83-%E6%A6%9C%E9%A6%96%E5%83%85%E9%A0%98%E5%85%884%E5%88%86-%E9%98%BF%E8%BF%AA%E9%81%94%E7%9B%B4%E6%8C%87%E9%98%B2%E5%AE%88%E9%A0%88%E5%8F%8D%E7%9C%81",
+    "timestamp": "2026-12-28T08:59:05.075Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "RG34同人祭爆不雅風波！女Coser趴地開腿遭圍拍　大會：永久禁足",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260420/1122864987388252160927435.jpeg/Nb4z3GbcXwBANgUPW-fiEeBCA61Q9QNuBN3VewTd1Xs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426381/%E5%9C%8B%E5%AE%B6%E5%87%BA%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E5%B1%80-%E5%BE%80%E4%BE%86%E6%B8%AF%E6%BE%B3%E4%BA%BA%E6%89%8D%E7%B0%BD%E6%B3%A8%E5%AF%A6%E6%96%BD%E7%AF%84%E5%9C%8D%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%93%B4%E5%A4%A7%E8%87%B3%E5%85%A8%E5%9C%8B",
     "timestamp": "2026-12-28T02:37:38.075Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本2016年殘障中心19死斬殺案　兇手植松聖已被處決",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/165488/org/6ea306654bedf54376f3f19be71f8c7b.jpg/NjK93JIB8TzxyZCPRupUL0AjUjq5d-H6wv0PjML9D4w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426348/%E6%97%A5%E6%9C%AC2016%E5%B9%B4%E6%AE%98%E9%9A%9C%E4%B8%AD%E5%BF%8319%E6%AD%BB%E6%96%AC%E6%AE%BA%E6%A1%88-%E5%85%87%E6%89%8B%E6%A4%8D%E6%9D%BE%E8%81%96%E5%B7%B2%E8%A2%AB%E8%99%95%E6%B1%BA",
-    "timestamp": "2026-12-28T01:47:54.051Z",
     "strategy": ".content-card__main"
   }
 ];
