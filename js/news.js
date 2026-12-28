@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T03:49:32.333Z
+// Last updated: 2026-12-28T04:22:48.205Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "塞爾維亞總統選舉　化學教授獲學生運動支持高票當選",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214188388958081024891253.jpeg/nq292ENpNzFKvuIHRY9G0M30ZGG2l0zQgzbM-IM2zPg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426421/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89-%E5%8C%96%E5%AD%B8%E6%95%99%E6%8E%88%E7%8D%B2%E5%AD%B8%E7%94%9F%E9%81%8B%E5%8B%95%E6%94%AF%E6%8C%81%E9%AB%98%E7%A5%A8%E7%95%B6%E9%81%B8",
+    "timestamp": "2026-12-28T04:22:48.205Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普罕稱「台灣是中國一部分」　批晶片管制法案引三戰卻不否決",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214081063920340992940631.jpeg/hI96wpxD0vasCugk3h7yV6Fc_SIASr3NYzrOXmM6zl4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426326/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E9%A6%96%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E9%80%BC%E5%92%8C1-1-%E6%B0%B4%E6%99%B6%E5%AE%AE%E6%8E%92%E5%B0%BE%E4%BA%8C",
     "timestamp": "2026-12-27T21:17:46.690Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁16歲誤打誤撞選《電視小姐》：純粹去玩沒鬥心",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531465929723904798140.jpeg/9WjvXpCDCOADyvIRnahCJXk7nH2S9r-rUyC9cVMgvXE",
-    "url": "https://www.hk01.com/01TV/60426032/%E5%A7%9A%E6%AD%A3%E8%8F%8116%E6%AD%B2%E8%AA%A4%E6%89%93%E8%AA%A4%E6%92%9E%E9%81%B8-%E9%9B%BB%E8%A6%96%E5%B0%8F%E5%A7%90-%E7%B4%94%E7%B2%B9%E5%8E%BB%E7%8E%A9%E6%B2%92%E9%AC%A5%E5%BF%83",
-    "timestamp": "2026-12-27T20:44:52.716Z",
     "strategy": ".content-card__main"
   }
 ];
