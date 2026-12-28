@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T08:24:10.233Z
+// Last updated: 2026-12-28T08:38:24.720Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "RG34同人祭爆不雅風波！女Coser趴地開腿遭圍拍　大會：永久禁足",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214254268127645696735806.jpeg/RKCTEGjlStYPiGX99a3Vz-wW46qbFzN2Uspin1LKYp8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60426513/rg34%E5%90%8C%E4%BA%BA%E7%A5%AD%E7%88%86%E4%B8%8D%E9%9B%85%E9%A2%A8%E6%B3%A2-%E5%A5%B3coser%E8%B6%B4%E5%9C%B0%E9%96%8B%E8%85%BF%E9%81%AD%E5%9C%8D%E6%8B%8D-%E5%A4%A7%E6%9C%83-%E6%B0%B8%E4%B9%85%E7%A6%81%E8%B6%B3",
+    "timestamp": "2026-12-28T08:38:24.720Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國襲古巴｜兩黨議員警告行動違法　民主黨人誓阻止戰爭",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/165488/org/6ea306654bedf54376f3f19be71f8c7b.jpg/NjK93JIB8TzxyZCPRupUL0AjUjq5d-H6wv0PjML9D4w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426348/%E6%97%A5%E6%9C%AC2016%E5%B9%B4%E6%AE%98%E9%9A%9C%E4%B8%AD%E5%BF%8319%E6%AD%BB%E6%96%AC%E6%AE%BA%E6%A1%88-%E5%85%87%E6%89%8B%E6%A4%8D%E6%9D%BE%E8%81%96%E5%B7%B2%E8%A2%AB%E8%99%95%E6%B1%BA",
     "timestamp": "2026-12-28T01:47:54.051Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "小狗誤吞骨頭癱軟送院　女主拒吊水揚言棄狗！拒簽棄養逼院免費醫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879604415041536980367.png/SOrRlcGxdSe4BWGRtHFsXkUiw9eyQq5pI0y9eyNMvXs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426151/%E5%B0%8F%E7%8B%97%E8%AA%A4%E5%90%9E%E9%AA%A8%E9%A0%AD%E7%99%B1%E8%BB%9F%E9%80%81%E9%99%A2-%E5%A5%B3%E4%B8%BB%E6%8B%92%E5%90%8A%E6%B0%B4%E6%8F%9A%E8%A8%80%E6%A3%84%E7%8B%97-%E6%8B%92%E7%B0%BD%E6%A3%84%E9%A4%8A%E9%80%BC%E9%99%A2%E5%85%8D%E8%B2%BB%E9%86%AB",
-    "timestamp": "2026-12-28T01:20:20.841Z",
     "strategy": ".content-card__main"
   }
 ];
