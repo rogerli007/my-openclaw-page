@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T17:18:31.870Z
+// Last updated: 2026-12-28T17:29:34.037Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警荃灣區掃黃　6內地女涉「違反逗留條件」被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214383100973289472086514.jpeg/NwobLsTXa9pVFD0sASB62yZ1hmqvrGoaqm1vfqptb34?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426714/%E8%AD%A6%E8%8D%83%E7%81%A3%E5%8D%80%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%B6%89-%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6-%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-28T17:29:34.037Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警荃灣區掃黃　6內地女涉「違反逗留條件」被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214286535168364544109386.jpeg/p0PiUNXjIaYwFWufSIpyawKc6bohTYo36_koz-v5KM8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426646/%E7%89%B9%E6%9C%97%E6%99%AE-%E7%B2%BE%E6%BA%96%E6%89%93%E6%93%8A-%E5%8F%A4%E5%B7%B4-%E6%98%AF-%E5%A7%94%E5%85%A7%E7%91%9E%E6%8B%892-0-%E9%82%84%E6%98%AF-%E4%BB%A5%E9%80%B2%E7%82%BA%E9%80%80",
     "timestamp": "2026-12-28T10:45:19.895Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "阿根廷貨車失控翻側　24噸三文魚遭搶空　警方鳴槍無效被迫撤退",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214241030623203328906471.jpeg/7N4YWN02SavAs6OEFctq5c_hraDKyFPk4pt-tuKbfrY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426503/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%B2%A8%E8%BB%8A%E5%A4%B1%E6%8E%A7%E7%BF%BB%E5%81%B4-24%E5%99%B8%E4%B8%89%E6%96%87%E9%AD%9A%E9%81%AD%E6%90%B6%E7%A9%BA-%E8%AD%A6%E6%96%B9%E9%B3%B4%E6%A7%8D%E7%84%A1%E6%95%88%E8%A2%AB%E8%BF%AB%E6%92%A4%E9%80%80",
-    "timestamp": "2026-12-28T10:19:46.780Z",
     "strategy": ".content-card__main"
   }
 ];
