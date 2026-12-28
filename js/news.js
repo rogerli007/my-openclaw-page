@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T01:47:54.051Z
+// Last updated: 2026-12-28T02:37:38.075Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國家出入境管理局：往來港澳人才簽注實施範圍即日起擴大至全國",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260420/1122864987388252160927435.jpeg/Nb4z3GbcXwBANgUPW-fiEeBCA61Q9QNuBN3VewTd1Xs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426381/%E5%9C%8B%E5%AE%B6%E5%87%BA%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E5%B1%80-%E5%BE%80%E4%BE%86%E6%B8%AF%E6%BE%B3%E4%BA%BA%E6%89%8D%E7%B0%BD%E6%B3%A8%E5%AF%A6%E6%96%BD%E7%AF%84%E5%9C%8D%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%93%B4%E5%A4%A7%E8%87%B3%E5%85%A8%E5%9C%8B",
+    "timestamp": "2026-12-28T02:37:38.075Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本2016年殘障中心19死斬殺案　兇手植松聖已被處決",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214046514389716992493256.jpeg/K4b2xi4BunqWe4qqDcpmXhxdFlrz0Pcg0lX-MdJV_jE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426320/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-0%E8%B4%8F%E8%AB%BE%E5%AE%9A%E5%92%B8%E6%A3%AE%E6%9E%97-%E8%84%AB%E9%9B%A2%E9%99%8D%E7%8F%AD%E5%8D%80",
     "timestamp": "2026-12-27T18:59:11.205Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "馬來西亞原副首相扎希德：遵元首諭令率國陣所有正副部長重返內閣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211864963627356160359872.jpeg/NpSWUkvhKLPHNu70vSanc53i0gl_yOhfE8upExPLqRM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426317/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%8E%9F%E5%89%AF%E9%A6%96%E7%9B%B8%E6%89%8E%E5%B8%8C%E5%BE%B7-%E9%81%B5%E5%85%83%E9%A6%96%E8%AB%AD%E4%BB%A4%E7%8E%87%E5%9C%8B%E9%99%A3%E6%89%80%E6%9C%89%E6%AD%A3%E5%89%AF%E9%83%A8%E9%95%B7%E9%87%8D%E8%BF%94%E5%85%A7%E9%96%A3",
-    "timestamp": "2026-12-27T18:45:07.854Z",
     "strategy": ".content-card__main"
   }
 ];
