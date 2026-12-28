@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T03:23:05.532Z
+// Last updated: 2026-12-28T03:37:41.450Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "放屁｜屁多不等於生病！醫生揭5種異常排氣 連環屁要小心！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261019/1188801828389654528493820.jpeg/AKnVR43GlbY_yA-3zjGMy-NpIQjdAMMftLM3crSzN3I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60400462/%E6%94%BE%E5%B1%81-%E5%B1%81%E5%A4%9A%E4%B8%8D%E7%AD%89%E6%96%BC%E7%94%9F%E7%97%85-%E9%86%AB%E7%94%9F%E6%8F%AD5%E7%A8%AE%E7%95%B0%E5%B8%B8%E6%8E%92%E6%B0%A3-%E9%80%A3%E7%92%B0%E5%B1%81%E8%A6%81%E5%B0%8F%E5%BF%83",
+    "timestamp": "2026-12-28T03:37:41.450Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車淑梅曾嘆柏傲莊難抽　幼女現245萬買2期車位　更持有一伙三房！",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531465929723904798140.jpeg/9WjvXpCDCOADyvIRnahCJXk7nH2S9r-rUyC9cVMgvXE",
     "url": "https://www.hk01.com/01TV/60426032/%E5%A7%9A%E6%AD%A3%E8%8F%8116%E6%AD%B2%E8%AA%A4%E6%89%93%E8%AA%A4%E6%92%9E%E9%81%B8-%E9%9B%BB%E8%A6%96%E5%B0%8F%E5%A7%90-%E7%B4%94%E7%B2%B9%E5%8E%BB%E7%8E%A9%E6%B2%92%E9%AC%A5%E5%BF%83",
     "timestamp": "2026-12-27T20:29:32.917Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "喀麥隆演唱會前人踩人　增至21死31人傷　總理促部門通報最新情況",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214020600821977088438260.jpeg/8kAcDXF_AgAAzvBX6pSzhxsdGNaX_LfO5-RdL-fkXS8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426315/%E5%96%80%E9%BA%A5%E9%9A%86%E6%BC%94%E5%94%B1%E6%9C%83%E5%89%8D%E4%BA%BA%E8%B8%A9%E4%BA%BA-%E5%A2%9E%E8%87%B321%E6%AD%BB31%E4%BA%BA%E5%82%B7-%E7%B8%BD%E7%90%86%E4%BF%83%E9%83%A8%E9%96%80%E9%80%9A%E5%A0%B1%E6%9C%80%E6%96%B0%E6%83%85%E6%B3%81",
-    "timestamp": "2026-12-27T19:45:03.416Z",
     "strategy": ".content-card__main"
   }
 ];
