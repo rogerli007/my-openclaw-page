@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T02:48:18.888Z
+// Last updated: 2026-12-28T02:59:23.188Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "西九龍警聖誕期間打擊醉駕藥駕　5人被捕　扣查6車",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214172016513388544541970.jpeg/JjSQ9OTYySZfRppHkBqX0Y5Vd_t2F5jDLwlwji8JcI4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426393/%E8%A5%BF%E4%B9%9D%E9%BE%8D%E8%AD%A6%E8%81%96%E8%AA%95%E6%9C%9F%E9%96%93%E6%89%93%E6%93%8A%E9%86%89%E9%A7%95%E8%97%A5%E9%A7%95-5%E4%BA%BA%E8%A2%AB%E6%8D%95-%E6%89%A3%E6%9F%A56%E8%BB%8A",
+    "timestamp": "2026-12-28T02:59:23.188Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新城勁爆頒獎禮得獎名單｜容祖兒奪2大獎+MC張天賦泳兒奪男女金獎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531460410019840289153.jpeg/xgJPmeuCOYpXJ3yS3dLCEQty0DQZIgRn4ZE0D-GRNA8",
     "url": "https://www.hk01.com/01TV/60426031/%E5%A7%9A%E6%AD%A3%E8%8F%8113%E6%AD%B2%E8%A2%AB%E6%98%9F%E6%8E%A2%E7%99%BC%E6%8E%98%E6%8B%8D%E5%BB%A3%E5%91%8A-%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E9%80%9A%E5%AE%B5%E6%8B%8D%E6%94%9D",
     "timestamp": "2026-12-27T19:29:33.782Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁13歲被星探發掘拍廣告：海洋公園通宵拍攝",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531460410019840289153.jpeg/xgJPmeuCOYpXJ3yS3dLCEQty0DQZIgRn4ZE0D-GRNA8",
-    "url": "https://www.hk01.com/01TV/60426031/%E5%A7%9A%E6%AD%A3%E8%8F%8113%E6%AD%B2%E8%A2%AB%E6%98%9F%E6%8E%A2%E7%99%BC%E6%8E%98%E6%8B%8D%E5%BB%A3%E5%91%8A-%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E9%80%9A%E5%AE%B5%E6%8B%8D%E6%94%9D",
-    "timestamp": "2026-12-27T19:17:13.222Z",
     "strategy": ".content-card__main"
   }
 ];
