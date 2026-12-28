@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T09:53:21.364Z
+// Last updated: 2026-12-28T10:19:46.780Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "阿根廷貨車失控翻側　24噸三文魚遭搶空　警方鳴槍無效被迫撤退",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214241030623203328906471.jpeg/7N4YWN02SavAs6OEFctq5c_hraDKyFPk4pt-tuKbfrY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426503/%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%B2%A8%E8%BB%8A%E5%A4%B1%E6%8E%A7%E7%BF%BB%E5%81%B4-24%E5%99%B8%E4%B8%89%E6%96%87%E9%AD%9A%E9%81%AD%E6%90%B6%E7%A9%BA-%E8%AD%A6%E6%96%B9%E9%B3%B4%E6%A7%8D%E7%84%A1%E6%95%88%E8%A2%AB%E8%BF%AB%E6%92%A4%E9%80%80",
+    "timestamp": "2026-12-28T10:19:46.780Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "【01智勝投資講座 - 開局篇】迎戰羊年　先拔頭籌 最新股輪證攻防",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261019/1188801828389654528493820.jpeg/AKnVR43GlbY_yA-3zjGMy-NpIQjdAMMftLM3crSzN3I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60400462/%E6%94%BE%E5%B1%81-%E5%B1%81%E5%A4%9A%E4%B8%8D%E7%AD%89%E6%96%BC%E7%94%9F%E7%97%85-%E9%86%AB%E7%94%9F%E6%8F%AD5%E7%A8%AE%E7%95%B0%E5%B8%B8%E6%8E%92%E6%B0%A3-%E9%80%A3%E7%92%B0%E5%B1%81%E8%A6%81%E5%B0%8F%E5%BF%83",
     "timestamp": "2026-12-28T03:37:41.450Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車淑梅曾嘆柏傲莊難抽　幼女現245萬買2期車位　更持有一伙三房！",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260415/1121103406761906176721538.jpeg/AOPSFEOaFFMEdz7n5BpYSLYL-shkBcwd9D34gvQ9-II?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426397/%E8%BB%8A%E6%B7%91%E6%A2%85%E6%9B%BE%E5%98%86%E6%9F%8F%E5%82%B2%E8%8E%8A%E9%9B%A3%E6%8A%BD-%E5%B9%BC%E5%A5%B3%E7%8F%BE245%E8%90%AC%E8%B2%B72%E6%9C%9F%E8%BB%8A%E4%BD%8D-%E6%9B%B4%E6%8C%81%E6%9C%89%E4%B8%80%E4%BC%99%E4%B8%89%E6%88%BF",
-    "timestamp": "2026-12-28T03:23:05.532Z",
     "strategy": ".content-card__main"
   }
 ];
