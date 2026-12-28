@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T14:59:23.438Z
+// Last updated: 2026-12-28T15:30:06.421Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《警是個大佬》以20.4點於三線劇集稱冠　《女神2》播完即跌1.6點",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214331136168169472953407.jpeg/CFxGSc8-afDjoyq1SJb1kvqyIpxuMCvdfzEwwH8xMMA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426692/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC-%E4%BB%A520-4%E9%BB%9E%E6%96%BC%E4%B8%89%E7%B7%9A%E5%8A%87%E9%9B%86%E7%A8%B1%E5%86%A0-%E5%A5%B3%E7%A5%9E2-%E6%92%AD%E5%AE%8C%E5%8D%B3%E8%B7%8C1-6%E9%BB%9E",
+    "timestamp": "2026-12-28T15:30:06.421Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "四女神優旺角開「微醺派對」JULIA孖小花暖、本庄鈴孖天神羽衣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214233677601443840245981.jpeg/twUYqJQb1fGfeRSOQKKtMQt2shc2O41vZlPVA2ZT1QM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426478/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E9%80%A3%E7%BA%8C7%E5%A0%B4%E5%A4%B1%E7%90%83-%E6%A6%9C%E9%A6%96%E5%83%85%E9%A0%98%E5%85%884%E5%88%86-%E9%98%BF%E8%BF%AA%E9%81%94%E7%9B%B4%E6%8C%87%E9%98%B2%E5%AE%88%E9%A0%88%E5%8F%8D%E7%9C%81",
     "timestamp": "2026-12-28T08:59:05.075Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "RG34同人祭爆不雅風波！女Coser趴地開腿遭圍拍　大會：永久禁足",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214254268127645696735806.jpeg/RKCTEGjlStYPiGX99a3Vz-wW46qbFzN2Uspin1LKYp8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60426513/rg34%E5%90%8C%E4%BA%BA%E7%A5%AD%E7%88%86%E4%B8%8D%E9%9B%85%E9%A2%A8%E6%B3%A2-%E5%A5%B3coser%E8%B6%B4%E5%9C%B0%E9%96%8B%E8%85%BF%E9%81%AD%E5%9C%8D%E6%8B%8D-%E5%A4%A7%E6%9C%83-%E6%B0%B8%E4%B9%85%E7%A6%81%E8%B6%B3",
-    "timestamp": "2026-12-28T08:38:24.720Z",
     "strategy": ".content-card__main"
   }
 ];
