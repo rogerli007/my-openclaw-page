@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T04:22:48.205Z
+// Last updated: 2026-12-28T04:49:07.519Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "adidas香港｜指定產品低至5折+免運! 必買推介$600入手SambaJane",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209167589645750272089647.jpeg/NYEP0LqKSQ2ik7arzWdbFCRE1I0VYjfjXDGTtlwxk7Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60421564/adidas%E9%A6%99%E6%B8%AF%E5%84%AA%E6%83%A0-%E6%8C%87%E5%AE%9A%E7%94%A2%E5%93%815%E6%8A%98-%E5%85%8D%E9%81%8B-%E5%BF%85%E8%B2%B7%E6%8E%A8%E4%BB%8B-600%E5%85%A5%E6%89%8Bsambajane",
+    "timestamp": "2026-12-28T04:49:07.519Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "塞爾維亞總統選舉　化學教授獲學生運動支持高票當選",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214081063920340992940631.jpeg/hI96wpxD0vasCugk3h7yV6Fc_SIASr3NYzrOXmM6zl4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426326/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E9%A6%96%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E9%80%BC%E5%92%8C1-1-%E6%B0%B4%E6%99%B6%E5%AE%AE%E6%8E%92%E5%B0%BE%E4%BA%8C",
     "timestamp": "2026-12-27T21:29:36.105Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜榜首阿仙奴作客遭逼和1：1　水晶宮排尾二",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214081063920340992940631.jpeg/hI96wpxD0vasCugk3h7yV6Fc_SIASr3NYzrOXmM6zl4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426326/%E8%8B%B1%E8%B6%85-%E6%A6%9C%E9%A6%96%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A2%E9%81%AD%E9%80%BC%E5%92%8C1-1-%E6%B0%B4%E6%99%B6%E5%AE%AE%E6%8E%92%E5%B0%BE%E4%BA%8C",
-    "timestamp": "2026-12-27T21:17:46.690Z",
     "strategy": ".content-card__main"
   }
 ];
