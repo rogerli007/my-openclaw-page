@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T05:45:55.444Z
+// Last updated: 2026-12-28T05:59:11.459Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "緬甸總統12.29訪港　將晤特首李家超",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250330/983076015674757120576493.jpeg/Q2GtVAW4g0WZXy11J5rZ3ojlwM9z2O7fUp_QklKf0JI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426482/%E7%B7%AC%E7%94%B8%E7%B8%BD%E7%B5%B112-29%E8%A8%AA%E6%B8%AF-%E5%B0%87%E6%99%A4%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85",
+    "timestamp": "2026-12-28T05:59:11.459Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "K11 MUSEA、K11 Art Mall生意飆3成　黃少媚：差異化佈局成效顯著",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250814/1032473410929692672287906.jpeg/3V0CLI8h9FSih0i5YkgXRPPeSLPWPm58ZzYWuGc2Frg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426334/%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E6%9C%83%E7%B0%BD%E7%BD%B2ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%9B%A0%E5%B0%87%E5%9A%B4%E9%87%8D%E6%90%8D%E5%AE%B3%E7%BE%8E%E4%B8%AD%E9%97%9C%E4%BF%82",
     "timestamp": "2026-12-27T22:29:32.251Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英國Vodafone曾遭網絡攻擊　部份客戶資料外泄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214058382965608448423157.jpeg/eTt1OaC10m3CkJML99PYr-bWri_4WZ8XipBFZIqQRWQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426322/%E8%8B%B1%E5%9C%8Bvodafone%E6%9B%BE%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E9%83%A8%E4%BB%BD%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84",
-    "timestamp": "2026-12-27T22:18:07.664Z",
     "strategy": ".content-card__main"
   }
 ];
