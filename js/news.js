@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T07:22:32.451Z
+// Last updated: 2026-12-28T07:35:17.057Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "全美第二大商場「美國夢」爆槍擊　疑三男合影爭執拔槍　顧客驚逃",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214231868413579264314209.jpeg/qo92ciOgNVDRmgNF4qk3NSjk12tWx5wkuV0RXbldEV0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426511/%E5%85%A8%E7%BE%8E%E7%AC%AC%E4%BA%8C%E5%A4%A7%E5%95%86%E5%A0%B4-%E7%BE%8E%E5%9C%8B%E5%A4%A2-%E7%88%86%E6%A7%8D%E6%93%8A-%E7%96%91%E4%B8%89%E7%94%B7%E5%90%88%E5%BD%B1%E7%88%AD%E5%9F%B7%E6%8B%94%E6%A7%8D-%E9%A1%A7%E5%AE%A2%E9%A9%9A%E9%80%83",
+    "timestamp": "2026-12-28T07:35:17.057Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普：美軍空襲古巴軍事設施",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212110519981314048704829.jpeg/n2o2jmHnox91HTbaDqjsJ2PLtgT9WJOEdv7dBnb-3QY",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422555/%E5%9B%9E%E9%A1%A72026-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A0%B1%E5%91%8A%E6%8F%AD%E5%A4%9A%E9%83%A8%E9%96%80%E5%A4%B1%E8%81%B7-%E4%BD%95%E6%B0%B8%E8%B3%A2%E4%B8%8B%E5%8F%B0-%E5%85%AC%E5%8B%99%E5%93%A1%E5%8F%97%E6%9F%A5",
     "timestamp": "2026-12-28T00:36:21.722Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "糖尿足｜腳跟擦傷以為小事？六旬翁自行塗藥 傷口潰爛險截肢！",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187384487655247872273516.jpeg/kHw8jBc5GbXhU6KeijZOXLxmAqmQSjuCrgyK6q4Miuo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60399903/%E7%B3%96%E5%B0%BF%E8%B6%B3-%E8%85%B3%E8%B7%9F%E6%93%A6%E5%82%B7%E4%BB%A5%E7%82%BA%E5%B0%8F%E4%BA%8B-%E5%85%AD%E6%97%AC%E7%BF%81%E8%87%AA%E8%A1%8C%E5%A1%97%E8%97%A5-%E5%82%B7%E5%8F%A3%E6%BD%B0%E7%88%9B%E9%9A%AA%E6%88%AA%E8%82%A2",
-    "timestamp": "2026-12-27T23:29:24.181Z",
     "strategy": ".content-card__main"
   }
 ];
