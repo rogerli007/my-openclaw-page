@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T11:19:10.012Z
+// Last updated: 2026-12-28T11:45:12.792Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "的士即日起須安裝行車記錄系統　車廂全程錄音錄影　加密保存30日",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675006351511552748950.jpeg/eUIt_5NbYeoKl8d_fJdScPqRbQWqs6o1Q7sIjUO7CI0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426661/%E7%9A%84%E5%A3%AB%E5%8D%B3%E6%97%A5%E8%B5%B7%E9%A0%88%E5%AE%89%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E8%BB%8A%E5%BB%82%E5%85%A8%E7%A8%8B%E9%8C%84%E9%9F%B3%E9%8C%84%E5%BD%B1-%E5%8A%A0%E5%AF%86%E4%BF%9D%E5%AD%9830%E6%97%A5",
+    "timestamp": "2026-12-28T11:45:12.792Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "孟加拉流亡前總理哈西娜回國被拒入境：會於下個月再嘗試",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196512509146697728780256.jpeg/ZZeEayIgsFXwT-jv2O_Gz0I5TCRZ3slFg_m7FYP5uxU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426441/36-%E9%95%B7%E8%80%85%E8%80%83%E6%85%AE%E5%85%A7%E5%9C%B0%E9%A4%8A%E8%80%81%E9%97%9C%E6%B3%A8%E8%B7%A8%E5%A2%83%E9%86%AB%E7%99%82-%E6%B6%88%E5%A7%94%E6%9C%83%E5%80%A1%E6%8E%A8%E8%B7%A8%E5%A2%83%E6%8A%95%E8%A8%B4%E8%99%95%E7%90%86%E6%8C%87%E5%8D%97",
     "timestamp": "2026-12-28T05:21:13.435Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "adidas香港｜指定產品低至5折+免運! 必買推介$600入手SambaJane",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261214/1209167589645750272089647.jpeg/NYEP0LqKSQ2ik7arzWdbFCRE1I0VYjfjXDGTtlwxk7Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60421564/adidas%E9%A6%99%E6%B8%AF%E5%84%AA%E6%83%A0-%E6%8C%87%E5%AE%9A%E7%94%A2%E5%93%815%E6%8A%98-%E5%85%8D%E9%81%8B-%E5%BF%85%E8%B2%B7%E6%8E%A8%E4%BB%8B-600%E5%85%A5%E6%89%8Bsambajane",
-    "timestamp": "2026-12-28T04:49:07.519Z",
     "strategy": ".content-card__main"
   }
 ];
