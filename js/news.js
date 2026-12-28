@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T00:36:21.722Z
+// Last updated: 2026-12-28T00:59:20.224Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭明錤︰AI出口新管制　特朗普可借行政權影響政策執行強度與節奏",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209679910012981248895302.jpeg/SNyLFk1-qXoFpM3_CQPfBkJf3DwcDR2ActR8e3LUfHs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426342/%E9%83%AD%E6%98%8E%E9%8C%A4-ai%E5%87%BA%E5%8F%A3%E6%96%B0%E7%AE%A1%E5%88%B6-%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%AF%E5%80%9F%E8%A1%8C%E6%94%BF%E6%AC%8A%E5%BD%B1%E9%9F%BF%E6%94%BF%E7%AD%96%E5%9F%B7%E8%A1%8C%E5%BC%B7%E5%BA%A6%E8%88%87%E7%AF%80%E5%A5%8F",
+    "timestamp": "2026-12-28T00:59:20.224Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "回顧2026｜宏福苑報告揭多部門失職　何永賢下台　公務員受查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-27T17:59:06.457Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-27T17:44:55.922Z",
     "strategy": ".content-card__main"
   }
 ];
