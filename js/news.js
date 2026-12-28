@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T23:29:56.001Z
+// Last updated: 2026-12-28T23:45:12.555Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "每日一把核桃降壞膽固醇？研究實測3指標顯著改善 醫生教兩款吃法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261002/1182737808532443136029317.jpeg/p9d2P-pCEizolIOwyZ5dsL7tDObu37H6a5pvzWuab80?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395824/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%8A%8A%E6%A0%B8%E6%A1%83%E9%99%8D%E5%A3%9E%E8%86%BD%E5%9B%BA%E9%86%87-%E7%A0%94%E7%A9%B6%E5%AF%A6%E6%B8%AC3%E6%8C%87%E6%A8%99%E9%A1%AF%E8%91%97%E6%94%B9%E5%96%84-%E9%86%AB%E7%94%9F%E6%95%99%E5%85%A9%E6%AC%BE%E5%90%83%E6%B3%95",
+    "timestamp": "2026-12-28T23:45:12.555Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜聯合國安理會應中俄要求　29日召開緊急會議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214363343989510144824390.jpeg/cKlUz0E5JVBkCN_VhXfNf223LkmiTcubQnhU40J4VOM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426716/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%BF%E8%AA%8D-%E7%84%A1%E6%83%85%E5%A0%B1%E9%A1%AF%E7%A4%BA%E5%8F%A4%E5%B7%B4%E5%8D%B3%E5%B0%87%E7%99%BC%E5%8B%95%E8%A5%B2%E6%93%8A",
     "timestamp": "2026-12-28T17:45:20.606Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警荃灣區掃黃　6內地女涉「違反逗留條件」被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214383100973289472086514.jpeg/NwobLsTXa9pVFD0sASB62yZ1hmqvrGoaqm1vfqptb34?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426714/%E8%AD%A6%E8%8D%83%E7%81%A3%E5%8D%80%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%B6%89-%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6-%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-28T17:29:34.037Z",
     "strategy": ".content-card__main"
   }
 ];
