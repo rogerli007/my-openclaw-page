@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T03:37:41.450Z
+// Last updated: 2026-12-28T03:49:32.333Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普罕稱「台灣是中國一部分」　批晶片管制法案引三戰卻不否決",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/2279748/org/a4747b2998ce3afa9c78c614a3006531.jpg/aPDSwuo2rFls5bRQD_qMkU3jZnCrddpcPcJBXT3CQV0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426404/%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E7%A8%B1-%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%AD%E5%9C%8B%E4%B8%80%E9%83%A8%E5%88%86-%E6%89%B9%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%BC%95%E4%B8%89%E6%88%B0%E5%8D%BB%E4%B8%8D%E5%90%A6%E6%B1%BA",
+    "timestamp": "2026-12-28T03:49:32.333Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "放屁｜屁多不等於生病！醫生揭5種異常排氣 連環屁要小心！",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531465929723904798140.jpeg/9WjvXpCDCOADyvIRnahCJXk7nH2S9r-rUyC9cVMgvXE",
     "url": "https://www.hk01.com/01TV/60426032/%E5%A7%9A%E6%AD%A3%E8%8F%8116%E6%AD%B2%E8%AA%A4%E6%89%93%E8%AA%A4%E6%92%9E%E9%81%B8-%E9%9B%BB%E8%A6%96%E5%B0%8F%E5%A7%90-%E7%B4%94%E7%B2%B9%E5%8E%BB%E7%8E%A9%E6%B2%92%E9%AC%A5%E5%BF%83",
     "timestamp": "2026-12-27T20:44:52.716Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁16歲誤打誤撞選《電視小姐》：純粹去玩沒鬥心",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531465929723904798140.jpeg/9WjvXpCDCOADyvIRnahCJXk7nH2S9r-rUyC9cVMgvXE",
-    "url": "https://www.hk01.com/01TV/60426032/%E5%A7%9A%E6%AD%A3%E8%8F%8116%E6%AD%B2%E8%AA%A4%E6%89%93%E8%AA%A4%E6%92%9E%E9%81%B8-%E9%9B%BB%E8%A6%96%E5%B0%8F%E5%A7%90-%E7%B4%94%E7%B2%B9%E5%8E%BB%E7%8E%A9%E6%B2%92%E9%AC%A5%E5%BF%83",
-    "timestamp": "2026-12-27T20:29:32.917Z",
     "strategy": ".content-card__main"
   }
 ];
