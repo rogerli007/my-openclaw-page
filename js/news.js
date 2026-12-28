@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T21:59:09.231Z
+// Last updated: 2026-12-28T22:19:23.638Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "百歲粵劇名伶芳艷芬近照曝光　巨廳內親教混血曾孫《帝女花》造手",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214253687229124608534769.png/FQQ5tYuLdHIwUfZE5WJgnt_ORgZkv2WalSw6L5UsOi8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426558/%E7%99%BE%E6%AD%B2%E7%B2%B5%E5%8A%87%E5%90%8D%E4%BC%B6%E8%8A%B3%E8%89%B7%E8%8A%AC%E8%BF%91%E7%85%A7%E6%9B%9D%E5%85%89-%E5%B7%A8%E5%BB%B3%E5%85%A7%E8%A6%AA%E6%95%99%E6%B7%B7%E8%A1%80%E6%9B%BE%E5%AD%AB-%E5%B8%9D%E5%A5%B3%E8%8A%B1-%E9%80%A0%E6%89%8B",
+    "timestamp": "2026-12-28T22:19:23.638Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜FAA延長對哈瓦那禁飛令　美多家航空公司取消班機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214322810554421248253946.jpeg/3sXDDcBFa9NL5a7wFivOXNzMIlDEubLSnhPbf54T238?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426672/%E9%99%B3%E5%B0%8F%E6%98%A5%E6%87%89%E9%87%87%E5%85%92%E6%99%92%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E8%81%96%E8%AA%95%E7%85%A7-6%E6%AD%B2%E7%B4%B0%E4%BB%94%E8%AE%8A%E7%B2%BE%E7%B7%BB%E7%8D%B2%E7%B6%B2%E6%B0%91%E8%AE%9A%E4%BC%BC%E8%B6%B3%E5%A4%96%E5%A9%86",
     "timestamp": "2026-12-28T15:45:26.970Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "《警是個大佬》以20.4點於三線劇集稱冠　《女神2》播完即跌1.6點",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214331136168169472953407.jpeg/CFxGSc8-afDjoyq1SJb1kvqyIpxuMCvdfzEwwH8xMMA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426692/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC-%E4%BB%A520-4%E9%BB%9E%E6%96%BC%E4%B8%89%E7%B7%9A%E5%8A%87%E9%9B%86%E7%A8%B1%E5%86%A0-%E5%A5%B3%E7%A5%9E2-%E6%92%AD%E5%AE%8C%E5%8D%B3%E8%B7%8C1-6%E9%BB%9E",
-    "timestamp": "2026-12-28T15:30:06.421Z",
     "strategy": ".content-card__main"
   }
 ];
