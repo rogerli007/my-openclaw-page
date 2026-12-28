@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T15:30:06.421Z
+// Last updated: 2026-12-28T15:45:26.970Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳小春應采兒晒一家四口聖誕照　6歲細仔變精緻獲網民讚似足外婆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214322810554421248253946.jpeg/3sXDDcBFa9NL5a7wFivOXNzMIlDEubLSnhPbf54T238?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426672/%E9%99%B3%E5%B0%8F%E6%98%A5%E6%87%89%E9%87%87%E5%85%92%E6%99%92%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E8%81%96%E8%AA%95%E7%85%A7-6%E6%AD%B2%E7%B4%B0%E4%BB%94%E8%AE%8A%E7%B2%BE%E7%B7%BB%E7%8D%B2%E7%B6%B2%E6%B0%91%E8%AE%9A%E4%BC%BC%E8%B6%B3%E5%A4%96%E5%A9%86",
+    "timestamp": "2026-12-28T15:45:26.970Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《警是個大佬》以20.4點於三線劇集稱冠　《女神2》播完即跌1.6點",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214267143407800320320754.jpeg/RJVO5I5CcRv5OoQQuEbxBfQ8gg7kyLZOOyKa2x4imts?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426601/%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B-%E6%99%BA%E9%80%9A%E8%A1%8C-1%E6%9C%884%E6%97%A5%E5%95%9F%E7%94%A8-%E5%8F%B8%E6%A9%9F%E4%B9%98%E5%AE%A2%E6%AF%8B%E9%A0%88%E4%B8%8B%E8%BB%8A20%E7%A7%92%E5%8F%AF%E9%80%9A%E9%97%9C",
     "timestamp": "2026-12-28T09:23:41.551Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜阿仙奴連續7場失球　榜首僅領先4分　阿迪達直指防守須反省",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214233677601443840245981.jpeg/twUYqJQb1fGfeRSOQKKtMQt2shc2O41vZlPVA2ZT1QM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60426478/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B4%E9%80%A3%E7%BA%8C7%E5%A0%B4%E5%A4%B1%E7%90%83-%E6%A6%9C%E9%A6%96%E5%83%85%E9%A0%98%E5%85%884%E5%88%86-%E9%98%BF%E8%BF%AA%E9%81%94%E7%9B%B4%E6%8C%87%E9%98%B2%E5%AE%88%E9%A0%88%E5%8F%8D%E7%9C%81",
-    "timestamp": "2026-12-28T08:59:05.075Z",
     "strategy": ".content-card__main"
   }
 ];
