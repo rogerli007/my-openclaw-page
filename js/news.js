@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T10:19:46.780Z
+// Last updated: 2026-12-28T10:45:19.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普「精準打擊」古巴：是「委內瑞拉2.0」還是「以進為退」？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214286535168364544109386.jpeg/p0PiUNXjIaYwFWufSIpyawKc6bohTYo36_koz-v5KM8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60426646/%E7%89%B9%E6%9C%97%E6%99%AE-%E7%B2%BE%E6%BA%96%E6%89%93%E6%93%8A-%E5%8F%A4%E5%B7%B4-%E6%98%AF-%E5%A7%94%E5%85%A7%E7%91%9E%E6%8B%892-0-%E9%82%84%E6%98%AF-%E4%BB%A5%E9%80%B2%E7%82%BA%E9%80%80",
+    "timestamp": "2026-12-28T10:45:19.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "阿根廷貨車失控翻側　24噸三文魚遭搶空　警方鳴槍無效被迫撤退",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/2279748/org/a4747b2998ce3afa9c78c614a3006531.jpg/aPDSwuo2rFls5bRQD_qMkU3jZnCrddpcPcJBXT3CQV0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426404/%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E7%A8%B1-%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%AD%E5%9C%8B%E4%B8%80%E9%83%A8%E5%88%86-%E6%89%B9%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%BC%95%E4%B8%89%E6%88%B0%E5%8D%BB%E4%B8%8D%E5%90%A6%E6%B1%BA",
     "timestamp": "2026-12-28T03:49:32.333Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "放屁｜屁多不等於生病！醫生揭5種異常排氣 連環屁要小心！",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261019/1188801828389654528493820.jpeg/AKnVR43GlbY_yA-3zjGMy-NpIQjdAMMftLM3crSzN3I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60400462/%E6%94%BE%E5%B1%81-%E5%B1%81%E5%A4%9A%E4%B8%8D%E7%AD%89%E6%96%BC%E7%94%9F%E7%97%85-%E9%86%AB%E7%94%9F%E6%8F%AD5%E7%A8%AE%E7%95%B0%E5%B8%B8%E6%8E%92%E6%B0%A3-%E9%80%A3%E7%92%B0%E5%B1%81%E8%A6%81%E5%B0%8F%E5%BF%83",
-    "timestamp": "2026-12-28T03:37:41.450Z",
     "strategy": ".content-card__main"
   }
 ];
