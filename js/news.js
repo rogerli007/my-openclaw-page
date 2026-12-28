@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T23:00:13.119Z
+// Last updated: 2026-12-28T23:17:58.149Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "冬天抽濕機乾衣電費點計？實測電費低至3元 黃金濕度去噏味全攻略",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214281996302290944943750.jpeg/1X9IzfUe2XagEoEOiJMZniJQDY2D5HPVcJqp1nCaqdY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426600/%E5%86%AC%E5%A4%A9%E6%8A%BD%E6%BF%95%E6%A9%9F%E4%B9%BE%E8%A1%A3%E9%9B%BB%E8%B2%BB%E9%BB%9E%E8%A8%88-%E5%AF%A6%E6%B8%AC%E9%9B%BB%E8%B2%BB%E4%BD%8E%E8%87%B33%E5%85%83-%E9%BB%83%E9%87%91%E6%BF%95%E5%BA%A6%E5%8E%BB%E5%99%8F%E5%91%B3%E5%85%A8%E6%94%BB%E7%95%A5",
+    "timestamp": "2026-12-28T23:17:58.149Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜美民主黨將推戰爭權力決議案　另促魯比奧及防長作證",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214383100973289472086514.jpeg/NwobLsTXa9pVFD0sASB62yZ1hmqvrGoaqm1vfqptb34?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426714/%E8%AD%A6%E8%8D%83%E7%81%A3%E5%8D%80%E6%8E%83%E9%BB%83-6%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%B6%89-%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6-%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-28T17:18:31.870Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北角單位32歲男昏迷　警檢毒品、壯陽藥　報案德籍男子涉兩罪被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/236614/org/d370efb2e5df130d315f7aa5a37429fd.jpg/ToQiMUZicV4IG1K9D7FH7s3D4PD8HLQqHG_3thxv97Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426712/%E5%8C%97%E8%A7%92%E5%96%AE%E4%BD%8D32%E6%AD%B2%E7%94%B7%E6%98%8F%E8%BF%B7-%E8%AD%A6%E6%AA%A2%E6%AF%92%E5%93%81-%E5%A3%AF%E9%99%BD%E8%97%A5-%E5%A0%B1%E6%A1%88%E5%BE%B7%E7%B1%8D%E7%94%B7%E5%AD%90%E6%B6%89%E5%85%A9%E7%BD%AA%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-28T16:59:22.029Z",
     "strategy": ".content-card__main"
   }
 ];
