@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T19:45:25.317Z
+// Last updated: 2026-12-28T20:18:05.061Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁換衫不連戲被訓話：拍劇過勞暈倒入瑪麗醫院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
+    "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
+    "timestamp": "2026-12-28T20:18:05.061Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁拍處女劇《季節》獲鄧碧雲疼錫：咖哩雞送入廠",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208811477033553920621904.jpeg/k_h-xrj0MshHTZg7j-DsD_iz-cVntHW9kchqMJHIajA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426694/%E8%90%AC%E6%96%AF%E6%93%9A%E5%A0%B1%E6%8F%90%E8%AD%B0%E8%88%87%E4%BC%8A%E6%9C%97%E7%9B%B4%E6%8E%A5%E8%AB%87%E5%88%A4-%E4%BC%8A%E6%9C%97%E6%8B%92%E7%B5%95-%E9%99%A4%E9%9D%9E%E8%A7%A3%E9%99%A4%E5%88%B6%E8%A3%81%E5%90%A6%E5%89%87%E4%B8%8D%E8%AB%87",
     "timestamp": "2026-12-28T13:45:45.950Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山護土牆工傷｜工業傷亡權益會：6人包括死者疑為非法勞工",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214299974519492608952643.jpeg/H4NKPyMY0VlhnGox_AQ27ko-SMdCO0Hsv3487Zp-PO0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426690/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E8%AD%B7%E5%9C%9F%E7%89%86%E5%B7%A5%E5%82%B7-%E5%B7%A5%E6%A5%AD%E5%82%B7%E4%BA%A1%E6%AC%8A%E7%9B%8A%E6%9C%83-6%E4%BA%BA%E5%8C%85%E6%8B%AC%E6%AD%BB%E8%80%85%E7%96%91%E7%82%BA%E9%9D%9E%E6%B3%95%E5%8B%9E%E5%B7%A5",
-    "timestamp": "2026-12-28T13:31:27.750Z",
     "strategy": ".content-card__main"
   }
 ];
