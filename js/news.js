@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T05:32:37.262Z
+// Last updated: 2026-12-28T05:45:55.444Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "K11 MUSEA、K11 Art Mall生意飆3成　黃少媚：差異化佈局成效顯著",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214213043391565824214853.jpeg/JQ-c7D1hz-OcX1M6GEOOY1ASObk-8MCkNJicFjSYnBY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426470/%E6%96%B0%E4%B8%96%E7%95%8Ck11-musea-k11-art-mall%E7%94%9F%E6%84%8F%E9%A3%863%E6%88%90%E9%BB%83%E5%B0%91%E5%AA%9A%E5%B7%AE%E7%95%B0%E5%8C%96%E4%BD%88%E5%B1%80%E5%85%B7%E6%88%90%E6%95%88",
+    "timestamp": "2026-12-28T05:45:55.444Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "小紅書熱議港人性格兩極：99%都好mean？本地人親解相處潛規則",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214058382965608448423157.jpeg/eTt1OaC10m3CkJML99PYr-bWri_4WZ8XipBFZIqQRWQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426322/%E8%8B%B1%E5%9C%8Bvodafone%E6%9B%BE%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E9%83%A8%E4%BB%BD%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84",
     "timestamp": "2026-12-27T22:18:07.664Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澤連斯基：首次用烏製彈道導彈擊中俄境目標　普京：冀烏實現和平",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200035494965022720964582.jpeg/bu4MwFL_QTR6le81hz9MRtLaHXZTlchKREMwskRDMLI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426318/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E9%A6%96%E6%AC%A1%E7%94%A8%E7%83%8F%E8%A3%BD%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88%E6%93%8A%E4%B8%AD%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99-%E6%99%AE%E4%BA%AC-%E5%86%80%E7%83%8F%E5%AF%A6%E7%8F%BE%E5%92%8C%E5%B9%B3",
-    "timestamp": "2026-12-27T21:59:09.119Z",
     "strategy": ".content-card__main"
   }
 ];
