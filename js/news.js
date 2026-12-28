@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T07:00:14.988Z
+// Last updated: 2026-12-28T07:22:32.451Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普：美軍空襲古巴軍事設施",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214172846192857088248017.jpeg/DJbSHiy3kqMEEPL1yC3afdmYD8hyzASb6tSlL-rUpS8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426527/%E7%89%B9%E6%9C%97%E6%99%AE-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD",
+    "timestamp": "2026-12-28T07:22:32.451Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "傳貴州一中學老師帶學生批鬥聖誕老人捱轟　網民：盲目排外｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261015/1187384487655247872273516.jpeg/kHw8jBc5GbXhU6KeijZOXLxmAqmQSjuCrgyK6q4Miuo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60399903/%E7%B3%96%E5%B0%BF%E8%B6%B3-%E8%85%B3%E8%B7%9F%E6%93%A6%E5%82%B7%E4%BB%A5%E7%82%BA%E5%B0%8F%E4%BA%8B-%E5%85%AD%E6%97%AC%E7%BF%81%E8%87%AA%E8%A1%8C%E5%A1%97%E8%97%A5-%E5%82%B7%E5%8F%A3%E6%BD%B0%E7%88%9B%E9%9A%AA%E6%88%AA%E8%82%A2",
     "timestamp": "2026-12-27T23:29:24.181Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美大學「懸案課」破3年失蹤案　師生分析資料僅90分鐘即尋獲遺骸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1212063509978812416784013.png/6LS52Azu6w1NLJ38pnoeZWphy7T_NobpCBGxGggRsRo",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60424572/%E7%BE%8E%E5%A4%A7%E5%AD%B8-%E6%87%B8%E6%A1%88%E8%AA%B2-%E7%A0%B43%E5%B9%B4%E5%A4%B1%E8%B9%A4%E6%A1%88-%E5%B8%AB%E7%94%9F%E5%88%86%E6%9E%90%E8%B3%87%E6%96%99%E5%83%8590%E5%88%86%E9%90%98%E5%8D%B3%E5%B0%8B%E7%8D%B2%E9%81%BA%E9%AA%B8",
-    "timestamp": "2026-12-27T23:18:06.333Z",
     "strategy": ".content-card__main"
   }
 ];
