@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T11:45:12.792Z
+// Last updated: 2026-12-28T11:53:18.605Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "哈里梅根缺席8年王室聖誕！返英破冰失敗　傳威廉、凱特如釋重負",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214259053589434368073564.png/VbGBvDN-nH_n1g2rukAEQUkWVR2Ggm2g7bshMO27ITA",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426518/%E5%93%88%E9%87%8C%E6%A2%85%E6%A0%B9%E7%BC%BA%E5%B8%AD8%E5%B9%B4%E7%8E%8B%E5%AE%A4%E8%81%96%E8%AA%95-%E8%BF%94%E8%8B%B1%E7%A0%B4%E5%86%B0%E5%A4%B1%E6%95%97-%E5%82%B3%E5%A8%81%E5%BB%89-%E5%87%B1%E7%89%B9%E5%A6%82%E9%87%8B%E9%87%8D%E8%B2%A0",
+    "timestamp": "2026-12-28T11:53:18.605Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "的士即日起須安裝行車記錄系統　車廂全程錄音錄影　加密保存30日",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214195564195876864850792.jpeg/gkdqVAfoJZfJwEh7XV7VuY6MJNmQUJnGCzsg1As7INQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60426371/%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%86%B1%E8%AD%B0%E6%B8%AF%E4%BA%BA%E6%80%A7%E6%A0%BC%E5%85%A9%E6%A5%B5-99-%E9%83%BD%E5%A5%BDmean-%E6%9C%AC%E5%9C%B0%E4%BA%BA%E8%A6%AA%E8%A7%A3%E7%9B%B8%E8%99%95%E6%BD%9B%E8%A6%8F%E5%89%87",
     "timestamp": "2026-12-28T05:32:37.262Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "36%長者考慮內地養老關注跨境醫療　消委會倡推跨境投訴處理指南",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261109/1196512509146697728780256.jpeg/ZZeEayIgsFXwT-jv2O_Gz0I5TCRZ3slFg_m7FYP5uxU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426441/36-%E9%95%B7%E8%80%85%E8%80%83%E6%85%AE%E5%85%A7%E5%9C%B0%E9%A4%8A%E8%80%81%E9%97%9C%E6%B3%A8%E8%B7%A8%E5%A2%83%E9%86%AB%E7%99%82-%E6%B6%88%E5%A7%94%E6%9C%83%E5%80%A1%E6%8E%A8%E8%B7%A8%E5%A2%83%E6%8A%95%E8%A8%B4%E8%99%95%E7%90%86%E6%8C%87%E5%8D%97",
-    "timestamp": "2026-12-28T05:21:13.435Z",
     "strategy": ".content-card__main"
   }
 ];
