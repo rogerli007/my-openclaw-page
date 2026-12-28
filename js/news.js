@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T15:45:26.970Z
+// Last updated: 2026-12-28T16:20:28.603Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "寶可夢Kids 30周年記念編開賣！復刻1996初代附收藏卡+透明比卡超",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214374397301755904012358.jpeg/JBvGUSnP6-mxXiINveNewOVVdYdm5vpw9nCJKPZwiSg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426703/%E5%AF%B6%E5%8F%AF%E5%A4%A2kids-30%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E7%B7%A8%E9%96%8B%E8%B3%A3-%E5%BE%A9%E5%88%BB1996%E5%88%9D%E4%BB%A3%E9%99%84%E6%94%B6%E8%97%8F%E5%8D%A1-%E9%80%8F%E6%98%8E%E6%AF%94%E5%8D%A1%E8%B6%85",
+    "timestamp": "2026-12-28T16:20:28.603Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳小春應采兒晒一家四口聖誕照　6歲細仔變精緻獲網民讚似足外婆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260830/1170760518122737664245037.jpeg/FTD9L3FMlq0nUnPWaDyve2kxOG7VWrPpJL5qGSS-ahk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426541/%E5%96%9C%E9%A6%AC%E6%8B%89%E9%9B%85%E7%A0%B4%E7%B4%80%E9%8C%84%E6%9A%B4%E9%9B%AA-%E5%85%8B%E4%BB%80%E7%B1%B3%E7%88%BE%E7%88%86%E9%9B%AA%E5%B4%A9%E5%8F%8A%E5%B1%B1%E6%B3%A5%E5%82%BE%E7%80%89-%E8%87%B3%E5%B0%9112%E6%AD%BB",
     "timestamp": "2026-12-28T09:37:00.176Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港珠澳大橋「智通行」1月4日啟用　司機乘客毋須下車20秒可通關",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214267143407800320320754.jpeg/RJVO5I5CcRv5OoQQuEbxBfQ8gg7kyLZOOyKa2x4imts?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426601/%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B-%E6%99%BA%E9%80%9A%E8%A1%8C-1%E6%9C%884%E6%97%A5%E5%95%9F%E7%94%A8-%E5%8F%B8%E6%A9%9F%E4%B9%98%E5%AE%A2%E6%AF%8B%E9%A0%88%E4%B8%8B%E8%BB%8A20%E7%A7%92%E5%8F%AF%E9%80%9A%E9%97%9C",
-    "timestamp": "2026-12-28T09:23:41.551Z",
     "strategy": ".content-card__main"
   }
 ];
