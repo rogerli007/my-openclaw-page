@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T05:21:13.435Z
+// Last updated: 2026-12-28T05:32:37.262Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "小紅書熱議港人性格兩極：99%都好mean？本地人親解相處潛規則",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214195564195876864850792.jpeg/gkdqVAfoJZfJwEh7XV7VuY6MJNmQUJnGCzsg1As7INQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%96%8B%E7%BD%90/60426371/%E5%B0%8F%E7%B4%85%E6%9B%B8%E7%86%B1%E8%AD%B0%E6%B8%AF%E4%BA%BA%E6%80%A7%E6%A0%BC%E5%85%A9%E6%A5%B5-99-%E9%83%BD%E5%A5%BDmean-%E6%9C%AC%E5%9C%B0%E4%BA%BA%E8%A6%AA%E8%A7%A3%E7%9B%B8%E8%99%95%E6%BD%9B%E8%A6%8F%E5%89%87",
+    "timestamp": "2026-12-28T05:32:37.262Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "36%長者考慮內地養老關注跨境醫療　消委會倡推跨境投訴處理指南",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200035494965022720964582.jpeg/bu4MwFL_QTR6le81hz9MRtLaHXZTlchKREMwskRDMLI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426318/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E9%A6%96%E6%AC%A1%E7%94%A8%E7%83%8F%E8%A3%BD%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88%E6%93%8A%E4%B8%AD%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99-%E6%99%AE%E4%BA%AC-%E5%86%80%E7%83%8F%E5%AF%A6%E7%8F%BE%E5%92%8C%E5%B9%B3",
     "timestamp": "2026-12-27T21:59:09.119Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "澤連斯基：首次用烏製彈道導彈擊中俄境目標　普京：冀烏實現和平",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261119/1200035494965022720964582.jpeg/bu4MwFL_QTR6le81hz9MRtLaHXZTlchKREMwskRDMLI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426318/%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA-%E9%A6%96%E6%AC%A1%E7%94%A8%E7%83%8F%E8%A3%BD%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88%E6%93%8A%E4%B8%AD%E4%BF%84%E5%A2%83%E7%9B%AE%E6%A8%99-%E6%99%AE%E4%BA%AC-%E5%86%80%E7%83%8F%E5%AF%A6%E7%8F%BE%E5%92%8C%E5%B9%B3",
-    "timestamp": "2026-12-27T21:44:44.763Z",
     "strategy": ".content-card__main"
   }
 ];
