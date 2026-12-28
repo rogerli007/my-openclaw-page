@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T17:58:54.518Z
+// Last updated: 2026-12-28T18:20:58.239Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地女尖沙咀遊樂場失20萬Cartier鑽鏈　警即日荃灣拘夫婦起失物",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/447709/org/437fcfb05a7e7c51b6445bd2f8a99900.jpg/gyl3lh4DMuRXe8b6kgNo81jTtTrYDhxNgQjA3oEIwN4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426717/%E5%85%A7%E5%9C%B0%E5%A5%B3%E5%B0%96%E6%B2%99%E5%92%80%E9%81%8A%E6%A8%82%E5%A0%B4%E5%A4%B120%E8%90%ACcartier%E9%91%BD%E9%8F%88-%E8%AD%A6%E5%8D%B3%E6%97%A5%E8%8D%83%E7%81%A3%E6%8B%98%E5%A4%AB%E5%A9%A6%E8%B5%B7%E5%A4%B1%E7%89%A9",
+    "timestamp": "2026-12-28T18:20:58.239Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜特朗普承認：無情報顯示古巴即將發動襲擊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209675006351511552748950.jpeg/eUIt_5NbYeoKl8d_fJdScPqRbQWqs6o1Q7sIjUO7CI0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426661/%E7%9A%84%E5%A3%AB%E5%8D%B3%E6%97%A5%E8%B5%B7%E9%A0%88%E5%AE%89%E8%A3%9D%E8%A1%8C%E8%BB%8A%E8%A8%98%E9%8C%84%E7%B3%BB%E7%B5%B1-%E8%BB%8A%E5%BB%82%E5%85%A8%E7%A8%8B%E9%8C%84%E9%9F%B3%E9%8C%84%E5%BD%B1-%E5%8A%A0%E5%AF%86%E4%BF%9D%E5%AD%9830%E6%97%A5",
     "timestamp": "2026-12-28T11:45:12.792Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "孟加拉流亡前總理哈西娜回國被拒入境：會於下個月再嘗試",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214280790657994752235406.jpeg/PvxVM5FJ70fqoTyiJ6D6nSFTPfyYyuAzOkLoJTpC6CU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426632/%E5%AD%9F%E5%8A%A0%E6%8B%89%E6%B5%81%E4%BA%A1%E5%89%8D%E7%B8%BD%E7%90%86%E5%93%88%E8%A5%BF%E5%A8%9C%E5%9B%9E%E5%9C%8B%E8%A2%AB%E6%8B%92%E5%85%A5%E5%A2%83-%E6%9C%83%E6%96%BC%E4%B8%8B%E5%80%8B%E6%9C%88%E5%86%8D%E5%98%97%E8%A9%A6",
-    "timestamp": "2026-12-28T11:19:10.012Z",
     "strategy": ".content-card__main"
   }
 ];
