@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T18:45:21.755Z
+// Last updated: 2026-12-28T18:59:00.692Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜古巴總統：美國試圖滅絕古巴　無法容忍與其維持邦交",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214406703148175360267583.png/1Kf0cnBRSOmpU2Uks5rvgzed9e24DseL12dkwNdnZMA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426719/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1-%E7%BE%8E%E5%9C%8B%E8%A9%A6%E5%9C%96%E6%BB%85%E7%B5%95%E5%8F%A4%E5%B7%B4-%E7%84%A1%E6%B3%95%E5%AE%B9%E5%BF%8D%E8%88%87%E5%85%B6%E7%B6%AD%E6%8C%81%E9%82%A6%E4%BA%A4",
+    "timestamp": "2026-12-28T18:59:00.692Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜古巴總統：美國試圖滅絕古巴　無法容忍與其維持邦交",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214308264511016960583192.jpeg/rScVsDVAdSbV5BklutyRxXnmv-n6sm26IzDigSMw4oE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426678/%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8B%E4%BB%A4%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD-%E9%82%81%E9%98%BF%E5%AF%86%E6%95%B8%E7%99%BE%E5%8F%A4%E5%B7%B4%E4%BA%BA%E8%81%9A%E9%9B%86%E8%A1%97%E9%A0%AD%E6%85%B6%E7%A5%9D",
     "timestamp": "2026-12-28T12:23:50.480Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "哈里梅根缺席8年王室聖誕！返英破冰失敗　傳威廉、凱特如釋重負",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214259053589434368073564.png/VbGBvDN-nH_n1g2rukAEQUkWVR2Ggm2g7bshMO27ITA",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426518/%E5%93%88%E9%87%8C%E6%A2%85%E6%A0%B9%E7%BC%BA%E5%B8%AD8%E5%B9%B4%E7%8E%8B%E5%AE%A4%E8%81%96%E8%AA%95-%E8%BF%94%E8%8B%B1%E7%A0%B4%E5%86%B0%E5%A4%B1%E6%95%97-%E5%82%B3%E5%A8%81%E5%BB%89-%E5%87%B1%E7%89%B9%E5%A6%82%E9%87%8B%E9%87%8D%E8%B2%A0",
-    "timestamp": "2026-12-28T11:53:18.605Z",
     "strategy": ".content-card__main"
   }
 ];
