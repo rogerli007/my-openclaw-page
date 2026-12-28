@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T00:59:20.224Z
+// Last updated: 2026-12-28T01:20:20.841Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "小狗誤吞骨頭癱軟送院　女主拒吊水揚言棄狗！拒簽棄養逼院免費醫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213879604415041536980367.png/SOrRlcGxdSe4BWGRtHFsXkUiw9eyQq5pI0y9eyNMvXs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426151/%E5%B0%8F%E7%8B%97%E8%AA%A4%E5%90%9E%E9%AA%A8%E9%A0%AD%E7%99%B1%E8%BB%9F%E9%80%81%E9%99%A2-%E5%A5%B3%E4%B8%BB%E6%8B%92%E5%90%8A%E6%B0%B4%E6%8F%9A%E8%A8%80%E6%A3%84%E7%8B%97-%E6%8B%92%E7%B0%BD%E6%A3%84%E9%A4%8A%E9%80%BC%E9%99%A2%E5%85%8D%E8%B2%BB%E9%86%AB",
+    "timestamp": "2026-12-28T01:20:20.841Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭明錤︰AI出口新管制　特朗普可借行政權影響政策執行強度與節奏",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213531196533772288394076.jpeg/YY137JC2sFtyFkoZfJZwLW0zEMLzPE8eSjCEz0owhM8",
     "url": "https://www.hk01.com/01TV/60426030/%E5%A7%9A%E6%AD%A3%E8%8F%81%E9%81%AD%E5%90%8C%E5%AD%B8%E6%8E%92%E6%93%A0%E4%B8%8D%E4%BB%8B%E6%84%8F-%E4%BA%94%E5%B9%B4%E7%8F%AD%E8%B7%9F%E8%91%97%E5%90%8C%E5%AD%B8%E8%87%AA%E4%B8%BB%E8%BD%89%E6%A0%A1",
     "timestamp": "2026-12-27T18:20:17.422Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202526405787652096713504.jpeg/nLuvsRhrVrBTcVEt8RPUNS3ph4q0KHp2-RIx8_kSMfM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426316/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E%E9%87%803%E5%82%B7-32%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-27T17:59:06.457Z",
     "strategy": ".content-card__main"
   }
 ];
