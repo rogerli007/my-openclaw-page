@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T19:29:43.517Z
+// Last updated: 2026-12-29T19:45:17.371Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214781275592724480425368.jpeg/5SJthCTXAQbCFREckw-nXf7g3mtJOezqihmcF4oZnBc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427128/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%A4%A9%E7%A7%80%E8%B7%AF%E4%B8%80%E5%B8%B6%E7%96%91%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E9%A9%9A%E5%8B%95%E8%A1%97%E5%9D%8A%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-29T19:45:17.371Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214695170658799616726918.jpeg/wD_kzAXEF8kT_JE0WiKW9oOY2DoNAqijIwGPKiMBjyo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60427094/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3%E7%B2%B5%E8%A9%B1%E7%89%88-%E9%85%8D%E9%9F%B3%E9%99%A3%E5%AE%B9%E6%8F%AD%E7%9B%85-%E5%91%A8%E6%98%9F%E9%A6%B3%E6%AC%BD%E9%BB%9E%E5%91%82%E7%88%B5%E5%AE%89%E9%A6%96%E8%88%87mirror%E5%90%88%E4%BD%9C",
     "timestamp": "2026-12-29T13:45:25.119Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "周柏豪疑似浴袍片瘋傳網民辯真偽　經理人：現階段不便進一步評論",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214690335771332608869312.png/2T-MNpkgnq16PWyMjXNN9RorahgryxDkbrkAHm65AB4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427093/%E5%91%A8%E6%9F%8F%E8%B1%AA%E7%96%91%E4%BC%BC%E6%B5%B4%E8%A2%8D%E7%89%87%E7%98%8B%E5%82%B3%E7%B6%B2%E6%B0%91%E8%BE%AF%E7%9C%9F%E5%81%BD-%E7%B6%93%E7%90%86%E4%BA%BA-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E4%B8%8D%E4%BE%BF%E9%80%B2%E4%B8%80%E6%AD%A5%E8%A9%95%E8%AB%96",
-    "timestamp": "2026-12-29T13:29:51.414Z",
     "strategy": ".content-card__main"
   }
 ];
