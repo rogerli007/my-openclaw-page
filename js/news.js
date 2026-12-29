@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T23:29:40.159Z
+// Last updated: 2026-12-29T23:45:50.644Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "戴耀明爆一線藝人內地接job真實價錢：我哋呢啲頂盡得五萬！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214705450314895360658437.jpeg/vk1Qgw0YJ1TeYXC5RkecaOcuXcWzf2kfULaYm2q2mJs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427024/%E6%88%B4%E8%80%80%E6%98%8E%E7%88%86%E4%B8%80%E7%B7%9A%E8%97%9D%E4%BA%BA%E5%85%A7%E5%9C%B0%E6%8E%A5job%E7%9C%9F%E5%AF%A6%E5%83%B9%E9%8C%A2-%E6%88%91%E5%93%8B%E5%91%A2%E5%95%B2%E9%A0%82%E7%9B%A1%E5%BE%97%E4%BA%94%E8%90%AC",
+    "timestamp": "2026-12-29T23:45:50.644Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國有限打擊與古巴斷交回應後：特朗普還有四大劇本？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214753072912273408314950.jpeg/KgAPkNfThXi1wKCBgGfUk1SLthEfqx7CphRoDqYUaA4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427119/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%A4%96%E5%AA%92%E6%9B%9D%E6%99%82%E9%96%93%E7%B7%9A-%E5%BE%9E%E4%B8%8B%E4%BB%A4%E5%88%B0%E8%BD%9F%E7%82%B8%E5%83%8532%E5%88%86%E9%90%98-%E8%90%AC%E6%96%AF%E4%BD%8E%E8%AA%BF%E7%BC%BA%E5%B8%AD",
     "timestamp": "2026-12-29T17:45:20.159Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁拍《俠客行》吊威也吃盡苦頭  與梁朝偉對戲緊張",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555077948641280963087.jpeg/xWhvmkZI6HgdaqdtP82OLK1ZZ0W-Ssyrc06EznNOhM4",
-    "url": "https://www.hk01.com/01TV/60426059/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D-%E4%BF%A0%E5%AE%A2%E8%A1%8C-%E5%90%8A%E5%A8%81%E4%B9%9F%E5%90%83%E7%9B%A1%E8%8B%A6%E9%A0%AD-%E8%88%87%E6%A2%81%E6%9C%9D%E5%81%89%E5%B0%8D%E6%88%B2%E7%B7%8A%E5%BC%B5",
-    "timestamp": "2026-12-29T17:18:41.135Z",
     "strategy": ".content-card__main"
   }
 ];
