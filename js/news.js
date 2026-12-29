@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T20:30:22.381Z
+// Last updated: 2026-12-29T20:45:08.401Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Google遭黑客入侵　2款Gemini模型程式碼被盜　英媒：FBI介入調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-29T20:45:08.401Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Google遭黑客入侵　2款Gemini模型程式碼被盜　英媒：FBI介入調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214714694271504384502874.jpeg/LwkLkKN-4_FaUc2NRZDQ-uOE9sZfHtHrbLhBimy4QYo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427108/%E8%AD%A6%E8%81%AF%E5%85%A5%E5%A2%83%E8%99%95%E6%9D%B1%E4%B9%9D%E9%BE%8D%E6%89%93%E6%93%8A%E9%BB%91%E5%B7%A5-12%E5%85%A7%E5%9C%B0%E7%94%B7%E5%A5%B3%E6%B6%89%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-29T14:59:00.306Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警深水埗打擊非法街頭賭博　楓樹街遊樂場拘4翁檢賭具現金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214711410932584448867395.jpeg/AehWbL13lLUpSdm5aNSixbKGMgbe7DIj5wOmfOcDpnw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427105/%E8%AD%A6%E6%B7%B1%E6%B0%B4%E5%9F%97%E6%89%93%E6%93%8A%E9%9D%9E%E6%B3%95%E8%A1%97%E9%A0%AD%E8%B3%AD%E5%8D%9A-%E6%A5%93%E6%A8%B9%E8%A1%97%E9%81%8A%E6%A8%82%E5%A0%B4%E6%8B%984%E7%BF%81%E6%AA%A2%E8%B3%AD%E5%85%B7%E7%8F%BE%E9%87%91",
-    "timestamp": "2026-12-29T14:45:27.110Z",
     "strategy": ".content-card__main"
   }
 ];
