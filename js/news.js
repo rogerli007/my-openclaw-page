@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T11:29:37.605Z
+// Last updated: 2026-12-29T11:45:16.276Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "免費報名｜《毛孩達人同樂日》「罐」軍衝線！毛孩迷宮大冒險",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214667298539835392416085.jpeg/dJCDNVyUw46xzNU__CmLOAYOL76nFxMXcjhCY3I4QmM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%AF%B5%E7%89%A9/60426681/%E5%85%8D%E8%B2%BB%E5%A0%B1%E5%90%8D-%E6%AF%9B%E5%AD%A9%E9%81%94%E4%BA%BA%E5%90%8C%E6%A8%82%E6%97%A5-%E7%BD%90-%E8%BB%8D%E8%A1%9D%E7%B7%9A-%E6%AF%9B%E5%AD%A9%E8%BF%B7%E5%AE%AE%E5%A4%A7%E5%86%92%E9%9A%AA",
+    "timestamp": "2026-12-29T11:45:16.276Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "灣仔軒尼詩道商住樓月租112萬　內地酒店營運商承租作學生宿舍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/2517946/org/88eb1886b5d2038a551d32e4f45dfa65.jpg/bgZJxSVtukHbgKqbPbtmFRImrR_95b29aBMmqV0TJqk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426843/%E4%B9%9D%E9%BE%8D%E7%81%A3%E5%95%9F%E6%A5%AD%E9%82%A8%E5%85%AD%E6%97%AC%E6%BC%A2%E7%96%91%E5%A6%BB%E5%87%BA%E8%BB%8C%E7%94%B7%E5%90%8C%E4%BA%8B-%E6%8B%B3%E6%89%93%E6%83%85%E5%A4%AB%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-29T05:42:38.586Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴軍事設施　盤點7大關鍵節點　一文看清美古逾60年恩怨",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214556147449597952367452.jpeg/l7EUULzAWNopTdMeEYOxdDk9xzX-YZxwCXwCxgl8AsY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60426780/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD-%E7%9B%A4%E9%BB%9E7%E5%A4%A7%E9%97%9C%E9%8D%B5%E7%AF%80%E9%BB%9E-%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85%E7%BE%8E%E5%8F%A4%E9%80%BE60%E5%B9%B4%E6%81%A9%E6%80%A8",
-    "timestamp": "2026-12-29T04:57:47.586Z",
     "strategy": ".content-card__main"
   }
 ];
