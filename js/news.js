@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T00:38:24.442Z
+// Last updated: 2026-12-29T01:07:16.179Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "APEC三份成果文件　藏着香港文創下一步｜陳智思",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214203678882271232314206.jpeg/G3sY6Vg9jvEzg3BOE9ik6PwyskS6PFOur52Vb6-dlW8?v=w1920r16_9",
+    "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60426419/apec%E4%B8%89%E4%BB%BD%E6%88%90%E6%9E%9C%E6%96%87%E4%BB%B6-%E8%97%8F%E7%9D%80%E9%A6%99%E6%B8%AF%E6%96%87%E5%89%B5%E4%B8%8B%E4%B8%80%E6%AD%A5-%E9%99%B3%E6%99%BA%E6%80%9D",
+    "timestamp": "2026-12-29T01:07:16.179Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌麗瑤邨71歲婦遭棍扑頭　警追緝3男女",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214406703148175360267583.png/1Kf0cnBRSOmpU2Uks5rvgzed9e24DseL12dkwNdnZMA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426719/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1-%E7%BE%8E%E5%9C%8B%E8%A9%A6%E5%9C%96%E6%BB%85%E7%B5%95%E5%8F%A4%E5%B7%B4-%E7%84%A1%E6%B3%95%E5%AE%B9%E5%BF%8D%E8%88%87%E5%85%B6%E7%B6%AD%E6%8C%81%E9%82%A6%E4%BA%A4",
     "timestamp": "2026-12-28T18:45:21.755Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地女尖沙咀遊樂場失20萬Cartier鑽鏈　警即日荃灣拘夫婦起失物",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/447709/org/437fcfb05a7e7c51b6445bd2f8a99900.jpg/gyl3lh4DMuRXe8b6kgNo81jTtTrYDhxNgQjA3oEIwN4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426717/%E5%85%A7%E5%9C%B0%E5%A5%B3%E5%B0%96%E6%B2%99%E5%92%80%E9%81%8A%E6%A8%82%E5%A0%B4%E5%A4%B120%E8%90%ACcartier%E9%91%BD%E9%8F%88-%E8%AD%A6%E5%8D%B3%E6%97%A5%E8%8D%83%E7%81%A3%E6%8B%98%E5%A4%AB%E5%A9%A6%E8%B5%B7%E5%A4%B1%E7%89%A9",
-    "timestamp": "2026-12-28T18:20:58.239Z",
     "strategy": ".content-card__main"
   }
 ];
