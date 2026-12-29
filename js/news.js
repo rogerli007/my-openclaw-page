@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T13:19:00.769Z
+// Last updated: 2026-12-29T13:29:51.414Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周柏豪疑似浴袍片瘋傳網民辯真偽　經理人：現階段不便進一步評論",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214690335771332608869312.png/2T-MNpkgnq16PWyMjXNN9RorahgryxDkbrkAHm65AB4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427093/%E5%91%A8%E6%9F%8F%E8%B1%AA%E7%96%91%E4%BC%BC%E6%B5%B4%E8%A2%8D%E7%89%87%E7%98%8B%E5%82%B3%E7%B6%B2%E6%B0%91%E8%BE%AF%E7%9C%9F%E5%81%BD-%E7%B6%93%E7%90%86%E4%BA%BA-%E7%8F%BE%E9%9A%8E%E6%AE%B5%E4%B8%8D%E4%BE%BF%E9%80%B2%E4%B8%80%E6%AD%A5%E8%A9%95%E8%AB%96",
+    "timestamp": "2026-12-29T13:29:51.414Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭富城演唱會｜啟德跨年精品第一彈　限量彩膠收錄10首未發行歌曲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261031/1193283853419024384416305.png/rK0Ji87sdPP8GXmy0b3Ay2GqKHCxjcOZrhoToq4aE6I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426927/%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AD%90%E6%8A%95%E8%B3%87%E6%97%97%E8%89%A6%E6%B8%9B%E6%8C%8112%E5%80%8B%E8%82%A1-%E6%B6%89%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A-meta-%E7%AD%89-%E5%A5%97%E7%8F%BE160%E5%84%84",
     "timestamp": "2026-12-29T07:45:07.574Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "護士年終獎¥10萬惹眼紅遭投訴超標準　四川省衛健委證實合規",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214594308619898880026748.jpeg/D9Xp5VXaXbhd9xVNsbiGeMWDIjO7WGMCHNohkRzaIZE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426884/%E8%AD%B7%E5%A3%AB%E5%B9%B4%E7%B5%82%E7%8D%8E-10%E8%90%AC%E6%83%B9%E7%9C%BC%E7%B4%85%E9%81%AD%E6%8A%95%E8%A8%B4%E8%B6%85%E6%A8%99%E6%BA%96-%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%A1%9B%E5%81%A5%E5%A7%94%E8%AD%89%E5%AF%A6%E5%90%88%E8%A6%8F",
-    "timestamp": "2026-12-29T07:31:19.019Z",
     "strategy": ".content-card__main"
   }
 ];
