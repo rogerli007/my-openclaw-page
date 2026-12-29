@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T10:47:30.572Z
+// Last updated: 2026-12-29T10:59:16.790Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "退休收租要交稅？萬七租金竟收4.6萬稅單！網民教1招稅款即刻清零",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214649264609693696872395.png/wRYr0xjj-vn5MY8NhVHS_6FOuBaqtXshZFn8XmRZ_F4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60426943/%E9%80%80%E4%BC%91%E6%94%B6%E7%A7%9F%E8%A6%81%E4%BA%A4%E7%A8%85-%E8%90%AC%E4%B8%83%E7%A7%9F%E9%87%91%E7%AB%9F%E6%94%B64-6%E8%90%AC%E7%A8%85%E5%96%AE-%E7%B6%B2%E6%B0%91%E6%95%991%E6%8B%9B%E7%A8%85%E6%AC%BE%E5%8D%B3%E5%88%BB%E6%B8%85%E9%9B%B6",
+    "timestamp": "2026-12-29T10:59:16.790Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "超市優惠｜百佳88折用Alipay再減$55！惠康/AEON 5折起+菇$3.3包",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214368160501731328935407.jpeg/bZTCDoMYS7SwdpuOYN6gYaiH1-UxXXrvzcgmn83IJp8",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426613/%E5%8A%8F%E5%AE%A2-%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A5%BF%E8%B2%A2%E9%85%92%E6%A8%93%E5%90%832%E7%A8%AE%E6%B5%B7%E9%AE%AE-%E6%8F%AD1%E9%A0%85%E6%94%B6%E8%B2%BB-160-%E6%96%A52%E5%AE%97%E7%BD%AA%E7%B1%B2%E5%8B%BF%E4%BE%86",
     "timestamp": "2026-12-29T04:08:26.231Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴　居民聞多次爆炸地面強烈震動　有無人機飛過",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214546374528339968964572.jpeg/akfPuHFD91F9y1Zl7SR53mWUDOwTUo_LrOOGUKzjhlA",
-    "url": "https://www.hk01.com/01TV/60426807/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%B1%85%E6%B0%91%E8%81%9E%E5%A4%9A%E6%AC%A1%E7%88%86%E7%82%B8%E5%9C%B0%E9%9D%A2%E5%BC%B7%E7%83%88%E9%9C%87%E5%8B%95-%E6%9C%89%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%A3%9B%E9%81%8E",
-    "timestamp": "2026-12-29T03:43:53.937Z",
     "strategy": ".content-card__main"
   }
 ];
