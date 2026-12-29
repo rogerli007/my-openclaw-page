@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T18:34:12.561Z
+// Last updated: 2026-12-29T18:46:32.494Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜貝安德：美方行動乏正當性　英國不能支持",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261218/1210387120607203328254618.jpeg/OGnaYqyu8X8Lh6OLmBDr2UWVdUYdbZRvkEEUipBBFIo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427123/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E8%B2%9D%E5%AE%89%E5%BE%B7-%E7%BE%8E%E6%96%B9%E8%A1%8C%E5%8B%95%E4%B9%8F%E6%AD%A3%E7%95%B6%E6%80%A7-%E8%8B%B1%E5%9C%8B%E4%B8%8D%E8%83%BD%E6%94%AF%E6%8C%81",
+    "timestamp": "2026-12-29T18:46:32.494Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁獲梁朝偉親授鏡頭技巧  私下愛開玩笑很親切",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214680443593428992376014.png/ypjUVqDJm8fi2xeLEWl4OLZU7-sy0smtP1f5pj9X-aY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427083/%E8%91%B5%E6%B6%8C%E9%82%A8%E6%98%A0%E8%91%B5%E6%A8%93%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E5%BA%8A%E8%A4%A5%E7%84%9A%E6%AF%80-%E7%B4%84200%E4%BA%BA%E8%87%AA%E8%A1%8C%E7%96%8F%E6%95%A3-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-29T12:48:53.114Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "吳奇隆劉詩詩屢傳婚變　罕洩合體影片甜蜜互動「相視而笑」掀熱議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214586646465351680975306.jpeg/gxy9E5BHhTGl9wAn2yNICdinvh7H3kz_YWI48GFiOPA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426853/%E5%90%B3%E5%A5%87%E9%9A%86%E5%8A%89%E8%A9%A9%E8%A9%A9%E5%B1%A2%E5%82%B3%E5%A9%9A%E8%AE%8A-%E7%BD%95%E6%B4%A9%E5%90%88%E9%AB%94%E5%BD%B1%E7%89%87%E7%94%9C%E8%9C%9C%E4%BA%92%E5%8B%95-%E7%9B%B8%E8%A6%96%E8%80%8C%E7%AC%91-%E6%8E%80%E7%86%B1%E8%AD%B0",
-    "timestamp": "2026-12-29T12:38:09.632Z",
     "strategy": ".content-card__main"
   }
 ];
