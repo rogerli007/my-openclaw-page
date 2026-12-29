@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-28T23:59:05.126Z
+// Last updated: 2026-12-29T00:38:24.442Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌麗瑤邨71歲婦遭棍扑頭　警追緝3男女",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220909/644871922420813824679203.jpeg/mWkNw2Qq8dL7jp6ilwWY-3fL-cC70IfB6u7bBeru2wU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426728/%E8%91%B5%E6%B6%8C%E9%BA%97%E7%91%A4%E9%82%A871%E6%AD%B2%E5%A9%A6%E9%81%AD%E6%A3%8D%E6%89%91%E9%A0%AD-%E8%AD%A6%E8%BF%BD%E7%B7%9D3%E7%94%B7%E5%A5%B3",
+    "timestamp": "2026-12-29T00:38:24.442Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "每日一把核桃降壞膽固醇？研究實測3指標顯著改善 醫生教兩款吃法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/447709/org/437fcfb05a7e7c51b6445bd2f8a99900.jpg/gyl3lh4DMuRXe8b6kgNo81jTtTrYDhxNgQjA3oEIwN4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426717/%E5%85%A7%E5%9C%B0%E5%A5%B3%E5%B0%96%E6%B2%99%E5%92%80%E9%81%8A%E6%A8%82%E5%A0%B4%E5%A4%B120%E8%90%ACcartier%E9%91%BD%E9%8F%88-%E8%AD%A6%E5%8D%B3%E6%97%A5%E8%8D%83%E7%81%A3%E6%8B%98%E5%A4%AB%E5%A9%A6%E8%B5%B7%E5%A4%B1%E7%89%A9",
     "timestamp": "2026-12-28T18:20:58.239Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜特朗普承認：無情報顯示古巴即將發動襲擊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214363343989510144824390.jpeg/cKlUz0E5JVBkCN_VhXfNf223LkmiTcubQnhU40J4VOM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426716/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%BF%E8%AA%8D-%E7%84%A1%E6%83%85%E5%A0%B1%E9%A1%AF%E7%A4%BA%E5%8F%A4%E5%B7%B4%E5%8D%B3%E5%B0%87%E7%99%BC%E5%8B%95%E8%A5%B2%E6%93%8A",
-    "timestamp": "2026-12-28T17:58:54.518Z",
     "strategy": ".content-card__main"
   }
 ];
