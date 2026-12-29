@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T10:59:16.790Z
+// Last updated: 2026-12-29T11:18:40.579Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Viu跨年5大必睇韓劇綜《好搭檔2》創新高　短劇快閃活動玩轉葵芳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214624968088752128648792.jpeg/r7rl3caEYpCt_iXg-2w8ST2NSh7X8wuJHwgDYB8IA2A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426980/viu%E8%B7%A8%E5%B9%B45%E5%A4%A7%E5%BF%85%E7%9D%87%E9%9F%93%E5%8A%87%E7%B6%9C-%E5%A5%BD%E6%90%AD%E6%AA%942-%E5%89%B5%E6%96%B0%E9%AB%98-%E7%9F%AD%E5%8A%87%E5%BF%AB%E9%96%83%E6%B4%BB%E5%8B%95%E7%8E%A9%E8%BD%89%E8%91%B5%E8%8A%B3",
+    "timestamp": "2026-12-29T11:18:40.579Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "退休收租要交稅？萬七租金竟收4.6萬稅單！網民教1招稅款即刻清零",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214290813018705920218674.png/p5cpCbPg9fOk2DIPW3mZv23YARqmN7Y90E3vZ9BN72c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426811/%E7%BE%8E%E8%BB%8D%E7%82%BA%E4%BD%95%E6%B2%92%E5%B0%8D%E5%8F%A4%E5%B7%B4%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%8B%95%E6%89%8B-%E4%B8%AD%E5%9C%8B%E5%B0%88%E5%AE%B6-%E7%BE%8E%E6%96%B9%E7%9A%84%E6%8A%80%E8%A1%93%E9%95%B7%E8%99%95%E4%B8%8D%E6%98%93%E7%99%BC%E6%8F%AE",
     "timestamp": "2026-12-29T04:33:33.258Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劏客？內地女西貢酒樓吃2種海鮮　揭1項收費$160　斥2宗罪籲勿來",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214368160501731328935407.jpeg/bZTCDoMYS7SwdpuOYN6gYaiH1-UxXXrvzcgmn83IJp8",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426613/%E5%8A%8F%E5%AE%A2-%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A5%BF%E8%B2%A2%E9%85%92%E6%A8%93%E5%90%832%E7%A8%AE%E6%B5%B7%E9%AE%AE-%E6%8F%AD1%E9%A0%85%E6%94%B6%E8%B2%BB-160-%E6%96%A52%E5%AE%97%E7%BD%AA%E7%B1%B2%E5%8B%BF%E4%BE%86",
-    "timestamp": "2026-12-29T04:08:26.231Z",
     "strategy": ".content-card__main"
   }
 ];
