@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T19:45:17.371Z
+// Last updated: 2026-12-29T19:59:09.469Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214781275592724480425368.jpeg/5SJthCTXAQbCFREckw-nXf7g3mtJOezqihmcF4oZnBc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427128/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%A4%A9%E7%A7%80%E8%B7%AF%E4%B8%80%E5%B8%B6%E7%96%91%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E9%A9%9A%E5%8B%95%E8%A1%97%E5%9D%8A%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-29T19:59:09.469Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260121/1090658711430500352538970.jpeg/JWWyPJRUFktMEMQXRLw8oAOU9C9ZMIUEeysTRHsrE0Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427092/%E9%9F%93%E5%9C%8B%E6%B3%95%E5%8B%99%E9%83%A8%E5%87%BA%E5%85%A5%E5%A2%83%E7%B6%B2%E7%AB%99%E9%81%AD%E6%94%BB%E6%93%8A-%E8%BF%9140%E8%90%AC%E9%A0%85%E5%A4%96%E5%9C%8B%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%A4%96%E6%B4%A9",
     "timestamp": "2026-12-29T13:59:04.116Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "功夫女足粵話版｜配音陣容揭盅　周星馳欽點呂爵安首與MIRROR合作",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214695170658799616726918.jpeg/wD_kzAXEF8kT_JE0WiKW9oOY2DoNAqijIwGPKiMBjyo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60427094/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3%E7%B2%B5%E8%A9%B1%E7%89%88-%E9%85%8D%E9%9F%B3%E9%99%A3%E5%AE%B9%E6%8F%AD%E7%9B%85-%E5%91%A8%E6%98%9F%E9%A6%B3%E6%AC%BD%E9%BB%9E%E5%91%82%E7%88%B5%E5%AE%89%E9%A6%96%E8%88%87mirror%E5%90%88%E4%BD%9C",
-    "timestamp": "2026-12-29T13:45:25.119Z",
     "strategy": ".content-card__main"
   }
 ];
