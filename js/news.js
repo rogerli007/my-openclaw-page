@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T13:45:25.119Z
+// Last updated: 2026-12-29T13:59:04.116Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "韓國法務部出入境網站遭攻擊　近40萬項外國人信息外洩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260121/1090658711430500352538970.jpeg/JWWyPJRUFktMEMQXRLw8oAOU9C9ZMIUEeysTRHsrE0Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427092/%E9%9F%93%E5%9C%8B%E6%B3%95%E5%8B%99%E9%83%A8%E5%87%BA%E5%85%A5%E5%A2%83%E7%B6%B2%E7%AB%99%E9%81%AD%E6%94%BB%E6%93%8A-%E8%BF%9140%E8%90%AC%E9%A0%85%E5%A4%96%E5%9C%8B%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%A4%96%E6%B4%A9",
+    "timestamp": "2026-12-29T13:59:04.116Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "功夫女足粵話版｜配音陣容揭盅　周星馳欽點呂爵安首與MIRROR合作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214593888266752000516287.png/TiR5NjzfFoVd0UxkxNUgPHIo-sy7tTKI_oU0qf6FNKk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60426888/%E6%B7%B1%E5%9C%B3%E7%B4%85%E5%B6%BA%E8%90%AC%E8%B1%A1%E5%8C%AF%E9%96%8B%E5%B9%95-10%E5%A4%A7%E9%A3%9F%E7%8E%A9%E6%8E%A8%E4%BB%8B-50-%E5%93%81%E7%89%8C%E9%80%B2%E9%A7%90-%E5%BF%85%E9%80%9B%E5%B9%B3%E5%83%B9%E8%B6%85%E5%B8%82",
     "timestamp": "2026-12-29T08:22:59.533Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙特王子投資旗艦減持12個股　涉阿里、騰訊、Meta 等　套現160億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261031/1193283853419024384416305.png/rK0Ji87sdPP8GXmy0b3Ay2GqKHCxjcOZrhoToq4aE6I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426927/%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AD%90%E6%8A%95%E8%B3%87%E6%97%97%E8%89%A6%E6%B8%9B%E6%8C%8112%E5%80%8B%E8%82%A1-%E6%B6%89%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A-meta-%E7%AD%89-%E5%A5%97%E7%8F%BE160%E5%84%84",
-    "timestamp": "2026-12-29T07:59:09.103Z",
     "strategy": ".content-card__main"
   }
 ];
