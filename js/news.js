@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T11:18:40.579Z
+// Last updated: 2026-12-29T11:29:37.605Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "灣仔軒尼詩道商住樓月租112萬　內地酒店營運商承租作學生宿舍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214610710655406080506384.png/mQVhzxVN59eeiuYNinZ2XIjqJ9yCHJaRmp5vKJqebyg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426934/%E7%81%A3%E4%BB%94%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93%E5%95%86%E4%BD%8F%E6%A8%93%E6%9C%88%E7%A7%9F112%E8%90%AC-%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E6%89%BF%E7%A7%9F%E4%BD%9C%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D",
+    "timestamp": "2026-12-29T11:29:37.605Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Viu跨年5大必睇韓劇綜《好搭檔2》創新高　短劇快閃活動玩轉葵芳",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214556147449597952367452.jpeg/l7EUULzAWNopTdMeEYOxdDk9xzX-YZxwCXwCxgl8AsY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%96%E7%95%8C%E5%B0%88%E9%A1%8C/60426780/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD-%E7%9B%A4%E9%BB%9E7%E5%A4%A7%E9%97%9C%E9%8D%B5%E7%AF%80%E9%BB%9E-%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85%E7%BE%8E%E5%8F%A4%E9%80%BE60%E5%B9%B4%E6%81%A9%E6%80%A8",
     "timestamp": "2026-12-29T04:57:47.586Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍為何沒對古巴領導人動手？中國專家：美方的技術長處不易發揮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214290813018705920218674.png/p5cpCbPg9fOk2DIPW3mZv23YARqmN7Y90E3vZ9BN72c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426811/%E7%BE%8E%E8%BB%8D%E7%82%BA%E4%BD%95%E6%B2%92%E5%B0%8D%E5%8F%A4%E5%B7%B4%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%8B%95%E6%89%8B-%E4%B8%AD%E5%9C%8B%E5%B0%88%E5%AE%B6-%E7%BE%8E%E6%96%B9%E7%9A%84%E6%8A%80%E8%A1%93%E9%95%B7%E8%99%95%E4%B8%8D%E6%98%93%E7%99%BC%E6%8F%AE",
-    "timestamp": "2026-12-29T04:33:33.258Z",
     "strategy": ".content-card__main"
   }
 ];
