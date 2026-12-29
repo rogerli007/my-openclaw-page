@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T06:26:05.269Z
+// Last updated: 2026-12-29T06:52:32.309Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "林子祥葉蒨文演唱會2027香港｜紅館加一場門票$680起+連結+座位表",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204138042143543296946021.png/CsdFK5GlLoVyiGfBL9Bz70WfIxgYk0KjErH3YxKx92M?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60416595/%E6%9E%97%E5%AD%90%E7%A5%A5%E8%91%89%E8%92%A8%E6%96%87%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF-%E7%B4%85%E9%A4%A8%E5%8A%A0%E4%B8%80%E5%A0%B4%E9%96%80%E7%A5%A8-680%E8%B5%B7-%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
+    "timestamp": "2026-12-29T06:52:32.309Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "幫手搵人｜將軍澳51歲男子黃勛離家後失蹤　家人心急尋人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214455895321219072795180.jpeg/0mgmMrOOgMuxJfqRbSSGVR2ZpmKITnoUgZMzSYGTM0k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426725/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%B0%87%E6%8E%A8%E6%88%B0%E7%88%AD%E6%AC%8A%E5%8A%9B%E6%B1%BA%E8%AD%B0%E6%A1%88-%E5%8F%A6%E4%BF%83%E9%AD%AF%E6%AF%94%E5%A5%A7%E5%8F%8A%E9%98%B2%E9%95%B7%E4%BD%9C%E8%AD%89",
     "timestamp": "2026-12-28T23:00:13.119Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "陳思齊暫別直播後半年首度露面　曾傳與蔡淇俊鬧翻決定拆夥",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214299841643941888084293.jpeg/Mqjge4NpeKVYI_3jHzaKSYleNYAXm6fNa0wdYGtMHWA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426610/%E9%99%B3%E6%80%9D%E9%BD%8A%E6%9A%AB%E5%88%A5%E7%9B%B4%E6%92%AD%E5%BE%8C%E5%8D%8A%E5%B9%B4%E9%A6%96%E5%BA%A6%E9%9C%B2%E9%9D%A2-%E6%9B%BE%E5%82%B3%E8%88%87%E8%94%A1%E6%B7%87%E4%BF%8A%E9%AC%A7%E7%BF%BB%E6%B1%BA%E5%AE%9A%E6%8B%86%E5%A4%A5",
-    "timestamp": "2026-12-28T22:46:38.432Z",
     "strategy": ".content-card__main"
   }
 ];
