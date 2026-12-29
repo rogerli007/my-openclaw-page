@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T18:21:39.448Z
+// Last updated: 2026-12-29T18:34:12.561Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁獲梁朝偉親授鏡頭技巧  私下愛開玩笑很親切",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555339442524160354769.jpeg/P85ravxAbmx-6_J_MYunxy8dqkU9JhHezaLTZc2i02U",
+    "url": "https://www.hk01.com/01TV/60426060/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%8D%B2%E6%A2%81%E6%9C%9D%E5%81%89%E8%A6%AA%E6%8E%88%E9%8F%A1%E9%A0%AD%E6%8A%80%E5%B7%A7-%E7%A7%81%E4%B8%8B%E6%84%9B%E9%96%8B%E7%8E%A9%E7%AC%91%E5%BE%88%E8%A6%AA%E5%88%87",
+    "timestamp": "2026-12-29T18:34:12.561Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁獲梁朝偉親授鏡頭技巧  私下愛開玩笑很親切",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214586646465351680975306.jpeg/gxy9E5BHhTGl9wAn2yNICdinvh7H3kz_YWI48GFiOPA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426853/%E5%90%B3%E5%A5%87%E9%9A%86%E5%8A%89%E8%A9%A9%E8%A9%A9%E5%B1%A2%E5%82%B3%E5%A9%9A%E8%AE%8A-%E7%BD%95%E6%B4%A9%E5%90%88%E9%AB%94%E5%BD%B1%E7%89%87%E7%94%9C%E8%9C%9C%E4%BA%92%E5%8B%95-%E7%9B%B8%E8%A6%96%E8%80%8C%E7%AC%91-%E6%8E%80%E7%86%B1%E8%AD%B0",
     "timestamp": "2026-12-29T12:38:09.632Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2027年6部「無限流」內地劇片單！鍾楚曦《明日樂園》已打響頭炮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214625513386020864514602.png/fQ_5RkPdRiT8xWoRqTwbzlGQR6chsVUmoLXUkaC11JE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426741/2027%E5%B9%B46%E9%83%A8-%E7%84%A1%E9%99%90%E6%B5%81-%E5%85%A7%E5%9C%B0%E5%8A%87%E7%89%87%E5%96%AE-%E9%8D%BE%E6%A5%9A%E6%9B%A6-%E6%98%8E%E6%97%A5%E6%A8%82%E5%9C%92-%E5%B7%B2%E6%89%93%E9%9F%BF%E9%A0%AD%E7%82%AE",
-    "timestamp": "2026-12-29T12:23:40.895Z",
     "strategy": ".content-card__main"
   }
 ];
