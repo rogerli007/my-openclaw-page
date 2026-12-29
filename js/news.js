@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T09:31:32.185Z
+// Last updated: 2026-12-29T09:45:15.149Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遭家長投訴索賠　陝西34歲中學教師疑受壓輕生　校方強調在家墮樓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214626527451287552617240.jpeg/eI1WqSqhyCQJ_FABqIgUWMZhpDwuCQhyTzOCLE8zgiw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426922/%E9%81%AD%E5%AE%B6%E9%95%B7%E6%8A%95%E8%A8%B4%E7%B4%A2%E8%B3%A0-%E9%99%9D%E8%A5%BF34%E6%AD%B2%E4%B8%AD%E5%AD%B8%E6%95%99%E5%B8%AB%E7%96%91%E5%8F%97%E5%A3%93%E8%BC%95%E7%94%9F-%E6%A0%A1%E6%96%B9%E5%BC%B7%E8%AA%BF%E5%9C%A8%E5%AE%B6%E5%A2%AE%E6%A8%93",
+    "timestamp": "2026-12-29T09:45:15.149Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本最美公主佳子迎32歲生日　宮內廳發布赤坂御用地散步照｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214273830072094720630157.jpeg/v2ohvWpaf0cI4QCJ47Nnzh1mOnoma3CAQANhfUADYX0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60426467/disney-2027%E9%9F%93%E5%8A%87%E7%B6%9C%E8%97%9D%E7%89%87%E5%96%AE-12%E6%96%B0%E4%BD%9C-%E9%AD%85%E6%83%91-%E7%A7%80%E6%99%BA%E9%87%91%E5%AE%A3%E8%99%8E%E5%90%B8%E8%A1%80%E9%AC%BC%E8%99%90%E6%88%80",
     "timestamp": "2026-12-29T02:07:35.817Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國防部將長鑫存儲移出軍工企業黑名單　惟2027年採購禁令仍在",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260727/1158422466662502400035284.jpeg/fdksMXaNxU1NHajI94YcbNWjxrQ0RKi3qL2cFai9nBU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426738/%E7%BE%8E%E5%9C%8B%E9%98%B2%E9%83%A8%E5%B0%87%E9%95%B7%E9%91%AB%E5%AD%98%E5%84%B2%E7%A7%BB%E5%87%BA%E8%BB%8D%E5%B7%A5%E4%BC%81%E6%A5%AD%E9%BB%91%E5%90%8D%E5%96%AE-%E6%83%9F2027%E5%B9%B4%E6%8E%A1%E8%B3%BC%E7%A6%81%E4%BB%A4%E4%BB%8D%E5%9C%A8",
-    "timestamp": "2026-12-29T01:55:06.750Z",
     "strategy": ".content-card__main"
   }
 ];
