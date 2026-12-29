@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T11:59:05.626Z
+// Last updated: 2026-12-29T12:23:40.895Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2027年6部「無限流」內地劇片單！鍾楚曦《明日樂園》已打響頭炮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214625513386020864514602.png/fQ_5RkPdRiT8xWoRqTwbzlGQR6chsVUmoLXUkaC11JE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426741/2027%E5%B9%B46%E9%83%A8-%E7%84%A1%E9%99%90%E6%B5%81-%E5%85%A7%E5%9C%B0%E5%8A%87%E7%89%87%E5%96%AE-%E9%8D%BE%E6%A5%9A%E6%9B%A6-%E6%98%8E%E6%97%A5%E6%A8%82%E5%9C%92-%E5%B7%B2%E6%89%93%E9%9F%BF%E9%A0%AD%E7%82%AE",
+    "timestamp": "2026-12-29T12:23:40.895Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛鵝山工傷｜工程無入則未知目的　屋宇署緊急維修後將向業主收費",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214585703204130816719852.jpeg/SM6lNxrIBvE0uCjvylIQHAIHQTp2D--uNna16DZ2teg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426871/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%B0%87%E8%BB%8D%E6%BE%B351%E6%AD%B2%E7%94%B7%E5%AD%90%E9%BB%83%E5%8B%9B%E9%9B%A2%E5%AE%B6%E5%BE%8C%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E5%BF%83%E6%80%A5%E5%B0%8B%E4%BA%BA",
     "timestamp": "2026-12-29T06:26:05.269Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "顯示卡愈賣愈貴！買電競筆電高CP值過砌機？RTX 5070兩大方案比較",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214578244334915584647035.png/1K2R2WpXkD30tnf3SDn5Gy6c-WdzY4SQjaIvu42iL7s?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426837/%E9%A1%AF%E7%A4%BA%E5%8D%A1%E6%84%88%E8%B3%A3%E6%84%88%E8%B2%B4-%E8%B2%B7%E9%9B%BB%E7%AB%B6%E7%AD%86%E9%9B%BB%E9%AB%98cp%E5%80%BC%E9%81%8E%E7%A0%8C%E6%A9%9F-rtx-5070%E5%85%A9%E5%A4%A7%E6%96%B9%E6%A1%88%E6%AF%94%E8%BC%83",
-    "timestamp": "2026-12-29T05:59:42.440Z",
     "strategy": ".content-card__main"
   }
 ];
