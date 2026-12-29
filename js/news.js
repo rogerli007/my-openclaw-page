@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T15:30:17.519Z
+// Last updated: 2026-12-29T15:45:24.002Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙丘瀚戰3｜中宣部旗下平台預告　《沙丘3》除夕如期公映",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214724102368006144236754.png/OIqjKuqkPzJnjeO7_RfLXHymSDoSwzt7XkH84V5B_OE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427113/%E6%B2%99%E4%B8%98%E7%80%9A%E6%88%B03-%E4%B8%AD%E5%AE%A3%E9%83%A8%E6%97%97%E4%B8%8B%E5%B9%B3%E5%8F%B0%E9%A0%90%E5%91%8A-%E6%B2%99%E4%B8%983-%E9%99%A4%E5%A4%95%E5%A6%82%E6%9C%9F%E5%85%AC%E6%98%A0",
+    "timestamp": "2026-12-29T15:45:24.002Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美股｜道指早段靠穩　納指偏軟",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214608702829498368930274.jpeg/HrGxWjsRqjcpjVkDyR2q55L6sLVHzpI1t7jFVLe4xVQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426865/%E9%83%AD%E5%AF%8C%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%95%9F%E5%BE%B7%E5%B1%85%E6%B0%91%E8%B7%AF%E7%B6%93%E5%A0%B4%E9%A4%A8%E8%81%BD%E7%B6%B5%E6%8E%92-%E6%9C%9F%E5%BE%85%E5%94%B1%E6%9C%80%E6%84%9B%E9%87%91%E6%9B%B2%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA",
     "timestamp": "2026-12-29T10:19:09.082Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夫妻肺片｜陳少邦認房事時間短要減動作　布志倫講情調靠音樂助興",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214613393948807168513047.jpeg/8p_iIXJnvFvMaPRHzo7CoSR_3jPlu_THRsrjDUbK4w0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426938/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E9%99%B3%E5%B0%91%E9%82%A6%E8%AA%8D%E6%88%BF%E4%BA%8B%E6%99%82%E9%96%93%E7%9F%AD%E8%A6%81%E6%B8%9B%E5%8B%95%E4%BD%9C-%E5%B8%83%E5%BF%97%E5%80%AB%E8%AC%9B%E6%83%85%E8%AA%BF%E9%9D%A0%E9%9F%B3%E6%A8%82%E5%8A%A9%E8%88%88",
-    "timestamp": "2026-12-29T09:53:23.253Z",
     "strategy": ".content-card__main"
   }
 ];
