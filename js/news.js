@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T02:35:25.806Z
+// Last updated: 2026-12-29T02:59:20.214Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "樓價連挫兩個月！11月私樓指數挫0.72%　 今年升幅續收窄",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202568978447208448278196.jpeg/ySfZCKNn8_EOfszrDIGTX0I34SfEyfl6ZF-xiWRfsYk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426775/%E6%A8%93%E5%83%B9%E9%80%A3%E6%8C%AB%E5%85%A9%E5%80%8B%E6%9C%88-11%E6%9C%88%E7%A7%81%E6%A8%93%E6%8C%87%E6%95%B8%E6%8C%AB0-72-%E4%BB%8A%E5%B9%B4%E5%8D%87%E5%B9%85%E7%BA%8C%E6%94%B6%E7%AA%84",
+    "timestamp": "2026-12-29T02:59:20.214Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜參議院外交委員會要求魯比奧1.27作證　交代軍事行動",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
     "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
     "timestamp": "2026-12-28T20:18:05.061Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁拍處女劇《季節》獲鄧碧雲疼錫：咖哩雞送入廠",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536237634195456215608.jpeg/GGTMKkfUpd9PJ_hO8I_mtSivCus-eb6OV7Gh9VexofU",
-    "url": "https://www.hk01.com/01TV/60426036/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D%E8%99%95%E5%A5%B3%E5%8A%87-%E5%AD%A3%E7%AF%80-%E7%8D%B2%E9%84%A7%E7%A2%A7%E9%9B%B2%E7%96%BC%E9%8C%AB-%E5%92%96%E5%93%A9%E9%9B%9E%E9%80%81%E5%85%A5%E5%BB%A0",
-    "timestamp": "2026-12-28T19:45:25.317Z",
     "strategy": ".content-card__main"
   }
 ];
