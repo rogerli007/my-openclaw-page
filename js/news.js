@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T07:59:09.103Z
+// Last updated: 2026-12-29T08:22:59.533Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "深圳紅嶺萬象匯開幕｜10大食玩推介！50+品牌進駐　必逛平價超市",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214593888266752000516287.png/TiR5NjzfFoVd0UxkxNUgPHIo-sy7tTKI_oU0qf6FNKk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60426888/%E6%B7%B1%E5%9C%B3%E7%B4%85%E5%B6%BA%E8%90%AC%E8%B1%A1%E5%8C%AF%E9%96%8B%E5%B9%95-10%E5%A4%A7%E9%A3%9F%E7%8E%A9%E6%8E%A8%E4%BB%8B-50-%E5%93%81%E7%89%8C%E9%80%B2%E9%A7%90-%E5%BF%85%E9%80%9B%E5%B9%B3%E5%83%B9%E8%B6%85%E5%B8%82",
+    "timestamp": "2026-12-29T08:22:59.533Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙特王子投資旗艦減持12個股　涉阿里、騰訊、Meta 等　套現160億",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220909/644871922420813824679203.jpeg/mWkNw2Qq8dL7jp6ilwWY-3fL-cC70IfB6u7bBeru2wU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426728/%E8%91%B5%E6%B6%8C%E9%BA%97%E7%91%A4%E9%82%A871%E6%AD%B2%E5%A9%A6%E9%81%AD%E6%A3%8D%E6%89%91%E9%A0%AD-%E8%AD%A6%E8%BF%BD%E7%B7%9D3%E7%94%B7%E5%A5%B3",
     "timestamp": "2026-12-29T00:38:24.442Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "每日一把核桃降壞膽固醇？研究實測3指標顯著改善 醫生教兩款吃法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261002/1182737808532443136029317.jpeg/p9d2P-pCEizolIOwyZ5dsL7tDObu37H6a5pvzWuab80?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395824/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%8A%8A%E6%A0%B8%E6%A1%83%E9%99%8D%E5%A3%9E%E8%86%BD%E5%9B%BA%E9%86%87-%E7%A0%94%E7%A9%B6%E5%AF%A6%E6%B8%AC3%E6%8C%87%E6%A8%99%E9%A1%AF%E8%91%97%E6%94%B9%E5%96%84-%E9%86%AB%E7%94%9F%E6%95%99%E5%85%A9%E6%AC%BE%E5%90%83%E6%B3%95",
-    "timestamp": "2026-12-28T23:59:05.126Z",
     "strategy": ".content-card__main"
   }
 ];
