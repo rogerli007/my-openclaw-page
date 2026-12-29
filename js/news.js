@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T03:43:53.937Z
+// Last updated: 2026-12-29T04:08:26.231Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劏客？內地女西貢酒樓吃2種海鮮　揭1項收費$160　斥2宗罪籲勿來",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214368160501731328935407.jpeg/bZTCDoMYS7SwdpuOYN6gYaiH1-UxXXrvzcgmn83IJp8",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426613/%E5%8A%8F%E5%AE%A2-%E5%85%A7%E5%9C%B0%E5%A5%B3%E8%A5%BF%E8%B2%A2%E9%85%92%E6%A8%93%E5%90%832%E7%A8%AE%E6%B5%B7%E9%AE%AE-%E6%8F%AD1%E9%A0%85%E6%94%B6%E8%B2%BB-160-%E6%96%A52%E5%AE%97%E7%BD%AA%E7%B1%B2%E5%8B%BF%E4%BE%86",
+    "timestamp": "2026-12-29T04:08:26.231Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴　居民聞多次爆炸地面強烈震動　有無人機飛過",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
     "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
     "timestamp": "2026-12-28T20:59:04.756Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁換衫不連戲被訓話：拍劇過勞暈倒入瑪麗醫院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
-    "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
-    "timestamp": "2026-12-28T20:29:46.586Z",
     "strategy": ".content-card__main"
   }
 ];
