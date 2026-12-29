@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T14:59:00.306Z
+// Last updated: 2026-12-29T15:19:01.093Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "貓貓打架太吸引！土耳其男站車道觀看　遭花車撞到擘一字馬倒地",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212450529171476480459371.png/M9hkcaVpHjGJYCfwZQSJCNxyhRPqGn-phMC4_YTAuP0",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425054/%E8%B2%93%E8%B2%93%E6%89%93%E6%9E%B6%E5%A4%AA%E5%90%B8%E5%BC%95-%E5%9C%9F%E8%80%B3%E5%85%B6%E7%94%B7%E7%AB%99%E8%BB%8A%E9%81%93%E8%A7%80%E7%9C%8B-%E9%81%AD%E8%8A%B1%E8%BB%8A%E6%92%9E%E5%88%B0%E6%93%98%E4%B8%80%E5%AD%97%E9%A6%AC%E5%80%92%E5%9C%B0",
+    "timestamp": "2026-12-29T15:19:01.093Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警聯入境處東九龍打擊黑工　12內地男女涉違反逗留條件被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214626527451287552617240.jpeg/eI1WqSqhyCQJ_FABqIgUWMZhpDwuCQhyTzOCLE8zgiw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426922/%E9%81%AD%E5%AE%B6%E9%95%B7%E6%8A%95%E8%A8%B4%E7%B4%A2%E8%B3%A0-%E9%99%9D%E8%A5%BF34%E6%AD%B2%E4%B8%AD%E5%AD%B8%E6%95%99%E5%B8%AB%E7%96%91%E5%8F%97%E5%A3%93%E8%BC%95%E7%94%9F-%E6%A0%A1%E6%96%B9%E5%BC%B7%E8%AA%BF%E5%9C%A8%E5%AE%B6%E5%A2%AE%E6%A8%93",
     "timestamp": "2026-12-29T09:45:15.149Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本最美公主佳子迎32歲生日　宮內廳發布赤坂御用地散步照｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214630434458046464073268.jpeg/yyz4XK4zzAzcP2YfVWmyF-2RRcLJekD1gZs8bIGbPGw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60426995/%E6%97%A5%E6%9C%AC%E6%9C%80%E7%BE%8E%E5%85%AC%E4%B8%BB%E4%BD%B3%E5%AD%90%E8%BF%8E32%E6%AD%B2%E7%94%9F%E6%97%A5-%E5%AE%AE%E5%85%A7%E5%BB%B3%E7%99%BC%E5%B8%83%E8%B5%A4%E5%9D%82%E5%BE%A1%E7%94%A8%E5%9C%B0%E6%95%A3%E6%AD%A5%E7%85%A7-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-29T09:31:32.185Z",
     "strategy": ".content-card__main"
   }
 ];
