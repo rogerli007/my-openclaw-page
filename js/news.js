@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T12:48:53.114Z
+// Last updated: 2026-12-29T13:19:00.769Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭富城演唱會｜啟德跨年精品第一彈　限量彩膠收錄10首未發行歌曲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214645116011024384978365.jpeg/VdDGoFPg5tXNKYpra0wRLhQRE_Mg4xf7xZUsTsWVLE4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427013/%E9%83%AD%E5%AF%8C%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%95%9F%E5%BE%B7%E8%B7%A8%E5%B9%B4%E7%B2%BE%E5%93%81%E7%AC%AC%E4%B8%80%E5%BD%88-%E9%99%90%E9%87%8F%E5%BD%A9%E8%86%A0%E6%94%B6%E9%8C%8410%E9%A6%96%E6%9C%AA%E7%99%BC%E8%A1%8C%E6%AD%8C%E6%9B%B2",
+    "timestamp": "2026-12-29T13:19:00.769Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214594308619898880026748.jpeg/D9Xp5VXaXbhd9xVNsbiGeMWDIjO7WGMCHNohkRzaIZE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426884/%E8%AD%B7%E5%A3%AB%E5%B9%B4%E7%B5%82%E7%8D%8E-10%E8%90%AC%E6%83%B9%E7%9C%BC%E7%B4%85%E9%81%AD%E6%8A%95%E8%A8%B4%E8%B6%85%E6%A8%99%E6%BA%96-%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%A1%9B%E5%81%A5%E5%A7%94%E8%AD%89%E5%AF%A6%E5%90%88%E8%A6%8F",
     "timestamp": "2026-12-29T07:31:19.019Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫療券可以買咩？用不完倒蝕2千！長者必知4禁忌　買藥輪椅得唔得",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214600359297683456624091.png/ePFH6ne7BlmA7FjZnvf94GFsKnFJ2fxlefib3Xn4m90?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60422343/%E9%86%AB%E7%99%82%E5%88%B8%E5%8F%AF%E4%BB%A5%E8%B2%B7%E5%92%A9-%E7%94%A8%E4%B8%8D%E5%AE%8C%E5%80%92%E8%9D%952%E5%8D%83-%E9%95%B7%E8%80%85%E5%BF%85%E7%9F%A54%E7%A6%81%E5%BF%8C-%E8%B2%B7%E8%97%A5%E8%BC%AA%E6%A4%85%E5%BE%97%E5%94%94%E5%BE%97",
-    "timestamp": "2026-12-29T07:20:18.997Z",
     "strategy": ".content-card__main"
   }
 ];
