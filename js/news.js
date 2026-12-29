@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T07:20:18.997Z
+// Last updated: 2026-12-29T07:31:19.019Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "護士年終獎¥10萬惹眼紅遭投訴超標準　四川省衛健委證實合規",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214594308619898880026748.jpeg/D9Xp5VXaXbhd9xVNsbiGeMWDIjO7WGMCHNohkRzaIZE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426884/%E8%AD%B7%E5%A3%AB%E5%B9%B4%E7%B5%82%E7%8D%8E-10%E8%90%AC%E6%83%B9%E7%9C%BC%E7%B4%85%E9%81%AD%E6%8A%95%E8%A8%B4%E8%B6%85%E6%A8%99%E6%BA%96-%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%A1%9B%E5%81%A5%E5%A7%94%E8%AD%89%E5%AF%A6%E5%90%88%E8%A6%8F",
+    "timestamp": "2026-12-29T07:31:19.019Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "醫療券可以買咩？用不完倒蝕2千！長者必知4禁忌　買藥輪椅得唔得",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211994243984265216547918.jpeg/aKjWYQhuh8S6rnLscXl-XyLpMOMNiNsRpKwnLKSsJyw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426726/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83%E6%87%89%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82-29%E6%97%A5%E5%8F%AC%E9%96%8B%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0",
     "timestamp": "2026-12-28T23:29:56.001Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "冬天抽濕機乾衣電費點計？實測電費低至3元 黃金濕度去噏味全攻略",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214281996302290944943750.jpeg/1X9IzfUe2XagEoEOiJMZniJQDY2D5HPVcJqp1nCaqdY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426600/%E5%86%AC%E5%A4%A9%E6%8A%BD%E6%BF%95%E6%A9%9F%E4%B9%BE%E8%A1%A3%E9%9B%BB%E8%B2%BB%E9%BB%9E%E8%A8%88-%E5%AF%A6%E6%B8%AC%E9%9B%BB%E8%B2%BB%E4%BD%8E%E8%87%B33%E5%85%83-%E9%BB%83%E9%87%91%E6%BF%95%E5%BA%A6%E5%8E%BB%E5%99%8F%E5%91%B3%E5%85%A8%E6%94%BB%E7%95%A5",
-    "timestamp": "2026-12-28T23:17:58.149Z",
     "strategy": ".content-card__main"
   }
 ];
