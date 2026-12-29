@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T04:57:47.586Z
+// Last updated: 2026-12-29T05:42:38.586Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "九龍灣啟業邨六旬漢疑妻出軌男同事　拳打情夫被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/2517946/org/88eb1886b5d2038a551d32e4f45dfa65.jpg/bgZJxSVtukHbgKqbPbtmFRImrR_95b29aBMmqV0TJqk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426843/%E4%B9%9D%E9%BE%8D%E7%81%A3%E5%95%9F%E6%A5%AD%E9%82%A8%E5%85%AD%E6%97%AC%E6%BC%A2%E7%96%91%E5%A6%BB%E5%87%BA%E8%BB%8C%E7%94%B7%E5%90%8C%E4%BA%8B-%E6%8B%B3%E6%89%93%E6%83%85%E5%A4%AB%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-29T05:42:38.586Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴軍事設施　盤點7大關鍵節點　一文看清美古逾60年恩怨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214414698074607616187560.jpeg/kqantWbJTJfzC1_J_cyQ80jhBmvvi_iJFW-VHRVvlR0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426721/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-faa%E5%BB%B6%E9%95%B7%E5%B0%8D%E5%93%88%E7%93%A6%E9%82%A3%E7%A6%81%E9%A3%9B%E4%BB%A4-%E7%BE%8E%E5%A4%9A%E5%AE%B6%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E5%8F%96%E6%B6%88%E7%8F%AD%E6%A9%9F",
     "timestamp": "2026-12-28T21:59:09.231Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜FAA延長對哈瓦那禁飛令　美多家航空公司取消班機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214414698074607616187560.jpeg/kqantWbJTJfzC1_J_cyQ80jhBmvvi_iJFW-VHRVvlR0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426721/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-faa%E5%BB%B6%E9%95%B7%E5%B0%8D%E5%93%88%E7%93%A6%E9%82%A3%E7%A6%81%E9%A3%9B%E4%BB%A4-%E7%BE%8E%E5%A4%9A%E5%AE%B6%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E5%8F%96%E6%B6%88%E7%8F%AD%E6%A9%9F",
-    "timestamp": "2026-12-28T21:39:28.927Z",
     "strategy": ".content-card__main"
   }
 ];
