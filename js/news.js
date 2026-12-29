@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T16:20:25.999Z
+// Last updated: 2026-12-29T16:59:09.980Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "士兵榮耀劇情｜最新追劇日曆／更新時間＋演員角色簡介",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212821836836900864594173.jpeg/NBxH-dz8ldLWxsoLbqHJjBCunpKSfPBivxfQVL8X0FQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425588/%E5%A3%AB%E5%85%B5%E6%A6%AE%E8%80%80%E5%8A%87%E6%83%85-%E6%9C%80%E6%96%B0%E8%BF%BD%E5%8A%87%E6%97%A5%E6%9B%86-%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-%E6%BC%94%E5%93%A1%E8%A7%92%E8%89%B2%E7%B0%A1%E4%BB%8B",
+    "timestamp": "2026-12-29T16:59:09.980Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜普京與古巴總統通話表達堅定支持　斥華府違反國際法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214624968088752128648792.jpeg/r7rl3caEYpCt_iXg-2w8ST2NSh7X8wuJHwgDYB8IA2A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426980/viu%E8%B7%A8%E5%B9%B45%E5%A4%A7%E5%BF%85%E7%9D%87%E9%9F%93%E5%8A%87%E7%B6%9C-%E5%A5%BD%E6%90%AD%E6%AA%942-%E5%89%B5%E6%96%B0%E9%AB%98-%E7%9F%AD%E5%8A%87%E5%BF%AB%E9%96%83%E6%B4%BB%E5%8B%95%E7%8E%A9%E8%BD%89%E8%91%B5%E8%8A%B3",
     "timestamp": "2026-12-29T11:18:40.579Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "退休收租要交稅？萬七租金竟收4.6萬稅單！網民教1招稅款即刻清零",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214649264609693696872395.png/wRYr0xjj-vn5MY8NhVHS_6FOuBaqtXshZFn8XmRZ_F4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%80%80%E4%BC%91%E7%90%86%E8%B2%A1/60426943/%E9%80%80%E4%BC%91%E6%94%B6%E7%A7%9F%E8%A6%81%E4%BA%A4%E7%A8%85-%E8%90%AC%E4%B8%83%E7%A7%9F%E9%87%91%E7%AB%9F%E6%94%B64-6%E8%90%AC%E7%A8%85%E5%96%AE-%E7%B6%B2%E6%B0%91%E6%95%991%E6%8B%9B%E7%A8%85%E6%AC%BE%E5%8D%B3%E5%88%BB%E6%B8%85%E9%9B%B6",
-    "timestamp": "2026-12-29T10:59:16.790Z",
     "strategy": ".content-card__main"
   }
 ];
