@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T12:38:09.632Z
+// Last updated: 2026-12-29T12:48:53.114Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214680443593428992376014.png/ypjUVqDJm8fi2xeLEWl4OLZU7-sy0smtP1f5pj9X-aY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427083/%E8%91%B5%E6%B6%8C%E9%82%A8%E6%98%A0%E8%91%B5%E6%A8%93%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E5%BA%8A%E8%A4%A5%E7%84%9A%E6%AF%80-%E7%B4%84200%E4%BA%BA%E8%87%AA%E8%A1%8C%E7%96%8F%E6%95%A3-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-29T12:48:53.114Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吳奇隆劉詩詩屢傳婚變　罕洩合體影片甜蜜互動「相視而笑」掀熱議",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214600359297683456624091.png/ePFH6ne7BlmA7FjZnvf94GFsKnFJ2fxlefib3Xn4m90?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60422343/%E9%86%AB%E7%99%82%E5%88%B8%E5%8F%AF%E4%BB%A5%E8%B2%B7%E5%92%A9-%E7%94%A8%E4%B8%8D%E5%AE%8C%E5%80%92%E8%9D%952%E5%8D%83-%E9%95%B7%E8%80%85%E5%BF%85%E7%9F%A54%E7%A6%81%E5%BF%8C-%E8%B2%B7%E8%97%A5%E8%BC%AA%E6%A4%85%E5%BE%97%E5%94%94%E5%BE%97",
     "timestamp": "2026-12-29T07:20:18.997Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "林子祥葉蒨文演唱會2027香港｜紅館加一場門票$680起+連結+座位表",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204138042143543296946021.png/CsdFK5GlLoVyiGfBL9Bz70WfIxgYk0KjErH3YxKx92M?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60416595/%E6%9E%97%E5%AD%90%E7%A5%A5%E8%91%89%E8%92%A8%E6%96%87%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF-%E7%B4%85%E9%A4%A8%E5%8A%A0%E4%B8%80%E5%A0%B4%E9%96%80%E7%A5%A8-680%E8%B5%B7-%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
-    "timestamp": "2026-12-29T06:52:32.309Z",
     "strategy": ".content-card__main"
   }
 ];
