@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T23:18:36.344Z
+// Last updated: 2026-12-29T23:29:40.159Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國有限打擊與古巴斷交回應後：特朗普還有四大劇本？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214363347479302144219543.jpeg/qFZD0etxoqZCB2Q70HwtYU_ko-L0GbUvcwXDLXMFwy0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60427127/%E7%BE%8E%E5%9C%8B%E6%9C%89%E9%99%90%E6%89%93%E6%93%8A%E8%88%87%E6%96%B7%E4%BA%A4%E5%9B%9E%E6%87%89%E5%BE%8C-%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E9%82%84%E6%9C%89%E5%9B%9B%E5%A4%A7%E5%8A%87%E6%9C%AC",
+    "timestamp": "2026-12-29T23:29:40.159Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兒欲成全母意跨代傳遺產　揭放棄繼承法律盲點！2億日圓險予姨舅",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555077948641280963087.jpeg/xWhvmkZI6HgdaqdtP82OLK1ZZ0W-Ssyrc06EznNOhM4",
     "url": "https://www.hk01.com/01TV/60426059/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D-%E4%BF%A0%E5%AE%A2%E8%A1%8C-%E5%90%8A%E5%A8%81%E4%B9%9F%E5%90%83%E7%9B%A1%E8%8B%A6%E9%A0%AD-%E8%88%87%E6%A2%81%E6%9C%9D%E5%81%89%E5%B0%8D%E6%88%B2%E7%B7%8A%E5%BC%B5",
     "timestamp": "2026-12-29T17:18:41.135Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "士兵榮耀劇情｜最新追劇日曆／更新時間＋演員角色簡介",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212821836836900864594173.jpeg/NBxH-dz8ldLWxsoLbqHJjBCunpKSfPBivxfQVL8X0FQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425588/%E5%A3%AB%E5%85%B5%E6%A6%AE%E8%80%80%E5%8A%87%E6%83%85-%E6%9C%80%E6%96%B0%E8%BF%BD%E5%8A%87%E6%97%A5%E6%9B%86-%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-%E6%BC%94%E5%93%A1%E8%A7%92%E8%89%B2%E7%B0%A1%E4%BB%8B",
-    "timestamp": "2026-12-29T16:59:09.980Z",
     "strategy": ".content-card__main"
   }
 ];
