@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T17:18:41.135Z
+// Last updated: 2026-12-29T17:45:20.159Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜外媒曝時間線：從下令到轟炸僅32分鐘　萬斯低調缺席",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214753072912273408314950.jpeg/KgAPkNfThXi1wKCBgGfUk1SLthEfqx7CphRoDqYUaA4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427119/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%A4%96%E5%AA%92%E6%9B%9D%E6%99%82%E9%96%93%E7%B7%9A-%E5%BE%9E%E4%B8%8B%E4%BB%A4%E5%88%B0%E8%BD%9F%E7%82%B8%E5%83%8532%E5%88%86%E9%90%98-%E8%90%AC%E6%96%AF%E4%BD%8E%E8%AA%BF%E7%BC%BA%E5%B8%AD",
+    "timestamp": "2026-12-29T17:45:20.159Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁拍《俠客行》吊威也吃盡苦頭  與梁朝偉對戲緊張",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214667298539835392416085.jpeg/dJCDNVyUw46xzNU__CmLOAYOL76nFxMXcjhCY3I4QmM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%AF%B5%E7%89%A9/60426681/%E5%85%8D%E8%B2%BB%E5%A0%B1%E5%90%8D-%E6%AF%9B%E5%AD%A9%E9%81%94%E4%BA%BA%E5%90%8C%E6%A8%82%E6%97%A5-%E7%BD%90-%E8%BB%8D%E8%A1%9D%E7%B7%9A-%E6%AF%9B%E5%AD%A9%E8%BF%B7%E5%AE%AE%E5%A4%A7%E5%86%92%E9%9A%AA",
     "timestamp": "2026-12-29T11:45:16.276Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "灣仔軒尼詩道商住樓月租112萬　內地酒店營運商承租作學生宿舍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214610710655406080506384.png/mQVhzxVN59eeiuYNinZ2XIjqJ9yCHJaRmp5vKJqebyg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426934/%E7%81%A3%E4%BB%94%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93%E5%95%86%E4%BD%8F%E6%A8%93%E6%9C%88%E7%A7%9F112%E8%90%AC-%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E6%89%BF%E7%A7%9F%E4%BD%9C%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D",
-    "timestamp": "2026-12-29T11:29:37.605Z",
     "strategy": ".content-card__main"
   }
 ];
