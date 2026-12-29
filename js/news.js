@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T10:19:09.082Z
+// Last updated: 2026-12-29T10:47:30.572Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "超市優惠｜百佳88折用Alipay再減$55！惠康/AEON 5折起+菇$3.3包",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214649139904647168728156.jpeg/sB90RpQzAvefFvy3S1Ev9G86_Ia_iU2Hyr0Go8q9BqM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60426998/%E8%B6%85%E5%B8%82%E5%84%AA%E6%83%A0-%E7%99%BE%E4%BD%B388%E6%8A%98%E7%94%A8alipay%E5%86%8D%E6%B8%9B-55-%E6%83%A0%E5%BA%B7-aeon-5%E6%8A%98%E8%B5%B7-%E8%8F%87-3-3%E5%8C%85",
+    "timestamp": "2026-12-29T10:47:30.572Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭富城演唱會｜啟德居民路經場館聽綵排　期待唱最愛金曲掀回憶殺",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214546374528339968964572.jpeg/akfPuHFD91F9y1Zl7SR53mWUDOwTUo_LrOOGUKzjhlA",
     "url": "https://www.hk01.com/01TV/60426807/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%B1%85%E6%B0%91%E8%81%9E%E5%A4%9A%E6%AC%A1%E7%88%86%E7%82%B8%E5%9C%B0%E9%9D%A2%E5%BC%B7%E7%83%88%E9%9C%87%E5%8B%95-%E6%9C%89%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%A3%9B%E9%81%8E",
     "timestamp": "2026-12-29T03:43:53.937Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "樓價連挫兩個月！11月私樓指數挫0.72%　 今年升幅續收窄",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202568978447208448278196.jpeg/ySfZCKNn8_EOfszrDIGTX0I34SfEyfl6ZF-xiWRfsYk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426775/%E6%A8%93%E5%83%B9%E9%80%A3%E6%8C%AB%E5%85%A9%E5%80%8B%E6%9C%88-11%E6%9C%88%E7%A7%81%E6%A8%93%E6%8C%87%E6%95%B8%E6%8C%AB0-72-%E4%BB%8A%E5%B9%B4%E5%8D%87%E5%B9%85%E7%BA%8C%E6%94%B6%E7%AA%84",
-    "timestamp": "2026-12-29T02:59:20.214Z",
     "strategy": ".content-card__main"
   }
 ];
