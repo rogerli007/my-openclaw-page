@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T16:59:09.980Z
+// Last updated: 2026-12-29T17:18:41.135Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁拍《俠客行》吊威也吃盡苦頭  與梁朝偉對戲緊張",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555077948641280963087.jpeg/xWhvmkZI6HgdaqdtP82OLK1ZZ0W-Ssyrc06EznNOhM4",
+    "url": "https://www.hk01.com/01TV/60426059/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D-%E4%BF%A0%E5%AE%A2%E8%A1%8C-%E5%90%8A%E5%A8%81%E4%B9%9F%E5%90%83%E7%9B%A1%E8%8B%A6%E9%A0%AD-%E8%88%87%E6%A2%81%E6%9C%9D%E5%81%89%E5%B0%8D%E6%88%B2%E7%B7%8A%E5%BC%B5",
+    "timestamp": "2026-12-29T17:18:41.135Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "士兵榮耀劇情｜最新追劇日曆／更新時間＋演員角色簡介",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214610710655406080506384.png/mQVhzxVN59eeiuYNinZ2XIjqJ9yCHJaRmp5vKJqebyg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426934/%E7%81%A3%E4%BB%94%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93%E5%95%86%E4%BD%8F%E6%A8%93%E6%9C%88%E7%A7%9F112%E8%90%AC-%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E6%89%BF%E7%A7%9F%E4%BD%9C%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D",
     "timestamp": "2026-12-29T11:29:37.605Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Viu跨年5大必睇韓劇綜《好搭檔2》創新高　短劇快閃活動玩轉葵芳",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214624968088752128648792.jpeg/r7rl3caEYpCt_iXg-2w8ST2NSh7X8wuJHwgDYB8IA2A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426980/viu%E8%B7%A8%E5%B9%B45%E5%A4%A7%E5%BF%85%E7%9D%87%E9%9F%93%E5%8A%87%E7%B6%9C-%E5%A5%BD%E6%90%AD%E6%AA%942-%E5%89%B5%E6%96%B0%E9%AB%98-%E7%9F%AD%E5%8A%87%E5%BF%AB%E9%96%83%E6%B4%BB%E5%8B%95%E7%8E%A9%E8%BD%89%E8%91%B5%E8%8A%B3",
-    "timestamp": "2026-12-29T11:18:40.579Z",
     "strategy": ".content-card__main"
   }
 ];
