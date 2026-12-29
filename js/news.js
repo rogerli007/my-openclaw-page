@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T08:22:59.533Z
+// Last updated: 2026-12-29T08:35:50.303Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "82歲馮素波順利出院報平安　曬病床照派心：專心休養好好做復康",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214610953631436800918735.jpeg/eHc4tEWbq6oZwZD-F_0EUr7qXbSBjNFZVXxLTlV8S04?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426931/82%E6%AD%B2%E9%A6%AE%E7%B4%A0%E6%B3%A2%E9%A0%86%E5%88%A9%E5%87%BA%E9%99%A2%E5%A0%B1%E5%B9%B3%E5%AE%89-%E6%9B%AC%E7%97%85%E5%BA%8A%E7%85%A7%E6%B4%BE%E5%BF%83-%E5%B0%88%E5%BF%83%E4%BC%91%E9%A4%8A%E5%A5%BD%E5%A5%BD%E5%81%9A%E5%BE%A9%E5%BA%B7",
+    "timestamp": "2026-12-29T08:35:50.303Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "深圳紅嶺萬象匯開幕｜10大食玩推介！50+品牌進駐　必逛平價超市",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214203678882271232314206.jpeg/G3sY6Vg9jvEzg3BOE9ik6PwyskS6PFOur52Vb6-dlW8?v=w1920r16_9",
     "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60426419/apec%E4%B8%89%E4%BB%BD%E6%88%90%E6%9E%9C%E6%96%87%E4%BB%B6-%E8%97%8F%E7%9D%80%E9%A6%99%E6%B8%AF%E6%96%87%E5%89%B5%E4%B8%8B%E4%B8%80%E6%AD%A5-%E9%99%B3%E6%99%BA%E6%80%9D",
     "timestamp": "2026-12-29T01:07:16.179Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌麗瑤邨71歲婦遭棍扑頭　警追緝3男女",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220909/644871922420813824679203.jpeg/mWkNw2Qq8dL7jp6ilwWY-3fL-cC70IfB6u7bBeru2wU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426728/%E8%91%B5%E6%B6%8C%E9%BA%97%E7%91%A4%E9%82%A871%E6%AD%B2%E5%A9%A6%E9%81%AD%E6%A3%8D%E6%89%91%E9%A0%AD-%E8%AD%A6%E8%BF%BD%E7%B7%9D3%E7%94%B7%E5%A5%B3",
-    "timestamp": "2026-12-29T00:38:24.442Z",
     "strategy": ".content-card__main"
   }
 ];
