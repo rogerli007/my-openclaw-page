@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T02:07:35.817Z
+// Last updated: 2026-12-29T02:35:25.806Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜參議院外交委員會要求魯比奧1.27作證　交代軍事行動",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214524619944366080126874.jpeg/AgtWv2NYV6zpHDWBZxyRRgRGmtwEKAM_lbbN-5W2zfs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426737/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%8F%83%E8%AD%B0%E9%99%A2%E5%A4%96%E4%BA%A4%E5%A7%94%E5%93%A1%E6%9C%83%E8%A6%81%E6%B1%82%E9%AD%AF%E6%AF%94%E5%A5%A71-27%E4%BD%9C%E8%AD%89-%E4%BA%A4%E4%BB%A3%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
+    "timestamp": "2026-12-29T02:35:25.806Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Disney+2027韓劇綜藝片單｜12新作:《魅惑》秀智金宣虎吸血鬼虐戀",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536237634195456215608.jpeg/GGTMKkfUpd9PJ_hO8I_mtSivCus-eb6OV7Gh9VexofU",
     "url": "https://www.hk01.com/01TV/60426036/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D%E8%99%95%E5%A5%B3%E5%8A%87-%E5%AD%A3%E7%AF%80-%E7%8D%B2%E9%84%A7%E7%A2%A7%E9%9B%B2%E7%96%BC%E9%8C%AB-%E5%92%96%E5%93%A9%E9%9B%9E%E9%80%81%E5%85%A5%E5%BB%A0",
     "timestamp": "2026-12-28T19:45:25.317Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁拍處女劇《季節》獲鄧碧雲疼錫：咖哩雞送入廠",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536237634195456215608.jpeg/GGTMKkfUpd9PJ_hO8I_mtSivCus-eb6OV7Gh9VexofU",
-    "url": "https://www.hk01.com/01TV/60426036/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D%E8%99%95%E5%A5%B3%E5%8A%87-%E5%AD%A3%E7%AF%80-%E7%8D%B2%E9%84%A7%E7%A2%A7%E9%9B%B2%E7%96%BC%E9%8C%AB-%E5%92%96%E5%93%A9%E9%9B%9E%E9%80%81%E5%85%A5%E5%BB%A0",
-    "timestamp": "2026-12-28T19:29:36.646Z",
     "strategy": ".content-card__main"
   }
 ];
