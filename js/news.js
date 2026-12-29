@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T05:42:38.586Z
+// Last updated: 2026-12-29T05:59:42.440Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "顯示卡愈賣愈貴！買電競筆電高CP值過砌機？RTX 5070兩大方案比較",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214578244334915584647035.png/1K2R2WpXkD30tnf3SDn5Gy6c-WdzY4SQjaIvu42iL7s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426837/%E9%A1%AF%E7%A4%BA%E5%8D%A1%E6%84%88%E8%B3%A3%E6%84%88%E8%B2%B4-%E8%B2%B7%E9%9B%BB%E7%AB%B6%E7%AD%86%E9%9B%BB%E9%AB%98cp%E5%80%BC%E9%81%8E%E7%A0%8C%E6%A9%9F-rtx-5070%E5%85%A9%E5%A4%A7%E6%96%B9%E6%A1%88%E6%AF%94%E8%BC%83",
+    "timestamp": "2026-12-29T05:59:42.440Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "九龍灣啟業邨六旬漢疑妻出軌男同事　拳打情夫被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214253687229124608534769.png/FQQ5tYuLdHIwUfZE5WJgnt_ORgZkv2WalSw6L5UsOi8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426558/%E7%99%BE%E6%AD%B2%E7%B2%B5%E5%8A%87%E5%90%8D%E4%BC%B6%E8%8A%B3%E8%89%B7%E8%8A%AC%E8%BF%91%E7%85%A7%E6%9B%9D%E5%85%89-%E5%B7%A8%E5%BB%B3%E5%85%A7%E8%A6%AA%E6%95%99%E6%B7%B7%E8%A1%80%E6%9B%BE%E5%AD%AB-%E5%B8%9D%E5%A5%B3%E8%8A%B1-%E9%80%A0%E6%89%8B",
     "timestamp": "2026-12-28T22:19:23.638Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜FAA延長對哈瓦那禁飛令　美多家航空公司取消班機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214414698074607616187560.jpeg/kqantWbJTJfzC1_J_cyQ80jhBmvvi_iJFW-VHRVvlR0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426721/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-faa%E5%BB%B6%E9%95%B7%E5%B0%8D%E5%93%88%E7%93%A6%E9%82%A3%E7%A6%81%E9%A3%9B%E4%BB%A4-%E7%BE%8E%E5%A4%9A%E5%AE%B6%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E5%8F%96%E6%B6%88%E7%8F%AD%E6%A9%9F",
-    "timestamp": "2026-12-28T21:59:09.231Z",
     "strategy": ".content-card__main"
   }
 ];
