@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T08:35:50.303Z
+// Last updated: 2026-12-29T08:59:02.478Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "｢鴻茅藥酒案｣譚秦東病逝終年47歲　曾因質疑藥酒遭跨省追捕拘97天",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214624683102572544326750.jpeg/IHNxOQgmwwS2fPq7MK9IsqtJySAwmkxpFIMVehSDFXo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426971/%E9%B4%BB%E8%8C%85%E8%97%A5%E9%85%92%E6%A1%88-%E8%AD%9A%E7%A7%A6%E6%9D%B1%E7%97%85%E9%80%9D%E7%B5%82%E5%B9%B447%E6%AD%B2-%E6%9B%BE%E5%9B%A0%E8%B3%AA%E7%96%91%E8%97%A5%E9%85%92%E9%81%AD%E8%B7%A8%E7%9C%81%E8%BF%BD%E6%8D%95%E6%8B%9897%E5%A4%A9",
+    "timestamp": "2026-12-29T08:59:02.478Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "82歲馮素波順利出院報平安　曬病床照派心：專心休養好好做復康",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212461893214539776834596.png/nl_AoASxGU2A3O1ZyVs5VnbHhv-75nTd0vmxjNL5sYw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60425117/72%E6%AD%B2%E5%A9%86%E5%A9%86%E5%81%8F%E5%B9%AB%E5%85%92%E5%AD%90-%E5%AA%B3%E5%A9%A6%E9%9B%A2%E5%A9%9A%E6%94%9C8%E6%AD%B2%E5%A5%B3%E6%96%B7%E8%81%AF%E7%B5%A1-%E7%84%A1%E6%B3%95%E8%A6%8B%E5%AD%AB%E5%A4%B1%E7%B2%BE%E7%A5%9E%E5%AF%84%E8%A8%97",
     "timestamp": "2026-12-29T01:26:52.820Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "APEC三份成果文件　藏着香港文創下一步｜陳智思",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214203678882271232314206.jpeg/G3sY6Vg9jvEzg3BOE9ik6PwyskS6PFOur52Vb6-dlW8?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E5%B0%88%E6%AC%84/60426419/apec%E4%B8%89%E4%BB%BD%E6%88%90%E6%9E%9C%E6%96%87%E4%BB%B6-%E8%97%8F%E7%9D%80%E9%A6%99%E6%B8%AF%E6%96%87%E5%89%B5%E4%B8%8B%E4%B8%80%E6%AD%A5-%E9%99%B3%E6%99%BA%E6%80%9D",
-    "timestamp": "2026-12-29T01:07:16.179Z",
     "strategy": ".content-card__main"
   }
 ];
