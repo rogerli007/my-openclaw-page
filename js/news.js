@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T23:45:50.644Z
+// Last updated: 2026-12-29T23:58:58.583Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "17個月女嬰無故下體出血　家長以為性早熟　醫檢後籲勿忽略1關鍵",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212358661771366400951832.jpeg/IVfpBaHebULjHj5d7rXlwrjrdPgO3SUnopQ1PqKUNT4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424655/17%E5%80%8B%E6%9C%88%E5%A5%B3%E5%AC%B0%E7%84%A1%E6%95%85%E4%B8%8B%E9%AB%94%E5%87%BA%E8%A1%80-%E5%AE%B6%E9%95%B7%E4%BB%A5%E7%82%BA%E6%80%A7%E6%97%A9%E7%86%9F-%E9%86%AB%E6%AA%A2%E5%BE%8C%E7%B1%B2%E5%8B%BF%E5%BF%BD%E7%95%A51%E9%97%9C%E9%8D%B5",
+    "timestamp": "2026-12-29T23:58:58.583Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "戴耀明爆一線藝人內地接job真實價錢：我哋呢啲頂盡得五萬！",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214753072912273408314950.jpeg/KgAPkNfThXi1wKCBgGfUk1SLthEfqx7CphRoDqYUaA4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427119/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%A4%96%E5%AA%92%E6%9B%9D%E6%99%82%E9%96%93%E7%B7%9A-%E5%BE%9E%E4%B8%8B%E4%BB%A4%E5%88%B0%E8%BD%9F%E7%82%B8%E5%83%8532%E5%88%86%E9%90%98-%E8%90%AC%E6%96%AF%E4%BD%8E%E8%AA%BF%E7%BC%BA%E5%B8%AD",
     "timestamp": "2026-12-29T17:59:11.654Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜外媒曝時間線：從下令到轟炸僅32分鐘　萬斯低調缺席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214753072912273408314950.jpeg/KgAPkNfThXi1wKCBgGfUk1SLthEfqx7CphRoDqYUaA4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427119/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%A4%96%E5%AA%92%E6%9B%9D%E6%99%82%E9%96%93%E7%B7%9A-%E5%BE%9E%E4%B8%8B%E4%BB%A4%E5%88%B0%E8%BD%9F%E7%82%B8%E5%83%8532%E5%88%86%E9%90%98-%E8%90%AC%E6%96%AF%E4%BD%8E%E8%AA%BF%E7%BC%BA%E5%B8%AD",
-    "timestamp": "2026-12-29T17:45:20.159Z",
     "strategy": ".content-card__main"
   }
 ];
