@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T17:45:20.159Z
+// Last updated: 2026-12-29T17:59:11.654Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴｜外媒曝時間線：從下令到轟炸僅32分鐘　萬斯低調缺席",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214753072912273408314950.jpeg/KgAPkNfThXi1wKCBgGfUk1SLthEfqx7CphRoDqYUaA4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427119/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%A4%96%E5%AA%92%E6%9B%9D%E6%99%82%E9%96%93%E7%B7%9A-%E5%BE%9E%E4%B8%8B%E4%BB%A4%E5%88%B0%E8%BD%9F%E7%82%B8%E5%83%8532%E5%88%86%E9%90%98-%E8%90%AC%E6%96%AF%E4%BD%8E%E8%AA%BF%E7%BC%BA%E5%B8%AD",
+    "timestamp": "2026-12-29T17:59:11.654Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜外媒曝時間線：從下令到轟炸僅32分鐘　萬斯低調缺席",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214665262909886464701398.jpeg/rWn2ILs9hFZCPiqZEYSzaawSiJZ8zJ6fpwTOEqcEzhI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427070/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%B7%A5%E7%A8%8B%E7%84%A1%E5%85%A5%E5%89%87%E6%9C%AA%E7%9F%A5%E7%9B%AE%E7%9A%84-%E5%B1%8B%E5%AE%87%E7%BD%B2%E7%B7%8A%E6%80%A5%E7%B6%AD%E4%BF%AE%E5%BE%8C%E5%B0%87%E5%90%91%E6%A5%AD%E4%B8%BB%E6%94%B6%E8%B2%BB",
     "timestamp": "2026-12-29T11:59:05.626Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "免費報名｜《毛孩達人同樂日》「罐」軍衝線！毛孩迷宮大冒險",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214667298539835392416085.jpeg/dJCDNVyUw46xzNU__CmLOAYOL76nFxMXcjhCY3I4QmM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%AF%B5%E7%89%A9/60426681/%E5%85%8D%E8%B2%BB%E5%A0%B1%E5%90%8D-%E6%AF%9B%E5%AD%A9%E9%81%94%E4%BA%BA%E5%90%8C%E6%A8%82%E6%97%A5-%E7%BD%90-%E8%BB%8D%E8%A1%9D%E7%B7%9A-%E6%AF%9B%E5%AD%A9%E8%BF%B7%E5%AE%AE%E5%A4%A7%E5%86%92%E9%9A%AA",
-    "timestamp": "2026-12-29T11:45:16.276Z",
     "strategy": ".content-card__main"
   }
 ];
