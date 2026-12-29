@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T13:29:51.414Z
+// Last updated: 2026-12-29T13:45:25.119Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "功夫女足粵話版｜配音陣容揭盅　周星馳欽點呂爵安首與MIRROR合作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214695170658799616726918.jpeg/wD_kzAXEF8kT_JE0WiKW9oOY2DoNAqijIwGPKiMBjyo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60427094/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3%E7%B2%B5%E8%A9%B1%E7%89%88-%E9%85%8D%E9%9F%B3%E9%99%A3%E5%AE%B9%E6%8F%AD%E7%9B%85-%E5%91%A8%E6%98%9F%E9%A6%B3%E6%AC%BD%E9%BB%9E%E5%91%82%E7%88%B5%E5%AE%89%E9%A6%96%E8%88%87mirror%E5%90%88%E4%BD%9C",
+    "timestamp": "2026-12-29T13:45:25.119Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周柏豪疑似浴袍片瘋傳網民辯真偽　經理人：現階段不便進一步評論",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261031/1193283853419024384416305.png/rK0Ji87sdPP8GXmy0b3Ay2GqKHCxjcOZrhoToq4aE6I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426927/%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AD%90%E6%8A%95%E8%B3%87%E6%97%97%E8%89%A6%E6%B8%9B%E6%8C%8112%E5%80%8B%E8%82%A1-%E6%B6%89%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A-meta-%E7%AD%89-%E5%A5%97%E7%8F%BE160%E5%84%84",
     "timestamp": "2026-12-29T07:59:09.103Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙特王子投資旗艦減持12個股　涉阿里、騰訊、Meta 等　套現160億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261031/1193283853419024384416305.png/rK0Ji87sdPP8GXmy0b3Ay2GqKHCxjcOZrhoToq4aE6I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426927/%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AD%90%E6%8A%95%E8%B3%87%E6%97%97%E8%89%A6%E6%B8%9B%E6%8C%8112%E5%80%8B%E8%82%A1-%E6%B6%89%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A-meta-%E7%AD%89-%E5%A5%97%E7%8F%BE160%E5%84%84",
-    "timestamp": "2026-12-29T07:45:07.574Z",
     "strategy": ".content-card__main"
   }
 ];
