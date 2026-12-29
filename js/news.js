@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T07:31:19.019Z
+// Last updated: 2026-12-29T07:45:07.574Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙特王子投資旗艦減持12個股　涉阿里、騰訊、Meta 等　套現160億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261031/1193283853419024384416305.png/rK0Ji87sdPP8GXmy0b3Ay2GqKHCxjcOZrhoToq4aE6I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426927/%E6%B2%99%E7%89%B9%E7%8E%8B%E5%AD%90%E6%8A%95%E8%B3%87%E6%97%97%E8%89%A6%E6%B8%9B%E6%8C%8112%E5%80%8B%E8%82%A1-%E6%B6%89%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A-meta-%E7%AD%89-%E5%A5%97%E7%8F%BE160%E5%84%84",
+    "timestamp": "2026-12-29T07:45:07.574Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "護士年終獎¥10萬惹眼紅遭投訴超標準　四川省衛健委證實合規",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261002/1182737808532443136029317.jpeg/p9d2P-pCEizolIOwyZ5dsL7tDObu37H6a5pvzWuab80?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395824/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%8A%8A%E6%A0%B8%E6%A1%83%E9%99%8D%E5%A3%9E%E8%86%BD%E5%9B%BA%E9%86%87-%E7%A0%94%E7%A9%B6%E5%AF%A6%E6%B8%AC3%E6%8C%87%E6%A8%99%E9%A1%AF%E8%91%97%E6%94%B9%E5%96%84-%E9%86%AB%E7%94%9F%E6%95%99%E5%85%A9%E6%AC%BE%E5%90%83%E6%B3%95",
     "timestamp": "2026-12-28T23:45:12.555Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜聯合國安理會應中俄要求　29日召開緊急會議",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261222/1211994243984265216547918.jpeg/aKjWYQhuh8S6rnLscXl-XyLpMOMNiNsRpKwnLKSsJyw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426726/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83%E6%87%89%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82-29%E6%97%A5%E5%8F%AC%E9%96%8B%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0",
-    "timestamp": "2026-12-28T23:29:56.001Z",
     "strategy": ".content-card__main"
   }
 ];
