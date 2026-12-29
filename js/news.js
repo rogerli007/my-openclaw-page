@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T21:18:28.110Z
+// Last updated: 2026-12-29T21:58:56.690Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜天文台：今日最高22度　除夕日間溫暖　周日跌至13度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214817077626408960741530.jpeg/w2aW3jkEsowQFa_G3mC7bF2kmmwxdE4hh1bDkIdWw5A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427118/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%80%E9%AB%9822%E5%BA%A6-%E9%99%A4%E5%A4%95%E6%97%A5%E9%96%93%E6%BA%AB%E6%9A%96-%E5%91%A8%E6%97%A5%E8%B7%8C%E8%87%B313%E5%BA%A6",
+    "timestamp": "2026-12-29T21:58:56.690Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國民主黨擬加強監管AI　馬斯克等5大科企CEO明年2月赴眾院作證",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214724102368006144236754.png/OIqjKuqkPzJnjeO7_RfLXHymSDoSwzt7XkH84V5B_OE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427113/%E6%B2%99%E4%B8%98%E7%80%9A%E6%88%B03-%E4%B8%AD%E5%AE%A3%E9%83%A8%E6%97%97%E4%B8%8B%E5%B9%B3%E5%8F%B0%E9%A0%90%E5%91%8A-%E6%B2%99%E4%B8%983-%E9%99%A4%E5%A4%95%E5%A6%82%E6%9C%9F%E5%85%AC%E6%98%A0",
     "timestamp": "2026-12-29T15:45:24.002Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美股｜道指早段靠穩　納指偏軟",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250707/1019027107688222720593268.jpeg/U69NQO9z6jf0pLjnQL3iiV6QrSt21ANUq-ZJFqvmSRY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427110/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%97%A9%E6%AE%B5%E9%9D%A0%E7%A9%A9-%E7%B4%8D%E6%8C%87%E5%81%8F%E8%BB%9F",
-    "timestamp": "2026-12-29T15:30:17.519Z",
     "strategy": ".content-card__main"
   }
 ];
