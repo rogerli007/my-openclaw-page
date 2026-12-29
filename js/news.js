@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T01:55:06.750Z
+// Last updated: 2026-12-29T02:07:35.817Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Disney+2027韓劇綜藝片單｜12新作:《魅惑》秀智金宣虎吸血鬼虐戀",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214273830072094720630157.jpeg/v2ohvWpaf0cI4QCJ47Nnzh1mOnoma3CAQANhfUADYX0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60426467/disney-2027%E9%9F%93%E5%8A%87%E7%B6%9C%E8%97%9D%E7%89%87%E5%96%AE-12%E6%96%B0%E4%BD%9C-%E9%AD%85%E6%83%91-%E7%A7%80%E6%99%BA%E9%87%91%E5%AE%A3%E8%99%8E%E5%90%B8%E8%A1%80%E9%AC%BC%E8%99%90%E6%88%80",
+    "timestamp": "2026-12-29T02:07:35.817Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國防部將長鑫存儲移出軍工企業黑名單　惟2027年採購禁令仍在",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536237634195456215608.jpeg/GGTMKkfUpd9PJ_hO8I_mtSivCus-eb6OV7Gh9VexofU",
     "url": "https://www.hk01.com/01TV/60426036/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D%E8%99%95%E5%A5%B3%E5%8A%87-%E5%AD%A3%E7%AF%80-%E7%8D%B2%E9%84%A7%E7%A2%A7%E9%9B%B2%E7%96%BC%E9%8C%AB-%E5%92%96%E5%93%A9%E9%9B%9E%E9%80%81%E5%85%A5%E5%BB%A0",
     "timestamp": "2026-12-28T19:29:36.646Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁拍處女劇《季節》獲鄧碧雲疼錫：咖哩雞送入廠",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536237634195456215608.jpeg/GGTMKkfUpd9PJ_hO8I_mtSivCus-eb6OV7Gh9VexofU",
-    "url": "https://www.hk01.com/01TV/60426036/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D%E8%99%95%E5%A5%B3%E5%8A%87-%E5%AD%A3%E7%AF%80-%E7%8D%B2%E9%84%A7%E7%A2%A7%E9%9B%B2%E7%96%BC%E9%8C%AB-%E5%92%96%E5%93%A9%E9%9B%9E%E9%80%81%E5%85%A5%E5%BB%A0",
-    "timestamp": "2026-12-28T19:17:38.088Z",
     "strategy": ".content-card__main"
   }
 ];
