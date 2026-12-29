@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T09:45:15.149Z
+// Last updated: 2026-12-29T09:53:23.253Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫妻肺片｜陳少邦認房事時間短要減動作　布志倫講情調靠音樂助興",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214613393948807168513047.jpeg/8p_iIXJnvFvMaPRHzo7CoSR_3jPlu_THRsrjDUbK4w0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426938/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E9%99%B3%E5%B0%91%E9%82%A6%E8%AA%8D%E6%88%BF%E4%BA%8B%E6%99%82%E9%96%93%E7%9F%AD%E8%A6%81%E6%B8%9B%E5%8B%95%E4%BD%9C-%E5%B8%83%E5%BF%97%E5%80%AB%E8%AC%9B%E6%83%85%E8%AA%BF%E9%9D%A0%E9%9F%B3%E6%A8%82%E5%8A%A9%E8%88%88",
+    "timestamp": "2026-12-29T09:53:23.253Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遭家長投訴索賠　陝西34歲中學教師疑受壓輕生　校方強調在家墮樓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214524619944366080126874.jpeg/AgtWv2NYV6zpHDWBZxyRRgRGmtwEKAM_lbbN-5W2zfs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426737/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%8F%83%E8%AD%B0%E9%99%A2%E5%A4%96%E4%BA%A4%E5%A7%94%E5%93%A1%E6%9C%83%E8%A6%81%E6%B1%82%E9%AD%AF%E6%AF%94%E5%A5%A71-27%E4%BD%9C%E8%AD%89-%E4%BA%A4%E4%BB%A3%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
     "timestamp": "2026-12-29T02:35:25.806Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Disney+2027韓劇綜藝片單｜12新作:《魅惑》秀智金宣虎吸血鬼虐戀",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214273830072094720630157.jpeg/v2ohvWpaf0cI4QCJ47Nnzh1mOnoma3CAQANhfUADYX0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60426467/disney-2027%E9%9F%93%E5%8A%87%E7%B6%9C%E8%97%9D%E7%89%87%E5%96%AE-12%E6%96%B0%E4%BD%9C-%E9%AD%85%E6%83%91-%E7%A7%80%E6%99%BA%E9%87%91%E5%AE%A3%E8%99%8E%E5%90%B8%E8%A1%80%E9%AC%BC%E8%99%90%E6%88%80",
-    "timestamp": "2026-12-29T02:07:35.817Z",
     "strategy": ".content-card__main"
   }
 ];
