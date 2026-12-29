@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T11:45:16.276Z
+// Last updated: 2026-12-29T11:59:05.626Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飛鵝山工傷｜工程無入則未知目的　屋宇署緊急維修後將向業主收費",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214665262909886464701398.jpeg/rWn2ILs9hFZCPiqZEYSzaawSiJZ8zJ6fpwTOEqcEzhI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427070/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%B7%A5%E7%A8%8B%E7%84%A1%E5%85%A5%E5%89%87%E6%9C%AA%E7%9F%A5%E7%9B%AE%E7%9A%84-%E5%B1%8B%E5%AE%87%E7%BD%B2%E7%B7%8A%E6%80%A5%E7%B6%AD%E4%BF%AE%E5%BE%8C%E5%B0%87%E5%90%91%E6%A5%AD%E4%B8%BB%E6%94%B6%E8%B2%BB",
+    "timestamp": "2026-12-29T11:59:05.626Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "免費報名｜《毛孩達人同樂日》「罐」軍衝線！毛孩迷宮大冒險",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214578244334915584647035.png/1K2R2WpXkD30tnf3SDn5Gy6c-WdzY4SQjaIvu42iL7s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426837/%E9%A1%AF%E7%A4%BA%E5%8D%A1%E6%84%88%E8%B3%A3%E6%84%88%E8%B2%B4-%E8%B2%B7%E9%9B%BB%E7%AB%B6%E7%AD%86%E9%9B%BB%E9%AB%98cp%E5%80%BC%E9%81%8E%E7%A0%8C%E6%A9%9F-rtx-5070%E5%85%A9%E5%A4%A7%E6%96%B9%E6%A1%88%E6%AF%94%E8%BC%83",
     "timestamp": "2026-12-29T05:59:42.440Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "九龍灣啟業邨六旬漢疑妻出軌男同事　拳打情夫被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/2517946/org/88eb1886b5d2038a551d32e4f45dfa65.jpg/bgZJxSVtukHbgKqbPbtmFRImrR_95b29aBMmqV0TJqk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426843/%E4%B9%9D%E9%BE%8D%E7%81%A3%E5%95%9F%E6%A5%AD%E9%82%A8%E5%85%AD%E6%97%AC%E6%BC%A2%E7%96%91%E5%A6%BB%E5%87%BA%E8%BB%8C%E7%94%B7%E5%90%8C%E4%BA%8B-%E6%8B%B3%E6%89%93%E6%83%85%E5%A4%AB%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-29T05:42:38.586Z",
     "strategy": ".content-card__main"
   }
 ];
