@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T15:45:24.002Z
+// Last updated: 2026-12-29T15:58:55.472Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "好人好事．有片｜將軍澳馬路路面有雜物　鐵騎士下車冒險清走獲讚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214725150549741568341289.jpeg/rsld86FpZRyz_E07urgYgiDPziIkSM8eFZawjRWWsI0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427112/%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B-%E6%9C%89%E7%89%87-%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%A6%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%9C%89%E9%9B%9C%E7%89%A9-%E9%90%B5%E9%A8%8E%E5%A3%AB%E4%B8%8B%E8%BB%8A%E5%86%92%E9%9A%AA%E6%B8%85%E8%B5%B0%E7%8D%B2%E8%AE%9A",
+    "timestamp": "2026-12-29T15:58:55.472Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙丘瀚戰3｜中宣部旗下平台預告　《沙丘3》除夕如期公映",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214649139904647168728156.jpeg/sB90RpQzAvefFvy3S1Ev9G86_Ia_iU2Hyr0Go8q9BqM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%99%E7%85%AE/60426998/%E8%B6%85%E5%B8%82%E5%84%AA%E6%83%A0-%E7%99%BE%E4%BD%B388%E6%8A%98%E7%94%A8alipay%E5%86%8D%E6%B8%9B-55-%E6%83%A0%E5%BA%B7-aeon-5%E6%8A%98%E8%B5%B7-%E8%8F%87-3-3%E5%8C%85",
     "timestamp": "2026-12-29T10:47:30.572Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭富城演唱會｜啟德居民路經場館聽綵排　期待唱最愛金曲掀回憶殺",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214608702829498368930274.jpeg/HrGxWjsRqjcpjVkDyR2q55L6sLVHzpI1t7jFVLe4xVQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426865/%E9%83%AD%E5%AF%8C%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%95%9F%E5%BE%B7%E5%B1%85%E6%B0%91%E8%B7%AF%E7%B6%93%E5%A0%B4%E9%A4%A8%E8%81%BD%E7%B6%B5%E6%8E%92-%E6%9C%9F%E5%BE%85%E5%94%B1%E6%9C%80%E6%84%9B%E9%87%91%E6%9B%B2%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA",
-    "timestamp": "2026-12-29T10:19:09.082Z",
     "strategy": ".content-card__main"
   }
 ];
