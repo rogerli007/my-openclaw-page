@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T22:58:57.496Z
+// Last updated: 2026-12-29T23:18:36.344Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兒欲成全母意跨代傳遺產　揭放棄繼承法律盲點！2億日圓險予姨舅",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214554775345958912759204.png/RTgk9LQm9KfA9Uxrh43HULe-VZ0c-zxBbwgxT28IMU8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426777/%E5%85%92%E6%AC%B2%E6%88%90%E5%85%A8%E6%AF%8D%E6%84%8F%E8%B7%A8%E4%BB%A3%E5%82%B3%E9%81%BA%E7%94%A2-%E6%8F%AD%E6%94%BE%E6%A3%84%E7%B9%BC%E6%89%BF%E6%B3%95%E5%BE%8B%E7%9B%B2%E9%BB%9E-2%E5%84%84%E6%97%A5%E5%9C%93%E9%9A%AA%E4%BA%88%E5%A7%A8%E8%88%85",
+    "timestamp": "2026-12-29T23:18:36.344Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "何依婷深圳滑雪住新開五星酒店直通雪場　曬名牌裝備逾五千蚊雪靴",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212821836836900864594173.jpeg/NBxH-dz8ldLWxsoLbqHJjBCunpKSfPBivxfQVL8X0FQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425588/%E5%A3%AB%E5%85%B5%E6%A6%AE%E8%80%80%E5%8A%87%E6%83%85-%E6%9C%80%E6%96%B0%E8%BF%BD%E5%8A%87%E6%97%A5%E6%9B%86-%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-%E6%BC%94%E5%93%A1%E8%A7%92%E8%89%B2%E7%B0%A1%E4%BB%8B",
     "timestamp": "2026-12-29T16:59:09.980Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜普京與古巴總統通話表達堅定支持　斥華府違反國際法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214735879499681792463827.jpeg/35lb1q_MZUxmY1waHbIkACYzFK6cwyv28vW_MPL1vzA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427116/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E6%99%AE%E4%BA%AC%E8%88%87%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1%E9%80%9A%E8%A9%B1%E8%A1%A8%E9%81%94%E5%A0%85%E5%AE%9A%E6%94%AF%E6%8C%81-%E6%96%A5%E8%8F%AF%E5%BA%9C%E9%81%95%E5%8F%8D%E5%9C%8B%E9%9A%9B%E6%B3%95",
-    "timestamp": "2026-12-29T16:20:25.999Z",
     "strategy": ".content-card__main"
   }
 ];
