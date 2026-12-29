@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T02:59:20.214Z
+// Last updated: 2026-12-29T03:43:53.937Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴　居民聞多次爆炸地面強烈震動　有無人機飛過",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214546374528339968964572.jpeg/akfPuHFD91F9y1Zl7SR53mWUDOwTUo_LrOOGUKzjhlA",
+    "url": "https://www.hk01.com/01TV/60426807/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%B1%85%E6%B0%91%E8%81%9E%E5%A4%9A%E6%AC%A1%E7%88%86%E7%82%B8%E5%9C%B0%E9%9D%A2%E5%BC%B7%E7%83%88%E9%9C%87%E5%8B%95-%E6%9C%89%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%A3%9B%E9%81%8E",
+    "timestamp": "2026-12-29T03:43:53.937Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "樓價連挫兩個月！11月私樓指數挫0.72%　 今年升幅續收窄",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
     "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
     "timestamp": "2026-12-28T20:29:46.586Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁換衫不連戲被訓話：拍劇過勞暈倒入瑪麗醫院",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536387488288768027591.jpeg/2gAkmR7I1CsnKAmKtpp9pFvpoq5Homv_HIKMnByCjJw",
-    "url": "https://www.hk01.com/01TV/60426038/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%9B%E8%A1%AB%E4%B8%8D%E9%80%A3%E6%88%B2%E8%A2%AB%E8%A8%93%E8%A9%B1-%E6%8B%8D%E5%8A%87%E9%81%8E%E5%8B%9E%E6%9A%88%E5%80%92%E5%85%A5%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2",
-    "timestamp": "2026-12-28T20:18:05.061Z",
     "strategy": ".content-card__main"
   }
 ];
