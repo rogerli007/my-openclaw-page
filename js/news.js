@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T09:53:23.253Z
+// Last updated: 2026-12-29T10:19:09.082Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭富城演唱會｜啟德居民路經場館聽綵排　期待唱最愛金曲掀回憶殺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214608702829498368930274.jpeg/HrGxWjsRqjcpjVkDyR2q55L6sLVHzpI1t7jFVLe4xVQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426865/%E9%83%AD%E5%AF%8C%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%95%9F%E5%BE%B7%E5%B1%85%E6%B0%91%E8%B7%AF%E7%B6%93%E5%A0%B4%E9%A4%A8%E8%81%BD%E7%B6%B5%E6%8E%92-%E6%9C%9F%E5%BE%85%E5%94%B1%E6%9C%80%E6%84%9B%E9%87%91%E6%9B%B2%E6%8E%80%E5%9B%9E%E6%86%B6%E6%AE%BA",
+    "timestamp": "2026-12-29T10:19:09.082Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夫妻肺片｜陳少邦認房事時間短要減動作　布志倫講情調靠音樂助興",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261126/1202568978447208448278196.jpeg/ySfZCKNn8_EOfszrDIGTX0I34SfEyfl6ZF-xiWRfsYk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426775/%E6%A8%93%E5%83%B9%E9%80%A3%E6%8C%AB%E5%85%A9%E5%80%8B%E6%9C%88-11%E6%9C%88%E7%A7%81%E6%A8%93%E6%8C%87%E6%95%B8%E6%8C%AB0-72-%E4%BB%8A%E5%B9%B4%E5%8D%87%E5%B9%85%E7%BA%8C%E6%94%B6%E7%AA%84",
     "timestamp": "2026-12-29T02:59:20.214Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜參議院外交委員會要求魯比奧1.27作證　交代軍事行動",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214524619944366080126874.jpeg/AgtWv2NYV6zpHDWBZxyRRgRGmtwEKAM_lbbN-5W2zfs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426737/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%8F%83%E8%AD%B0%E9%99%A2%E5%A4%96%E4%BA%A4%E5%A7%94%E5%93%A1%E6%9C%83%E8%A6%81%E6%B1%82%E9%AD%AF%E6%AF%94%E5%A5%A71-27%E4%BD%9C%E8%AD%89-%E4%BA%A4%E4%BB%A3%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95",
-    "timestamp": "2026-12-29T02:35:25.806Z",
     "strategy": ".content-card__main"
   }
 ];
