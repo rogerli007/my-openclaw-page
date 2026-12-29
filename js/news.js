@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T12:23:40.895Z
+// Last updated: 2026-12-29T12:38:09.632Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "吳奇隆劉詩詩屢傳婚變　罕洩合體影片甜蜜互動「相視而笑」掀熱議",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214586646465351680975306.jpeg/gxy9E5BHhTGl9wAn2yNICdinvh7H3kz_YWI48GFiOPA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426853/%E5%90%B3%E5%A5%87%E9%9A%86%E5%8A%89%E8%A9%A9%E8%A9%A9%E5%B1%A2%E5%82%B3%E5%A9%9A%E8%AE%8A-%E7%BD%95%E6%B4%A9%E5%90%88%E9%AB%94%E5%BD%B1%E7%89%87%E7%94%9C%E8%9C%9C%E4%BA%92%E5%8B%95-%E7%9B%B8%E8%A6%96%E8%80%8C%E7%AC%91-%E6%8E%80%E7%86%B1%E8%AD%B0",
+    "timestamp": "2026-12-29T12:38:09.632Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2027年6部「無限流」內地劇片單！鍾楚曦《明日樂園》已打響頭炮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261130/1204138042143543296946021.png/CsdFK5GlLoVyiGfBL9Bz70WfIxgYk0KjErH3YxKx92M?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60416595/%E6%9E%97%E5%AD%90%E7%A5%A5%E8%91%89%E8%92%A8%E6%96%87%E6%BC%94%E5%94%B1%E6%9C%832027%E9%A6%99%E6%B8%AF-%E7%B4%85%E9%A4%A8%E5%8A%A0%E4%B8%80%E5%A0%B4%E9%96%80%E7%A5%A8-680%E8%B5%B7-%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8",
     "timestamp": "2026-12-29T06:52:32.309Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "幫手搵人｜將軍澳51歲男子黃勛離家後失蹤　家人心急尋人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214585703204130816719852.jpeg/SM6lNxrIBvE0uCjvylIQHAIHQTp2D--uNna16DZ2teg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426871/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%B0%87%E8%BB%8D%E6%BE%B351%E6%AD%B2%E7%94%B7%E5%AD%90%E9%BB%83%E5%8B%9B%E9%9B%A2%E5%AE%B6%E5%BE%8C%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E5%BF%83%E6%80%A5%E5%B0%8B%E4%BA%BA",
-    "timestamp": "2026-12-29T06:26:05.269Z",
     "strategy": ".content-card__main"
   }
 ];
