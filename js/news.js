@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T18:46:32.494Z
+// Last updated: 2026-12-29T19:17:40.886Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "突襲古巴｜聯合國安理會召緊急會議　中英法俄「四常」不支持美國",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214775654982094848379028.jpeg/2zScf1ZqA6WJctqvg5VlSdvlgd_UOSQwM89CjzPPQo8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427125/%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83%E5%8F%AC%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0-%E4%B8%AD%E8%8B%B1%E6%B3%95%E4%BF%84-%E5%9B%9B%E5%B8%B8-%E4%B8%8D%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9C%8B",
+    "timestamp": "2026-12-29T19:17:40.886Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍襲古巴｜貝安德：美方行動乏正當性　英國不能支持",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214645116011024384978365.jpeg/VdDGoFPg5tXNKYpra0wRLhQRE_Mg4xf7xZUsTsWVLE4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427013/%E9%83%AD%E5%AF%8C%E5%9F%8E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%95%9F%E5%BE%B7%E8%B7%A8%E5%B9%B4%E7%B2%BE%E5%93%81%E7%AC%AC%E4%B8%80%E5%BD%88-%E9%99%90%E9%87%8F%E5%BD%A9%E8%86%A0%E6%94%B6%E9%8C%8410%E9%A6%96%E6%9C%AA%E7%99%BC%E8%A1%8C%E6%AD%8C%E6%9B%B2",
     "timestamp": "2026-12-29T13:19:00.769Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214680443593428992376014.png/ypjUVqDJm8fi2xeLEWl4OLZU7-sy0smtP1f5pj9X-aY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427083/%E8%91%B5%E6%B6%8C%E9%82%A8%E6%98%A0%E8%91%B5%E6%A8%93%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E5%BA%8A%E8%A4%A5%E7%84%9A%E6%AF%80-%E7%B4%84200%E4%BA%BA%E8%87%AA%E8%A1%8C%E7%96%8F%E6%95%A3-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-29T12:48:53.114Z",
     "strategy": ".content-card__main"
   }
 ];
