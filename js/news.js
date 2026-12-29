@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T19:59:09.469Z
+// Last updated: 2026-12-29T20:19:45.934Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁求突破轉戰影圈接三級片：事前未與家人商量",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555471986724864943657.jpeg/FGon4N5j-tCzkTU-cOPOH-QxrQWO21i_MIUhBzCFIQc",
+    "url": "https://www.hk01.com/01TV/60426062/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%B1%82%E7%AA%81%E7%A0%B4%E8%BD%89%E6%88%B0%E5%BD%B1%E5%9C%88%E6%8E%A5%E4%B8%89%E7%B4%9A%E7%89%87-%E4%BA%8B%E5%89%8D%E6%9C%AA%E8%88%87%E5%AE%B6%E4%BA%BA%E5%95%86%E9%87%8F",
+    "timestamp": "2026-12-29T20:19:45.934Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214698291443273728085276.jpeg/-vCsVN9tQpf3-z12CXppvijCqPFbZcpdNHqiNzR6ojc?v=w1920r16_9",
     "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427096/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E8%8A%99%E8%93%89%E6%B3%8C%E6%9D%91%E9%9B%86%E5%9C%98%E8%88%87%E5%90%B3%E5%82%91%E8%8E%8A%E5%85%AC%E5%8F%B8%E5%85%B1%E7%94%A8%E8%BE%A6%E5%85%AC%E5%AE%A4-%E8%82%A1%E6%9D%B1%E6%9C%89%E9%97%9C%E8%81%AF",
     "timestamp": "2026-12-29T14:19:40.037Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "韓國法務部出入境網站遭攻擊　近40萬項外國人信息外洩",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260121/1090658711430500352538970.jpeg/JWWyPJRUFktMEMQXRLw8oAOU9C9ZMIUEeysTRHsrE0Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427092/%E9%9F%93%E5%9C%8B%E6%B3%95%E5%8B%99%E9%83%A8%E5%87%BA%E5%85%A5%E5%A2%83%E7%B6%B2%E7%AB%99%E9%81%AD%E6%94%BB%E6%93%8A-%E8%BF%9140%E8%90%AC%E9%A0%85%E5%A4%96%E5%9C%8B%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%A4%96%E6%B4%A9",
-    "timestamp": "2026-12-29T13:59:04.116Z",
     "strategy": ".content-card__main"
   }
 ];
