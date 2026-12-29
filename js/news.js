@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T14:45:27.110Z
+// Last updated: 2026-12-29T14:59:00.306Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警聯入境處東九龍打擊黑工　12內地男女涉違反逗留條件被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214714694271504384502874.jpeg/LwkLkKN-4_FaUc2NRZDQ-uOE9sZfHtHrbLhBimy4QYo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427108/%E8%AD%A6%E8%81%AF%E5%85%A5%E5%A2%83%E8%99%95%E6%9D%B1%E4%B9%9D%E9%BE%8D%E6%89%93%E6%93%8A%E9%BB%91%E5%B7%A5-12%E5%85%A7%E5%9C%B0%E7%94%B7%E5%A5%B3%E6%B6%89%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-29T14:59:00.306Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警深水埗打擊非法街頭賭博　楓樹街遊樂場拘4翁檢賭具現金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214630434458046464073268.jpeg/yyz4XK4zzAzcP2YfVWmyF-2RRcLJekD1gZs8bIGbPGw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60426995/%E6%97%A5%E6%9C%AC%E6%9C%80%E7%BE%8E%E5%85%AC%E4%B8%BB%E4%BD%B3%E5%AD%90%E8%BF%8E32%E6%AD%B2%E7%94%9F%E6%97%A5-%E5%AE%AE%E5%85%A7%E5%BB%B3%E7%99%BC%E5%B8%83%E8%B5%A4%E5%9D%82%E5%BE%A1%E7%94%A8%E5%9C%B0%E6%95%A3%E6%AD%A5%E7%85%A7-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-29T09:31:32.185Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "｢鴻茅藥酒案｣譚秦東病逝終年47歲　曾因質疑藥酒遭跨省追捕拘97天",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214624683102572544326750.jpeg/IHNxOQgmwwS2fPq7MK9IsqtJySAwmkxpFIMVehSDFXo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60426971/%E9%B4%BB%E8%8C%85%E8%97%A5%E9%85%92%E6%A1%88-%E8%AD%9A%E7%A7%A6%E6%9D%B1%E7%97%85%E9%80%9D%E7%B5%82%E5%B9%B447%E6%AD%B2-%E6%9B%BE%E5%9B%A0%E8%B3%AA%E7%96%91%E8%97%A5%E9%85%92%E9%81%AD%E8%B7%A8%E7%9C%81%E8%BF%BD%E6%8D%95%E6%8B%9897%E5%A4%A9",
-    "timestamp": "2026-12-29T08:59:02.478Z",
     "strategy": ".content-card__main"
   }
 ];
