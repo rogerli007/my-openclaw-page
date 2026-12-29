@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T01:26:52.820Z
+// Last updated: 2026-12-29T01:55:06.750Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國防部將長鑫存儲移出軍工企業黑名單　惟2027年採購禁令仍在",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260727/1158422466662502400035284.jpeg/fdksMXaNxU1NHajI94YcbNWjxrQ0RKi3qL2cFai9nBU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426738/%E7%BE%8E%E5%9C%8B%E9%98%B2%E9%83%A8%E5%B0%87%E9%95%B7%E9%91%AB%E5%AD%98%E5%84%B2%E7%A7%BB%E5%87%BA%E8%BB%8D%E5%B7%A5%E4%BC%81%E6%A5%AD%E9%BB%91%E5%90%8D%E5%96%AE-%E6%83%9F2027%E5%B9%B4%E6%8E%A1%E8%B3%BC%E7%A6%81%E4%BB%A4%E4%BB%8D%E5%9C%A8",
+    "timestamp": "2026-12-29T01:55:06.750Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "72歲婆婆偏幫兒子！媳婦離婚攜8歲女斷聯絡　無法見孫失精神寄託",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213536237634195456215608.jpeg/GGTMKkfUpd9PJ_hO8I_mtSivCus-eb6OV7Gh9VexofU",
     "url": "https://www.hk01.com/01TV/60426036/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8B%8D%E8%99%95%E5%A5%B3%E5%8A%87-%E5%AD%A3%E7%AF%80-%E7%8D%B2%E9%84%A7%E7%A2%A7%E9%9B%B2%E7%96%BC%E9%8C%AB-%E5%92%96%E5%93%A9%E9%9B%9E%E9%80%81%E5%85%A5%E5%BB%A0",
     "timestamp": "2026-12-28T19:17:38.088Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜古巴總統：美國試圖滅絕古巴　無法容忍與其維持邦交",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214406703148175360267583.png/1Kf0cnBRSOmpU2Uks5rvgzed9e24DseL12dkwNdnZMA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426719/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1-%E7%BE%8E%E5%9C%8B%E8%A9%A6%E5%9C%96%E6%BB%85%E7%B5%95%E5%8F%A4%E5%B7%B4-%E7%84%A1%E6%B3%95%E5%AE%B9%E5%BF%8D%E8%88%87%E5%85%B6%E7%B6%AD%E6%8C%81%E9%82%A6%E4%BA%A4",
-    "timestamp": "2026-12-28T18:59:00.692Z",
     "strategy": ".content-card__main"
   }
 ];
