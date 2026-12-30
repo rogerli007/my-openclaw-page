@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T12:23:23.901Z
+// Last updated: 2026-12-30T12:38:36.412Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "年末斷捨離清單！研究揭雜物推高壓力  最該清走的10大物件助減壓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215009192679575552023854.jpeg/H2_K_t6Orow0I05kVuhfhMEevqcb8Js9faDujH2g7ow?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/541456/%E5%B9%B4%E6%9C%AB%E6%96%B7%E6%8D%A8%E9%9B%A2%E6%B8%85%E5%96%AE-%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%9B%9C%E7%89%A9%E6%8E%A8%E9%AB%98%E5%A3%93%E5%8A%9B-%E6%9C%80%E8%A9%B2%E6%B8%85%E8%B5%B0%E7%9A%8410%E5%A4%A7%E7%89%A9%E4%BB%B6%E5%8A%A9%E6%B8%9B%E5%A3%93",
+    "timestamp": "2026-12-30T12:38:36.412Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "呂慧儀曬《愛回家》聚會飲茶大合照　劉丹精神奕奕齊賀李泳豪奪獎",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214912346334433280309748.jpeg/435vsgbE3Fozsf68wJH8xKCodL-81fJLqrA5aqqwOWo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427196/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E6%AD%BB%E8%80%85%E5%AE%B6%E4%BA%BA%E5%88%B0%E6%AE%AE%E6%88%BF%E8%AA%8D%E5%B1%8D-%E7%A5%9E%E8%89%B2%E5%87%9D%E9%87%8D-%E9%BB%AF%E7%84%B6%E9%9B%A2%E9%96%8B",
     "timestamp": "2026-12-30T05:20:14.448Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "唐寧街驚傳「宮鬥」！傳貝安德等Larry離世以接愛犬　首相府否認",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214924153514102784936740.png/pdQn0z9yWn4tPyc7fwdM8qkZ2Tq5BsBSnUe7xJ1Hu8Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427291/%E5%94%90%E5%AF%A7%E8%A1%97%E9%A9%9A%E5%82%B3-%E5%AE%AE%E9%AC%A5-%E5%82%B3%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%AD%89larry%E9%9B%A2%E4%B8%96%E4%BB%A5%E6%8E%A5%E6%84%9B%E7%8A%AC-%E9%A6%96%E7%9B%B8%E5%BA%9C%E5%90%A6%E8%AA%8D",
-    "timestamp": "2026-12-30T04:59:23.503Z",
     "strategy": ".content-card__main"
   }
 ];
