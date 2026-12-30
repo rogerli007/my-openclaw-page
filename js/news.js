@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T14:58:57.191Z
+// Last updated: 2026-12-30T15:18:42.821Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "印女網紅大雪塞車　竟就地剷雪煮即食麵　網民轟：解鎖新腸胃病毒",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214952181497597952160824.png/PLeewn1KoMrAgef0vCTYYxqm4t67GNx_rSrziq0q84o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427258/%E5%8D%B0%E5%A5%B3%E7%B6%B2%E7%B4%85%E5%A4%A7%E9%9B%AA%E5%A1%9E%E8%BB%8A-%E7%AB%9F%E5%B0%B1%E5%9C%B0%E5%89%B7%E9%9B%AA%E7%85%AE%E5%8D%B3%E9%A3%9F%E9%BA%B5-%E7%B6%B2%E6%B0%91%E8%BD%9F-%E8%A7%A3%E9%8E%96%E6%96%B0%E8%85%B8%E8%83%83%E7%97%85%E6%AF%92",
+    "timestamp": "2026-12-30T15:18:42.821Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛鵝山黑工｜發展局：無收到涉事用地規劃申請　地政署或重收地段",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213096489073512448653714.png/QdZBTnPJVnE1qJ3w-bqgtaBhwhUQYUAHb9CKrG_Qiqw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60425692/%E8%87%B4%E6%95%AC%E4%BF%9D%E6%99%82%E6%8D%B7%E5%84%80%E8%A1%A8%E7%9B%A4-singer%E6%8E%A8sayyid%E6%A5%B5%E7%B0%A1%E9%88%A6%E9%87%91%E5%B1%AC%E7%89%B9%E5%88%A5%E7%89%88%E8%85%95%E9%8C%B6-%E5%85%A8%E7%90%8315%E6%9E%9A",
     "timestamp": "2026-12-30T08:59:02.214Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "網球｜中國一姐鄭欽文重新出發　盼新一年保持健康冀戰至2032奧運",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214946907051266048718340.jpeg/8-StAdZ77o9eY3unjkr7Xcn5WeT1mffTMCozoTAqM6E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427308/%E7%B6%B2%E7%90%83-%E4%B8%AD%E5%9C%8B%E4%B8%80%E5%A7%90%E9%84%AD%E6%AC%BD%E6%96%87%E9%87%8D%E6%96%B0%E5%87%BA%E7%99%BC-%E7%9B%BC%E6%96%B0%E4%B8%80%E5%B9%B4%E4%BF%9D%E6%8C%81%E5%81%A5%E5%BA%B7%E5%86%80%E6%88%B0%E8%87%B32032%E5%A5%A7%E9%81%8B",
-    "timestamp": "2026-12-30T08:35:23.461Z",
     "strategy": ".content-card__main"
   }
 ];
