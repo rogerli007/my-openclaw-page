@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T22:44:55.927Z
+// Last updated: 2026-12-30T22:59:08.778Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏新年停火正式生效為期48小時　雙方停火前各交換350名戰俘",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215197944395862016478591.jpeg/Sh553wI3Gexk_gG20nRNPs-ew9xCOI0lT9-NrU_fja0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427551/%E4%BF%84%E7%83%8F%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E7%94%9F%E6%95%88%E7%82%BA%E6%9C%9F48%E5%B0%8F%E6%99%82-%E9%9B%99%E6%96%B9%E5%81%9C%E7%81%AB%E5%89%8D%E5%90%84%E4%BA%A4%E6%8F%9B350%E5%90%8D%E6%88%B0%E4%BF%98",
+    "timestamp": "2026-12-30T22:59:08.778Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜利物浦作客5：2反勝10人維拉　積分榜升上第四",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556304774172672175036.jpeg/-afbwTiUFSUfcktnVWF9mOF7DD6HruD04xSUZuMUlGY",
     "url": "https://www.hk01.com/01TV/60426063/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%9B%A0%E4%B8%89%E7%B4%9A%E7%89%87%E8%88%87%E6%AF%8D%E6%B1%BA%E8%A3%82-%E8%A2%AB%E7%A6%81%E5%9B%9E%E4%B8%8A%E6%B5%B7%E5%85%A9%E5%B9%B4",
     "timestamp": "2026-12-30T17:18:25.810Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜界限街馬路電動輪椅行駛切線　Cam車司機揶揄輪椅男需打燈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215105387582197760039218.jpeg/zYWXdhMJwf8cRPTXibDZgq6ayKo_IX-hBXaafAV2mnw",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427535/%E8%BB%8Acam-%E7%95%8C%E9%99%90%E8%A1%97%E9%A6%AC%E8%B7%AF%E9%9B%BB%E5%8B%95%E8%BC%AA%E6%A4%85%E8%A1%8C%E9%A7%9B%E5%88%87%E7%B7%9A-cam%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%8F%B6%E6%8F%84%E8%BC%AA%E6%A4%85%E7%94%B7%E9%9C%80%E6%89%93%E7%87%88",
-    "timestamp": "2026-12-30T16:59:17.614Z",
     "strategy": ".content-card__main"
   }
 ];
