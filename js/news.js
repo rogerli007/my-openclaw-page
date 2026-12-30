@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-29T23:58:58.583Z
+// Last updated: 2026-12-30T00:34:00.673Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "SpaceX申請部署月球通信衛星網絡　計劃發射605顆衛星",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212828597120143360642935.jpeg/e1-6lizpgln25tjNvJLI2zmLMNCQ3-bniPzUdoj81HY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427140/spacex%E7%94%B3%E8%AB%8B%E9%83%A8%E7%BD%B2%E6%9C%88%E7%90%83%E9%80%9A%E4%BF%A1%E8%A1%9B%E6%98%9F%E7%B6%B2%E7%B5%A1-%E8%A8%88%E5%8A%83%E7%99%BC%E5%B0%84605%E9%A1%86%E8%A1%9B%E6%98%9F",
+    "timestamp": "2026-12-30T00:34:00.673Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "17個月女嬰無故下體出血　家長以為性早熟　醫檢後籲勿忽略1關鍵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555339442524160354769.jpeg/P85ravxAbmx-6_J_MYunxy8dqkU9JhHezaLTZc2i02U",
     "url": "https://www.hk01.com/01TV/60426060/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%8D%B2%E6%A2%81%E6%9C%9D%E5%81%89%E8%A6%AA%E6%8E%88%E9%8F%A1%E9%A0%AD%E6%8A%80%E5%B7%A7-%E7%A7%81%E4%B8%8B%E6%84%9B%E9%96%8B%E7%8E%A9%E7%AC%91%E5%BE%88%E8%A6%AA%E5%88%87",
     "timestamp": "2026-12-29T18:21:39.448Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴｜外媒曝時間線：從下令到轟炸僅32分鐘　萬斯低調缺席",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214753072912273408314950.jpeg/KgAPkNfThXi1wKCBgGfUk1SLthEfqx7CphRoDqYUaA4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427119/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E5%A4%96%E5%AA%92%E6%9B%9D%E6%99%82%E9%96%93%E7%B7%9A-%E5%BE%9E%E4%B8%8B%E4%BB%A4%E5%88%B0%E8%BD%9F%E7%82%B8%E5%83%8532%E5%88%86%E9%90%98-%E8%90%AC%E6%96%AF%E4%BD%8E%E8%AA%BF%E7%BC%BA%E5%B8%AD",
-    "timestamp": "2026-12-29T17:59:11.654Z",
     "strategy": ".content-card__main"
   }
 ];
