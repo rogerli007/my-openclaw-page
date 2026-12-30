@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T02:22:39.374Z
+// Last updated: 2026-12-30T02:35:47.678Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜的哥載婦人去殯儀館抱怨改道　得知她37歲子昨猝逝愧疚落淚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214627305272381440357096.jpeg/aOGwPq4Y5pgLSK_F6K3_prc9eB92zxIPZlKdJmZSnSY?v=w1920",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426941/%E6%9C%89%E7%89%87-%E7%9A%84%E5%93%A5%E8%BC%89%E5%A9%A6%E4%BA%BA%E5%8E%BB%E6%AE%AF%E5%84%80%E9%A4%A8%E6%8A%B1%E6%80%A8%E6%94%B9%E9%81%93-%E5%BE%97%E7%9F%A5%E5%A5%B937%E6%AD%B2%E5%AD%90%E6%98%A8%E7%8C%9D%E9%80%9D%E6%84%A7%E7%96%9A%E8%90%BD%E6%B7%9A",
+    "timestamp": "2026-12-30T02:35:47.678Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "台灣2架駐美F-16戰機跑道滑行相撞　現場發生大火傳出濃煙｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214781275592724480425368.jpeg/5SJthCTXAQbCFREckw-nXf7g3mtJOezqihmcF4oZnBc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427128/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%A4%A9%E7%A7%80%E8%B7%AF%E4%B8%80%E5%B8%B6%E7%96%91%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E9%A9%9A%E5%8B%95%E8%A1%97%E5%9D%8A%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-29T19:59:09.469Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214781275592724480425368.jpeg/5SJthCTXAQbCFREckw-nXf7g3mtJOezqihmcF4oZnBc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427128/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%A4%A9%E7%A7%80%E8%B7%AF%E4%B8%80%E5%B8%B6%E7%96%91%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E9%A9%9A%E5%8B%95%E8%A1%97%E5%9D%8A%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-29T19:45:17.371Z",
     "strategy": ".content-card__main"
   }
 ];
