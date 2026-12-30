@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T07:20:09.921Z
+// Last updated: 2026-12-30T07:45:37.982Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《長靴皇后》極具視聽之娛 讓我們一同在逆境中踩出華麗步伐|何故",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214969631630954496715390.jpeg/7krsJ9CqSBBMEP_G_4kWpmz6Moeq8LxAJ_CQVCfwkFQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60427377/%E9%95%B7%E9%9D%B4%E7%9A%87%E5%90%8E-%E6%A5%B5%E5%85%B7%E8%A6%96%E8%81%BD%E4%B9%8B%E5%A8%9B-%E8%AE%93%E6%88%91%E5%80%91%E4%B8%80%E5%90%8C%E5%9C%A8%E9%80%86%E5%A2%83%E4%B8%AD%E8%B8%A9%E5%87%BA%E8%8F%AF%E9%BA%97%E6%AD%A5%E4%BC%90-%E4%BD%95%E6%95%85",
+    "timestamp": "2026-12-30T07:45:37.982Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊日注意｜日本2027年收緊尿袋規定　最多帶2個、超過100Wh禁上機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20251005/1051471603424038912980321.jpeg/LzQP6yWfDJsB8rL-fKpwMXnFSLADgLm-VFJrwVRSa8E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427146/%E9%87%91%E6%AD%A3%E6%81%A9%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E6%94%BB%E6%93%8A%E5%8F%A4%E5%B7%B4-%E6%83%9F%E4%BB%8D%E5%B0%8D%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%89-%E5%A5%BD%E6%84%9F",
     "timestamp": "2026-12-30T00:56:09.870Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "SpaceX申請部署月球通信衛星網絡　計劃發射605顆衛星",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212828597120143360642935.jpeg/e1-6lizpgln25tjNvJLI2zmLMNCQ3-bniPzUdoj81HY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427140/spacex%E7%94%B3%E8%AB%8B%E9%83%A8%E7%BD%B2%E6%9C%88%E7%90%83%E9%80%9A%E4%BF%A1%E8%A1%9B%E6%98%9F%E7%B6%B2%E7%B5%A1-%E8%A8%88%E5%8A%83%E7%99%BC%E5%B0%84605%E9%A1%86%E8%A1%9B%E6%98%9F",
-    "timestamp": "2026-12-30T00:34:00.673Z",
     "strategy": ".content-card__main"
   }
 ];
