@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T02:59:23.158Z
+// Last updated: 2026-12-30T03:21:30.900Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劫殺大阪夫婦判死20年未伏法　日84歲死囚病逝　網民諷免費吃三餐",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214884828839677952189476.jpeg/B-DRbJCm8ih7nu4MFd14xktBTtzogyQDIQsQNSELEDU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427160/%E5%8A%AB%E6%AE%BA%E5%A4%A7%E9%98%AA%E5%A4%AB%E5%A9%A6%E5%88%A4%E6%AD%BB20%E5%B9%B4%E6%9C%AA%E4%BC%8F%E6%B3%95-%E6%97%A584%E6%AD%B2%E6%AD%BB%E5%9B%9A%E7%97%85%E9%80%9D-%E7%B6%B2%E6%B0%91%E8%AB%B7%E5%85%8D%E8%B2%BB%E5%90%83%E4%B8%89%E9%A4%90",
+    "timestamp": "2026-12-30T03:21:30.900Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "滙豐據報追討逾2億美元內房債　綠地香港及旭輝遭提清盤",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-29T20:30:22.381Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁求突破轉戰影圈接三級片：事前未與家人商量",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555471986724864943657.jpeg/FGon4N5j-tCzkTU-cOPOH-QxrQWO21i_MIUhBzCFIQc",
-    "url": "https://www.hk01.com/01TV/60426062/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%B1%82%E7%AA%81%E7%A0%B4%E8%BD%89%E6%88%B0%E5%BD%B1%E5%9C%88%E6%8E%A5%E4%B8%89%E7%B4%9A%E7%89%87-%E4%BA%8B%E5%89%8D%E6%9C%AA%E8%88%87%E5%AE%B6%E4%BA%BA%E5%95%86%E9%87%8F",
-    "timestamp": "2026-12-29T20:19:45.934Z",
     "strategy": ".content-card__main"
   }
 ];
