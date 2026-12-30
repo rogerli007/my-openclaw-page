@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T09:20:21.947Z
+// Last updated: 2026-12-30T09:45:09.977Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2026全球百大帥哥比寧咸高踞第3　8足球員上榜51歲碧咸再入圍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214985457176154112647138.jpeg/Fv47nAohUvpxLGpCaeFm-gUIlBgMocJr9I9ESvSPREo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427406/2026%E5%85%A8%E7%90%83%E7%99%BE%E5%A4%A7%E5%B8%A5%E5%93%A5%E6%AF%94%E5%AF%A7%E5%92%B8%E9%AB%98%E8%B8%9E%E7%AC%AC3-8%E8%B6%B3%E7%90%83%E5%93%A1%E4%B8%8A%E6%A6%9C51%E6%AD%B2%E7%A2%A7%E5%92%B8%E5%86%8D%E5%85%A5%E5%9C%8D",
+    "timestamp": "2026-12-30T09:45:09.977Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "WTT2026獎金榜王楚欽十入不入　孫穎莎排第二國乒男將無人入圍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260804/1161338776279060480017864.jpeg/17zKqOcgUQ1uzdRCozCctWqmR61AS5zrX33d21993ds?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427193/%E6%BB%99%E8%B1%90%E6%93%9A%E5%A0%B1%E8%BF%BD%E8%A8%8E%E9%80%BE2%E5%84%84%E7%BE%8E%E5%85%83%E5%85%A7%E6%88%BF%E5%82%B5-%E7%B6%A0%E5%9C%B0%E9%A6%99%E6%B8%AF%E5%8F%8A%E6%97%AD%E8%BC%9D%E9%81%AD%E6%8F%90%E6%B8%85%E7%9B%A4",
     "timestamp": "2026-12-30T02:59:23.158Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜的哥載婦人去殯儀館抱怨改道　得知她37歲子昨猝逝愧疚落淚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214627305272381440357096.jpeg/aOGwPq4Y5pgLSK_F6K3_prc9eB92zxIPZlKdJmZSnSY?v=w1920",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426941/%E6%9C%89%E7%89%87-%E7%9A%84%E5%93%A5%E8%BC%89%E5%A9%A6%E4%BA%BA%E5%8E%BB%E6%AE%AF%E5%84%80%E9%A4%A8%E6%8A%B1%E6%80%A8%E6%94%B9%E9%81%93-%E5%BE%97%E7%9F%A5%E5%A5%B937%E6%AD%B2%E5%AD%90%E6%98%A8%E7%8C%9D%E9%80%9D%E6%84%A7%E7%96%9A%E8%90%BD%E6%B7%9A",
-    "timestamp": "2026-12-30T02:35:47.678Z",
     "strategy": ".content-card__main"
   }
 ];
