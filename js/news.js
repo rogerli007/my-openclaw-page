@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T08:35:23.461Z
+// Last updated: 2026-12-30T08:59:02.214Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "致敬保時捷儀表盤!Singer推Sayyid極簡鈦金屬特別版腕錶 全球15枚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213096489073512448653714.png/QdZBTnPJVnE1qJ3w-bqgtaBhwhUQYUAHb9CKrG_Qiqw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60425692/%E8%87%B4%E6%95%AC%E4%BF%9D%E6%99%82%E6%8D%B7%E5%84%80%E8%A1%A8%E7%9B%A4-singer%E6%8E%A8sayyid%E6%A5%B5%E7%B0%A1%E9%88%A6%E9%87%91%E5%B1%AC%E7%89%B9%E5%88%A5%E7%89%88%E8%85%95%E9%8C%B6-%E5%85%A8%E7%90%8315%E6%9E%9A",
+    "timestamp": "2026-12-30T08:59:02.214Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "網球｜中國一姐鄭欽文重新出發　盼新一年保持健康冀戰至2032奧運",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214882587990822912406725.jpeg/5u_K-N0WGP4ZtCzHr2dFui2gPnDvcndjCTHsRwkx7Ec?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427150/%E5%8F%B0%E7%81%A32%E6%9E%B6%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E8%B7%91%E9%81%93%E6%BB%91%E8%A1%8C%E7%9B%B8%E6%92%9E-%E7%8F%BE%E5%A0%B4%E7%99%BC%E7%94%9F%E5%A4%A7%E7%81%AB%E5%82%B3%E5%87%BA%E6%BF%83%E7%85%99-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-30T02:22:39.374Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "渣打故障累同業借貼現窗　涉額353億破紀錄　金管局跟進促徹查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/4928684/org/51a01e8da6e50d7e0e40060134d79e6c.jpg/woK2WmHABsB0jZwquciRnTgVbtX8d-3oePe0x3j3tMc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427164/%E6%B8%A3%E6%89%93%E6%95%85%E9%9A%9C%E7%B4%AF%E5%90%8C%E6%A5%AD%E5%80%9F%E8%B2%BC%E7%8F%BE%E7%AA%97-%E6%B6%89%E9%A1%8D353%E5%84%84%E7%A0%B4%E7%B4%80%E9%8C%84-%E9%87%91%E7%AE%A1%E5%B1%80%E8%B7%9F%E9%80%B2%E4%BF%83%E5%BE%B9%E6%9F%A5",
-    "timestamp": "2026-12-30T01:59:10.705Z",
     "strategy": ".content-card__main"
   }
 ];
