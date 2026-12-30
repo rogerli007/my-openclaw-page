@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T20:19:42.077Z
+// Last updated: 2026-12-30T20:45:14.270Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁單親撫養兩女 教導女兒大方自信",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556262810161152046598.jpeg/muvHaMkPlgNQs7F6_MTqO8nDtAMgUT0Unurk3p7q5N4",
+    "url": "https://www.hk01.com/01TV/60426066/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%96%AE%E8%A6%AA%E6%92%AB%E9%A4%8A%E5%85%A9%E5%A5%B3-%E6%95%99%E5%B0%8E%E5%A5%B3%E5%85%92%E5%A4%A7%E6%96%B9%E8%87%AA%E4%BF%A1",
+    "timestamp": "2026-12-30T20:45:14.270Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁單親撫養兩女 教導女兒大方自信",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214952181497597952160824.png/PLeewn1KoMrAgef0vCTYYxqm4t67GNx_rSrziq0q84o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427258/%E5%8D%B0%E5%A5%B3%E7%B6%B2%E7%B4%85%E5%A4%A7%E9%9B%AA%E5%A1%9E%E8%BB%8A-%E7%AB%9F%E5%B0%B1%E5%9C%B0%E5%89%B7%E9%9B%AA%E7%85%AE%E5%8D%B3%E9%A3%9F%E9%BA%B5-%E7%B6%B2%E6%B0%91%E8%BD%9F-%E8%A7%A3%E9%8E%96%E6%96%B0%E8%85%B8%E8%83%83%E7%97%85%E6%AF%92",
     "timestamp": "2026-12-30T15:18:42.821Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山黑工｜發展局：無收到涉事用地規劃申請　地政署或重收地段",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215027009957138432947163.jpeg/5NzxM2Dlfst2huYURuAqt7lGDtX6l4eSeBhz13gYc9c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427510/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%BB%91%E5%B7%A5-%E7%99%BC%E5%B1%95%E5%B1%80-%E7%84%A1%E6%94%B6%E5%88%B0%E6%B6%89%E4%BA%8B%E7%94%A8%E5%9C%B0%E8%A6%8F%E5%8A%83%E7%94%B3%E8%AB%8B-%E5%9C%B0%E6%94%BF%E7%BD%B2%E6%88%96%E9%87%8D%E6%94%B6%E5%9C%B0%E6%AE%B5",
-    "timestamp": "2026-12-30T14:58:57.191Z",
     "strategy": ".content-card__main"
   }
 ];
