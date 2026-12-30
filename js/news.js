@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T03:59:08.048Z
+// Last updated: 2026-12-30T04:32:40.267Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "土耳其有大廈拆卸時突「倒向高速公路」　險砸向車輛及路人｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214907753542193152465873.png/wHXYUnf59MP9X3-2engsr3Hqfu1ZLBgJONrajjja2o4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427201/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%9C%89%E5%A4%A7%E5%BB%88%E6%8B%86%E5%8D%B8%E6%99%82%E7%AA%81-%E5%80%92%E5%90%91%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF-%E9%9A%AA%E7%A0%B8%E5%90%91%E8%BB%8A%E8%BC%9B%E5%8F%8A%E8%B7%AF%E4%BA%BA-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-30T04:32:40.267Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "盛滙李根興750萬購旺角先達舖　今年四度買舖　最壞時刻已過去？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214817077626408960741530.jpeg/w2aW3jkEsowQFa_G3mC7bF2kmmwxdE4hh1bDkIdWw5A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427118/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%80%E9%AB%9822%E5%BA%A6-%E9%99%A4%E5%A4%95%E6%97%A5%E9%96%93%E6%BA%AB%E6%9A%96-%E5%91%A8%E6%97%A5%E8%B7%8C%E8%87%B313%E5%BA%A6",
     "timestamp": "2026-12-29T21:58:56.690Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國民主黨擬加強監管AI　馬斯克等5大科企CEO明年2月赴眾院作證",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214809285691707392832971.jpeg/1i1CFz_wpcyyx6dRuFvP2MPxbV5NVrClUwouIlMKLiI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427130/%E7%BE%8E%E5%9C%8B%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%93%AC%E5%8A%A0%E5%BC%B7%E7%9B%A3%E7%AE%A1ai-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AD%895%E5%A4%A7%E7%A7%91%E4%BC%81ceo%E6%98%8E%E5%B9%B42%E6%9C%88%E8%B5%B4%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89",
-    "timestamp": "2026-12-29T21:18:28.110Z",
     "strategy": ".content-card__main"
   }
 ];
