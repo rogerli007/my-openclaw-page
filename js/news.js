@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T11:58:53.619Z
+// Last updated: 2026-12-30T12:23:23.901Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "呂慧儀曬《愛回家》聚會飲茶大合照　劉丹精神奕奕齊賀李泳豪奪獎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215016579327070208370652.jpeg/6DpLIVd_xLzdtKcp618QdbyD_tguPVuT2G7x09hu8dM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427470/%E5%91%82%E6%85%A7%E5%84%80%E6%9B%AC-%E6%84%9B%E5%9B%9E%E5%AE%B6-%E8%81%9A%E6%9C%83%E9%A3%B2%E8%8C%B6%E5%A4%A7%E5%90%88%E7%85%A7-%E5%8A%89%E4%B8%B9%E7%B2%BE%E7%A5%9E%E5%A5%95%E5%A5%95%E9%BD%8A%E8%B3%80%E6%9D%8E%E6%B3%B3%E8%B1%AA%E5%A5%AA%E7%8D%8E",
+    "timestamp": "2026-12-30T12:23:23.901Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "徐小鳳契女麥家瑜拒靠父蔭　自爆曾零收入低谷幸獲胞姊回港扶一把",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214924153514102784936740.png/pdQn0z9yWn4tPyc7fwdM8qkZ2Tq5BsBSnUe7xJ1Hu8Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427291/%E5%94%90%E5%AF%A7%E8%A1%97%E9%A9%9A%E5%82%B3-%E5%AE%AE%E9%AC%A5-%E5%82%B3%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%AD%89larry%E9%9B%A2%E4%B8%96%E4%BB%A5%E6%8E%A5%E6%84%9B%E7%8A%AC-%E9%A6%96%E7%9B%B8%E5%BA%9C%E5%90%A6%E8%AA%8D",
     "timestamp": "2026-12-30T04:59:23.503Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214924359030804480842309.jpeg/23bfvdSshulHyvM5IFqroba_8eYxofGn92X4iPdl-Ig?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60427187/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8%E4%BA%A4%E9%80%9A%E5%B0%81%E8%B7%AF%E5%AE%89%E6%8E%922027-%E6%B8%AF%E9%90%B5%E9%80%9A%E5%AE%B5-%E5%B7%B4%E5%A3%AB%E6%9C%8D%E5%8B%99-%E6%B7%B1%E5%9C%B3%E5%8F%A3%E5%B2%B8%E9%96%8B%E6%94%BE%E6%99%82%E9%96%93",
-    "timestamp": "2026-12-30T04:45:35.023Z",
     "strategy": ".content-card__main"
   }
 ];
