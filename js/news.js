@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T12:38:36.412Z
+// Last updated: 2026-12-30T12:49:09.994Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "央視跨年晚會公布港星陣容　甄子丹領軍王祖藍李若彤何超蓮齊聚",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214992054191394816458709.jpeg/mv7lXO2KGrdOcjhXbxBLfamLCTX-Q0Erh0MUJYdDFCU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427422/%E5%A4%AE%E8%A6%96%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E5%85%AC%E5%B8%83%E6%B8%AF%E6%98%9F%E9%99%A3%E5%AE%B9-%E7%94%84%E5%AD%90%E4%B8%B9%E9%A0%98%E8%BB%8D%E7%8E%8B%E7%A5%96%E8%97%8D%E6%9D%8E%E8%8B%A5%E5%BD%A4%E4%BD%95%E8%B6%85%E8%93%AE%E9%BD%8A%E8%81%9A",
+    "timestamp": "2026-12-30T12:49:09.994Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "年末斷捨離清單！研究揭雜物推高壓力  最該清走的10大物件助減壓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214921458401153024475068.jpeg/X9MGdyNomXfgLcT_lmH9s8x6TywP-BsGuXZdCrl2XQo?v=w1920",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427305/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E6%8B%86%E5%BD%88%E8%BB%8A%E6%8B%86%E9%96%8B%E6%AA%A2%E6%9F%A5-%E6%8F%AD%E5%85%A7%E8%97%8F%E5%85%A9%E5%80%8B%E5%85%85%E9%9B%BB%E5%AF%B6",
     "timestamp": "2026-12-30T05:45:25.547Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山工傷｜死者家人到殮房認屍　神色凝重　黯然離開",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214912346334433280309748.jpeg/435vsgbE3Fozsf68wJH8xKCodL-81fJLqrA5aqqwOWo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427196/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E6%AD%BB%E8%80%85%E5%AE%B6%E4%BA%BA%E5%88%B0%E6%AE%AE%E6%88%BF%E8%AA%8D%E5%B1%8D-%E7%A5%9E%E8%89%B2%E5%87%9D%E9%87%8D-%E9%BB%AF%E7%84%B6%E9%9B%A2%E9%96%8B",
-    "timestamp": "2026-12-30T05:20:14.448Z",
     "strategy": ".content-card__main"
   }
 ];
