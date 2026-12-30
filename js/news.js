@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T16:59:17.614Z
+// Last updated: 2026-12-30T17:18:25.810Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁因三級片與母決裂：被禁回上海兩年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556304774172672175036.jpeg/-afbwTiUFSUfcktnVWF9mOF7DD6HruD04xSUZuMUlGY",
+    "url": "https://www.hk01.com/01TV/60426063/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%9B%A0%E4%B8%89%E7%B4%9A%E7%89%87%E8%88%87%E6%AF%8D%E6%B1%BA%E8%A3%82-%E8%A2%AB%E7%A6%81%E5%9B%9E%E4%B8%8A%E6%B5%B7%E5%85%A9%E5%B9%B4",
+    "timestamp": "2026-12-30T17:18:25.810Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車Cam｜界限街馬路電動輪椅行駛切線　Cam車司機揶揄輪椅男需打燈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215010117905289216698453.jpeg/_eayKJ7-TibSqAliNbBnX9CLxrqor9KWmIaGMJiGhjA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60427489/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E5%8A%87%E9%9B%86%E7%89%88%E7%89%87%E5%A0%B4%E8%A8%AD%E7%9C%9F%E5%AD%B8%E6%A0%A1-330%E5%90%8D%E7%AB%A5%E6%98%9F%E9%82%8A%E6%8B%8D%E6%94%9D%E9%82%8A%E4%B8%8A%E8%AA%B2",
     "timestamp": "2026-12-30T11:29:30.151Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美夫婦暴雪夜臨時改道　遇墮冰湖男女3分鐘救起　鄰居登門揭真相",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214908557846122496218053.png/-rL6fJemNuZYswPkIl8vFyBLEfgkw2vvP3WcOD91nDg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427169/%E7%BE%8E%E5%A4%AB%E5%A9%A6%E6%9A%B4%E9%9B%AA%E5%A4%9C%E8%87%A8%E6%99%82%E6%94%B9%E9%81%93-%E9%81%87%E5%A2%AE%E5%86%B0%E6%B9%96%E7%94%B7%E5%A5%B33%E5%88%86%E9%90%98%E6%95%91%E8%B5%B7-%E9%84%B0%E5%B1%85%E7%99%BB%E9%96%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
-    "timestamp": "2026-12-30T11:18:37.847Z",
     "strategy": ".content-card__main"
   }
 ];
