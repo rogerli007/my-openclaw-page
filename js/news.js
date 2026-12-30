@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T01:47:49.321Z
+// Last updated: 2026-12-30T01:59:10.705Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "渣打故障累同業借貼現窗　涉額353億破紀錄　金管局跟進促徹查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/4928684/org/51a01e8da6e50d7e0e40060134d79e6c.jpg/woK2WmHABsB0jZwquciRnTgVbtX8d-3oePe0x3j3tMc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427164/%E6%B8%A3%E6%89%93%E6%95%85%E9%9A%9C%E7%B4%AF%E5%90%8C%E6%A5%AD%E5%80%9F%E8%B2%BC%E7%8F%BE%E7%AA%97-%E6%B6%89%E9%A1%8D353%E5%84%84%E7%A0%B4%E7%B4%80%E9%8C%84-%E9%87%91%E7%AE%A1%E5%B1%80%E8%B7%9F%E9%80%B2%E4%BF%83%E5%BE%B9%E6%9F%A5",
+    "timestamp": "2026-12-30T01:59:10.705Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國明年新能源車補貼出爐！新購車最多補1.3萬　比亞迪等車股彈",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214781275592724480425368.jpeg/5SJthCTXAQbCFREckw-nXf7g3mtJOezqihmcF4oZnBc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427128/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%A4%A9%E7%A7%80%E8%B7%AF%E4%B8%80%E5%B8%B6%E7%96%91%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-%E9%A9%9A%E5%8B%95%E8%A1%97%E5%9D%8A%E5%A0%B1%E6%A1%88-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-29T19:29:43.517Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "突襲古巴｜聯合國安理會召緊急會議　中英法俄「四常」不支持美國",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214775654982094848379028.jpeg/2zScf1ZqA6WJctqvg5VlSdvlgd_UOSQwM89CjzPPQo8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427125/%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83%E5%8F%AC%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0-%E4%B8%AD%E8%8B%B1%E6%B3%95%E4%BF%84-%E5%9B%9B%E5%B8%B8-%E4%B8%8D%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9C%8B",
-    "timestamp": "2026-12-29T19:17:40.886Z",
     "strategy": ".content-card__main"
   }
 ];
