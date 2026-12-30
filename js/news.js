@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T19:29:48.127Z
+// Last updated: 2026-12-30T19:45:05.511Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍襲古巴後或有數千美國人困當地　美媒：華府未提供足夠幫助",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215145677701517312185967.jpeg/_FVJh9an2BXrsJIu79YA6EiSYeGCnCuYbu79EG7u_RA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427543/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C%E6%88%96%E6%9C%89%E6%95%B8%E5%8D%83%E7%BE%8E%E5%9C%8B%E4%BA%BA%E5%9B%B0%E7%95%B6%E5%9C%B0-%E7%BE%8E%E5%AA%92-%E8%8F%AF%E5%BA%9C%E6%9C%AA%E6%8F%90%E4%BE%9B%E8%B6%B3%E5%A4%A0%E5%B9%AB%E5%8A%A9",
+    "timestamp": "2026-12-30T19:45:05.511Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛鵝山工傷｜吳傑莊與被捕者王丁本任同公司董事　據悉曾組飯局",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215008327679873024236091.png/A3rD50vKqQVzjTjomKku1MHToz4uJAjo3y0tmd8tLZk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427451/%E7%91%9B%E5%A4%AA%E7%BD%B9-%E6%A4%8E%E5%8B%95%E8%84%88%E5%89%9D%E9%9B%A2-%E5%87%BA%E9%99%A2%E5%A0%B1%E5%B9%B3%E5%AE%89-%E6%84%9F%E8%AC%9D%E6%9D%BE%E6%9C%AC%E6%BD%A4%E5%87%BA%E8%81%B2%E6%8F%90%E9%86%92%E6%95%91%E5%91%BD%E6%81%A9%E6%83%85",
     "timestamp": "2026-12-30T14:20:16.075Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國海警三門艦編隊在台灣以東海域開展執法巡查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215061823552753664038925.jpeg/ZFRJRcoV4NsYqVT2lp3aAQgxbtpNYcEZJgBXTCYAV0w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60427511/%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A6%E4%B8%89%E9%96%80%E8%89%A6%E7%B7%A8%E9%9A%8A%E5%9C%A8%E5%8F%B0%E7%81%A3%E4%BB%A5%E6%9D%B1%E6%B5%B7%E5%9F%9F%E9%96%8B%E5%B1%95%E5%9F%B7%E6%B3%95%E5%B7%A1%E6%9F%A5",
-    "timestamp": "2026-12-30T13:59:04.783Z",
     "strategy": ".content-card__main"
   }
 ];
