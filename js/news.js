@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T18:32:28.270Z
+// Last updated: 2026-12-30T18:46:11.429Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜觀塘3父子疑橫過馬路險捱撞　的士司機狠批︰呢個老竇有病",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215131962029641728245968.jpeg/plevM-viH4F24L9Sx6ETW6s3MyX7fpvWD3mdDg95nQ4",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427542/%E8%BB%8Acam-%E8%A7%80%E5%A1%983%E7%88%B6%E5%AD%90%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%9A%AA%E6%8D%B1%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%8B%A0%E6%89%B9-%E5%91%A2%E5%80%8B%E8%80%81%E7%AB%87%E6%9C%89%E7%97%85",
+    "timestamp": "2026-12-30T18:46:11.429Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "金正恩：2027年要更加重視發展朝中關係",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214960755372199936649207.jpeg/0-J3N3e2V55m6QJsRn_OhcN2-Dsx9ZUO2yEHstshB7I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427353/%E8%8E%AB%E6%96%87%E8%94%9A%E6%96%B0%E6%AD%8C-42-%E7%99%BB%E6%B8%AF%E5%8F%B0%E8%8B%B1%E6%96%87%E6%A6%9C-%E8%88%87lisa%E4%B8%A6%E5%88%97%E6%84%9F%E6%A6%AE%E5%B9%B8%E9%A0%90%E5%91%8A%E6%98%8E%E5%B9%B4%E6%8E%A8%E6%96%B0%E4%BD%9C",
     "timestamp": "2026-12-30T13:18:49.489Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "央視跨年晚會公布港星陣容　甄子丹領軍王祖藍李若彤何超蓮齊聚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214992054191394816458709.jpeg/mv7lXO2KGrdOcjhXbxBLfamLCTX-Q0Erh0MUJYdDFCU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427422/%E5%A4%AE%E8%A6%96%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E5%85%AC%E5%B8%83%E6%B8%AF%E6%98%9F%E9%99%A3%E5%AE%B9-%E7%94%84%E5%AD%90%E4%B8%B9%E9%A0%98%E8%BB%8D%E7%8E%8B%E7%A5%96%E8%97%8D%E6%9D%8E%E8%8B%A5%E5%BD%A4%E4%BD%95%E8%B6%85%E8%93%AE%E9%BD%8A%E8%81%9A",
-    "timestamp": "2026-12-30T12:49:09.994Z",
     "strategy": ".content-card__main"
   }
 ];
