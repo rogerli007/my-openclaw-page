@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T15:18:42.821Z
+// Last updated: 2026-12-30T15:30:17.494Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美股｜道指最新跌逾百點　納指靠穩",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261104/1194785076164956160693187.jpeg/T5pbkryarlH24bXHnQ8EMeRFHfMOC9CpSW5Dl0luQ5c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427523/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%9C%80%E6%96%B0%E8%B7%8C%E9%80%BE%E7%99%BE%E9%BB%9E-%E7%B4%8D%E6%8C%87%E9%9D%A0%E7%A9%A9",
+    "timestamp": "2026-12-30T15:30:17.494Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "印女網紅大雪塞車　竟就地剷雪煮即食麵　網民轟：解鎖新腸胃病毒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214975449487118336381946.jpeg/vRPMX85R2G65x8cxJL4tL698fMlCv2bZVHklG1R5JRs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427343/wtt2026%E7%8D%8E%E9%87%91%E6%A6%9C%E7%8E%8B%E6%A5%9A%E6%AC%BD%E5%8D%81%E5%85%A5%E4%B8%8D%E5%85%A5-%E5%AD%AB%E7%A9%8E%E8%8E%8E%E6%8E%92%E7%AC%AC%E4%BA%8C%E5%9C%8B%E4%B9%92%E7%94%B7%E5%B0%87%E7%84%A1%E4%BA%BA%E5%85%A5%E5%9C%8D",
     "timestamp": "2026-12-30T09:20:21.947Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "致敬保時捷儀表盤!Singer推Sayyid極簡鈦金屬特別版腕錶 全球15枚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261225/1213096489073512448653714.png/QdZBTnPJVnE1qJ3w-bqgtaBhwhUQYUAHb9CKrG_Qiqw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60425692/%E8%87%B4%E6%95%AC%E4%BF%9D%E6%99%82%E6%8D%B7%E5%84%80%E8%A1%A8%E7%9B%A4-singer%E6%8E%A8sayyid%E6%A5%B5%E7%B0%A1%E9%88%A6%E9%87%91%E5%B1%AC%E7%89%B9%E5%88%A5%E7%89%88%E8%85%95%E9%8C%B6-%E5%85%A8%E7%90%8315%E6%9E%9A",
-    "timestamp": "2026-12-30T08:59:02.214Z",
     "strategy": ".content-card__main"
   }
 ];
