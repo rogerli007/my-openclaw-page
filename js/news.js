@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T03:46:17.398Z
+// Last updated: 2026-12-30T03:59:08.048Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "盛滙李根興750萬購旺角先達舖　今年四度買舖　最壞時刻已過去？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20201105/400995841487147008862975.jpeg/YH8Wb1Wk-rh-hcTilJb2PSoPdlUAsR_mpOYL4KTmC-A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60427234/%E7%9B%9B%E6%BB%99%E6%9D%8E%E6%A0%B9%E8%88%88750%E8%90%AC%E8%B3%BC%E6%97%BA%E8%A7%92%E5%85%88%E9%81%94%E8%88%96-%E4%BB%8A%E5%B9%B4%E5%9B%9B%E5%BA%A6%E8%B2%B7%E8%88%96-%E6%9C%80%E5%A3%9E%E6%99%82%E5%88%BB%E5%B7%B2%E9%81%8E%E5%8E%BB",
+    "timestamp": "2026-12-30T03:59:08.048Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "啟德郵輪碼頭｜「港郵」獲批10年營運合約28年6月起租　引4項KPI",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214809285691707392832971.jpeg/1i1CFz_wpcyyx6dRuFvP2MPxbV5NVrClUwouIlMKLiI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427130/%E7%BE%8E%E5%9C%8B%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%93%AC%E5%8A%A0%E5%BC%B7%E7%9B%A3%E7%AE%A1ai-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AD%895%E5%A4%A7%E7%A7%91%E4%BC%81ceo%E6%98%8E%E5%B9%B42%E6%9C%88%E8%B5%B4%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89",
     "timestamp": "2026-12-29T21:18:28.110Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Google遭黑客入侵　2款Gemini模型程式碼被盜　英媒：FBI介入調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-29T20:58:59.822Z",
     "strategy": ".content-card__main"
   }
 ];
