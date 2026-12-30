@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T16:45:38.575Z
+// Last updated: 2026-12-30T16:59:17.614Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜界限街馬路電動輪椅行駛切線　Cam車司機揶揄輪椅男需打燈",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215105387582197760039218.jpeg/zYWXdhMJwf8cRPTXibDZgq6ayKo_IX-hBXaafAV2mnw",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427535/%E8%BB%8Acam-%E7%95%8C%E9%99%90%E8%A1%97%E9%A6%AC%E8%B7%AF%E9%9B%BB%E5%8B%95%E8%BC%AA%E6%A4%85%E8%A1%8C%E9%A7%9B%E5%88%87%E7%B7%9A-cam%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%8F%B6%E6%8F%84%E8%BC%AA%E6%A4%85%E7%94%B7%E9%9C%80%E6%89%93%E7%87%88",
+    "timestamp": "2026-12-30T16:59:17.614Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國公布反間諜法實施條例　納入利用AI及無人機等犯罪行為",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214908557846122496218053.png/-rL6fJemNuZYswPkIl8vFyBLEfgkw2vvP3WcOD91nDg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427169/%E7%BE%8E%E5%A4%AB%E5%A9%A6%E6%9A%B4%E9%9B%AA%E5%A4%9C%E8%87%A8%E6%99%82%E6%94%B9%E9%81%93-%E9%81%87%E5%A2%AE%E5%86%B0%E6%B9%96%E7%94%B7%E5%A5%B33%E5%88%86%E9%90%98%E6%95%91%E8%B5%B7-%E9%84%B0%E5%B1%85%E7%99%BB%E9%96%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
     "timestamp": "2026-12-30T11:18:37.847Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國加州女司機開Tesla自動駕駛　公路飛馳呼呼大睡涉違規｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214994689678118912271540.jpeg/9zOY4EYwoBaBDh-Ln9vcSkw8a59KRGhvPyHdkj8h3ZI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427443/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E5%B7%9E%E5%A5%B3%E5%8F%B8%E6%A9%9F%E9%96%8Btesla%E8%87%AA%E5%8B%95%E9%A7%95%E9%A7%9B-%E5%85%AC%E8%B7%AF%E9%A3%9B%E9%A6%B3%E5%91%BC%E5%91%BC%E5%A4%A7%E7%9D%A1%E6%B6%89%E9%81%95%E8%A6%8F-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-30T10:58:59.599Z",
     "strategy": ".content-card__main"
   }
 ];
