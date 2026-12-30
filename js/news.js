@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T17:58:54.054Z
+// Last updated: 2026-12-30T18:20:48.817Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁閃婚息影改電話避世：脫離娛樂圈過生活",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556283244810240230958.jpeg/YWZTAQjEXnoohmus3pD_4bMg1Vikshid-wG9HvsBvR4",
+    "url": "https://www.hk01.com/01TV/60426064/%E5%A7%9A%E6%AD%A3%E8%8F%81%E9%96%83%E5%A9%9A%E6%81%AF%E5%BD%B1%E6%94%B9%E9%9B%BB%E8%A9%B1%E9%81%BF%E4%B8%96-%E8%84%AB%E9%9B%A2%E5%A8%9B%E6%A8%82%E5%9C%88%E9%81%8E%E7%94%9F%E6%B4%BB",
+    "timestamp": "2026-12-30T18:20:48.817Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "車Cam｜元朗單車友捱撞　剷私家車車頂雙腳落地　網民：身手靈活",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215009192679575552023854.jpeg/H2_K_t6Orow0I05kVuhfhMEevqcb8Js9faDujH2g7ow?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/541456/%E5%B9%B4%E6%9C%AB%E6%96%B7%E6%8D%A8%E9%9B%A2%E6%B8%85%E5%96%AE-%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%9B%9C%E7%89%A9%E6%8E%A8%E9%AB%98%E5%A3%93%E5%8A%9B-%E6%9C%80%E8%A9%B2%E6%B8%85%E8%B5%B0%E7%9A%8410%E5%A4%A7%E7%89%A9%E4%BB%B6%E5%8A%A9%E6%B8%9B%E5%A3%93",
     "timestamp": "2026-12-30T12:38:36.412Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "呂慧儀曬《愛回家》聚會飲茶大合照　劉丹精神奕奕齊賀李泳豪奪獎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215016579327070208370652.jpeg/6DpLIVd_xLzdtKcp618QdbyD_tguPVuT2G7x09hu8dM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427470/%E5%91%82%E6%85%A7%E5%84%80%E6%9B%AC-%E6%84%9B%E5%9B%9E%E5%AE%B6-%E8%81%9A%E6%9C%83%E9%A3%B2%E8%8C%B6%E5%A4%A7%E5%90%88%E7%85%A7-%E5%8A%89%E4%B8%B9%E7%B2%BE%E7%A5%9E%E5%A5%95%E5%A5%95%E9%BD%8A%E8%B3%80%E6%9D%8E%E6%B3%B3%E8%B1%AA%E5%A5%AA%E7%8D%8E",
-    "timestamp": "2026-12-30T12:23:23.901Z",
     "strategy": ".content-card__main"
   }
 ];
