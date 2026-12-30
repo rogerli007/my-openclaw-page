@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T23:44:58.802Z
+// Last updated: 2026-12-30T23:58:59.777Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普簽署法案　禁預測市場針對戰爭及死亡事件押注",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215208981425819648610358.jpeg/8HvBMyWE5cM2KlpBlnT-POqFdSBErWUEU7vqflO76n4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427554/%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2%E6%B3%95%E6%A1%88-%E7%A6%81%E9%A0%90%E6%B8%AC%E5%B8%82%E5%A0%B4%E9%87%9D%E5%B0%8D%E6%88%B0%E7%88%AD%E5%8F%8A%E6%AD%BB%E4%BA%A1%E4%BA%8B%E4%BB%B6%E6%8A%BC%E6%B3%A8",
+    "timestamp": "2026-12-30T23:58:59.777Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普簽署法案　禁預測市場針對戰爭及死亡事件押注",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556283244810240230958.jpeg/YWZTAQjEXnoohmus3pD_4bMg1Vikshid-wG9HvsBvR4",
     "url": "https://www.hk01.com/01TV/60426064/%E5%A7%9A%E6%AD%A3%E8%8F%81%E9%96%83%E5%A9%9A%E6%81%AF%E5%BD%B1%E6%94%B9%E9%9B%BB%E8%A9%B1%E9%81%BF%E4%B8%96-%E8%84%AB%E9%9B%A2%E5%A8%9B%E6%A8%82%E5%9C%88%E9%81%8E%E7%94%9F%E6%B4%BB",
     "timestamp": "2026-12-30T18:20:48.817Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜元朗單車友捱撞　剷私家車車頂雙腳落地　網民：身手靈活",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215121212405977088023689.jpeg/Krr5fWq4K8CvIeScuFTAQyGRcGluK05ungBztJ4Ac7Q",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427538/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E5%96%AE%E8%BB%8A%E5%8F%8B%E6%8D%B1%E6%92%9E-%E5%89%B7%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BB%8A%E9%A0%82%E9%9B%99%E8%85%B3%E8%90%BD%E5%9C%B0-%E7%B6%B2%E6%B0%91-%E8%BA%AB%E6%89%8B%E9%9D%88%E6%B4%BB",
-    "timestamp": "2026-12-30T17:58:54.054Z",
     "strategy": ".content-card__main"
   }
 ];
