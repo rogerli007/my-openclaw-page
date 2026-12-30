@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T04:59:23.503Z
+// Last updated: 2026-12-30T05:20:14.448Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飛鵝山工傷｜死者家人到殮房認屍　神色凝重　黯然離開",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214912346334433280309748.jpeg/435vsgbE3Fozsf68wJH8xKCodL-81fJLqrA5aqqwOWo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427196/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E6%AD%BB%E8%80%85%E5%AE%B6%E4%BA%BA%E5%88%B0%E6%AE%AE%E6%88%BF%E8%AA%8D%E5%B1%8D-%E7%A5%9E%E8%89%B2%E5%87%9D%E9%87%8D-%E9%BB%AF%E7%84%B6%E9%9B%A2%E9%96%8B",
+    "timestamp": "2026-12-30T05:20:14.448Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "唐寧街驚傳「宮鬥」！傳貝安德等Larry離世以接愛犬　首相府否認",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214554775345958912759204.png/RTgk9LQm9KfA9Uxrh43HULe-VZ0c-zxBbwgxT28IMU8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426777/%E5%85%92%E6%AC%B2%E6%88%90%E5%85%A8%E6%AF%8D%E6%84%8F%E8%B7%A8%E4%BB%A3%E5%82%B3%E9%81%BA%E7%94%A2-%E6%8F%AD%E6%94%BE%E6%A3%84%E7%B9%BC%E6%89%BF%E6%B3%95%E5%BE%8B%E7%9B%B2%E9%BB%9E-2%E5%84%84%E6%97%A5%E5%9C%93%E9%9A%AA%E4%BA%88%E5%A7%A8%E8%88%85",
     "timestamp": "2026-12-29T23:18:36.344Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "何依婷深圳滑雪住新開五星酒店直通雪場　曬名牌裝備逾五千蚊雪靴",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214643088773877760621385.jpeg/VSqAzd6qb3deK7_2J8ZTF8-Tx1FeX1EUCCdBxAgnQcQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426956/%E4%BD%95%E4%BE%9D%E5%A9%B7%E6%B7%B1%E5%9C%B3%E6%BB%91%E9%9B%AA%E4%BD%8F%E6%96%B0%E9%96%8B%E4%BA%94%E6%98%9F%E9%85%92%E5%BA%97%E7%9B%B4%E9%80%9A%E9%9B%AA%E5%A0%B4-%E6%9B%AC%E5%90%8D%E7%89%8C%E8%A3%9D%E5%82%99%E9%80%BE%E4%BA%94%E5%8D%83%E8%9A%8A%E9%9B%AA%E9%9D%B4",
-    "timestamp": "2026-12-29T22:58:57.496Z",
     "strategy": ".content-card__main"
   }
 ];
