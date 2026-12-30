@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T09:59:04.500Z
+// Last updated: 2026-12-30T10:19:23.144Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "香港機場驚現4個電動行李喼遭棄置　估值逾萬元！目擊港人揭內情",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214978053617225728974061.png/EPOFxvpAaTR057h2e2g-uH7N5fDElvcGKGwUtShsFLU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427370/%E9%A6%99%E6%B8%AF%E6%A9%9F%E5%A0%B4%E9%A9%9A%E7%8F%BE4%E5%80%8B%E9%9B%BB%E5%8B%95%E8%A1%8C%E6%9D%8E%E5%96%BC%E9%81%AD%E6%A3%84%E7%BD%AE-%E4%BC%B0%E5%80%BC%E9%80%BE%E8%90%AC%E5%85%83-%E7%9B%AE%E6%93%8A%E6%B8%AF%E4%BA%BA%E6%8F%AD%E5%85%A7%E6%83%85",
+    "timestamp": "2026-12-30T10:19:23.144Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "的士司機粗魯卸行李｜運輸署：零容忍違規　營辦商與司機終止關係",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214615749532848128740652.png/kp7zJu8PmZjWetXxR0aDXA7HnK_2yvEyMMQlGjDEJRo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426889/%E5%AE%8B%E6%85%A7%E5%96%AC-%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3-%E6%85%B6%E5%8A%9F%E5%AE%B4%E5%90%91%E5%AD%94%E5%8A%89%E5%91%8A%E7%99%BD-%E5%9C%93%E6%95%8F%E5%AD%90%E6%9D%B1%E4%B9%9D22%E9%9B%86%E6%9C%AA%E8%AC%9B%E7%9A%84%E9%81%BA%E6%86%BE",
     "timestamp": "2026-12-30T03:33:34.615Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "劫殺大阪夫婦判死20年未伏法　日84歲死囚病逝　網民諷免費吃三餐",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214884828839677952189476.jpeg/B-DRbJCm8ih7nu4MFd14xktBTtzogyQDIQsQNSELEDU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427160/%E5%8A%AB%E6%AE%BA%E5%A4%A7%E9%98%AA%E5%A4%AB%E5%A9%A6%E5%88%A4%E6%AD%BB20%E5%B9%B4%E6%9C%AA%E4%BC%8F%E6%B3%95-%E6%97%A584%E6%AD%B2%E6%AD%BB%E5%9B%9A%E7%97%85%E9%80%9D-%E7%B6%B2%E6%B0%91%E8%AB%B7%E5%85%8D%E8%B2%BB%E5%90%83%E4%B8%89%E9%A4%90",
-    "timestamp": "2026-12-30T03:21:30.900Z",
     "strategy": ".content-card__main"
   }
 ];
