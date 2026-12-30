@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T10:58:59.599Z
+// Last updated: 2026-12-30T11:18:37.847Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美夫婦暴雪夜臨時改道　遇墮冰湖男女3分鐘救起　鄰居登門揭真相",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214908557846122496218053.png/-rL6fJemNuZYswPkIl8vFyBLEfgkw2vvP3WcOD91nDg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427169/%E7%BE%8E%E5%A4%AB%E5%A9%A6%E6%9A%B4%E9%9B%AA%E5%A4%9C%E8%87%A8%E6%99%82%E6%94%B9%E9%81%93-%E9%81%87%E5%A2%AE%E5%86%B0%E6%B9%96%E7%94%B7%E5%A5%B33%E5%88%86%E9%90%98%E6%95%91%E8%B5%B7-%E9%84%B0%E5%B1%85%E7%99%BB%E9%96%80%E6%8F%AD%E7%9C%9F%E7%9B%B8",
+    "timestamp": "2026-12-30T11:18:37.847Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國加州女司機開Tesla自動駕駛　公路飛馳呼呼大睡涉違規｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20201105/400995841487147008862975.jpeg/YH8Wb1Wk-rh-hcTilJb2PSoPdlUAsR_mpOYL4KTmC-A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60427234/%E7%9B%9B%E6%BB%99%E6%9D%8E%E6%A0%B9%E8%88%88750%E8%90%AC%E8%B3%BC%E6%97%BA%E8%A7%92%E5%85%88%E9%81%94%E8%88%96-%E4%BB%8A%E5%B9%B4%E5%9B%9B%E5%BA%A6%E8%B2%B7%E8%88%96-%E6%9C%80%E5%A3%9E%E6%99%82%E5%88%BB%E5%B7%B2%E9%81%8E%E5%8E%BB",
     "timestamp": "2026-12-30T03:59:08.048Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "啟德郵輪碼頭｜「港郵」獲批10年營運合約28年6月起租　引4項KPI",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20241012/921825456364195840675134.jpeg/SVVYGGnUn1vONrdhMeBOut8cnMLBqfIC5nEOTsNxDk4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427243/%E5%95%9F%E5%BE%B7%E9%83%B5%E8%BC%AA%E7%A2%BC%E9%A0%AD-%E6%B8%AF%E9%83%B5-%E7%8D%B2%E6%89%B910%E5%B9%B4%E7%87%9F%E9%81%8B%E5%90%88%E7%B4%8428%E5%B9%B46%E6%9C%88%E8%B5%B7%E7%A7%9F-%E5%BC%954%E9%A0%85kpi",
-    "timestamp": "2026-12-30T03:46:17.398Z",
     "strategy": ".content-card__main"
   }
 ];
