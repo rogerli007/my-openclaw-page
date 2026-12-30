@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T13:45:39.762Z
+// Last updated: 2026-12-30T13:59:04.783Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國海警三門艦編隊在台灣以東海域開展執法巡查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215061823552753664038925.jpeg/ZFRJRcoV4NsYqVT2lp3aAQgxbtpNYcEZJgBXTCYAV0w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60427511/%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A6%E4%B8%89%E9%96%80%E8%89%A6%E7%B7%A8%E9%9A%8A%E5%9C%A8%E5%8F%B0%E7%81%A3%E4%BB%A5%E6%9D%B1%E6%B5%B7%E5%9F%9F%E9%96%8B%E5%B1%95%E5%9F%B7%E6%B3%95%E5%B7%A1%E6%9F%A5",
+    "timestamp": "2026-12-30T13:59:04.783Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美東炸彈氣旋釀6死35萬戶停電　加州「大氣河流」恐引水災暴雪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214969631630954496715390.jpeg/7krsJ9CqSBBMEP_G_4kWpmz6Moeq8LxAJ_CQVCfwkFQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%97%9D%E6%96%87/60427377/%E9%95%B7%E9%9D%B4%E7%9A%87%E5%90%8E-%E6%A5%B5%E5%85%B7%E8%A6%96%E8%81%BD%E4%B9%8B%E5%A8%9B-%E8%AE%93%E6%88%91%E5%80%91%E4%B8%80%E5%90%8C%E5%9C%A8%E9%80%86%E5%A2%83%E4%B8%AD%E8%B8%A9%E5%87%BA%E8%8F%AF%E9%BA%97%E6%AD%A5%E4%BC%90-%E4%BD%95%E6%95%85",
     "timestamp": "2026-12-30T07:45:37.982Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意｜日本2027年收緊尿袋規定　最多帶2個、超過100Wh禁上機",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214954287453442048348091.jpeg/v0yU1i4j43CK_iiY9T7UVxNHTr5LHKqqRGsQl0RrEJc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60427293/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E6%94%B6%E7%B7%8A%E5%B0%BF%E8%A2%8B%E8%A6%8F%E5%AE%9A-%E6%9C%80%E5%A4%9A%E5%B8%B62%E5%80%8B-%E8%B6%85%E9%81%8E100wh%E7%A6%81%E4%B8%8A%E6%A9%9F",
-    "timestamp": "2026-12-30T07:20:09.921Z",
     "strategy": ".content-card__main"
   }
 ];
