@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T07:45:37.982Z
+// Last updated: 2026-12-30T07:59:02.142Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國泰CX584香港飛札幌航班中途轉降台北　 網傳涉緊急醫療事故",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214972632173121536856410.jpeg/oubGAm5fP6os-zFlhXQsjY7-Z1klK9h3G_HQ0xvx0NM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427389/%E5%9C%8B%E6%B3%B0cx584%E9%A6%99%E6%B8%AF%E9%A3%9B%E6%9C%AD%E5%B9%8C%E8%88%AA%E7%8F%AD%E4%B8%AD%E9%80%94%E8%BD%89%E9%99%8D%E5%8F%B0%E5%8C%97-%E7%B6%B2%E5%82%B3%E6%B6%89%E7%B7%8A%E6%80%A5%E9%86%AB%E7%99%82%E4%BA%8B%E6%95%85",
+    "timestamp": "2026-12-30T07:59:02.142Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "《長靴皇后》極具視聽之娛 讓我們一同在逆境中踩出華麗步伐|何故",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214698291443273728085276.jpeg/-vCsVN9tQpf3-z12CXppvijCqPFbZcpdNHqiNzR6ojc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427147/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%BB%91%E5%B7%A5-%E5%90%B3%E5%82%91%E8%8E%8A%E5%85%AC%E5%8F%B8%E7%A8%B1%E5%B0%8D%E8%88%87%E8%8A%99%E8%93%89%E6%B3%8C%E6%9D%91%E9%9B%86%E5%9C%98%E5%90%8C%E5%9C%B0%E5%9D%80%E4%B8%8D%E7%9F%A5%E6%83%85-%E5%B0%87%E6%90%AC%E9%9B%A2",
     "timestamp": "2026-12-30T01:20:27.749Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金正恩譴責美國攻擊古巴　惟仍對特朗普有「好感」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20251005/1051471603424038912980321.jpeg/LzQP6yWfDJsB8rL-fKpwMXnFSLADgLm-VFJrwVRSa8E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427146/%E9%87%91%E6%AD%A3%E6%81%A9%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E6%94%BB%E6%93%8A%E5%8F%A4%E5%B7%B4-%E6%83%9F%E4%BB%8D%E5%B0%8D%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%89-%E5%A5%BD%E6%84%9F",
-    "timestamp": "2026-12-30T00:56:09.870Z",
     "strategy": ".content-card__main"
   }
 ];
