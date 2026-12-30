@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T21:30:11.940Z
+// Last updated: 2026-12-30T21:45:11.914Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯2：0勝新特蘭　阿仙奴作客2：1贏富咸",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215176367709360128572460.jpeg/FoXjzQCHmcZ4p7iZZOHRNLPuf6binP3En0Ts9p9E7PY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427548/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-0%E5%8B%9D%E6%96%B0%E7%89%B9%E8%98%AD-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A22-1%E8%B4%8F%E5%AF%8C%E5%92%B8",
+    "timestamp": "2026-12-30T21:45:11.914Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊日注意｜北海道北部元旦將迎「數年一遇」暴雪　JR部份路線減班",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215089520236564480154608.jpeg/asUnjhB3QsgvqDu4M6QiFYD5XFoq-C5AlKA__pSgP_4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427530/%E7%B2%89%E5%B6%BA%E4%BD%8F%E5%AE%85%E5%96%AE%E4%BD%8D%E6%B7%AA%E5%9C%B0%E4%B8%8B%E7%AB%B9%E9%A4%A8-%E8%AD%A6%E6%AA%A23%E5%BC%B5%E9%9B%BB%E5%8B%95%E9%BA%BB%E9%9B%80%E6%9E%B1-16%E4%BA%BA%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-30T15:58:59.684Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "萬千星輝2026｜韋家雄爭視帝求支持　爆笑喊話要贏獎：畀我囂一次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215085147141967872503698.jpeg/zHfD5yyZStbrVJ6O1smBjMfBmCyWXIg7VWGPFnBhjxY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427526/%E8%90%AC%E5%8D%83%E6%98%9F%E8%BC%9D2026-%E9%9F%8B%E5%AE%B6%E9%9B%84%E7%88%AD%E8%A6%96%E5%B8%9D%E6%B1%82%E6%94%AF%E6%8C%81-%E7%88%86%E7%AC%91%E5%96%8A%E8%A9%B1%E8%A6%81%E8%B4%8F%E7%8D%8E-%E7%95%80%E6%88%91%E5%9B%82%E4%B8%80%E6%AC%A1",
-    "timestamp": "2026-12-30T15:45:11.321Z",
     "strategy": ".content-card__main"
   }
 ];
