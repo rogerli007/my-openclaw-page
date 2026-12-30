@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T00:34:00.673Z
+// Last updated: 2026-12-30T00:56:09.870Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金正恩譴責美國攻擊古巴　惟仍對特朗普有「好感」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20251005/1051471603424038912980321.jpeg/LzQP6yWfDJsB8rL-fKpwMXnFSLADgLm-VFJrwVRSa8E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427146/%E9%87%91%E6%AD%A3%E6%81%A9%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E6%94%BB%E6%93%8A%E5%8F%A4%E5%B7%B4-%E6%83%9F%E4%BB%8D%E5%B0%8D%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%89-%E5%A5%BD%E6%84%9F",
+    "timestamp": "2026-12-30T00:56:09.870Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "SpaceX申請部署月球通信衛星網絡　計劃發射605顆衛星",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555339442524160354769.jpeg/P85ravxAbmx-6_J_MYunxy8dqkU9JhHezaLTZc2i02U",
     "url": "https://www.hk01.com/01TV/60426060/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%8D%B2%E6%A2%81%E6%9C%9D%E5%81%89%E8%A6%AA%E6%8E%88%E9%8F%A1%E9%A0%AD%E6%8A%80%E5%B7%A7-%E7%A7%81%E4%B8%8B%E6%84%9B%E9%96%8B%E7%8E%A9%E7%AC%91%E5%BE%88%E8%A6%AA%E5%88%87",
     "timestamp": "2026-12-29T18:34:12.561Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁獲梁朝偉親授鏡頭技巧  私下愛開玩笑很親切",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213555339442524160354769.jpeg/P85ravxAbmx-6_J_MYunxy8dqkU9JhHezaLTZc2i02U",
-    "url": "https://www.hk01.com/01TV/60426060/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%8D%B2%E6%A2%81%E6%9C%9D%E5%81%89%E8%A6%AA%E6%8E%88%E9%8F%A1%E9%A0%AD%E6%8A%80%E5%B7%A7-%E7%A7%81%E4%B8%8B%E6%84%9B%E9%96%8B%E7%8E%A9%E7%AC%91%E5%BE%88%E8%A6%AA%E5%88%87",
-    "timestamp": "2026-12-29T18:21:39.448Z",
     "strategy": ".content-card__main"
   }
 ];
