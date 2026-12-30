@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T15:58:59.684Z
+// Last updated: 2026-12-30T16:20:17.083Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "華富邨重建｜華富北邨入伙　共1208個單位　供華安華樂居民遷入",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215087857073393664645031.jpeg/QSJ-OogQSx3j1zEspZLQ1-2BtTBL1SM2n0zChZ9MwoU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427529/%E8%8F%AF%E5%AF%8C%E9%82%A8%E9%87%8D%E5%BB%BA-%E8%8F%AF%E5%AF%8C%E5%8C%97%E9%82%A8%E5%85%A5%E4%BC%99-%E5%85%B11208%E5%80%8B%E5%96%AE%E4%BD%8D-%E4%BE%9B%E8%8F%AF%E5%AE%89%E8%8F%AF%E6%A8%82%E5%B1%85%E6%B0%91%E9%81%B7%E5%85%A5",
+    "timestamp": "2026-12-30T16:20:17.083Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "粉嶺住宅單位淪地下竹館　警檢3張電動麻雀枱　16人被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214978053617225728974061.png/EPOFxvpAaTR057h2e2g-uH7N5fDElvcGKGwUtShsFLU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427370/%E9%A6%99%E6%B8%AF%E6%A9%9F%E5%A0%B4%E9%A9%9A%E7%8F%BE4%E5%80%8B%E9%9B%BB%E5%8B%95%E8%A1%8C%E6%9D%8E%E5%96%BC%E9%81%AD%E6%A3%84%E7%BD%AE-%E4%BC%B0%E5%80%BC%E9%80%BE%E8%90%AC%E5%85%83-%E7%9B%AE%E6%93%8A%E6%B8%AF%E4%BA%BA%E6%8F%AD%E5%85%A7%E6%83%85",
     "timestamp": "2026-12-30T10:19:23.144Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "的士司機粗魯卸行李｜運輸署：零容忍違規　營辦商與司機終止關係",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214535246293241856087123.jpeg/cxdYmdsr-qrPRJ4H02gVBkMS_C9HkDXT_sj6oP7I-qA",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427454/%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%B2%97%E9%AD%AF%E5%8D%B8%E8%A1%8C%E6%9D%8E-%E9%81%8B%E8%BC%B8%E7%BD%B2-%E9%9B%B6%E5%AE%B9%E5%BF%8D%E9%81%95%E8%A6%8F-%E7%87%9F%E8%BE%A6%E5%95%86%E8%88%87%E5%8F%B8%E6%A9%9F%E7%B5%82%E6%AD%A2%E9%97%9C%E4%BF%82",
-    "timestamp": "2026-12-30T09:59:04.500Z",
     "strategy": ".content-card__main"
   }
 ];
