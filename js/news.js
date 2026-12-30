@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T05:20:14.448Z
+// Last updated: 2026-12-30T05:45:25.547Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港鐵九龍塘站現可疑行李　拆彈車拆開檢查　揭內藏兩個充電寶",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214921458401153024475068.jpeg/X9MGdyNomXfgLcT_lmH9s8x6TywP-BsGuXZdCrl2XQo?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427305/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E6%8B%86%E5%BD%88%E8%BB%8A%E6%8B%86%E9%96%8B%E6%AA%A2%E6%9F%A5-%E6%8F%AD%E5%85%A7%E8%97%8F%E5%85%A9%E5%80%8B%E5%85%85%E9%9B%BB%E5%AF%B6",
+    "timestamp": "2026-12-30T05:45:25.547Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛鵝山工傷｜死者家人到殮房認屍　神色凝重　黯然離開",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214363347479302144219543.jpeg/qFZD0etxoqZCB2Q70HwtYU_ko-L0GbUvcwXDLXMFwy0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%9C%8B%E9%9A%9B%E5%88%86%E6%9E%90/60427127/%E7%BE%8E%E5%9C%8B%E6%9C%89%E9%99%90%E6%89%93%E6%93%8A%E8%88%87%E6%96%B7%E4%BA%A4%E5%9B%9E%E6%87%89%E5%BE%8C-%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E9%82%84%E6%9C%89%E5%9B%9B%E5%A4%A7%E5%8A%87%E6%9C%AC",
     "timestamp": "2026-12-29T23:29:40.159Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兒欲成全母意跨代傳遺產　揭放棄繼承法律盲點！2億日圓險予姨舅",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214554775345958912759204.png/RTgk9LQm9KfA9Uxrh43HULe-VZ0c-zxBbwgxT28IMU8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60426777/%E5%85%92%E6%AC%B2%E6%88%90%E5%85%A8%E6%AF%8D%E6%84%8F%E8%B7%A8%E4%BB%A3%E5%82%B3%E9%81%BA%E7%94%A2-%E6%8F%AD%E6%94%BE%E6%A3%84%E7%B9%BC%E6%89%BF%E6%B3%95%E5%BE%8B%E7%9B%B2%E9%BB%9E-2%E5%84%84%E6%97%A5%E5%9C%93%E9%9A%AA%E4%BA%88%E5%A7%A8%E8%88%85",
-    "timestamp": "2026-12-29T23:18:36.344Z",
     "strategy": ".content-card__main"
   }
 ];
