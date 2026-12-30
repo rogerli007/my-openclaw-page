@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T08:59:02.214Z
+// Last updated: 2026-12-30T09:20:21.947Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "WTT2026獎金榜王楚欽十入不入　孫穎莎排第二國乒男將無人入圍",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214975449487118336381946.jpeg/vRPMX85R2G65x8cxJL4tL698fMlCv2bZVHklG1R5JRs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427343/wtt2026%E7%8D%8E%E9%87%91%E6%A6%9C%E7%8E%8B%E6%A5%9A%E6%AC%BD%E5%8D%81%E5%85%A5%E4%B8%8D%E5%85%A5-%E5%AD%AB%E7%A9%8E%E8%8E%8E%E6%8E%92%E7%AC%AC%E4%BA%8C%E5%9C%8B%E4%B9%92%E7%94%B7%E5%B0%87%E7%84%A1%E4%BA%BA%E5%85%A5%E5%9C%8D",
+    "timestamp": "2026-12-30T09:20:21.947Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "致敬保時捷儀表盤!Singer推Sayyid極簡鈦金屬特別版腕錶 全球15枚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214627305272381440357096.jpeg/aOGwPq4Y5pgLSK_F6K3_prc9eB92zxIPZlKdJmZSnSY?v=w1920",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60426941/%E6%9C%89%E7%89%87-%E7%9A%84%E5%93%A5%E8%BC%89%E5%A9%A6%E4%BA%BA%E5%8E%BB%E6%AE%AF%E5%84%80%E9%A4%A8%E6%8A%B1%E6%80%A8%E6%94%B9%E9%81%93-%E5%BE%97%E7%9F%A5%E5%A5%B937%E6%AD%B2%E5%AD%90%E6%98%A8%E7%8C%9D%E9%80%9D%E6%84%A7%E7%96%9A%E8%90%BD%E6%B7%9A",
     "timestamp": "2026-12-30T02:35:47.678Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "台灣2架駐美F-16戰機跑道滑行相撞　現場發生大火傳出濃煙｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214882587990822912406725.jpeg/5u_K-N0WGP4ZtCzHr2dFui2gPnDvcndjCTHsRwkx7Ec?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427150/%E5%8F%B0%E7%81%A32%E6%9E%B6%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E8%B7%91%E9%81%93%E6%BB%91%E8%A1%8C%E7%9B%B8%E6%92%9E-%E7%8F%BE%E5%A0%B4%E7%99%BC%E7%94%9F%E5%A4%A7%E7%81%AB%E5%82%B3%E5%87%BA%E6%BF%83%E7%85%99-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-30T02:22:39.374Z",
     "strategy": ".content-card__main"
   }
 ];
