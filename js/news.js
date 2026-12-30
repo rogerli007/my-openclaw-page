@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T11:18:37.847Z
+// Last updated: 2026-12-30T11:29:30.151Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "《哈利波特》HBO劇集版片場設真學校　330名童星邊拍攝邊上課",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215010117905289216698453.jpeg/_eayKJ7-TibSqAliNbBnX9CLxrqor9KWmIaGMJiGhjA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60427489/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-hbo%E5%8A%87%E9%9B%86%E7%89%88%E7%89%87%E5%A0%B4%E8%A8%AD%E7%9C%9F%E5%AD%B8%E6%A0%A1-330%E5%90%8D%E7%AB%A5%E6%98%9F%E9%82%8A%E6%8B%8D%E6%94%9D%E9%82%8A%E4%B8%8A%E8%AA%B2",
+    "timestamp": "2026-12-30T11:29:30.151Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美夫婦暴雪夜臨時改道　遇墮冰湖男女3分鐘救起　鄰居登門揭真相",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214907753542193152465873.png/wHXYUnf59MP9X3-2engsr3Hqfu1ZLBgJONrajjja2o4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427201/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%9C%89%E5%A4%A7%E5%BB%88%E6%8B%86%E5%8D%B8%E6%99%82%E7%AA%81-%E5%80%92%E5%90%91%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF-%E9%9A%AA%E7%A0%B8%E5%90%91%E8%BB%8A%E8%BC%9B%E5%8F%8A%E8%B7%AF%E4%BA%BA-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-30T04:32:40.267Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "盛滙李根興750萬購旺角先達舖　今年四度買舖　最壞時刻已過去？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20201105/400995841487147008862975.jpeg/YH8Wb1Wk-rh-hcTilJb2PSoPdlUAsR_mpOYL4KTmC-A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60427234/%E7%9B%9B%E6%BB%99%E6%9D%8E%E6%A0%B9%E8%88%88750%E8%90%AC%E8%B3%BC%E6%97%BA%E8%A7%92%E5%85%88%E9%81%94%E8%88%96-%E4%BB%8A%E5%B9%B4%E5%9B%9B%E5%BA%A6%E8%B2%B7%E8%88%96-%E6%9C%80%E5%A3%9E%E6%99%82%E5%88%BB%E5%B7%B2%E9%81%8E%E5%8E%BB",
-    "timestamp": "2026-12-30T03:59:08.048Z",
     "strategy": ".content-card__main"
   }
 ];
