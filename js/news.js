@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T13:30:19.039Z
+// Last updated: 2026-12-30T13:45:39.762Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美東炸彈氣旋釀6死35萬戶停電　加州「大氣河流」恐引水災暴雪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215058224709898240859012.jpeg/ph6_jApCLJ1vqZdVmQgWieQJW9ebLiRrJefRsCXn0bA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427503/%E7%BE%8E%E6%9D%B1%E7%82%B8%E5%BD%88%E6%B0%A3%E6%97%8B%E9%87%806%E6%AD%BB35%E8%90%AC%E6%88%B6%E5%81%9C%E9%9B%BB-%E5%8A%A0%E5%B7%9E-%E5%A4%A7%E6%B0%A3%E6%B2%B3%E6%B5%81-%E6%81%90%E5%BC%95%E6%B0%B4%E7%81%BD%E6%9A%B4%E9%9B%AA",
+    "timestamp": "2026-12-30T13:45:39.762Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "海關截往上海遠洋船貨櫃　檢$5100萬走私電子零件熱敏電阻",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214954287453442048348091.jpeg/v0yU1i4j43CK_iiY9T7UVxNHTr5LHKqqRGsQl0RrEJc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60427293/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E6%94%B6%E7%B7%8A%E5%B0%BF%E8%A2%8B%E8%A6%8F%E5%AE%9A-%E6%9C%80%E5%A4%9A%E5%B8%B62%E5%80%8B-%E8%B6%85%E9%81%8E100wh%E7%A6%81%E4%B8%8A%E6%A9%9F",
     "timestamp": "2026-12-30T07:20:09.921Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "秀茂坪七旬翁疑橫過馬路遭的士撞飛　留醫4日終告不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213412955345915904620857.jpeg/NFafF2krxZ5hTZQmtKX6DEs8F2My7p4AExDgzBMQ4Mw",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427331/%E7%A7%80%E8%8C%82%E5%9D%AA%E4%B8%83%E6%97%AC%E7%BF%81%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%9A%84%E5%A3%AB%E6%92%9E%E9%A3%9B-%E7%95%99%E9%86%AB4%E6%97%A5%E7%B5%82%E5%91%8A%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2026-12-30T06:53:00.299Z",
     "strategy": ".content-card__main"
   }
 ];
