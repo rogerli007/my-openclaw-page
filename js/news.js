@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T16:20:17.083Z
+// Last updated: 2026-12-30T16:45:38.575Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國公布反間諜法實施條例　納入利用AI及無人機等犯罪行為",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261104/1194712708566487040463570.jpeg/aN4VHYk_w9vEX7KePGViQGNz4xzTXebwN56RAzeekQM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427534/%E4%B8%AD%E5%9C%8B%E5%85%AC%E5%B8%83%E5%8F%8D%E9%96%93%E8%AB%9C%E6%B3%95%E5%AF%A6%E6%96%BD%E6%A2%9D%E4%BE%8B-%E7%B4%8D%E5%85%A5%E5%88%A9%E7%94%A8ai%E5%8F%8A%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AD%89%E7%8A%AF%E7%BD%AA%E8%A1%8C%E7%82%BA",
+    "timestamp": "2026-12-30T16:45:38.575Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "華富邨重建｜華富北邨入伙　共1208個單位　供華安華樂居民遷入",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214994689678118912271540.jpeg/9zOY4EYwoBaBDh-Ln9vcSkw8a59KRGhvPyHdkj8h3ZI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427443/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E5%B7%9E%E5%A5%B3%E5%8F%B8%E6%A9%9F%E9%96%8Btesla%E8%87%AA%E5%8B%95%E9%A7%95%E9%A7%9B-%E5%85%AC%E8%B7%AF%E9%A3%9B%E9%A6%B3%E5%91%BC%E5%91%BC%E5%A4%A7%E7%9D%A1%E6%B6%89%E9%81%95%E8%A6%8F-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-30T10:58:59.599Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "香港機場驚現4個電動行李喼遭棄置　估值逾萬元！目擊港人揭內情",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214978053617225728974061.png/EPOFxvpAaTR057h2e2g-uH7N5fDElvcGKGwUtShsFLU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427370/%E9%A6%99%E6%B8%AF%E6%A9%9F%E5%A0%B4%E9%A9%9A%E7%8F%BE4%E5%80%8B%E9%9B%BB%E5%8B%95%E8%A1%8C%E6%9D%8E%E5%96%BC%E9%81%AD%E6%A3%84%E7%BD%AE-%E4%BC%B0%E5%80%BC%E9%80%BE%E8%90%AC%E5%85%83-%E7%9B%AE%E6%93%8A%E6%B8%AF%E4%BA%BA%E6%8F%AD%E5%85%A7%E6%83%85",
-    "timestamp": "2026-12-30T10:19:23.144Z",
     "strategy": ".content-card__main"
   }
 ];
