@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T03:21:30.900Z
+// Last updated: 2026-12-30T03:33:34.615Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "宋慧喬《夢響年代》慶功宴向孔劉告白　圓敏子東九22集未講的遺憾",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214615749532848128740652.png/kp7zJu8PmZjWetXxR0aDXA7HnK_2yvEyMMQlGjDEJRo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426889/%E5%AE%8B%E6%85%A7%E5%96%AC-%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3-%E6%85%B6%E5%8A%9F%E5%AE%B4%E5%90%91%E5%AD%94%E5%8A%89%E5%91%8A%E7%99%BD-%E5%9C%93%E6%95%8F%E5%AD%90%E6%9D%B1%E4%B9%9D22%E9%9B%86%E6%9C%AA%E8%AC%9B%E7%9A%84%E9%81%BA%E6%86%BE",
+    "timestamp": "2026-12-30T03:33:34.615Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劫殺大阪夫婦判死20年未伏法　日84歲死囚病逝　網民諷免費吃三餐",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-29T20:45:08.401Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Google遭黑客入侵　2款Gemini模型程式碼被盜　英媒：FBI介入調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-29T20:30:22.381Z",
     "strategy": ".content-card__main"
   }
 ];
