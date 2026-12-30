@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T13:18:49.489Z
+// Last updated: 2026-12-30T13:30:19.039Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "海關截往上海遠洋船貨櫃　檢$5100萬走私電子零件熱敏電阻",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215055311543472128859603.jpeg/JX5TFf0QiWdprokUx6QZ6WN3mZe9kaYcP0Wcoz9FnKM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427506/%E6%B5%B7%E9%97%9C%E6%88%AA%E5%BE%80%E4%B8%8A%E6%B5%B7%E9%81%A0%E6%B4%8B%E8%88%B9%E8%B2%A8%E6%AB%83-%E6%AA%A2-5100%E8%90%AC%E8%B5%B0%E7%A7%81%E9%9B%BB%E5%AD%90%E9%9B%B6%E4%BB%B6%E7%86%B1%E6%95%8F%E9%9B%BB%E9%98%BB",
+    "timestamp": "2026-12-30T13:30:19.039Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "莫文蔚新歌《42》登港台英文榜　與LISA並列感榮幸預告明年推新作",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213412955345915904620857.jpeg/NFafF2krxZ5hTZQmtKX6DEs8F2My7p4AExDgzBMQ4Mw",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427331/%E7%A7%80%E8%8C%82%E5%9D%AA%E4%B8%83%E6%97%AC%E7%BF%81%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%9A%84%E5%A3%AB%E6%92%9E%E9%A3%9B-%E7%95%99%E9%86%AB4%E6%97%A5%E7%B5%82%E5%91%8A%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-30T06:53:00.299Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "買演唱會飛收座位調整假短訊 疑冒Ticketflap精準詐騙！附3招防騙",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214944717943345152758640.jpeg/tS9lMO-ngNfYwbCU0aT7LSyitA2jvQTAbU5r4W1Oa-E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60427309/%E8%B2%B7%E6%BC%94%E5%94%B1%E6%9C%83%E9%A3%9B%E6%94%B6%E5%BA%A7%E4%BD%8D%E8%AA%BF%E6%95%B4%E5%81%87%E7%9F%AD%E8%A8%8A-%E7%96%91%E5%86%92ticketflap%E7%B2%BE%E6%BA%96%E8%A9%90%E9%A8%99-%E9%99%843%E6%8B%9B%E9%98%B2%E9%A8%99",
-    "timestamp": "2026-12-30T06:25:51.288Z",
     "strategy": ".content-card__main"
   }
 ];
