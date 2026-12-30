@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T10:19:23.144Z
+// Last updated: 2026-12-30T10:58:59.599Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國加州女司機開Tesla自動駕駛　公路飛馳呼呼大睡涉違規｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214994689678118912271540.jpeg/9zOY4EYwoBaBDh-Ln9vcSkw8a59KRGhvPyHdkj8h3ZI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427443/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E5%B7%9E%E5%A5%B3%E5%8F%B8%E6%A9%9F%E9%96%8Btesla%E8%87%AA%E5%8B%95%E9%A7%95%E9%A7%9B-%E5%85%AC%E8%B7%AF%E9%A3%9B%E9%A6%B3%E5%91%BC%E5%91%BC%E5%A4%A7%E7%9D%A1%E6%B6%89%E9%81%95%E8%A6%8F-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-30T10:58:59.599Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "香港機場驚現4個電動行李喼遭棄置　估值逾萬元！目擊港人揭內情",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20241012/921825456364195840675134.jpeg/SVVYGGnUn1vONrdhMeBOut8cnMLBqfIC5nEOTsNxDk4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427243/%E5%95%9F%E5%BE%B7%E9%83%B5%E8%BC%AA%E7%A2%BC%E9%A0%AD-%E6%B8%AF%E9%83%B5-%E7%8D%B2%E6%89%B910%E5%B9%B4%E7%87%9F%E9%81%8B%E5%90%88%E7%B4%8428%E5%B9%B46%E6%9C%88%E8%B5%B7%E7%A7%9F-%E5%BC%954%E9%A0%85kpi",
     "timestamp": "2026-12-30T03:46:17.398Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "宋慧喬《夢響年代》慶功宴向孔劉告白　圓敏子東九22集未講的遺憾",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214615749532848128740652.png/kp7zJu8PmZjWetXxR0aDXA7HnK_2yvEyMMQlGjDEJRo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60426889/%E5%AE%8B%E6%85%A7%E5%96%AC-%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3-%E6%85%B6%E5%8A%9F%E5%AE%B4%E5%90%91%E5%AD%94%E5%8A%89%E5%91%8A%E7%99%BD-%E5%9C%93%E6%95%8F%E5%AD%90%E6%9D%B1%E4%B9%9D22%E9%9B%86%E6%9C%AA%E8%AC%9B%E7%9A%84%E9%81%BA%E6%86%BE",
-    "timestamp": "2026-12-30T03:33:34.615Z",
     "strategy": ".content-card__main"
   }
 ];
