@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T06:25:51.288Z
+// Last updated: 2026-12-30T06:53:00.299Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "秀茂坪七旬翁疑橫過馬路遭的士撞飛　留醫4日終告不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213412955345915904620857.jpeg/NFafF2krxZ5hTZQmtKX6DEs8F2My7p4AExDgzBMQ4Mw",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427331/%E7%A7%80%E8%8C%82%E5%9D%AA%E4%B8%83%E6%97%AC%E7%BF%81%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%9A%84%E5%A3%AB%E6%92%9E%E9%A3%9B-%E7%95%99%E9%86%AB4%E6%97%A5%E7%B5%82%E5%91%8A%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-30T06:53:00.299Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "買演唱會飛收座位調整假短訊 疑冒Ticketflap精準詐騙！附3招防騙",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212358661771366400951832.jpeg/IVfpBaHebULjHj5d7rXlwrjrdPgO3SUnopQ1PqKUNT4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424655/17%E5%80%8B%E6%9C%88%E5%A5%B3%E5%AC%B0%E7%84%A1%E6%95%85%E4%B8%8B%E9%AB%94%E5%87%BA%E8%A1%80-%E5%AE%B6%E9%95%B7%E4%BB%A5%E7%82%BA%E6%80%A7%E6%97%A9%E7%86%9F-%E9%86%AB%E6%AA%A2%E5%BE%8C%E7%B1%B2%E5%8B%BF%E5%BF%BD%E7%95%A51%E9%97%9C%E9%8D%B5",
     "timestamp": "2026-12-29T23:58:58.583Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "戴耀明爆一線藝人內地接job真實價錢：我哋呢啲頂盡得五萬！",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214705450314895360658437.jpeg/vk1Qgw0YJ1TeYXC5RkecaOcuXcWzf2kfULaYm2q2mJs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427024/%E6%88%B4%E8%80%80%E6%98%8E%E7%88%86%E4%B8%80%E7%B7%9A%E8%97%9D%E4%BA%BA%E5%85%A7%E5%9C%B0%E6%8E%A5job%E7%9C%9F%E5%AF%A6%E5%83%B9%E9%8C%A2-%E6%88%91%E5%93%8B%E5%91%A2%E5%95%B2%E9%A0%82%E7%9B%A1%E5%BE%97%E4%BA%94%E8%90%AC",
-    "timestamp": "2026-12-29T23:45:50.644Z",
     "strategy": ".content-card__main"
   }
 ];
