@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T06:53:00.299Z
+// Last updated: 2026-12-30T07:20:09.921Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊日注意｜日本2027年收緊尿袋規定　最多帶2個、超過100Wh禁上機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214954287453442048348091.jpeg/v0yU1i4j43CK_iiY9T7UVxNHTr5LHKqqRGsQl0RrEJc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60427293/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E6%94%B6%E7%B7%8A%E5%B0%BF%E8%A2%8B%E8%A6%8F%E5%AE%9A-%E6%9C%80%E5%A4%9A%E5%B8%B62%E5%80%8B-%E8%B6%85%E9%81%8E100wh%E7%A6%81%E4%B8%8A%E6%A9%9F",
+    "timestamp": "2026-12-30T07:20:09.921Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "秀茂坪七旬翁疑橫過馬路遭的士撞飛　留醫4日終告不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212828597120143360642935.jpeg/e1-6lizpgln25tjNvJLI2zmLMNCQ3-bniPzUdoj81HY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427140/spacex%E7%94%B3%E8%AB%8B%E9%83%A8%E7%BD%B2%E6%9C%88%E7%90%83%E9%80%9A%E4%BF%A1%E8%A1%9B%E6%98%9F%E7%B6%B2%E7%B5%A1-%E8%A8%88%E5%8A%83%E7%99%BC%E5%B0%84605%E9%A1%86%E8%A1%9B%E6%98%9F",
     "timestamp": "2026-12-30T00:34:00.673Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "17個月女嬰無故下體出血　家長以為性早熟　醫檢後籲勿忽略1關鍵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212358661771366400951832.jpeg/IVfpBaHebULjHj5d7rXlwrjrdPgO3SUnopQ1PqKUNT4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424655/17%E5%80%8B%E6%9C%88%E5%A5%B3%E5%AC%B0%E7%84%A1%E6%95%85%E4%B8%8B%E9%AB%94%E5%87%BA%E8%A1%80-%E5%AE%B6%E9%95%B7%E4%BB%A5%E7%82%BA%E6%80%A7%E6%97%A9%E7%86%9F-%E9%86%AB%E6%AA%A2%E5%BE%8C%E7%B1%B2%E5%8B%BF%E5%BF%BD%E7%95%A51%E9%97%9C%E9%8D%B5",
-    "timestamp": "2026-12-29T23:58:58.583Z",
     "strategy": ".content-card__main"
   }
 ];
