@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T14:20:16.075Z
+// Last updated: 2026-12-30T14:31:41.913Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普與普京通話談俄烏換俘　稱強烈感受到俄方有意結束戰爭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261127/1202918731638902784829761.jpeg/C_edS7LTUUqxqZeJXQnQTm4TQlsY9ZssUOmDp1Dpg6c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427513/%E7%89%B9%E6%9C%97%E6%99%AE%E8%88%87%E6%99%AE%E4%BA%AC%E9%80%9A%E8%A9%B1%E8%AB%87%E4%BF%84%E7%83%8F%E6%8F%9B%E4%BF%98-%E7%A8%B1%E5%BC%B7%E7%83%88%E6%84%9F%E5%8F%97%E5%88%B0%E4%BF%84%E6%96%B9%E6%9C%89%E6%84%8F%E7%B5%90%E6%9D%9F%E6%88%B0%E7%88%AD",
+    "timestamp": "2026-12-30T14:31:41.913Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "瑛太罹「椎動脈剝離」出院報平安　感謝松本潤出聲提醒救命恩情",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214958379898769408780456.jpeg/tVO7Wu3hs7wqB4sXAQcJAA3hu2JTpHJMUYGj71GBo-8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427347/%E9%99%B3%E6%AC%A3%E5%81%A5%E5%85%AB%E5%B9%B4%E5%86%8D%E8%B8%8F%E5%80%8B%E5%94%B1%E8%88%9E%E5%8F%B0-%E8%83%A1%E6%A5%93%E8%A8%B1%E5%86%A0%E6%96%87%E9%BB%83%E7%99%BE%E9%B3%B4%E8%82%A5%E5%AA%BD%E7%AD%89%E6%98%9F%E7%B4%9A%E5%A5%BD%E5%8F%8B%E6%92%90%E5%A0%B4",
     "timestamp": "2026-12-30T08:22:22.735Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國泰CX584香港飛札幌航班中途轉降台北　 網傳涉緊急醫療事故",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214972632173121536856410.jpeg/oubGAm5fP6os-zFlhXQsjY7-Z1klK9h3G_HQ0xvx0NM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427389/%E5%9C%8B%E6%B3%B0cx584%E9%A6%99%E6%B8%AF%E9%A3%9B%E6%9C%AD%E5%B9%8C%E8%88%AA%E7%8F%AD%E4%B8%AD%E9%80%94%E8%BD%89%E9%99%8D%E5%8F%B0%E5%8C%97-%E7%B6%B2%E5%82%B3%E6%B6%89%E7%B7%8A%E6%80%A5%E9%86%AB%E7%99%82%E4%BA%8B%E6%95%85",
-    "timestamp": "2026-12-30T07:59:02.142Z",
     "strategy": ".content-card__main"
   }
 ];
