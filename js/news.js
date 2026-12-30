@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T04:32:40.267Z
+// Last updated: 2026-12-30T04:45:35.023Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214924359030804480842309.jpeg/23bfvdSshulHyvM5IFqroba_8eYxofGn92X4iPdl-Ig?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60427187/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8%E4%BA%A4%E9%80%9A%E5%B0%81%E8%B7%AF%E5%AE%89%E6%8E%922027-%E6%B8%AF%E9%90%B5%E9%80%9A%E5%AE%B5-%E5%B7%B4%E5%A3%AB%E6%9C%8D%E5%8B%99-%E6%B7%B1%E5%9C%B3%E5%8F%A3%E5%B2%B8%E9%96%8B%E6%94%BE%E6%99%82%E9%96%93",
+    "timestamp": "2026-12-30T04:45:35.023Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "土耳其有大廈拆卸時突「倒向高速公路」　險砸向車輛及路人｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214643088773877760621385.jpeg/VSqAzd6qb3deK7_2J8ZTF8-Tx1FeX1EUCCdBxAgnQcQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60426956/%E4%BD%95%E4%BE%9D%E5%A9%B7%E6%B7%B1%E5%9C%B3%E6%BB%91%E9%9B%AA%E4%BD%8F%E6%96%B0%E9%96%8B%E4%BA%94%E6%98%9F%E9%85%92%E5%BA%97%E7%9B%B4%E9%80%9A%E9%9B%AA%E5%A0%B4-%E6%9B%AC%E5%90%8D%E7%89%8C%E8%A3%9D%E5%82%99%E9%80%BE%E4%BA%94%E5%8D%83%E8%9A%8A%E9%9B%AA%E9%9D%B4",
     "timestamp": "2026-12-29T22:45:11.157Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜天文台：今日最高22度　除夕日間溫暖　周日跌至13度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214817077626408960741530.jpeg/w2aW3jkEsowQFa_G3mC7bF2kmmwxdE4hh1bDkIdWw5A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427118/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E4%BB%8A%E6%97%A5%E6%9C%80%E9%AB%9822%E5%BA%A6-%E9%99%A4%E5%A4%95%E6%97%A5%E9%96%93%E6%BA%AB%E6%9A%96-%E5%91%A8%E6%97%A5%E8%B7%8C%E8%87%B313%E5%BA%A6",
-    "timestamp": "2026-12-29T21:58:56.690Z",
     "strategy": ".content-card__main"
   }
 ];
