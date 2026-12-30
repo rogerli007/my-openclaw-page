@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T12:49:09.994Z
+// Last updated: 2026-12-30T13:18:49.489Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "莫文蔚新歌《42》登港台英文榜　與LISA並列感榮幸預告明年推新作",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214960755372199936649207.jpeg/0-J3N3e2V55m6QJsRn_OhcN2-Dsx9ZUO2yEHstshB7I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427353/%E8%8E%AB%E6%96%87%E8%94%9A%E6%96%B0%E6%AD%8C-42-%E7%99%BB%E6%B8%AF%E5%8F%B0%E8%8B%B1%E6%96%87%E6%A6%9C-%E8%88%87lisa%E4%B8%A6%E5%88%97%E6%84%9F%E6%A6%AE%E5%B9%B8%E9%A0%90%E5%91%8A%E6%98%8E%E5%B9%B4%E6%8E%A8%E6%96%B0%E4%BD%9C",
+    "timestamp": "2026-12-30T13:18:49.489Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "央視跨年晚會公布港星陣容　甄子丹領軍王祖藍李若彤何超蓮齊聚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214944717943345152758640.jpeg/tS9lMO-ngNfYwbCU0aT7LSyitA2jvQTAbU5r4W1Oa-E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60427309/%E8%B2%B7%E6%BC%94%E5%94%B1%E6%9C%83%E9%A3%9B%E6%94%B6%E5%BA%A7%E4%BD%8D%E8%AA%BF%E6%95%B4%E5%81%87%E7%9F%AD%E8%A8%8A-%E7%96%91%E5%86%92ticketflap%E7%B2%BE%E6%BA%96%E8%A9%90%E9%A8%99-%E9%99%843%E6%8B%9B%E9%98%B2%E9%A8%99",
     "timestamp": "2026-12-30T06:25:51.288Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港鐵九龍塘站現可疑行李　拆彈車拆開檢查　揭內藏兩個充電寶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214921458401153024475068.jpeg/X9MGdyNomXfgLcT_lmH9s8x6TywP-BsGuXZdCrl2XQo?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427305/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E6%8B%86%E5%BD%88%E8%BB%8A%E6%8B%86%E9%96%8B%E6%AA%A2%E6%9F%A5-%E6%8F%AD%E5%85%A7%E8%97%8F%E5%85%A9%E5%80%8B%E5%85%85%E9%9B%BB%E5%AF%B6",
-    "timestamp": "2026-12-30T05:45:25.547Z",
     "strategy": ".content-card__main"
   }
 ];
