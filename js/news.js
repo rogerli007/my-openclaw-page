@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T19:17:53.647Z
+// Last updated: 2026-12-30T19:29:48.127Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飛鵝山工傷｜吳傑莊與被捕者王丁本任同公司董事　據悉曾組飯局",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231228/817031130757992448653724.jpeg/BnFX_MeGsrD4B-pzTkDoBMKW7QdZTID3ca_ezHGv3sw?v=w1920",
+    "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427531/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%90%B3%E5%82%91%E8%8E%8A%E8%88%87%E8%A2%AB%E6%8D%95%E8%80%85%E7%8E%8B%E4%B8%81%E6%9C%AC%E4%BB%BB%E5%90%8C%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B-%E6%93%9A%E6%82%89%E6%9B%BE%E7%B5%84%E9%A3%AF%E5%B1%80",
+    "timestamp": "2026-12-30T19:29:48.127Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁揭婚姻破裂內情：欠缺信任加上男方花弗離婚",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215061823552753664038925.jpeg/ZFRJRcoV4NsYqVT2lp3aAQgxbtpNYcEZJgBXTCYAV0w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60427511/%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A6%E4%B8%89%E9%96%80%E8%89%A6%E7%B7%A8%E9%9A%8A%E5%9C%A8%E5%8F%B0%E7%81%A3%E4%BB%A5%E6%9D%B1%E6%B5%B7%E5%9F%9F%E9%96%8B%E5%B1%95%E5%9F%B7%E6%B3%95%E5%B7%A1%E6%9F%A5",
     "timestamp": "2026-12-30T13:59:04.783Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美東炸彈氣旋釀6死35萬戶停電　加州「大氣河流」恐引水災暴雪",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215058224709898240859012.jpeg/ph6_jApCLJ1vqZdVmQgWieQJW9ebLiRrJefRsCXn0bA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427503/%E7%BE%8E%E6%9D%B1%E7%82%B8%E5%BD%88%E6%B0%A3%E6%97%8B%E9%87%806%E6%AD%BB35%E8%90%AC%E6%88%B6%E5%81%9C%E9%9B%BB-%E5%8A%A0%E5%B7%9E-%E5%A4%A7%E6%B0%A3%E6%B2%B3%E6%B5%81-%E6%81%90%E5%BC%95%E6%B0%B4%E7%81%BD%E6%9A%B4%E9%9B%AA",
-    "timestamp": "2026-12-30T13:45:39.762Z",
     "strategy": ".content-card__main"
   }
 ];
