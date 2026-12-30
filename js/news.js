@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T03:33:34.615Z
+// Last updated: 2026-12-30T03:46:17.398Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "啟德郵輪碼頭｜「港郵」獲批10年營運合約28年6月起租　引4項KPI",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20241012/921825456364195840675134.jpeg/SVVYGGnUn1vONrdhMeBOut8cnMLBqfIC5nEOTsNxDk4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427243/%E5%95%9F%E5%BE%B7%E9%83%B5%E8%BC%AA%E7%A2%BC%E9%A0%AD-%E6%B8%AF%E9%83%B5-%E7%8D%B2%E6%89%B910%E5%B9%B4%E7%87%9F%E9%81%8B%E5%90%88%E7%B4%8428%E5%B9%B46%E6%9C%88%E8%B5%B7%E7%A7%9F-%E5%BC%954%E9%A0%85kpi",
+    "timestamp": "2026-12-30T03:46:17.398Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "宋慧喬《夢響年代》慶功宴向孔劉告白　圓敏子東九22集未講的遺憾",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-29T20:58:59.822Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Google遭黑客入侵　2款Gemini模型程式碼被盜　英媒：FBI介入調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214794325733412864254831.jpeg/TNwUXOGI88EEO4WWA9M6LZQFliID0zOiHGTTNhxk0zY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427129/google%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-2%E6%AC%BEgemini%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C-%E8%8B%B1%E5%AA%92-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-29T20:45:08.401Z",
     "strategy": ".content-card__main"
   }
 ];
