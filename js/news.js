@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T09:45:09.977Z
+// Last updated: 2026-12-30T09:59:04.500Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "的士司機粗魯卸行李｜運輸署：零容忍違規　營辦商與司機終止關係",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214535246293241856087123.jpeg/cxdYmdsr-qrPRJ4H02gVBkMS_C9HkDXT_sj6oP7I-qA",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427454/%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%B2%97%E9%AD%AF%E5%8D%B8%E8%A1%8C%E6%9D%8E-%E9%81%8B%E8%BC%B8%E7%BD%B2-%E9%9B%B6%E5%AE%B9%E5%BF%8D%E9%81%95%E8%A6%8F-%E7%87%9F%E8%BE%A6%E5%95%86%E8%88%87%E5%8F%B8%E6%A9%9F%E7%B5%82%E6%AD%A2%E9%97%9C%E4%BF%82",
+    "timestamp": "2026-12-30T09:59:04.500Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2026全球百大帥哥比寧咸高踞第3　8足球員上榜51歲碧咸再入圍",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214884828839677952189476.jpeg/B-DRbJCm8ih7nu4MFd14xktBTtzogyQDIQsQNSELEDU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427160/%E5%8A%AB%E6%AE%BA%E5%A4%A7%E9%98%AA%E5%A4%AB%E5%A9%A6%E5%88%A4%E6%AD%BB20%E5%B9%B4%E6%9C%AA%E4%BC%8F%E6%B3%95-%E6%97%A584%E6%AD%B2%E6%AD%BB%E5%9B%9A%E7%97%85%E9%80%9D-%E7%B6%B2%E6%B0%91%E8%AB%B7%E5%85%8D%E8%B2%BB%E5%90%83%E4%B8%89%E9%A4%90",
     "timestamp": "2026-12-30T03:21:30.900Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "滙豐據報追討逾2億美元內房債　綠地香港及旭輝遭提清盤",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260804/1161338776279060480017864.jpeg/17zKqOcgUQ1uzdRCozCctWqmR61AS5zrX33d21993ds?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427193/%E6%BB%99%E8%B1%90%E6%93%9A%E5%A0%B1%E8%BF%BD%E8%A8%8E%E9%80%BE2%E5%84%84%E7%BE%8E%E5%85%83%E5%85%A7%E6%88%BF%E5%82%B5-%E7%B6%A0%E5%9C%B0%E9%A6%99%E6%B8%AF%E5%8F%8A%E6%97%AD%E8%BC%9D%E9%81%AD%E6%8F%90%E6%B8%85%E7%9B%A4",
-    "timestamp": "2026-12-30T02:59:23.158Z",
     "strategy": ".content-card__main"
   }
 ];
