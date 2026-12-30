@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T17:45:27.645Z
+// Last updated: 2026-12-30T17:58:54.054Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "車Cam｜元朗單車友捱撞　剷私家車車頂雙腳落地　網民：身手靈活",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215121212405977088023689.jpeg/Krr5fWq4K8CvIeScuFTAQyGRcGluK05ungBztJ4Ac7Q",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427538/%E8%BB%8Acam-%E5%85%83%E6%9C%97%E5%96%AE%E8%BB%8A%E5%8F%8B%E6%8D%B1%E6%92%9E-%E5%89%B7%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BB%8A%E9%A0%82%E9%9B%99%E8%85%B3%E8%90%BD%E5%9C%B0-%E7%B6%B2%E6%B0%91-%E8%BA%AB%E6%89%8B%E9%9D%88%E6%B4%BB",
+    "timestamp": "2026-12-30T17:58:54.054Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁因三級片與母決裂：被禁回上海兩年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215016579327070208370652.jpeg/6DpLIVd_xLzdtKcp618QdbyD_tguPVuT2G7x09hu8dM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427470/%E5%91%82%E6%85%A7%E5%84%80%E6%9B%AC-%E6%84%9B%E5%9B%9E%E5%AE%B6-%E8%81%9A%E6%9C%83%E9%A3%B2%E8%8C%B6%E5%A4%A7%E5%90%88%E7%85%A7-%E5%8A%89%E4%B8%B9%E7%B2%BE%E7%A5%9E%E5%A5%95%E5%A5%95%E9%BD%8A%E8%B3%80%E6%9D%8E%E6%B3%B3%E8%B1%AA%E5%A5%AA%E7%8D%8E",
     "timestamp": "2026-12-30T12:23:23.901Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "徐小鳳契女麥家瑜拒靠父蔭　自爆曾零收入低谷幸獲胞姊回港扶一把",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215029293181046784350846.jpeg/4I4UXRmjQR1TyCI6f39HLYT5uzYRdILKrIcRpayHEaU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427413/%E5%BE%90%E5%B0%8F%E9%B3%B3%E5%A5%91%E5%A5%B3%E9%BA%A5%E5%AE%B6%E7%91%9C%E6%8B%92%E9%9D%A0%E7%88%B6%E8%94%AD-%E8%87%AA%E7%88%86%E6%9B%BE%E9%9B%B6%E6%94%B6%E5%85%A5%E4%BD%8E%E8%B0%B7%E5%B9%B8%E7%8D%B2%E8%83%9E%E5%A7%8A%E5%9B%9E%E6%B8%AF%E6%89%B6%E4%B8%80%E6%8A%8A",
-    "timestamp": "2026-12-30T11:58:53.619Z",
     "strategy": ".content-card__main"
   }
 ];
