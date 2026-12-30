@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T07:59:02.142Z
+// Last updated: 2026-12-30T08:22:22.735Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "陳欣健八年再踏個唱舞台　胡楓許冠文黃百鳴肥媽等星級好友撐場",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214958379898769408780456.jpeg/tVO7Wu3hs7wqB4sXAQcJAA3hu2JTpHJMUYGj71GBo-8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427347/%E9%99%B3%E6%AC%A3%E5%81%A5%E5%85%AB%E5%B9%B4%E5%86%8D%E8%B8%8F%E5%80%8B%E5%94%B1%E8%88%9E%E5%8F%B0-%E8%83%A1%E6%A5%93%E8%A8%B1%E5%86%A0%E6%96%87%E9%BB%83%E7%99%BE%E9%B3%B4%E8%82%A5%E5%AA%BD%E7%AD%89%E6%98%9F%E7%B4%9A%E5%A5%BD%E5%8F%8B%E6%92%90%E5%A0%B4",
+    "timestamp": "2026-12-30T08:22:22.735Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國泰CX584香港飛札幌航班中途轉降台北　 網傳涉緊急醫療事故",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260823/1168175823350403072218075.jpeg/rMFmg2MDtS_27GR5z4htxm5QG6J9WfexnV16Op1dejo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427151/%E4%B8%AD%E5%9C%8B%E6%98%8E%E5%B9%B4%E6%96%B0%E8%83%BD%E6%BA%90%E8%BB%8A%E8%A3%9C%E8%B2%BC%E5%87%BA%E7%88%90-%E6%96%B0%E8%B3%BC%E8%BB%8A%E6%9C%80%E5%A4%9A%E8%A3%9C1-3%E8%90%AC-%E6%AF%94%E4%BA%9E%E8%BF%AA%E7%AD%89%E8%BB%8A%E8%82%A1%E5%BD%88",
     "timestamp": "2026-12-30T01:47:49.321Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山黑工｜吳傑莊公司稱對與芙蓉泌村集團同地址不知情　將搬離",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214698291443273728085276.jpeg/-vCsVN9tQpf3-z12CXppvijCqPFbZcpdNHqiNzR6ojc?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427147/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%BB%91%E5%B7%A5-%E5%90%B3%E5%82%91%E8%8E%8A%E5%85%AC%E5%8F%B8%E7%A8%B1%E5%B0%8D%E8%88%87%E8%8A%99%E8%93%89%E6%B3%8C%E6%9D%91%E9%9B%86%E5%9C%98%E5%90%8C%E5%9C%B0%E5%9D%80%E4%B8%8D%E7%9F%A5%E6%83%85-%E5%B0%87%E6%90%AC%E9%9B%A2",
-    "timestamp": "2026-12-30T01:20:27.749Z",
     "strategy": ".content-card__main"
   }
 ];
