@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T08:22:22.735Z
+// Last updated: 2026-12-30T08:35:23.461Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "網球｜中國一姐鄭欽文重新出發　盼新一年保持健康冀戰至2032奧運",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214946907051266048718340.jpeg/8-StAdZ77o9eY3unjkr7Xcn5WeT1mffTMCozoTAqM6E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427308/%E7%B6%B2%E7%90%83-%E4%B8%AD%E5%9C%8B%E4%B8%80%E5%A7%90%E9%84%AD%E6%AC%BD%E6%96%87%E9%87%8D%E6%96%B0%E5%87%BA%E7%99%BC-%E7%9B%BC%E6%96%B0%E4%B8%80%E5%B9%B4%E4%BF%9D%E6%8C%81%E5%81%A5%E5%BA%B7%E5%86%80%E6%88%B0%E8%87%B32032%E5%A5%A7%E9%81%8B",
+    "timestamp": "2026-12-30T08:35:23.461Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "陳欣健八年再踏個唱舞台　胡楓許冠文黃百鳴肥媽等星級好友撐場",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/4928684/org/51a01e8da6e50d7e0e40060134d79e6c.jpg/woK2WmHABsB0jZwquciRnTgVbtX8d-3oePe0x3j3tMc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427164/%E6%B8%A3%E6%89%93%E6%95%85%E9%9A%9C%E7%B4%AF%E5%90%8C%E6%A5%AD%E5%80%9F%E8%B2%BC%E7%8F%BE%E7%AA%97-%E6%B6%89%E9%A1%8D353%E5%84%84%E7%A0%B4%E7%B4%80%E9%8C%84-%E9%87%91%E7%AE%A1%E5%B1%80%E8%B7%9F%E9%80%B2%E4%BF%83%E5%BE%B9%E6%9F%A5",
     "timestamp": "2026-12-30T01:59:10.705Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國明年新能源車補貼出爐！新購車最多補1.3萬　比亞迪等車股彈",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260823/1168175823350403072218075.jpeg/rMFmg2MDtS_27GR5z4htxm5QG6J9WfexnV16Op1dejo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427151/%E4%B8%AD%E5%9C%8B%E6%98%8E%E5%B9%B4%E6%96%B0%E8%83%BD%E6%BA%90%E8%BB%8A%E8%A3%9C%E8%B2%BC%E5%87%BA%E7%88%90-%E6%96%B0%E8%B3%BC%E8%BB%8A%E6%9C%80%E5%A4%9A%E8%A3%9C1-3%E8%90%AC-%E6%AF%94%E4%BA%9E%E8%BF%AA%E7%AD%89%E8%BB%8A%E8%82%A1%E5%BD%88",
-    "timestamp": "2026-12-30T01:47:49.321Z",
     "strategy": ".content-card__main"
   }
 ];
