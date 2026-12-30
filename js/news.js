@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T15:45:11.321Z
+// Last updated: 2026-12-30T15:58:59.684Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "粉嶺住宅單位淪地下竹館　警檢3張電動麻雀枱　16人被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215089520236564480154608.jpeg/asUnjhB3QsgvqDu4M6QiFYD5XFoq-C5AlKA__pSgP_4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427530/%E7%B2%89%E5%B6%BA%E4%BD%8F%E5%AE%85%E5%96%AE%E4%BD%8D%E6%B7%AA%E5%9C%B0%E4%B8%8B%E7%AB%B9%E9%A4%A8-%E8%AD%A6%E6%AA%A23%E5%BC%B5%E9%9B%BB%E5%8B%95%E9%BA%BB%E9%9B%80%E6%9E%B1-16%E4%BA%BA%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-30T15:58:59.684Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "萬千星輝2026｜韋家雄爭視帝求支持　爆笑喊話要贏獎：畀我囂一次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214535246293241856087123.jpeg/cxdYmdsr-qrPRJ4H02gVBkMS_C9HkDXT_sj6oP7I-qA",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427454/%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%B2%97%E9%AD%AF%E5%8D%B8%E8%A1%8C%E6%9D%8E-%E9%81%8B%E8%BC%B8%E7%BD%B2-%E9%9B%B6%E5%AE%B9%E5%BF%8D%E9%81%95%E8%A6%8F-%E7%87%9F%E8%BE%A6%E5%95%86%E8%88%87%E5%8F%B8%E6%A9%9F%E7%B5%82%E6%AD%A2%E9%97%9C%E4%BF%82",
     "timestamp": "2026-12-30T09:59:04.500Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2026全球百大帥哥比寧咸高踞第3　8足球員上榜51歲碧咸再入圍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214985457176154112647138.jpeg/Fv47nAohUvpxLGpCaeFm-gUIlBgMocJr9I9ESvSPREo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427406/2026%E5%85%A8%E7%90%83%E7%99%BE%E5%A4%A7%E5%B8%A5%E5%93%A5%E6%AF%94%E5%AF%A7%E5%92%B8%E9%AB%98%E8%B8%9E%E7%AC%AC3-8%E8%B6%B3%E7%90%83%E5%93%A1%E4%B8%8A%E6%A6%9C51%E6%AD%B2%E7%A2%A7%E5%92%B8%E5%86%8D%E5%85%A5%E5%9C%8D",
-    "timestamp": "2026-12-30T09:45:09.977Z",
     "strategy": ".content-card__main"
   }
 ];
