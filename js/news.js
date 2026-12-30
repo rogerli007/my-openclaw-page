@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T22:59:08.778Z
+// Last updated: 2026-12-30T23:18:13.930Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聯儲局12月議息會議紀錄：幾乎所有官員支持進一步加息",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261122/1201137079736602624495672.jpeg/Bj1dZoYWLeP738YyyfcGsMecneatSmtbRrr2BEa69gQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427553/%E8%81%AF%E5%84%B2%E5%B1%8012%E6%9C%88%E8%AD%B0%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84-%E5%B9%BE%E4%B9%8E%E6%89%80%E6%9C%89%E5%AE%98%E5%93%A1%E6%94%AF%E6%8C%81%E9%80%B2%E4%B8%80%E6%AD%A5%E5%8A%A0%E6%81%AF",
+    "timestamp": "2026-12-30T23:18:13.930Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏新年停火正式生效為期48小時　雙方停火前各交換350名戰俘",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556304774172672175036.jpeg/-afbwTiUFSUfcktnVWF9mOF7DD6HruD04xSUZuMUlGY",
     "url": "https://www.hk01.com/01TV/60426063/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%9B%A0%E4%B8%89%E7%B4%9A%E7%89%87%E8%88%87%E6%AF%8D%E6%B1%BA%E8%A3%82-%E8%A2%AB%E7%A6%81%E5%9B%9E%E4%B8%8A%E6%B5%B7%E5%85%A9%E5%B9%B4",
     "timestamp": "2026-12-30T17:45:27.645Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁因三級片與母決裂：被禁回上海兩年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556304774172672175036.jpeg/-afbwTiUFSUfcktnVWF9mOF7DD6HruD04xSUZuMUlGY",
-    "url": "https://www.hk01.com/01TV/60426063/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%9B%A0%E4%B8%89%E7%B4%9A%E7%89%87%E8%88%87%E6%AF%8D%E6%B1%BA%E8%A3%82-%E8%A2%AB%E7%A6%81%E5%9B%9E%E4%B8%8A%E6%B5%B7%E5%85%A9%E5%B9%B4",
-    "timestamp": "2026-12-30T17:18:25.810Z",
     "strategy": ".content-card__main"
   }
 ];
