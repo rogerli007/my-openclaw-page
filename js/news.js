@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T20:45:14.270Z
+// Last updated: 2026-12-30T20:58:58.003Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊日注意｜北海道北部元旦將迎「數年一遇」暴雪　JR部份路線減班",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215166965820166144983571.jpeg/dAbSdZoj0yxlyTgXsreu3m6P_JJ12GsI97idLfe4nS0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427546/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E5%8C%97%E6%B5%B7%E9%81%93%E5%8C%97%E9%83%A8%E5%85%83%E6%97%A6%E5%B0%87%E8%BF%8E-%E6%95%B8%E5%B9%B4%E4%B8%80%E9%81%87-%E6%9A%B4%E9%9B%AA-jr%E9%83%A8%E4%BB%BD%E8%B7%AF%E7%B7%9A%E6%B8%9B%E7%8F%AD",
+    "timestamp": "2026-12-30T20:58:58.003Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁單親撫養兩女 教導女兒大方自信",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261104/1194785076164956160693187.jpeg/T5pbkryarlH24bXHnQ8EMeRFHfMOC9CpSW5Dl0luQ5c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427523/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%9C%80%E6%96%B0%E8%B7%8C%E9%80%BE%E7%99%BE%E9%BB%9E-%E7%B4%8D%E6%8C%87%E9%9D%A0%E7%A9%A9",
     "timestamp": "2026-12-30T15:30:17.494Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "印女網紅大雪塞車　竟就地剷雪煮即食麵　網民轟：解鎖新腸胃病毒",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214952181497597952160824.png/PLeewn1KoMrAgef0vCTYYxqm4t67GNx_rSrziq0q84o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427258/%E5%8D%B0%E5%A5%B3%E7%B6%B2%E7%B4%85%E5%A4%A7%E9%9B%AA%E5%A1%9E%E8%BB%8A-%E7%AB%9F%E5%B0%B1%E5%9C%B0%E5%89%B7%E9%9B%AA%E7%85%AE%E5%8D%B3%E9%A3%9F%E9%BA%B5-%E7%B6%B2%E6%B0%91%E8%BD%9F-%E8%A7%A3%E9%8E%96%E6%96%B0%E8%85%B8%E8%83%83%E7%97%85%E6%AF%92",
-    "timestamp": "2026-12-30T15:18:42.821Z",
     "strategy": ".content-card__main"
   }
 ];
