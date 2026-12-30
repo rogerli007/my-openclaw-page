@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T15:30:17.494Z
+// Last updated: 2026-12-30T15:45:11.321Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "萬千星輝2026｜韋家雄爭視帝求支持　爆笑喊話要贏獎：畀我囂一次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215085147141967872503698.jpeg/zHfD5yyZStbrVJ6O1smBjMfBmCyWXIg7VWGPFnBhjxY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427526/%E8%90%AC%E5%8D%83%E6%98%9F%E8%BC%9D2026-%E9%9F%8B%E5%AE%B6%E9%9B%84%E7%88%AD%E8%A6%96%E5%B8%9D%E6%B1%82%E6%94%AF%E6%8C%81-%E7%88%86%E7%AC%91%E5%96%8A%E8%A9%B1%E8%A6%81%E8%B4%8F%E7%8D%8E-%E7%95%80%E6%88%91%E5%9B%82%E4%B8%80%E6%AC%A1",
+    "timestamp": "2026-12-30T15:45:11.321Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美股｜道指最新跌逾百點　納指靠穩",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214985457176154112647138.jpeg/Fv47nAohUvpxLGpCaeFm-gUIlBgMocJr9I9ESvSPREo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427406/2026%E5%85%A8%E7%90%83%E7%99%BE%E5%A4%A7%E5%B8%A5%E5%93%A5%E6%AF%94%E5%AF%A7%E5%92%B8%E9%AB%98%E8%B8%9E%E7%AC%AC3-8%E8%B6%B3%E7%90%83%E5%93%A1%E4%B8%8A%E6%A6%9C51%E6%AD%B2%E7%A2%A7%E5%92%B8%E5%86%8D%E5%85%A5%E5%9C%8D",
     "timestamp": "2026-12-30T09:45:09.977Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "WTT2026獎金榜王楚欽十入不入　孫穎莎排第二國乒男將無人入圍",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214975449487118336381946.jpeg/vRPMX85R2G65x8cxJL4tL698fMlCv2bZVHklG1R5JRs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427343/wtt2026%E7%8D%8E%E9%87%91%E6%A6%9C%E7%8E%8B%E6%A5%9A%E6%AC%BD%E5%8D%81%E5%85%A5%E4%B8%8D%E5%85%A5-%E5%AD%AB%E7%A9%8E%E8%8E%8E%E6%8E%92%E7%AC%AC%E4%BA%8C%E5%9C%8B%E4%B9%92%E7%94%B7%E5%B0%87%E7%84%A1%E4%BA%BA%E5%85%A5%E5%9C%8D",
-    "timestamp": "2026-12-30T09:20:21.947Z",
     "strategy": ".content-card__main"
   }
 ];
