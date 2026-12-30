@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T18:20:48.817Z
+// Last updated: 2026-12-30T18:32:28.270Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "金正恩：2027年要更加重視發展朝中關係",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214977336974249984024187.jpeg/xuD6XDmhCFN5hO4TA5rEQCDTCCYjJBX4KRFT2CkRU9g?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427541/%E9%87%91%E6%AD%A3%E6%81%A9-2027%E5%B9%B4%E8%A6%81%E6%9B%B4%E5%8A%A0%E9%87%8D%E8%A6%96%E7%99%BC%E5%B1%95%E6%9C%9D%E4%B8%AD%E9%97%9C%E4%BF%82",
+    "timestamp": "2026-12-30T18:32:28.270Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁閃婚息影改電話避世：脫離娛樂圈過生活",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214992054191394816458709.jpeg/mv7lXO2KGrdOcjhXbxBLfamLCTX-Q0Erh0MUJYdDFCU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427422/%E5%A4%AE%E8%A6%96%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E5%85%AC%E5%B8%83%E6%B8%AF%E6%98%9F%E9%99%A3%E5%AE%B9-%E7%94%84%E5%AD%90%E4%B8%B9%E9%A0%98%E8%BB%8D%E7%8E%8B%E7%A5%96%E8%97%8D%E6%9D%8E%E8%8B%A5%E5%BD%A4%E4%BD%95%E8%B6%85%E8%93%AE%E9%BD%8A%E8%81%9A",
     "timestamp": "2026-12-30T12:49:09.994Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "年末斷捨離清單！研究揭雜物推高壓力  最該清走的10大物件助減壓",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215009192679575552023854.jpeg/H2_K_t6Orow0I05kVuhfhMEevqcb8Js9faDujH2g7ow?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/541456/%E5%B9%B4%E6%9C%AB%E6%96%B7%E6%8D%A8%E9%9B%A2%E6%B8%85%E5%96%AE-%E7%A0%94%E7%A9%B6%E6%8F%AD%E9%9B%9C%E7%89%A9%E6%8E%A8%E9%AB%98%E5%A3%93%E5%8A%9B-%E6%9C%80%E8%A9%B2%E6%B8%85%E8%B5%B0%E7%9A%8410%E5%A4%A7%E7%89%A9%E4%BB%B6%E5%8A%A9%E6%B8%9B%E5%A3%93",
-    "timestamp": "2026-12-30T12:38:36.412Z",
     "strategy": ".content-card__main"
   }
 ];
