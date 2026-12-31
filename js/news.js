@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T10:58:59.855Z
+// Last updated: 2026-12-31T11:18:26.696Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超特攻｜阿仙奴新年第一擊　「大」勝冇難度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215291010754547712408937.jpeg/qjJT-AugI-49s5nbndhl1uMz9bf7fJjJH7DggR-w4IE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427313/%E8%8B%B1%E8%B6%85%E7%89%B9%E6%94%BB-%E9%98%BF%E4%BB%99%E5%A5%B4%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%93%8A-%E5%A4%A7-%E5%8B%9D%E5%86%87%E9%9B%A3%E5%BA%A6",
+    "timestamp": "2026-12-31T11:18:26.696Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "國際騎術中心老馬阿毛獲有心人正式領養　定居清水灣頤養天年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260120/1090274147323351040679350.jpeg/mWZK0J2VMOnTM8dufS3uz-KX4rZui4I8tRLv1LUS79Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60314394/%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8-%E5%AA%BD%E5%AA%BD%E5%88%86%E4%BA%AB%E7%B5%B1%E4%B8%80%E6%B4%BE%E4%BD%8D-%E4%B8%AD%E4%BC%8F%E4%BD%8D-%E7%94%B2%E9%83%A8-%E5%A1%AB%E6%BB%BF-%E5%8F%8D%E8%80%8C%E5%94%94%E5%A5%BD",
     "timestamp": "2026-12-31T03:45:50.713Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "保暖衣物回收2027｜紅磡銀杏館寒衣轉贈長者　回收/拒收物品清單",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215266736597635072406387.png/C8E3IMLpR4N34iPesifHr1Q0PbD__x2zNgG5ODYBuTg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60427473/%E4%BF%9D%E6%9A%96%E8%A1%A3%E7%89%A9%E5%9B%9E%E6%94%B62027-%E7%B4%85%E7%A3%A1%E9%8A%80%E6%9D%8F%E9%A4%A8%E5%AF%92%E8%A1%A3%E8%BD%89%E8%B4%88%E9%95%B7%E8%80%85-%E5%9B%9E%E6%94%B6-%E6%8B%92%E6%94%B6%E7%89%A9%E5%93%81%E6%B8%85%E5%96%AE",
-    "timestamp": "2026-12-31T03:33:39.240Z",
     "strategy": ".content-card__main"
   }
 ];
