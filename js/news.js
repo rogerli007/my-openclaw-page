@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T03:58:59.299Z
+// Last updated: 2026-12-31T04:21:17.117Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飛鵝山工傷｜吳傑莊稱僅見過幾次　與被捕者王丁本合資養馬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215279682044301312726938.jpeg/IsddQxekkrFRVAuR55fsliJSSBrFVVmnwr-CvsK_gr4?v=w1920r16_9",
+    "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427649/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%90%B3%E5%82%91%E8%8E%8A%E7%A8%B1%E5%83%85%E8%A6%8B%E9%81%8E%E5%B9%BE%E6%AC%A1-%E8%88%87%E8%A2%AB%E6%8D%95%E8%80%85%E7%8E%8B%E4%B8%81%E6%9C%AC%E5%90%88%E8%B3%87%E9%A4%8A%E9%A6%AC",
+    "timestamp": "2026-12-31T04:21:17.117Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "習近平與普京互致新年賀電：願繼續保持中俄兩國密切交往",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215029448894582784082514.jpeg/fWNBDcjRlQTUrbJUjkJ2gkCIJi5rp2SmrbXI2a21yNk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427430/%E6%B1%AA%E8%A9%A9%E8%A9%A9%E5%9B%9B%E4%BB%A3%E5%90%8C%E5%A0%82%E7%82%BA%E5%A4%96%E5%A9%86%E6%85%B6%E7%94%9F-%E9%BA%BB%E9%9B%80%E8%9B%8B%E7%B3%95%E6%8B%89%E5%87%BA-500%E9%95%B7%E9%BE%8D%E7%AC%91%E5%88%B0%E8%A6%8B%E7%89%99%E5%94%94%E8%A6%8B%E7%9C%BC",
     "timestamp": "2026-12-30T22:18:22.581Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯2：0勝新特蘭　阿仙奴作客2：1贏富咸",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215176367709360128572460.jpeg/FoXjzQCHmcZ4p7iZZOHRNLPuf6binP3En0Ts9p9E7PY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427548/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-0%E5%8B%9D%E6%96%B0%E7%89%B9%E8%98%AD-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A22-1%E8%B4%8F%E5%AF%8C%E5%92%B8",
-    "timestamp": "2026-12-30T21:45:11.914Z",
     "strategy": ".content-card__main"
   }
 ];
