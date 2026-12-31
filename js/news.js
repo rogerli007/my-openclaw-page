@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T11:45:07.806Z
+// Last updated: 2026-12-31T12:37:53.580Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "現金為王！美國夫妻年開逾50個銀行帳戶　未計息已賺1萬美元獎勵",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215317828920414208205493.jpeg/hxuy_l5dsFxKAN1RlGb_Uvel6zQQEU5fZ-2IjWftiI0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427672/%E7%8F%BE%E9%87%91%E7%82%BA%E7%8E%8B-%E7%BE%8E%E5%9C%8B%E5%A4%AB%E5%A6%BB%E5%B9%B4%E9%96%8B%E9%80%BE50%E5%80%8B%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6-%E6%9C%AA%E8%A8%88%E6%81%AF%E5%B7%B2%E8%B3%BA1%E8%90%AC%E7%BE%8E%E5%85%83%E7%8D%8E%E5%8B%B5",
+    "timestamp": "2026-12-31T12:37:53.580Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "青衣長康邨康安樓　46歲男除夕傍晚暈倒家中　朋友揭發惜已太遲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215283121050619904083492.jpeg/WQDINu3zgde_pHNDbRCwS7MOin3FXa2yt32HdLd9h3Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427654/%E5%BC%B5%E9%A6%A8%E4%BA%88%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%B6%9C%E5%90%88%E7%97%87-%E5%90%83%E4%BB%80%E9%BA%BC%E9%83%BD%E8%8B%A6-%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E7%97%87%E7%8B%80%E5%8F%8A%E9%A0%90%E9%98%B2%E6%96%B9%E6%B3%95",
     "timestamp": "2026-12-31T04:32:57.384Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山工傷｜吳傑莊稱僅見過幾次　與被捕者王丁本合資養馬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215279682044301312726938.jpeg/IsddQxekkrFRVAuR55fsliJSSBrFVVmnwr-CvsK_gr4?v=w1920r16_9",
-    "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427649/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%90%B3%E5%82%91%E8%8E%8A%E7%A8%B1%E5%83%85%E8%A6%8B%E9%81%8E%E5%B9%BE%E6%AC%A1-%E8%88%87%E8%A2%AB%E6%8D%95%E8%80%85%E7%8E%8B%E4%B8%81%E6%9C%AC%E5%90%88%E8%B3%87%E9%A4%8A%E9%A6%AC",
-    "timestamp": "2026-12-31T04:21:17.117Z",
     "strategy": ".content-card__main"
   }
 ];
