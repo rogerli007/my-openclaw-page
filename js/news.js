@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T17:18:26.767Z
+// Last updated: 2026-12-31T17:29:28.423Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨年2027：日本韓國迎新年　傳統敲鐘儀式與無人機表演登場｜多圖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215476635462012928761954.jpeg/ZPO746jCtrFWvQPKxORPYNqbrMMwcZan8XnacfF52nE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427922/%E8%B7%A8%E5%B9%B42027-%E6%97%A5%E6%9C%AC%E9%9F%93%E5%9C%8B%E8%BF%8E%E6%96%B0%E5%B9%B4-%E5%82%B3%E7%B5%B1%E6%95%B2%E9%90%98%E5%84%80%E5%BC%8F%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A1%A8%E6%BC%94%E7%99%BB%E5%A0%B4-%E5%A4%9A%E5%9C%96",
+    "timestamp": "2026-12-31T17:29:28.423Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁打理時裝生意回本快：早起跑批發賺錢養家",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215291010754547712408937.jpeg/qjJT-AugI-49s5nbndhl1uMz9bf7fJjJH7DggR-w4IE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427313/%E8%8B%B1%E8%B6%85%E7%89%B9%E6%94%BB-%E9%98%BF%E4%BB%99%E5%A5%B4%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%93%8A-%E5%A4%A7-%E5%8B%9D%E5%86%87%E9%9B%A3%E5%BA%A6",
     "timestamp": "2026-12-31T11:18:26.696Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "國際騎術中心老馬阿毛獲有心人正式領養　定居清水灣頤養天年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215340404220628992187492.png/xW9k2brsFaxoLYWn3bywthCC5r3_KLq-QZHNwUGRzcE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427814/%E5%9C%8B%E9%9A%9B%E9%A8%8E%E8%A1%93%E4%B8%AD%E5%BF%83%E8%80%81%E9%A6%AC%E9%98%BF%E6%AF%9B%E7%8D%B2%E6%9C%89%E5%BF%83%E4%BA%BA%E6%AD%A3%E5%BC%8F%E9%A0%98%E9%A4%8A-%E5%AE%9A%E5%B1%85%E6%B8%85%E6%B0%B4%E7%81%A3%E9%A0%A4%E9%A4%8A%E5%A4%A9%E5%B9%B4",
-    "timestamp": "2026-12-31T10:58:59.855Z",
     "strategy": ".content-card__main"
   }
 ];
