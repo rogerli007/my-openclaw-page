@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T00:53:18.755Z
+// Last updated: 2026-12-31T01:20:12.162Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214215453946155008483609.jpeg/uOHGuN_5F3tbpl5WvkCmSt7D7csjqiWO3L3XMdy91zE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427565/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1-8%E5%A4%A7%E8%A7%80%E8%B3%9E%E4%BD%8D-%E5%B0%96%E6%B2%99%E5%92%80%E5%B0%81%E8%B7%AF%E5%8F%8A%E5%8F%A3%E5%B2%B8%E5%AE%89%E6%8E%92%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85",
+    "timestamp": "2026-12-31T01:20:12.162Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜曼聯主場2：0挫新特蘭　兩連勝與降班區拉開4分差距",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215131962029641728245968.jpeg/plevM-viH4F24L9Sx6ETW6s3MyX7fpvWD3mdDg95nQ4",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427542/%E8%BB%8Acam-%E8%A7%80%E5%A1%983%E7%88%B6%E5%AD%90%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%9A%AA%E6%8D%B1%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%8B%A0%E6%89%B9-%E5%91%A2%E5%80%8B%E8%80%81%E7%AB%87%E6%9C%89%E7%97%85",
     "timestamp": "2026-12-30T18:59:07.957Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜觀塘3父子疑橫過馬路險捱撞　的士司機狠批︰呢個老竇有病",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215131962029641728245968.jpeg/plevM-viH4F24L9Sx6ETW6s3MyX7fpvWD3mdDg95nQ4",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427542/%E8%BB%8Acam-%E8%A7%80%E5%A1%983%E7%88%B6%E5%AD%90%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%9A%AA%E6%8D%B1%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%8B%A0%E6%89%B9-%E5%91%A2%E5%80%8B%E8%80%81%E7%AB%87%E6%9C%89%E7%97%85",
-    "timestamp": "2026-12-30T18:46:11.429Z",
     "strategy": ".content-card__main"
   }
 ];
