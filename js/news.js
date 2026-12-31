@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T13:30:38.444Z
+// Last updated: 2026-12-31T13:45:22.849Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "全國人大常委會公告　陳吉寧等人被罷免全國人大代表職務",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260822/1167853048421158912926487.jpeg/ZUHjd6wfCK2btYDN-pooRzFAC50ty175jfmDV435g1c?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427903/%E5%85%A8%E5%9C%8B%E4%BA%BA%E5%A4%A7%E5%B8%B8%E5%A7%94%E6%9C%83%E5%85%AC%E5%91%8A-%E9%99%B3%E5%90%89%E5%AF%A7%E7%AD%89%E4%BA%BA%E8%A2%AB%E7%BD%B7%E5%85%8D%E5%85%A8%E5%9C%8B%E4%BA%BA%E5%A4%A7%E4%BB%A3%E8%A1%A8%E8%81%B7%E5%8B%99",
+    "timestamp": "2026-12-31T13:45:22.849Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "東張西望｜港女稱被逼買千五元藥粉　藥房退錢後仍心心不忿：應酬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215305818333777920716948.jpeg/L949-lIzfdvHzJEEbsMVFRCQPle1u7ZoOXHfxjlx38Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427635/%E5%B1%B1%E5%BA%A6%E5%A3%AB25%E6%AD%B2%E9%96%80%E5%B0%87%E8%88%87%E5%AE%B6%E4%BA%BA%E5%BA%A6%E5%81%87%E5%A2%AE%E6%B5%B7%E4%B8%89%E4%BB%A3%E5%90%8C%E9%81%87%E9%9B%A3-%E9%81%BA%E5%AD%80%E6%80%92%E6%96%A5%E8%88%B9%E9%95%B7%E8%A2%96%E6%89%8B%E6%97%81%E8%A7%80",
     "timestamp": "2026-12-31T06:53:13.362Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本新潟3車相撞港人遊客3死1傷　中國總領事赴醫院看望慰問傷者",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215267226915966976398102.png/FGUi6P_eBT0XqwmknFuwDBLNRxrCnbpHn4jcdp-I3HY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427720/%E6%97%A5%E6%9C%AC%E6%96%B0%E6%BD%9F3%E8%BB%8A%E7%9B%B8%E6%92%9E%E6%B8%AF%E4%BA%BA%E9%81%8A%E5%AE%A23%E6%AD%BB1%E5%82%B7-%E4%B8%AD%E5%9C%8B%E7%B8%BD%E9%A0%98%E4%BA%8B%E8%B5%B4%E9%86%AB%E9%99%A2%E7%9C%8B%E6%9C%9B%E6%85%B0%E5%95%8F%E5%82%B7%E8%80%85",
-    "timestamp": "2026-12-31T06:26:06.588Z",
     "strategy": ".content-card__main"
   }
 ];
