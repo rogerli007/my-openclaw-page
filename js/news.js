@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-30T23:58:59.777Z
+// Last updated: 2026-12-31T00:33:48.291Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "萬千星輝2026｜陳煒性感造型吸睛　姚子羚拉票衝出國際",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215087130976456704817249.jpeg/MB6Ze34UKvIstfKXxYyj69DuiXVwfP_63LIGtvmyBrY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427528/%E8%90%AC%E5%8D%83%E6%98%9F%E8%BC%9D2026-%E9%99%B3%E7%85%92%E6%80%A7%E6%84%9F%E9%80%A0%E5%9E%8B%E5%90%B8%E7%9D%9B-%E5%A7%9A%E5%AD%90%E7%BE%9A%E6%8B%89%E7%A5%A8%E8%A1%9D%E5%87%BA%E5%9C%8B%E9%9A%9B",
+    "timestamp": "2026-12-31T00:33:48.291Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普簽署法案　禁預測市場針對戰爭及死亡事件押注",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214977336974249984024187.jpeg/xuD6XDmhCFN5hO4TA5rEQCDTCCYjJBX4KRFT2CkRU9g?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427541/%E9%87%91%E6%AD%A3%E6%81%A9-2027%E5%B9%B4%E8%A6%81%E6%9B%B4%E5%8A%A0%E9%87%8D%E8%A6%96%E7%99%BC%E5%B1%95%E6%9C%9D%E4%B8%AD%E9%97%9C%E4%BF%82",
     "timestamp": "2026-12-30T18:32:28.270Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁閃婚息影改電話避世：脫離娛樂圈過生活",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556283244810240230958.jpeg/YWZTAQjEXnoohmus3pD_4bMg1Vikshid-wG9HvsBvR4",
-    "url": "https://www.hk01.com/01TV/60426064/%E5%A7%9A%E6%AD%A3%E8%8F%81%E9%96%83%E5%A9%9A%E6%81%AF%E5%BD%B1%E6%94%B9%E9%9B%BB%E8%A9%B1%E9%81%BF%E4%B8%96-%E8%84%AB%E9%9B%A2%E5%A8%9B%E6%A8%82%E5%9C%88%E9%81%8E%E7%94%9F%E6%B4%BB",
-    "timestamp": "2026-12-30T18:20:48.817Z",
     "strategy": ".content-card__main"
   }
 ];
