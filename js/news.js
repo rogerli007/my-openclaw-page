@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T00:33:48.291Z
+// Last updated: 2026-12-31T00:53:18.755Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜曼聯主場2：0挫新特蘭　兩連勝與降班區拉開4分差距",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215223994148458496419875.jpeg/Yz9j05I00hy1m-7oMoUC2bNVFvWmoXUKqQV-DKkFfgw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427560/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%B8%BB%E5%A0%B42-0%E6%8C%AB%E6%96%B0%E7%89%B9%E8%98%AD-%E5%85%A9%E9%80%A3%E5%8B%9D%E8%88%87%E9%99%8D%E7%8F%AD%E5%8D%80%E6%8B%89%E9%96%8B4%E5%88%86%E5%B7%AE%E8%B7%9D",
+    "timestamp": "2026-12-31T00:53:18.755Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "萬千星輝2026｜陳煒性感造型吸睛　姚子羚拉票衝出國際",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215131962029641728245968.jpeg/plevM-viH4F24L9Sx6ETW6s3MyX7fpvWD3mdDg95nQ4",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427542/%E8%BB%8Acam-%E8%A7%80%E5%A1%983%E7%88%B6%E5%AD%90%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%9A%AA%E6%8D%B1%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%8B%A0%E6%89%B9-%E5%91%A2%E5%80%8B%E8%80%81%E7%AB%87%E6%9C%89%E7%97%85",
     "timestamp": "2026-12-30T18:46:11.429Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "金正恩：2027年要更加重視發展朝中關係",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1214977336974249984024187.jpeg/xuD6XDmhCFN5hO4TA5rEQCDTCCYjJBX4KRFT2CkRU9g?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427541/%E9%87%91%E6%AD%A3%E6%81%A9-2027%E5%B9%B4%E8%A6%81%E6%9B%B4%E5%8A%A0%E9%87%8D%E8%A6%96%E7%99%BC%E5%B1%95%E6%9C%9D%E4%B8%AD%E9%97%9C%E4%BF%82",
-    "timestamp": "2026-12-30T18:32:28.270Z",
     "strategy": ".content-card__main"
   }
 ];
