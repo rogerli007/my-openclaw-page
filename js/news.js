@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T07:30:16.933Z
+// Last updated: 2026-12-31T07:45:26.646Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "流感半年奪5兒童命　活躍度未來數周上升　新年復課料學校爆發增",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207073538633109504012893.jpeg/7VfRAQwnxFyJQ-8fXZtk0Srt3Gj3bMjCYS2GtWEthrU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427759/%E6%B5%81%E6%84%9F%E5%8D%8A%E5%B9%B4%E5%A5%AA5%E5%85%92%E7%AB%A5%E5%91%BD-%E6%B4%BB%E8%BA%8D%E5%BA%A6%E6%9C%AA%E4%BE%86%E6%95%B8%E5%91%A8%E4%B8%8A%E5%8D%87-%E6%96%B0%E5%B9%B4%E5%BE%A9%E8%AA%B2%E6%96%99%E5%AD%B8%E6%A0%A1%E7%88%86%E7%99%BC%E5%A2%9E",
+    "timestamp": "2026-12-31T07:45:26.646Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北上注意｜元旦羅湖深圳灣口岸延長通關　一文看清各口岸客流高峰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215087130976456704817249.jpeg/MB6Ze34UKvIstfKXxYyj69DuiXVwfP_63LIGtvmyBrY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427528/%E8%90%AC%E5%8D%83%E6%98%9F%E8%BC%9D2026-%E9%99%B3%E7%85%92%E6%80%A7%E6%84%9F%E9%80%A0%E5%9E%8B%E5%90%B8%E7%9D%9B-%E5%A7%9A%E5%AD%90%E7%BE%9A%E6%8B%89%E7%A5%A8%E8%A1%9D%E5%87%BA%E5%9C%8B%E9%9A%9B",
     "timestamp": "2026-12-31T00:33:48.291Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普簽署法案　禁預測市場針對戰爭及死亡事件押注",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215208981425819648610358.jpeg/8HvBMyWE5cM2KlpBlnT-POqFdSBErWUEU7vqflO76n4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427554/%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2%E6%B3%95%E6%A1%88-%E7%A6%81%E9%A0%90%E6%B8%AC%E5%B8%82%E5%A0%B4%E9%87%9D%E5%B0%8D%E6%88%B0%E7%88%AD%E5%8F%8A%E6%AD%BB%E4%BA%A1%E4%BA%8B%E4%BB%B6%E6%8A%BC%E6%B3%A8",
-    "timestamp": "2026-12-30T23:58:59.777Z",
     "strategy": ".content-card__main"
   }
 ];
