@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T02:36:10.392Z
+// Last updated: 2026-12-31T02:59:03.800Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "石天欣「御用受害人」戲如人生　連續三劇被姦曾嘆：一世被人強姦",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215255564758552576219570.jpeg/VmnFLrdJZ_Bntwkf3GU1iKXp95AEUvQIF6B-yRegfsk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427606/%E7%9F%B3%E5%A4%A9%E6%AC%A3-%E5%BE%A1%E7%94%A8%E5%8F%97%E5%AE%B3%E4%BA%BA-%E6%88%B2%E5%A6%82%E4%BA%BA%E7%94%9F-%E9%80%A3%E7%BA%8C%E4%B8%89%E5%8A%87%E8%A2%AB%E5%A7%A6%E6%9B%BE%E5%98%86-%E4%B8%80%E4%B8%96%E8%A2%AB%E4%BA%BA%E5%BC%B7%E5%A7%A6",
+    "timestamp": "2026-12-31T02:59:03.800Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "住戶清晨6點打豆漿吵醒全樓　鄰居寫「論文」附打分表勸改喝牛奶",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556262810161152046598.jpeg/muvHaMkPlgNQs7F6_MTqO8nDtAMgUT0Unurk3p7q5N4",
     "url": "https://www.hk01.com/01TV/60426066/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%96%AE%E8%A6%AA%E6%92%AB%E9%A4%8A%E5%85%A9%E5%A5%B3-%E6%95%99%E5%B0%8E%E5%A5%B3%E5%85%92%E5%A4%A7%E6%96%B9%E8%87%AA%E4%BF%A1",
     "timestamp": "2026-12-30T20:19:42.077Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴西前總統博爾索納羅要求減刑　最高法院駁回",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20250918/1045302069772161024527068.jpeg/_GbMyIgfhym0Tp-DhSipz-ayGEp4QUOlCVxnAAlcZwA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427544/%E5%B7%B4%E8%A5%BF%E5%89%8D%E7%B8%BD%E7%B5%B1%E5%8D%9A%E7%88%BE%E7%B4%A2%E7%B4%8D%E7%BE%85%E8%A6%81%E6%B1%82%E6%B8%9B%E5%88%91-%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E",
-    "timestamp": "2026-12-30T19:59:05.425Z",
     "strategy": ".content-card__main"
   }
 ];
