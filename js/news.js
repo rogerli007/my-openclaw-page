@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T07:45:26.646Z
+// Last updated: 2026-12-31T08:22:41.535Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "夫妻肺片丨蕭正楠示範寵妻天花板　徐榮自爆屋企有4個廁所",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215330460700250112468950.jpeg/XbaFqchjb2JxgRBQrLBcZQG2qmFkYMQ2RHXXpkR116Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427780/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E8%95%AD%E6%AD%A3%E6%A5%A0%E7%A4%BA%E7%AF%84%E5%AF%B5%E5%A6%BB%E5%A4%A9%E8%8A%B1%E6%9D%BF-%E5%BE%90%E6%A6%AE%E8%87%AA%E7%88%86%E5%B1%8B%E4%BC%81%E6%9C%894%E5%80%8B%E5%BB%81%E6%89%80",
+    "timestamp": "2026-12-31T08:22:41.535Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "流感半年奪5兒童命　活躍度未來數周上升　新年復課料學校爆發增",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215223994148458496419875.jpeg/Yz9j05I00hy1m-7oMoUC2bNVFvWmoXUKqQV-DKkFfgw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427560/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%B8%BB%E5%A0%B42-0%E6%8C%AB%E6%96%B0%E7%89%B9%E8%98%AD-%E5%85%A9%E9%80%A3%E5%8B%9D%E8%88%87%E9%99%8D%E7%8F%AD%E5%8D%80%E6%8B%89%E9%96%8B4%E5%88%86%E5%B7%AE%E8%B7%9D",
     "timestamp": "2026-12-31T00:53:18.755Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "萬千星輝2026｜陳煒性感造型吸睛　姚子羚拉票衝出國際",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215087130976456704817249.jpeg/MB6Ze34UKvIstfKXxYyj69DuiXVwfP_63LIGtvmyBrY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427528/%E8%90%AC%E5%8D%83%E6%98%9F%E8%BC%9D2026-%E9%99%B3%E7%85%92%E6%80%A7%E6%84%9F%E9%80%A0%E5%9E%8B%E5%90%B8%E7%9D%9B-%E5%A7%9A%E5%AD%90%E7%BE%9A%E6%8B%89%E7%A5%A8%E8%A1%9D%E5%87%BA%E5%9C%8B%E9%9A%9B",
-    "timestamp": "2026-12-31T00:33:48.291Z",
     "strategy": ".content-card__main"
   }
 ];
