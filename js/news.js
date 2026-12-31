@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T18:45:05.051Z
+// Last updated: 2026-12-31T18:58:55.870Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "保溫杯清潔｜內膽有異味勿用鋼絲刷 教5大正確清洗方法及使用禁忌",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215499948158619648967082.jpeg/sxhJHfPHHzb891pQy9AQv2-VJcucBoVdUlDlElJQ5RI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60427386/%E4%BF%9D%E6%BA%AB%E6%9D%AF%E6%B8%85%E6%BD%94-%E5%85%A7%E8%86%BD%E6%9C%89%E7%95%B0%E5%91%B3%E5%8B%BF%E7%94%A8%E9%8B%BC%E7%B5%B2%E5%88%B7-%E6%95%995%E5%A4%A7%E6%AD%A3%E7%A2%BA%E6%B8%85%E6%B4%97%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BD%BF%E7%94%A8%E7%A6%81%E5%BF%8C",
+    "timestamp": "2026-12-31T18:58:55.870Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美媒稱特朗普考慮重啟對伊朗大規模打擊　德黑蘭：已做好應戰準備",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215408195116208128173289.jpeg/zKRc5mxbH0SrXBqL5QQhKddatIjcofuENilmCjYpZgo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427893/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E5%B0%96%E6%B2%99%E5%92%80%E9%80%BC%E7%88%86-%E9%80%BE9%E8%90%AC%E4%BA%BA%E7%B6%AD%E6%B8%AF%E7%AD%89%E7%9D%87%E7%85%99%E8%8A%B1-%E6%9C%89%E4%BA%BA%E4%B8%8B%E5%8D%881%E6%99%82%E5%B7%B2%E9%9C%B8%E4%BD%8D",
     "timestamp": "2026-12-31T13:18:46.851Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴西摩天輪纜繩突斷失控狂轉　7乘客困半空驚呼2人送院｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215397696555192320265041.png/eIMzR2ukc2Q5nZ7nN3mtsu0QNSaYzPOaMAhgzzAIYM8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427886/%E5%B7%B4%E8%A5%BF%E6%91%A9%E5%A4%A9%E8%BC%AA%E7%BA%9C%E7%B9%A9%E7%AA%81%E6%96%B7%E5%A4%B1%E6%8E%A7%E7%8B%82%E8%BD%89-7%E4%B9%98%E5%AE%A2%E5%9B%B0%E5%8D%8A%E7%A9%BA%E9%A9%9A%E5%91%BC2%E4%BA%BA%E9%80%81%E9%99%A2-%E6%9C%89%E7%89%87",
-    "timestamp": "2026-12-31T12:48:30.158Z",
     "strategy": ".content-card__main"
   }
 ];
