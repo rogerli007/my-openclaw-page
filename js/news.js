@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T03:33:39.240Z
+// Last updated: 2026-12-31T03:45:50.713Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "小一入學｜媽媽分享統一派位「中伏位」 甲部「填滿」反而唔好？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260120/1090274147323351040679350.jpeg/mWZK0J2VMOnTM8dufS3uz-KX4rZui4I8tRLv1LUS79Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60314394/%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8-%E5%AA%BD%E5%AA%BD%E5%88%86%E4%BA%AB%E7%B5%B1%E4%B8%80%E6%B4%BE%E4%BD%8D-%E4%B8%AD%E4%BC%8F%E4%BD%8D-%E7%94%B2%E9%83%A8-%E5%A1%AB%E6%BB%BF-%E5%8F%8D%E8%80%8C%E5%94%94%E5%A5%BD",
+    "timestamp": "2026-12-31T03:45:50.713Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "保暖衣物回收2027｜紅磡銀杏館寒衣轉贈長者　回收/拒收物品清單",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215166965820166144983571.jpeg/dAbSdZoj0yxlyTgXsreu3m6P_JJ12GsI97idLfe4nS0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427546/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E5%8C%97%E6%B5%B7%E9%81%93%E5%8C%97%E9%83%A8%E5%85%83%E6%97%A6%E5%B0%87%E8%BF%8E-%E6%95%B8%E5%B9%B4%E4%B8%80%E9%81%87-%E6%9A%B4%E9%9B%AA-jr%E9%83%A8%E4%BB%BD%E8%B7%AF%E7%B7%9A%E6%B8%9B%E7%8F%AD",
     "timestamp": "2026-12-30T21:30:11.940Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意｜北海道北部元旦將迎「數年一遇」暴雪　JR部份路線減班",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215166965820166144983571.jpeg/dAbSdZoj0yxlyTgXsreu3m6P_JJ12GsI97idLfe4nS0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427546/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E5%8C%97%E6%B5%B7%E9%81%93%E5%8C%97%E9%83%A8%E5%85%83%E6%97%A6%E5%B0%87%E8%BF%8E-%E6%95%B8%E5%B9%B4%E4%B8%80%E9%81%87-%E6%9A%B4%E9%9B%AA-jr%E9%83%A8%E4%BB%BD%E8%B7%AF%E7%B7%9A%E6%B8%9B%E7%8F%AD",
-    "timestamp": "2026-12-30T20:58:58.003Z",
     "strategy": ".content-card__main"
   }
 ];
