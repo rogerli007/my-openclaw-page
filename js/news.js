@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T12:37:53.580Z
+// Last updated: 2026-12-31T12:48:30.158Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴西摩天輪纜繩突斷失控狂轉　7乘客困半空驚呼2人送院｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215397696555192320265041.png/eIMzR2ukc2Q5nZ7nN3mtsu0QNSaYzPOaMAhgzzAIYM8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427886/%E5%B7%B4%E8%A5%BF%E6%91%A9%E5%A4%A9%E8%BC%AA%E7%BA%9C%E7%B9%A9%E7%AA%81%E6%96%B7%E5%A4%B1%E6%8E%A7%E7%8B%82%E8%BD%89-7%E4%B9%98%E5%AE%A2%E5%9B%B0%E5%8D%8A%E7%A9%BA%E9%A9%9A%E5%91%BC2%E4%BA%BA%E9%80%81%E9%99%A2-%E6%9C%89%E7%89%87",
+    "timestamp": "2026-12-31T12:48:30.158Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "現金為王！美國夫妻年開逾50個銀行帳戶　未計息已賺1萬美元獎勵",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215286739006918656281654.jpeg/myZ3xsYnWohNiwzqdub-SgHvCZXG-aYekBebtpAXm7Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60427591/%E5%85%83%E6%97%A6%E9%81%8E%E9%97%9C-%E5%93%AA%E6%97%A5%E6%9C%80%E5%A4%9A%E4%BA%BA-%E4%BF%9D%E5%AE%89%E5%B1%80%E5%8F%A3%E5%B2%B8%E9%80%9A2-0%E7%99%BB%E5%A0%B4-%E5%AF%A6%E6%99%82%E7%9D%878%E5%A4%A7%E5%8F%A3%E5%B2%B8%E4%BA%BA%E6%BD%AE",
     "timestamp": "2026-12-31T04:45:22.451Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張馨予患松子口綜合症「吃什麼都苦」　一文睇清症狀及預防方法",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215283121050619904083492.jpeg/WQDINu3zgde_pHNDbRCwS7MOin3FXa2yt32HdLd9h3Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427654/%E5%BC%B5%E9%A6%A8%E4%BA%88%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%B6%9C%E5%90%88%E7%97%87-%E5%90%83%E4%BB%80%E9%BA%BC%E9%83%BD%E8%8B%A6-%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E7%97%87%E7%8B%80%E5%8F%8A%E9%A0%90%E9%98%B2%E6%96%B9%E6%B3%95",
-    "timestamp": "2026-12-31T04:32:57.384Z",
     "strategy": ".content-card__main"
   }
 ];
