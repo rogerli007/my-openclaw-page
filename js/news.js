@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T19:58:54.092Z
+// Last updated: 2026-12-31T20:29:30.730Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2027元旦起飛2026除夕降落　約37航班「時光倒流」涵蓋香港飛4地",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215518841870749696378524.jpeg/YcyeqLIv_pIqbPl-9zZ-9KHUKMocVTDrdhitcnYYrXI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60427936/2027%E5%85%83%E6%97%A6%E8%B5%B7%E9%A3%9B2026%E9%99%A4%E5%A4%95%E9%99%8D%E8%90%BD-%E7%B4%8437%E8%88%AA%E7%8F%AD-%E6%99%82%E5%85%89%E5%80%92%E6%B5%81-%E6%B6%B5%E8%93%8B%E9%A6%99%E6%B8%AF%E9%A3%9B4%E5%9C%B0",
+    "timestamp": "2026-12-31T20:29:30.730Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警迪士尼放蛇上的士　需付「額外高速費用」最多$240　2司機被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/1504975/org/43ce4db308c81e42ef0a925d0a14906d.jpg/PTFa5RCwOHWBrsqbHQc3fFUqhB6uPkCbmylRCJspUQg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427902/%E9%86%AB%E5%AD%B8%E5%B0%88%E7%A7%91%E5%AD%B8%E9%99%A2%E7%B3%BB%E7%B5%B1%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%8F%BE%E7%95%B0%E5%B8%B8%E6%B4%BB%E5%8B%95-%E6%88%96%E6%9C%89%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%B6%89%E5%A7%93%E5%90%8D%E9%9B%BB%E8%A9%B1%E7%AD%89",
     "timestamp": "2026-12-31T13:58:58.528Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "全國人大常委會公告　陳吉寧等人被罷免全國人大代表職務",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260822/1167853048421158912926487.jpeg/ZUHjd6wfCK2btYDN-pooRzFAC50ty175jfmDV435g1c?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427903/%E5%85%A8%E5%9C%8B%E4%BA%BA%E5%A4%A7%E5%B8%B8%E5%A7%94%E6%9C%83%E5%85%AC%E5%91%8A-%E9%99%B3%E5%90%89%E5%AF%A7%E7%AD%89%E4%BA%BA%E8%A2%AB%E7%BD%B7%E5%85%8D%E5%85%A8%E5%9C%8B%E4%BA%BA%E5%A4%A7%E4%BB%A3%E8%A1%A8%E8%81%B7%E5%8B%99",
-    "timestamp": "2026-12-31T13:45:22.849Z",
     "strategy": ".content-card__main"
   }
 ];
