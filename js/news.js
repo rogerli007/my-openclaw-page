@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T04:32:57.384Z
+// Last updated: 2026-12-31T04:45:22.451Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元旦過關｜哪日最多人？保安局口岸通2.0登場　實時睇8大口岸人潮",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215286739006918656281654.jpeg/myZ3xsYnWohNiwzqdub-SgHvCZXG-aYekBebtpAXm7Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60427591/%E5%85%83%E6%97%A6%E9%81%8E%E9%97%9C-%E5%93%AA%E6%97%A5%E6%9C%80%E5%A4%9A%E4%BA%BA-%E4%BF%9D%E5%AE%89%E5%B1%80%E5%8F%A3%E5%B2%B8%E9%80%9A2-0%E7%99%BB%E5%A0%B4-%E5%AF%A6%E6%99%82%E7%9D%878%E5%A4%A7%E5%8F%A3%E5%B2%B8%E4%BA%BA%E6%BD%AE",
+    "timestamp": "2026-12-31T04:45:22.451Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "張馨予患松子口綜合症「吃什麼都苦」　一文睇清症狀及預防方法",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215191666684858368084231.jpeg/5Jr8Ee5JpkwSzTBghfhi135G6vDBbIOVfHoem3x6Hps?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427550/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E4%BD%9C%E5%AE%A25-2%E5%8F%8D%E5%8B%9D10%E4%BA%BA%E7%B6%AD%E6%8B%89-%E7%A9%8D%E5%88%86%E6%A6%9C%E5%8D%87%E4%B8%8A%E7%AC%AC%E5%9B%9B",
     "timestamp": "2026-12-30T22:44:55.927Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕天氣｜天文台：有一兩陣雨最高23度　冷鋒今夜至元旦初時橫過",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215185327870971904642187.jpeg/Eo1DRVF1pRew8VUwfEmJSKam4UBpH0xAdshyvHbIcrw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427537/%E9%99%A4%E5%A4%95%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8%E6%9C%80%E9%AB%9823%E5%BA%A6-%E5%86%B7%E9%8B%92%E4%BB%8A%E5%A4%9C%E8%87%B3%E5%85%83%E6%97%A6%E5%88%9D%E6%99%82%E6%A9%AB%E9%81%8E",
-    "timestamp": "2026-12-30T22:29:35.372Z",
     "strategy": ".content-card__main"
   }
 ];
