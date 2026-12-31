@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T19:17:34.393Z
+// Last updated: 2026-12-31T19:58:54.092Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警迪士尼放蛇上的士　需付「額外高速費用」最多$240　2司機被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215508890729320448672109.jpeg/EQH5ca7jrReiqHlKt_-3YqlLQGk5kxo_edFSKnnRUio?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427931/%E8%AD%A6%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%94%BE%E8%9B%87%E4%B8%8A%E7%9A%84%E5%A3%AB-%E9%9C%80%E4%BB%98-%E9%A1%8D%E5%A4%96%E9%AB%98%E9%80%9F%E8%B2%BB%E7%94%A8-%E6%9C%80%E5%A4%9A-240-2%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
+    "timestamp": "2026-12-31T19:58:54.092Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁爆拍《季節》郭富城常接收工：戀情低調曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260822/1167853048421158912926487.jpeg/ZUHjd6wfCK2btYDN-pooRzFAC50ty175jfmDV435g1c?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60427903/%E5%85%A8%E5%9C%8B%E4%BA%BA%E5%A4%A7%E5%B8%B8%E5%A7%94%E6%9C%83%E5%85%AC%E5%91%8A-%E9%99%B3%E5%90%89%E5%AF%A7%E7%AD%89%E4%BA%BA%E8%A2%AB%E7%BD%B7%E5%85%8D%E5%85%A8%E5%9C%8B%E4%BA%BA%E5%A4%A7%E4%BB%A3%E8%A1%A8%E8%81%B7%E5%8B%99",
     "timestamp": "2026-12-31T13:45:22.849Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "東張西望｜港女稱被逼買千五元藥粉　藥房退錢後仍心心不忿：應酬",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215403415446753280056341.jpeg/qlwoNPk6L0rxBpRGENvOrIZQMI1sOjz1hak07oWpNO4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427895/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E6%B8%AF%E5%A5%B3%E7%A8%B1%E8%A2%AB%E9%80%BC%E8%B2%B7%E5%8D%83%E4%BA%94%E5%85%83%E8%97%A5%E7%B2%89-%E8%97%A5%E6%88%BF%E9%80%80%E9%8C%A2%E5%BE%8C%E4%BB%8D%E5%BF%83%E5%BF%83%E4%B8%8D%E5%BF%BF-%E6%87%89%E9%85%AC",
-    "timestamp": "2026-12-31T13:30:38.444Z",
     "strategy": ".content-card__main"
   }
 ];
