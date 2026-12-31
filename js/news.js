@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T09:59:02.776Z
+// Last updated: 2026-12-31T10:19:22.374Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警是個大佬｜阿Bob與王敏奕相認極催淚　網民爆喊：被綜藝耽誤咗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215350379596746752463791.jpeg/l0cOjvOYRp-TV7a-OxN8F2mrgrVTfriWV_EZ21fxGds?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427820/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC-%E9%98%BFbob%E8%88%87%E7%8E%8B%E6%95%8F%E5%A5%95%E7%9B%B8%E8%AA%8D%E6%A5%B5%E5%82%AC%E6%B7%9A-%E7%B6%B2%E6%B0%91%E7%88%86%E5%96%8A-%E8%A2%AB%E7%B6%9C%E8%97%9D%E8%80%BD%E8%AA%A4%E5%92%97",
+    "timestamp": "2026-12-31T10:19:22.374Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "劉德華《About Life》巡唱第十一場　劉美君專程返港任表演嘉賓",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215249701020897280586431.jpeg/6-gEz3PFEdmG7ZColHXjI6JS3UGiHhoEFyp-bxcqfm8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427579/%E4%BD%8F%E6%88%B6%E6%B8%85%E6%99%A86%E9%BB%9E%E6%89%93%E8%B1%86%E6%BC%BF%E5%90%B5%E9%86%92%E5%85%A8%E6%A8%93-%E9%84%B0%E5%B1%85%E5%AF%AB-%E8%AB%96%E6%96%87-%E9%99%84%E6%89%93%E5%88%86%E8%A1%A8%E5%8B%B8%E6%94%B9%E5%96%9D%E7%89%9B%E5%A5%B6",
     "timestamp": "2026-12-31T02:36:10.392Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "石天欣經網民留言先知前夫再婚生仔  新一年接受「心理醫生」治療",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215247131028230144437568.jpeg/tHbhToScqNgDuj2_lOXBcb9xOSMBb1OH1YBtNtWAbTY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427576/%E7%9F%B3%E5%A4%A9%E6%AC%A3%E7%B6%93%E7%B6%B2%E6%B0%91%E7%95%99%E8%A8%80%E5%85%88%E7%9F%A5%E5%89%8D%E5%A4%AB%E5%86%8D%E5%A9%9A%E7%94%9F%E4%BB%94-%E6%96%B0%E4%B8%80%E5%B9%B4%E6%8E%A5%E5%8F%97-%E5%BF%83%E7%90%86%E9%86%AB%E7%94%9F-%E6%B2%BB%E7%99%82",
-    "timestamp": "2026-12-31T02:22:56.793Z",
     "strategy": ".content-card__main"
   }
 ];
