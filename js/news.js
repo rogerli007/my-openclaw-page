@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T16:45:04.510Z
+// Last updated: 2026-12-31T16:58:58.037Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "除夕倒數｜蘭桂坊人頭湧湧　旅客讚港倒數氣氛佳　料「飲足全晚」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215454870975680512037829.jpeg/ydFCuJvvIloLlppnNPyvPhJj91figzwsZfCiGkDwoho?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427918/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E8%98%AD%E6%A1%82%E5%9D%8A%E4%BA%BA%E9%A0%AD%E6%B9%A7%E6%B9%A7-%E6%97%85%E5%AE%A2%E8%AE%9A%E6%B8%AF%E5%80%92%E6%95%B8%E6%B0%A3%E6%B0%9B%E4%BD%B3-%E6%96%99-%E9%A3%B2%E8%B6%B3%E5%85%A8%E6%99%9A",
+    "timestamp": "2026-12-31T16:58:58.037Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕倒數｜蘭桂坊人頭湧湧　旅客讚港倒數氣氛佳　料「飲足全晚」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215298100004917248694701.jpeg/EXtfMxl_bFOEoeBTwuY5ts_vLfwYDE3HFvNVoBbzVaA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427435/%E9%96%8Bwhatsapp%E7%BE%A4%E7%B5%84%E9%9B%86%E7%B5%90%E9%A8%99%E5%BE%92-%E4%BA%A4%E6%B5%81%E5%BF%83%E5%BE%97-%E5%B0%8D%E6%96%B9%E6%83%B1%E7%BE%9E%E7%88%86%E7%B2%97%E7%A7%92%E9%80%80-%E7%B6%B2%E6%B0%91%E7%AC%91%E7%98%8B",
     "timestamp": "2026-12-31T10:45:10.995Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "持過期P牌貨車司機撞斃八旬婦　認不小心駕駛　囚14天停牌1年",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172147192912154624704895.jpeg/-ffFdGGgzAOdAcpfHr8P6ZbjlIWj6GY9qBYjFI0WIxQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427872/%E6%8C%81%E9%81%8E%E6%9C%9Fp%E7%89%8C%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%92%9E%E6%96%83%E5%85%AB%E6%97%AC%E5%A9%A6-%E8%AA%8D%E4%B8%8D%E5%B0%8F%E5%BF%83%E9%A7%95%E9%A7%9B-%E5%9B%9A14%E5%A4%A9%E5%81%9C%E7%89%8C1%E5%B9%B4",
-    "timestamp": "2026-12-31T10:29:56.599Z",
     "strategy": ".content-card__main"
   }
 ];
