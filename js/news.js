@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T10:19:22.374Z
+// Last updated: 2026-12-31T10:29:56.599Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "持過期P牌貨車司機撞斃八旬婦　認不小心駕駛　囚14天停牌1年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172147192912154624704895.jpeg/-ffFdGGgzAOdAcpfHr8P6ZbjlIWj6GY9qBYjFI0WIxQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427872/%E6%8C%81%E9%81%8E%E6%9C%9Fp%E7%89%8C%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%92%9E%E6%96%83%E5%85%AB%E6%97%AC%E5%A9%A6-%E8%AA%8D%E4%B8%8D%E5%B0%8F%E5%BF%83%E9%A7%95%E9%A7%9B-%E5%9B%9A14%E5%A4%A9%E5%81%9C%E7%89%8C1%E5%B9%B4",
+    "timestamp": "2026-12-31T10:29:56.599Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警是個大佬｜阿Bob與王敏奕相認極催淚　網民爆喊：被綜藝耽誤咗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215255564758552576219570.jpeg/VmnFLrdJZ_Bntwkf3GU1iKXp95AEUvQIF6B-yRegfsk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427606/%E7%9F%B3%E5%A4%A9%E6%AC%A3-%E5%BE%A1%E7%94%A8%E5%8F%97%E5%AE%B3%E4%BA%BA-%E6%88%B2%E5%A6%82%E4%BA%BA%E7%94%9F-%E9%80%A3%E7%BA%8C%E4%B8%89%E5%8A%87%E8%A2%AB%E5%A7%A6%E6%9B%BE%E5%98%86-%E4%B8%80%E4%B8%96%E8%A2%AB%E4%BA%BA%E5%BC%B7%E5%A7%A6",
     "timestamp": "2026-12-31T02:59:03.800Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "住戶清晨6點打豆漿吵醒全樓　鄰居寫「論文」附打分表勸改喝牛奶",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215249701020897280586431.jpeg/6-gEz3PFEdmG7ZColHXjI6JS3UGiHhoEFyp-bxcqfm8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427579/%E4%BD%8F%E6%88%B6%E6%B8%85%E6%99%A86%E9%BB%9E%E6%89%93%E8%B1%86%E6%BC%BF%E5%90%B5%E9%86%92%E5%85%A8%E6%A8%93-%E9%84%B0%E5%B1%85%E5%AF%AB-%E8%AB%96%E6%96%87-%E9%99%84%E6%89%93%E5%88%86%E8%A1%A8%E5%8B%B8%E6%94%B9%E5%96%9D%E7%89%9B%E5%A5%B6",
-    "timestamp": "2026-12-31T02:36:10.392Z",
     "strategy": ".content-card__main"
   }
 ];
