@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T10:29:56.599Z
+// Last updated: 2026-12-31T10:45:10.995Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "開WhatsApp群組集結騙徒「交流心得」對方惱羞爆粗秒退　網民笑瘋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215298100004917248694701.jpeg/EXtfMxl_bFOEoeBTwuY5ts_vLfwYDE3HFvNVoBbzVaA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427435/%E9%96%8Bwhatsapp%E7%BE%A4%E7%B5%84%E9%9B%86%E7%B5%90%E9%A8%99%E5%BE%92-%E4%BA%A4%E6%B5%81%E5%BF%83%E5%BE%97-%E5%B0%8D%E6%96%B9%E6%83%B1%E7%BE%9E%E7%88%86%E7%B2%97%E7%A7%92%E9%80%80-%E7%B6%B2%E6%B0%91%E7%AC%91%E7%98%8B",
+    "timestamp": "2026-12-31T10:45:10.995Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "持過期P牌貨車司機撞斃八旬婦　認不小心駕駛　囚14天停牌1年",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215266307868463104879156.jpeg/qgWG_hlEMptMOZJCB9LPOYlyLhpjaFS7ggO1MoIDtTI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427623/%E7%B2%89%E5%B6%BA%E8%BB%8D%E5%9C%B0%E5%8C%97%E6%9D%91%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E9%BB%91%E8%89%B2%E6%BF%83%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA",
     "timestamp": "2026-12-31T03:21:28.585Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "石天欣「御用受害人」戲如人生　連續三劇被姦曾嘆：一世被人強姦",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215255564758552576219570.jpeg/VmnFLrdJZ_Bntwkf3GU1iKXp95AEUvQIF6B-yRegfsk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427606/%E7%9F%B3%E5%A4%A9%E6%AC%A3-%E5%BE%A1%E7%94%A8%E5%8F%97%E5%AE%B3%E4%BA%BA-%E6%88%B2%E5%A6%82%E4%BA%BA%E7%94%9F-%E9%80%A3%E7%BA%8C%E4%B8%89%E5%8A%87%E8%A2%AB%E5%A7%A6%E6%9B%BE%E5%98%86-%E4%B8%80%E4%B8%96%E8%A2%AB%E4%BA%BA%E5%BC%B7%E5%A7%A6",
-    "timestamp": "2026-12-31T02:59:03.800Z",
     "strategy": ".content-card__main"
   }
 ];
