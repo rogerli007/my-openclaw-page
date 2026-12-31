@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T22:58:57.097Z
+// Last updated: 2026-12-31T23:18:28.478Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "杭州55歲女網交58歲鰥夫　遭闖屋非禮致骨折　警揭男方年齡報大數",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215007551230316544637942.png/AC8O5wqEYBfo4tkfuTwzfm5ezGb2NzkS_H8B5Px_AeQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427380/%E6%9D%AD%E5%B7%9E55%E6%AD%B2%E5%A5%B3%E7%B6%B2%E4%BA%A458%E6%AD%B2%E9%B0%A5%E5%A4%AB-%E9%81%AD%E9%97%96%E5%B1%8B%E9%9D%9E%E7%A6%AE%E8%87%B4%E9%AA%A8%E6%8A%98-%E8%AD%A6%E6%8F%AD%E7%94%B7%E6%96%B9%E5%B9%B4%E9%BD%A1%E5%A0%B1%E5%A4%A7%E6%95%B8",
+    "timestamp": "2026-12-31T23:18:28.478Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以色列情報指古巴或用伊朗無人機襲海湖莊園　特朗普證實已聽簡報",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215459426366918656674529.jpeg/gBko8ocECj5nI3FD5gnIMrfDm0faqrxmqphyDKqYcgw",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427920/%E9%99%A4%E5%A4%95%E5%A4%9C%E8%A7%80%E5%A1%98%E8%88%B9%E9%9A%BB%E5%BC%95%E6%93%8E%E9%81%8E%E7%86%B1%E8%B5%B7%E7%81%AB-14%E4%BA%BA%E7%8D%B2%E6%95%91%E9%80%81%E4%B8%8A%E5%B2%B8-%E9%80%94%E4%BA%BA%E6%93%94%E6%86%82-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-31T16:20:16.496Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕煙花．直播｜逾5萬枚煙花維港上演　放足15分鐘歷年規模最大",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261215/1209550255931002880216409.png/iVinh2YNmDH-DdjI5NjIvY0gLz4KT_-KU30HHlN9Bx4",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427521/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1-%E7%9B%B4%E6%92%AD-%E9%80%BE5%E8%90%AC%E6%9E%9A%E7%85%99%E8%8A%B1%E7%B6%AD%E6%B8%AF%E4%B8%8A%E6%BC%94-%E6%94%BE%E8%B6%B315%E5%88%86%E9%90%98%E6%AD%B7%E5%B9%B4%E8%A6%8F%E6%A8%A1%E6%9C%80%E5%A4%A7",
-    "timestamp": "2026-12-31T15:59:04.977Z",
     "strategy": ".content-card__main"
   }
 ];
