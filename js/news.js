@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T12:48:30.158Z
+// Last updated: 2026-12-31T13:18:46.851Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "除夕倒數｜尖沙咀逼爆　逾9萬人維港等睇煙花　有人下午1時已霸位",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215408195116208128173289.jpeg/zKRc5mxbH0SrXBqL5QQhKddatIjcofuENilmCjYpZgo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427893/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E5%B0%96%E6%B2%99%E5%92%80%E9%80%BC%E7%88%86-%E9%80%BE9%E8%90%AC%E4%BA%BA%E7%B6%AD%E6%B8%AF%E7%AD%89%E7%9D%87%E7%85%99%E8%8A%B1-%E6%9C%89%E4%BA%BA%E4%B8%8B%E5%8D%881%E6%99%82%E5%B7%B2%E9%9C%B8%E4%BD%8D",
+    "timestamp": "2026-12-31T13:18:46.851Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴西摩天輪纜繩突斷失控狂轉　7乘客困半空驚呼2人送院｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215267226915966976398102.png/FGUi6P_eBT0XqwmknFuwDBLNRxrCnbpHn4jcdp-I3HY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427690/%E6%97%A5%E6%9C%AC%E6%96%B0%E6%BD%9F%E8%BB%8A%E7%A6%8D3%E6%AD%BB1%E5%82%B7-%E4%B8%AD%E5%9C%8B%E9%A0%98%E4%BA%8B%E9%A4%A8-3%E6%AD%BB%E8%80%85%E7%82%BA%E9%A6%99%E6%B8%AF%E9%81%8A%E5%AE%A2-1%E4%BA%BA%E9%87%8D%E5%82%B7%E5%85%A5%E9%99%A2",
     "timestamp": "2026-12-31T05:20:08.936Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "元旦過關｜哪日最多人？保安局口岸通2.0登場　實時睇8大口岸人潮",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215286739006918656281654.jpeg/myZ3xsYnWohNiwzqdub-SgHvCZXG-aYekBebtpAXm7Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60427591/%E5%85%83%E6%97%A6%E9%81%8E%E9%97%9C-%E5%93%AA%E6%97%A5%E6%9C%80%E5%A4%9A%E4%BA%BA-%E4%BF%9D%E5%AE%89%E5%B1%80%E5%8F%A3%E5%B2%B8%E9%80%9A2-0%E7%99%BB%E5%A0%B4-%E5%AF%A6%E6%99%82%E7%9D%878%E5%A4%A7%E5%8F%A3%E5%B2%B8%E4%BA%BA%E6%BD%AE",
-    "timestamp": "2026-12-31T04:45:22.451Z",
     "strategy": ".content-card__main"
   }
 ];
