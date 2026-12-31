@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T01:47:46.794Z
+// Last updated: 2026-12-31T01:59:16.980Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2026回顧｜英偉達跌落神壇　AI神童遇滑鐵盧　盤點十筆最瘋狂交易",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427515/2026%E5%9B%9E%E9%A1%A7-%E8%8B%B1%E5%81%89%E9%81%94%E8%B7%8C%E8%90%BD%E7%A5%9E%E5%A3%87-ai%E7%A5%9E%E7%AB%A5%E9%81%87%E6%BB%91%E9%90%B5%E7%9B%A7-%E7%9B%A4%E9%BB%9E%E5%8D%81%E7%AD%86%E6%9C%80%E7%98%8B%E7%8B%82%E4%BA%A4%E6%98%93",
+    "timestamp": "2026-12-31T01:59:16.980Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "HKTVmall澄清流傳「暗網客戶資料」為虛假資料　非源自該公司系統",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231228/817031130757992448653724.jpeg/BnFX_MeGsrD4B-pzTkDoBMKW7QdZTID3ca_ezHGv3sw?v=w1920",
     "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427531/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%90%B3%E5%82%91%E8%8E%8A%E8%88%87%E8%A2%AB%E6%8D%95%E8%80%85%E7%8E%8B%E4%B8%81%E6%9C%AC%E4%BB%BB%E5%90%8C%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B-%E6%93%9A%E6%82%89%E6%9B%BE%E7%B5%84%E9%A3%AF%E5%B1%80",
     "timestamp": "2026-12-30T19:29:48.127Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁揭婚姻破裂內情：欠缺信任加上男方花弗離婚",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556306380591104280971.jpeg/okDWcFI0661scx93klBgoDtsuQHLZA45hOgeDIToHgw",
-    "url": "https://www.hk01.com/01TV/60426065/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%AD%E5%A9%9A%E5%A7%BB%E7%A0%B4%E8%A3%82%E5%85%A7%E6%83%85-%E6%AC%A0%E7%BC%BA%E4%BF%A1%E4%BB%BB%E5%8A%A0%E4%B8%8A%E7%94%B7%E6%96%B9%E8%8A%B1%E5%BC%97%E9%9B%A2%E5%A9%9A",
-    "timestamp": "2026-12-30T19:17:53.647Z",
     "strategy": ".content-card__main"
   }
 ];
