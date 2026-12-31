@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T16:58:58.037Z
+// Last updated: 2026-12-31T17:18:26.767Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁打理時裝生意回本快：早起跑批發賺錢養家",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198951219200672389.jpeg/-5WZzah4fZC5Pz5QSHpcUGW7lWQMwuPNmV2GUJldhlA",
+    "url": "https://www.hk01.com/01TV/60426070/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%89%93%E7%90%86%E6%99%82%E8%A3%9D%E7%94%9F%E6%84%8F%E5%9B%9E%E6%9C%AC%E5%BF%AB-%E6%97%A9%E8%B5%B7%E8%B7%91%E6%89%B9%E7%99%BC%E8%B3%BA%E9%8C%A2%E9%A4%8A%E5%AE%B6",
+    "timestamp": "2026-12-31T17:18:26.767Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕倒數｜蘭桂坊人頭湧湧　旅客讚港倒數氣氛佳　料「飲足全晚」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215340404220628992187492.png/xW9k2brsFaxoLYWn3bywthCC5r3_KLq-QZHNwUGRzcE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427814/%E5%9C%8B%E9%9A%9B%E9%A8%8E%E8%A1%93%E4%B8%AD%E5%BF%83%E8%80%81%E9%A6%AC%E9%98%BF%E6%AF%9B%E7%8D%B2%E6%9C%89%E5%BF%83%E4%BA%BA%E6%AD%A3%E5%BC%8F%E9%A0%98%E9%A4%8A-%E5%AE%9A%E5%B1%85%E6%B8%85%E6%B0%B4%E7%81%A3%E9%A0%A4%E9%A4%8A%E5%A4%A9%E5%B9%B4",
     "timestamp": "2026-12-31T10:58:59.855Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "開WhatsApp群組集結騙徒「交流心得」對方惱羞爆粗秒退　網民笑瘋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215298100004917248694701.jpeg/EXtfMxl_bFOEoeBTwuY5ts_vLfwYDE3HFvNVoBbzVaA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427435/%E9%96%8Bwhatsapp%E7%BE%A4%E7%B5%84%E9%9B%86%E7%B5%90%E9%A8%99%E5%BE%92-%E4%BA%A4%E6%B5%81%E5%BF%83%E5%BE%97-%E5%B0%8D%E6%96%B9%E6%83%B1%E7%BE%9E%E7%88%86%E7%B2%97%E7%A7%92%E9%80%80-%E7%B6%B2%E6%B0%91%E7%AC%91%E7%98%8B",
-    "timestamp": "2026-12-31T10:45:10.995Z",
     "strategy": ".content-card__main"
   }
 ];
