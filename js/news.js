@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T21:45:00.152Z
+// Last updated: 2026-12-31T22:18:35.538Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元旦天氣｜多雲較涼　日間部份時間天色明朗　氣溫徘徊17度左右",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215185327870971904642187.jpeg/Eo1DRVF1pRew8VUwfEmJSKam4UBpH0xAdshyvHbIcrw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427935/%E5%85%83%E6%97%A6%E5%A4%A9%E6%B0%A3-%E5%A4%9A%E9%9B%B2%E8%BC%83%E6%B6%BC-%E6%97%A5%E9%96%93%E9%83%A8%E4%BB%BD%E6%99%82%E9%96%93%E5%A4%A9%E8%89%B2%E6%98%8E%E6%9C%97-%E6%B0%A3%E6%BA%AB%E5%BE%98%E5%BE%8A17%E5%BA%A6%E5%B7%A6%E5%8F%B3",
+    "timestamp": "2026-12-31T22:18:35.538Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "李在明新年致辭：將續尋求與朝鮮對話　迅速從美國收回戰時指揮權",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260315/1109859021306728448697250.jpeg/HzArdBFv0hNFVf0dW2GFxNaxM6wDNyVBCD5way0-cGs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427909/%E6%B8%AF%E5%AE%89%E9%86%AB%E9%99%A2%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%93%B4%E5%A4%A7-%E9%86%AB%E8%A1%9E%E5%B1%80%E6%9A%AB%E5%81%9C%E8%A9%B2%E9%99%A2%E6%89%80%E6%9C%89%E9%86%AB%E7%99%82%E6%A9%9F%E6%A7%8B%E8%88%87%E9%86%AB%E5%81%A5%E9%80%9A%E9%80%A3%E6%8E%A5",
     "timestamp": "2026-12-31T14:58:55.627Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警察招募App遭未授權登入　涉540個帳戶已暫停運作　網罪科正調查",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215435310972801024546789.jpeg/xZtKiW6gqjW8N5-mAhEk6cIKn6_nPBAkoD9V66A_Ves?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427910/%E8%AD%A6%E5%AF%9F%E6%8B%9B%E5%8B%9Fapp%E9%81%AD%E6%9C%AA%E6%8E%88%E6%AC%8A%E7%99%BB%E5%85%A5-%E6%B6%89540%E5%80%8B%E5%B8%B3%E6%88%B6%E5%B7%B2%E6%9A%AB%E5%81%9C%E9%81%8B%E4%BD%9C-%E7%B6%B2%E7%BD%AA%E7%A7%91%E6%AD%A3%E8%AA%BF%E6%9F%A5",
-    "timestamp": "2026-12-31T14:45:20.178Z",
     "strategy": ".content-card__main"
   }
 ];
