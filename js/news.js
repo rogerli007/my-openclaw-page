@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T15:18:42.950Z
+// Last updated: 2026-12-31T15:29:55.132Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "桌球｜年終世一吳宜澤陷出軌醜聞　內地女星孫怡揭他謊稱單身",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215329359741587456365789.png/xSRL2XrZhtDCqYzIRfGrxN_ZW4QOMRIpIr3RZSK90WU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427744/%E6%A1%8C%E7%90%83-%E5%B9%B4%E7%B5%82%E4%B8%96%E4%B8%80%E5%90%B3%E5%AE%9C%E6%BE%A4%E9%99%B7%E5%87%BA%E8%BB%8C%E9%86%9C%E8%81%9E-%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%98%9F%E5%AD%AB%E6%80%A1%E6%8F%AD%E4%BB%96%E8%AC%8A%E7%A8%B1%E5%96%AE%E8%BA%AB",
+    "timestamp": "2026-12-31T15:29:55.132Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "屯門輕鐵石排站　老婦意外墮軌　救援人員到場救起清醒送院治理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215350538778972160567134.jpeg/hnWVqHfCAwDElUsEampAj6qfcFzU3eh8pmifUaZon1E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427795/%E6%B9%AF%E6%B4%9B%E9%9B%AF%E5%A4%A7%E6%9B%AC%E9%81%B2%E4%BE%86%E4%B8%89%E5%B9%B4%E8%9C%9C%E6%9C%88%E9%9D%9A%E7%9B%B8-%E7%94%9C%E8%AE%9A%E8%80%81%E5%85%AC%E9%A6%AC%E5%9C%8B%E6%98%8E-%E6%9C%80%E4%BD%B3%E6%94%9D%E5%BD%B1%E5%B8%AB",
     "timestamp": "2026-12-31T09:20:11.920Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張達明首揭去年突發中風入院坐輪椅　昔日抗癌致雙腳麻痺口齒不清",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215337660361478144049357.jpeg/8XAOR_8lIIkBE6PCci2vOMGl0n30etVANI7EyzSOxMs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427794/%E5%BC%B5%E9%81%94%E6%98%8E%E9%A6%96%E6%8F%AD%E5%8E%BB%E5%B9%B4%E7%AA%81%E7%99%BC%E4%B8%AD%E9%A2%A8%E5%85%A5%E9%99%A2%E5%9D%90%E8%BC%AA%E6%A4%85-%E6%98%94%E6%97%A5%E6%8A%97%E7%99%8C%E8%87%B4%E9%9B%99%E8%85%B3%E9%BA%BB%E7%97%BA%E5%8F%A3%E9%BD%92%E4%B8%8D%E6%B8%85",
-    "timestamp": "2026-12-31T08:59:11.115Z",
     "strategy": ".content-card__main"
   }
 ];
