@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T08:22:41.535Z
+// Last updated: 2026-12-31T08:35:16.084Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "幫手搵人｜啟晴邨康晴樓74歲腦退化翁吳家進失蹤　家人急報警尋人",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215341549542445056651489.jpeg/QW1vnqiybvxo_8Q8ItmIoqXm8MrR9W4uMG2faTBtn2k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427816/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%95%9F%E6%99%B4%E9%82%A8%E5%BA%B7%E6%99%B4%E6%A8%9374%E6%AD%B2%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E5%90%B3%E5%AE%B6%E9%80%B2%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E6%80%A5%E5%A0%B1%E8%AD%A6%E5%B0%8B%E4%BA%BA",
+    "timestamp": "2026-12-31T08:35:16.084Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "夫妻肺片丨蕭正楠示範寵妻天花板　徐榮自爆屋企有4個廁所",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214215453946155008483609.jpeg/uOHGuN_5F3tbpl5WvkCmSt7D7csjqiWO3L3XMdy91zE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427565/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1-8%E5%A4%A7%E8%A7%80%E8%B3%9E%E4%BD%8D-%E5%B0%96%E6%B2%99%E5%92%80%E5%B0%81%E8%B7%AF%E5%8F%8A%E5%8F%A3%E5%B2%B8%E5%AE%89%E6%8E%92%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85",
     "timestamp": "2026-12-31T01:20:12.162Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜曼聯主場2：0挫新特蘭　兩連勝與降班區拉開4分差距",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215223994148458496419875.jpeg/Yz9j05I00hy1m-7oMoUC2bNVFvWmoXUKqQV-DKkFfgw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427560/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF%E4%B8%BB%E5%A0%B42-0%E6%8C%AB%E6%96%B0%E7%89%B9%E8%98%AD-%E5%85%A9%E9%80%A3%E5%8B%9D%E8%88%87%E9%99%8D%E7%8F%AD%E5%8D%80%E6%8B%89%E9%96%8B4%E5%88%86%E5%B7%AE%E8%B7%9D",
-    "timestamp": "2026-12-31T00:53:18.755Z",
     "strategy": ".content-card__main"
   }
 ];
