@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T17:29:28.423Z
+// Last updated: 2026-12-31T17:45:14.731Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨年2027：日本韓國迎新年　傳統敲鐘儀式與無人機表演登場｜多圖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215476635462012928761954.jpeg/ZPO746jCtrFWvQPKxORPYNqbrMMwcZan8XnacfF52nE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427922/%E8%B7%A8%E5%B9%B42027-%E6%97%A5%E6%9C%AC%E9%9F%93%E5%9C%8B%E8%BF%8E%E6%96%B0%E5%B9%B4-%E5%82%B3%E7%B5%B1%E6%95%B2%E9%90%98%E5%84%80%E5%BC%8F%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A1%A8%E6%BC%94%E7%99%BB%E5%A0%B4-%E5%A4%9A%E5%9C%96",
+    "timestamp": "2026-12-31T17:45:14.731Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跨年2027：日本韓國迎新年　傳統敲鐘儀式與無人機表演登場｜多圖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250105/952704828696432640842657.jpeg/1CJe30recp7hldgV0iJh6Zvb50in7jSN3WVTct1lU3I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427880/%E4%B8%83%E6%97%AC%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E6%92%9E%E6%96%83%E8%80%81%E5%A9%A6-%E5%AE%98%E6%8E%A5%E7%B4%8D%E4%BA%8B%E4%B8%BB%E8%A1%A3%E8%89%B2%E6%88%96%E7%A4%99%E8%A2%AB%E5%91%8A%E8%A7%80%E5%AF%9F-%E8%A3%81%E5%8D%B1%E9%A7%95%E7%BD%AA%E8%84%AB",
     "timestamp": "2026-12-31T11:29:35.396Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超特攻｜阿仙奴新年第一擊　「大」勝冇難度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215291010754547712408937.jpeg/qjJT-AugI-49s5nbndhl1uMz9bf7fJjJH7DggR-w4IE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427313/%E8%8B%B1%E8%B6%85%E7%89%B9%E6%94%BB-%E9%98%BF%E4%BB%99%E5%A5%B4%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%93%8A-%E5%A4%A7-%E5%8B%9D%E5%86%87%E9%9B%A3%E5%BA%A6",
-    "timestamp": "2026-12-31T11:18:26.696Z",
     "strategy": ".content-card__main"
   }
 ];
