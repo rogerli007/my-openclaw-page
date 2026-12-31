@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T18:58:55.870Z
+// Last updated: 2026-12-31T19:17:34.393Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁爆拍《季節》郭富城常接收工：戀情低調曝光",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198124941312781439.jpeg/kaS4Zd-qqYuzjr9kNG-B7U25pxd4bj7-YLMMDmCzDA4",
+    "url": "https://www.hk01.com/01TV/60426072/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%88%86%E6%8B%8D-%E5%AD%A3%E7%AF%80-%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%B8%B8%E6%8E%A5%E6%94%B6%E5%B7%A5-%E6%88%80%E6%83%85%E4%BD%8E%E8%AA%BF%E6%9B%9D%E5%85%89",
+    "timestamp": "2026-12-31T19:17:34.393Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "保溫杯清潔｜內膽有異味勿用鋼絲刷 教5大正確清洗方法及使用禁忌",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215403415446753280056341.jpeg/qlwoNPk6L0rxBpRGENvOrIZQMI1sOjz1hak07oWpNO4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427895/%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E6%B8%AF%E5%A5%B3%E7%A8%B1%E8%A2%AB%E9%80%BC%E8%B2%B7%E5%8D%83%E4%BA%94%E5%85%83%E8%97%A5%E7%B2%89-%E8%97%A5%E6%88%BF%E9%80%80%E9%8C%A2%E5%BE%8C%E4%BB%8D%E5%BF%83%E5%BF%83%E4%B8%8D%E5%BF%BF-%E6%87%89%E9%85%AC",
     "timestamp": "2026-12-31T13:30:38.444Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕倒數｜尖沙咀逼爆　逾9萬人維港等睇煙花　有人下午1時已霸位",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215408195116208128173289.jpeg/zKRc5mxbH0SrXBqL5QQhKddatIjcofuENilmCjYpZgo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427893/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E5%B0%96%E6%B2%99%E5%92%80%E9%80%BC%E7%88%86-%E9%80%BE9%E8%90%AC%E4%BA%BA%E7%B6%AD%E6%B8%AF%E7%AD%89%E7%9D%87%E7%85%99%E8%8A%B1-%E6%9C%89%E4%BA%BA%E4%B8%8B%E5%8D%881%E6%99%82%E5%B7%B2%E9%9C%B8%E4%BD%8D",
-    "timestamp": "2026-12-31T13:18:46.851Z",
     "strategy": ".content-card__main"
   }
 ];
