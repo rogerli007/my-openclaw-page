@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T17:59:02.522Z
+// Last updated: 2026-12-31T18:20:45.106Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姚正菁對「郭富城初戀」標籤感無奈：憶年少純粹拍拖",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198733115392482670.jpeg/nC3BSaqb_mxPIEqj9-z1wWkRG51QicQcdKO7rnSju64",
+    "url": "https://www.hk01.com/01TV/60426071/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%B0%8D-%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%88%9D%E6%88%80-%E6%A8%99%E7%B1%A4%E6%84%9F%E7%84%A1%E5%A5%88-%E6%86%B6%E5%B9%B4%E5%B0%91%E7%B4%94%E7%B2%B9%E6%8B%8D%E6%8B%96",
+    "timestamp": "2026-12-31T18:20:45.106Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕夜觀塘觀光船起火｜乘客過船順便欣賞煙花　憶述︰睇埋架船燒",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215317828920414208205493.jpeg/hxuy_l5dsFxKAN1RlGb_Uvel6zQQEU5fZ-2IjWftiI0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427672/%E7%8F%BE%E9%87%91%E7%82%BA%E7%8E%8B-%E7%BE%8E%E5%9C%8B%E5%A4%AB%E5%A6%BB%E5%B9%B4%E9%96%8B%E9%80%BE50%E5%80%8B%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6-%E6%9C%AA%E8%A8%88%E6%81%AF%E5%B7%B2%E8%B3%BA1%E8%90%AC%E7%BE%8E%E5%85%83%E7%8D%8E%E5%8B%B5",
     "timestamp": "2026-12-31T12:37:53.580Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "青衣長康邨康安樓　46歲男除夕傍晚暈倒家中　朋友揭發惜已太遲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260902/1171753299100045312310785.jpeg/Ukj3yoiEehgsSwJkemZ6TUbUwyfQ1r4KfERx_1lEcf8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427881/%E9%9D%92%E8%A1%A3%E9%95%B7%E5%BA%B7%E9%82%A8%E5%BA%B7%E5%AE%89%E6%A8%93-46%E6%AD%B2%E7%94%B7%E9%99%A4%E5%A4%95%E5%82%8D%E6%99%9A%E6%9A%88%E5%80%92%E5%AE%B6%E4%B8%AD-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%B7%B2%E5%A4%AA%E9%81%B2",
-    "timestamp": "2026-12-31T11:45:07.806Z",
     "strategy": ".content-card__main"
   }
 ];
