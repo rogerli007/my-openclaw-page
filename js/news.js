@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T16:20:16.496Z
+// Last updated: 2026-12-31T16:45:04.510Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "除夕倒數｜蘭桂坊人頭湧湧　旅客讚港倒數氣氛佳　料「飲足全晚」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215454870975680512037829.jpeg/ydFCuJvvIloLlppnNPyvPhJj91figzwsZfCiGkDwoho?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427918/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E8%98%AD%E6%A1%82%E5%9D%8A%E4%BA%BA%E9%A0%AD%E6%B9%A7%E6%B9%A7-%E6%97%85%E5%AE%A2%E8%AE%9A%E6%B8%AF%E5%80%92%E6%95%B8%E6%B0%A3%E6%B0%9B%E4%BD%B3-%E6%96%99-%E9%A3%B2%E8%B6%B3%E5%85%A8%E6%99%9A",
+    "timestamp": "2026-12-31T16:45:04.510Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕夜觀塘船隻引擎過熱起火　14人獲救送上岸　途人擔憂｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260903/1172147192912154624704895.jpeg/-ffFdGGgzAOdAcpfHr8P6ZbjlIWj6GY9qBYjFI0WIxQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427872/%E6%8C%81%E9%81%8E%E6%9C%9Fp%E7%89%8C%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%92%9E%E6%96%83%E5%85%AB%E6%97%AC%E5%A9%A6-%E8%AA%8D%E4%B8%8D%E5%B0%8F%E5%BF%83%E9%A7%95%E9%A7%9B-%E5%9B%9A14%E5%A4%A9%E5%81%9C%E7%89%8C1%E5%B9%B4",
     "timestamp": "2026-12-31T10:29:56.599Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警是個大佬｜阿Bob與王敏奕相認極催淚　網民爆喊：被綜藝耽誤咗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215350379596746752463791.jpeg/l0cOjvOYRp-TV7a-OxN8F2mrgrVTfriWV_EZ21fxGds?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427820/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC-%E9%98%BFbob%E8%88%87%E7%8E%8B%E6%95%8F%E5%A5%95%E7%9B%B8%E8%AA%8D%E6%A5%B5%E5%82%AC%E6%B7%9A-%E7%B6%B2%E6%B0%91%E7%88%86%E5%96%8A-%E8%A2%AB%E7%B6%9C%E8%97%9D%E8%80%BD%E8%AA%A4%E5%92%97",
-    "timestamp": "2026-12-31T10:19:22.374Z",
     "strategy": ".content-card__main"
   }
 ];
