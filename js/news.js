@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T21:18:12.281Z
+// Last updated: 2026-12-31T21:45:00.152Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "李在明新年致辭：將續尋求與朝鮮對話　迅速從美國收回戰時指揮權",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207115466800107520381270.jpeg/Z7hfC4DPSyTdePeQNJ627SnzwgIGsGBfogTvNqIE7zY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427939/%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%AD-%E5%B0%87%E7%BA%8C%E5%B0%8B%E6%B1%82%E8%88%87%E6%9C%9D%E9%AE%AE%E5%B0%8D%E8%A9%B1-%E8%BF%85%E9%80%9F%E5%BE%9E%E7%BE%8E%E5%9C%8B%E6%94%B6%E5%9B%9E%E6%88%B0%E6%99%82%E6%8C%87%E6%8F%AE%E6%AC%8A",
+    "timestamp": "2026-12-31T21:45:00.152Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "結伴到灣仔看完煙花　醉女疑衝出馬路遭的士撞傷　昏迷送院不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215435310972801024546789.jpeg/xZtKiW6gqjW8N5-mAhEk6cIKn6_nPBAkoD9V66A_Ves?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427910/%E8%AD%A6%E5%AF%9F%E6%8B%9B%E5%8B%9Fapp%E9%81%AD%E6%9C%AA%E6%8E%88%E6%AC%8A%E7%99%BB%E5%85%A5-%E6%B6%89540%E5%80%8B%E5%B8%B3%E6%88%B6%E5%B7%B2%E6%9A%AB%E5%81%9C%E9%81%8B%E4%BD%9C-%E7%B6%B2%E7%BD%AA%E7%A7%91%E6%AD%A3%E8%AA%BF%E6%9F%A5",
     "timestamp": "2026-12-31T14:45:20.178Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕｜蘭桂坊愈夜愈熱鬧　有內地客稱跨年住宿貴　提早打卡後即走",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215427389832564736398457.jpeg/1Of0fdSYPxhnTeG5rY_isvclu_TSIb-V8CpD7fAqQ-0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427901/%E9%99%A4%E5%A4%95-%E8%98%AD%E6%A1%82%E5%9D%8A%E6%84%88%E5%A4%9C%E6%84%88%E7%86%B1%E9%AC%A7-%E6%9C%89%E5%85%A7%E5%9C%B0%E5%AE%A2%E7%A8%B1%E8%B7%A8%E5%B9%B4%E4%BD%8F%E5%AE%BF%E8%B2%B4-%E6%8F%90%E6%97%A9%E6%89%93%E5%8D%A1%E5%BE%8C%E5%8D%B3%E8%B5%B0",
-    "timestamp": "2026-12-31T14:19:40.762Z",
     "strategy": ".content-card__main"
   }
 ];
