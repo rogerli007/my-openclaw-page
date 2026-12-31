@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T14:45:20.178Z
+// Last updated: 2026-12-31T14:58:55.627Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "港安醫院資料外泄擴大　醫衞局暫停該院所有醫療機構與醫健通連接",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260315/1109859021306728448697250.jpeg/HzArdBFv0hNFVf0dW2GFxNaxM6wDNyVBCD5way0-cGs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427909/%E6%B8%AF%E5%AE%89%E9%86%AB%E9%99%A2%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%93%B4%E5%A4%A7-%E9%86%AB%E8%A1%9E%E5%B1%80%E6%9A%AB%E5%81%9C%E8%A9%B2%E9%99%A2%E6%89%80%E6%9C%89%E9%86%AB%E7%99%82%E6%A9%9F%E6%A7%8B%E8%88%87%E9%86%AB%E5%81%A5%E9%80%9A%E9%80%A3%E6%8E%A5",
+    "timestamp": "2026-12-31T14:58:55.627Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "警察招募App遭未授權登入　涉540個帳戶已暫停運作　網罪科正調查",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215341549542445056651489.jpeg/QW1vnqiybvxo_8Q8ItmIoqXm8MrR9W4uMG2faTBtn2k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427816/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%95%9F%E6%99%B4%E9%82%A8%E5%BA%B7%E6%99%B4%E6%A8%9374%E6%AD%B2%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E5%90%B3%E5%AE%B6%E9%80%B2%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E6%80%A5%E5%A0%B1%E8%AD%A6%E5%B0%8B%E4%BA%BA",
     "timestamp": "2026-12-31T08:35:16.084Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "夫妻肺片丨蕭正楠示範寵妻天花板　徐榮自爆屋企有4個廁所",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215330460700250112468950.jpeg/XbaFqchjb2JxgRBQrLBcZQG2qmFkYMQ2RHXXpkR116Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427780/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E8%95%AD%E6%AD%A3%E6%A5%A0%E7%A4%BA%E7%AF%84%E5%AF%B5%E5%A6%BB%E5%A4%A9%E8%8A%B1%E6%9D%BF-%E5%BE%90%E6%A6%AE%E8%87%AA%E7%88%86%E5%B1%8B%E4%BC%81%E6%9C%894%E5%80%8B%E5%BB%81%E6%89%80",
-    "timestamp": "2026-12-31T08:22:41.535Z",
     "strategy": ".content-card__main"
   }
 ];
