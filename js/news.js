@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T14:58:55.627Z
+// Last updated: 2026-12-31T15:18:42.950Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "屯門輕鐵石排站　老婦意外墮軌　救援人員到場救起清醒送院治理",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215442042679726080324198.png/oMlOi_7jBknFWP0Cp52EPZJmSah6nZTOtmnX0LZp19A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427913/%E5%B1%AF%E9%96%80%E8%BC%95%E9%90%B5%E7%9F%B3%E6%8E%92%E7%AB%99-%E8%80%81%E5%A9%A6%E6%84%8F%E5%A4%96%E5%A2%AE%E8%BB%8C-%E6%95%91%E6%8F%B4%E4%BA%BA%E5%93%A1%E5%88%B0%E5%A0%B4%E6%95%91%E8%B5%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
+    "timestamp": "2026-12-31T15:18:42.950Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "港安醫院資料外泄擴大　醫衞局暫停該院所有醫療機構與醫健通連接",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215337660361478144049357.jpeg/8XAOR_8lIIkBE6PCci2vOMGl0n30etVANI7EyzSOxMs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427794/%E5%BC%B5%E9%81%94%E6%98%8E%E9%A6%96%E6%8F%AD%E5%8E%BB%E5%B9%B4%E7%AA%81%E7%99%BC%E4%B8%AD%E9%A2%A8%E5%85%A5%E9%99%A2%E5%9D%90%E8%BC%AA%E6%A4%85-%E6%98%94%E6%97%A5%E6%8A%97%E7%99%8C%E8%87%B4%E9%9B%99%E8%85%B3%E9%BA%BB%E7%97%BA%E5%8F%A3%E9%BD%92%E4%B8%8D%E6%B8%85",
     "timestamp": "2026-12-31T08:59:11.115Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "幫手搵人｜啟晴邨康晴樓74歲腦退化翁吳家進失蹤　家人急報警尋人",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215341549542445056651489.jpeg/QW1vnqiybvxo_8Q8ItmIoqXm8MrR9W4uMG2faTBtn2k?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427816/%E5%B9%AB%E6%89%8B%E6%90%B5%E4%BA%BA-%E5%95%9F%E6%99%B4%E9%82%A8%E5%BA%B7%E6%99%B4%E6%A8%9374%E6%AD%B2%E8%85%A6%E9%80%80%E5%8C%96%E7%BF%81%E5%90%B3%E5%AE%B6%E9%80%B2%E5%A4%B1%E8%B9%A4-%E5%AE%B6%E4%BA%BA%E6%80%A5%E5%A0%B1%E8%AD%A6%E5%B0%8B%E4%BA%BA",
-    "timestamp": "2026-12-31T08:35:16.084Z",
     "strategy": ".content-card__main"
   }
 ];
