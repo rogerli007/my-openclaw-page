@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T18:20:45.106Z
+// Last updated: 2026-12-31T18:45:05.051Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美媒稱特朗普考慮重啟對伊朗大規模打擊　德黑蘭：已做好應戰準備",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215494312599490560930685.jpeg/E5USG6XDDZ_fzKZQ9SeZABvQ7Q7ihMacDEQ4oAxEOKA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427924/%E7%BE%8E%E5%AA%92%E7%A8%B1%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E9%87%8D%E5%95%9F%E5%B0%8D%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%89%93%E6%93%8A-%E5%BE%B7%E9%BB%91%E8%98%AD-%E5%B7%B2%E5%81%9A%E5%A5%BD%E6%87%89%E6%88%B0%E6%BA%96%E5%82%99",
+    "timestamp": "2026-12-31T18:45:05.051Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姚正菁對「郭富城初戀」標籤感無奈：憶年少純粹拍拖",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215397696555192320265041.png/eIMzR2ukc2Q5nZ7nN3mtsu0QNSaYzPOaMAhgzzAIYM8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427886/%E5%B7%B4%E8%A5%BF%E6%91%A9%E5%A4%A9%E8%BC%AA%E7%BA%9C%E7%B9%A9%E7%AA%81%E6%96%B7%E5%A4%B1%E6%8E%A7%E7%8B%82%E8%BD%89-7%E4%B9%98%E5%AE%A2%E5%9B%B0%E5%8D%8A%E7%A9%BA%E9%A9%9A%E5%91%BC2%E4%BA%BA%E9%80%81%E9%99%A2-%E6%9C%89%E7%89%87",
     "timestamp": "2026-12-31T12:48:30.158Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "現金為王！美國夫妻年開逾50個銀行帳戶　未計息已賺1萬美元獎勵",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215317828920414208205493.jpeg/hxuy_l5dsFxKAN1RlGb_Uvel6zQQEU5fZ-2IjWftiI0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427672/%E7%8F%BE%E9%87%91%E7%82%BA%E7%8E%8B-%E7%BE%8E%E5%9C%8B%E5%A4%AB%E5%A6%BB%E5%B9%B4%E9%96%8B%E9%80%BE50%E5%80%8B%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6-%E6%9C%AA%E8%A8%88%E6%81%AF%E5%B7%B2%E8%B3%BA1%E8%90%AC%E7%BE%8E%E5%85%83%E7%8D%8E%E5%8B%B5",
-    "timestamp": "2026-12-31T12:37:53.580Z",
     "strategy": ".content-card__main"
   }
 ];
