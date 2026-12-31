@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T02:59:03.800Z
+// Last updated: 2026-12-31T03:21:28.585Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "粉嶺軍地北村倉庫起火一度傳爆炸聲　黑色濃煙席捲半空",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215266307868463104879156.jpeg/qgWG_hlEMptMOZJCB9LPOYlyLhpjaFS7ggO1MoIDtTI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427623/%E7%B2%89%E5%B6%BA%E8%BB%8D%E5%9C%B0%E5%8C%97%E6%9D%91%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E9%BB%91%E8%89%B2%E6%BF%83%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA",
+    "timestamp": "2026-12-31T03:21:28.585Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "石天欣「御用受害人」戲如人生　連續三劇被姦曾嘆：一世被人強姦",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556262810161152046598.jpeg/muvHaMkPlgNQs7F6_MTqO8nDtAMgUT0Unurk3p7q5N4",
     "url": "https://www.hk01.com/01TV/60426066/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%96%AE%E8%A6%AA%E6%92%AB%E9%A4%8A%E5%85%A9%E5%A5%B3-%E6%95%99%E5%B0%8E%E5%A5%B3%E5%85%92%E5%A4%A7%E6%96%B9%E8%87%AA%E4%BF%A1",
     "timestamp": "2026-12-30T20:45:14.270Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁單親撫養兩女 教導女兒大方自信",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556262810161152046598.jpeg/muvHaMkPlgNQs7F6_MTqO8nDtAMgUT0Unurk3p7q5N4",
-    "url": "https://www.hk01.com/01TV/60426066/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%96%AE%E8%A6%AA%E6%92%AB%E9%A4%8A%E5%85%A9%E5%A5%B3-%E6%95%99%E5%B0%8E%E5%A5%B3%E5%85%92%E5%A4%A7%E6%96%B9%E8%87%AA%E4%BF%A1",
-    "timestamp": "2026-12-30T20:19:42.077Z",
     "strategy": ".content-card__main"
   }
 ];
