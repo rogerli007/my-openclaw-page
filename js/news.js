@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T09:20:11.920Z
+// Last updated: 2026-12-31T09:59:02.776Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "劉德華《About Life》巡唱第十一場　劉美君專程返港任表演嘉賓",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215354871536947200708649.jpeg/KMH3fU4l3MnrJ1kkamkWymyUJ1U3a3BojVEMyo1RDMo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60427844/%E5%8A%89%E5%BE%B7%E8%8F%AF-about-life-%E5%B7%A1%E5%94%B1%E7%AC%AC%E5%8D%81%E4%B8%80%E5%A0%B4-%E5%8A%89%E7%BE%8E%E5%90%9B%E5%B0%88%E7%A8%8B%E8%BF%94%E6%B8%AF%E4%BB%BB%E8%A1%A8%E6%BC%94%E5%98%89%E8%B3%93",
+    "timestamp": "2026-12-31T09:59:02.776Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "湯洛雯大曬遲來三年蜜月靚相　甜讚老公馬國明「最佳攝影師」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215247131028230144437568.jpeg/tHbhToScqNgDuj2_lOXBcb9xOSMBb1OH1YBtNtWAbTY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427576/%E7%9F%B3%E5%A4%A9%E6%AC%A3%E7%B6%93%E7%B6%B2%E6%B0%91%E7%95%99%E8%A8%80%E5%85%88%E7%9F%A5%E5%89%8D%E5%A4%AB%E5%86%8D%E5%A9%9A%E7%94%9F%E4%BB%94-%E6%96%B0%E4%B8%80%E5%B9%B4%E6%8E%A5%E5%8F%97-%E5%BF%83%E7%90%86%E9%86%AB%E7%94%9F-%E6%B2%BB%E7%99%82",
     "timestamp": "2026-12-31T02:22:56.793Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2026回顧｜英偉達跌落神壇　AI神童遇滑鐵盧　盤點十筆最瘋狂交易",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261216/1209877308282769408512739.jpeg/jRlNv4Efz4QOVWSjw5y0T7qP418vElU_066aJdOumiU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427515/2026%E5%9B%9E%E9%A1%A7-%E8%8B%B1%E5%81%89%E9%81%94%E8%B7%8C%E8%90%BD%E7%A5%9E%E5%A3%87-ai%E7%A5%9E%E7%AB%A5%E9%81%87%E6%BB%91%E9%90%B5%E7%9B%A7-%E7%9B%A4%E9%BB%9E%E5%8D%81%E7%AD%86%E6%9C%80%E7%98%8B%E7%8B%82%E4%BA%A4%E6%98%93",
-    "timestamp": "2026-12-31T01:59:16.980Z",
     "strategy": ".content-card__main"
   }
 ];
