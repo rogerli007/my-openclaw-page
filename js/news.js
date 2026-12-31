@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T11:29:35.396Z
+// Last updated: 2026-12-31T11:45:07.806Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "青衣長康邨康安樓　46歲男除夕傍晚暈倒家中　朋友揭發惜已太遲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260902/1171753299100045312310785.jpeg/Ukj3yoiEehgsSwJkemZ6TUbUwyfQ1r4KfERx_1lEcf8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427881/%E9%9D%92%E8%A1%A3%E9%95%B7%E5%BA%B7%E9%82%A8%E5%BA%B7%E5%AE%89%E6%A8%93-46%E6%AD%B2%E7%94%B7%E9%99%A4%E5%A4%95%E5%82%8D%E6%99%9A%E6%9A%88%E5%80%92%E5%AE%B6%E4%B8%AD-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%B7%B2%E5%A4%AA%E9%81%B2",
+    "timestamp": "2026-12-31T11:45:07.806Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "七旬的士司機撞斃老婦　官接納事主衣色或礙被告觀察　裁危駕罪脫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215279682044301312726938.jpeg/IsddQxekkrFRVAuR55fsliJSSBrFVVmnwr-CvsK_gr4?v=w1920r16_9",
     "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427649/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%90%B3%E5%82%91%E8%8E%8A%E7%A8%B1%E5%83%85%E8%A6%8B%E9%81%8E%E5%B9%BE%E6%AC%A1-%E8%88%87%E8%A2%AB%E6%8D%95%E8%80%85%E7%8E%8B%E4%B8%81%E6%9C%AC%E5%90%88%E8%B3%87%E9%A4%8A%E9%A6%AC",
     "timestamp": "2026-12-31T04:21:17.117Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "習近平與普京互致新年賀電：願繼續保持中俄兩國密切交往",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199767327000760320372065.png/zXnItabM51Ho7-2q5AnFwypkRAbVZo2SvkhyJ75Icic?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427648/%E7%BF%92%E8%BF%91%E5%B9%B3%E8%88%87%E6%99%AE%E4%BA%AC%E4%BA%92%E8%87%B4%E6%96%B0%E5%B9%B4%E8%B3%80%E9%9B%BB-%E9%A1%98%E7%B9%BC%E7%BA%8C%E4%BF%9D%E6%8C%81%E4%B8%AD%E4%BF%84%E5%85%A9%E5%9C%8B%E5%AF%86%E5%88%87%E4%BA%A4%E5%BE%80",
-    "timestamp": "2026-12-31T03:58:59.299Z",
     "strategy": ".content-card__main"
   }
 ];
