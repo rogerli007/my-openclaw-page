@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T01:20:12.162Z
+// Last updated: 2026-12-31T01:47:46.794Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "HKTVmall澄清流傳「暗網客戶資料」為虛假資料　非源自該公司系統",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260401/1116041370847416320527190.jpeg/YbWOjXvMrs0dWTbC27qqNwrEX3gnV2OXq0xsfKtMbHw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427568/hktvmall%E6%BE%84%E6%B8%85%E6%B5%81%E5%82%B3-%E6%9A%97%E7%B6%B2%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99-%E7%82%BA%E8%99%9B%E5%81%87%E8%B3%87%E6%96%99-%E9%9D%9E%E6%BA%90%E8%87%AA%E8%A9%B2%E5%85%AC%E5%8F%B8%E7%B3%BB%E7%B5%B1",
+    "timestamp": "2026-12-31T01:47:46.794Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213556306380591104280971.jpeg/okDWcFI0661scx93klBgoDtsuQHLZA45hOgeDIToHgw",
     "url": "https://www.hk01.com/01TV/60426065/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%8F%AD%E5%A9%9A%E5%A7%BB%E7%A0%B4%E8%A3%82%E5%85%A7%E6%83%85-%E6%AC%A0%E7%BC%BA%E4%BF%A1%E4%BB%BB%E5%8A%A0%E4%B8%8A%E7%94%B7%E6%96%B9%E8%8A%B1%E5%BC%97%E9%9B%A2%E5%A9%9A",
     "timestamp": "2026-12-30T19:17:53.647Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "車Cam｜觀塘3父子疑橫過馬路險捱撞　的士司機狠批︰呢個老竇有病",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215131962029641728245968.jpeg/plevM-viH4F24L9Sx6ETW6s3MyX7fpvWD3mdDg95nQ4",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427542/%E8%BB%8Acam-%E8%A7%80%E5%A1%983%E7%88%B6%E5%AD%90%E7%96%91%E6%A9%AB%E9%81%8E%E9%A6%AC%E8%B7%AF%E9%9A%AA%E6%8D%B1%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E7%8B%A0%E6%89%B9-%E5%91%A2%E5%80%8B%E8%80%81%E7%AB%87%E6%9C%89%E7%97%85",
-    "timestamp": "2026-12-30T18:59:07.957Z",
     "strategy": ".content-card__main"
   }
 ];
