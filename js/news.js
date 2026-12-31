@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T04:21:17.117Z
+// Last updated: 2026-12-31T04:32:57.384Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張馨予患松子口綜合症「吃什麼都苦」　一文睇清症狀及預防方法",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215283121050619904083492.jpeg/WQDINu3zgde_pHNDbRCwS7MOin3FXa2yt32HdLd9h3Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427654/%E5%BC%B5%E9%A6%A8%E4%BA%88%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%B6%9C%E5%90%88%E7%97%87-%E5%90%83%E4%BB%80%E9%BA%BC%E9%83%BD%E8%8B%A6-%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E7%97%87%E7%8B%80%E5%8F%8A%E9%A0%90%E9%98%B2%E6%96%B9%E6%B3%95",
+    "timestamp": "2026-12-31T04:32:57.384Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛鵝山工傷｜吳傑莊稱僅見過幾次　與被捕者王丁本合資養馬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215185327870971904642187.jpeg/Eo1DRVF1pRew8VUwfEmJSKam4UBpH0xAdshyvHbIcrw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427537/%E9%99%A4%E5%A4%95%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%9C%89%E4%B8%80%E5%85%A9%E9%99%A3%E9%9B%A8%E6%9C%80%E9%AB%9823%E5%BA%A6-%E5%86%B7%E9%8B%92%E4%BB%8A%E5%A4%9C%E8%87%B3%E5%85%83%E6%97%A6%E5%88%9D%E6%99%82%E6%A9%AB%E9%81%8E",
     "timestamp": "2026-12-30T22:29:35.372Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "汪詩詩四代同堂為外婆慶生　麻雀蛋糕拉出$500長龍笑到見牙唔見眼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215029448894582784082514.jpeg/fWNBDcjRlQTUrbJUjkJ2gkCIJi5rp2SmrbXI2a21yNk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427430/%E6%B1%AA%E8%A9%A9%E8%A9%A9%E5%9B%9B%E4%BB%A3%E5%90%8C%E5%A0%82%E7%82%BA%E5%A4%96%E5%A9%86%E6%85%B6%E7%94%9F-%E9%BA%BB%E9%9B%80%E8%9B%8B%E7%B3%95%E6%8B%89%E5%87%BA-500%E9%95%B7%E9%BE%8D%E7%AC%91%E5%88%B0%E8%A6%8B%E7%89%99%E5%94%94%E8%A6%8B%E7%9C%BC",
-    "timestamp": "2026-12-30T22:18:22.581Z",
     "strategy": ".content-card__main"
   }
 ];
