@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T10:45:10.995Z
+// Last updated: 2026-12-31T10:58:59.855Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "國際騎術中心老馬阿毛獲有心人正式領養　定居清水灣頤養天年",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215340404220628992187492.png/xW9k2brsFaxoLYWn3bywthCC5r3_KLq-QZHNwUGRzcE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427814/%E5%9C%8B%E9%9A%9B%E9%A8%8E%E8%A1%93%E4%B8%AD%E5%BF%83%E8%80%81%E9%A6%AC%E9%98%BF%E6%AF%9B%E7%8D%B2%E6%9C%89%E5%BF%83%E4%BA%BA%E6%AD%A3%E5%BC%8F%E9%A0%98%E9%A4%8A-%E5%AE%9A%E5%B1%85%E6%B8%85%E6%B0%B4%E7%81%A3%E9%A0%A4%E9%A4%8A%E5%A4%A9%E5%B9%B4",
+    "timestamp": "2026-12-31T10:58:59.855Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "開WhatsApp群組集結騙徒「交流心得」對方惱羞爆粗秒退　網民笑瘋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215266736597635072406387.png/C8E3IMLpR4N34iPesifHr1Q0PbD__x2zNgG5ODYBuTg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E9%95%B7%E8%80%85%E5%84%AA%E6%83%A0/60427473/%E4%BF%9D%E6%9A%96%E8%A1%A3%E7%89%A9%E5%9B%9E%E6%94%B62027-%E7%B4%85%E7%A3%A1%E9%8A%80%E6%9D%8F%E9%A4%A8%E5%AF%92%E8%A1%A3%E8%BD%89%E8%B4%88%E9%95%B7%E8%80%85-%E5%9B%9E%E6%94%B6-%E6%8B%92%E6%94%B6%E7%89%A9%E5%93%81%E6%B8%85%E5%96%AE",
     "timestamp": "2026-12-31T03:33:39.240Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "粉嶺軍地北村倉庫起火一度傳爆炸聲　黑色濃煙席捲半空",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215266307868463104879156.jpeg/qgWG_hlEMptMOZJCB9LPOYlyLhpjaFS7ggO1MoIDtTI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427623/%E7%B2%89%E5%B6%BA%E8%BB%8D%E5%9C%B0%E5%8C%97%E6%9D%91%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E9%BB%91%E8%89%B2%E6%BF%83%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA",
-    "timestamp": "2026-12-31T03:21:28.585Z",
     "strategy": ".content-card__main"
   }
 ];
