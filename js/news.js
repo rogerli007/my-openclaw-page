@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T03:45:50.713Z
+// Last updated: 2026-12-31T03:58:59.299Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "習近平與普京互致新年賀電：願繼續保持中俄兩國密切交往",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199767327000760320372065.png/zXnItabM51Ho7-2q5AnFwypkRAbVZo2SvkhyJ75Icic?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427648/%E7%BF%92%E8%BF%91%E5%B9%B3%E8%88%87%E6%99%AE%E4%BA%AC%E4%BA%92%E8%87%B4%E6%96%B0%E5%B9%B4%E8%B3%80%E9%9B%BB-%E9%A1%98%E7%B9%BC%E7%BA%8C%E4%BF%9D%E6%8C%81%E4%B8%AD%E4%BF%84%E5%85%A9%E5%9C%8B%E5%AF%86%E5%88%87%E4%BA%A4%E5%BE%80",
+    "timestamp": "2026-12-31T03:58:59.299Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "小一入學｜媽媽分享統一派位「中伏位」 甲部「填滿」反而唔好？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215176367709360128572460.jpeg/FoXjzQCHmcZ4p7iZZOHRNLPuf6binP3En0Ts9p9E7PY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427548/%E8%8B%B1%E8%B6%85-%E6%9B%BC%E8%81%AF2-0%E5%8B%9D%E6%96%B0%E7%89%B9%E8%98%AD-%E9%98%BF%E4%BB%99%E5%A5%B4%E4%BD%9C%E5%AE%A22-1%E8%B4%8F%E5%AF%8C%E5%92%B8",
     "timestamp": "2026-12-30T21:45:11.914Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意｜北海道北部元旦將迎「數年一遇」暴雪　JR部份路線減班",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215166965820166144983571.jpeg/dAbSdZoj0yxlyTgXsreu3m6P_JJ12GsI97idLfe4nS0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427546/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E5%8C%97%E6%B5%B7%E9%81%93%E5%8C%97%E9%83%A8%E5%85%83%E6%97%A6%E5%B0%87%E8%BF%8E-%E6%95%B8%E5%B9%B4%E4%B8%80%E9%81%87-%E6%9A%B4%E9%9B%AA-jr%E9%83%A8%E4%BB%BD%E8%B7%AF%E7%B7%9A%E6%B8%9B%E7%8F%AD",
-    "timestamp": "2026-12-30T21:30:11.940Z",
     "strategy": ".content-card__main"
   }
 ];
