@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T20:29:30.730Z
+// Last updated: 2026-12-31T21:18:12.281Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "結伴到灣仔看完煙花　醉女疑衝出馬路遭的士撞傷　昏迷送院不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215523070370910208806927.jpeg/IQcVqnclToVPA9eAuVT-vnoHPPQno0XEB1607j1etO4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427938/%E7%B5%90%E4%BC%B4%E5%88%B0%E7%81%A3%E4%BB%94%E7%9C%8B%E5%AE%8C%E7%85%99%E8%8A%B1-%E9%86%89%E5%A5%B3%E7%96%91%E8%A1%9D%E5%87%BA%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%9A%84%E5%A3%AB%E6%92%9E%E5%82%B7-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2026-12-31T21:18:12.281Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2027元旦起飛2026除夕降落　約37航班「時光倒流」涵蓋香港飛4地",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215427389832564736398457.jpeg/1Of0fdSYPxhnTeG5rY_isvclu_TSIb-V8CpD7fAqQ-0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427901/%E9%99%A4%E5%A4%95-%E8%98%AD%E6%A1%82%E5%9D%8A%E6%84%88%E5%A4%9C%E6%84%88%E7%86%B1%E9%AC%A7-%E6%9C%89%E5%85%A7%E5%9C%B0%E5%AE%A2%E7%A8%B1%E8%B7%A8%E5%B9%B4%E4%BD%8F%E5%AE%BF%E8%B2%B4-%E6%8F%90%E6%97%A9%E6%89%93%E5%8D%A1%E5%BE%8C%E5%8D%B3%E8%B5%B0",
     "timestamp": "2026-12-31T14:19:40.762Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "醫學專科學院系統伺服器現異常活動　或有資料外泄涉姓名電話等",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/1504975/org/43ce4db308c81e42ef0a925d0a14906d.jpg/PTFa5RCwOHWBrsqbHQc3fFUqhB6uPkCbmylRCJspUQg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427902/%E9%86%AB%E5%AD%B8%E5%B0%88%E7%A7%91%E5%AD%B8%E9%99%A2%E7%B3%BB%E7%B5%B1%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%8F%BE%E7%95%B0%E5%B8%B8%E6%B4%BB%E5%8B%95-%E6%88%96%E6%9C%89%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%B6%89%E5%A7%93%E5%90%8D%E9%9B%BB%E8%A9%B1%E7%AD%89",
-    "timestamp": "2026-12-31T13:58:58.528Z",
     "strategy": ".content-card__main"
   }
 ];
