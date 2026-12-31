@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T04:45:22.451Z
+// Last updated: 2026-12-31T05:20:08.936Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本新潟車禍3死1傷｜中國領事館：3死者為香港遊客　1人重傷入院",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215267226915966976398102.png/FGUi6P_eBT0XqwmknFuwDBLNRxrCnbpHn4jcdp-I3HY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427690/%E6%97%A5%E6%9C%AC%E6%96%B0%E6%BD%9F%E8%BB%8A%E7%A6%8D3%E6%AD%BB1%E5%82%B7-%E4%B8%AD%E5%9C%8B%E9%A0%98%E4%BA%8B%E9%A4%A8-3%E6%AD%BB%E8%80%85%E7%82%BA%E9%A6%99%E6%B8%AF%E9%81%8A%E5%AE%A2-1%E4%BA%BA%E9%87%8D%E5%82%B7%E5%85%A5%E9%99%A2",
+    "timestamp": "2026-12-31T05:20:08.936Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "元旦過關｜哪日最多人？保安局口岸通2.0登場　實時睇8大口岸人潮",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215197944395862016478591.jpeg/Sh553wI3Gexk_gG20nRNPs-ew9xCOI0lT9-NrU_fja0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427551/%E4%BF%84%E7%83%8F%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E7%94%9F%E6%95%88%E7%82%BA%E6%9C%9F48%E5%B0%8F%E6%99%82-%E9%9B%99%E6%96%B9%E5%81%9C%E7%81%AB%E5%89%8D%E5%90%84%E4%BA%A4%E6%8F%9B350%E5%90%8D%E6%88%B0%E4%BF%98",
     "timestamp": "2026-12-30T22:59:08.778Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜利物浦作客5：2反勝10人維拉　積分榜升上第四",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215191666684858368084231.jpeg/5Jr8Ee5JpkwSzTBghfhi135G6vDBbIOVfHoem3x6Hps?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427550/%E8%8B%B1%E8%B6%85-%E5%88%A9%E7%89%A9%E6%B5%A6%E4%BD%9C%E5%AE%A25-2%E5%8F%8D%E5%8B%9D10%E4%BA%BA%E7%B6%AD%E6%8B%89-%E7%A9%8D%E5%88%86%E6%A6%9C%E5%8D%87%E4%B8%8A%E7%AC%AC%E5%9B%9B",
-    "timestamp": "2026-12-30T22:44:55.927Z",
     "strategy": ".content-card__main"
   }
 ];
