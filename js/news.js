@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T08:35:16.084Z
+// Last updated: 2026-12-31T08:59:11.115Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張達明首揭去年突發中風入院坐輪椅　昔日抗癌致雙腳麻痺口齒不清",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215337660361478144049357.jpeg/8XAOR_8lIIkBE6PCci2vOMGl0n30etVANI7EyzSOxMs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427794/%E5%BC%B5%E9%81%94%E6%98%8E%E9%A6%96%E6%8F%AD%E5%8E%BB%E5%B9%B4%E7%AA%81%E7%99%BC%E4%B8%AD%E9%A2%A8%E5%85%A5%E9%99%A2%E5%9D%90%E8%BC%AA%E6%A4%85-%E6%98%94%E6%97%A5%E6%8A%97%E7%99%8C%E8%87%B4%E9%9B%99%E8%85%B3%E9%BA%BB%E7%97%BA%E5%8F%A3%E9%BD%92%E4%B8%8D%E6%B8%85",
+    "timestamp": "2026-12-31T08:59:11.115Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "幫手搵人｜啟晴邨康晴樓74歲腦退化翁吳家進失蹤　家人急報警尋人",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260401/1116041370847416320527190.jpeg/YbWOjXvMrs0dWTbC27qqNwrEX3gnV2OXq0xsfKtMbHw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427568/hktvmall%E6%BE%84%E6%B8%85%E6%B5%81%E5%82%B3-%E6%9A%97%E7%B6%B2%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99-%E7%82%BA%E8%99%9B%E5%81%87%E8%B3%87%E6%96%99-%E9%9D%9E%E6%BA%90%E8%87%AA%E8%A9%B2%E5%85%AC%E5%8F%B8%E7%B3%BB%E7%B5%B1",
     "timestamp": "2026-12-31T01:47:46.794Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214215453946155008483609.jpeg/uOHGuN_5F3tbpl5WvkCmSt7D7csjqiWO3L3XMdy91zE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427565/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1-8%E5%A4%A7%E8%A7%80%E8%B3%9E%E4%BD%8D-%E5%B0%96%E6%B2%99%E5%92%80%E5%B0%81%E8%B7%AF%E5%8F%8A%E5%8F%A3%E5%B2%B8%E5%AE%89%E6%8E%92%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85",
-    "timestamp": "2026-12-31T01:20:12.162Z",
     "strategy": ".content-card__main"
   }
 ];
