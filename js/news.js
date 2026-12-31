@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T22:18:35.538Z
+// Last updated: 2026-12-31T22:29:34.025Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以色列情報指古巴或用伊朗無人機襲海湖莊園　特朗普證實已聽簡報",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215554464774098944503829.jpeg/QuIOHYmq_J8rE4S76najj8xqILokZxP29ShBQ_UoQUM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427942/%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E5%A0%B1%E6%8C%87%E5%8F%A4%E5%B7%B4%E6%88%96%E7%94%A8%E4%BC%8A%E6%9C%97%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%89%E5%AF%A6%E5%B7%B2%E8%81%BD%E7%B0%A1%E5%A0%B1",
+    "timestamp": "2026-12-31T22:29:34.025Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "元旦天氣｜多雲較涼　日間部份時間天色明朗　氣溫徘徊17度左右",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215442042679726080324198.png/oMlOi_7jBknFWP0Cp52EPZJmSah6nZTOtmnX0LZp19A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427913/%E5%B1%AF%E9%96%80%E8%BC%95%E9%90%B5%E7%9F%B3%E6%8E%92%E7%AB%99-%E8%80%81%E5%A9%A6%E6%84%8F%E5%A4%96%E5%A2%AE%E8%BB%8C-%E6%95%91%E6%8F%B4%E4%BA%BA%E5%93%A1%E5%88%B0%E5%A0%B4%E6%95%91%E8%B5%B7%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
     "timestamp": "2026-12-31T15:18:42.950Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "港安醫院資料外泄擴大　醫衞局暫停該院所有醫療機構與醫健通連接",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260315/1109859021306728448697250.jpeg/HzArdBFv0hNFVf0dW2GFxNaxM6wDNyVBCD5way0-cGs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427909/%E6%B8%AF%E5%AE%89%E9%86%AB%E9%99%A2%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%93%B4%E5%A4%A7-%E9%86%AB%E8%A1%9E%E5%B1%80%E6%9A%AB%E5%81%9C%E8%A9%B2%E9%99%A2%E6%89%80%E6%9C%89%E9%86%AB%E7%99%82%E6%A9%9F%E6%A7%8B%E8%88%87%E9%86%AB%E5%81%A5%E9%80%9A%E9%80%A3%E6%8E%A5",
-    "timestamp": "2026-12-31T14:58:55.627Z",
     "strategy": ".content-card__main"
   }
 ];
