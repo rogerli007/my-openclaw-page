@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T02:22:56.793Z
+// Last updated: 2026-12-31T02:36:10.392Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "住戶清晨6點打豆漿吵醒全樓　鄰居寫「論文」附打分表勸改喝牛奶",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215249701020897280586431.jpeg/6-gEz3PFEdmG7ZColHXjI6JS3UGiHhoEFyp-bxcqfm8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427579/%E4%BD%8F%E6%88%B6%E6%B8%85%E6%99%A86%E9%BB%9E%E6%89%93%E8%B1%86%E6%BC%BF%E5%90%B5%E9%86%92%E5%85%A8%E6%A8%93-%E9%84%B0%E5%B1%85%E5%AF%AB-%E8%AB%96%E6%96%87-%E9%99%84%E6%89%93%E5%88%86%E8%A1%A8%E5%8B%B8%E6%94%B9%E5%96%9D%E7%89%9B%E5%A5%B6",
+    "timestamp": "2026-12-31T02:36:10.392Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "石天欣經網民留言先知前夫再婚生仔  新一年接受「心理醫生」治療",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20250918/1045302069772161024527068.jpeg/_GbMyIgfhym0Tp-DhSipz-ayGEp4QUOlCVxnAAlcZwA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427544/%E5%B7%B4%E8%A5%BF%E5%89%8D%E7%B8%BD%E7%B5%B1%E5%8D%9A%E7%88%BE%E7%B4%A2%E7%B4%8D%E7%BE%85%E8%A6%81%E6%B1%82%E6%B8%9B%E5%88%91-%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E",
     "timestamp": "2026-12-30T19:59:05.425Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍襲古巴後或有數千美國人困當地　美媒：華府未提供足夠幫助",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215145677701517312185967.jpeg/_FVJh9an2BXrsJIu79YA6EiSYeGCnCuYbu79EG7u_RA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427543/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C%E6%88%96%E6%9C%89%E6%95%B8%E5%8D%83%E7%BE%8E%E5%9C%8B%E4%BA%BA%E5%9B%B0%E7%95%B6%E5%9C%B0-%E7%BE%8E%E5%AA%92-%E8%8F%AF%E5%BA%9C%E6%9C%AA%E6%8F%90%E4%BE%9B%E8%B6%B3%E5%A4%A0%E5%B9%AB%E5%8A%A9",
-    "timestamp": "2026-12-30T19:45:05.511Z",
     "strategy": ".content-card__main"
   }
 ];
