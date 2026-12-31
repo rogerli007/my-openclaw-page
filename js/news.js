@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T11:18:26.696Z
+// Last updated: 2026-12-31T11:29:35.396Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "七旬的士司機撞斃老婦　官接納事主衣色或礙被告觀察　裁危駕罪脫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20250105/952704828696432640842657.jpeg/1CJe30recp7hldgV0iJh6Zvb50in7jSN3WVTct1lU3I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427880/%E4%B8%83%E6%97%AC%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E6%92%9E%E6%96%83%E8%80%81%E5%A9%A6-%E5%AE%98%E6%8E%A5%E7%B4%8D%E4%BA%8B%E4%B8%BB%E8%A1%A3%E8%89%B2%E6%88%96%E7%A4%99%E8%A2%AB%E5%91%8A%E8%A7%80%E5%AF%9F-%E8%A3%81%E5%8D%B1%E9%A7%95%E7%BD%AA%E8%84%AB",
+    "timestamp": "2026-12-31T11:29:35.396Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超特攻｜阿仙奴新年第一擊　「大」勝冇難度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261118/1199767327000760320372065.png/zXnItabM51Ho7-2q5AnFwypkRAbVZo2SvkhyJ75Icic?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427648/%E7%BF%92%E8%BF%91%E5%B9%B3%E8%88%87%E6%99%AE%E4%BA%AC%E4%BA%92%E8%87%B4%E6%96%B0%E5%B9%B4%E8%B3%80%E9%9B%BB-%E9%A1%98%E7%B9%BC%E7%BA%8C%E4%BF%9D%E6%8C%81%E4%B8%AD%E4%BF%84%E5%85%A9%E5%9C%8B%E5%AF%86%E5%88%87%E4%BA%A4%E5%BE%80",
     "timestamp": "2026-12-31T03:58:59.299Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "小一入學｜媽媽分享統一派位「中伏位」 甲部「填滿」反而唔好？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260120/1090274147323351040679350.jpeg/mWZK0J2VMOnTM8dufS3uz-KX4rZui4I8tRLv1LUS79Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60314394/%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8-%E5%AA%BD%E5%AA%BD%E5%88%86%E4%BA%AB%E7%B5%B1%E4%B8%80%E6%B4%BE%E4%BD%8D-%E4%B8%AD%E4%BC%8F%E4%BD%8D-%E7%94%B2%E9%83%A8-%E5%A1%AB%E6%BB%BF-%E5%8F%8D%E8%80%8C%E5%94%94%E5%A5%BD",
-    "timestamp": "2026-12-31T03:45:50.713Z",
     "strategy": ".content-card__main"
   }
 ];
