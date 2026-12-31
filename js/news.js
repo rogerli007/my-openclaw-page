@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T14:19:40.762Z
+// Last updated: 2026-12-31T14:45:20.178Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "警察招募App遭未授權登入　涉540個帳戶已暫停運作　網罪科正調查",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215435310972801024546789.jpeg/xZtKiW6gqjW8N5-mAhEk6cIKn6_nPBAkoD9V66A_Ves?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427910/%E8%AD%A6%E5%AF%9F%E6%8B%9B%E5%8B%9Fapp%E9%81%AD%E6%9C%AA%E6%8E%88%E6%AC%8A%E7%99%BB%E5%85%A5-%E6%B6%89540%E5%80%8B%E5%B8%B3%E6%88%B6%E5%B7%B2%E6%9A%AB%E5%81%9C%E9%81%8B%E4%BD%9C-%E7%B6%B2%E7%BD%AA%E7%A7%91%E6%AD%A3%E8%AA%BF%E6%9F%A5",
+    "timestamp": "2026-12-31T14:45:20.178Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕｜蘭桂坊愈夜愈熱鬧　有內地客稱跨年住宿貴　提早打卡後即走",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215330460700250112468950.jpeg/XbaFqchjb2JxgRBQrLBcZQG2qmFkYMQ2RHXXpkR116Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427780/%E5%A4%AB%E5%A6%BB%E8%82%BA%E7%89%87-%E8%95%AD%E6%AD%A3%E6%A5%A0%E7%A4%BA%E7%AF%84%E5%AF%B5%E5%A6%BB%E5%A4%A9%E8%8A%B1%E6%9D%BF-%E5%BE%90%E6%A6%AE%E8%87%AA%E7%88%86%E5%B1%8B%E4%BC%81%E6%9C%894%E5%80%8B%E5%BB%81%E6%89%80",
     "timestamp": "2026-12-31T08:22:41.535Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "流感半年奪5兒童命　活躍度未來數周上升　新年復課料學校爆發增",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207073538633109504012893.jpeg/7VfRAQwnxFyJQ-8fXZtk0Srt3Gj3bMjCYS2GtWEthrU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427759/%E6%B5%81%E6%84%9F%E5%8D%8A%E5%B9%B4%E5%A5%AA5%E5%85%92%E7%AB%A5%E5%91%BD-%E6%B4%BB%E8%BA%8D%E5%BA%A6%E6%9C%AA%E4%BE%86%E6%95%B8%E5%91%A8%E4%B8%8A%E5%8D%87-%E6%96%B0%E5%B9%B4%E5%BE%A9%E8%AA%B2%E6%96%99%E5%AD%B8%E6%A0%A1%E7%88%86%E7%99%BC%E5%A2%9E",
-    "timestamp": "2026-12-31T07:45:26.646Z",
     "strategy": ".content-card__main"
   }
 ];
