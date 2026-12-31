@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T01:59:16.980Z
+// Last updated: 2026-12-31T02:22:56.793Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "石天欣經網民留言先知前夫再婚生仔  新一年接受「心理醫生」治療",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215247131028230144437568.jpeg/tHbhToScqNgDuj2_lOXBcb9xOSMBb1OH1YBtNtWAbTY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427576/%E7%9F%B3%E5%A4%A9%E6%AC%A3%E7%B6%93%E7%B6%B2%E6%B0%91%E7%95%99%E8%A8%80%E5%85%88%E7%9F%A5%E5%89%8D%E5%A4%AB%E5%86%8D%E5%A9%9A%E7%94%9F%E4%BB%94-%E6%96%B0%E4%B8%80%E5%B9%B4%E6%8E%A5%E5%8F%97-%E5%BF%83%E7%90%86%E9%86%AB%E7%94%9F-%E6%B2%BB%E7%99%82",
+    "timestamp": "2026-12-31T02:22:56.793Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2026回顧｜英偉達跌落神壇　AI神童遇滑鐵盧　盤點十筆最瘋狂交易",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215145677701517312185967.jpeg/_FVJh9an2BXrsJIu79YA6EiSYeGCnCuYbu79EG7u_RA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427543/%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C%E6%88%96%E6%9C%89%E6%95%B8%E5%8D%83%E7%BE%8E%E5%9C%8B%E4%BA%BA%E5%9B%B0%E7%95%B6%E5%9C%B0-%E7%BE%8E%E5%AA%92-%E8%8F%AF%E5%BA%9C%E6%9C%AA%E6%8F%90%E4%BE%9B%E8%B6%B3%E5%A4%A0%E5%B9%AB%E5%8A%A9",
     "timestamp": "2026-12-30T19:45:05.511Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山工傷｜吳傑莊與被捕者王丁本任同公司董事　據悉曾組飯局",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20231228/817031130757992448653724.jpeg/BnFX_MeGsrD4B-pzTkDoBMKW7QdZTID3ca_ezHGv3sw?v=w1920",
-    "url": "https://www.hk01.com/01%E5%81%B5%E6%9F%A5/60427531/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%90%B3%E5%82%91%E8%8E%8A%E8%88%87%E8%A2%AB%E6%8D%95%E8%80%85%E7%8E%8B%E4%B8%81%E6%9C%AC%E4%BB%BB%E5%90%8C%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B-%E6%93%9A%E6%82%89%E6%9B%BE%E7%B5%84%E9%A3%AF%E5%B1%80",
-    "timestamp": "2026-12-30T19:29:48.127Z",
     "strategy": ".content-card__main"
   }
 ];
