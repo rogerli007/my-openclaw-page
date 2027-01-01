@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T14:19:38.207Z
+// Last updated: 2027-01-01T14:58:57.397Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜泳兒入行20年首奪女歌手金獎　曾為母狂接酒吧騷致失聲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214585159949488128275048.jpeg/AXwQGTVI3Hi-57eP9u36XVxRbR1XxDTQNwIFmDcCBZg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426805/%E5%8F%B1%E5%92%A42026-%E6%B3%B3%E5%85%92%E5%85%A5%E8%A1%8C20%E5%B9%B4%E9%A6%96%E5%A5%AA%E5%A5%B3%E6%AD%8C%E6%89%8B%E9%87%91%E7%8D%8E-%E6%9B%BE%E7%82%BA%E6%AF%8D%E7%8B%82%E6%8E%A5%E9%85%92%E5%90%A7%E9%A8%B7%E8%87%B4%E5%A4%B1%E8%81%B2",
+    "timestamp": "2027-01-01T14:58:57.397Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "紅磡新海濱元旦上演無人機光影匯演　5000架無人機拼出舞獅等圖案",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215699391201939456086591.jpeg/X40prqT-xTwWH-O96zdflQnbw_RCy4oawIGXbcCBl20?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428073/44%E6%AD%B2%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%B3%B0%E5%9C%8B%E9%80%BE%E6%9C%9F%E5%B1%85%E7%95%991069%E5%A4%A9%E8%A2%AB%E6%8D%95-%E6%B6%89%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E7%B4%85%E9%80%9A%E4%BB%A4%E5%8F%8A%E6%B4%97%E9%8C%A2%E7%B6%B2%E7%B5%A1",
     "timestamp": "2027-01-01T08:35:07.350Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地航線燃油附加費自1月5日起下調　800公里以上降60元",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215700363064119296096381.jpeg/P1XVZb82XQa-_qSehmjIi2cxhBrSJHVoUKKXWlCil1o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428070/%E5%85%A7%E5%9C%B0%E8%88%AA%E7%B7%9A%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB%E8%87%AA1%E6%9C%885%E6%97%A5%E8%B5%B7%E4%B8%8B%E8%AA%BF-800%E5%85%AC%E9%87%8C%E4%BB%A5%E4%B8%8A%E9%99%8D60%E5%85%83",
-    "timestamp": "2027-01-01T08:22:37.983Z",
     "strategy": ".content-card__main"
   }
 ];
