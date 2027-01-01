@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T14:58:57.397Z
+// Last updated: 2027-01-01T15:18:49.988Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜艾粒惡搞《東張西望》 當奴寸湯令山：我要去做gym",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215804514464960512841762.jpeg/zvTE9tqPbHFyeR9JOItgX9KV2hJsic_Up8ysuqfMrLo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428146/%E5%8F%B1%E5%92%A42026-%E8%89%BE%E7%B2%92%E6%83%A1%E6%90%9E-%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E7%95%B6%E5%A5%B4%E5%AF%B8%E6%B9%AF%E4%BB%A4%E5%B1%B1-%E6%88%91%E8%A6%81%E5%8E%BB%E5%81%9Agym",
+    "timestamp": "2027-01-01T15:18:49.988Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "叱咤2026｜泳兒入行20年首奪女歌手金獎　曾為母狂接酒吧騷致失聲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215290847461904384379105.jpeg/qKS04IZtIdQxyLhAkWl2TCselW1IFzBBIGh2ByBodgc?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427667/%E8%8B%B1%E8%B6%85%E7%89%B9%E6%94%BB-%E7%B4%90%E5%8D%A1%E7%B4%A0%E5%BE%81%E8%BB%8A%E8%B7%AF%E5%A3%AB-%E6%8B%86%E8%BB%8A%E9%96%8B-%E8%AE%93%E5%AE%A2",
     "timestamp": "2027-01-01T08:59:08.471Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "44歲中國男泰國逾期居留1069天被捕　涉國際刑警紅通令及洗錢網絡",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215699391201939456086591.jpeg/X40prqT-xTwWH-O96zdflQnbw_RCy4oawIGXbcCBl20?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428073/44%E6%AD%B2%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%B3%B0%E5%9C%8B%E9%80%BE%E6%9C%9F%E5%B1%85%E7%95%991069%E5%A4%A9%E8%A2%AB%E6%8D%95-%E6%B6%89%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E7%B4%85%E9%80%9A%E4%BB%A4%E5%8F%8A%E6%B4%97%E9%8C%A2%E7%B6%B2%E7%B5%A1",
-    "timestamp": "2027-01-01T08:35:07.350Z",
     "strategy": ".content-card__main"
   }
 ];
