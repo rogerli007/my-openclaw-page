@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T22:44:53.161Z
+// Last updated: 2027-01-01T22:58:55.671Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "德黑蘭等地傳爆炸聲　美媒：美國以色列對伊朗發動新一輪空襲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260726/1158130962530308096542638.jpeg/57al301x4x7YlOU6-FZpYE4kteu6mGjRbuBdb27gXW8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428171/%E5%BE%B7%E9%BB%91%E8%98%AD%E7%AD%89%E5%9C%B0%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%8D%E4%BC%8A%E6%9C%97%E7%99%BC%E5%8B%95%E6%96%B0%E4%B8%80%E8%BC%AA%E7%A9%BA%E8%A5%B2",
+    "timestamp": "2027-01-01T22:58:55.671Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜元旦翌日市區最低14度　新界普遍寒冷　下周四五低見11度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215821234239967232570694.jpeg/cFS9B4r_uEg2BnL1Usm2IWfLO8PCOTS5cyXo8nMl6PI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428151/%E7%BE%8E%E8%BB%8D%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C-%E5%8B%9E%E7%88%BE%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E9%A6%96%E7%99%BC%E8%81%B2-%E6%9C%89%E4%BF%A1%E5%BF%83%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%80%E5%88%87%E9%9A%9C%E7%A4%99",
     "timestamp": "2027-01-01T16:58:55.842Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍突襲古巴後　勞爾卡斯特羅首發聲：有信心可克服一切障礙",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215821234239967232570694.jpeg/cFS9B4r_uEg2BnL1Usm2IWfLO8PCOTS5cyXo8nMl6PI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428151/%E7%BE%8E%E8%BB%8D%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C-%E5%8B%9E%E7%88%BE%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E9%A6%96%E7%99%BC%E8%81%B2-%E6%9C%89%E4%BF%A1%E5%BF%83%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%80%E5%88%87%E9%9A%9C%E7%A4%99",
-    "timestamp": "2027-01-01T16:45:06.988Z",
     "strategy": ".content-card__main"
   }
 ];
