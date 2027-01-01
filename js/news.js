@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T17:29:23.737Z
+// Last updated: 2027-01-01T17:44:40.942Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國情報機構：古巴從2023年起研發無人機　高度依賴中俄提供支援",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215843997289811968534617.jpeg/BBOdC0AJp7EF3GCuCioYn0UOgXENPj4ih6khqYepIak?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428152/%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E6%A9%9F%E6%A7%8B-%E5%8F%A4%E5%B7%B4%E5%BE%9E2023%E5%B9%B4%E8%B5%B7%E7%A0%94%E7%99%BC%E7%84%A1%E4%BA%BA%E6%A9%9F-%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B3%B4%E4%B8%AD%E4%BF%84%E6%8F%90%E4%BE%9B%E6%94%AF%E6%8F%B4",
+    "timestamp": "2027-01-01T17:44:40.942Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "叱咤2026｜炎明熹同TVB終破冰  被採訪Gigi驚問：真係可以咩？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214622775260483584103548.jpeg/_zmNBjy37MgdK4Q01BPlWEspntbuOmu21rZl3ta2Zd4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60426946/%E9%95%B7%E5%BE%97%E6%BC%82%E4%BA%AE%E6%B2%92%E7%94%A8-%E7%B6%B2%E5%85%AC%E8%AA%8D%E4%B8%80%E9%A1%9E%E5%A5%B3%E6%80%A7%E6%9C%80%E5%AE%B9%E6%98%93%E8%A2%AB%E5%A0%85%E5%AE%9A%E9%81%B8%E6%93%87-%E8%B6%8A%E9%9B%A3%E6%90%9E%E8%B6%8A%E5%90%83%E9%A6%99",
     "timestamp": "2027-01-01T11:45:11.712Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "南昌匯璽五旬男家中暈倒不治　姊揭發報案惜天人永隔",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20220520/604405641758380032546738.jpeg/eZWHvC2vTFGD7IfBBlaGl67oixW-EQ2d1Pd_DNT3fww?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428115/%E5%8D%97%E6%98%8C%E5%8C%AF%E7%92%BD%E4%BA%94%E6%97%AC%E7%94%B7%E5%AE%B6%E4%B8%AD%E6%9A%88%E5%80%92%E4%B8%8D%E6%B2%BB-%E5%A7%8A%E6%8F%AD%E7%99%BC%E5%A0%B1%E6%A1%88%E6%83%9C%E5%A4%A9%E4%BA%BA%E6%B0%B8%E9%9A%94",
-    "timestamp": "2027-01-01T11:29:27.868Z",
     "strategy": ".content-card__main"
   }
 ];
