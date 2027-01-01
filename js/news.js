@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T01:00:27.213Z
+// Last updated: 2027-01-01T01:20:02.141Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "慈雲山中心餐廳後門遭砸爆玻璃　潛入爆竊　職員報警追緝賊匪",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215596880046592000302945.jpeg/azCNuXF8yeKrcOJn482xRRjyn4l6E9A-prPlS6az5Us?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427950/%E6%85%88%E9%9B%B2%E5%B1%B1%E4%B8%AD%E5%BF%83%E9%A4%90%E5%BB%B3%E5%BE%8C%E9%96%80%E9%81%AD%E7%A0%B8%E7%88%86%E7%8E%BB%E7%92%83-%E6%BD%9B%E5%85%A5%E7%88%86%E7%AB%8A-%E8%81%B7%E5%93%A1%E5%A0%B1%E8%AD%A6%E8%BF%BD%E7%B7%9D%E8%B3%8A%E5%8C%AA",
+    "timestamp": "2027-01-01T01:20:02.141Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "歐盟正式停止進口俄羅斯天然氣　再減少倚賴俄國能源",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215476635462012928761954.jpeg/ZPO746jCtrFWvQPKxORPYNqbrMMwcZan8XnacfF52nE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427922/%E8%B7%A8%E5%B9%B42027-%E6%97%A5%E6%9C%AC%E9%9F%93%E5%9C%8B%E8%BF%8E%E6%96%B0%E5%B9%B4-%E5%82%B3%E7%B5%B1%E6%95%B2%E9%90%98%E5%84%80%E5%BC%8F%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A1%A8%E6%BC%94%E7%99%BB%E5%A0%B4-%E5%A4%9A%E5%9C%96",
     "timestamp": "2026-12-31T17:45:14.731Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跨年2027：日本韓國迎新年　傳統敲鐘儀式與無人機表演登場｜多圖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215476635462012928761954.jpeg/ZPO746jCtrFWvQPKxORPYNqbrMMwcZan8XnacfF52nE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427922/%E8%B7%A8%E5%B9%B42027-%E6%97%A5%E6%9C%AC%E9%9F%93%E5%9C%8B%E8%BF%8E%E6%96%B0%E5%B9%B4-%E5%82%B3%E7%B5%B1%E6%95%B2%E9%90%98%E5%84%80%E5%BC%8F%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A1%A8%E6%BC%94%E7%99%BB%E5%A0%B4-%E5%A4%9A%E5%9C%96",
-    "timestamp": "2026-12-31T17:29:28.423Z",
     "strategy": ".content-card__main"
   }
 ];
