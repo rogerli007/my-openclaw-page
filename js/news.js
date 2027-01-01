@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T22:18:11.061Z
+// Last updated: 2027-01-01T22:44:53.161Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "天氣｜元旦翌日市區最低14度　新界普遍寒冷　下周四五低見11度",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215909500825899008306457.jpeg/EZ0BHUwhRVv1v3rla6FE7pNvjuEre8jNIupgTwjqYE8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428164/%E5%A4%A9%E6%B0%A3-%E5%85%83%E6%97%A6%E7%BF%8C%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E14%E5%BA%A6-%E6%96%B0%E7%95%8C%E6%99%AE%E9%81%8D%E5%AF%92%E5%86%B7-%E4%B8%8B%E5%91%A8%E5%9B%9B%E4%BA%94%E4%BD%8E%E8%A6%8B11%E5%BA%A6",
+    "timestamp": "2027-01-01T22:44:53.161Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "天氣｜元旦翌日市區最低14度　新界普遍寒冷　下周四五低見11度",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215821234239967232570694.jpeg/cFS9B4r_uEg2BnL1Usm2IWfLO8PCOTS5cyXo8nMl6PI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428151/%E7%BE%8E%E8%BB%8D%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C-%E5%8B%9E%E7%88%BE%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E9%A6%96%E7%99%BC%E8%81%B2-%E6%9C%89%E4%BF%A1%E5%BF%83%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%80%E5%88%87%E9%9A%9C%E7%A4%99",
     "timestamp": "2027-01-01T16:45:06.988Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "vivo／Anker耳機實測Buds Clip／Studio／Liberty Buds 2音質考驗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215079434839658496258641.jpeg/fQBVxO0VCzX8Z6EyGSgoqUX5FG268ZMVfwR5un8Eebo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420166/vivo-anker%E8%80%B3%E6%A9%9F%E5%AF%A6%E6%B8%ACbuds-clip-studio-liberty-buds-2%E9%9F%B3%E8%B3%AA%E8%80%83%E9%A9%97",
-    "timestamp": "2027-01-01T16:19:50.916Z",
     "strategy": ".content-card__main"
   }
 ];
