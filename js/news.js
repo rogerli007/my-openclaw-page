@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T11:58:59.481Z
+// Last updated: 2027-01-01T12:23:27.497Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "沙田希爾頓中心翻新　麥當勞除夕迎最後一夜　橫幅印員工溫馨合照",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215737698770227200345861.jpeg/SqLnVhaIrW2B6Bqyu46rex9P6cdVUE34tRWTgbUVk4E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428109/%E6%B2%99%E7%94%B0%E5%B8%8C%E7%88%BE%E9%A0%93%E4%B8%AD%E5%BF%83%E7%BF%BB%E6%96%B0-%E9%BA%A5%E7%95%B6%E5%8B%9E%E9%99%A4%E5%A4%95%E8%BF%8E%E6%9C%80%E5%BE%8C%E4%B8%80%E5%A4%9C-%E6%A9%AB%E5%B9%85%E5%8D%B0%E5%93%A1%E5%B7%A5%E6%BA%AB%E9%A6%A8%E5%90%88%E7%85%A7",
+    "timestamp": "2027-01-01T12:23:27.497Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴西女星沖涼突觸電　倒地抽搐11秒　母親冒險救命｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215630048933974016925013.jpeg/pjPOdqHHscnX_01_JU4KK1glM35PK-eOtkrcBbZK3AU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427979/%E7%A6%81%E9%9B%BB%E5%AD%90%E7%85%99%E6%96%B0%E4%BE%8B8%E5%80%8B%E6%9C%88%E7%BD%B0%E8%BF%91-400%E8%90%AC-%E6%8E%A7%E7%85%99%E9%85%92%E8%BE%A6%E9%8A%B3%E5%8A%9B%E8%A1%8C%E5%8B%95%E7%99%BC97%E5%BC%B5%E5%AE%9A%E9%A1%8D%E7%BD%B0%E6%AC%BE",
     "timestamp": "2027-01-01T04:20:58.664Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴士加價2027│九巴城巴1.3加價　過海返工1年或貴逾千元│附搜尋器",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215636097560743936560413.jpeg/k132pfbIuNAyVHYWOutkXBYLh5guysyxE-lRpRPpUaU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A0%94%E6%95%B8%E6%89%80/60427975/%E5%B7%B4%E5%A3%AB%E5%8A%A0%E5%83%B92027-%E4%B9%9D%E5%B7%B4%E5%9F%8E%E5%B7%B41-3%E5%8A%A0%E5%83%B9-%E9%81%8E%E6%B5%B7%E8%BF%94%E5%B7%A51%E5%B9%B4%E6%88%96%E8%B2%B4%E9%80%BE%E5%8D%83%E5%85%83-%E9%99%84%E6%90%9C%E5%B0%8B%E5%99%A8",
-    "timestamp": "2027-01-01T03:58:57.233Z",
     "strategy": ".content-card__main"
   }
 ];
