@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2026-12-31T23:58:55.402Z
+// Last updated: 2027-01-01T00:37:16.826Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "石天欣發長文揭離婚被逼「只准生仔」　細數4大TVB苦命小花悲慘史",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215371532780441600246718.jpeg/6UqPQDdzmZ-z6KuLbF0BLX-EYAcC37flZdtS62XbUus?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427662/%E7%9F%B3%E5%A4%A9%E6%AC%A3%E7%99%BC%E9%95%B7%E6%96%87%E6%8F%AD%E9%9B%A2%E5%A9%9A%E8%A2%AB%E9%80%BC-%E5%8F%AA%E5%87%86%E7%94%9F%E4%BB%94-%E7%B4%B0%E6%95%B84%E5%A4%A7tvb%E8%8B%A6%E5%91%BD%E5%B0%8F%E8%8A%B1%E6%82%B2%E6%85%98%E5%8F%B2",
+    "timestamp": "2027-01-01T00:37:16.826Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國將提高對加拿大汽車及汽車零件關稅　由25%升至35%",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198951219200672389.jpeg/-5WZzah4fZC5Pz5QSHpcUGW7lWQMwuPNmV2GUJldhlA",
     "url": "https://www.hk01.com/01TV/60426070/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%89%93%E7%90%86%E6%99%82%E8%A3%9D%E7%94%9F%E6%84%8F%E5%9B%9E%E6%9C%AC%E5%BF%AB-%E6%97%A9%E8%B5%B7%E8%B7%91%E6%89%B9%E7%99%BC%E8%B3%BA%E9%8C%A2%E9%A4%8A%E5%AE%B6",
     "timestamp": "2026-12-31T17:18:26.767Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕倒數｜蘭桂坊人頭湧湧　旅客讚港倒數氣氛佳　料「飲足全晚」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215454870975680512037829.jpeg/ydFCuJvvIloLlppnNPyvPhJj91figzwsZfCiGkDwoho?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427918/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8-%E8%98%AD%E6%A1%82%E5%9D%8A%E4%BA%BA%E9%A0%AD%E6%B9%A7%E6%B9%A7-%E6%97%85%E5%AE%A2%E8%AE%9A%E6%B8%AF%E5%80%92%E6%95%B8%E6%B0%A3%E6%B0%9B%E4%BD%B3-%E6%96%99-%E9%A3%B2%E8%B6%B3%E5%85%A8%E6%99%9A",
-    "timestamp": "2026-12-31T16:58:58.037Z",
     "strategy": ".content-card__main"
   }
 ];
