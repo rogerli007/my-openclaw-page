@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T10:58:57.363Z
+// Last updated: 2027-01-01T11:18:29.294Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "跨年攻略？內地客麥當勞霸位瞓過夜　拐杖伯被迫「立食」網民鬧爆",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215745833098547200019687.png/9qgc654IPR93pWbg-O_32e6-DoGQCjhx7_4OyO_-Dsg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428031/%E8%B7%A8%E5%B9%B4%E6%94%BB%E7%95%A5-%E5%85%A7%E5%9C%B0%E5%AE%A2%E9%BA%A5%E7%95%B6%E5%8B%9E%E9%9C%B8%E4%BD%8D%E7%9E%93%E9%81%8E%E5%A4%9C-%E6%8B%90%E6%9D%96%E4%BC%AF%E8%A2%AB%E8%BF%AB-%E7%AB%8B%E9%A3%9F-%E7%B6%B2%E6%B0%91%E9%AC%A7%E7%88%86",
+    "timestamp": "2027-01-01T11:18:29.294Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜元旦凌晨怪漢衝彌敦道攔車舉心跳舞　目擊者：冷靜啲兄弟！",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215623552674304000157890.png/ryPUZhINmWsaBPYQO_i16lOO1XEBvJYUy3P06ctz9Ok?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427965/%E5%8C%97%E6%B5%B7%E9%81%93%E5%85%83%E6%97%A6%E8%BF%8E%E5%A4%A7%E9%9B%AA-%E6%9C%AD%E5%B9%8C%E5%B0%8F%E6%A8%BD%E7%99%BC%E6%9A%B4%E9%A2%A8%E9%9B%AA%E8%AD%A6%E5%A0%B1-jr%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E4%BB%BD%E5%88%97%E8%BB%8A%E5%81%9C%E9%A7%9B",
     "timestamp": "2027-01-01T03:22:02.244Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普重啟冷戰時代反共法令　傳針對左翼挺古巴勢力",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215241455132479488541703.jpeg/Mr_8fPcrW1UQs_g0HpuUETDaOh_WV5k1F9Ou4RfTruE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427967/%E7%89%B9%E6%9C%97%E6%99%AE%E9%87%8D%E5%95%9F%E5%86%B7%E6%88%B0%E6%99%82%E4%BB%A3%E5%8F%8D%E5%85%B1%E6%B3%95%E4%BB%A4-%E5%82%B3%E9%87%9D%E5%B0%8D%E5%B7%A6%E7%BF%BC%E6%8C%BA%E5%8F%A4%E5%B7%B4%E5%8B%A2%E5%8A%9B",
-    "timestamp": "2027-01-01T02:58:53.439Z",
     "strategy": ".content-card__main"
   }
 ];
