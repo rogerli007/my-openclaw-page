@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T04:59:08.487Z
+// Last updated: 2027-01-01T05:59:12.338Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "入境處：2026年錄3.6億人次出入境創歷史新高　旅客人次疫後新高",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212765777027928064016827.jpeg/JE3MGHQACxB1V35ws4QiLQmWN19qtL6rNyb5XTcm-V0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428018/%E5%85%A5%E5%A2%83%E8%99%95-2026%E5%B9%B4%E9%8C%843-6%E5%84%84%E4%BA%BA%E6%AC%A1%E5%87%BA%E5%85%A5%E5%A2%83%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E6%97%85%E5%AE%A2%E4%BA%BA%E6%AC%A1%E7%96%AB%E5%BE%8C%E6%96%B0%E9%AB%98",
+    "timestamp": "2027-01-01T05:59:12.338Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "佘詩曼喪母後首露面曬工作室10周年合照　展燦爛笑容獲粉絲打氣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215554464774098944503829.jpeg/QuIOHYmq_J8rE4S76najj8xqILokZxP29ShBQ_UoQUM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427942/%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E5%A0%B1%E6%8C%87%E5%8F%A4%E5%B7%B4%E6%88%96%E7%94%A8%E4%BC%8A%E6%9C%97%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%89%E5%AF%A6%E5%B7%B2%E8%81%BD%E7%B0%A1%E5%A0%B1",
     "timestamp": "2026-12-31T22:29:34.025Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "元旦天氣｜多雲較涼　日間部份時間天色明朗　氣溫徘徊17度左右",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215185327870971904642187.jpeg/Eo1DRVF1pRew8VUwfEmJSKam4UBpH0xAdshyvHbIcrw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427935/%E5%85%83%E6%97%A6%E5%A4%A9%E6%B0%A3-%E5%A4%9A%E9%9B%B2%E8%BC%83%E6%B6%BC-%E6%97%A5%E9%96%93%E9%83%A8%E4%BB%BD%E6%99%82%E9%96%93%E5%A4%A9%E8%89%B2%E6%98%8E%E6%9C%97-%E6%B0%A3%E6%BA%AB%E5%BE%98%E5%BE%8A17%E5%BA%A6%E5%B7%A6%E5%8F%B3",
-    "timestamp": "2026-12-31T22:18:35.538Z",
     "strategy": ".content-card__main"
   }
 ];
