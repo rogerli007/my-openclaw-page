@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T21:39:23.031Z
+// Last updated: 2027-01-01T21:58:59.230Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美媒：美以領袖通話商伊朗問題　倘華府發動新輪打擊　以方料加入",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212306953426964480792314.jpeg/-HrKj0LluX589NU8KImezP8Brh-lJDomo4YATKOGAEw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428167/%E7%BE%8E%E5%AA%92-%E7%BE%8E%E4%BB%A5%E9%A0%98%E8%A2%96%E9%80%9A%E8%A9%B1%E5%95%86%E4%BC%8A%E6%9C%97%E5%95%8F%E9%A1%8C-%E5%80%98%E8%8F%AF%E5%BA%9C%E7%99%BC%E5%8B%95%E6%96%B0%E8%BC%AA%E6%89%93%E6%93%8A-%E4%BB%A5%E6%96%B9%E6%96%99%E5%8A%A0%E5%85%A5",
+    "timestamp": "2027-01-01T21:58:59.230Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215809513936916480648513.jpeg/GLNF20xlQuiJITe5nF3VBvLX_fvtcfhcwV-LYsFfi2I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428150/%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E7%B1%8D%E9%81%8A%E5%AE%A2%E5%B0%BC%E6%B3%8A%E7%88%BE%E4%B9%98%E8%85%B3%E8%B8%8F%E8%88%B9%E6%99%82%E5%A2%AE%E6%B9%96-%E4%B8%80%E4%BA%BA%E9%81%87%E6%BA%BA%E8%BA%AB%E4%BA%A1%E5%8F%A6%E4%B8%80%E4%BA%BA%E7%8D%B2%E6%95%91",
     "timestamp": "2027-01-01T15:58:57.100Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "兩名中國籍遊客尼泊爾乘腳踏船時墮湖　一人遇溺身亡另一人獲救",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215809513936916480648513.jpeg/GLNF20xlQuiJITe5nF3VBvLX_fvtcfhcwV-LYsFfi2I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428150/%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E7%B1%8D%E9%81%8A%E5%AE%A2%E5%B0%BC%E6%B3%8A%E7%88%BE%E4%B9%98%E8%85%B3%E8%B8%8F%E8%88%B9%E6%99%82%E5%A2%AE%E6%B9%96-%E4%B8%80%E4%BA%BA%E9%81%87%E6%BA%BA%E8%BA%AB%E4%BA%A1%E5%8F%A6%E4%B8%80%E4%BA%BA%E7%8D%B2%E6%95%91",
-    "timestamp": "2027-01-01T15:45:25.309Z",
     "strategy": ".content-card__main"
   }
 ];
