@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T03:48:06.149Z
+// Last updated: 2027-01-01T03:58:57.233Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴士加價2027│九巴城巴1.3加價　過海返工1年或貴逾千元│附搜尋器",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215636097560743936560413.jpeg/k132pfbIuNAyVHYWOutkXBYLh5guysyxE-lRpRPpUaU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A0%94%E6%95%B8%E6%89%80/60427975/%E5%B7%B4%E5%A3%AB%E5%8A%A0%E5%83%B92027-%E4%B9%9D%E5%B7%B4%E5%9F%8E%E5%B7%B41-3%E5%8A%A0%E5%83%B9-%E9%81%8E%E6%B5%B7%E8%BF%94%E5%B7%A51%E5%B9%B4%E6%88%96%E8%B2%B4%E9%80%BE%E5%8D%83%E5%85%83-%E9%99%84%E6%90%9C%E5%B0%8B%E5%99%A8",
+    "timestamp": "2027-01-01T03:58:57.233Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2027元旦｜李家超感謝習近平對港澳關心　承諾持續深化改革",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215523070370910208806927.jpeg/IQcVqnclToVPA9eAuVT-vnoHPPQno0XEB1607j1etO4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427938/%E7%B5%90%E4%BC%B4%E5%88%B0%E7%81%A3%E4%BB%94%E7%9C%8B%E5%AE%8C%E7%85%99%E8%8A%B1-%E9%86%89%E5%A5%B3%E7%96%91%E8%A1%9D%E5%87%BA%E9%A6%AC%E8%B7%AF%E9%81%AD%E7%9A%84%E5%A3%AB%E6%92%9E%E5%82%B7-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB",
     "timestamp": "2026-12-31T21:18:12.281Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2027元旦起飛2026除夕降落　約37航班「時光倒流」涵蓋香港飛4地",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215518841870749696378524.jpeg/YcyeqLIv_pIqbPl-9zZ-9KHUKMocVTDrdhitcnYYrXI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60427936/2027%E5%85%83%E6%97%A6%E8%B5%B7%E9%A3%9B2026%E9%99%A4%E5%A4%95%E9%99%8D%E8%90%BD-%E7%B4%8437%E8%88%AA%E7%8F%AD-%E6%99%82%E5%85%89%E5%80%92%E6%B5%81-%E6%B6%B5%E8%93%8B%E9%A6%99%E6%B8%AF%E9%A3%9B4%E5%9C%B0",
-    "timestamp": "2026-12-31T20:29:30.730Z",
     "strategy": ".content-card__main"
   }
 ];
