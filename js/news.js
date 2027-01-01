@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T12:58:56.436Z
+// Last updated: 2027-01-01T13:18:43.569Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Tesla首公開Optimus Gen 3實測影片　人形機械人自主踢波搬梳化",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215769356508598272561483.jpeg/ELZXyOiP45plBcp3C4kTZBryzmbW3FhR_58Ntv-fDbY",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428126/tesla%E9%A6%96%E5%85%AC%E9%96%8Boptimus-gen-3%E5%AF%A6%E6%B8%AC%E5%BD%B1%E7%89%87-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E6%A2%B0%E4%BA%BA%E8%87%AA%E4%B8%BB%E8%B8%A2%E6%B3%A2%E6%90%AC%E6%A2%B3%E5%8C%96",
+    "timestamp": "2027-01-01T13:18:43.569Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "叱咤2026｜陳柏宇奪獎台上爆喊　感謝屋企人拍MV又喊又笑直呼黐線",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215680131377401856082316.jpeg/Jt_pxv93ZBcRv8akFj5F-SudUz_fZQBrbHRjVmx0Y1Y?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428045/%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%99%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E5%AE%B6%E6%97%8F%E5%B0%87%E9%9B%A2%E9%96%8B%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%BE%8C%E7%BE%8E%E5%8F%A4%E5%B1%80%E5%8B%A2%E5%8D%87%E6%BA%AB",
     "timestamp": "2027-01-01T06:52:54.357Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "入境處：2026年錄3.6億人次出入境創歷史新高　旅客人次疫後新高",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212765777027928064016827.jpeg/JE3MGHQACxB1V35ws4QiLQmWN19qtL6rNyb5XTcm-V0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428018/%E5%85%A5%E5%A2%83%E8%99%95-2026%E5%B9%B4%E9%8C%843-6%E5%84%84%E4%BA%BA%E6%AC%A1%E5%87%BA%E5%85%A5%E5%A2%83%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E6%97%85%E5%AE%A2%E4%BA%BA%E6%AC%A1%E7%96%AB%E5%BE%8C%E6%96%B0%E9%AB%98",
-    "timestamp": "2027-01-01T05:59:12.338Z",
     "strategy": ".content-card__main"
   }
 ];
