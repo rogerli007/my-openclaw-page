@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T13:45:28.918Z
+// Last updated: 2027-01-01T13:58:56.085Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國大使開記招譴責美國襲古巴：「洗衣粉」事件換一副面孔重演",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215779858311811072382419.jpeg/oIND7jsIwGh_7qJgUyBSP2qDvHuUfDRveR3dxnkd3cY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428133/%E4%B8%AD%E5%9C%8B%E5%A4%A7%E4%BD%BF%E9%96%8B%E8%A8%98%E6%8B%9B%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E6%B4%97%E8%A1%A3%E7%B2%89-%E4%BA%8B%E4%BB%B6%E6%8F%9B%E4%B8%80%E5%89%AF%E9%9D%A2%E5%AD%94%E9%87%8D%E6%BC%94",
+    "timestamp": "2027-01-01T13:58:56.085Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "從2%衝至51%！中國手機殼霸佔印度市場　兩地供應鏈差距在哪？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215695281941647360891034.jpeg/V_f-sjYyykedsfP3v8tjo3QoSVycvxvSkpNLYJKTS2A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428064/%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B1%E5%90%B9%E5%BC%B7%E9%A2%A8-%E6%9D%B1%E4%BA%AC%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E6%A8%B9%E6%9C%A8%E5%80%92%E5%A1%8C5%E5%82%B7-%E5%A4%9A%E6%A2%9D%E9%90%B5%E8%B7%AF%E6%9C%8D%E5%8B%99%E5%8F%97%E9%98%BB",
     "timestamp": "2027-01-01T07:59:01.695Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "洪天明周家蔚中山睇樓擬買一層三戶　接洪金寶同住大灣區勁孝順",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215667846470701056163720.jpeg/xna04Td4Ve_N_9GAUWe0wlAnbaY6WlR1iTcEaok3BGo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428026/%E6%B4%AA%E5%A4%A9%E6%98%8E%E5%91%A8%E5%AE%B6%E8%94%9A%E4%B8%AD%E5%B1%B1%E7%9D%87%E6%A8%93%E6%93%AC%E8%B2%B7%E4%B8%80%E5%B1%A4%E4%B8%89%E6%88%B6-%E6%8E%A5%E6%B4%AA%E9%87%91%E5%AF%B6%E5%90%8C%E4%BD%8F%E5%A4%A7%E7%81%A3%E5%8D%80%E5%8B%81%E5%AD%9D%E9%A0%86",
-    "timestamp": "2027-01-01T07:45:19.807Z",
     "strategy": ".content-card__main"
   }
 ];
