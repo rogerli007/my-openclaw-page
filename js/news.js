@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T21:29:20.600Z
+// Last updated: 2027-01-01T21:39:23.031Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214277532434567168278305.jpeg/YlLIX1Yqx650OKrEPtoPlnVP8SrFD8e_EgSfMxIEnzM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428166/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%AE%89%E6%B3%B0%E9%82%A853%E6%AD%B2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%AD%89%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2027-01-01T21:39:23.031Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215809513936916480648513.jpeg/GLNF20xlQuiJITe5nF3VBvLX_fvtcfhcwV-LYsFfi2I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428150/%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E7%B1%8D%E9%81%8A%E5%AE%A2%E5%B0%BC%E6%B3%8A%E7%88%BE%E4%B9%98%E8%85%B3%E8%B8%8F%E8%88%B9%E6%99%82%E5%A2%AE%E6%B9%96-%E4%B8%80%E4%BA%BA%E9%81%87%E6%BA%BA%E8%BA%AB%E4%BA%A1%E5%8F%A6%E4%B8%80%E4%BA%BA%E7%8D%B2%E6%95%91",
     "timestamp": "2027-01-01T15:45:25.309Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "叱咤2026｜艾粒惡搞《東張西望》 當奴寸湯令山：我要去做gym",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215804514464960512841762.jpeg/zvTE9tqPbHFyeR9JOItgX9KV2hJsic_Up8ysuqfMrLo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428146/%E5%8F%B1%E5%92%A42026-%E8%89%BE%E7%B2%92%E6%83%A1%E6%90%9E-%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E7%95%B6%E5%A5%B4%E5%AF%B8%E6%B9%AF%E4%BB%A4%E5%B1%B1-%E6%88%91%E8%A6%81%E5%8E%BB%E5%81%9Agym",
-    "timestamp": "2027-01-01T15:18:49.988Z",
     "strategy": ".content-card__main"
   }
 ];
