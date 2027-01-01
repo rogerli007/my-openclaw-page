@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T16:19:50.916Z
+// Last updated: 2027-01-01T16:45:06.988Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美軍突襲古巴後　勞爾卡斯特羅首發聲：有信心可克服一切障礙",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215821234239967232570694.jpeg/cFS9B4r_uEg2BnL1Usm2IWfLO8PCOTS5cyXo8nMl6PI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428151/%E7%BE%8E%E8%BB%8D%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C-%E5%8B%9E%E7%88%BE%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E9%A6%96%E7%99%BC%E8%81%B2-%E6%9C%89%E4%BF%A1%E5%BF%83%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%80%E5%88%87%E9%9A%9C%E7%A4%99",
+    "timestamp": "2027-01-01T16:45:06.988Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "vivo／Anker耳機實測Buds Clip／Studio／Liberty Buds 2音質考驗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1188135022389891072765394.jpeg/p4ytua_HRpN-sxYYAVEaJtbM2XGKFYvlX7OUrl-zlK4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428105/%E6%AF%94%E4%BA%9E%E8%BF%AA%E8%B3%A3%E8%BB%8A%E9%80%BE460%E8%90%AC%E8%BC%9B%E6%8C%89%E5%B9%B4%E6%8C%81%E5%B9%B3-%E6%B5%B7%E5%A4%96%E9%8A%B7%E9%87%8F%E7%AA%81%E7%A0%B4180%E8%90%AC",
     "timestamp": "2027-01-01T10:19:05.834Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕煙花變睇背影　東岸公園長髮女鶴立雞群擋鏡頭　另一角度曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215720638510010368248093.jpeg/tzmYURFjKoXD4Isk9d54fMH62ZDdtdGKt21xN7dtcTc",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428069/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1%E8%AE%8A%E7%9D%87%E8%83%8C%E5%BD%B1-%E6%9D%B1%E5%B2%B8%E5%85%AC%E5%9C%92%E9%95%B7%E9%AB%AE%E5%A5%B3%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4%E6%93%8B%E9%8F%A1%E9%A0%AD-%E5%8F%A6%E4%B8%80%E8%A7%92%E5%BA%A6%E6%9B%9D%E5%85%89",
-    "timestamp": "2027-01-01T09:58:57.793Z",
     "strategy": ".content-card__main"
   }
 ];
