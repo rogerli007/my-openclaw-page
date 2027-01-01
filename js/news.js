@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T20:18:54.989Z
+// Last updated: 2027-01-01T20:29:24.182Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "張天賦為言論解畫 原意是想問Ian陳卓賢攞歌 ：佢有幾百隻demo嘛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
+    "timestamp": "2027-01-01T20:29:24.182Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "張天賦為言論解畫 原意是想問Ian陳卓賢攞歌 ：佢有幾百隻demo嘛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215779858311811072382419.jpeg/oIND7jsIwGh_7qJgUyBSP2qDvHuUfDRveR3dxnkd3cY?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428133/%E4%B8%AD%E5%9C%8B%E5%A4%A7%E4%BD%BF%E9%96%8B%E8%A8%98%E6%8B%9B%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E6%B4%97%E8%A1%A3%E7%B2%89-%E4%BA%8B%E4%BB%B6%E6%8F%9B%E4%B8%80%E5%89%AF%E9%9D%A2%E5%AD%94%E9%87%8D%E6%BC%94",
     "timestamp": "2027-01-01T13:58:56.085Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "從2%衝至51%！中國手機殼霸佔印度市場　兩地供應鏈差距在哪？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215779809179734016034521.png/3s75IANdTWwVwE7IuYvDwy36-3O8J2jAHNb2YhzW9mI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60428131/%E5%BE%9E2-%E8%A1%9D%E8%87%B351-%E4%B8%AD%E5%9C%8B%E6%89%8B%E6%A9%9F%E6%AE%BC%E9%9C%B8%E4%BD%94%E5%8D%B0%E5%BA%A6%E5%B8%82%E5%A0%B4-%E5%85%A9%E5%9C%B0%E4%BE%9B%E6%87%89%E9%8F%88%E5%B7%AE%E8%B7%9D%E5%9C%A8%E5%93%AA",
-    "timestamp": "2027-01-01T13:45:28.918Z",
     "strategy": ".content-card__main"
   }
 ];
