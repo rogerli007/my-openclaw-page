@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T19:17:25.827Z
+// Last updated: 2027-01-01T19:29:29.329Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
+    "timestamp": "2027-01-01T19:29:29.329Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215769356508598272561483.jpeg/ELZXyOiP45plBcp3C4kTZBryzmbW3FhR_58Ntv-fDbY",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428126/tesla%E9%A6%96%E5%85%AC%E9%96%8Boptimus-gen-3%E5%AF%A6%E6%B8%AC%E5%BD%B1%E7%89%87-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E6%A2%B0%E4%BA%BA%E8%87%AA%E4%B8%BB%E8%B8%A2%E6%B3%A2%E6%90%AC%E6%A2%B3%E5%8C%96",
     "timestamp": "2027-01-01T13:18:43.569Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "叱咤2026｜陳柏宇奪獎台上爆喊　感謝屋企人拍MV又喊又笑直呼黐線",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215772535308685312501672.jpeg/sUa_hHXC9gxE189laWZ5FnnMdO4tubJkN9plZTfaZWU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428128/%E5%8F%B1%E5%92%A42026-%E9%99%B3%E6%9F%8F%E5%AE%87%E5%A5%AA%E7%8D%8E%E5%8F%B0%E4%B8%8A%E7%88%86%E5%96%8A-%E6%84%9F%E8%AC%9D%E5%B1%8B%E4%BC%81%E4%BA%BA%E6%8B%8Dmv%E5%8F%88%E5%96%8A%E5%8F%88%E7%AC%91%E7%9B%B4%E5%91%BC%E9%BB%90%E7%B7%9A",
-    "timestamp": "2027-01-01T12:58:56.436Z",
     "strategy": ".content-card__main"
   }
 ];
