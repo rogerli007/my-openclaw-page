@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T17:44:40.942Z
+// Last updated: 2027-01-01T18:20:27.157Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜moon tang對自己台上失聲感可惜：我前幾日都失聲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215852338237935616605941.jpeg/JMID3pKr-4dhKs8tXghq6Gx7rTLjUF_Hcgzl73IM5e8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428144/%E5%8F%B1%E5%92%A42026-moon-tang%E5%B0%8D%E8%87%AA%E5%B7%B1%E5%8F%B0%E4%B8%8A%E5%A4%B1%E8%81%B2%E6%84%9F%E5%8F%AF%E6%83%9C-%E6%88%91%E5%89%8D%E5%B9%BE%E6%97%A5%E9%83%BD%E5%A4%B1%E8%81%B2",
+    "timestamp": "2027-01-01T18:20:27.157Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國情報機構：古巴從2023年起研發無人機　高度依賴中俄提供支援",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215741090301218816423086.jpeg/hM6NtY8HPin4gt0CNJ64iJ6aTi9tr-vld8VJGXfFSRk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428112/%E5%B7%B4%E8%A5%BF%E5%A5%B3%E6%98%9F%E6%B2%96%E6%B6%BC%E7%AA%81%E8%A7%B8%E9%9B%BB-%E5%80%92%E5%9C%B0%E6%8A%BD%E6%90%9011%E7%A7%92-%E6%AF%8D%E8%A6%AA%E5%86%92%E9%9A%AA%E6%95%91%E5%91%BD-%E6%9C%89%E7%89%87",
     "timestamp": "2027-01-01T11:58:59.481Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "長得漂亮沒用？網公認一類女性最容易被堅定選擇：越難搞越吃香",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214622775260483584103548.jpeg/_zmNBjy37MgdK4Q01BPlWEspntbuOmu21rZl3ta2Zd4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60426946/%E9%95%B7%E5%BE%97%E6%BC%82%E4%BA%AE%E6%B2%92%E7%94%A8-%E7%B6%B2%E5%85%AC%E8%AA%8D%E4%B8%80%E9%A1%9E%E5%A5%B3%E6%80%A7%E6%9C%80%E5%AE%B9%E6%98%93%E8%A2%AB%E5%A0%85%E5%AE%9A%E9%81%B8%E6%93%87-%E8%B6%8A%E9%9B%A3%E6%90%9E%E8%B6%8A%E5%90%83%E9%A6%99",
-    "timestamp": "2027-01-01T11:45:11.712Z",
     "strategy": ".content-card__main"
   }
 ];
