@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T15:45:25.309Z
+// Last updated: 2027-01-01T15:58:57.100Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "兩名中國籍遊客尼泊爾乘腳踏船時墮湖　一人遇溺身亡另一人獲救",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215809513936916480648513.jpeg/GLNF20xlQuiJITe5nF3VBvLX_fvtcfhcwV-LYsFfi2I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428150/%E5%85%A9%E5%90%8D%E4%B8%AD%E5%9C%8B%E7%B1%8D%E9%81%8A%E5%AE%A2%E5%B0%BC%E6%B3%8A%E7%88%BE%E4%B9%98%E8%85%B3%E8%B8%8F%E8%88%B9%E6%99%82%E5%A2%AE%E6%B9%96-%E4%B8%80%E4%BA%BA%E9%81%87%E6%BA%BA%E8%BA%AB%E4%BA%A1%E5%8F%A6%E4%B8%80%E4%BA%BA%E7%8D%B2%E6%95%91",
+    "timestamp": "2027-01-01T15:58:57.100Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩名中國籍遊客尼泊爾乘腳踏船時墮湖　一人遇溺身亡另一人獲救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215720638510010368248093.jpeg/tzmYURFjKoXD4Isk9d54fMH62ZDdtdGKt21xN7dtcTc",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428069/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1%E8%AE%8A%E7%9D%87%E8%83%8C%E5%BD%B1-%E6%9D%B1%E5%B2%B8%E5%85%AC%E5%9C%92%E9%95%B7%E9%AB%AE%E5%A5%B3%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4%E6%93%8B%E9%8F%A1%E9%A0%AD-%E5%8F%A6%E4%B8%80%E8%A7%92%E5%BA%A6%E6%9B%9D%E5%85%89",
     "timestamp": "2027-01-01T09:45:09.604Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "元旦特別天氣提示｜天文台指未來一兩日再降溫　1.3早上新界寒冷",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200838436018589696805431.jpeg/B7nYNHEs8bKIScvfZXthkVSKJqdqsFU6AsO7VifDu1Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428093/%E5%85%83%E6%97%A6%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8C%87%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E5%86%8D%E9%99%8D%E6%BA%AB-1-3%E6%97%A9%E4%B8%8A%E6%96%B0%E7%95%8C%E5%AF%92%E5%86%B7",
-    "timestamp": "2027-01-01T09:20:49.771Z",
     "strategy": ".content-card__main"
   }
 ];
