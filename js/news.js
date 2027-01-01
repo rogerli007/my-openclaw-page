@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T04:20:58.664Z
+// Last updated: 2027-01-01T04:59:08.487Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "佘詩曼喪母後首露面曬工作室10周年合照　展燦爛笑容獲粉絲打氣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215634948707323904569347.jpeg/GfticOzjwp3x1SETyhfAAnZk19J0MxK81iScidYknIk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427992/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%96%AA%E6%AF%8D%E5%BE%8C%E9%A6%96%E9%9C%B2%E9%9D%A2%E6%9B%AC%E5%B7%A5%E4%BD%9C%E5%AE%A410%E5%91%A8%E5%B9%B4%E5%90%88%E7%85%A7-%E5%B1%95%E7%87%A6%E7%88%9B%E7%AC%91%E5%AE%B9%E7%8D%B2%E7%B2%89%E7%B5%B2%E6%89%93%E6%B0%A3",
+    "timestamp": "2027-01-01T04:59:08.487Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "禁電子煙新例8個月罰近$400萬　控煙酒辦銳力行動發97張定額罰款",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215185327870971904642187.jpeg/Eo1DRVF1pRew8VUwfEmJSKam4UBpH0xAdshyvHbIcrw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427935/%E5%85%83%E6%97%A6%E5%A4%A9%E6%B0%A3-%E5%A4%9A%E9%9B%B2%E8%BC%83%E6%B6%BC-%E6%97%A5%E9%96%93%E9%83%A8%E4%BB%BD%E6%99%82%E9%96%93%E5%A4%A9%E8%89%B2%E6%98%8E%E6%9C%97-%E6%B0%A3%E6%BA%AB%E5%BE%98%E5%BE%8A17%E5%BA%A6%E5%B7%A6%E5%8F%B3",
     "timestamp": "2026-12-31T22:18:35.538Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "李在明新年致辭：將續尋求與朝鮮對話　迅速從美國收回戰時指揮權",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261208/1207115466800107520381270.jpeg/Z7hfC4DPSyTdePeQNJ627SnzwgIGsGBfogTvNqIE7zY?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427939/%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%AD-%E5%B0%87%E7%BA%8C%E5%B0%8B%E6%B1%82%E8%88%87%E6%9C%9D%E9%AE%AE%E5%B0%8D%E8%A9%B1-%E8%BF%85%E9%80%9F%E5%BE%9E%E7%BE%8E%E5%9C%8B%E6%94%B6%E5%9B%9E%E6%88%B0%E6%99%82%E6%8C%87%E6%8F%AE%E6%AC%8A",
-    "timestamp": "2026-12-31T21:45:00.152Z",
     "strategy": ".content-card__main"
   }
 ];
