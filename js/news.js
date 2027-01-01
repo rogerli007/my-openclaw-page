@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T05:59:12.338Z
+// Last updated: 2027-01-01T06:52:54.357Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普料卡斯特羅家族將離開古巴　美軍空襲後美古局勢升溫",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215680131377401856082316.jpeg/Jt_pxv93ZBcRv8akFj5F-SudUz_fZQBrbHRjVmx0Y1Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428045/%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%99%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E5%AE%B6%E6%97%8F%E5%B0%87%E9%9B%A2%E9%96%8B%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%BE%8C%E7%BE%8E%E5%8F%A4%E5%B1%80%E5%8B%A2%E5%8D%87%E6%BA%AB",
+    "timestamp": "2027-01-01T06:52:54.357Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "入境處：2026年錄3.6億人次出入境創歷史新高　旅客人次疫後新高",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215554464774098944503829.jpeg/QuIOHYmq_J8rE4S76najj8xqILokZxP29ShBQ_UoQUM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427942/%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E5%A0%B1%E6%8C%87%E5%8F%A4%E5%B7%B4%E6%88%96%E7%94%A8%E4%BC%8A%E6%9C%97%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%89%E5%AF%A6%E5%B7%B2%E8%81%BD%E7%B0%A1%E5%A0%B1",
     "timestamp": "2026-12-31T22:45:05.221Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以色列情報指古巴或用伊朗無人機襲海湖莊園　特朗普證實已聽簡報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215554464774098944503829.jpeg/QuIOHYmq_J8rE4S76najj8xqILokZxP29ShBQ_UoQUM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427942/%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E5%A0%B1%E6%8C%87%E5%8F%A4%E5%B7%B4%E6%88%96%E7%94%A8%E4%BC%8A%E6%9C%97%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%89%E5%AF%A6%E5%B7%B2%E8%81%BD%E7%B0%A1%E5%A0%B1",
-    "timestamp": "2026-12-31T22:29:34.025Z",
     "strategy": ".content-card__main"
   }
 ];
