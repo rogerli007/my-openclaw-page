@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T12:23:27.497Z
+// Last updated: 2027-01-01T12:38:08.877Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "音樂人西田彩台灣遇暖男　幫忙點餐還暗中代付款　網上尋人盼道謝",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215653380731441152219046.jpeg/HdZK6dbYOKBwjbFTAo0A3jiuO7DHYSV9vG-Lu7xvi7s?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427431/%E9%9F%B3%E6%A8%82%E4%BA%BA%E8%A5%BF%E7%94%B0%E5%BD%A9%E5%8F%B0%E7%81%A3%E9%81%87%E6%9A%96%E7%94%B7-%E5%B9%AB%E5%BF%99%E9%BB%9E%E9%A4%90%E9%82%84%E6%9A%97%E4%B8%AD%E4%BB%A3%E4%BB%98%E6%AC%BE-%E7%B6%B2%E4%B8%8A%E5%B0%8B%E4%BA%BA%E7%9B%BC%E9%81%93%E8%AC%9D",
+    "timestamp": "2027-01-01T12:38:08.877Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "沙田希爾頓中心翻新　麥當勞除夕迎最後一夜　橫幅印員工溫馨合照",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215634948707323904569347.jpeg/GfticOzjwp3x1SETyhfAAnZk19J0MxK81iScidYknIk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427992/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%96%AA%E6%AF%8D%E5%BE%8C%E9%A6%96%E9%9C%B2%E9%9D%A2%E6%9B%AC%E5%B7%A5%E4%BD%9C%E5%AE%A410%E5%91%A8%E5%B9%B4%E5%90%88%E7%85%A7-%E5%B1%95%E7%87%A6%E7%88%9B%E7%AC%91%E5%AE%B9%E7%8D%B2%E7%B2%89%E7%B5%B2%E6%89%93%E6%B0%A3",
     "timestamp": "2027-01-01T04:59:08.487Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "禁電子煙新例8個月罰近$400萬　控煙酒辦銳力行動發97張定額罰款",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215630048933974016925013.jpeg/pjPOdqHHscnX_01_JU4KK1glM35PK-eOtkrcBbZK3AU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427979/%E7%A6%81%E9%9B%BB%E5%AD%90%E7%85%99%E6%96%B0%E4%BE%8B8%E5%80%8B%E6%9C%88%E7%BD%B0%E8%BF%91-400%E8%90%AC-%E6%8E%A7%E7%85%99%E9%85%92%E8%BE%A6%E9%8A%B3%E5%8A%9B%E8%A1%8C%E5%8B%95%E7%99%BC97%E5%BC%B5%E5%AE%9A%E9%A1%8D%E7%BD%B0%E6%AC%BE",
-    "timestamp": "2027-01-01T04:20:58.664Z",
     "strategy": ".content-card__main"
   }
 ];
