@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T18:45:25.739Z
+// Last updated: 2027-01-01T18:58:57.295Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
+    "timestamp": "2027-01-01T18:58:57.295Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215653380731441152219046.jpeg/HdZK6dbYOKBwjbFTAo0A3jiuO7DHYSV9vG-Lu7xvi7s?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427431/%E9%9F%B3%E6%A8%82%E4%BA%BA%E8%A5%BF%E7%94%B0%E5%BD%A9%E5%8F%B0%E7%81%A3%E9%81%87%E6%9A%96%E7%94%B7-%E5%B9%AB%E5%BF%99%E9%BB%9E%E9%A4%90%E9%82%84%E6%9A%97%E4%B8%AD%E4%BB%A3%E4%BB%98%E6%AC%BE-%E7%B6%B2%E4%B8%8A%E5%B0%8B%E4%BA%BA%E7%9B%BC%E9%81%93%E8%AC%9D",
     "timestamp": "2027-01-01T12:38:08.877Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "沙田希爾頓中心翻新　麥當勞除夕迎最後一夜　橫幅印員工溫馨合照",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215737698770227200345861.jpeg/SqLnVhaIrW2B6Bqyu46rex9P6cdVUE34tRWTgbUVk4E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428109/%E6%B2%99%E7%94%B0%E5%B8%8C%E7%88%BE%E9%A0%93%E4%B8%AD%E5%BF%83%E7%BF%BB%E6%96%B0-%E9%BA%A5%E7%95%B6%E5%8B%9E%E9%99%A4%E5%A4%95%E8%BF%8E%E6%9C%80%E5%BE%8C%E4%B8%80%E5%A4%9C-%E6%A9%AB%E5%B9%85%E5%8D%B0%E5%93%A1%E5%B7%A5%E6%BA%AB%E9%A6%A8%E5%90%88%E7%85%A7",
-    "timestamp": "2027-01-01T12:23:27.497Z",
     "strategy": ".content-card__main"
   }
 ];
