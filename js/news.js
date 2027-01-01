@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T08:22:37.983Z
+// Last updated: 2027-01-01T08:35:07.350Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "44歲中國男泰國逾期居留1069天被捕　涉國際刑警紅通令及洗錢網絡",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215699391201939456086591.jpeg/X40prqT-xTwWH-O96zdflQnbw_RCy4oawIGXbcCBl20?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428073/44%E6%AD%B2%E4%B8%AD%E5%9C%8B%E7%94%B7%E6%B3%B0%E5%9C%8B%E9%80%BE%E6%9C%9F%E5%B1%85%E7%95%991069%E5%A4%A9%E8%A2%AB%E6%8D%95-%E6%B6%89%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E7%B4%85%E9%80%9A%E4%BB%A4%E5%8F%8A%E6%B4%97%E9%8C%A2%E7%B6%B2%E7%B5%A1",
+    "timestamp": "2027-01-01T08:35:07.350Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地航線燃油附加費自1月5日起下調　800公里以上降60元",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215371532780441600246718.jpeg/6UqPQDdzmZ-z6KuLbF0BLX-EYAcC37flZdtS62XbUus?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427662/%E7%9F%B3%E5%A4%A9%E6%AC%A3%E7%99%BC%E9%95%B7%E6%96%87%E6%8F%AD%E9%9B%A2%E5%A9%9A%E8%A2%AB%E9%80%BC-%E5%8F%AA%E5%87%86%E7%94%9F%E4%BB%94-%E7%B4%B0%E6%95%B84%E5%A4%A7tvb%E8%8B%A6%E5%91%BD%E5%B0%8F%E8%8A%B1%E6%82%B2%E6%85%98%E5%8F%B2",
     "timestamp": "2027-01-01T00:37:16.826Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國將提高對加拿大汽車及汽車零件關稅　由25%升至35%",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215567665423192064217683.jpeg/NKEv-ZuEFYn2MEJ8ke9q14jkaizvxkP7xB3LlcQdy5U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427943/%E7%BE%8E%E5%9C%8B%E5%B0%87%E6%8F%90%E9%AB%98%E5%B0%8D%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E5%8F%8A%E6%B1%BD%E8%BB%8A%E9%9B%B6%E4%BB%B6%E9%97%9C%E7%A8%85-%E7%94%B125-%E5%8D%87%E8%87%B335",
-    "timestamp": "2026-12-31T23:58:55.402Z",
     "strategy": ".content-card__main"
   }
 ];
