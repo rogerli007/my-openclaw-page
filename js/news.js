@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T08:59:08.471Z
+// Last updated: 2027-01-01T09:20:49.771Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元旦特別天氣提示｜天文台指未來一兩日再降溫　1.3早上新界寒冷",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261121/1200838436018589696805431.jpeg/B7nYNHEs8bKIScvfZXthkVSKJqdqsFU6AsO7VifDu1Y?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428093/%E5%85%83%E6%97%A6%E7%89%B9%E5%88%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E7%A4%BA-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%8C%87%E6%9C%AA%E4%BE%86%E4%B8%80%E5%85%A9%E6%97%A5%E5%86%8D%E9%99%8D%E6%BA%AB-1-3%E6%97%A9%E4%B8%8A%E6%96%B0%E7%95%8C%E5%AF%92%E5%86%B7",
+    "timestamp": "2027-01-01T09:20:49.771Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超特攻｜紐卡素征車路士　拆車開「讓客」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215596880046592000302945.jpeg/azCNuXF8yeKrcOJn482xRRjyn4l6E9A-prPlS6az5Us?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427950/%E6%85%88%E9%9B%B2%E5%B1%B1%E4%B8%AD%E5%BF%83%E9%A4%90%E5%BB%B3%E5%BE%8C%E9%96%80%E9%81%AD%E7%A0%B8%E7%88%86%E7%8E%BB%E7%92%83-%E6%BD%9B%E5%85%A5%E7%88%86%E7%AB%8A-%E8%81%B7%E5%93%A1%E5%A0%B1%E8%AD%A6%E8%BF%BD%E7%B7%9D%E8%B3%8A%E5%8C%AA",
     "timestamp": "2027-01-01T01:20:02.141Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "歐盟正式停止進口俄羅斯天然氣　再減少倚賴俄國能源",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20240223/837787907581284352763514.jpeg/RDS2kFN6qFysNQIA9VHM1-yhC61jLiAPsv6zXLL-s1w?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427952/%E6%AD%90%E7%9B%9F%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E9%80%B2%E5%8F%A3%E4%BF%84%E7%BE%85%E6%96%AF%E5%A4%A9%E7%84%B6%E6%B0%A3-%E5%86%8D%E6%B8%9B%E5%B0%91%E5%80%9A%E8%B3%B4%E4%BF%84%E5%9C%8B%E8%83%BD%E6%BA%90",
-    "timestamp": "2027-01-01T01:00:27.213Z",
     "strategy": ".content-card__main"
   }
 ];
