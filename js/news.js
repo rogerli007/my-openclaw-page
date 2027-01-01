@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T13:58:56.085Z
+// Last updated: 2027-01-01T14:19:38.207Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "紅磡新海濱元旦上演無人機光影匯演　5000架無人機拼出舞獅等圖案",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215778787418312704615092.jpeg/b5X2xeF5NHil0jIUaFS83Pzpg71VHYELxAP4huED-IY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428132/%E7%B4%85%E7%A3%A1%E6%96%B0%E6%B5%B7%E6%BF%B1%E5%85%83%E6%97%A6%E4%B8%8A%E6%BC%94%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%85%89%E5%BD%B1%E5%8C%AF%E6%BC%94-5000%E6%9E%B6%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8B%BC%E5%87%BA%E8%88%9E%E7%8D%85%E7%AD%89%E5%9C%96%E6%A1%88",
+    "timestamp": "2027-01-01T14:19:38.207Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國大使開記招譴責美國襲古巴：「洗衣粉」事件換一副面孔重演",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215700363064119296096381.jpeg/P1XVZb82XQa-_qSehmjIi2cxhBrSJHVoUKKXWlCil1o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428070/%E5%85%A7%E5%9C%B0%E8%88%AA%E7%B7%9A%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB%E8%87%AA1%E6%9C%885%E6%97%A5%E8%B5%B7%E4%B8%8B%E8%AA%BF-800%E5%85%AC%E9%87%8C%E4%BB%A5%E4%B8%8A%E9%99%8D60%E5%85%83",
     "timestamp": "2027-01-01T08:22:37.983Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本關東吹強風　東京明治神宮樹木倒塌5傷　多條鐵路服務受阻",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215695281941647360891034.jpeg/V_f-sjYyykedsfP3v8tjo3QoSVycvxvSkpNLYJKTS2A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428064/%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B1%E5%90%B9%E5%BC%B7%E9%A2%A8-%E6%9D%B1%E4%BA%AC%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E6%A8%B9%E6%9C%A8%E5%80%92%E5%A1%8C5%E5%82%B7-%E5%A4%9A%E6%A2%9D%E9%90%B5%E8%B7%AF%E6%9C%8D%E5%8B%99%E5%8F%97%E9%98%BB",
-    "timestamp": "2027-01-01T07:59:01.695Z",
     "strategy": ".content-card__main"
   }
 ];
