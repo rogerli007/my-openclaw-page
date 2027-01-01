@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T09:58:57.793Z
+// Last updated: 2027-01-01T10:19:05.834Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "比亞迪賣車逾460萬輛按年持平　海外銷量突破180萬",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1188135022389891072765394.jpeg/p4ytua_HRpN-sxYYAVEaJtbM2XGKFYvlX7OUrl-zlK4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428105/%E6%AF%94%E4%BA%9E%E8%BF%AA%E8%B3%A3%E8%BB%8A%E9%80%BE460%E8%90%AC%E8%BC%9B%E6%8C%89%E5%B9%B4%E6%8C%81%E5%B9%B3-%E6%B5%B7%E5%A4%96%E9%8A%B7%E9%87%8F%E7%AA%81%E7%A0%B4180%E8%90%AC",
+    "timestamp": "2027-01-01T10:19:05.834Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "除夕煙花變睇背影　東岸公園長髮女鶴立雞群擋鏡頭　另一角度曝光",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215352996590784512893150.png/lLgtS-Rbwh-JNHsDVazuEwBAaRr4sxArWTbtmFk27Zg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427823/%E5%AD%AB%E6%80%A1%E6%98%AF%E8%AA%B0-%E6%9B%BE%E9%96%83%E5%A9%9A%E8%91%A3%E5%AD%90%E5%81%A5%E5%A5%AA%E5%BD%B1%E5%90%8E-%E6%8D%B2%E5%90%B3%E5%AE%9C%E6%BE%A4%E7%B7%8B%E8%81%9E%E9%9C%B8%E6%B0%A3%E5%8F%8D%E6%93%8A%E8%A8%B4-%E6%88%91%E5%94%94%E8%AA%8D",
     "timestamp": "2027-01-01T02:46:52.227Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "恒大地產資不抵債　廣州中院正式宣告破產　累計債權申報1.2萬億",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20210817/504342494167699456426791.jpeg/X2fYnrFlbxL_BZ6BLdk-plvIYQV16H6EImpi6yJqYus?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427956/%E6%81%92%E5%A4%A7%E5%9C%B0%E7%94%A2%E8%B3%87%E4%B8%8D%E6%8A%B5%E5%82%B5-%E5%BB%A3%E5%B7%9E%E4%B8%AD%E9%99%A2%E6%AD%A3%E5%BC%8F%E5%AE%A3%E5%91%8A%E7%A0%B4%E7%94%A2-%E7%B4%AF%E8%A8%88%E5%82%B5%E6%AC%8A%E7%94%B3%E5%A0%B11-2%E8%90%AC%E5%84%84",
-    "timestamp": "2027-01-01T01:58:54.512Z",
     "strategy": ".content-card__main"
   }
 ];
