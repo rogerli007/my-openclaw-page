@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T02:58:53.439Z
+// Last updated: 2027-01-01T03:22:02.244Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "北海道元旦迎大雪　札幌小樽發暴風雪警報　JR北海道部份列車停駛",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215623552674304000157890.png/ryPUZhINmWsaBPYQO_i16lOO1XEBvJYUy3P06ctz9Ok?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427965/%E5%8C%97%E6%B5%B7%E9%81%93%E5%85%83%E6%97%A6%E8%BF%8E%E5%A4%A7%E9%9B%AA-%E6%9C%AD%E5%B9%8C%E5%B0%8F%E6%A8%BD%E7%99%BC%E6%9A%B4%E9%A2%A8%E9%9B%AA%E8%AD%A6%E5%A0%B1-jr%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E4%BB%BD%E5%88%97%E8%BB%8A%E5%81%9C%E9%A7%9B",
+    "timestamp": "2027-01-01T03:22:02.244Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普重啟冷戰時代反共法令　傳針對左翼挺古巴勢力",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198124941312781439.jpeg/kaS4Zd-qqYuzjr9kNG-B7U25pxd4bj7-YLMMDmCzDA4",
     "url": "https://www.hk01.com/01TV/60426072/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%88%86%E6%8B%8D-%E5%AD%A3%E7%AF%80-%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%B8%B8%E6%8E%A5%E6%94%B6%E5%B7%A5-%E6%88%80%E6%83%85%E4%BD%8E%E8%AA%BF%E6%9B%9D%E5%85%89",
     "timestamp": "2026-12-31T19:17:34.393Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "保溫杯清潔｜內膽有異味勿用鋼絲刷 教5大正確清洗方法及使用禁忌",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215499948158619648967082.jpeg/sxhJHfPHHzb891pQy9AQv2-VJcucBoVdUlDlElJQ5RI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60427386/%E4%BF%9D%E6%BA%AB%E6%9D%AF%E6%B8%85%E6%BD%94-%E5%85%A7%E8%86%BD%E6%9C%89%E7%95%B0%E5%91%B3%E5%8B%BF%E7%94%A8%E9%8B%BC%E7%B5%B2%E5%88%B7-%E6%95%995%E5%A4%A7%E6%AD%A3%E7%A2%BA%E6%B8%85%E6%B4%97%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BD%BF%E7%94%A8%E7%A6%81%E5%BF%8C",
-    "timestamp": "2026-12-31T18:58:55.870Z",
     "strategy": ".content-card__main"
   }
 ];
