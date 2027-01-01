@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T01:20:02.141Z
+// Last updated: 2027-01-01T01:47:44.208Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "恒大地產資不抵債　廣州中院正式宣告破產　累計債權申報1.2萬億",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20210817/504342494167699456426791.jpeg/X2fYnrFlbxL_BZ6BLdk-plvIYQV16H6EImpi6yJqYus?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60427956/%E6%81%92%E5%A4%A7%E5%9C%B0%E7%94%A2%E8%B3%87%E4%B8%8D%E6%8A%B5%E5%82%B5-%E5%BB%A3%E5%B7%9E%E4%B8%AD%E9%99%A2%E6%AD%A3%E5%BC%8F%E5%AE%A3%E5%91%8A%E7%A0%B4%E7%94%A2-%E7%B4%AF%E8%A8%88%E5%82%B5%E6%AC%8A%E7%94%B3%E5%A0%B11-2%E8%90%AC%E5%84%84",
+    "timestamp": "2027-01-01T01:47:44.208Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "慈雲山中心餐廳後門遭砸爆玻璃　潛入爆竊　職員報警追緝賊匪",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215468571430227968017859.jpeg/qTJ_czgxQwcr435be2Tf7BylRmHeNiaqoj-tjpg_rY4",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427923/%E9%99%A4%E5%A4%95%E5%A4%9C%E8%A7%80%E5%A1%98%E8%A7%80%E5%85%89%E8%88%B9%E8%B5%B7%E7%81%AB-%E4%B9%98%E5%AE%A2%E9%81%8E%E8%88%B9%E9%A0%86%E4%BE%BF%E6%AC%A3%E8%B3%9E%E7%85%99%E8%8A%B1-%E6%86%B6%E8%BF%B0-%E7%9D%87%E5%9F%8B%E6%9E%B6%E8%88%B9%E7%87%92",
     "timestamp": "2026-12-31T17:59:02.522Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跨年2027：日本韓國迎新年　傳統敲鐘儀式與無人機表演登場｜多圖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215476635462012928761954.jpeg/ZPO746jCtrFWvQPKxORPYNqbrMMwcZan8XnacfF52nE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427922/%E8%B7%A8%E5%B9%B42027-%E6%97%A5%E6%9C%AC%E9%9F%93%E5%9C%8B%E8%BF%8E%E6%96%B0%E5%B9%B4-%E5%82%B3%E7%B5%B1%E6%95%B2%E9%90%98%E5%84%80%E5%BC%8F%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A1%A8%E6%BC%94%E7%99%BB%E5%A0%B4-%E5%A4%9A%E5%9C%96",
-    "timestamp": "2026-12-31T17:45:14.731Z",
     "strategy": ".content-card__main"
   }
 ];
