@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T00:37:16.826Z
+// Last updated: 2027-01-01T01:00:27.213Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "歐盟正式停止進口俄羅斯天然氣　再減少倚賴俄國能源",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20240223/837787907581284352763514.jpeg/RDS2kFN6qFysNQIA9VHM1-yhC61jLiAPsv6zXLL-s1w?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427952/%E6%AD%90%E7%9B%9F%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E9%80%B2%E5%8F%A3%E4%BF%84%E7%BE%85%E6%96%AF%E5%A4%A9%E7%84%B6%E6%B0%A3-%E5%86%8D%E6%B8%9B%E5%B0%91%E5%80%9A%E8%B3%B4%E4%BF%84%E5%9C%8B%E8%83%BD%E6%BA%90",
+    "timestamp": "2027-01-01T01:00:27.213Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "石天欣發長文揭離婚被逼「只准生仔」　細數4大TVB苦命小花悲慘史",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215476635462012928761954.jpeg/ZPO746jCtrFWvQPKxORPYNqbrMMwcZan8XnacfF52nE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427922/%E8%B7%A8%E5%B9%B42027-%E6%97%A5%E6%9C%AC%E9%9F%93%E5%9C%8B%E8%BF%8E%E6%96%B0%E5%B9%B4-%E5%82%B3%E7%B5%B1%E6%95%B2%E9%90%98%E5%84%80%E5%BC%8F%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A1%A8%E6%BC%94%E7%99%BB%E5%A0%B4-%E5%A4%9A%E5%9C%96",
     "timestamp": "2026-12-31T17:29:28.423Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁打理時裝生意回本快：早起跑批發賺錢養家",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198951219200672389.jpeg/-5WZzah4fZC5Pz5QSHpcUGW7lWQMwuPNmV2GUJldhlA",
-    "url": "https://www.hk01.com/01TV/60426070/%E5%A7%9A%E6%AD%A3%E8%8F%81%E6%89%93%E7%90%86%E6%99%82%E8%A3%9D%E7%94%9F%E6%84%8F%E5%9B%9E%E6%9C%AC%E5%BF%AB-%E6%97%A9%E8%B5%B7%E8%B7%91%E6%89%B9%E7%99%BC%E8%B3%BA%E9%8C%A2%E9%A4%8A%E5%AE%B6",
-    "timestamp": "2026-12-31T17:18:26.767Z",
     "strategy": ".content-card__main"
   }
 ];
