@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T17:18:00.392Z
+// Last updated: 2027-01-01T17:29:23.737Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜炎明熹同TVB終破冰  被採訪Gigi驚問：真係可以咩？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215839962042208256715306.jpeg/Wic6sMZ1zxSIdIP-hUlKw_jSoUDZNDdtEaAFexGgBXs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428154/%E5%8F%B1%E5%92%A42026-%E7%82%8E%E6%98%8E%E7%86%B9%E5%90%8Ctvb%E7%B5%82%E7%A0%B4%E5%86%B0-%E8%A2%AB%E6%8E%A1%E8%A8%AAgigi%E9%A9%9A%E5%95%8F-%E7%9C%9F%E4%BF%82%E5%8F%AF%E4%BB%A5%E5%92%A9",
+    "timestamp": "2027-01-01T17:29:23.737Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "姜濤七奪《我最喜愛歌曲》 〈Boulder〉票數稱冠軒仔第二",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20220520/604405641758380032546738.jpeg/eZWHvC2vTFGD7IfBBlaGl67oixW-EQ2d1Pd_DNT3fww?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428115/%E5%8D%97%E6%98%8C%E5%8C%AF%E7%92%BD%E4%BA%94%E6%97%AC%E7%94%B7%E5%AE%B6%E4%B8%AD%E6%9A%88%E5%80%92%E4%B8%8D%E6%B2%BB-%E5%A7%8A%E6%8F%AD%E7%99%BC%E5%A0%B1%E6%A1%88%E6%83%9C%E5%A4%A9%E4%BA%BA%E6%B0%B8%E9%9A%94",
     "timestamp": "2027-01-01T11:29:27.868Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "跨年攻略？內地客麥當勞霸位瞓過夜　拐杖伯被迫「立食」網民鬧爆",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215745833098547200019687.png/9qgc654IPR93pWbg-O_32e6-DoGQCjhx7_4OyO_-Dsg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428031/%E8%B7%A8%E5%B9%B4%E6%94%BB%E7%95%A5-%E5%85%A7%E5%9C%B0%E5%AE%A2%E9%BA%A5%E7%95%B6%E5%8B%9E%E9%9C%B8%E4%BD%8D%E7%9E%93%E9%81%8E%E5%A4%9C-%E6%8B%90%E6%9D%96%E4%BC%AF%E8%A2%AB%E8%BF%AB-%E7%AB%8B%E9%A3%9F-%E7%B6%B2%E6%B0%91%E9%AC%A7%E7%88%86",
-    "timestamp": "2027-01-01T11:18:29.294Z",
     "strategy": ".content-card__main"
   }
 ];
