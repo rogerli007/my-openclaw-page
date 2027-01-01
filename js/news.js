@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T08:35:07.350Z
+// Last updated: 2027-01-01T08:59:08.471Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超特攻｜紐卡素征車路士　拆車開「讓客」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215290847461904384379105.jpeg/qKS04IZtIdQxyLhAkWl2TCselW1IFzBBIGh2ByBodgc?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60427667/%E8%8B%B1%E8%B6%85%E7%89%B9%E6%94%BB-%E7%B4%90%E5%8D%A1%E7%B4%A0%E5%BE%81%E8%BB%8A%E8%B7%AF%E5%A3%AB-%E6%8B%86%E8%BB%8A%E9%96%8B-%E8%AE%93%E5%AE%A2",
+    "timestamp": "2027-01-01T08:59:08.471Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "44歲中國男泰國逾期居留1069天被捕　涉國際刑警紅通令及洗錢網絡",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20240223/837787907581284352763514.jpeg/RDS2kFN6qFysNQIA9VHM1-yhC61jLiAPsv6zXLL-s1w?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427952/%E6%AD%90%E7%9B%9F%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E9%80%B2%E5%8F%A3%E4%BF%84%E7%BE%85%E6%96%AF%E5%A4%A9%E7%84%B6%E6%B0%A3-%E5%86%8D%E6%B8%9B%E5%B0%91%E5%80%9A%E8%B3%B4%E4%BF%84%E5%9C%8B%E8%83%BD%E6%BA%90",
     "timestamp": "2027-01-01T01:00:27.213Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "石天欣發長文揭離婚被逼「只准生仔」　細數4大TVB苦命小花悲慘史",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215371532780441600246718.jpeg/6UqPQDdzmZ-z6KuLbF0BLX-EYAcC37flZdtS62XbUus?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427662/%E7%9F%B3%E5%A4%A9%E6%AC%A3%E7%99%BC%E9%95%B7%E6%96%87%E6%8F%AD%E9%9B%A2%E5%A9%9A%E8%A2%AB%E9%80%BC-%E5%8F%AA%E5%87%86%E7%94%9F%E4%BB%94-%E7%B4%B0%E6%95%B84%E5%A4%A7tvb%E8%8B%A6%E5%91%BD%E5%B0%8F%E8%8A%B1%E6%82%B2%E6%85%98%E5%8F%B2",
-    "timestamp": "2027-01-01T00:37:16.826Z",
     "strategy": ".content-card__main"
   }
 ];
