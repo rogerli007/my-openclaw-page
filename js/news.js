@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T19:29:29.329Z
+// Last updated: 2027-01-01T19:45:28.506Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國紐約曼哈頓貨車爆炸8傷　現場一片狼藉　周邊建築窗戶遭震碎",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215871412393218048504896.jpeg/4VdeFDF3Io5EO4CkY0_azxstzKPcPq9Bc7mt8nO5rfI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428159/%E7%BE%8E%E5%9C%8B%E7%B4%90%E7%B4%84%E6%9B%BC%E5%93%88%E9%A0%93%E8%B2%A8%E8%BB%8A%E7%88%86%E7%82%B88%E5%82%B7-%E7%8F%BE%E5%A0%B4%E4%B8%80%E7%89%87%E7%8B%BC%E8%97%89-%E5%91%A8%E9%82%8A%E5%BB%BA%E7%AF%89%E7%AA%97%E6%88%B6%E9%81%AD%E9%9C%87%E7%A2%8E",
+    "timestamp": "2027-01-01T19:45:28.506Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215780261002743808893240.jpeg/LSHSZ2Gw5G3Fz3D4Ya505U1ft7g2VqtKwmVYEudlWBI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428134/%E5%8F%B1%E5%92%A42026-%E5%AE%B9%E7%A5%96%E5%85%92%E8%87%AA%E5%98%B2%E5%87%BA%E9%81%93%E5%86%87%E6%A8%A3%E5%86%87%E8%BA%AB%E6%9D%90-%E7%9B%B4%E8%AA%8D-%E5%AE%8C%E5%85%A8%E5%94%94%E4%BF%82%E5%A5%BD%E5%95%B1%E6%95%B8",
     "timestamp": "2027-01-01T13:29:47.595Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "Tesla首公開Optimus Gen 3實測影片　人形機械人自主踢波搬梳化",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215769356508598272561483.jpeg/ELZXyOiP45plBcp3C4kTZBryzmbW3FhR_58Ntv-fDbY",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428126/tesla%E9%A6%96%E5%85%AC%E9%96%8Boptimus-gen-3%E5%AF%A6%E6%B8%AC%E5%BD%B1%E7%89%87-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E6%A2%B0%E4%BA%BA%E8%87%AA%E4%B8%BB%E8%B8%A2%E6%B3%A2%E6%90%AC%E6%A2%B3%E5%8C%96",
-    "timestamp": "2027-01-01T13:18:43.569Z",
     "strategy": ".content-card__main"
   }
 ];
