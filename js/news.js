@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T02:46:52.227Z
+// Last updated: 2027-01-01T02:58:53.439Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普重啟冷戰時代反共法令　傳針對左翼挺古巴勢力",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215241455132479488541703.jpeg/Mr_8fPcrW1UQs_g0HpuUETDaOh_WV5k1F9Ou4RfTruE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427967/%E7%89%B9%E6%9C%97%E6%99%AE%E9%87%8D%E5%95%9F%E5%86%B7%E6%88%B0%E6%99%82%E4%BB%A3%E5%8F%8D%E5%85%B1%E6%B3%95%E4%BB%A4-%E5%82%B3%E9%87%9D%E5%B0%8D%E5%B7%A6%E7%BF%BC%E6%8C%BA%E5%8F%A4%E5%B7%B4%E5%8B%A2%E5%8A%9B",
+    "timestamp": "2027-01-01T02:58:53.439Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "孫怡是誰？曾閃婚董子健奪影后！捲吳宜澤緋聞霸氣反擊訴：我唔認",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215499948158619648967082.jpeg/sxhJHfPHHzb891pQy9AQv2-VJcucBoVdUlDlElJQ5RI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%A6%AA%E5%AD%90/60427386/%E4%BF%9D%E6%BA%AB%E6%9D%AF%E6%B8%85%E6%BD%94-%E5%85%A7%E8%86%BD%E6%9C%89%E7%95%B0%E5%91%B3%E5%8B%BF%E7%94%A8%E9%8B%BC%E7%B5%B2%E5%88%B7-%E6%95%995%E5%A4%A7%E6%AD%A3%E7%A2%BA%E6%B8%85%E6%B4%97%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BD%BF%E7%94%A8%E7%A6%81%E5%BF%8C",
     "timestamp": "2026-12-31T18:58:55.870Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美媒稱特朗普考慮重啟對伊朗大規模打擊　德黑蘭：已做好應戰準備",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215494312599490560930685.jpeg/E5USG6XDDZ_fzKZQ9SeZABvQ7Q7ihMacDEQ4oAxEOKA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427924/%E7%BE%8E%E5%AA%92%E7%A8%B1%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E9%87%8D%E5%95%9F%E5%B0%8D%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%89%93%E6%93%8A-%E5%BE%B7%E9%BB%91%E8%98%AD-%E5%B7%B2%E5%81%9A%E5%A5%BD%E6%87%89%E6%88%B0%E6%BA%96%E5%82%99",
-    "timestamp": "2026-12-31T18:45:05.051Z",
     "strategy": ".content-card__main"
   }
 ];
