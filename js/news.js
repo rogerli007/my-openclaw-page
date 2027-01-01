@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T07:45:19.807Z
+// Last updated: 2027-01-01T07:59:01.695Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本關東吹強風　東京明治神宮樹木倒塌5傷　多條鐵路服務受阻",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215695281941647360891034.jpeg/V_f-sjYyykedsfP3v8tjo3QoSVycvxvSkpNLYJKTS2A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428064/%E6%97%A5%E6%9C%AC%E9%97%9C%E6%9D%B1%E5%90%B9%E5%BC%B7%E9%A2%A8-%E6%9D%B1%E4%BA%AC%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E6%A8%B9%E6%9C%A8%E5%80%92%E5%A1%8C5%E5%82%B7-%E5%A4%9A%E6%A2%9D%E9%90%B5%E8%B7%AF%E6%9C%8D%E5%8B%99%E5%8F%97%E9%98%BB",
+    "timestamp": "2027-01-01T07:59:01.695Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "洪天明周家蔚中山睇樓擬買一層三戶　接洪金寶同住大灣區勁孝順",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215567665423192064217683.jpeg/NKEv-ZuEFYn2MEJ8ke9q14jkaizvxkP7xB3LlcQdy5U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427943/%E7%BE%8E%E5%9C%8B%E5%B0%87%E6%8F%90%E9%AB%98%E5%B0%8D%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E5%8F%8A%E6%B1%BD%E8%BB%8A%E9%9B%B6%E4%BB%B6%E9%97%9C%E7%A8%85-%E7%94%B125-%E5%8D%87%E8%87%B335",
     "timestamp": "2026-12-31T23:29:42.821Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "杭州55歲女網交58歲鰥夫　遭闖屋非禮致骨折　警揭男方年齡報大數",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215007551230316544637942.png/AC8O5wqEYBfo4tkfuTwzfm5ezGb2NzkS_H8B5Px_AeQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60427380/%E6%9D%AD%E5%B7%9E55%E6%AD%B2%E5%A5%B3%E7%B6%B2%E4%BA%A458%E6%AD%B2%E9%B0%A5%E5%A4%AB-%E9%81%AD%E9%97%96%E5%B1%8B%E9%9D%9E%E7%A6%AE%E8%87%B4%E9%AA%A8%E6%8A%98-%E8%AD%A6%E6%8F%AD%E7%94%B7%E6%96%B9%E5%B9%B4%E9%BD%A1%E5%A0%B1%E5%A4%A7%E6%95%B8",
-    "timestamp": "2026-12-31T23:18:28.478Z",
     "strategy": ".content-card__main"
   }
 ];
