@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T22:58:55.671Z
+// Last updated: 2027-01-01T23:29:29.815Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "青衣疑水泥廠起火冒煙　一度傳爆炸聲　消防趕抵救援",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215930894578094080690872.jpeg/tOHpu4A2Q4fmJoydj41CZqJZ2cdPyt6-v2HfIr9h3yI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428176/%E9%9D%92%E8%A1%A3%E7%96%91%E6%B0%B4%E6%B3%A5%E5%BB%A0%E8%B5%B7%E7%81%AB%E5%86%92%E7%85%99-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E6%B6%88%E9%98%B2%E8%B6%95%E6%8A%B5%E6%95%91%E6%8F%B4",
+    "timestamp": "2027-01-01T23:29:29.815Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "德黑蘭等地傳爆炸聲　美媒：美國以色列對伊朗發動新一輪空襲",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215835409938911232815937.jpeg/fHjz7D-Zygqqtb3e_ktv3RkuegqMQjKB848KzPOPCsw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428153/%E5%A7%9C%E6%BF%A4%E4%B8%83%E5%A5%AA-%E6%88%91%E6%9C%80%E5%96%9C%E6%84%9B%E6%AD%8C%E6%9B%B2-boulder-%E7%A5%A8%E6%95%B8%E7%A8%B1%E5%86%A0%E8%BB%92%E4%BB%94%E7%AC%AC%E4%BA%8C",
     "timestamp": "2027-01-01T17:18:00.392Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美軍突襲古巴後　勞爾卡斯特羅首發聲：有信心可克服一切障礙",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215821234239967232570694.jpeg/cFS9B4r_uEg2BnL1Usm2IWfLO8PCOTS5cyXo8nMl6PI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428151/%E7%BE%8E%E8%BB%8D%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C-%E5%8B%9E%E7%88%BE%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E9%A6%96%E7%99%BC%E8%81%B2-%E6%9C%89%E4%BF%A1%E5%BF%83%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%80%E5%88%87%E9%9A%9C%E7%A4%99",
-    "timestamp": "2027-01-01T16:58:55.842Z",
     "strategy": ".content-card__main"
   }
 ];
