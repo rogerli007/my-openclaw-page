@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T11:18:29.294Z
+// Last updated: 2027-01-01T11:29:27.868Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "南昌匯璽五旬男家中暈倒不治　姊揭發報案惜天人永隔",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20220520/604405641758380032546738.jpeg/eZWHvC2vTFGD7IfBBlaGl67oixW-EQ2d1Pd_DNT3fww?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428115/%E5%8D%97%E6%98%8C%E5%8C%AF%E7%92%BD%E4%BA%94%E6%97%AC%E7%94%B7%E5%AE%B6%E4%B8%AD%E6%9A%88%E5%80%92%E4%B8%8D%E6%B2%BB-%E5%A7%8A%E6%8F%AD%E7%99%BC%E5%A0%B1%E6%A1%88%E6%83%9C%E5%A4%A9%E4%BA%BA%E6%B0%B8%E9%9A%94",
+    "timestamp": "2027-01-01T11:29:27.868Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "跨年攻略？內地客麥當勞霸位瞓過夜　拐杖伯被迫「立食」網民鬧爆",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215630375250825216975460.jpeg/QUotL0fYemGmvWzytfbDTptiFXmSM5KyxIXKJMSFyiQ?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427974/%E5%85%83%E6%97%A6%E5%AC%B0%E5%85%92-%E6%90%B6%E9%96%98-%E7%94%B7%E5%AC%B0%E6%8F%90%E6%97%A93%E5%91%A8%E5%87%BA%E4%B8%96-%E5%AA%BD%E5%AA%BD-%E4%BB%A4%E5%AE%B6%E5%BA%AD%E6%9B%B4%E5%9C%93%E6%BB%BF%E7%86%B1%E9%AC%A7",
     "timestamp": "2027-01-01T03:36:00.167Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "北海道元旦迎大雪　札幌小樽發暴風雪警報　JR北海道部份列車停駛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215623552674304000157890.png/ryPUZhINmWsaBPYQO_i16lOO1XEBvJYUy3P06ctz9Ok?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427965/%E5%8C%97%E6%B5%B7%E9%81%93%E5%85%83%E6%97%A6%E8%BF%8E%E5%A4%A7%E9%9B%AA-%E6%9C%AD%E5%B9%8C%E5%B0%8F%E6%A8%BD%E7%99%BC%E6%9A%B4%E9%A2%A8%E9%9B%AA%E8%AD%A6%E5%A0%B1-jr%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E4%BB%BD%E5%88%97%E8%BB%8A%E5%81%9C%E9%A7%9B",
-    "timestamp": "2027-01-01T03:22:02.244Z",
     "strategy": ".content-card__main"
   }
 ];
