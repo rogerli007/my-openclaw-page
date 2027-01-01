@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T07:59:01.695Z
+// Last updated: 2027-01-01T08:22:37.983Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地航線燃油附加費自1月5日起下調　800公里以上降60元",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215700363064119296096381.jpeg/P1XVZb82XQa-_qSehmjIi2cxhBrSJHVoUKKXWlCil1o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428070/%E5%85%A7%E5%9C%B0%E8%88%AA%E7%B7%9A%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB%E8%87%AA1%E6%9C%885%E6%97%A5%E8%B5%B7%E4%B8%8B%E8%AA%BF-800%E5%85%AC%E9%87%8C%E4%BB%A5%E4%B8%8A%E9%99%8D60%E5%85%83",
+    "timestamp": "2027-01-01T08:22:37.983Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本關東吹強風　東京明治神宮樹木倒塌5傷　多條鐵路服務受阻",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215567665423192064217683.jpeg/NKEv-ZuEFYn2MEJ8ke9q14jkaizvxkP7xB3LlcQdy5U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427943/%E7%BE%8E%E5%9C%8B%E5%B0%87%E6%8F%90%E9%AB%98%E5%B0%8D%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E5%8F%8A%E6%B1%BD%E8%BB%8A%E9%9B%B6%E4%BB%B6%E9%97%9C%E7%A8%85-%E7%94%B125-%E5%8D%87%E8%87%B335",
     "timestamp": "2026-12-31T23:58:55.402Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國將提高對加拿大汽車及汽車零件關稅　由25%升至35%",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215567665423192064217683.jpeg/NKEv-ZuEFYn2MEJ8ke9q14jkaizvxkP7xB3LlcQdy5U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427943/%E7%BE%8E%E5%9C%8B%E5%B0%87%E6%8F%90%E9%AB%98%E5%B0%8D%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E5%8F%8A%E6%B1%BD%E8%BB%8A%E9%9B%B6%E4%BB%B6%E9%97%9C%E7%A8%85-%E7%94%B125-%E5%8D%87%E8%87%B335",
-    "timestamp": "2026-12-31T23:29:42.821Z",
     "strategy": ".content-card__main"
   }
 ];
