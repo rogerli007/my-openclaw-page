@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T12:38:08.877Z
+// Last updated: 2027-01-01T12:58:56.436Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜陳柏宇奪獎台上爆喊　感謝屋企人拍MV又喊又笑直呼黐線",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215772535308685312501672.jpeg/sUa_hHXC9gxE189laWZ5FnnMdO4tubJkN9plZTfaZWU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428128/%E5%8F%B1%E5%92%A42026-%E9%99%B3%E6%9F%8F%E5%AE%87%E5%A5%AA%E7%8D%8E%E5%8F%B0%E4%B8%8A%E7%88%86%E5%96%8A-%E6%84%9F%E8%AC%9D%E5%B1%8B%E4%BC%81%E4%BA%BA%E6%8B%8Dmv%E5%8F%88%E5%96%8A%E5%8F%88%E7%AC%91%E7%9B%B4%E5%91%BC%E9%BB%90%E7%B7%9A",
+    "timestamp": "2027-01-01T12:58:56.436Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "音樂人西田彩台灣遇暖男　幫忙點餐還暗中代付款　網上尋人盼道謝",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212765777027928064016827.jpeg/JE3MGHQACxB1V35ws4QiLQmWN19qtL6rNyb5XTcm-V0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428018/%E5%85%A5%E5%A2%83%E8%99%95-2026%E5%B9%B4%E9%8C%843-6%E5%84%84%E4%BA%BA%E6%AC%A1%E5%87%BA%E5%85%A5%E5%A2%83%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E6%97%85%E5%AE%A2%E4%BA%BA%E6%AC%A1%E7%96%AB%E5%BE%8C%E6%96%B0%E9%AB%98",
     "timestamp": "2027-01-01T05:59:12.338Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "佘詩曼喪母後首露面曬工作室10周年合照　展燦爛笑容獲粉絲打氣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215634948707323904569347.jpeg/GfticOzjwp3x1SETyhfAAnZk19J0MxK81iScidYknIk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427992/%E4%BD%98%E8%A9%A9%E6%9B%BC%E5%96%AA%E6%AF%8D%E5%BE%8C%E9%A6%96%E9%9C%B2%E9%9D%A2%E6%9B%AC%E5%B7%A5%E4%BD%9C%E5%AE%A410%E5%91%A8%E5%B9%B4%E5%90%88%E7%85%A7-%E5%B1%95%E7%87%A6%E7%88%9B%E7%AC%91%E5%AE%B9%E7%8D%B2%E7%B2%89%E7%B5%B2%E6%89%93%E6%B0%A3",
-    "timestamp": "2027-01-01T04:59:08.487Z",
     "strategy": ".content-card__main"
   }
 ];
