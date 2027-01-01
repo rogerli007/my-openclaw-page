@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T15:58:57.100Z
+// Last updated: 2027-01-01T16:19:50.916Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "vivo／Anker耳機實測Buds Clip／Studio／Liberty Buds 2音質考驗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261230/1215079434839658496258641.jpeg/fQBVxO0VCzX8Z6EyGSgoqUX5FG268ZMVfwR5un8Eebo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60420166/vivo-anker%E8%80%B3%E6%A9%9F%E5%AF%A6%E6%B8%ACbuds-clip-studio-liberty-buds-2%E9%9F%B3%E8%B3%AA%E8%80%83%E9%A9%97",
+    "timestamp": "2027-01-01T16:19:50.916Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "兩名中國籍遊客尼泊爾乘腳踏船時墮湖　一人遇溺身亡另一人獲救",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215720638510010368248093.jpeg/tzmYURFjKoXD4Isk9d54fMH62ZDdtdGKt21xN7dtcTc",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428069/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1%E8%AE%8A%E7%9D%87%E8%83%8C%E5%BD%B1-%E6%9D%B1%E5%B2%B8%E5%85%AC%E5%9C%92%E9%95%B7%E9%AB%AE%E5%A5%B3%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4%E6%93%8B%E9%8F%A1%E9%A0%AD-%E5%8F%A6%E4%B8%80%E8%A7%92%E5%BA%A6%E6%9B%9D%E5%85%89",
     "timestamp": "2027-01-01T09:58:57.793Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "除夕煙花變睇背影　東岸公園長髮女鶴立雞群擋鏡頭　另一角度曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215720638510010368248093.jpeg/tzmYURFjKoXD4Isk9d54fMH62ZDdtdGKt21xN7dtcTc",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428069/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1%E8%AE%8A%E7%9D%87%E8%83%8C%E5%BD%B1-%E6%9D%B1%E5%B2%B8%E5%85%AC%E5%9C%92%E9%95%B7%E9%AB%AE%E5%A5%B3%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4%E6%93%8B%E9%8F%A1%E9%A0%AD-%E5%8F%A6%E4%B8%80%E8%A7%92%E5%BA%A6%E6%9B%9D%E5%85%89",
-    "timestamp": "2027-01-01T09:45:09.604Z",
     "strategy": ".content-card__main"
   }
 ];
