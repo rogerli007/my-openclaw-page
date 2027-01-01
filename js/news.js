@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T01:58:54.512Z
+// Last updated: 2027-01-01T02:46:52.227Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "孫怡是誰？曾閃婚董子健奪影后！捲吳宜澤緋聞霸氣反擊訴：我唔認",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215352996590784512893150.png/lLgtS-Rbwh-JNHsDVazuEwBAaRr4sxArWTbtmFk27Zg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427823/%E5%AD%AB%E6%80%A1%E6%98%AF%E8%AA%B0-%E6%9B%BE%E9%96%83%E5%A9%9A%E8%91%A3%E5%AD%90%E5%81%A5%E5%A5%AA%E5%BD%B1%E5%90%8E-%E6%8D%B2%E5%90%B3%E5%AE%9C%E6%BE%A4%E7%B7%8B%E8%81%9E%E9%9C%B8%E6%B0%A3%E5%8F%8D%E6%93%8A%E8%A8%B4-%E6%88%91%E5%94%94%E8%AA%8D",
+    "timestamp": "2027-01-01T02:46:52.227Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "恒大地產資不抵債　廣州中院正式宣告破產　累計債權申報1.2萬億",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215494312599490560930685.jpeg/E5USG6XDDZ_fzKZQ9SeZABvQ7Q7ihMacDEQ4oAxEOKA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427924/%E7%BE%8E%E5%AA%92%E7%A8%B1%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E9%87%8D%E5%95%9F%E5%B0%8D%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%89%93%E6%93%8A-%E5%BE%B7%E9%BB%91%E8%98%AD-%E5%B7%B2%E5%81%9A%E5%A5%BD%E6%87%89%E6%88%B0%E6%BA%96%E5%82%99",
     "timestamp": "2026-12-31T18:45:05.051Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁對「郭富城初戀」標籤感無奈：憶年少純粹拍拖",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198733115392482670.jpeg/nC3BSaqb_mxPIEqj9-z1wWkRG51QicQcdKO7rnSju64",
-    "url": "https://www.hk01.com/01TV/60426071/%E5%A7%9A%E6%AD%A3%E8%8F%81%E5%B0%8D-%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%88%9D%E6%88%80-%E6%A8%99%E7%B1%A4%E6%84%9F%E7%84%A1%E5%A5%88-%E6%86%B6%E5%B9%B4%E5%B0%91%E7%B4%94%E7%B2%B9%E6%8B%8D%E6%8B%96",
-    "timestamp": "2026-12-31T18:20:45.106Z",
     "strategy": ".content-card__main"
   }
 ];
