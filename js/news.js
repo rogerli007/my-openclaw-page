@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T11:45:11.712Z
+// Last updated: 2027-01-01T11:58:59.481Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴西女星沖涼突觸電　倒地抽搐11秒　母親冒險救命｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215741090301218816423086.jpeg/hM6NtY8HPin4gt0CNJ64iJ6aTi9tr-vld8VJGXfFSRk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428112/%E5%B7%B4%E8%A5%BF%E5%A5%B3%E6%98%9F%E6%B2%96%E6%B6%BC%E7%AA%81%E8%A7%B8%E9%9B%BB-%E5%80%92%E5%9C%B0%E6%8A%BD%E6%90%9011%E7%A7%92-%E6%AF%8D%E8%A6%AA%E5%86%92%E9%9A%AA%E6%95%91%E5%91%BD-%E6%9C%89%E7%89%87",
+    "timestamp": "2027-01-01T11:58:59.481Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "長得漂亮沒用？網公認一類女性最容易被堅定選擇：越難搞越吃香",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215636097560743936560413.jpeg/k132pfbIuNAyVHYWOutkXBYLh5guysyxE-lRpRPpUaU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A0%94%E6%95%B8%E6%89%80/60427975/%E5%B7%B4%E5%A3%AB%E5%8A%A0%E5%83%B92027-%E4%B9%9D%E5%B7%B4%E5%9F%8E%E5%B7%B41-3%E5%8A%A0%E5%83%B9-%E9%81%8E%E6%B5%B7%E8%BF%94%E5%B7%A51%E5%B9%B4%E6%88%96%E8%B2%B4%E9%80%BE%E5%8D%83%E5%85%83-%E9%99%84%E6%90%9C%E5%B0%8B%E5%99%A8",
     "timestamp": "2027-01-01T03:58:57.233Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2027元旦｜李家超感謝習近平對港澳關心　承諾持續深化改革",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215607948181508096827690.jpeg/UyFur8XvGWyiyzCajNqP2kc38HAtYScTuIyBIbiMgSE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60427971/2027%E5%85%83%E6%97%A6-%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%84%9F%E8%AC%9D%E7%BF%92%E8%BF%91%E5%B9%B3%E5%B0%8D%E6%B8%AF%E6%BE%B3%E9%97%9C%E5%BF%83-%E6%89%BF%E8%AB%BE%E6%8C%81%E7%BA%8C%E6%B7%B1%E5%8C%96%E6%94%B9%E9%9D%A9",
-    "timestamp": "2027-01-01T03:48:06.149Z",
     "strategy": ".content-card__main"
   }
 ];
