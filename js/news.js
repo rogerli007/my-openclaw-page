@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T16:58:55.842Z
+// Last updated: 2027-01-01T17:18:00.392Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "姜濤七奪《我最喜愛歌曲》 〈Boulder〉票數稱冠軒仔第二",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215835409938911232815937.jpeg/fHjz7D-Zygqqtb3e_ktv3RkuegqMQjKB848KzPOPCsw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428153/%E5%A7%9C%E6%BF%A4%E4%B8%83%E5%A5%AA-%E6%88%91%E6%9C%80%E5%96%9C%E6%84%9B%E6%AD%8C%E6%9B%B2-boulder-%E7%A5%A8%E6%95%B8%E7%A8%B1%E5%86%A0%E8%BB%92%E4%BB%94%E7%AC%AC%E4%BA%8C",
+    "timestamp": "2027-01-01T17:18:00.392Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美軍突襲古巴後　勞爾卡斯特羅首發聲：有信心可克服一切障礙",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215745833098547200019687.png/9qgc654IPR93pWbg-O_32e6-DoGQCjhx7_4OyO_-Dsg?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428031/%E8%B7%A8%E5%B9%B4%E6%94%BB%E7%95%A5-%E5%85%A7%E5%9C%B0%E5%AE%A2%E9%BA%A5%E7%95%B6%E5%8B%9E%E9%9C%B8%E4%BD%8D%E7%9E%93%E9%81%8E%E5%A4%9C-%E6%8B%90%E6%9D%96%E4%BC%AF%E8%A2%AB%E8%BF%AB-%E7%AB%8B%E9%A3%9F-%E7%B6%B2%E6%B0%91%E9%AC%A7%E7%88%86",
     "timestamp": "2027-01-01T11:18:29.294Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜元旦凌晨怪漢衝彌敦道攔車舉心跳舞　目擊者：冷靜啲兄弟！",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215726239696818176086915.png/zGqp1UPHd75BHJ1TJqHGSpdcWkFAB4BB9j09afY9PWk?v=w1920",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428098/%E6%9C%89%E7%89%87-%E5%85%83%E6%97%A6%E5%87%8C%E6%99%A8%E6%80%AA%E6%BC%A2%E8%A1%9D%E5%BD%8C%E6%95%A6%E9%81%93%E6%94%94%E8%BB%8A%E8%88%89%E5%BF%83%E8%B7%B3%E8%88%9E-%E7%9B%AE%E6%93%8A%E8%80%85-%E5%86%B7%E9%9D%9C%E5%95%B2%E5%85%84%E5%BC%9F",
-    "timestamp": "2027-01-01T10:58:57.363Z",
     "strategy": ".content-card__main"
   }
 ];
