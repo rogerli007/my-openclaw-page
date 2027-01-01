@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T13:18:43.569Z
+// Last updated: 2027-01-01T13:29:47.595Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜容祖兒自嘲出道冇樣冇身材　直認「完全唔係好啱數」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215780261002743808893240.jpeg/LSHSZ2Gw5G3Fz3D4Ya505U1ft7g2VqtKwmVYEudlWBI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428134/%E5%8F%B1%E5%92%A42026-%E5%AE%B9%E7%A5%96%E5%85%92%E8%87%AA%E5%98%B2%E5%87%BA%E9%81%93%E5%86%87%E6%A8%A3%E5%86%87%E8%BA%AB%E6%9D%90-%E7%9B%B4%E8%AA%8D-%E5%AE%8C%E5%85%A8%E5%94%94%E4%BF%82%E5%A5%BD%E5%95%B1%E6%95%B8",
+    "timestamp": "2027-01-01T13:29:47.595Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "Tesla首公開Optimus Gen 3實測影片　人形機械人自主踢波搬梳化",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215687137135955968634012.jpeg/Ib8SXK5jkq2VhboqJzfx1MhSca2i-yh3xEmRo8RJkaM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428053/%E9%87%8D%E6%85%B6%E5%B7%AB%E6%BA%AA%E7%99%BC%E7%94%9F%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%A2%AE%E5%B4%96%E4%BA%8B%E6%95%85-%E5%B7%B2%E8%87%B42%E6%AD%BB3%E5%82%B7-%E7%9B%AE%E5%89%8D%E8%AA%BF%E6%9F%A5%E5%B7%A5%E4%BD%9C%E6%AD%A3%E5%9C%A8%E9%80%B2%E8%A1%8C",
     "timestamp": "2027-01-01T07:20:14.782Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普料卡斯特羅家族將離開古巴　美軍空襲後美古局勢升溫",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215680131377401856082316.jpeg/Jt_pxv93ZBcRv8akFj5F-SudUz_fZQBrbHRjVmx0Y1Y?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428045/%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%99%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BE%85%E5%AE%B6%E6%97%8F%E5%B0%87%E9%9B%A2%E9%96%8B%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%BE%8C%E7%BE%8E%E5%8F%A4%E5%B1%80%E5%8B%A2%E5%8D%87%E6%BA%AB",
-    "timestamp": "2027-01-01T06:52:54.357Z",
     "strategy": ".content-card__main"
   }
 ];
