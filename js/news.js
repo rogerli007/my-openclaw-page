@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T11:29:27.868Z
+// Last updated: 2027-01-01T11:45:11.712Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "長得漂亮沒用？網公認一類女性最容易被堅定選擇：越難搞越吃香",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214622775260483584103548.jpeg/_zmNBjy37MgdK4Q01BPlWEspntbuOmu21rZl3ta2Zd4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%AB%87%E6%83%85%E8%AA%AA%E6%80%A7/60426946/%E9%95%B7%E5%BE%97%E6%BC%82%E4%BA%AE%E6%B2%92%E7%94%A8-%E7%B6%B2%E5%85%AC%E8%AA%8D%E4%B8%80%E9%A1%9E%E5%A5%B3%E6%80%A7%E6%9C%80%E5%AE%B9%E6%98%93%E8%A2%AB%E5%A0%85%E5%AE%9A%E9%81%B8%E6%93%87-%E8%B6%8A%E9%9B%A3%E6%90%9E%E8%B6%8A%E5%90%83%E9%A6%99",
+    "timestamp": "2027-01-01T11:45:11.712Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "南昌匯璽五旬男家中暈倒不治　姊揭發報案惜天人永隔",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215607948181508096827690.jpeg/UyFur8XvGWyiyzCajNqP2kc38HAtYScTuIyBIbiMgSE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60427971/2027%E5%85%83%E6%97%A6-%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%84%9F%E8%AC%9D%E7%BF%92%E8%BF%91%E5%B9%B3%E5%B0%8D%E6%B8%AF%E6%BE%B3%E9%97%9C%E5%BF%83-%E6%89%BF%E8%AB%BE%E6%8C%81%E7%BA%8C%E6%B7%B1%E5%8C%96%E6%94%B9%E9%9D%A9",
     "timestamp": "2027-01-01T03:48:06.149Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "元旦嬰兒｜「搶閘」男嬰提早3周出世　媽媽：令家庭更圓滿熱鬧",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215630375250825216975460.jpeg/QUotL0fYemGmvWzytfbDTptiFXmSM5KyxIXKJMSFyiQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427974/%E5%85%83%E6%97%A6%E5%AC%B0%E5%85%92-%E6%90%B6%E9%96%98-%E7%94%B7%E5%AC%B0%E6%8F%90%E6%97%A93%E5%91%A8%E5%87%BA%E4%B8%96-%E5%AA%BD%E5%AA%BD-%E4%BB%A4%E5%AE%B6%E5%BA%AD%E6%9B%B4%E5%9C%93%E6%BB%BF%E7%86%B1%E9%AC%A7",
-    "timestamp": "2027-01-01T03:36:00.167Z",
     "strategy": ".content-card__main"
   }
 ];
