@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T23:29:29.815Z
+// Last updated: 2027-01-01T23:58:51.408Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "吃大餐後四肢癱軟以為中風　30歲男血鉀跌至1.8　竟是甲亢併發症",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212722840390864896067382.jpeg/H1pCrf3cGhkNGCJGgOG3DPsurp1gyY40BsSpnQbEqZ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424973/%E5%90%83%E5%A4%A7%E9%A4%90%E5%BE%8C%E5%9B%9B%E8%82%A2%E7%99%B1%E8%BB%9F%E4%BB%A5%E7%82%BA%E4%B8%AD%E9%A2%A8-30%E6%AD%B2%E7%94%B7%E8%A1%80%E9%89%80%E8%B7%8C%E8%87%B31-8-%E7%AB%9F%E6%98%AF%E7%94%B2%E4%BA%A2%E4%BD%B5%E7%99%BC%E7%97%87",
+    "timestamp": "2027-01-01T23:58:51.408Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "青衣疑水泥廠起火冒煙　一度傳爆炸聲　消防趕抵救援",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215839962042208256715306.jpeg/Wic6sMZ1zxSIdIP-hUlKw_jSoUDZNDdtEaAFexGgBXs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428154/%E5%8F%B1%E5%92%A42026-%E7%82%8E%E6%98%8E%E7%86%B9%E5%90%8Ctvb%E7%B5%82%E7%A0%B4%E5%86%B0-%E8%A2%AB%E6%8E%A1%E8%A8%AAgigi%E9%A9%9A%E5%95%8F-%E7%9C%9F%E4%BF%82%E5%8F%AF%E4%BB%A5%E5%92%A9",
     "timestamp": "2027-01-01T17:29:23.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姜濤七奪《我最喜愛歌曲》 〈Boulder〉票數稱冠軒仔第二",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215835409938911232815937.jpeg/fHjz7D-Zygqqtb3e_ktv3RkuegqMQjKB848KzPOPCsw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428153/%E5%A7%9C%E6%BF%A4%E4%B8%83%E5%A5%AA-%E6%88%91%E6%9C%80%E5%96%9C%E6%84%9B%E6%AD%8C%E6%9B%B2-boulder-%E7%A5%A8%E6%95%B8%E7%A8%B1%E5%86%A0%E8%BB%92%E4%BB%94%E7%AC%AC%E4%BA%8C",
-    "timestamp": "2027-01-01T17:18:00.392Z",
     "strategy": ".content-card__main"
   }
 ];
