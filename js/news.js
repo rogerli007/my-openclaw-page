@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T06:52:54.357Z
+// Last updated: 2027-01-01T07:20:14.782Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "重慶巫溪發生私家車墮崖事故　已致2死3傷　目前調查工作正在進行",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215687137135955968634012.jpeg/Ib8SXK5jkq2VhboqJzfx1MhSca2i-yh3xEmRo8RJkaM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428053/%E9%87%8D%E6%85%B6%E5%B7%AB%E6%BA%AA%E7%99%BC%E7%94%9F%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%A2%AE%E5%B4%96%E4%BA%8B%E6%95%85-%E5%B7%B2%E8%87%B42%E6%AD%BB3%E5%82%B7-%E7%9B%AE%E5%89%8D%E8%AA%BF%E6%9F%A5%E5%B7%A5%E4%BD%9C%E6%AD%A3%E5%9C%A8%E9%80%B2%E8%A1%8C",
+    "timestamp": "2027-01-01T07:20:14.782Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普料卡斯特羅家族將離開古巴　美軍空襲後美古局勢升溫",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215554464774098944503829.jpeg/QuIOHYmq_J8rE4S76najj8xqILokZxP29ShBQ_UoQUM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427942/%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E5%A0%B1%E6%8C%87%E5%8F%A4%E5%B7%B4%E6%88%96%E7%94%A8%E4%BC%8A%E6%9C%97%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%89%E5%AF%A6%E5%B7%B2%E8%81%BD%E7%B0%A1%E5%A0%B1",
     "timestamp": "2026-12-31T22:58:57.097Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "以色列情報指古巴或用伊朗無人機襲海湖莊園　特朗普證實已聽簡報",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215554464774098944503829.jpeg/QuIOHYmq_J8rE4S76najj8xqILokZxP29ShBQ_UoQUM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427942/%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E5%A0%B1%E6%8C%87%E5%8F%A4%E5%B7%B4%E6%88%96%E7%94%A8%E4%BC%8A%E6%9C%97%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%89%E5%AF%A6%E5%B7%B2%E8%81%BD%E7%B0%A1%E5%A0%B1",
-    "timestamp": "2026-12-31T22:45:05.221Z",
     "strategy": ".content-card__main"
   }
 ];
