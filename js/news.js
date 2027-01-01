@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T03:22:02.244Z
+// Last updated: 2027-01-01T03:36:00.167Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "元旦嬰兒｜「搶閘」男嬰提早3周出世　媽媽：令家庭更圓滿熱鬧",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215630375250825216975460.jpeg/QUotL0fYemGmvWzytfbDTptiFXmSM5KyxIXKJMSFyiQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427974/%E5%85%83%E6%97%A6%E5%AC%B0%E5%85%92-%E6%90%B6%E9%96%98-%E7%94%B7%E5%AC%B0%E6%8F%90%E6%97%A93%E5%91%A8%E5%87%BA%E4%B8%96-%E5%AA%BD%E5%AA%BD-%E4%BB%A4%E5%AE%B6%E5%BA%AD%E6%9B%B4%E5%9C%93%E6%BB%BF%E7%86%B1%E9%AC%A7",
+    "timestamp": "2027-01-01T03:36:00.167Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "北海道元旦迎大雪　札幌小樽發暴風雪警報　JR北海道部份列車停駛",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215508890729320448672109.jpeg/EQH5ca7jrReiqHlKt_-3YqlLQGk5kxo_edFSKnnRUio?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427931/%E8%AD%A6%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%94%BE%E8%9B%87%E4%B8%8A%E7%9A%84%E5%A3%AB-%E9%9C%80%E4%BB%98-%E9%A1%8D%E5%A4%96%E9%AB%98%E9%80%9F%E8%B2%BB%E7%94%A8-%E6%9C%80%E5%A4%9A-240-2%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
     "timestamp": "2026-12-31T19:58:54.092Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "姚正菁爆拍《季節》郭富城常接收工：戀情低調曝光",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261226/1213558198124941312781439.jpeg/kaS4Zd-qqYuzjr9kNG-B7U25pxd4bj7-YLMMDmCzDA4",
-    "url": "https://www.hk01.com/01TV/60426072/%E5%A7%9A%E6%AD%A3%E8%8F%81%E7%88%86%E6%8B%8D-%E5%AD%A3%E7%AF%80-%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%B8%B8%E6%8E%A5%E6%94%B6%E5%B7%A5-%E6%88%80%E6%83%85%E4%BD%8E%E8%AA%BF%E6%9B%9D%E5%85%89",
-    "timestamp": "2026-12-31T19:17:34.393Z",
     "strategy": ".content-card__main"
   }
 ];
