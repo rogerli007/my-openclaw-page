@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T10:19:05.834Z
+// Last updated: 2027-01-01T10:58:57.363Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜元旦凌晨怪漢衝彌敦道攔車舉心跳舞　目擊者：冷靜啲兄弟！",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215726239696818176086915.png/zGqp1UPHd75BHJ1TJqHGSpdcWkFAB4BB9j09afY9PWk?v=w1920",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428098/%E6%9C%89%E7%89%87-%E5%85%83%E6%97%A6%E5%87%8C%E6%99%A8%E6%80%AA%E6%BC%A2%E8%A1%9D%E5%BD%8C%E6%95%A6%E9%81%93%E6%94%94%E8%BB%8A%E8%88%89%E5%BF%83%E8%B7%B3%E8%88%9E-%E7%9B%AE%E6%93%8A%E8%80%85-%E5%86%B7%E9%9D%9C%E5%95%B2%E5%85%84%E5%BC%9F",
+    "timestamp": "2027-01-01T10:58:57.363Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "比亞迪賣車逾460萬輛按年持平　海外銷量突破180萬",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215241455132479488541703.jpeg/Mr_8fPcrW1UQs_g0HpuUETDaOh_WV5k1F9Ou4RfTruE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427967/%E7%89%B9%E6%9C%97%E6%99%AE%E9%87%8D%E5%95%9F%E5%86%B7%E6%88%B0%E6%99%82%E4%BB%A3%E5%8F%8D%E5%85%B1%E6%B3%95%E4%BB%A4-%E5%82%B3%E9%87%9D%E5%B0%8D%E5%B7%A6%E7%BF%BC%E6%8C%BA%E5%8F%A4%E5%B7%B4%E5%8B%A2%E5%8A%9B",
     "timestamp": "2027-01-01T02:58:53.439Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "孫怡是誰？曾閃婚董子健奪影后！捲吳宜澤緋聞霸氣反擊訴：我唔認",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215352996590784512893150.png/lLgtS-Rbwh-JNHsDVazuEwBAaRr4sxArWTbtmFk27Zg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60427823/%E5%AD%AB%E6%80%A1%E6%98%AF%E8%AA%B0-%E6%9B%BE%E9%96%83%E5%A9%9A%E8%91%A3%E5%AD%90%E5%81%A5%E5%A5%AA%E5%BD%B1%E5%90%8E-%E6%8D%B2%E5%90%B3%E5%AE%9C%E6%BE%A4%E7%B7%8B%E8%81%9E%E9%9C%B8%E6%B0%A3%E5%8F%8D%E6%93%8A%E8%A8%B4-%E6%88%91%E5%94%94%E8%AA%8D",
-    "timestamp": "2027-01-01T02:46:52.227Z",
     "strategy": ".content-card__main"
   }
 ];
