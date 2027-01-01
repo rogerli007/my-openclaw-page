@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T03:36:00.167Z
+// Last updated: 2027-01-01T03:48:06.149Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "2027元旦｜李家超感謝習近平對港澳關心　承諾持續深化改革",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215607948181508096827690.jpeg/UyFur8XvGWyiyzCajNqP2kc38HAtYScTuIyBIbiMgSE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60427971/2027%E5%85%83%E6%97%A6-%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%84%9F%E8%AC%9D%E7%BF%92%E8%BF%91%E5%B9%B3%E5%B0%8D%E6%B8%AF%E6%BE%B3%E9%97%9C%E5%BF%83-%E6%89%BF%E8%AB%BE%E6%8C%81%E7%BA%8C%E6%B7%B1%E5%8C%96%E6%94%B9%E9%9D%A9",
+    "timestamp": "2027-01-01T03:48:06.149Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "元旦嬰兒｜「搶閘」男嬰提早3周出世　媽媽：令家庭更圓滿熱鬧",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215518841870749696378524.jpeg/YcyeqLIv_pIqbPl-9zZ-9KHUKMocVTDrdhitcnYYrXI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%92%B0%E7%90%83%E8%B6%A3%E8%81%9E/60427936/2027%E5%85%83%E6%97%A6%E8%B5%B7%E9%A3%9B2026%E9%99%A4%E5%A4%95%E9%99%8D%E8%90%BD-%E7%B4%8437%E8%88%AA%E7%8F%AD-%E6%99%82%E5%85%89%E5%80%92%E6%B5%81-%E6%B6%B5%E8%93%8B%E9%A6%99%E6%B8%AF%E9%A3%9B4%E5%9C%B0",
     "timestamp": "2026-12-31T20:29:30.730Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "警迪士尼放蛇上的士　需付「額外高速費用」最多$240　2司機被捕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215508890729320448672109.jpeg/EQH5ca7jrReiqHlKt_-3YqlLQGk5kxo_edFSKnnRUio?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427931/%E8%AD%A6%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%94%BE%E8%9B%87%E4%B8%8A%E7%9A%84%E5%A3%AB-%E9%9C%80%E4%BB%98-%E9%A1%8D%E5%A4%96%E9%AB%98%E9%80%9F%E8%B2%BB%E7%94%A8-%E6%9C%80%E5%A4%9A-240-2%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95",
-    "timestamp": "2026-12-31T19:58:54.092Z",
     "strategy": ".content-card__main"
   }
 ];
