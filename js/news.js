@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T13:29:47.595Z
+// Last updated: 2027-01-01T13:45:28.918Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "從2%衝至51%！中國手機殼霸佔印度市場　兩地供應鏈差距在哪？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215779809179734016034521.png/3s75IANdTWwVwE7IuYvDwy36-3O8J2jAHNb2YhzW9mI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60428131/%E5%BE%9E2-%E8%A1%9D%E8%87%B351-%E4%B8%AD%E5%9C%8B%E6%89%8B%E6%A9%9F%E6%AE%BC%E9%9C%B8%E4%BD%94%E5%8D%B0%E5%BA%A6%E5%B8%82%E5%A0%B4-%E5%85%A9%E5%9C%B0%E4%BE%9B%E6%87%89%E9%8F%88%E5%B7%AE%E8%B7%9D%E5%9C%A8%E5%93%AA",
+    "timestamp": "2027-01-01T13:45:28.918Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "叱咤2026｜容祖兒自嘲出道冇樣冇身材　直認「完全唔係好啱數」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215667846470701056163720.jpeg/xna04Td4Ve_N_9GAUWe0wlAnbaY6WlR1iTcEaok3BGo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428026/%E6%B4%AA%E5%A4%A9%E6%98%8E%E5%91%A8%E5%AE%B6%E8%94%9A%E4%B8%AD%E5%B1%B1%E7%9D%87%E6%A8%93%E6%93%AC%E8%B2%B7%E4%B8%80%E5%B1%A4%E4%B8%89%E6%88%B6-%E6%8E%A5%E6%B4%AA%E9%87%91%E5%AF%B6%E5%90%8C%E4%BD%8F%E5%A4%A7%E7%81%A3%E5%8D%80%E5%8B%81%E5%AD%9D%E9%A0%86",
     "timestamp": "2027-01-01T07:45:19.807Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "重慶巫溪發生私家車墮崖事故　已致2死3傷　目前調查工作正在進行",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215687137135955968634012.jpeg/Ib8SXK5jkq2VhboqJzfx1MhSca2i-yh3xEmRo8RJkaM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428053/%E9%87%8D%E6%85%B6%E5%B7%AB%E6%BA%AA%E7%99%BC%E7%94%9F%E7%A7%81%E5%AE%B6%E8%BB%8A%E5%A2%AE%E5%B4%96%E4%BA%8B%E6%95%85-%E5%B7%B2%E8%87%B42%E6%AD%BB3%E5%82%B7-%E7%9B%AE%E5%89%8D%E8%AA%BF%E6%9F%A5%E5%B7%A5%E4%BD%9C%E6%AD%A3%E5%9C%A8%E9%80%B2%E8%A1%8C",
-    "timestamp": "2027-01-01T07:20:14.782Z",
     "strategy": ".content-card__main"
   }
 ];
