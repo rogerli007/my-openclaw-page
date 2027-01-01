@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T20:58:55.593Z
+// Last updated: 2027-01-01T21:29:20.600Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214277532434567168278305.jpeg/YlLIX1Yqx650OKrEPtoPlnVP8SrFD8e_EgSfMxIEnzM?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428166/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%AE%89%E6%B3%B0%E9%82%A853%E6%AD%B2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%AD%89%E4%B8%8D%E6%B2%BB",
+    "timestamp": "2027-01-01T21:29:20.600Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "泰國男布吉島沙灘放煙花慶新年　引信遲爆上前查看遭炸頭亡｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215804514464960512841762.jpeg/zvTE9tqPbHFyeR9JOItgX9KV2hJsic_Up8ysuqfMrLo?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428146/%E5%8F%B1%E5%92%A42026-%E8%89%BE%E7%B2%92%E6%83%A1%E6%90%9E-%E6%9D%B1%E5%BC%B5%E8%A5%BF%E6%9C%9B-%E7%95%B6%E5%A5%B4%E5%AF%B8%E6%B9%AF%E4%BB%A4%E5%B1%B1-%E6%88%91%E8%A6%81%E5%8E%BB%E5%81%9Agym",
     "timestamp": "2027-01-01T15:18:49.988Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "叱咤2026｜泳兒入行20年首奪女歌手金獎　曾為母狂接酒吧騷致失聲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214585159949488128275048.jpeg/AXwQGTVI3Hi-57eP9u36XVxRbR1XxDTQNwIFmDcCBZg?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60426805/%E5%8F%B1%E5%92%A42026-%E6%B3%B3%E5%85%92%E5%85%A5%E8%A1%8C20%E5%B9%B4%E9%A6%96%E5%A5%AA%E5%A5%B3%E6%AD%8C%E6%89%8B%E9%87%91%E7%8D%8E-%E6%9B%BE%E7%82%BA%E6%AF%8D%E7%8B%82%E6%8E%A5%E9%85%92%E5%90%A7%E9%A8%B7%E8%87%B4%E5%A4%B1%E8%81%B2",
-    "timestamp": "2027-01-01T14:58:57.397Z",
     "strategy": ".content-card__main"
   }
 ];
