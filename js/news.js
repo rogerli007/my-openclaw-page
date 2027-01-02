@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T19:16:50.821Z
+// Last updated: 2027-01-02T19:29:35.369Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周家怡考入1998年TVB藝訓班：因拍拖留港卻渴望出國進修",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215631919941685248586410.jpeg/0X80FcoOKr79hivHMngFSBQH8VWeXOve6JS6EuiUuhI",
+    "url": "https://www.hk01.com/01TV/60427984/%E5%91%A8%E5%AE%B6%E6%80%A1%E8%80%83%E5%85%A51998%E5%B9%B4tvb%E8%97%9D%E8%A8%93%E7%8F%AD-%E5%9B%A0%E6%8B%8D%E6%8B%96%E7%95%99%E6%B8%AF%E5%8D%BB%E6%B8%B4%E6%9C%9B%E5%87%BA%E5%9C%8B%E9%80%B2%E4%BF%AE",
+    "timestamp": "2027-01-02T19:29:35.369Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周家怡考入1998年TVB藝訓班：因拍拖留港卻渴望出國進修",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216125898831433728096783.jpeg/g7o84NB61s2TE5lXXxcuF9NajjgQyExqxg2x_sYNsf4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428312/%E6%96%87%E6%AD%A6%E5%BB%9F%E8%BE%A6%E6%96%87%E6%98%8C%E5%95%9F%E6%99%BA%E7%A6%AE%E6%B4%BEoffer-god%E7%A6%8F%E7%89%A9-%E4%BA%BA%E9%BE%8D%E4%B8%80%E5%BA%A6%E9%95%B7%E9%81%94300%E7%B1%B3%E5%BB%B6%E8%87%B3pmq",
     "timestamp": "2027-01-02T12:58:52.375Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "大陸國防部元旦發｢回家｣影片　直接回覆台軍｢台灣是不可分割領土｣",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216118881454657536140279.png/rfkFaoJnq9JtRgzQClFEhtNXedvKLlqZPdoZdD3aGXQ?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428310/%E5%A4%A7%E9%99%B8%E5%9C%8B%E9%98%B2%E9%83%A8%E5%85%83%E6%97%A6%E7%99%BC-%E5%9B%9E%E5%AE%B6-%E5%BD%B1%E7%89%87-%E7%9B%B4%E6%8E%A5%E5%9B%9E%E8%A6%86%E5%8F%B0%E8%BB%8D-%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%8D%E5%8F%AF%E5%88%86%E5%89%B2%E9%A0%98%E5%9C%9F",
-    "timestamp": "2027-01-02T12:44:31.910Z",
     "strategy": ".content-card__main"
   }
 ];
