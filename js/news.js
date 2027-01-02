@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T03:20:32.376Z
+// Last updated: 2027-01-02T03:45:30.056Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜ZPOT奪新力軍金獎爆喊　不挑戰MIRROR稱謹守初心更重要",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215914042200166400632408.jpeg/v7lcQoz-MDRLw0FAXpnueyD74cs-lDCH-48OncGPDp0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428170/%E5%8F%B1%E5%92%A42026-zpot%E5%A5%AA%E6%96%B0%E5%8A%9B%E8%BB%8D%E9%87%91%E7%8D%8E%E7%88%86%E5%96%8A-%E4%B8%8D%E6%8C%91%E6%88%B0mirror%E7%A8%B1%E8%AC%B9%E5%AE%88%E5%88%9D%E5%BF%83%E6%9B%B4%E9%87%8D%E8%A6%81",
+    "timestamp": "2027-01-02T03:45:30.056Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "聖誕新年｜尖沙咀銅鑼灣酒店入住逾九成　業界形容很久未如此旺過",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
     "timestamp": "2027-01-01T20:29:24.182Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張天賦為言論解畫 原意是想問Ian陳卓賢攞歌 ：佢有幾百隻demo嘛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
-    "timestamp": "2027-01-01T20:18:54.989Z",
     "strategy": ".content-card__main"
   }
 ];
