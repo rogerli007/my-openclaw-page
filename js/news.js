@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T10:39:22.737Z
+// Last updated: 2027-01-02T10:58:52.502Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "1.28億新年金多寶六合彩｜今晚9時半攪珠　即看五大最旺號碼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216060403948195840208795.jpeg/_YpImun6_HoAWEpbhHMienkEBwkJCQgujNoKDozaCg4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428261/1-28%E5%84%84%E6%96%B0%E5%B9%B4%E9%87%91%E5%A4%9A%E5%AF%B6%E5%85%AD%E5%90%88%E5%BD%A9-%E4%BB%8A%E6%99%9A9%E6%99%82%E5%8D%8A%E6%94%AA%E7%8F%A0-%E5%8D%B3%E7%9C%8B%E4%BA%94%E5%A4%A7%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC",
+    "timestamp": "2027-01-02T10:58:52.502Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "前東張女神利穎怡比堅尼抱仔浸溫泉　1歲關少爺全裸疑走光急回應",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215998472872792064023487.jpeg/FrKFFzbbN1qcN1IAJbG5zHrpYOYqxghy_XBtrP1wbaw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428208/%E5%B7%B4%E5%A3%AB1-3%E5%8A%A0%E5%83%B9-%E9%99%B3%E7%BE%8E%E5%AF%B6-%E5%87%86%E5%8A%A0%E5%83%B9%E6%B1%BA%E5%AE%9A%E5%BE%9E%E4%BE%86%E4%B8%8D%E5%AE%B9%E6%98%93-%E9%BC%93%E5%8B%B5%E6%8E%A8%E5%87%BA%E6%9B%B4%E5%A4%9A%E5%84%AA%E6%83%A0",
     "timestamp": "2027-01-02T04:45:10.893Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "從選上到發威時間短　「逆勢聚能股」魅力十足｜聶振邦",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210945905453174784502319.jpeg/-VcMAcj19QK07yXZKaEx6Xv0wt922YgUuP3t8N797fA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60428203/%E5%BE%9E%E9%81%B8%E4%B8%8A%E5%88%B0%E7%99%BC%E5%A8%81%E6%99%82%E9%96%93%E7%9F%AD-%E9%80%86%E5%8B%A2%E8%81%9A%E8%83%BD%E8%82%A1-%E9%AD%85%E5%8A%9B%E5%8D%81%E8%B6%B3-%E8%81%B6%E6%8C%AF%E9%82%A6",
-    "timestamp": "2027-01-02T04:20:25.975Z",
     "strategy": ".content-card__main"
   }
 ];
