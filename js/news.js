@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T02:45:15.750Z
+// Last updated: 2027-01-02T02:59:03.142Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美以空襲伊朗　特朗普批准動用「炸彈之母」　屬近十年首次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/521567/org/b5eaff99614ec78a5215a6a37966c42c.JPG/JM-ZK5mf3ClliFvXx_aRpuh3kYLrMdlUWJ5dnVieXZ0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428189/%E7%BE%8E%E4%BB%A5%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E5%8B%95%E7%94%A8-%E7%82%B8%E5%BD%88%E4%B9%8B%E6%AF%8D-%E5%B1%AC%E8%BF%91%E5%8D%81%E5%B9%B4%E9%A6%96%E6%AC%A1",
+    "timestamp": "2027-01-02T02:59:03.142Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭富城啟德首演｜一家後台合照　除夕倒數後齊食宵夜︰覺得好幸福",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215871412393218048504896.jpeg/4VdeFDF3Io5EO4CkY0_azxstzKPcPq9Bc7mt8nO5rfI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428159/%E7%BE%8E%E5%9C%8B%E7%B4%90%E7%B4%84%E6%9B%BC%E5%93%88%E9%A0%93%E8%B2%A8%E8%BB%8A%E7%88%86%E7%82%B88%E5%82%B7-%E7%8F%BE%E5%A0%B4%E4%B8%80%E7%89%87%E7%8B%BC%E8%97%89-%E5%91%A8%E9%82%8A%E5%BB%BA%E7%AF%89%E7%AA%97%E6%88%B6%E9%81%AD%E9%9C%87%E7%A2%8E",
     "timestamp": "2027-01-01T19:45:28.506Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
-    "timestamp": "2027-01-01T19:29:29.329Z",
     "strategy": ".content-card__main"
   }
 ];
