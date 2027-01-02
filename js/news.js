@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T19:44:44.066Z
+// Last updated: 2027-01-02T19:58:55.349Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以總理艾森科特稱對伊外交已盡　內塔尼亞胡力挺襲擊並促推翻政權",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215299236778741760417260.jpeg/T-M7HJ0KzxLAn4PDErHrTeB44YEzLxOcASS9hgEkvYY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428347/%E4%BB%A5%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E7%A8%B1%E5%B0%8D%E4%BC%8A%E5%A4%96%E4%BA%A4%E5%B7%B2%E7%9B%A1-%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%8A%9B%E6%8C%BA%E8%A5%B2%E6%93%8A%E4%B8%A6%E4%BF%83%E6%8E%A8%E7%BF%BB%E6%94%BF%E6%AC%8A",
+    "timestamp": "2027-01-02T19:58:55.349Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以總理艾森科特稱對伊外交已盡　內塔尼亞胡力挺襲擊並促推翻政權",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428294/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F1-2%E9%A0%AD%E7%8D%8E-1-28%E5%84%84%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
     "timestamp": "2027-01-02T13:29:42.849Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩結果｜今期1.2頭獎$1.28億即時攪珠｜中獎號碼+派彩獎金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428294/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F1-2%E9%A0%AD%E7%8D%8E-1-28%E5%84%84%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
-    "timestamp": "2027-01-02T13:17:48.026Z",
     "strategy": ".content-card__main"
   }
 ];
