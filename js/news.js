@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T14:17:49.887Z
+// Last updated: 2027-01-02T14:44:37.611Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "新年金多寶1.28億六合彩結果｜頭獎3注中｜即睇7個攪珠號碼",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214309638741168128496321.jpeg/FjlAUwXeosFqfM6ZctIHuPfIMqKLd6KRdS6GkHUuhpA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60426356/%E6%96%B0%E5%B9%B4%E9%87%91%E5%A4%9A%E5%AF%B6%E6%94%AA%E5%87%BA-%E8%B6%85%E5%86%B7%E9%96%80%E7%B5%84%E5%90%88-%E7%B4%B0%E7%A2%BC%E5%85%A8%E6%BB%85-%E9%A0%AD%E7%8D%8E3%E6%B3%A8%E4%B8%AD%E6%AF%8F%E6%B3%A8%E8%A2%8B4159%E8%90%AC",
+    "timestamp": "2027-01-02T14:44:37.611Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "ATP香港賽｜朱鍇泓夥兒時好友合作雙打　分隔兩地仍互相扶持",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216074908711260160074935.jpeg/kHDnScNzZSayMPCbEft0B8U9k94AmgQsMx5RfDMeUXw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428225/%E5%85%A7%E5%9C%B0%E5%AE%A2%E4%BE%86%E6%B8%AF%E8%B7%A8%E5%B9%B4%E6%85%B3%E9%85%92%E5%BA%97%E9%8C%A2-%E7%9E%93%E8%A1%97%E5%87%8D%E9%86%92-%E6%9C%89%E9%BB%9E%E6%B5%AA%E6%BC%AB-%E7%B6%B2%E6%B0%91%E5%95%8F%E4%BD%95%E4%B8%8D%E8%BF%94%E6%B7%B1%E5%9C%B3",
     "timestamp": "2027-01-02T09:29:27.991Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "石澳道單車意外｜廣告人疑撞山墮地亡　車友見救護車後折返悉噩耗",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216080302745587712740326.jpeg/bWrWnsKlOXuvNnn_5aeIUo_LviqKPdtDjcPkyo3D5Mo?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428265/%E7%9F%B3%E6%BE%B3%E9%81%93%E5%96%AE%E8%BB%8A%E6%84%8F%E5%A4%96-%E5%BB%A3%E5%91%8A%E4%BA%BA%E7%96%91%E6%92%9E%E5%B1%B1%E5%A2%AE%E5%9C%B0%E4%BA%A1-%E8%BB%8A%E5%8F%8B%E8%A6%8B%E6%95%91%E8%AD%B7%E8%BB%8A%E5%BE%8C%E6%8A%98%E8%BF%94%E6%82%89%E5%99%A9%E8%80%97",
-    "timestamp": "2027-01-02T09:18:47.601Z",
     "strategy": ".content-card__main"
   }
 ];
