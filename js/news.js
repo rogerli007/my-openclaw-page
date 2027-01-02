@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T14:58:55.339Z
+// Last updated: 2027-01-02T15:29:18.937Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普稱美軍行動持續至摧毀伊朗「戰爭機器」　重申伊方策劃暗殺",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216168889822482432289407.jpeg/pPbayVCuS0m245YibWjXayxKNmlhYr4CCLVLGAi1Sxg?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428333/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E8%BB%8D%E8%A1%8C%E5%8B%95%E6%8C%81%E7%BA%8C%E8%87%B3%E6%91%A7%E6%AF%80%E4%BC%8A%E6%9C%97-%E6%88%B0%E7%88%AD%E6%A9%9F%E5%99%A8-%E9%87%8D%E7%94%B3%E4%BC%8A%E6%96%B9%E7%AD%96%E5%8A%83%E6%9A%97%E6%AE%BA",
+    "timestamp": "2027-01-02T15:29:18.937Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "譴責美國襲擊　稱讚中美關係：中國外交表態反差背後",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216076329133281280837965.jpeg/TSFexjjSESzoWUQwg2UakAKfJSkVoRwOTgh1wk4IdcI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428280/2026%E5%BD%AD%E5%8D%9A%E5%AF%8C%E8%B1%AA%E6%A6%9C%E6%8F%AD%E6%9B%89-%E9%BB%83%E4%BB%81%E5%8B%B3%E9%86%9C%E8%81%9E%E8%BA%AB%E5%AE%B6%E7%B8%AE%E6%B0%B4-%E5%BC%B5%E4%B8%80%E9%B3%B4%E7%99%BB%E4%BA%9E%E6%B4%B2%E9%A6%96%E5%AF%8C",
     "timestamp": "2027-01-02T10:18:16.003Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "青衣水泥廠揚粉塵｜環保署：運送船壞閥門洩水泥　空氣質素無異常",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215939230035873792250874.jpeg/FRR7VIo5KtzOnOmKx0tgpvUKYCxsA7xSOPNB5jjzQeY",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428285/%E9%9D%92%E8%A1%A3%E6%B0%B4%E6%B3%A5%E5%BB%A0%E6%8F%9A%E7%B2%89%E5%A1%B5-%E7%92%B0%E4%BF%9D%E7%BD%B2-%E9%81%8B%E9%80%81%E8%88%B9%E5%A3%9E%E9%96%A5%E9%96%80%E6%B4%A9%E6%B0%B4%E6%B3%A5-%E7%A9%BA%E6%B0%A3%E8%B3%AA%E7%B4%A0%E7%84%A1%E7%95%B0%E5%B8%B8",
-    "timestamp": "2027-01-02T09:58:53.408Z",
     "strategy": ".content-card__main"
   }
 ];
