@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T14:44:37.611Z
+// Last updated: 2027-01-02T14:58:55.339Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "譴責美國襲擊　稱讚中美關係：中國外交表態反差背後",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20230927/783766019570143232725941.jpeg/oNWth-KYbKlM604UFR0l8NS3NDy9ztnZFTrWChU61go?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60427755/%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E8%A5%B2%E6%93%8A-%E7%A8%B1%E8%AE%9A%E4%B8%AD%E7%BE%8E%E9%97%9C%E4%BF%82-%E4%B8%AD%E5%9C%8B%E5%A4%96%E4%BA%A4%E8%A1%A8%E6%85%8B%E5%8F%8D%E5%B7%AE%E8%83%8C%E5%BE%8C",
+    "timestamp": "2027-01-02T14:58:55.339Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "新年金多寶1.28億六合彩結果｜頭獎3注中｜即睇7個攪珠號碼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215939230035873792250874.jpeg/FRR7VIo5KtzOnOmKx0tgpvUKYCxsA7xSOPNB5jjzQeY",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428285/%E9%9D%92%E8%A1%A3%E6%B0%B4%E6%B3%A5%E5%BB%A0%E6%8F%9A%E7%B2%89%E5%A1%B5-%E7%92%B0%E4%BF%9D%E7%BD%B2-%E9%81%8B%E9%80%81%E8%88%B9%E5%A3%9E%E9%96%A5%E9%96%80%E6%B4%A9%E6%B0%B4%E6%B3%A5-%E7%A9%BA%E6%B0%A3%E8%B3%AA%E7%B4%A0%E7%84%A1%E7%95%B0%E5%B8%B8",
     "timestamp": "2027-01-02T09:58:53.408Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "內地客來港跨年慳酒店錢　瞓街凍醒：有點浪漫　網民問何不返深圳",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216074908711260160074935.jpeg/kHDnScNzZSayMPCbEft0B8U9k94AmgQsMx5RfDMeUXw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428225/%E5%85%A7%E5%9C%B0%E5%AE%A2%E4%BE%86%E6%B8%AF%E8%B7%A8%E5%B9%B4%E6%85%B3%E9%85%92%E5%BA%97%E9%8C%A2-%E7%9E%93%E8%A1%97%E5%87%8D%E9%86%92-%E6%9C%89%E9%BB%9E%E6%B5%AA%E6%BC%AB-%E7%B6%B2%E6%B0%91%E5%95%8F%E4%BD%95%E4%B8%8D%E8%BF%94%E6%B7%B1%E5%9C%B3",
-    "timestamp": "2027-01-02T09:29:27.991Z",
     "strategy": ".content-card__main"
   }
 ];
