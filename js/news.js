@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T05:59:05.836Z
+// Last updated: 2027-01-02T06:23:59.179Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "林超英憂愈來愈熱︰回望2026年「驚心動魄」　持續升溫恐大難臨頭",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216019184106868736056284.jpeg/oq2Idkm2wx1xfGvoNXbEOPwlR_9G1Jsgi-Sj1a7ko9U?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428230/%E6%9E%97%E8%B6%85%E8%8B%B1%E6%86%82%E6%84%88%E4%BE%86%E6%84%88%E7%86%B1-%E5%9B%9E%E6%9C%9B2026%E5%B9%B4-%E9%A9%9A%E5%BF%83%E5%8B%95%E9%AD%84-%E6%8C%81%E7%BA%8C%E5%8D%87%E6%BA%AB%E6%81%90%E5%A4%A7%E9%9B%A3%E8%87%A8%E9%A0%AD",
+    "timestamp": "2027-01-02T06:23:59.179Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜杭州少女跨年夜穿Lolita遭警要求換裝　正義大叔嗆：犯法？",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215930894578094080690872.jpeg/tOHpu4A2Q4fmJoydj41CZqJZ2cdPyt6-v2HfIr9h3yI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428176/%E9%9D%92%E8%A1%A3%E7%96%91%E6%B0%B4%E6%B3%A5%E5%BB%A0%E8%B5%B7%E7%81%AB%E5%86%92%E7%85%99-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E6%B6%88%E9%98%B2%E8%B6%95%E6%8A%B5%E6%95%91%E6%8F%B4",
     "timestamp": "2027-01-01T23:29:29.815Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "德黑蘭等地傳爆炸聲　美媒：美國以色列對伊朗發動新一輪空襲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260726/1158130962530308096542638.jpeg/57al301x4x7YlOU6-FZpYE4kteu6mGjRbuBdb27gXW8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428171/%E5%BE%B7%E9%BB%91%E8%98%AD%E7%AD%89%E5%9C%B0%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%8D%E4%BC%8A%E6%9C%97%E7%99%BC%E5%8B%95%E6%96%B0%E4%B8%80%E8%BC%AA%E7%A9%BA%E8%A5%B2",
-    "timestamp": "2027-01-01T22:58:55.671Z",
     "strategy": ".content-card__main"
   }
 ];
