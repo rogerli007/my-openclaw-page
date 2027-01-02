@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T19:58:55.349Z
+// Last updated: 2027-01-02T20:18:27.133Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周家怡初入行玩玩下被攝影師鬧：拍日落走位不準學精明",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215631869178023936576394.jpeg/tf-b0w0xNfcfXT-X9iZACoVe9faRK08sKqXMySqlzMk",
+    "url": "https://www.hk01.com/01TV/60427985/%E5%91%A8%E5%AE%B6%E6%80%A1%E5%88%9D%E5%85%A5%E8%A1%8C%E7%8E%A9%E7%8E%A9%E4%B8%8B%E8%A2%AB%E6%94%9D%E5%BD%B1%E5%B8%AB%E9%AC%A7-%E6%8B%8D%E6%97%A5%E8%90%BD%E8%B5%B0%E4%BD%8D%E4%B8%8D%E6%BA%96%E5%AD%B8%E7%B2%BE%E6%98%8E",
+    "timestamp": "2027-01-02T20:18:27.133Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "以總理艾森科特稱對伊外交已盡　內塔尼亞胡力挺襲擊並促推翻政權",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216002719525900288201945.jpeg/HeKfzpnguN7DVJV7uV2lKwuqmY5q1MqKWlO1yVpTtck",
     "url": "https://www.hk01.com/01TV/60428211/%E5%8F%B1%E5%92%A42026-mc%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%96%91%E5%AF%B8ian%E9%99%B3%E5%8D%93%E8%B3%A2-%E6%88%91folder%E5%85%A5%E9%9D%A2%E5%86%87%E5%B9%BE%E7%99%BE%E9%9A%BBdemo",
     "timestamp": "2027-01-02T13:44:40.203Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "六合彩結果｜今期1.2頭獎$1.28億即時攪珠｜中獎號碼+派彩獎金",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428294/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F1-2%E9%A0%AD%E7%8D%8E-1-28%E5%84%84%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
-    "timestamp": "2027-01-02T13:29:42.849Z",
     "strategy": ".content-card__main"
   }
 ];
