@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T09:18:47.601Z
+// Last updated: 2027-01-02T09:29:27.991Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "內地客來港跨年慳酒店錢　瞓街凍醒：有點浪漫　網民問何不返深圳",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216074908711260160074935.jpeg/kHDnScNzZSayMPCbEft0B8U9k94AmgQsMx5RfDMeUXw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428225/%E5%85%A7%E5%9C%B0%E5%AE%A2%E4%BE%86%E6%B8%AF%E8%B7%A8%E5%B9%B4%E6%85%B3%E9%85%92%E5%BA%97%E9%8C%A2-%E7%9E%93%E8%A1%97%E5%87%8D%E9%86%92-%E6%9C%89%E9%BB%9E%E6%B5%AA%E6%BC%AB-%E7%B6%B2%E6%B0%91%E5%95%8F%E4%BD%95%E4%B8%8D%E8%BF%94%E6%B7%B1%E5%9C%B3",
+    "timestamp": "2027-01-02T09:29:27.991Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "石澳道單車意外｜廣告人疑撞山墮地亡　車友見救護車後折返悉噩耗",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/521567/org/b5eaff99614ec78a5215a6a37966c42c.JPG/JM-ZK5mf3ClliFvXx_aRpuh3kYLrMdlUWJ5dnVieXZ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428189/%E7%BE%8E%E4%BB%A5%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E5%8B%95%E7%94%A8-%E7%82%B8%E5%BD%88%E4%B9%8B%E6%AF%8D-%E5%B1%AC%E8%BF%91%E5%8D%81%E5%B9%B4%E9%A6%96%E6%AC%A1",
     "timestamp": "2027-01-02T02:59:03.142Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "郭富城啟德首演｜一家後台合照　除夕倒數後齊食宵夜︰覺得好幸福",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215856568168353792158342.jpeg/36W9yr22ADzhopec0KWbXgIWNuGUvrppefRg-Xn0YPk?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428155/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E9%A6%96%E6%BC%94-%E4%B8%80%E5%AE%B6%E5%BE%8C%E5%8F%B0%E5%90%88%E7%85%A7-%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8%E5%BE%8C%E9%BD%8A%E9%A3%9F%E5%AE%B5%E5%A4%9C-%E8%A6%BA%E5%BE%97%E5%A5%BD%E5%B9%B8%E7%A6%8F",
-    "timestamp": "2027-01-02T02:45:15.750Z",
     "strategy": ".content-card__main"
   }
 ];
