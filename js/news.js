@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T03:45:30.056Z
+// Last updated: 2027-01-02T03:59:06.252Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "愉景灣海堤居對開斜坡　男子頭及多處受傷　送院治理",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215999019411574784721583.jpeg/T1bgYQhxntUnLSCI-MduUM0oadrBp9m9-SpRkfkqUZE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428185/%E6%84%89%E6%99%AF%E7%81%A3%E6%B5%B7%E5%A0%A4%E5%B1%85%E5%B0%8D%E9%96%8B%E6%96%9C%E5%9D%A1-%E7%94%B7%E5%AD%90%E9%A0%AD%E5%8F%8A%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
+    "timestamp": "2027-01-02T03:59:06.252Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "叱咤2026｜ZPOT奪新力軍金獎爆喊　不挑戰MIRROR稱謹守初心更重要",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
     "timestamp": "2027-01-01T20:45:05.482Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張天賦為言論解畫 原意是想問Ian陳卓賢攞歌 ：佢有幾百隻demo嘛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
-    "timestamp": "2027-01-01T20:29:24.182Z",
     "strategy": ".content-card__main"
   }
 ];
