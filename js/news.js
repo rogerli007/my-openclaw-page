@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T03:59:06.252Z
+// Last updated: 2027-01-02T04:20:25.975Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "從選上到發威時間短　「逆勢聚能股」魅力十足｜聶振邦",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210945905453174784502319.jpeg/-VcMAcj19QK07yXZKaEx6Xv0wt922YgUuP3t8N797fA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60428203/%E5%BE%9E%E9%81%B8%E4%B8%8A%E5%88%B0%E7%99%BC%E5%A8%81%E6%99%82%E9%96%93%E7%9F%AD-%E9%80%86%E5%8B%A2%E8%81%9A%E8%83%BD%E8%82%A1-%E9%AD%85%E5%8A%9B%E5%8D%81%E8%B6%B3-%E8%81%B6%E6%8C%AF%E9%82%A6",
+    "timestamp": "2027-01-02T04:20:25.975Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "愉景灣海堤居對開斜坡　男子頭及多處受傷　送院治理",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215890204146012160159730.jpeg/Ka9UpURJXUFv6y53MqlrIO3OxjYHj7yWJadPESWnTxE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428163/%E6%B3%B0%E5%9C%8B%E7%94%B7%E5%B8%83%E5%90%89%E5%B3%B6%E6%B2%99%E7%81%98%E6%94%BE%E7%85%99%E8%8A%B1%E6%85%B6%E6%96%B0%E5%B9%B4-%E5%BC%95%E4%BF%A1%E9%81%B2%E7%88%86%E4%B8%8A%E5%89%8D%E6%9F%A5%E7%9C%8B%E9%81%AD%E7%82%B8%E9%A0%AD%E4%BA%A1-%E6%9C%89%E7%89%87",
     "timestamp": "2027-01-01T20:58:55.593Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "張天賦為言論解畫 原意是想問Ian陳卓賢攞歌 ：佢有幾百隻demo嘛",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
-    "timestamp": "2027-01-01T20:45:05.482Z",
     "strategy": ".content-card__main"
   }
 ];
