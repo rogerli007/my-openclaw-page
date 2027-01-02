@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T20:18:27.133Z
+// Last updated: 2027-01-02T20:29:26.636Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周家怡初入行玩玩下被攝影師鬧：拍日落走位不準學精明",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215631869178023936576394.jpeg/tf-b0w0xNfcfXT-X9iZACoVe9faRK08sKqXMySqlzMk",
+    "url": "https://www.hk01.com/01TV/60427985/%E5%91%A8%E5%AE%B6%E6%80%A1%E5%88%9D%E5%85%A5%E8%A1%8C%E7%8E%A9%E7%8E%A9%E4%B8%8B%E8%A2%AB%E6%94%9D%E5%BD%B1%E5%B8%AB%E9%AC%A7-%E6%8B%8D%E6%97%A5%E8%90%BD%E8%B5%B0%E4%BD%8D%E4%B8%8D%E6%BA%96%E5%AD%B8%E7%B2%BE%E6%98%8E",
+    "timestamp": "2027-01-02T20:29:26.636Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周家怡初入行玩玩下被攝影師鬧：拍日落走位不準學精明",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216100820924239872631072.jpeg/UK7wb26kKx9gdwMl9oKcQBn98spDBtadHp8R7x6fEe8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428323/%E7%BE%8E%E5%9C%8B%E4%BB%A5%E8%89%B2%E5%88%97%E8%A5%B2%E4%BC%8A%E6%9C%97%E8%87%B3%E5%B0%9125%E8%99%95-%E5%9C%96%E7%9C%8B%E9%81%87%E8%A5%B2%E5%9C%B0%E9%BB%9E-%E5%BE%B7%E9%BB%91%E8%98%AD%E5%A0%B1%E5%BE%A9%E6%94%BB%E4%B8%AD%E6%9D%B17%E5%9C%8B",
     "timestamp": "2027-01-02T13:58:50.911Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "叱咤2026｜MC張天賦疑寸Ian陳卓賢：我folder入面冇幾百隻demo",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216002719525900288201945.jpeg/HeKfzpnguN7DVJV7uV2lKwuqmY5q1MqKWlO1yVpTtck",
-    "url": "https://www.hk01.com/01TV/60428211/%E5%8F%B1%E5%92%A42026-mc%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%96%91%E5%AF%B8ian%E9%99%B3%E5%8D%93%E8%B3%A2-%E6%88%91folder%E5%85%A5%E9%9D%A2%E5%86%87%E5%B9%BE%E7%99%BE%E9%9A%BBdemo",
-    "timestamp": "2027-01-02T13:44:40.203Z",
     "strategy": ".content-card__main"
   }
 ];
