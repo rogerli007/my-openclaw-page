@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T06:23:59.179Z
+// Last updated: 2027-01-02T06:51:45.309Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "飛鵝山工傷｜再有2女7男涉違反逗留條件等罪提堂　2.12再提訊",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214609569318178816796843.jpeg/8lpXgQE7lKV80KmCFiUepZ4ddsmcqJP8gIKARaqCgEU?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428245/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%86%8D%E6%9C%892%E5%A5%B37%E7%94%B7%E6%B6%89%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E7%AD%89%E7%BD%AA%E6%8F%90%E5%A0%82-2-12%E5%86%8D%E6%8F%90%E8%A8%8A",
+    "timestamp": "2027-01-02T06:51:45.309Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "林超英憂愈來愈熱︰回望2026年「驚心動魄」　持續升溫恐大難臨頭",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212722840390864896067382.jpeg/H1pCrf3cGhkNGCJGgOG3DPsurp1gyY40BsSpnQbEqZ0?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424973/%E5%90%83%E5%A4%A7%E9%A4%90%E5%BE%8C%E5%9B%9B%E8%82%A2%E7%99%B1%E8%BB%9F%E4%BB%A5%E7%82%BA%E4%B8%AD%E9%A2%A8-30%E6%AD%B2%E7%94%B7%E8%A1%80%E9%89%80%E8%B7%8C%E8%87%B31-8-%E7%AB%9F%E6%98%AF%E7%94%B2%E4%BA%A2%E4%BD%B5%E7%99%BC%E7%97%87",
     "timestamp": "2027-01-01T23:58:51.408Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "青衣疑水泥廠起火冒煙　一度傳爆炸聲　消防趕抵救援",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215930894578094080690872.jpeg/tOHpu4A2Q4fmJoydj41CZqJZ2cdPyt6-v2HfIr9h3yI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428176/%E9%9D%92%E8%A1%A3%E7%96%91%E6%B0%B4%E6%B3%A5%E5%BB%A0%E8%B5%B7%E7%81%AB%E5%86%92%E7%85%99-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E6%B6%88%E9%98%B2%E8%B6%95%E6%8A%B5%E6%95%91%E6%8F%B4",
-    "timestamp": "2027-01-01T23:29:29.815Z",
     "strategy": ".content-card__main"
   }
 ];
