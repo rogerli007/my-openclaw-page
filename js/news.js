@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T10:29:24.432Z
+// Last updated: 2027-01-02T10:39:22.737Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "前東張女神利穎怡比堅尼抱仔浸溫泉　1歲關少爺全裸疑走光急回應",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216088660005359616109368.png/UgcY8ZjHEoIfYczLN3tuRUTOGfzojDQPyjs83so7PN4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428286/%E5%89%8D%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E%E5%88%A9%E7%A9%8E%E6%80%A1%E6%AF%94%E5%A0%85%E5%B0%BC%E6%8A%B1%E4%BB%94%E6%B5%B8%E6%BA%AB%E6%B3%89-1%E6%AD%B2%E9%97%9C%E5%B0%91%E7%88%BA%E5%85%A8%E8%A3%B8%E7%96%91%E8%B5%B0%E5%85%89%E6%80%A5%E5%9B%9E%E6%87%89",
+    "timestamp": "2027-01-02T10:39:22.737Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "2026彭博富豪榜揭曉！黃仁勳醜聞身家縮水　張一鳴登亞洲首富",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261219/1210945905453174784502319.jpeg/-VcMAcj19QK07yXZKaEx6Xv0wt922YgUuP3t8N797fA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60428203/%E5%BE%9E%E9%81%B8%E4%B8%8A%E5%88%B0%E7%99%BC%E5%A8%81%E6%99%82%E9%96%93%E7%9F%AD-%E9%80%86%E5%8B%A2%E8%81%9A%E8%83%BD%E8%82%A1-%E9%AD%85%E5%8A%9B%E5%8D%81%E8%B6%B3-%E8%81%B6%E6%8C%AF%E9%82%A6",
     "timestamp": "2027-01-02T04:20:25.975Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "愉景灣海堤居對開斜坡　男子頭及多處受傷　送院治理",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215999019411574784721583.jpeg/T1bgYQhxntUnLSCI-MduUM0oadrBp9m9-SpRkfkqUZE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428185/%E6%84%89%E6%99%AF%E7%81%A3%E6%B5%B7%E5%A0%A4%E5%B1%85%E5%B0%8D%E9%96%8B%E6%96%9C%E5%9D%A1-%E7%94%B7%E5%AD%90%E9%A0%AD%E5%8F%8A%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86",
-    "timestamp": "2027-01-02T03:59:06.252Z",
     "strategy": ".content-card__main"
   }
 ];
