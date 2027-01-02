@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T05:45:15.451Z
+// Last updated: 2027-01-02T05:59:05.836Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜杭州少女跨年夜穿Lolita遭警要求換裝　正義大叔嗆：犯法？",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216028892582645760689370.jpeg/5ov8OBnhkAkMVLU9qlz0ZEApVwQ7-MWCshDmobIQ5qE?v=w1920",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60428231/%E6%9C%89%E7%89%87-%E6%9D%AD%E5%B7%9E%E5%B0%91%E5%A5%B3%E8%B7%A8%E5%B9%B4%E5%A4%9C%E7%A9%BFlolita%E9%81%AD%E8%AD%A6%E8%A6%81%E6%B1%82%E6%8F%9B%E8%A3%9D-%E6%AD%A3%E7%BE%A9%E5%A4%A7%E5%8F%94%E5%97%86-%E7%8A%AF%E6%B3%95",
+    "timestamp": "2027-01-02T05:59:05.836Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "網紅開｢女神課｣疑呃錢稱：年收5百萬內是窮人、親一下會傳染窮病",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260726/1158130962530308096542638.jpeg/57al301x4x7YlOU6-FZpYE4kteu6mGjRbuBdb27gXW8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428171/%E5%BE%B7%E9%BB%91%E8%98%AD%E7%AD%89%E5%9C%B0%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E7%BE%8E%E5%AA%92-%E7%BE%8E%E5%9C%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%8D%E4%BC%8A%E6%9C%97%E7%99%BC%E5%8B%95%E6%96%B0%E4%B8%80%E8%BC%AA%E7%A9%BA%E8%A5%B2",
     "timestamp": "2027-01-01T22:58:55.671Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜元旦翌日市區最低14度　新界普遍寒冷　下周四五低見11度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215909500825899008306457.jpeg/EZ0BHUwhRVv1v3rla6FE7pNvjuEre8jNIupgTwjqYE8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428164/%E5%A4%A9%E6%B0%A3-%E5%85%83%E6%97%A6%E7%BF%8C%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E14%E5%BA%A6-%E6%96%B0%E7%95%8C%E6%99%AE%E9%81%8D%E5%AF%92%E5%86%B7-%E4%B8%8B%E5%91%A8%E5%9B%9B%E4%BA%94%E4%BD%8E%E8%A6%8B11%E5%BA%A6",
-    "timestamp": "2027-01-01T22:44:53.161Z",
     "strategy": ".content-card__main"
   }
 ];
