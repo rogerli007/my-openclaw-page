@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T16:44:29.805Z
+// Last updated: 2027-01-02T16:58:58.467Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "灣仔私家車遇查撞警方鐵騎擬逃走　18歲男司機被截停涉3宗罪被捕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270103/1216188919092088832380425.jpeg/0Yc6LcBfaMnFkRh2ROx46SAOUuLdOQQsYmUpNGJlKTQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428342/%E7%81%A3%E4%BB%94%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%81%87%E6%9F%A5%E6%92%9E%E8%AD%A6%E6%96%B9%E9%90%B5%E9%A8%8E%E6%93%AC%E9%80%83%E8%B5%B0-18%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%88%AA%E5%81%9C%E6%B6%893%E5%AE%97%E7%BD%AA%E8%A2%AB%E6%8D%95",
+    "timestamp": "2027-01-02T16:58:58.467Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "灣仔私家車遇查撞警方鐵騎擬逃走　18歲男司機被截停涉3宗罪被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216100471479996416102736.jpeg/C8eetGffODggT6fjFlKyP9UwjZsufr3DWAfPVFgHz1Q?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428292/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%82%86%E8%99%90-%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%89%E7%A9%8D%E9%9B%AA1-5%E7%B1%B3%E5%A0%B5%E5%A1%9E%E6%B0%91%E7%9C%BE%E5%AE%B6%E9%96%80-48%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88",
     "timestamp": "2027-01-02T11:17:24.663Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "1.28億新年金多寶六合彩｜今晚9時半攪珠　即看五大最旺號碼",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216060403948195840208795.jpeg/_YpImun6_HoAWEpbhHMienkEBwkJCQgujNoKDozaCg4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428261/1-28%E5%84%84%E6%96%B0%E5%B9%B4%E9%87%91%E5%A4%9A%E5%AF%B6%E5%85%AD%E5%90%88%E5%BD%A9-%E4%BB%8A%E6%99%9A9%E6%99%82%E5%8D%8A%E6%94%AA%E7%8F%A0-%E5%8D%B3%E7%9C%8B%E4%BA%94%E5%A4%A7%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC",
-    "timestamp": "2027-01-02T10:58:52.502Z",
     "strategy": ".content-card__main"
   }
 ];
