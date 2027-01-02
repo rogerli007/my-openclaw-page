@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T12:44:31.910Z
+// Last updated: 2027-01-02T12:58:52.375Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "文武廟辦文昌啟智禮派Offer God福物　人龍一度長達300米延至PMQ",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216125898831433728096783.jpeg/g7o84NB61s2TE5lXXxcuF9NajjgQyExqxg2x_sYNsf4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428312/%E6%96%87%E6%AD%A6%E5%BB%9F%E8%BE%A6%E6%96%87%E6%98%8C%E5%95%9F%E6%99%BA%E7%A6%AE%E6%B4%BEoffer-god%E7%A6%8F%E7%89%A9-%E4%BA%BA%E9%BE%8D%E4%B8%80%E5%BA%A6%E9%95%B7%E9%81%94300%E7%B1%B3%E5%BB%B6%E8%87%B3pmq",
+    "timestamp": "2027-01-02T12:58:52.375Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大陸國防部元旦發｢回家｣影片　直接回覆台軍｢台灣是不可分割領土｣",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216043046613815296306874.png/x-B8dVFvjdM6Oc5AR96Wy_dDR5gIlKE7NtEDnjbRA54?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428248/moon-tang%E5%BE%8C%E5%8F%B0%E5%90%B8%E9%9C%A7%E5%8C%96%E5%99%A8%E8%90%BD%E6%B7%9A%E7%89%87%E6%9B%9D%E5%85%89-%E5%8F%B1%E5%92%A4%E5%A4%B1%E8%81%B2%E8%AA%8D%E5%A4%B1%E8%81%B7-%E7%99%BC%E5%94%94%E5%87%BA%E8%81%B2",
     "timestamp": "2027-01-02T07:18:45.897Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "飛鵝山工傷｜再有2女7男涉違反逗留條件等罪提堂　2.12再提訊",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214609569318178816796843.jpeg/8lpXgQE7lKV80KmCFiUepZ4ddsmcqJP8gIKARaqCgEU?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428245/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%86%8D%E6%9C%892%E5%A5%B37%E7%94%B7%E6%B6%89%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E7%AD%89%E7%BD%AA%E6%8F%90%E5%A0%82-2-12%E5%86%8D%E6%8F%90%E8%A8%8A",
-    "timestamp": "2027-01-02T06:51:45.309Z",
     "strategy": ".content-card__main"
   }
 ];
