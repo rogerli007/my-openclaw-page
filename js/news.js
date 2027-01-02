@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T12:33:53.525Z
+// Last updated: 2027-01-02T12:44:31.910Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大陸國防部元旦發｢回家｣影片　直接回覆台軍｢台灣是不可分割領土｣",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216118881454657536140279.png/rfkFaoJnq9JtRgzQClFEhtNXedvKLlqZPdoZdD3aGXQ?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428310/%E5%A4%A7%E9%99%B8%E5%9C%8B%E9%98%B2%E9%83%A8%E5%85%83%E6%97%A6%E7%99%BC-%E5%9B%9E%E5%AE%B6-%E5%BD%B1%E7%89%87-%E7%9B%B4%E6%8E%A5%E5%9B%9E%E8%A6%86%E5%8F%B0%E8%BB%8D-%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%8D%E5%8F%AF%E5%88%86%E5%89%B2%E9%A0%98%E5%9C%9F",
+    "timestamp": "2027-01-02T12:44:31.910Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "崔錦棠車禍後左手韌帶斷九成　完成修復手術打石膏自嘲變Iron Man",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261229/1214609569318178816796843.jpeg/8lpXgQE7lKV80KmCFiUepZ4ddsmcqJP8gIKARaqCgEU?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428245/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E5%86%8D%E6%9C%892%E5%A5%B37%E7%94%B7%E6%B6%89%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E7%AD%89%E7%BD%AA%E6%8F%90%E5%A0%82-2-12%E5%86%8D%E6%8F%90%E8%A8%8A",
     "timestamp": "2027-01-02T06:51:45.309Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "林超英憂愈來愈熱︰回望2026年「驚心動魄」　持續升溫恐大難臨頭",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216019184106868736056284.jpeg/oq2Idkm2wx1xfGvoNXbEOPwlR_9G1Jsgi-Sj1a7ko9U?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428230/%E6%9E%97%E8%B6%85%E8%8B%B1%E6%86%82%E6%84%88%E4%BE%86%E6%84%88%E7%86%B1-%E5%9B%9E%E6%9C%9B2026%E5%B9%B4-%E9%A9%9A%E5%BF%83%E5%8B%95%E9%AD%84-%E6%8C%81%E7%BA%8C%E5%8D%87%E6%BA%AB%E6%81%90%E5%A4%A7%E9%9B%A3%E8%87%A8%E9%A0%AD",
-    "timestamp": "2027-01-02T06:23:59.179Z",
     "strategy": ".content-card__main"
   }
 ];
