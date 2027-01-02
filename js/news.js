@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T00:54:14.262Z
+// Last updated: 2027-01-02T01:19:26.569Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "詐騙｜反詐騙協調中心也遭偽冒　警方呼籲提防　勿點擊相關超連結",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215957788052688896780593.png/l3-dK_cz7DG7zQvrToGl9tbSGER-NBpR_Y49H_2OPR8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428186/%E8%A9%90%E9%A8%99-%E5%8F%8D%E8%A9%90%E9%A8%99%E5%8D%94%E8%AA%BF%E4%B8%AD%E5%BF%83%E4%B9%9F%E9%81%AD%E5%81%BD%E5%86%92-%E8%AD%A6%E6%96%B9%E5%91%BC%E7%B1%B2%E6%8F%90%E9%98%B2-%E5%8B%BF%E9%BB%9E%E6%93%8A%E7%9B%B8%E9%97%9C%E8%B6%85%E9%80%A3%E7%B5%90",
+    "timestamp": "2027-01-02T01:19:26.569Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "俄烏新年停火結束　雙方曾互控違反停火規定逾4000次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
     "timestamp": "2027-01-01T18:45:25.739Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "叱咤2026｜moon tang對自己台上失聲感可惜：我前幾日都失聲",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215852338237935616605941.jpeg/JMID3pKr-4dhKs8tXghq6Gx7rTLjUF_Hcgzl73IM5e8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428144/%E5%8F%B1%E5%92%A42026-moon-tang%E5%B0%8D%E8%87%AA%E5%B7%B1%E5%8F%B0%E4%B8%8A%E5%A4%B1%E8%81%B2%E6%84%9F%E5%8F%AF%E6%83%9C-%E6%88%91%E5%89%8D%E5%B9%BE%E6%97%A5%E9%83%BD%E5%A4%B1%E8%81%B2",
-    "timestamp": "2027-01-01T18:20:27.157Z",
     "strategy": ".content-card__main"
   }
 ];
