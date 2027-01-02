@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T12:22:00.031Z
+// Last updated: 2027-01-02T12:33:53.525Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "崔錦棠車禍後左手韌帶斷九成　完成修復手術打石膏自嘲變Iron Man",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216080102857641984503742.jpeg/AUmj1hfslMH6wrFMzhL5IeHwfm3yeDoq-xPGKfsTxik?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428275/%E5%B4%94%E9%8C%A6%E6%A3%A0%E8%BB%8A%E7%A6%8D%E5%BE%8C%E5%B7%A6%E6%89%8B%E9%9F%8C%E5%B8%B6%E6%96%B7%E4%B9%9D%E6%88%90-%E5%AE%8C%E6%88%90%E4%BF%AE%E5%BE%A9%E6%89%8B%E8%A1%93%E6%89%93%E7%9F%B3%E8%86%8F%E8%87%AA%E5%98%B2%E8%AE%8Airon-man",
+    "timestamp": "2027-01-02T12:33:53.525Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "崔錦棠車禍後左手韌帶斷九成　完成修復手術打石膏自嘲變Iron Man",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216019184106868736056284.jpeg/oq2Idkm2wx1xfGvoNXbEOPwlR_9G1Jsgi-Sj1a7ko9U?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428230/%E6%9E%97%E8%B6%85%E8%8B%B1%E6%86%82%E6%84%88%E4%BE%86%E6%84%88%E7%86%B1-%E5%9B%9E%E6%9C%9B2026%E5%B9%B4-%E9%A9%9A%E5%BF%83%E5%8B%95%E9%AD%84-%E6%8C%81%E7%BA%8C%E5%8D%87%E6%BA%AB%E6%81%90%E5%A4%A7%E9%9B%A3%E8%87%A8%E9%A0%AD",
     "timestamp": "2027-01-02T06:23:59.179Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "有片｜杭州少女跨年夜穿Lolita遭警要求換裝　正義大叔嗆：犯法？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216028892582645760689370.jpeg/5ov8OBnhkAkMVLU9qlz0ZEApVwQ7-MWCshDmobIQ5qE?v=w1920",
-    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60428231/%E6%9C%89%E7%89%87-%E6%9D%AD%E5%B7%9E%E5%B0%91%E5%A5%B3%E8%B7%A8%E5%B9%B4%E5%A4%9C%E7%A9%BFlolita%E9%81%AD%E8%AD%A6%E8%A6%81%E6%B1%82%E6%8F%9B%E8%A3%9D-%E6%AD%A3%E7%BE%A9%E5%A4%A7%E5%8F%94%E5%97%86-%E7%8A%AF%E6%B3%95",
-    "timestamp": "2027-01-02T05:59:05.836Z",
     "strategy": ".content-card__main"
   }
 ];
