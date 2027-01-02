@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T01:19:26.569Z
+// Last updated: 2027-01-02T02:21:54.034Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "你看不到的叱咤｜湯令山同Ｍoon零尷尬　VIVA枱下開餐極「貼地」",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215936740506734592021643.jpeg/X5aT_SouCr1OYs1TwID1tBB2n0ZIkkKmiXhRUol4UVI?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428177/%E4%BD%A0%E7%9C%8B%E4%B8%8D%E5%88%B0%E7%9A%84%E5%8F%B1%E5%92%A4-%E6%B9%AF%E4%BB%A4%E5%B1%B1%E5%90%8C%EF%BD%8Doon%E9%9B%B6%E5%B0%B7%E5%B0%AC-viva%E6%9E%B1%E4%B8%8B%E9%96%8B%E9%A4%90%E6%A5%B5-%E8%B2%BC%E5%9C%B0",
+    "timestamp": "2027-01-02T02:21:54.034Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "詐騙｜反詐騙協調中心也遭偽冒　警方呼籲提防　勿點擊相關超連結",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
     "timestamp": "2027-01-01T18:58:57.295Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
-    "timestamp": "2027-01-01T18:45:25.739Z",
     "strategy": ".content-card__main"
   }
 ];
