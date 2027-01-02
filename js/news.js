@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T13:17:48.026Z
+// Last updated: 2027-01-02T13:29:42.849Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "六合彩結果｜今期1.2頭獎$1.28億即時攪珠｜中獎號碼+派彩獎金",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428294/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F1-2%E9%A0%AD%E7%8D%8E-1-28%E5%84%84%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
+    "timestamp": "2027-01-02T13:29:42.849Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期1.2頭獎$1.28億即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20231201/807245415001886720269537.jpeg/cZNq9ULXFq0GmjZlfQ-a__8PFYXuVMuL1aEKu9WhCrs?v=w1920r16_9",
     "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60428259/%E4%B8%AD%E5%9C%8B%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E9%9B%86%E5%9C%98%E7%9A%84%E4%B8%BB%E8%A6%81%E5%A2%83%E5%85%A7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E7%94%A2",
     "timestamp": "2027-01-02T07:58:51.647Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "霸王餐？港人北上食日本菜　掃碼付款疑出蠱惑　店員倒貼人工買單",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216052350230204416162950.png/Ecy9mb0wuD4LTvBINh08tHf0c4mo8e-i_TAKKv0wCio?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428114/%E9%9C%B8%E7%8E%8B%E9%A4%90-%E6%B8%AF%E4%BA%BA%E5%8C%97%E4%B8%8A%E9%A3%9F%E6%97%A5%E6%9C%AC%E8%8F%9C-%E6%8E%83%E7%A2%BC%E4%BB%98%E6%AC%BE%E7%96%91%E5%87%BA%E8%A0%B1%E6%83%91-%E5%BA%97%E5%93%A1%E5%80%92%E8%B2%BC%E4%BA%BA%E5%B7%A5%E8%B2%B7%E5%96%AE",
-    "timestamp": "2027-01-02T07:29:48.152Z",
     "strategy": ".content-card__main"
   }
 ];
