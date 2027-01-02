@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T09:29:27.991Z
+// Last updated: 2027-01-02T09:58:53.408Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "青衣水泥廠揚粉塵｜環保署：運送船壞閥門洩水泥　空氣質素無異常",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215939230035873792250874.jpeg/FRR7VIo5KtzOnOmKx0tgpvUKYCxsA7xSOPNB5jjzQeY",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428285/%E9%9D%92%E8%A1%A3%E6%B0%B4%E6%B3%A5%E5%BB%A0%E6%8F%9A%E7%B2%89%E5%A1%B5-%E7%92%B0%E4%BF%9D%E7%BD%B2-%E9%81%8B%E9%80%81%E8%88%B9%E5%A3%9E%E9%96%A5%E9%96%80%E6%B4%A9%E6%B0%B4%E6%B3%A5-%E7%A9%BA%E6%B0%A3%E8%B3%AA%E7%B4%A0%E7%84%A1%E7%95%B0%E5%B8%B8",
+    "timestamp": "2027-01-02T09:58:53.408Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "內地客來港跨年慳酒店錢　瞓街凍醒：有點浪漫　網民問何不返深圳",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213927872599691264631850.jpeg/YbsVtAW5-oGe5BWgXEBa7XECf91YgsyP_WjFH9hoxR8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428193/%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4-%E5%B0%96%E6%B2%99%E5%92%80%E9%8A%85%E9%91%BC%E7%81%A3%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E9%80%BE%E4%B9%9D%E6%88%90-%E6%A5%AD%E7%95%8C%E5%BD%A2%E5%AE%B9%E5%BE%88%E4%B9%85%E6%9C%AA%E5%A6%82%E6%AD%A4%E6%97%BA%E9%81%8E",
     "timestamp": "2027-01-02T03:20:32.376Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美以空襲伊朗　特朗普批准動用「炸彈之母」　屬近十年首次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/521567/org/b5eaff99614ec78a5215a6a37966c42c.JPG/JM-ZK5mf3ClliFvXx_aRpuh3kYLrMdlUWJ5dnVieXZ0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428189/%E7%BE%8E%E4%BB%A5%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E5%8B%95%E7%94%A8-%E7%82%B8%E5%BD%88%E4%B9%8B%E6%AF%8D-%E5%B1%AC%E8%BF%91%E5%8D%81%E5%B9%B4%E9%A6%96%E6%AC%A1",
-    "timestamp": "2027-01-02T02:59:03.142Z",
     "strategy": ".content-card__main"
   }
 ];
