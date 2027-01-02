@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T13:29:42.849Z
+// Last updated: 2027-01-02T13:44:40.203Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "叱咤2026｜MC張天賦疑寸Ian陳卓賢：我folder入面冇幾百隻demo",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216002719525900288201945.jpeg/HeKfzpnguN7DVJV7uV2lKwuqmY5q1MqKWlO1yVpTtck",
+    "url": "https://www.hk01.com/01TV/60428211/%E5%8F%B1%E5%92%A42026-mc%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%96%91%E5%AF%B8ian%E9%99%B3%E5%8D%93%E8%B3%A2-%E6%88%91folder%E5%85%A5%E9%9D%A2%E5%86%87%E5%B9%BE%E7%99%BE%E9%9A%BBdemo",
+    "timestamp": "2027-01-02T13:44:40.203Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "六合彩結果｜今期1.2頭獎$1.28億即時攪珠｜中獎號碼+派彩獎金",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216065121596477440812640.jpeg/RmdLcHNSY_Cd5hGkD_PRpT9fox0rnr_F6zOHmuszh5o?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428262/%E7%BE%8E%E5%9C%8B%E9%A7%90%E4%BC%8A%E6%8B%89%E5%85%8B%E5%A4%A7%E4%BD%BF%E9%A4%A8%E9%81%AD5%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%93%8A-%E4%BD%BF%E9%A4%A8%E9%99%84%E8%BF%91%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
     "timestamp": "2027-01-02T08:31:10.324Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "中國法院裁定恒大集團的主要境內子公司破產",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20231201/807245415001886720269537.jpeg/cZNq9ULXFq0GmjZlfQ-a__8PFYXuVMuL1aEKu9WhCrs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60428259/%E4%B8%AD%E5%9C%8B%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E9%9B%86%E5%9C%98%E7%9A%84%E4%B8%BB%E8%A6%81%E5%A2%83%E5%85%A7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E7%94%A2",
-    "timestamp": "2027-01-02T07:58:51.647Z",
     "strategy": ".content-card__main"
   }
 ];
