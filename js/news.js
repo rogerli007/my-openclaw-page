@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T02:21:54.034Z
+// Last updated: 2027-01-02T02:34:08.996Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "特朗普指控伊朗策劃謀殺美方官員　民主黨誓言下周上台推立法終戰",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215971721014677504046827.jpeg/ZzH-Xz7gbU35NpPOmyverFshw7EpmncVMJf2kDCX9pA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428187/%E7%89%B9%E6%9C%97%E6%99%AE%E6%8C%87%E6%8E%A7%E4%BC%8A%E6%9C%97%E7%AD%96%E5%8A%83%E8%AC%80%E6%AE%BA%E7%BE%8E%E6%96%B9%E5%AE%98%E5%93%A1-%E6%B0%91%E4%B8%BB%E9%BB%A8%E8%AA%93%E8%A8%80%E4%B8%8B%E5%91%A8%E4%B8%8A%E5%8F%B0%E6%8E%A8%E7%AB%8B%E6%B3%95%E7%B5%82%E6%88%B0",
+    "timestamp": "2027-01-02T02:34:08.996Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "你看不到的叱咤｜湯令山同Ｍoon零尷尬　VIVA枱下開餐極「貼地」",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
     "timestamp": "2027-01-01T19:17:25.827Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
-    "timestamp": "2027-01-01T18:58:57.295Z",
     "strategy": ".content-card__main"
   }
 ];
