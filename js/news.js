@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T18:20:07.514Z
+// Last updated: 2027-01-02T18:44:54.874Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "周家怡因郭富城愛上跳舞：追演唱會兼拍戲見偶像緊張",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270101/1215631907841118208083714.jpeg/qFexL99U9NHSXTucBCrSCHx-3iRu4dBplG-pbJRvqWw",
+    "url": "https://www.hk01.com/01TV/60427983/%E5%91%A8%E5%AE%B6%E6%80%A1%E5%9B%A0%E9%83%AD%E5%AF%8C%E5%9F%8E%E6%84%9B%E4%B8%8A%E8%B7%B3%E8%88%9E-%E8%BF%BD%E6%BC%94%E5%94%B1%E6%9C%83%E5%85%BC%E6%8B%8D%E6%88%B2%E8%A6%8B%E5%81%B6%E5%83%8F%E7%B7%8A%E5%BC%B5",
+    "timestamp": "2027-01-02T18:44:54.874Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周家怡因郭富城愛上跳舞：追演唱會兼拍戲見偶像緊張",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216080102857641984503742.jpeg/AUmj1hfslMH6wrFMzhL5IeHwfm3yeDoq-xPGKfsTxik?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428275/%E5%B4%94%E9%8C%A6%E6%A3%A0%E8%BB%8A%E7%A6%8D%E5%BE%8C%E5%B7%A6%E6%89%8B%E9%9F%8C%E5%B8%B6%E6%96%B7%E4%B9%9D%E6%88%90-%E5%AE%8C%E6%88%90%E4%BF%AE%E5%BE%A9%E6%89%8B%E8%A1%93%E6%89%93%E7%9F%B3%E8%86%8F%E8%87%AA%E5%98%B2%E8%AE%8Airon-man",
     "timestamp": "2027-01-02T12:33:53.525Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "崔錦棠車禍後左手韌帶斷九成　完成修復手術打石膏自嘲變Iron Man",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216080102857641984503742.jpeg/AUmj1hfslMH6wrFMzhL5IeHwfm3yeDoq-xPGKfsTxik?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428275/%E5%B4%94%E9%8C%A6%E6%A3%A0%E8%BB%8A%E7%A6%8D%E5%BE%8C%E5%B7%A6%E6%89%8B%E9%9F%8C%E5%B8%B6%E6%96%B7%E4%B9%9D%E6%88%90-%E5%AE%8C%E6%88%90%E4%BF%AE%E5%BE%A9%E6%89%8B%E8%A1%93%E6%89%93%E7%9F%B3%E8%86%8F%E8%87%AA%E5%98%B2%E8%AE%8Airon-man",
-    "timestamp": "2027-01-02T12:22:00.031Z",
     "strategy": ".content-card__main"
   }
 ];
