@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T04:59:04.103Z
+// Last updated: 2027-01-02T05:18:51.673Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "回歸30周年｜陳國基：辦系列活動展示璀璨前景    施政聚焦五方向",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208924716006379520049185.png/WQ-ZFWeUt-VlBPKo0RVsvfpCR93L3TgAKmTzYipk82I?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60428217/%E5%9B%9E%E6%AD%B830%E5%91%A8%E5%B9%B4-%E9%99%B3%E5%9C%8B%E5%9F%BA-%E8%BE%A6%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%E5%B1%95%E7%A4%BA%E7%92%80%E7%92%A8%E5%89%8D%E6%99%AF-%E6%96%BD%E6%94%BF%E8%81%9A%E7%84%A6%E4%BA%94%E6%96%B9%E5%90%91",
+    "timestamp": "2027-01-02T05:18:51.673Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "將軍澳環保大道3部泥頭車「串燒」相撞　1人被困",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212306953426964480792314.jpeg/-HrKj0LluX589NU8KImezP8Brh-lJDomo4YATKOGAEw?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428167/%E7%BE%8E%E5%AA%92-%E7%BE%8E%E4%BB%A5%E9%A0%98%E8%A2%96%E9%80%9A%E8%A9%B1%E5%95%86%E4%BC%8A%E6%9C%97%E5%95%8F%E9%A1%8C-%E5%80%98%E8%8F%AF%E5%BA%9C%E7%99%BC%E5%8B%95%E6%96%B0%E8%BC%AA%E6%89%93%E6%93%8A-%E4%BB%A5%E6%96%B9%E6%96%99%E5%8A%A0%E5%85%A5",
     "timestamp": "2027-01-01T21:58:59.230Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214277532434567168278305.jpeg/YlLIX1Yqx650OKrEPtoPlnVP8SrFD8e_EgSfMxIEnzM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428166/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%AE%89%E6%B3%B0%E9%82%A853%E6%AD%B2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%AD%89%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2027-01-01T21:39:23.031Z",
     "strategy": ".content-card__main"
   }
 ];
