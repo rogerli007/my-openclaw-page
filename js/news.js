@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T08:31:10.324Z
+// Last updated: 2027-01-02T08:44:56.757Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "有片｜倫敦跨年手機被盜！華女憑定位花壇挖土　竟掘出4部被盜機",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216068012721836032369570.jpeg/VfP5phUW0Pl4T-b85Vc1B-E_5WUgeBDNcwXqhHMF6oQ?v=w1920",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428266/%E6%9C%89%E7%89%87-%E5%80%AB%E6%95%A6%E8%B7%A8%E5%B9%B4%E6%89%8B%E6%A9%9F%E8%A2%AB%E7%9B%9C-%E8%8F%AF%E5%A5%B3%E6%86%91%E5%AE%9A%E4%BD%8D%E8%8A%B1%E5%A3%87%E6%8C%96%E5%9C%9F-%E7%AB%9F%E6%8E%98%E5%87%BA4%E9%83%A8%E8%A2%AB%E7%9B%9C%E6%A9%9F",
+    "timestamp": "2027-01-02T08:44:56.757Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美國駐伊拉克大使館遭5無人機襲擊　使館附近冒煙｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215971721014677504046827.jpeg/ZzH-Xz7gbU35NpPOmyverFshw7EpmncVMJf2kDCX9pA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428187/%E7%89%B9%E6%9C%97%E6%99%AE%E6%8C%87%E6%8E%A7%E4%BC%8A%E6%9C%97%E7%AD%96%E5%8A%83%E8%AC%80%E6%AE%BA%E7%BE%8E%E6%96%B9%E5%AE%98%E5%93%A1-%E6%B0%91%E4%B8%BB%E9%BB%A8%E8%AA%93%E8%A8%80%E4%B8%8B%E5%91%A8%E4%B8%8A%E5%8F%B0%E6%8E%A8%E7%AB%8B%E6%B3%95%E7%B5%82%E6%88%B0",
     "timestamp": "2027-01-02T02:34:08.996Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "你看不到的叱咤｜湯令山同Ｍoon零尷尬　VIVA枱下開餐極「貼地」",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215936740506734592021643.jpeg/X5aT_SouCr1OYs1TwID1tBB2n0ZIkkKmiXhRUol4UVI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428177/%E4%BD%A0%E7%9C%8B%E4%B8%8D%E5%88%B0%E7%9A%84%E5%8F%B1%E5%92%A4-%E6%B9%AF%E4%BB%A4%E5%B1%B1%E5%90%8C%EF%BD%8Doon%E9%9B%B6%E5%B0%B7%E5%B0%AC-viva%E6%9E%B1%E4%B8%8B%E9%96%8B%E9%A4%90%E6%A5%B5-%E8%B2%BC%E5%9C%B0",
-    "timestamp": "2027-01-02T02:21:54.034Z",
     "strategy": ".content-card__main"
   }
 ];
