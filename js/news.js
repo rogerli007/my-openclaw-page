@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T00:32:28.961Z
+// Last updated: 2027-01-02T00:54:14.262Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "俄烏新年停火結束　雙方曾互控違反停火規定逾4000次",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215919613682913280097324.jpeg/pF_1xVOp-9ykGXHvYYoqYl85jwKwkKjHlz-Ge5c_hns?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428169/%E4%BF%84%E7%83%8F%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E7%B5%90%E6%9D%9F-%E9%9B%99%E6%96%B9%E6%9B%BE%E4%BA%92%E6%8E%A7%E9%81%95%E5%8F%8D%E5%81%9C%E7%81%AB%E8%A6%8F%E5%AE%9A%E9%80%BE4000%E6%AC%A1",
+    "timestamp": "2027-01-02T00:54:14.262Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "郭富城啟德首演｜斥8千萬打造三大舞台　103米跑道50舞者能量伸延",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215852338237935616605941.jpeg/JMID3pKr-4dhKs8tXghq6Gx7rTLjUF_Hcgzl73IM5e8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428144/%E5%8F%B1%E5%92%A42026-moon-tang%E5%B0%8D%E8%87%AA%E5%B7%B1%E5%8F%B0%E4%B8%8A%E5%A4%B1%E8%81%B2%E6%84%9F%E5%8F%AF%E6%83%9C-%E6%88%91%E5%89%8D%E5%B9%BE%E6%97%A5%E9%83%BD%E5%A4%B1%E8%81%B2",
     "timestamp": "2027-01-01T18:20:27.157Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國情報機構：古巴從2023年起研發無人機　高度依賴中俄提供支援",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215843997289811968534617.jpeg/BBOdC0AJp7EF3GCuCioYn0UOgXENPj4ih6khqYepIak?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428152/%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E6%A9%9F%E6%A7%8B-%E5%8F%A4%E5%B7%B4%E5%BE%9E2023%E5%B9%B4%E8%B5%B7%E7%A0%94%E7%99%BC%E7%84%A1%E4%BA%BA%E6%A9%9F-%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B3%B4%E4%B8%AD%E4%BF%84%E6%8F%90%E4%BE%9B%E6%94%AF%E6%8F%B4",
-    "timestamp": "2027-01-01T17:44:40.942Z",
     "strategy": ".content-card__main"
   }
 ];
