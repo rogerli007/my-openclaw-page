@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T05:29:43.150Z
+// Last updated: 2027-01-02T05:45:15.451Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "網紅開｢女神課｣疑呃錢稱：年收5百萬內是窮人、親一下會傳染窮病",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216020885287211008073981.png/r1CzGUMpNmAVvAFiPySJP_Q6X851bzFusEYz-bBGM_k?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60428224/%E7%B6%B2%E7%B4%85%E9%96%8B-%E5%A5%B3%E7%A5%9E%E8%AA%B2-%E7%96%91%E5%91%83%E9%8C%A2%E7%A8%B1-%E5%B9%B4%E6%94%B65%E7%99%BE%E8%90%AC%E5%85%A7%E6%98%AF%E7%AA%AE%E4%BA%BA-%E8%A6%AA%E4%B8%80%E4%B8%8B%E6%9C%83%E5%82%B3%E6%9F%93%E7%AA%AE%E7%97%85",
+    "timestamp": "2027-01-02T05:45:15.451Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美以聯手襲伊朗　中國呼籲駐伊朗及以色列公民加強警惕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215909500825899008306457.jpeg/EZ0BHUwhRVv1v3rla6FE7pNvjuEre8jNIupgTwjqYE8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428164/%E5%A4%A9%E6%B0%A3-%E5%85%83%E6%97%A6%E7%BF%8C%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E14%E5%BA%A6-%E6%96%B0%E7%95%8C%E6%99%AE%E9%81%8D%E5%AF%92%E5%86%B7-%E4%B8%8B%E5%91%A8%E5%9B%9B%E4%BA%94%E4%BD%8E%E8%A6%8B11%E5%BA%A6",
     "timestamp": "2027-01-01T22:44:53.161Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "天氣｜元旦翌日市區最低14度　新界普遍寒冷　下周四五低見11度",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215909500825899008306457.jpeg/EZ0BHUwhRVv1v3rla6FE7pNvjuEre8jNIupgTwjqYE8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428164/%E5%A4%A9%E6%B0%A3-%E5%85%83%E6%97%A6%E7%BF%8C%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E14%E5%BA%A6-%E6%96%B0%E7%95%8C%E6%99%AE%E9%81%8D%E5%AF%92%E5%86%B7-%E4%B8%8B%E5%91%A8%E5%9B%9B%E4%BA%94%E4%BD%8E%E8%A6%8B11%E5%BA%A6",
-    "timestamp": "2027-01-01T22:18:11.061Z",
     "strategy": ".content-card__main"
   }
 ];
