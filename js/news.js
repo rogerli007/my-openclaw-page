@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T05:18:51.673Z
+// Last updated: 2027-01-02T05:29:43.150Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美以聯手襲伊朗　中國呼籲駐伊朗及以色列公民加強警惕",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215930597881417728740892.jpeg/d8KdyJhckaICiXu9OFX9qw1FHFw0kVwzyN2bUMjdm1A?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428227/%E7%BE%8E%E4%BB%A5%E8%81%AF%E6%89%8B%E8%A5%B2%E4%BC%8A%E6%9C%97-%E4%B8%AD%E5%9C%8B%E5%91%BC%E7%B1%B2%E9%A7%90%E4%BC%8A%E6%9C%97%E5%8F%8A%E4%BB%A5%E8%89%B2%E5%88%97%E5%85%AC%E6%B0%91%E5%8A%A0%E5%BC%B7%E8%AD%A6%E6%83%95",
+    "timestamp": "2027-01-02T05:29:43.150Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "回歸30周年｜陳國基：辦系列活動展示璀璨前景    施政聚焦五方向",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215909500825899008306457.jpeg/EZ0BHUwhRVv1v3rla6FE7pNvjuEre8jNIupgTwjqYE8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60428164/%E5%A4%A9%E6%B0%A3-%E5%85%83%E6%97%A6%E7%BF%8C%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E14%E5%BA%A6-%E6%96%B0%E7%95%8C%E6%99%AE%E9%81%8D%E5%AF%92%E5%86%B7-%E4%B8%8B%E5%91%A8%E5%9B%9B%E4%BA%94%E4%BD%8E%E8%A6%8B11%E5%BA%A6",
     "timestamp": "2027-01-01T22:18:11.061Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美媒：美以領袖通話商伊朗問題　倘華府發動新輪打擊　以方料加入",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261223/1212306953426964480792314.jpeg/-HrKj0LluX589NU8KImezP8Brh-lJDomo4YATKOGAEw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428167/%E7%BE%8E%E5%AA%92-%E7%BE%8E%E4%BB%A5%E9%A0%98%E8%A2%96%E9%80%9A%E8%A9%B1%E5%95%86%E4%BC%8A%E6%9C%97%E5%95%8F%E9%A1%8C-%E5%80%98%E8%8F%AF%E5%BA%9C%E7%99%BC%E5%8B%95%E6%96%B0%E8%BC%AA%E6%89%93%E6%93%8A-%E4%BB%A5%E6%96%B9%E6%96%99%E5%8A%A0%E5%85%A5",
-    "timestamp": "2027-01-01T21:58:59.230Z",
     "strategy": ".content-card__main"
   }
 ];
