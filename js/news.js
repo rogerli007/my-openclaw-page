@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T11:44:48.001Z
+// Last updated: 2027-01-02T11:58:56.758Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "開業7年社企厨尊月底結業　46員工恐失業　創辦人冀有企業聘員工",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216118397956263936750639.jpeg/XW3e2doqdvzJprJUFoE459r5dQ7PHTIGdJg3EHSYNxA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428291/%E9%96%8B%E6%A5%AD7%E5%B9%B4%E7%A4%BE%E4%BC%81%E5%8E%A8%E5%B0%8A%E6%9C%88%E5%BA%95%E7%B5%90%E6%A5%AD-46%E5%93%A1%E5%B7%A5%E6%81%90%E5%A4%B1%E6%A5%AD-%E5%89%B5%E8%BE%A6%E4%BA%BA%E5%86%80%E6%9C%89%E4%BC%81%E6%A5%AD%E8%81%98%E5%93%A1%E5%B7%A5",
+    "timestamp": "2027-01-02T11:58:56.758Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜66歲賓尼迪斯驚喜回歸　接掌榜尾葉士域治爭護級",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216020885287211008073981.png/r1CzGUMpNmAVvAFiPySJP_Q6X851bzFusEYz-bBGM_k?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60428224/%E7%B6%B2%E7%B4%85%E9%96%8B-%E5%A5%B3%E7%A5%9E%E8%AA%B2-%E7%96%91%E5%91%83%E9%8C%A2%E7%A8%B1-%E5%B9%B4%E6%94%B65%E7%99%BE%E8%90%AC%E5%85%A7%E6%98%AF%E7%AA%AE%E4%BA%BA-%E8%A6%AA%E4%B8%80%E4%B8%8B%E6%9C%83%E5%82%B3%E6%9F%93%E7%AA%AE%E7%97%85",
     "timestamp": "2027-01-02T05:45:15.451Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美以聯手襲伊朗　中國呼籲駐伊朗及以色列公民加強警惕",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215930597881417728740892.jpeg/d8KdyJhckaICiXu9OFX9qw1FHFw0kVwzyN2bUMjdm1A?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428227/%E7%BE%8E%E4%BB%A5%E8%81%AF%E6%89%8B%E8%A5%B2%E4%BC%8A%E6%9C%97-%E4%B8%AD%E5%9C%8B%E5%91%BC%E7%B1%B2%E9%A7%90%E4%BC%8A%E6%9C%97%E5%8F%8A%E4%BB%A5%E8%89%B2%E5%88%97%E5%85%AC%E6%B0%91%E5%8A%A0%E5%BC%B7%E8%AD%A6%E6%83%95",
-    "timestamp": "2027-01-02T05:29:43.150Z",
     "strategy": ".content-card__main"
   }
 ];
