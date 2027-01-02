@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T10:58:52.502Z
+// Last updated: 2027-01-02T11:17:24.663Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "日本暴雪肆虐　北海道有積雪1.5米堵塞民眾家門　48航班取消",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216100471479996416102736.jpeg/C8eetGffODggT6fjFlKyP9UwjZsufr3DWAfPVFgHz1Q?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428292/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%82%86%E8%99%90-%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%89%E7%A9%8D%E9%9B%AA1-5%E7%B1%B3%E5%A0%B5%E5%A1%9E%E6%B0%91%E7%9C%BE%E5%AE%B6%E9%96%80-48%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88",
+    "timestamp": "2027-01-02T11:17:24.663Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "1.28億新年金多寶六合彩｜今晚9時半攪珠　即看五大最旺號碼",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216012573460140032684035.jpeg/T0hxDNzmtdHZC39Tq79Qx3RPlip2NkpUb6mfAG-pnwA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428220/%E5%B0%87%E8%BB%8D%E6%BE%B3%E7%92%B0%E4%BF%9D%E5%A4%A7%E9%81%933%E9%83%A8%E6%B3%A5%E9%A0%AD%E8%BB%8A-%E4%B8%B2%E7%87%92-%E7%9B%B8%E6%92%9E-1%E4%BA%BA%E8%A2%AB%E5%9B%B0",
     "timestamp": "2027-01-02T04:59:04.103Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "巴士1.3加價｜陳美寶：准加價決定從來不容易　鼓勵推出更多優惠",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215998472872792064023487.jpeg/FrKFFzbbN1qcN1IAJbG5zHrpYOYqxghy_XBtrP1wbaw?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428208/%E5%B7%B4%E5%A3%AB1-3%E5%8A%A0%E5%83%B9-%E9%99%B3%E7%BE%8E%E5%AF%B6-%E5%87%86%E5%8A%A0%E5%83%B9%E6%B1%BA%E5%AE%9A%E5%BE%9E%E4%BE%86%E4%B8%8D%E5%AE%B9%E6%98%93-%E9%BC%93%E5%8B%B5%E6%8E%A8%E5%87%BA%E6%9B%B4%E5%A4%9A%E5%84%AA%E6%83%A0",
-    "timestamp": "2027-01-02T04:45:10.893Z",
     "strategy": ".content-card__main"
   }
 ];
