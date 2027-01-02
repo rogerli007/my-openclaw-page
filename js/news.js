@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T17:29:27.003Z
+// Last updated: 2027-01-02T17:44:29.231Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜阿仙奴2:0輕取葉士域治　利物浦2:1反勝高雲地利",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270103/1216197547211624448258701.jpeg/PTnMWrtQT8uICpeqbv8uXNj5oTyTqME83XGgfd1xoH0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60428343/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B42-0%E8%BC%95%E5%8F%96%E8%91%89%E5%A3%AB%E5%9F%9F%E6%B2%BB-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E5%8F%8D%E5%8B%9D%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9",
+    "timestamp": "2027-01-02T17:44:29.231Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "英超｜阿仙奴2:0輕取葉士域治　利物浦2:1反勝高雲地利",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216118397956263936750639.jpeg/XW3e2doqdvzJprJUFoE459r5dQ7PHTIGdJg3EHSYNxA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428291/%E9%96%8B%E6%A5%AD7%E5%B9%B4%E7%A4%BE%E4%BC%81%E5%8E%A8%E5%B0%8A%E6%9C%88%E5%BA%95%E7%B5%90%E6%A5%AD-46%E5%93%A1%E5%B7%A5%E6%81%90%E5%A4%B1%E6%A5%AD-%E5%89%B5%E8%BE%A6%E4%BA%BA%E5%86%80%E6%9C%89%E4%BC%81%E6%A5%AD%E8%81%98%E5%93%A1%E5%B7%A5",
     "timestamp": "2027-01-02T11:58:56.758Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "英超｜66歲賓尼迪斯驚喜回歸　接掌榜尾葉士域治爭護級",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216115683788591104486503.jpeg/q5T6JWfrs9uDGIVS7jR6dJqavACUYMHHz-tfPs_rXz4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60428311/%E8%8B%B1%E8%B6%85-66%E6%AD%B2%E8%B3%93%E5%B0%BC%E8%BF%AA%E6%96%AF%E9%A9%9A%E5%96%9C%E5%9B%9E%E6%AD%B8-%E6%8E%A5%E6%8E%8C%E6%A6%9C%E5%B0%BE%E8%91%89%E5%A3%AB%E5%9F%9F%E6%B2%BB%E7%88%AD%E8%AD%B7%E7%B4%9A",
-    "timestamp": "2027-01-02T11:44:48.001Z",
     "strategy": ".content-card__main"
   }
 ];
