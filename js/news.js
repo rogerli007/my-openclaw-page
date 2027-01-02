@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T06:51:45.309Z
+// Last updated: 2027-01-02T07:18:45.897Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "Moon Tang後台吸霧化器落淚片曝光　叱咤失聲認失職：發唔出聲",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216043046613815296306874.png/x-B8dVFvjdM6Oc5AR96Wy_dDR5gIlKE7NtEDnjbRA54?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428248/moon-tang%E5%BE%8C%E5%8F%B0%E5%90%B8%E9%9C%A7%E5%8C%96%E5%99%A8%E8%90%BD%E6%B7%9A%E7%89%87%E6%9B%9D%E5%85%89-%E5%8F%B1%E5%92%A4%E5%A4%B1%E8%81%B2%E8%AA%8D%E5%A4%B1%E8%81%B7-%E7%99%BC%E5%94%94%E5%87%BA%E8%81%B2",
+    "timestamp": "2027-01-02T07:18:45.897Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "飛鵝山工傷｜再有2女7男涉違反逗留條件等罪提堂　2.12再提訊",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215873203138727936354018.jpeg/ANEqyDARz7vlKpTRUO5CtRi1WpaF4HTJbBYSj2wWEo8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428160/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E9%A6%96%E6%BC%94-%E6%96%A58%E5%8D%83%E8%90%AC%E6%89%93%E9%80%A0%E4%B8%89%E5%A4%A7%E8%88%9E%E5%8F%B0-103%E7%B1%B3%E8%B7%91%E9%81%9350%E8%88%9E%E8%80%85%E8%83%BD%E9%87%8F%E4%BC%B8%E5%BB%B6",
     "timestamp": "2027-01-02T00:32:28.961Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "吃大餐後四肢癱軟以為中風　30歲男血鉀跌至1.8　竟是甲亢併發症",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261224/1212722840390864896067382.jpeg/H1pCrf3cGhkNGCJGgOG3DPsurp1gyY40BsSpnQbEqZ0?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%81%A5%E5%BA%B7Easy/60424973/%E5%90%83%E5%A4%A7%E9%A4%90%E5%BE%8C%E5%9B%9B%E8%82%A2%E7%99%B1%E8%BB%9F%E4%BB%A5%E7%82%BA%E4%B8%AD%E9%A2%A8-30%E6%AD%B2%E7%94%B7%E8%A1%80%E9%89%80%E8%B7%8C%E8%87%B31-8-%E7%AB%9F%E6%98%AF%E7%94%B2%E4%BA%A2%E4%BD%B5%E7%99%BC%E7%97%87",
-    "timestamp": "2027-01-01T23:58:51.408Z",
     "strategy": ".content-card__main"
   }
 ];
