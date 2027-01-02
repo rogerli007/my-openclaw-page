@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T11:29:27.571Z
+// Last updated: 2027-01-02T11:44:48.001Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜66歲賓尼迪斯驚喜回歸　接掌榜尾葉士域治爭護級",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216115683788591104486503.jpeg/q5T6JWfrs9uDGIVS7jR6dJqavACUYMHHz-tfPs_rXz4?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60428311/%E8%8B%B1%E8%B6%85-66%E6%AD%B2%E8%B3%93%E5%B0%BC%E8%BF%AA%E6%96%AF%E9%A9%9A%E5%96%9C%E5%9B%9E%E6%AD%B8-%E6%8E%A5%E6%8E%8C%E6%A6%9C%E5%B0%BE%E8%91%89%E5%A3%AB%E5%9F%9F%E6%B2%BB%E7%88%AD%E8%AD%B7%E7%B4%9A",
+    "timestamp": "2027-01-02T11:44:48.001Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "遊日注意！東京元旦天刮強風　途人寸步難行急避難：以為世界末日",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215930597881417728740892.jpeg/d8KdyJhckaICiXu9OFX9qw1FHFw0kVwzyN2bUMjdm1A?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428227/%E7%BE%8E%E4%BB%A5%E8%81%AF%E6%89%8B%E8%A5%B2%E4%BC%8A%E6%9C%97-%E4%B8%AD%E5%9C%8B%E5%91%BC%E7%B1%B2%E9%A7%90%E4%BC%8A%E6%9C%97%E5%8F%8A%E4%BB%A5%E8%89%B2%E5%88%97%E5%85%AC%E6%B0%91%E5%8A%A0%E5%BC%B7%E8%AD%A6%E6%83%95",
     "timestamp": "2027-01-02T05:29:43.150Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "回歸30周年｜陳國基：辦系列活動展示璀璨前景    施政聚焦五方向",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208924716006379520049185.png/WQ-ZFWeUt-VlBPKo0RVsvfpCR93L3TgAKmTzYipk82I?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60428217/%E5%9B%9E%E6%AD%B830%E5%91%A8%E5%B9%B4-%E9%99%B3%E5%9C%8B%E5%9F%BA-%E8%BE%A6%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%E5%B1%95%E7%A4%BA%E7%92%80%E7%92%A8%E5%89%8D%E6%99%AF-%E6%96%BD%E6%94%BF%E8%81%9A%E7%84%A6%E4%BA%94%E6%96%B9%E5%90%91",
-    "timestamp": "2027-01-02T05:18:51.673Z",
     "strategy": ".content-card__main"
   }
 ];
