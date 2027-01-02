@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T04:45:10.893Z
+// Last updated: 2027-01-02T04:59:04.103Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "將軍澳環保大道3部泥頭車「串燒」相撞　1人被困",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216012573460140032684035.jpeg/T0hxDNzmtdHZC39Tq79Qx3RPlip2NkpUb6mfAG-pnwA?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428220/%E5%B0%87%E8%BB%8D%E6%BE%B3%E7%92%B0%E4%BF%9D%E5%A4%A7%E9%81%933%E9%83%A8%E6%B3%A5%E9%A0%AD%E8%BB%8A-%E4%B8%B2%E7%87%92-%E7%9B%B8%E6%92%9E-1%E4%BA%BA%E8%A2%AB%E5%9B%B0",
+    "timestamp": "2027-01-02T04:59:04.103Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "巴士1.3加價｜陳美寶：准加價決定從來不容易　鼓勵推出更多優惠",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214277532434567168278305.jpeg/YlLIX1Yqx650OKrEPtoPlnVP8SrFD8e_EgSfMxIEnzM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428166/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%AE%89%E6%B3%B0%E9%82%A853%E6%AD%B2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%AD%89%E4%B8%8D%E6%B2%BB",
     "timestamp": "2027-01-01T21:39:23.031Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214277532434567168278305.jpeg/YlLIX1Yqx650OKrEPtoPlnVP8SrFD8e_EgSfMxIEnzM?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428166/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%AE%89%E6%B3%B0%E9%82%A853%E6%AD%B2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%AD%89%E4%B8%8D%E6%B2%BB",
-    "timestamp": "2027-01-01T21:29:20.600Z",
     "strategy": ".content-card__main"
   }
 ];
