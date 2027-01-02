@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T15:58:51.865Z
+// Last updated: 2027-01-02T16:19:00.875Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "林恬兒千字文控訴「被背叛」　何正德曬子女合照：提醒我唔好妥協",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216117361833152512371258.jpeg/WBP8Sc_cVg-JJcFjG26D2WFTUYMiO8BfleVYiZXlWIk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428306/%E6%9E%97%E6%81%AC%E5%85%92%E5%8D%83%E5%AD%97%E6%96%87%E6%8E%A7%E8%A8%B4-%E8%A2%AB%E8%83%8C%E5%8F%9B-%E4%BD%95%E6%AD%A3%E5%BE%B7%E6%9B%AC%E5%AD%90%E5%A5%B3%E5%90%88%E7%85%A7-%E6%8F%90%E9%86%92%E6%88%91%E5%94%94%E5%A5%BD%E5%A6%A5%E5%8D%94",
+    "timestamp": "2027-01-02T16:19:00.875Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "十個學醫的少年｜柯煒林重拾拉小提琴感覺　鄧濤戲中造型似十三姨",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216088660005359616109368.png/UgcY8ZjHEoIfYczLN3tuRUTOGfzojDQPyjs83so7PN4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428286/%E5%89%8D%E6%9D%B1%E5%BC%B5%E5%A5%B3%E7%A5%9E%E5%88%A9%E7%A9%8E%E6%80%A1%E6%AF%94%E5%A0%85%E5%B0%BC%E6%8A%B1%E4%BB%94%E6%B5%B8%E6%BA%AB%E6%B3%89-1%E6%AD%B2%E9%97%9C%E5%B0%91%E7%88%BA%E5%85%A8%E8%A3%B8%E7%96%91%E8%B5%B0%E5%85%89%E6%80%A5%E5%9B%9E%E6%87%89",
     "timestamp": "2027-01-02T10:39:22.737Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "2026彭博富豪榜揭曉！黃仁勳醜聞身家縮水　張一鳴登亞洲首富",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216076329133281280837965.jpeg/TSFexjjSESzoWUQwg2UakAKfJSkVoRwOTgh1wk4IdcI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428280/2026%E5%BD%AD%E5%8D%9A%E5%AF%8C%E8%B1%AA%E6%A6%9C%E6%8F%AD%E6%9B%89-%E9%BB%83%E4%BB%81%E5%8B%B3%E9%86%9C%E8%81%9E%E8%BA%AB%E5%AE%B6%E7%B8%AE%E6%B0%B4-%E5%BC%B5%E4%B8%80%E9%B3%B4%E7%99%BB%E4%BA%9E%E6%B4%B2%E9%A6%96%E5%AF%8C",
-    "timestamp": "2027-01-02T10:29:24.432Z",
     "strategy": ".content-card__main"
   }
 ];
