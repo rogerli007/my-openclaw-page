@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T07:29:48.152Z
+// Last updated: 2027-01-02T07:58:51.647Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "中國法院裁定恒大集團的主要境內子公司破產",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20231201/807245415001886720269537.jpeg/cZNq9ULXFq0GmjZlfQ-a__8PFYXuVMuL1aEKu9WhCrs?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60428259/%E4%B8%AD%E5%9C%8B%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E9%9B%86%E5%9C%98%E7%9A%84%E4%B8%BB%E8%A6%81%E5%A2%83%E5%85%A7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E7%94%A2",
+    "timestamp": "2027-01-02T07:58:51.647Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "霸王餐？港人北上食日本菜　掃碼付款疑出蠱惑　店員倒貼人工買單",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215957788052688896780593.png/l3-dK_cz7DG7zQvrToGl9tbSGER-NBpR_Y49H_2OPR8?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428186/%E8%A9%90%E9%A8%99-%E5%8F%8D%E8%A9%90%E9%A8%99%E5%8D%94%E8%AA%BF%E4%B8%AD%E5%BF%83%E4%B9%9F%E9%81%AD%E5%81%BD%E5%86%92-%E8%AD%A6%E6%96%B9%E5%91%BC%E7%B1%B2%E6%8F%90%E9%98%B2-%E5%8B%BF%E9%BB%9E%E6%93%8A%E7%9B%B8%E9%97%9C%E8%B6%85%E9%80%A3%E7%B5%90",
     "timestamp": "2027-01-02T01:19:26.569Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "俄烏新年停火結束　雙方曾互控違反停火規定逾4000次",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215919613682913280097324.jpeg/pF_1xVOp-9ykGXHvYYoqYl85jwKwkKjHlz-Ge5c_hns?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428169/%E4%BF%84%E7%83%8F%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E7%B5%90%E6%9D%9F-%E9%9B%99%E6%96%B9%E6%9B%BE%E4%BA%92%E6%8E%A7%E9%81%95%E5%8F%8D%E5%81%9C%E7%81%AB%E8%A6%8F%E5%AE%9A%E9%80%BE4000%E6%AC%A1",
-    "timestamp": "2027-01-02T00:54:14.262Z",
     "strategy": ".content-card__main"
   }
 ];
