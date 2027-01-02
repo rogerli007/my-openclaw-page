@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T04:20:25.975Z
+// Last updated: 2027-01-02T04:45:10.893Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "巴士1.3加價｜陳美寶：准加價決定從來不容易　鼓勵推出更多優惠",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215998472872792064023487.jpeg/FrKFFzbbN1qcN1IAJbG5zHrpYOYqxghy_XBtrP1wbaw?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428208/%E5%B7%B4%E5%A3%AB1-3%E5%8A%A0%E5%83%B9-%E9%99%B3%E7%BE%8E%E5%AF%B6-%E5%87%86%E5%8A%A0%E5%83%B9%E6%B1%BA%E5%AE%9A%E5%BE%9E%E4%BE%86%E4%B8%8D%E5%AE%B9%E6%98%93-%E9%BC%93%E5%8B%B5%E6%8E%A8%E5%87%BA%E6%9B%B4%E5%A4%9A%E5%84%AA%E6%83%A0",
+    "timestamp": "2027-01-02T04:45:10.893Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "從選上到發威時間短　「逆勢聚能股」魅力十足｜聶振邦",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261228/1214277532434567168278305.jpeg/YlLIX1Yqx650OKrEPtoPlnVP8SrFD8e_EgSfMxIEnzM?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428166/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%AE%89%E6%B3%B0%E9%82%A853%E6%AD%B2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E8%AD%89%E4%B8%8D%E6%B2%BB",
     "timestamp": "2027-01-01T21:29:20.600Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "泰國男布吉島沙灘放煙花慶新年　引信遲爆上前查看遭炸頭亡｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215890204146012160159730.jpeg/Ka9UpURJXUFv6y53MqlrIO3OxjYHj7yWJadPESWnTxE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428163/%E6%B3%B0%E5%9C%8B%E7%94%B7%E5%B8%83%E5%90%89%E5%B3%B6%E6%B2%99%E7%81%98%E6%94%BE%E7%85%99%E8%8A%B1%E6%85%B6%E6%96%B0%E5%B9%B4-%E5%BC%95%E4%BF%A1%E9%81%B2%E7%88%86%E4%B8%8A%E5%89%8D%E6%9F%A5%E7%9C%8B%E9%81%AD%E7%82%B8%E9%A0%AD%E4%BA%A1-%E6%9C%89%E7%89%87",
-    "timestamp": "2027-01-01T20:58:55.593Z",
     "strategy": ".content-card__main"
   }
 ];
