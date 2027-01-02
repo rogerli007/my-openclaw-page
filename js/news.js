@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T16:58:58.467Z
+// Last updated: 2027-01-02T17:16:52.764Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "大欖隧道3電單車狂飆　車群間穿插　邊駛邊發出巨大響喉聲｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270103/1216197987194114048129786.jpeg/lQ5wHo54yI4bBKEs5Xfwt3vITl3sjx3b2kGMA9pBjAM",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428344/%E5%A4%A7%E6%AC%96%E9%9A%A7%E9%81%933%E9%9B%BB%E5%96%AE%E8%BB%8A%E7%8B%82%E9%A3%86-%E8%BB%8A%E7%BE%A4%E9%96%93%E7%A9%BF%E6%8F%92-%E9%82%8A%E9%A7%9B%E9%82%8A%E7%99%BC%E5%87%BA%E5%B7%A8%E5%A4%A7%E9%9F%BF%E5%96%89%E8%81%B2-%E6%9C%89%E7%89%87",
+    "timestamp": "2027-01-02T17:16:52.764Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "灣仔私家車遇查撞警方鐵騎擬逃走　18歲男司機被截停涉3宗罪被捕",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216095105170018304657129.jpeg/Hsgew9GH7B69XFADdZgb_U_7ZRiPTQYJDqttIQ6rbSE?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428256/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%9D%B1%E4%BA%AC%E5%85%83%E6%97%A6%E5%A4%A9%E5%88%AE%E5%BC%B7%E9%A2%A8-%E9%80%94%E4%BA%BA%E5%AF%B8%E6%AD%A5%E9%9B%A3%E8%A1%8C%E6%80%A5%E9%81%BF%E9%9B%A3-%E4%BB%A5%E7%82%BA%E4%B8%96%E7%95%8C%E6%9C%AB%E6%97%A5",
     "timestamp": "2027-01-02T11:29:27.571Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "日本暴雪肆虐　北海道有積雪1.5米堵塞民眾家門　48航班取消",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216100471479996416102736.jpeg/C8eetGffODggT6fjFlKyP9UwjZsufr3DWAfPVFgHz1Q?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428292/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%AA%E8%82%86%E8%99%90-%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%89%E7%A9%8D%E9%9B%AA1-5%E7%B1%B3%E5%A0%B5%E5%A1%9E%E6%B0%91%E7%9C%BE%E5%AE%B6%E9%96%80-48%E8%88%AA%E7%8F%AD%E5%8F%96%E6%B6%88",
-    "timestamp": "2027-01-02T11:17:24.663Z",
     "strategy": ".content-card__main"
   }
 ];
