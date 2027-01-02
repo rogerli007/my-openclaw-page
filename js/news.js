@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T02:59:03.142Z
+// Last updated: 2027-01-02T03:20:32.376Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "聖誕新年｜尖沙咀銅鑼灣酒店入住逾九成　業界形容很久未如此旺過",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213927872599691264631850.jpeg/YbsVtAW5-oGe5BWgXEBa7XECf91YgsyP_WjFH9hoxR8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428193/%E8%81%96%E8%AA%95%E6%96%B0%E5%B9%B4-%E5%B0%96%E6%B2%99%E5%92%80%E9%8A%85%E9%91%BC%E7%81%A3%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E9%80%BE%E4%B9%9D%E6%88%90-%E6%A5%AD%E7%95%8C%E5%BD%A2%E5%AE%B9%E5%BE%88%E4%B9%85%E6%9C%AA%E5%A6%82%E6%AD%A4%E6%97%BA%E9%81%8E",
+    "timestamp": "2027-01-02T03:20:32.376Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "美以空襲伊朗　特朗普批准動用「炸彈之母」　屬近十年首次",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215878461869002752329178.png/qMkG-fhKbqlVz2tM0uHx5G7MASGJhAfrbphw_m6YcP4",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428161/%E5%BC%B5%E5%A4%A9%E8%B3%A6%E7%82%BA%E8%A8%80%E8%AB%96%E8%A7%A3%E7%95%AB-%E5%8E%9F%E6%84%8F%E6%98%AF%E6%83%B3%E5%95%8Fian%E9%99%B3%E5%8D%93%E8%B3%A2%E6%94%9E%E6%AD%8C-%E4%BD%A2%E6%9C%89%E5%B9%BE%E7%99%BE%E9%9A%BBdemo%E5%98%9B",
     "timestamp": "2027-01-01T20:18:54.989Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國紐約曼哈頓貨車爆炸8傷　現場一片狼藉　周邊建築窗戶遭震碎",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215871412393218048504896.jpeg/4VdeFDF3Io5EO4CkY0_azxstzKPcPq9Bc7mt8nO5rfI?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428159/%E7%BE%8E%E5%9C%8B%E7%B4%90%E7%B4%84%E6%9B%BC%E5%93%88%E9%A0%93%E8%B2%A8%E8%BB%8A%E7%88%86%E7%82%B88%E5%82%B7-%E7%8F%BE%E5%A0%B4%E4%B8%80%E7%89%87%E7%8B%BC%E8%97%89-%E5%91%A8%E9%82%8A%E5%BB%BA%E7%AF%89%E7%AA%97%E6%88%B6%E9%81%AD%E9%9C%87%E7%A2%8E",
-    "timestamp": "2027-01-01T19:45:28.506Z",
     "strategy": ".content-card__main"
   }
 ];
