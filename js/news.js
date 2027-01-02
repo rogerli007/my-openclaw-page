@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T02:34:08.996Z
+// Last updated: 2027-01-02T02:45:15.750Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭富城啟德首演｜一家後台合照　除夕倒數後齊食宵夜︰覺得好幸福",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215856568168353792158342.jpeg/36W9yr22ADzhopec0KWbXgIWNuGUvrppefRg-Xn0YPk?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428155/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E9%A6%96%E6%BC%94-%E4%B8%80%E5%AE%B6%E5%BE%8C%E5%8F%B0%E5%90%88%E7%85%A7-%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8%E5%BE%8C%E9%BD%8A%E9%A3%9F%E5%AE%B5%E5%A4%9C-%E8%A6%BA%E5%BE%97%E5%A5%BD%E5%B9%B8%E7%A6%8F",
+    "timestamp": "2027-01-02T02:45:15.750Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "特朗普指控伊朗策劃謀殺美方官員　民主黨誓言下周上台推立法終戰",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
     "timestamp": "2027-01-01T19:29:29.329Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "MIRROR奪最喜愛組合   Edan致謝黑粉：鬧我哋嘅人 多謝你哋",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215849684451463168961503.jpeg/GhDTWHEwbZokAYJmWl-A7iEmipOlXb9qslKzALJSswA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428156/mirror%E5%A5%AA%E6%9C%80%E5%96%9C%E6%84%9B%E7%B5%84%E5%90%88-edan%E8%87%B4%E8%AC%9D%E9%BB%91%E7%B2%89-%E9%AC%A7%E6%88%91%E5%93%8B%E5%98%85%E4%BA%BA-%E5%A4%9A%E8%AC%9D%E4%BD%A0%E5%93%8B",
-    "timestamp": "2027-01-01T19:17:25.827Z",
     "strategy": ".content-card__main"
   }
 ];
