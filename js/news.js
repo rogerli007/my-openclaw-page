@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T13:44:40.203Z
+// Last updated: 2027-01-02T13:58:50.911Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國以色列襲伊朗至少25處　圖看遇襲地點　德黑蘭報復攻中東7國",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216100820924239872631072.jpeg/UK7wb26kKx9gdwMl9oKcQBn98spDBtadHp8R7x6fEe8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428323/%E7%BE%8E%E5%9C%8B%E4%BB%A5%E8%89%B2%E5%88%97%E8%A5%B2%E4%BC%8A%E6%9C%97%E8%87%B3%E5%B0%9125%E8%99%95-%E5%9C%96%E7%9C%8B%E9%81%87%E8%A5%B2%E5%9C%B0%E9%BB%9E-%E5%BE%B7%E9%BB%91%E8%98%AD%E5%A0%B1%E5%BE%A9%E6%94%BB%E4%B8%AD%E6%9D%B17%E5%9C%8B",
+    "timestamp": "2027-01-02T13:58:50.911Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "叱咤2026｜MC張天賦疑寸Ian陳卓賢：我folder入面冇幾百隻demo",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216068012721836032369570.jpeg/VfP5phUW0Pl4T-b85Vc1B-E_5WUgeBDNcwXqhHMF6oQ?v=w1920",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60428266/%E6%9C%89%E7%89%87-%E5%80%AB%E6%95%A6%E8%B7%A8%E5%B9%B4%E6%89%8B%E6%A9%9F%E8%A2%AB%E7%9B%9C-%E8%8F%AF%E5%A5%B3%E6%86%91%E5%AE%9A%E4%BD%8D%E8%8A%B1%E5%A3%87%E6%8C%96%E5%9C%9F-%E7%AB%9F%E6%8E%98%E5%87%BA4%E9%83%A8%E8%A2%AB%E7%9B%9C%E6%A9%9F",
     "timestamp": "2027-01-02T08:44:56.757Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "美國駐伊拉克大使館遭5無人機襲擊　使館附近冒煙｜有片",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216065121596477440812640.jpeg/RmdLcHNSY_Cd5hGkD_PRpT9fox0rnr_F6zOHmuszh5o?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428262/%E7%BE%8E%E5%9C%8B%E9%A7%90%E4%BC%8A%E6%8B%89%E5%85%8B%E5%A4%A7%E4%BD%BF%E9%A4%A8%E9%81%AD5%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%93%8A-%E4%BD%BF%E9%A4%A8%E9%99%84%E8%BF%91%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
-    "timestamp": "2027-01-02T08:31:10.324Z",
     "strategy": ".content-card__main"
   }
 ];
