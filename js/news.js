@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-01T23:58:51.408Z
+// Last updated: 2027-01-02T00:32:28.961Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "郭富城啟德首演｜斥8千萬打造三大舞台　103米跑道50舞者能量伸延",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215873203138727936354018.jpeg/ANEqyDARz7vlKpTRUO5CtRi1WpaF4HTJbBYSj2wWEo8?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428160/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E9%A6%96%E6%BC%94-%E6%96%A58%E5%8D%83%E8%90%AC%E6%89%93%E9%80%A0%E4%B8%89%E5%A4%A7%E8%88%9E%E5%8F%B0-103%E7%B1%B3%E8%B7%91%E9%81%9350%E8%88%9E%E8%80%85%E8%83%BD%E9%87%8F%E4%BC%B8%E5%BB%B6",
+    "timestamp": "2027-01-02T00:32:28.961Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "吃大餐後四肢癱軟以為中風　30歲男血鉀跌至1.8　竟是甲亢併發症",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215843997289811968534617.jpeg/BBOdC0AJp7EF3GCuCioYn0UOgXENPj4ih6khqYepIak?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428152/%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E6%A9%9F%E6%A7%8B-%E5%8F%A4%E5%B7%B4%E5%BE%9E2023%E5%B9%B4%E8%B5%B7%E7%A0%94%E7%99%BC%E7%84%A1%E4%BA%BA%E6%A9%9F-%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B3%B4%E4%B8%AD%E4%BF%84%E6%8F%90%E4%BE%9B%E6%94%AF%E6%8F%B4",
     "timestamp": "2027-01-01T17:44:40.942Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "叱咤2026｜炎明熹同TVB終破冰  被採訪Gigi驚問：真係可以咩？",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215839962042208256715306.jpeg/Wic6sMZ1zxSIdIP-hUlKw_jSoUDZNDdtEaAFexGgBXs?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428154/%E5%8F%B1%E5%92%A42026-%E7%82%8E%E6%98%8E%E7%86%B9%E5%90%8Ctvb%E7%B5%82%E7%A0%B4%E5%86%B0-%E8%A2%AB%E6%8E%A1%E8%A8%AAgigi%E9%A9%9A%E5%95%8F-%E7%9C%9F%E4%BF%82%E5%8F%AF%E4%BB%A5%E5%92%A9",
-    "timestamp": "2027-01-01T17:29:23.737Z",
     "strategy": ".content-card__main"
   }
 ];
