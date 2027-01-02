@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T17:16:52.764Z
+// Last updated: 2027-01-02T17:29:27.003Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "英超｜阿仙奴2:0輕取葉士域治　利物浦2:1反勝高雲地利",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270103/1216197547211624448258701.jpeg/PTnMWrtQT8uICpeqbv8uXNj5oTyTqME83XGgfd1xoH0?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60428343/%E8%8B%B1%E8%B6%85-%E9%98%BF%E4%BB%99%E5%A5%B42-0%E8%BC%95%E5%8F%96%E8%91%89%E5%A3%AB%E5%9F%9F%E6%B2%BB-%E5%88%A9%E7%89%A9%E6%B5%A62-1%E5%8F%8D%E5%8B%9D%E9%AB%98%E9%9B%B2%E5%9C%B0%E5%88%A9",
+    "timestamp": "2027-01-02T17:29:27.003Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "大欖隧道3電單車狂飆　車群間穿插　邊駛邊發出巨大響喉聲｜有片",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216115683788591104486503.jpeg/q5T6JWfrs9uDGIVS7jR6dJqavACUYMHHz-tfPs_rXz4?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60428311/%E8%8B%B1%E8%B6%85-66%E6%AD%B2%E8%B3%93%E5%B0%BC%E8%BF%AA%E6%96%AF%E9%A9%9A%E5%96%9C%E5%9B%9E%E6%AD%B8-%E6%8E%A5%E6%8E%8C%E6%A6%9C%E5%B0%BE%E8%91%89%E5%A3%AB%E5%9F%9F%E6%B2%BB%E7%88%AD%E8%AD%B7%E7%B4%9A",
     "timestamp": "2027-01-02T11:44:48.001Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "遊日注意！東京元旦天刮強風　途人寸步難行急避難：以為世界末日",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216095105170018304657129.jpeg/Hsgew9GH7B69XFADdZgb_U_7ZRiPTQYJDqttIQ6rbSE?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428256/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%9D%B1%E4%BA%AC%E5%85%83%E6%97%A6%E5%A4%A9%E5%88%AE%E5%BC%B7%E9%A2%A8-%E9%80%94%E4%BA%BA%E5%AF%B8%E6%AD%A5%E9%9B%A3%E8%A1%8C%E6%80%A5%E9%81%BF%E9%9B%A3-%E4%BB%A5%E7%82%BA%E4%B8%96%E7%95%8C%E6%9C%AB%E6%97%A5",
-    "timestamp": "2027-01-02T11:29:27.571Z",
     "strategy": ".content-card__main"
   }
 ];
