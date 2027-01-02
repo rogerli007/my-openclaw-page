@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T19:29:35.369Z
+// Last updated: 2027-01-02T19:44:44.066Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "以總理艾森科特稱對伊外交已盡　內塔尼亞胡力挺襲擊並促推翻政權",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20261231/1215299236778741760417260.jpeg/T-M7HJ0KzxLAn4PDErHrTeB44YEzLxOcASS9hgEkvYY?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428347/%E4%BB%A5%E7%B8%BD%E7%90%86%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E7%A8%B1%E5%B0%8D%E4%BC%8A%E5%A4%96%E4%BA%A4%E5%B7%B2%E7%9B%A1-%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%8A%9B%E6%8C%BA%E8%A5%B2%E6%93%8A%E4%B8%A6%E4%BF%83%E6%8E%A8%E7%BF%BB%E6%94%BF%E6%AC%8A",
+    "timestamp": "2027-01-02T19:44:44.066Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "周家怡考入1998年TVB藝訓班：因拍拖留港卻渴望出國進修",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20260806/1162087277900337152218754.png/aDSWdXWhOmWC1NfKczj_tfHQX3yog8jaMcfvwTHH78E?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428294/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-%E4%BB%8A%E6%9C%9F1-2%E9%A0%AD%E7%8D%8E-1-28%E5%84%84%E5%8D%B3%E6%99%82%E6%94%AA%E7%8F%A0-%E4%B8%AD%E7%8D%8E%E8%99%9F%E7%A2%BC-%E6%B4%BE%E5%BD%A9%E7%8D%8E%E9%87%91",
     "timestamp": "2027-01-02T13:17:48.026Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "文武廟辦文昌啟智禮派Offer God福物　人龍一度長達300米延至PMQ",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216125898831433728096783.jpeg/g7o84NB61s2TE5lXXxcuF9NajjgQyExqxg2x_sYNsf4?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428312/%E6%96%87%E6%AD%A6%E5%BB%9F%E8%BE%A6%E6%96%87%E6%98%8C%E5%95%9F%E6%99%BA%E7%A6%AE%E6%B4%BEoffer-god%E7%A6%8F%E7%89%A9-%E4%BA%BA%E9%BE%8D%E4%B8%80%E5%BA%A6%E9%95%B7%E9%81%94300%E7%B1%B3%E5%BB%B6%E8%87%B3pmq",
-    "timestamp": "2027-01-02T12:58:52.375Z",
     "strategy": ".content-card__main"
   }
 ];
