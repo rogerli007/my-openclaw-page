@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T08:44:56.757Z
+// Last updated: 2027-01-02T09:18:47.601Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "石澳道單車意外｜廣告人疑撞山墮地亡　車友見救護車後折返悉噩耗",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216080302745587712740326.jpeg/bWrWnsKlOXuvNnn_5aeIUo_LviqKPdtDjcPkyo3D5Mo?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428265/%E7%9F%B3%E6%BE%B3%E9%81%93%E5%96%AE%E8%BB%8A%E6%84%8F%E5%A4%96-%E5%BB%A3%E5%91%8A%E4%BA%BA%E7%96%91%E6%92%9E%E5%B1%B1%E5%A2%AE%E5%9C%B0%E4%BA%A1-%E8%BB%8A%E5%8F%8B%E8%A6%8B%E6%95%91%E8%AD%B7%E8%BB%8A%E5%BE%8C%E6%8A%98%E8%BF%94%E6%82%89%E5%99%A9%E8%80%97",
+    "timestamp": "2027-01-02T09:18:47.601Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "有片｜倫敦跨年手機被盜！華女憑定位花壇挖土　竟掘出4部被盜機",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215856568168353792158342.jpeg/36W9yr22ADzhopec0KWbXgIWNuGUvrppefRg-Xn0YPk?v=w1920r16_9",
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60428155/%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%95%9F%E5%BE%B7%E9%A6%96%E6%BC%94-%E4%B8%80%E5%AE%B6%E5%BE%8C%E5%8F%B0%E5%90%88%E7%85%A7-%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8%E5%BE%8C%E9%BD%8A%E9%A3%9F%E5%AE%B5%E5%A4%9C-%E8%A6%BA%E5%BE%97%E5%A5%BD%E5%B9%B8%E7%A6%8F",
     "timestamp": "2027-01-02T02:45:15.750Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "特朗普指控伊朗策劃謀殺美方官員　民主黨誓言下周上台推立法終戰",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215971721014677504046827.jpeg/ZzH-Xz7gbU35NpPOmyverFshw7EpmncVMJf2kDCX9pA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428187/%E7%89%B9%E6%9C%97%E6%99%AE%E6%8C%87%E6%8E%A7%E4%BC%8A%E6%9C%97%E7%AD%96%E5%8A%83%E8%AC%80%E6%AE%BA%E7%BE%8E%E6%96%B9%E5%AE%98%E5%93%A1-%E6%B0%91%E4%B8%BB%E9%BB%A8%E8%AA%93%E8%A8%80%E4%B8%8B%E5%91%A8%E4%B8%8A%E5%8F%B0%E6%8E%A8%E7%AB%8B%E6%B3%95%E7%B5%82%E6%88%B0",
-    "timestamp": "2027-01-02T02:34:08.996Z",
     "strategy": ".content-card__main"
   }
 ];
