@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T11:17:24.663Z
+// Last updated: 2027-01-02T11:29:27.571Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "遊日注意！東京元旦天刮強風　途人寸步難行急避難：以為世界末日",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216095105170018304657129.jpeg/Hsgew9GH7B69XFADdZgb_U_7ZRiPTQYJDqttIQ6rbSE?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60428256/%E9%81%8A%E6%97%A5%E6%B3%A8%E6%84%8F-%E6%9D%B1%E4%BA%AC%E5%85%83%E6%97%A6%E5%A4%A9%E5%88%AE%E5%BC%B7%E9%A2%A8-%E9%80%94%E4%BA%BA%E5%AF%B8%E6%AD%A5%E9%9B%A3%E8%A1%8C%E6%80%A5%E9%81%BF%E9%9B%A3-%E4%BB%A5%E7%82%BA%E4%B8%96%E7%95%8C%E6%9C%AB%E6%97%A5",
+    "timestamp": "2027-01-02T11:29:27.571Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "日本暴雪肆虐　北海道有積雪1.5米堵塞民眾家門　48航班取消",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20261213/1208924716006379520049185.png/WQ-ZFWeUt-VlBPKo0RVsvfpCR93L3TgAKmTzYipk82I?v=w1920r16_9",
     "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60428217/%E5%9B%9E%E6%AD%B830%E5%91%A8%E5%B9%B4-%E9%99%B3%E5%9C%8B%E5%9F%BA-%E8%BE%A6%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%E5%B1%95%E7%A4%BA%E7%92%80%E7%92%A8%E5%89%8D%E6%99%AF-%E6%96%BD%E6%94%BF%E8%81%9A%E7%84%A6%E4%BA%94%E6%96%B9%E5%90%91",
     "timestamp": "2027-01-02T05:18:51.673Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "將軍澳環保大道3部泥頭車「串燒」相撞　1人被困",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216012573460140032684035.jpeg/T0hxDNzmtdHZC39Tq79Qx3RPlip2NkpUb6mfAG-pnwA?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428220/%E5%B0%87%E8%BB%8D%E6%BE%B3%E7%92%B0%E4%BF%9D%E5%A4%A7%E9%81%933%E9%83%A8%E6%B3%A5%E9%A0%AD%E8%BB%8A-%E4%B8%B2%E7%87%92-%E7%9B%B8%E6%92%9E-1%E4%BA%BA%E8%A2%AB%E5%9B%B0",
-    "timestamp": "2027-01-02T04:59:04.103Z",
     "strategy": ".content-card__main"
   }
 ];
