@@ -1,9 +1,17 @@
 // /js/news.js - HK01 News Data
 // This file is auto-updated by scrape-hk01.js script
-// Last updated: 2027-01-02T07:58:51.647Z
+// Last updated: 2027-01-02T08:31:10.324Z
 // Total items: 20
 
 const hk01News = [
+  {
+    "headline": "美國駐伊拉克大使館遭5無人機襲擊　使館附近冒煙｜有片",
+    "summary": "",
+    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1216065121596477440812640.jpeg/RmdLcHNSY_Cd5hGkD_PRpT9fox0rnr_F6zOHmuszh5o?v=w1920r16_9",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428262/%E7%BE%8E%E5%9C%8B%E9%A7%90%E4%BC%8A%E6%8B%89%E5%85%8B%E5%A4%A7%E4%BD%BF%E9%A4%A8%E9%81%AD5%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%93%8A-%E4%BD%BF%E9%A4%A8%E9%99%84%E8%BF%91%E5%86%92%E7%85%99-%E6%9C%89%E7%89%87",
+    "timestamp": "2027-01-02T08:31:10.324Z",
+    "strategy": ".content-card__main"
+  },
   {
     "headline": "中國法院裁定恒大集團的主要境內子公司破產",
     "summary": "",
@@ -154,14 +162,6 @@ const hk01News = [
     "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215936740506734592021643.jpeg/X5aT_SouCr1OYs1TwID1tBB2n0ZIkkKmiXhRUol4UVI?v=w1920r16_9",
     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60428177/%E4%BD%A0%E7%9C%8B%E4%B8%8D%E5%88%B0%E7%9A%84%E5%8F%B1%E5%92%A4-%E6%B9%AF%E4%BB%A4%E5%B1%B1%E5%90%8C%EF%BD%8Doon%E9%9B%B6%E5%B0%B7%E5%B0%AC-viva%E6%9E%B1%E4%B8%8B%E9%96%8B%E9%A4%90%E6%A5%B5-%E8%B2%BC%E5%9C%B0",
     "timestamp": "2027-01-02T02:21:54.034Z",
-    "strategy": ".content-card__main"
-  },
-  {
-    "headline": "詐騙｜反詐騙協調中心也遭偽冒　警方呼籲提防　勿點擊相關超連結",
-    "summary": "",
-    "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215957788052688896780593.png/l3-dK_cz7DG7zQvrToGl9tbSGER-NBpR_Y49H_2OPR8?v=w1920r16_9",
-    "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428186/%E8%A9%90%E9%A8%99-%E5%8F%8D%E8%A9%90%E9%A8%99%E5%8D%94%E8%AA%BF%E4%B8%AD%E5%BF%83%E4%B9%9F%E9%81%AD%E5%81%BD%E5%86%92-%E8%AD%A6%E6%96%B9%E5%91%BC%E7%B1%B2%E6%8F%90%E9%98%B2-%E5%8B%BF%E9%BB%9E%E6%93%8A%E7%9B%B8%E9%97%9C%E8%B6%85%E9%80%A3%E7%B5%90",
-    "timestamp": "2027-01-02T01:19:26.569Z",
     "strategy": ".content-card__main"
   }
 ];
